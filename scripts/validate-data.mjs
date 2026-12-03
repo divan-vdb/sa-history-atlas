@@ -1,0 +1,190 @@
+#!/usr/bin/env node
+// Validates every data file against schema/record.schema.json plus the accuracy
+// rules of the master plan (§7) and the bilingual rule (D16).
+// Usage: node scripts/validate-data.mjs        (exit code 1 on any error)
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import Ajv2020 from 'ajv/dist/2020.js';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = join(ROOT, 'data');
+const errors = [];
+const warnings = [];
+const err = (where, msg) => errors.push(`✗ ${where}: ${msg}`);
+const warn = (where, msg) => warnings.push(`! ${where}: ${msg}`);
+
+const schema = JSON.parse(readFileSync(join(ROOT, 'schema/record.schema.json'), 'utf8'));
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+ajv.addSchema(schema);
+const validateRecord = ajv.getSchema(schema.$id);
+const validateSource = ajv.getSchema(`${schema.$id}#/$defs/source`);
+
+// ---------------------------------------------------------------- file format
+function readLines(file) {
+  const path = join(DATA, file);
+  const text = readFileSync(path, 'utf8');
+  const lines = text.replace(/\n$/, '').split('\n');
+  if (lines[0] !== '[' || lines[lines.length - 1] !== ']') {
+    err(file, 'must start with a line "[" and end with a line "]" (one record per line)');
+  }
+  const body = lines.slice(1, -1);
+  body.forEach((line, i) => {
+    const last = i === body.length - 1;
+    const trimmed = last ? line : line.replace(/,$/, '');
+    if (!last && !line.endsWith(',')) err(`${file}:${i + 2}`, 'record line must end with a comma');
+    if (last && line.endsWith(',')) err(`${file}:${i + 2}`, 'last record must not end with a comma');
+    try {
+      const v = JSON.parse(trimmed);
+      if (typeof v !== 'object' || Array.isArray(v)) err(`${file}:${i + 2}`, 'each line must be one JSON object');
+    } catch (e) {
+      err(`${file}:${i + 2}`, `not one JSON object per line (${e.message})`);
+    }
+  });
+  try { return JSON.parse(text); } catch (e) { err(file, `invalid JSON: ${e.message}`); return []; }
+}
+
+const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
+const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources);
+for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
+for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
+
+// ---------------------------------------------------------------- sources
+const sources = readLines(index.sources);
+const srcById = new Map();
+for (const s of sources) {
+  if (!validateSource(s)) for (const e of validateSource.errors) err(`sources/${s.id}`, `${e.instancePath} ${e.message}`);
+  if (srcById.has(s.id)) err(`sources/${s.id}`, 'duplicate source id');
+  srcById.set(s.id, s);
+}
+
+// ---------------------------------------------------------------- records
+const FILE_KINDS = {
+  'people.json': ['person'], 'appearances.json': ['appearance'], 'places.json': ['place'], 'sites.json': ['site'],
+  'laws.json': ['law'], 'polities.json': ['polity'], 'offices.json': ['office-term'], 'symbols.json': ['symbol'],
+  'claims.json': ['claim'], 'routes.json': ['route'],
+};
+const EVENT_KINDS = ['event', 'battle', 'war', 'disaster', 'ceremony', 'economy'];
+const ERA_RANGES = { '00': [-4e6, 1487], '01': [1488, 1652], '02': [1652, 1795], '03': [1795, 1836], '04': [1815, 1854],
+  '05': [1854, 1899], '06': [1899, 1902], '07': [1902, 1948], '08': [1948, 1994], '09': [1994, 2023] };
+
+const records = [];
+const byId = new Map();
+for (const file of index.files) {
+  const list = readLines(file);
+  for (const r of list) {
+    const where = `${file}/${r.id ?? '?'}`;
+    if (!validateRecord(r)) {
+      for (const e of validateRecord.errors) {
+        if (e.keyword === 'if') continue;
+        err(where, `${e.instancePath || '(record)'} ${e.message}${e.params?.missingProperty ? ` (${e.params.missingProperty})` : ''}${e.params?.allowedValues ? ` ${JSON.stringify(e.params.allowedValues)}` : ''}`);
+      }
+    }
+    const allowed = FILE_KINDS[file] ?? (file.startsWith('events-') ? EVENT_KINDS : null);
+    if (allowed && !allowed.includes(r.kind)) err(where, `kind "${r.kind}" does not belong in ${file}`);
+    if (byId.has(r.id)) err(where, `duplicate id (also in ${byId.get(r.id).__file})`);
+    Object.defineProperty(r, '__file', { value: file, enumerable: false });
+    byId.set(r.id, r);
+    records.push(r);
+  }
+}
+
+// ---------------------------------------------------------------- deeper checks
+function parseDate(s) {
+  const neg = s.startsWith('-');
+  const [y, m, d] = s.replace(/^-/, '').split('-').map(Number);
+  return { y: neg ? -y : y, m, d };
+}
+function validCalendar(s) {
+  const { y, m, d } = parseDate(s);
+  if (!d) return true;
+  const dim = new Date(Date.UTC(y, m, 0)).getUTCDate();
+  return d >= 1 && d <= dim;
+}
+function sortKey(s) { const { y, m = 0, d = 0 } = parseDate(s); return y * 10000 + m * 100 + d; }
+function checkDate(where, s) { if (s && !validCalendar(s)) err(where, `${s} is not a real calendar date`); }
+function checkSrc(where, list = []) {
+  for (const id of list) if (!srcById.has(id)) err(where, `unknown source ${id}`);
+}
+function hasTierA(list = []) { return list.some(id => srcById.get(id)?.tier === 'A'); }
+function checkRef(where, id) { if (id && !byId.has(id)) err(where, `reference to unknown record ${id}`); }
+
+const usedSources = new Set();
+for (const r of records) {
+  const where = `${r.__file}/${r.id}`;
+  const walk = (v) => {
+    if (Array.isArray(v)) v.forEach(walk);
+    else if (v && typeof v === 'object') Object.values(v).forEach(walk);
+    else if (typeof v === 'string' && v.startsWith('src-')) usedSources.add(v);
+  };
+  walk(r);
+
+  checkDate(where, r.start); checkDate(where, r.end);
+  if (r.end && sortKey(r.end) < sortKey(r.start)) err(where, `end ${r.end} is before start ${r.start}`);
+  checkSrc(where, r.sources);
+
+  // accuracy protocol §7.1: verified needs two independent sources, at least one Tier A
+  if (r.status === 'verified') {
+    if ((r.sources ?? []).length < 2) err(where, 'status "verified" needs at least two sources');
+    if (!hasTierA(r.sources)) err(where, 'status "verified" needs at least one Tier-A source (else use "single-source")');
+  }
+  (r.figures ?? []).forEach((f, i) => {
+    checkSrc(`${where} figures[${i}]`, f.src);
+    if (!f.status && !(f.src.length >= 2 && hasTierA(f.src))) {
+      err(`${where} figures[${i}]`, 'a figure needs two sources incl. one Tier A, or status "single-source"');
+    }
+  });
+  (r.discrepancies ?? []).forEach((d, i) => d.values.forEach(v => checkSrc(`${where} discrepancies[${i}]`, v.src)));
+  (r.perspectives ?? []).forEach((p, i) => checkSrc(`${where} perspectives[${i}]`, p.src));
+  (r.field_notes ?? []).forEach((n, i) => checkSrc(`${where} field_notes[${i}]`, n.src));
+  (r.phases ?? []).forEach((p, i) => {
+    checkSrc(`${where} phases[${i}]`, p.sources); checkDate(`${where} phases[${i}]`, p.date); checkDate(`${where} phases[${i}]`, p.date_to);
+    if (p.date_to && sortKey(p.date_to) < sortKey(p.date)) err(`${where} phases[${i}]`, 'date_to is before date');
+    (p.people ?? []).forEach(pp => checkRef(`${where} phases[${i}]`, typeof pp === 'string' ? pp : pp.id));
+  });
+  (r.roles ?? []).forEach((ro, i) => { checkSrc(`${where} roles[${i}]`, ro.src); checkDate(where, ro.from); checkDate(where, ro.to); });
+  for (const k of ['born', 'died', 'buried']) if (r[k]) checkDate(`${where} ${k}`, r[k].date);
+  for (const k of ['builders_src']) if (r[k]) checkSrc(where, r[k]);
+  for (const k of ['dimensions', 'status_today', 'heritage']) if (r[k]) checkSrc(`${where} ${k}`, r[k].src);
+  (r.names_over_time ?? []).forEach(n => { checkDate(where, n.from); checkDate(where, n.to); });
+
+  checkRef(where, r.person); checkRef(where, r.event);
+  (r.people ?? []).forEach(p => checkRef(where, typeof p === 'string' ? p : p.id));
+  (r.related ?? []).forEach(id => checkRef(where, id));
+  (r.commemorates ?? []).forEach(id => checkRef(where, id));
+  if (r.person && byId.get(r.person)?.kind !== 'person') err(where, `person ${r.person} is not a person record`);
+
+  // era file check
+  const m = r.__file.match(/^events-(\d\d)-/);
+  if (m) {
+    const [lo, hi] = ERA_RANGES[m[1]];
+    const y = parseDate(r.start).y;
+    if (y < lo || y > hi) warn(where, `starts in ${y}, outside the era of ${r.__file} (${lo}–${hi})`);
+  }
+  // translation sanity
+  const af = r.i18n?.af ?? {};
+  if (af.summary && af.summary === r.summary) err(where, 'Afrikaans summary is identical to English (untranslated?)');
+  if (r.detail && af.detail === r.detail) err(where, 'Afrikaans detail is identical to English (untranslated?)');
+  if ((r.summary ?? '').length > 700) warn(where, `summary is long (${r.summary.length} chars)`);
+}
+for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');
+
+// ---------------------------------------------------------------- interface strings
+const en = JSON.parse(readFileSync(join(ROOT, 'assets/i18n/en.json'), 'utf8'));
+const af = JSON.parse(readFileSync(join(ROOT, 'assets/i18n/af.json'), 'utf8'));
+const flat = (o, p = '') => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' && !Array.isArray(v)) ? flat(v, `${p}${k}.`) : [[`${p}${k}`, v]]);
+const enKeys = new Map(flat(en)); const afKeys = new Map(flat(af));
+for (const [k, v] of enKeys) {
+  if (!afKeys.has(k)) err('assets/i18n/af.json', `missing key ${k}`);
+  else if (afKeys.get(k) === '' || afKeys.get(k) == null) err('assets/i18n/af.json', `empty value for ${k}`);
+  if (v === '' || v == null) err('assets/i18n/en.json', `empty value for ${k}`);
+}
+for (const k of afKeys.keys()) if (!enKeys.has(k)) err('assets/i18n/en.json', `missing key ${k}`);
+
+// ---------------------------------------------------------------- report
+const kinds = records.reduce((a, r) => (a[r.kind] = (a[r.kind] ?? 0) + 1, a), {});
+console.log(`Checked ${records.length} records in ${index.files.length} files and ${sources.length} sources.`);
+console.log('By kind:', JSON.stringify(kinds));
+if (warnings.length) console.log(`\n${warnings.length} warning(s):\n${warnings.join('\n')}`);
+if (errors.length) { console.error(`\n${errors.length} error(s):\n${errors.join('\n')}`); process.exit(1); }
+console.log('\nAll data valid ✓');

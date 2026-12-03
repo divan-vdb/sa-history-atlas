@@ -1,0 +1,240 @@
+// Boot, shared state and URL hash (#y1891-12/site-paardekraal-monument/af).
+import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
+import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
+import { eventTimes } from './lifecycle.js';
+import { CATEGORIES, DEFAULT_T, REPO_URL } from './config.js';
+import * as mapView from './map.js';
+import { initTimeline } from './timeline.js';
+import { initPanels, openRecord, openChooser, close as closePanel, currentId } from './panels.js';
+import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
+
+const topojson = window.topojson;
+const REC_ID = /^(evt|pol|site|per|app|plc|law|sym|clm|rte|off|auto)-[a-z0-9-]+$/;
+
+const state = {
+  t: DEFAULT_T,
+  lang: 'en',
+  mode: 'upto',
+  cats: new Set(CATEGORIES.map(c => c.id)),
+  showPeople: true,
+  ref: { borders: true, provinces: false, physical: true },
+  selected: null,
+};
+
+const db = { records: [], byId: new Map(), sources: new Map(), people: new Map(), backlinks: new Map(), mapRecords: [], times: [], starts: [] };
+let timeline;
+
+// ---------------------------------------------------------------- preferences & hash
+function readPrefs() {
+  try {
+    const p = JSON.parse(localStorage.getItem('atlas.prefs') || '{}');
+    if (p.mode) state.mode = p.mode;
+    if (typeof p.showPeople === 'boolean') state.showPeople = p.showPeople;
+    if (p.ref) Object.assign(state.ref, p.ref);
+    if (Array.isArray(p.cats)) state.cats = new Set(p.cats);
+    if (LANGS.includes(p.lang)) state.lang = p.lang;
+    else state.lang = (navigator.language || '').toLowerCase().startsWith('af') ? 'af' : 'en';
+  } catch { /* storage can be unavailable; defaults stay */ }
+}
+function savePrefs() {
+  try {
+    localStorage.setItem('atlas.prefs', JSON.stringify({ mode: state.mode, showPeople: state.showPeople, ref: state.ref, cats: [...state.cats], lang: state.lang }));
+  } catch { /* ignore */ }
+}
+function parseHash() {
+  const out = {};
+  for (const tok of decodeURIComponent(location.hash.slice(1)).split('/').filter(Boolean)) {
+    if (tok.startsWith('y')) { const tv = tokenToT(tok.slice(1)); if (tv != null) out.t = snap(tv); }
+    else if (LANGS.includes(tok)) out.lang = tok;
+    else if (REC_ID.test(tok)) out.rec = tok;
+  }
+  return out;
+}
+function hashFor(id = state.selected) {
+  return `#${[`y${tToToken(state.t)}`, id, state.lang].filter(Boolean).join('/')}`;
+}
+let hashTimer = 0;
+function writeHash() {
+  clearTimeout(hashTimer);
+  hashTimer = setTimeout(() => {
+    const h = hashFor();
+    if (h !== location.hash) history.replaceState(null, '', h);
+  }, timeline?.isPlaying() ? 1200 : 250);
+}
+export function permalink(id) { return `${location.origin}${location.pathname}${hashFor(id)}`; }
+
+// ---------------------------------------------------------------- data
+async function getJSON(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  return res.json();
+}
+
+async function loadData() {
+  const index = await getJSON('data/index.json');
+  const [sources, ...files] = await Promise.all([getJSON(`data/${index.sources}`), ...index.files.map(f => getJSON(`data/${f}`))]);
+  for (const s of sources) db.sources.set(s.id, s);
+  for (const list of files) for (const r of list) { db.records.push(r); db.byId.set(r.id, r); }
+  for (const r of db.records) if (r.kind === 'person') db.people.set(r.id, r);
+  // backlinks: records that reference this one
+  const addBack = (from, to) => { if (!db.backlinks.has(to)) db.backlinks.set(to, new Set()); db.backlinks.get(to).add(from); };
+  for (const r of db.records) {
+    for (const id of [...(r.related ?? []), ...(r.commemorates ?? [])]) addBack(r.id, id);
+    for (const p of r.people ?? []) addBack(r.id, typeof p === 'string' ? p : p.id);
+    if (r.kind === 'appearance' && r.person) addBack(r.id, r.person);
+  }
+  db.mapRecords = [...db.records, ...syntheticAppearances()].filter(r => r.loc);
+  db.times = eventTimes(db.records);
+  db.starts = db.records.filter(r => !['person', 'appearance'].includes(r.kind)).map(r => recordSpan(r).s);
+}
+
+/** Events list their participants; each becomes an appearance on the map (plan §5). */
+function syntheticAppearances() {
+  const explicit = new Set(db.records.filter(r => r.kind === 'appearance').map(r => `${r.person}|${Math.floor(dateStartT(r.start) * 12)}`));
+  const out = [];
+  const make = (src, pref, date, endDate, loc) => {
+    const pid = typeof pref === 'string' ? pref : pref.id;
+    if (!db.people.has(pid) || !loc) return;
+    const key = `${pid}|${Math.floor(dateStartT(date) * 12)}`;
+    if (explicit.has(key)) return;
+    explicit.add(key);
+    out.push({
+      id: `auto-${src.id}-${pid}`, kind: 'appearance', synthetic: true, person: pid,
+      title: `${db.people.get(pid).title}: ${src.title}`, start: date, end: endDate ?? date, date_precision: src.date_precision ?? 'day',
+      loc, activity: (typeof pref === 'object' && pref.role) || src.title, role: undefined, event: src.id,
+      cats: src.cats, prominence: src.prominence, summary: src.summary, status: src.status, sources: src.sources,
+      i18n: { af: { title: `${tr(db.people.get(pid), 'title')}: ${src.i18n?.af?.title ?? src.title}`, summary: src.i18n?.af?.summary ?? src.summary,
+        activity: (typeof pref === 'object' && pref.role_af) || src.i18n?.af?.title || src.title } },
+    });
+  };
+  for (const r of db.records) {
+    if (r.kind === 'appearance' || r.kind === 'person') continue;
+    for (const p of r.people ?? []) make(r, p, r.start, r.end, r.loc);
+    for (const ph of r.phases ?? []) for (const p of ph.people ?? []) make(r, p, ph.date, ph.date_to, r.loc);
+  }
+  return out;
+}
+
+async function loadGeo() {
+  const topo = await getJSON('geo/base.topo.json');
+  const out = {};
+  for (const name of Object.keys(topo.objects)) out[name] = topojson.feature(topo, topo.objects[name]);
+  return out;
+}
+
+// ---------------------------------------------------------------- actions
+function refresh() {
+  mapView.update(db.mapRecords, state);
+  timeline?.render();
+  writeHash();
+}
+
+function setTime(tv, opts = {}) {
+  const s = snap(tv);
+  if (s === state.t && !opts.force) return;
+  state.t = s;
+  refresh();
+}
+
+function selectRecord(id, opts = {}) {
+  const rec = db.byId.get(id) ?? db.mapRecords.find(r => r.id === id);
+  if (!rec) return;
+  state.selected = rec.kind === 'person' ? null : rec.id;
+  openRecord(rec);
+  if (opts.fly) mapView.flyTo(rec);
+  refresh();
+}
+
+function onMapSelect(ids) {
+  if (ids.length === 1) { selectRecord(ids[0]); return; }
+  const recs = ids.map(id => db.mapRecords.find(r => r.id === id)).filter(Boolean);
+  openChooser(recs);
+}
+
+async function setLang(lang) {
+  state.lang = lang;
+  await loadLang(lang);
+  applyStatic();
+  document.title = `${t('app.title')} · ${t('app.tagline')}`;
+  mapView.setLanguage(lang);
+  timeline.applyLang();
+  renderFilters();
+  const open = currentId();
+  if (open) openRecord(db.byId.get(open) ?? db.mapRecords.find(r => r.id === open));
+  refresh();
+  savePrefs();
+}
+
+function initChrome() {
+  document.getElementById('btn-lang').addEventListener('click', () => setLang(state.lang === 'en' ? 'af' : 'en'));
+  document.getElementById('btn-filters').addEventListener('click', () => toggleFilters());
+  const about = document.getElementById('about');
+  document.getElementById('btn-about').addEventListener('click', () => about.showModal());
+  about.addEventListener('click', (e) => { if (e.target === about || e.target.closest('[data-action="close"]')) about.close(); });
+  document.getElementById('about-repo').href = REPO_URL;
+  window.addEventListener('hashchange', () => {
+    const h = parseHash();
+    if (h.lang && h.lang !== state.lang) setLang(h.lang);
+    if (h.t != null) setTime(h.t);
+    if (h.rec && h.rec !== state.selected) selectRecord(h.rec, { fly: true });
+  });
+}
+
+// ---------------------------------------------------------------- boot
+async function boot() {
+  readPrefs();
+  const fromHash = parseHash();
+  if (fromHash.lang) state.lang = fromHash.lang;
+  if (fromHash.t != null) state.t = fromHash.t;
+  await loadLang(state.lang);
+  applyStatic();
+  document.title = `${t('app.title')} · ${t('app.tagline')}`;
+
+  const [geo] = await Promise.all([loadGeo(), loadData()]);
+
+  initPanels(document.getElementById('panel'), {
+    getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
+    getSource: (id) => db.sources.get(id),
+    backlinks: (id) => [...(db.backlinks.get(id) ?? [])],
+    onOpen: (id) => selectRecord(id),
+    onClose: () => { state.selected = null; refresh(); },
+    goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
+    flyTo: (rec) => mapView.flyTo(rec),
+    permalink,
+  });
+  initFilters(document.getElementById('filters'), state, () => {
+    mapView.setReference(state.ref);
+    refresh();
+    savePrefs();
+  });
+
+  timeline = initTimeline(document.getElementById('timeline'), {
+    getT: () => state.t,
+    setT: (tv) => setTime(tv),
+    eventTimes: () => db.times,
+    recordStarts: () => db.starts,
+    onPlayStop: () => writeHash(),
+  });
+  await mapView.initMap(document.getElementById('map'), geo, {
+    getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
+    onSelect: onMapSelect,
+    onCount: setCount,
+    people: db.people,
+  });
+  mapView.setReference(state.ref);
+
+  initChrome();
+  applyStatic();
+  document.body.classList.remove('loading');
+  refresh();
+  if (fromHash.rec) selectRecord(fromHash.rec, { fly: true });
+  window.atlas = { state, db, setTime, selectRecord }; // handy for debugging in the console
+}
+
+boot().catch((e) => {
+  console.error(e);
+  document.body.classList.remove('loading');
+  const msg = document.getElementById('boot-error');
+  msg.hidden = false;
+  msg.textContent = `${t('app.load_error')} (${e.message})`;
+});

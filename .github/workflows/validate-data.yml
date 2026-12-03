@@ -1,0 +1,25 @@
+name: Validate data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install validator (Ajv only; the site itself has no build step)
+        run: npm install --no-audit --no-fund
+      - name: Schema, sources, references and Afrikaans completeness
+        run: node scripts/validate-data.mjs
+      - name: Time model and lifecycle rules
+        run: node scripts/test-engine.mjs

@@ -1,0 +1,16 @@
+Content licence
+
+Text and data written for this atlas (the summaries, details, perspectives, field
+notes and the structured records in /data, in English and Afrikaans) are licensed
+under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "SA History Atlas (https://github.com/divan-vdb/sa-history-atlas)".
+
+Facts themselves are not copyrighted; each record lists the sources it relies on.
+Quotations from sources are short and attributed.
+
+Images and other media carry their own licences, recorded per file in
+assets/CREDITS.json and media/manifest.json. Base geography comes from Natural
+Earth (public domain). Map label glyphs are generated from Open Sans
+(SIL Open Font License 1.1) by the OpenMapTiles project.

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updated": "2026-12-03",
+  "sources": "sources.json",
+  "files": [
+    "events-00-deep-past.json",
+    "events-01-first-contacts.json",
+    "events-02-voc-cape.json",
+    "events-03-british-cape.json",
+    "events-04-mfecane-trek.json",
+    "events-05-republics-minerals.json",
+    "events-06-anglo-boer-war.json",
+    "events-07-union.json",
+    "events-08-apartheid.json",
+    "events-09-democracy.json",
+    "people.json",
+    "appearances.json",
+    "places.json",
+    "sites.json",
+    "laws.json",
+    "polities.json",
+    "offices.json",
+    "symbols.json",
+    "claims.json",
+    "routes.json"
+  ]
+}

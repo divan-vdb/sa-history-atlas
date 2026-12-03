@@ -1,0 +1,14 @@
+{
+  "name": "sa-history-atlas",
+  "private": true,
+  "description": "Interactive, bilingual (EN/AF) historical atlas of South Africa. No build step: the site is plain HTML, CSS and ES modules. These scripts only validate and test.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "test": "node scripts/test-engine.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}

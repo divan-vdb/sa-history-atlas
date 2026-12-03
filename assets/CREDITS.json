@@ -1,0 +1,20 @@
+{
+  "note": "Every non-original asset used by the atlas: author, licence and source. Add an entry for each file you add.",
+  "assets": [
+    {
+      "path": "geo/base.topo.json",
+      "title": "Land, lakes, rivers, modern borders and provinces, physical labels (clipped to southern Africa)",
+      "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
+      "licence": "Public domain",
+      "source_url": "https://github.com/nvkelso/natural-earth-vector",
+      "notes": "1:10m layers clipped to 8°E–43°E, 13°S–38°S and simplified with mapshaper (S1). Reservoirs removed, because dams appear in their own time. Afrikaans names added for labels."
+    },
+    {
+      "path": "assets/glyphs/",
+      "title": "Open Sans glyph ranges (PBF)",
+      "author": "Steve Matteson (Open Sans); OpenMapTiles (glyph build)",
+      "licence": "SIL Open Font License 1.1",
+      "source_url": "https://github.com/openmaptiles/fonts"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SA History Atlas</title>
+  <meta name="description" content="An interactive, bilingual (English/Afrikaans) map of South African history from the deep past to 2023, with every fact sourced.">
+  <meta name="theme-color" content="#2b2620">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
+  <link rel="stylesheet" href="css/atlas.css">
+  <script src="vendor/d3/d3.min.js" defer></script>
+  <script src="vendor/topojson-client/topojson-client.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body class="loading">
+  <a class="skip-link" href="#timeline" data-i18n="timeline.label">Timeline</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <h1 data-i18n="app.title">SA History Atlas</h1>
+      <span class="tagline" data-i18n="app.tagline">South Africa through time, from the deep past to 2023</span>
+    </div>
+    <nav class="topnav">
+      <button type="button" class="btn" id="btn-filters" aria-controls="filters" aria-expanded="false" data-i18n="nav.filters">Layers</button>
+      <button type="button" class="btn btn-lang" id="btn-lang" data-i18n-attr="aria-label:nav.language;title:nav.language"><span data-i18n="nav.switch_to">Afrikaans</span></button>
+      <button type="button" class="btn btn-quiet" id="btn-about" data-i18n="nav.about">About</button>
+    </nav>
+  </header>
+
+  <main class="stage">
+    <div id="map" class="map" role="application" data-i18n-attr="aria-label:app.title"></div>
+    <aside id="filters" class="drawer drawer-left" hidden aria-labelledby="filters-title"></aside>
+    <aside id="panel" class="drawer drawer-right" hidden aria-live="polite"></aside>
+    <div class="boot" aria-hidden="true"><div class="boot-spinner"></div><p data-i18n="app.loading">Loading the atlas…</p></div>
+    <p id="boot-error" class="boot-error" role="alert" hidden></p>
+  </main>
+
+  <section id="timeline" class="timeline" data-i18n-attr="aria-label:timeline.label"></section>
+
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <form method="dialog" class="about-inner">
+      <h2 id="about-title" data-i18n="about.title">About this atlas</h2>
+      <p data-i18n="about.body"></p>
+      <p data-i18n="about.build"></p>
+      <h3 data-i18n="help.title">Keyboard shortcuts</h3>
+      <ul class="plain">
+        <li data-i18n="help.arrows"></li>
+        <li data-i18n="help.shift"></li>
+        <li data-i18n="help.alt"></li>
+        <li data-i18n="help.space"></li>
+        <li data-i18n="help.esc"></li>
+      </ul>
+      <p class="muted"><span data-i18n="about.data"></span> <span data-i18n="about.licence"></span></p>
+      <p><a id="about-repo" href="https://github.com/divan-vdb/sa-history-atlas" target="_blank" rel="noopener" data-i18n="about.repo">Source code and data on GitHub</a></p>
+      <button class="btn" value="close" data-action="close" data-i18n="nav.close">Close</button>
+    </form>
+  </dialog>
+
+  <noscript><p class="noscript">This atlas needs JavaScript to run. · Hierdie atlas het JavaScript nodig.</p></noscript>
+</body>
+</html>
