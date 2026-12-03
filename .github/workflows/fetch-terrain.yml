@@ -1,0 +1,32 @@
+name: Fetch raw terrain tiles
+
+# Downloads raw elevation tiles for southern Africa onto the `terrain-raw` branch.
+# Claude processes them into the atlas's own terrain (geo/terrain/) in a session.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-terrain.yml
+      - scripts/fetch-terrain-raw.py
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Terrarium tiles (zoom 8)
+        run: Z=8 python3 scripts/fetch-terrain-raw.py
+      - name: Commit to the terrain-raw branch
+        run: |
+          mkdir /tmp/out && mv raw /tmp/out/
+          cd /tmp/out
+          git init -q -b terrain-raw
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Raw Terrarium elevation tiles (zoom 8) for southern Africa.\nSource: Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1 and others).\nNot served by the site; processed into geo/terrain/ on main.\n' > README.md
+          git add -A && git commit -q -m "Raw terrain tiles, zoom 8"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" terrain-raw
