@@ -25,20 +25,25 @@ const db = { records: [], byId: new Map(), sources: new Map(), people: new Map()
 let timeline;
 
 // ---------------------------------------------------------------- preferences & hash
+/** The categories that existed when preferences stored the visible set (before D20). */
+const LEGACY_CATS = ['deep-past', 'exploration', 'african-kingdoms', 'settlers-slavery-migration', 'wars', 'camps', 'leaders', 'laws',
+  'borders-symbols', 'economy', 'disasters', 'landmarks', 'resistance', 'culture-faith', 'families', 'claims'];
 function readPrefs() {
   try {
     const p = JSON.parse(localStorage.getItem('atlas.prefs') || '{}');
     if (p.mode) state.mode = p.mode;
     if (typeof p.showPeople === 'boolean') state.showPeople = p.showPeople;
     if (p.ref) Object.assign(state.ref, p.ref);
-    if (Array.isArray(p.cats)) state.cats = new Set(p.cats);
+    // Hidden categories are stored, so categories added later start visible.
+    if (Array.isArray(p.hiddenCats)) state.cats = new Set(CATEGORIES.map(c => c.id).filter(id => !p.hiddenCats.includes(id)));
+    else if (Array.isArray(p.cats)) state.cats = new Set(CATEGORIES.map(c => c.id).filter(id => p.cats.includes(id) || !LEGACY_CATS.includes(id)));
     if (LANGS.includes(p.lang)) state.lang = p.lang;
     else state.lang = (navigator.language || '').toLowerCase().startsWith('af') ? 'af' : 'en';
   } catch { /* storage can be unavailable; defaults stay */ }
 }
 function savePrefs() {
   try {
-    localStorage.setItem('atlas.prefs', JSON.stringify({ mode: state.mode, showPeople: state.showPeople, ref: state.ref, cats: [...state.cats], lang: state.lang }));
+    localStorage.setItem('atlas.prefs', JSON.stringify({ mode: state.mode, showPeople: state.showPeople, ref: state.ref, hiddenCats: CATEGORIES.map(c => c.id).filter(id => !state.cats.has(id)), lang: state.lang }));
   } catch { /* ignore */ }
 }
 function parseHash() {
@@ -119,6 +124,7 @@ async function loadGeo() {
   const topo = await getJSON('geo/base.topo.json');
   const out = {};
   for (const name of Object.keys(topo.objects)) out[name] = topojson.feature(topo, topo.objects[name]);
+  try { out.anim = await getJSON('geo/anim.geojson'); } catch { out.anim = null; } // dams and routes that animate (D20)
   return out;
 }
 
@@ -220,6 +226,7 @@ async function boot() {
     onSelect: onMapSelect,
     onCount: setCount,
     people: db.people,
+    animRecords: [...db.byId.values()].filter(r => r.anim),
   });
   mapView.setReference(state.ref);
 

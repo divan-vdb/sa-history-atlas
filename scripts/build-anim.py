@@ -1,0 +1,122 @@
+"""Build geo/anim.geojson: the geometry behind viewer-driven animations (decision D20).
+
+  * Dams ("fill"): the reservoir outline from Natural Earth, cut into growing stages that spread
+    out from the dam wall, so the water appears to rise up the valley as the viewer scrubs.
+  * Routes ("draw"): a road traced through Natural Earth road segments between waypoints,
+    drawn progressively in the browser.
+
+usage: python3 scripts/build-anim.py NE_LAKES.geojson NE_ROADS.geojson geo/anim.geojson
+needs: shapely, networkx
+"""
+import json, math, sys
+import networkx as nx
+from shapely.geometry import shape, Point, mapping
+from shapely.affinity import scale
+from shapely.ops import transform
+
+LEVELS = 12
+DAMS = [
+    # geom id, Natural Earth name, dam wall (lng, lat)
+    ("dam-gariep", "Gariep Dam", (25.5066, -30.6237)),
+    ("dam-vaal", "Vaal Dam", (28.1456, -26.8947)),
+]
+ROUTES = [
+    ("route-n1", "N1", [
+        (18.43, -33.92), (18.97, -33.73), (19.45, -33.64), (20.86, -33.20), (22.58, -32.35),
+        (25.00, -30.72), (26.21, -29.12), (27.23, -27.65), (28.05, -26.20), (28.19, -25.75),
+        (28.29, -24.88), (29.00, -24.18), (29.45, -23.90), (29.91, -23.04), (30.04, -22.35), (30.00, -22.22)]),
+]
+
+
+def r4(geom):
+    return transform(lambda x, y, z=None: (round(x, 4), round(y, 4)), geom)
+
+
+def dam_levels(lakes, name, wall):
+    feat = next(f for f in lakes["features"] if f["properties"].get("name") == name)
+    res = shape(feat["geometry"]).buffer(0)
+    k = math.cos(math.radians(wall[1]))
+    # work in a locally equal-scaled plane so the growing circle is round on the ground
+    flat = scale(res, xfact=k, yfact=1, origin=(wall[0], wall[1]))
+    centre = Point(wall)
+    reach = max(centre.distance(Point(c)) for poly in getattr(flat, "geoms", [flat]) for c in poly.exterior.coords)
+    out = []
+    for i in range(1, LEVELS + 1):
+        frac = i / LEVELS
+        disc = centre.buffer(reach * (frac ** 0.85) * 1.02, 64)
+        part = flat if i == LEVELS else flat.intersection(disc)
+        part = scale(part, xfact=1 / k, yfact=1, origin=(wall[0], wall[1])).simplify(0.0005, preserve_topology=True)
+        if part.is_empty:
+            continue
+        out.append({"type": "Feature", "properties": {"geom": None, "kind": "fill", "level": i},
+                    "geometry": mapping(r4(part))})
+    return out
+
+
+def dist(a, b):
+    k = math.cos(math.radians((a[1] + b[1]) / 2))
+    return math.hypot((a[0] - b[0]) * k, a[1] - b[1]) * 111.2
+
+
+def road_graph(roads):
+    G = nx.Graph()
+    key = lambda p: (round(p[0], 3), round(p[1], 3))
+    weight = {"Major Highway": 1.0, "Secondary Highway": 1.3, "Road": 1.6, "Unknown": 1.8}
+    for f in roads["features"]:
+        g = f["geometry"]
+        lines = g["coordinates"] if g["type"] == "MultiLineString" else [g["coordinates"]]
+        if not any(14 < x < 34 and -36 < y < -20 for line in lines for x, y in line[:2]):
+            continue
+        w = weight.get(f["properties"].get("type"), 2.0)
+        for line in lines:
+            for a, b in zip(line, line[1:]):
+                ka, kb = key(a), key(b)
+                if ka != kb:
+                    G.add_edge(ka, kb, weight=dist(a, b) * w)
+    # Natural Earth segments rarely share vertices: join ends that lie within 1.5 km
+    grid = {}
+    for n in G.nodes:
+        grid.setdefault((round(n[0], 1), round(n[1], 1)), []).append(n)
+    for n in list(G.nodes):
+        gx, gy = round(n[0], 1), round(n[1], 1)
+        for dx in (-0.1, 0, 0.1):
+            for dy in (-0.1, 0, 0.1):
+                for m in grid.get((round(gx + dx, 1), round(gy + dy, 1)), []):
+                    if m != n and dist(n, m) < 1.5 and not G.has_edge(n, m):
+                        G.add_edge(n, m, weight=dist(n, m) * 3)
+    return G.subgraph(max(nx.connected_components(G), key=len))
+
+
+def trace(G, waypoints):
+    nearest = lambda p: min(G.nodes, key=lambda n: dist(n, p))
+    snaps = [nearest(p) for p in waypoints]
+    path = []
+    for a, b in zip(snaps, snaps[1:]):
+        seg = nx.shortest_path(G, a, b, weight="weight")
+        path += seg if not path else seg[1:]
+    return path
+
+
+def main(lakes_path, roads_path, out_path):
+    lakes = json.load(open(lakes_path))
+    features = []
+    for gid, name, wall in DAMS:
+        for f in dam_levels(lakes, name, wall):
+            f["properties"]["geom"] = gid
+            features.append(f)
+    G = road_graph(json.load(open(roads_path)))
+    for gid, name, waypoints in ROUTES:
+        path = trace(G, waypoints)
+        km = sum(dist(a, b) for a, b in zip(path, path[1:]))
+        features.append({"type": "Feature", "properties": {"geom": gid, "kind": "draw", "name": name, "km": round(km)},
+                         "geometry": {"type": "LineString", "coordinates": [[round(x, 4), round(y, 4)] for x, y in path]}})
+        print(f"{gid}: {len(path)} points, {km:.0f} km", file=sys.stderr)
+    with open(out_path, "w") as f:
+        json.dump({"type": "FeatureCollection",
+                   "note": "Generated by scripts/build-anim.py from Natural Earth (public domain). See decision D20.",
+                   "features": features}, f, separators=(",", ":"))
+    print(f"{len(features)} features -> {out_path}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:4])

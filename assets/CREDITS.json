@@ -23,6 +23,14 @@
       "licence": "Open data; attribution required (see https://github.com/tilezen/joerd/blob/master/docs/attribution.md)",
       "source_url": "https://registry.opendata.aws/terrain-tiles/",
       "notes": "Downloaded by .github/workflows/fetch-terrain.yml onto the terrain-raw branch; processed with scripts/build-terrain.py."
+    },
+    {
+      "file": "geo/anim.geojson",
+      "what": "Reservoir outlines (Gariep, Vaal) and the traced course of the N1, used for viewer-driven animations (D20)",
+      "source": "Natural Earth 1:10m lakes and roads",
+      "url": "https://www.naturalearthdata.com/",
+      "licence": "Public domain",
+      "made_with": "scripts/build-anim.py (growing stages from each dam wall; N1 traced through road segments between town waypoints)"
     }
   ]
 }

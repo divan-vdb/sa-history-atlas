@@ -106,7 +106,7 @@ function fieldLabel(rec, d) {
   if ((m = f.match(/^phases\[(\d+)\]\.date$/)) && rec.phases?.[+m[1]]) return `${t(`phases.${rec.phases[+m[1]].type}`)}: ${t('panel.date').toLowerCase()}`;
   if (f === 'start' || f === 'end' || f === 'start/end') return t(f === 'start/end' ? 'panel.dates' : 'panel.date');
   if (f === 'loc') return t('panel.location_precision');
-  if (f === 'born.place') return `${t('panel.born')}: ${t('panel.place').toLowerCase()}`;
+  if ((m = f.match(/^(born|died|buried)\.(place|date)$/))) return `${t(`panel.${m[1]}`)}: ${t(`panel.${m[2]}`).toLowerCase()}`;
   return f;
 }
 
@@ -160,6 +160,7 @@ export function openRecord(rec) {
   parts.push(`<p class="summary">${esc(tr(rec, 'summary'))}</p>`);
   const detail = tr(rec, 'detail');
   if (detail) parts.push(`<p class="detail">${esc(detail)}</p>`);
+  if (rec.anim) parts.push(`<p class="anim-note"><strong>${esc(t('panel.animation'))}</strong> ${esc(trx(rec.anim, 'note'))}</p>`);
 
   // person extras
   if (rec.roles?.length) {

@@ -109,6 +109,13 @@ function checkSrc(where, list = []) {
 function hasTierA(list = []) { return list.some(id => srcById.get(id)?.tier === 'A'); }
 function checkRef(where, id) { if (id && !byId.has(id)) err(where, `reference to unknown record ${id}`); }
 
+// D20: animation geometry lives in geo/anim.geojson, one feature per `geom` id.
+let animIds = new Set();
+try {
+  const anim = JSON.parse(readFileSync(join(ROOT, 'geo/anim.geojson'), 'utf8'));
+  animIds = new Set(anim.features.map(f => f.properties.geom));
+} catch { /* no animation geometry yet */ }
+
 const usedSources = new Set();
 for (const r of records) {
   const where = `${r.__file}/${r.id}`;
@@ -120,6 +127,13 @@ for (const r of records) {
   walk(r);
 
   checkDate(where, r.start); checkDate(where, r.end);
+  if (r.anim) {
+    checkDate(`${where} anim`, r.anim.from); checkDate(`${where} anim`, r.anim.to);
+    if (sortKey(r.anim.to) < sortKey(r.anim.from)) err(where, 'anim.to is before anim.from');
+    if (!animIds.has(r.anim.geom)) err(where, `anim.geom ${r.anim.geom} not found in geo/anim.geojson`);
+    if (r.anim.type === 'fill' && r.kind !== 'site') err(where, 'anim type "fill" is for dam sites');
+  }
+
   if (r.end && sortKey(r.end) < sortKey(r.start)) err(where, `end ${r.end} is before start ${r.start}`);
   checkSrc(where, r.sources);
 

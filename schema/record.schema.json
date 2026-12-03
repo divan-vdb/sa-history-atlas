@@ -413,6 +413,43 @@
         }
       }
     },
+    "anim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "from",
+        "to",
+        "geom",
+        "note",
+        "note_af"
+      ],
+      "description": "Viewer-driven animation (D20): 'fill' spreads water across a reservoir outline, 'draw' draws a route, both between from and to as the viewer moves the timeline. geom names a feature in geo/anim.geojson.",
+      "properties": {
+        "type": {
+          "enum": [
+            "fill",
+            "draw"
+          ]
+        },
+        "from": {
+          "$ref": "#/$defs/date"
+        },
+        "to": {
+          "$ref": "#/$defs/date"
+        },
+        "geom": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "note": {
+          "$ref": "#/$defs/text"
+        },
+        "note_af": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
     "i18n": {
       "type": "object",
       "additionalProperties": false,
@@ -678,6 +715,11 @@
         "economy",
         "disasters",
         "landmarks",
+        "infrastructure",
+        "discoveries",
+        "nature",
+        "sport",
+        "crime-justice",
         "resistance",
         "culture-faith",
         "families",

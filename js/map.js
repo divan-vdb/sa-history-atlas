@@ -4,10 +4,11 @@ import { visualState } from './lifecycle.js';
 import { CAT_COLOR, INK, PAPER } from './config.js';
 import { tr, getLang, fmtRange } from './i18n.js';
 import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons } from './board.js';
+import { initAnim, updateAnim } from './anim.js';
 
 const SA_BOUNDS = [[16.2, -35.2], [33.2, -21.9]];
 const MAX_BOUNDS = [[2, -44], [50, -8]];
-const HIT_LAYERS = ['rec-pins', 'rec-people', 'rec-places'];
+const HIT_LAYERS = ['rec-pins', 'rec-people', 'rec-places']; // animated dams and routes are added on load
 const TERRAIN_BOUNDS = [12.66, -37.71, 37.96, -19.32];
 const WALL_STEPS = 10;
 
@@ -184,20 +185,32 @@ export function update(records, s) {
     features.sort((a, b) => (a.properties.op - b.properties.op) || (a.properties.prom - b.properties.prom));
     map.getSource('records').setData({ type: 'FeatureCollection', features });
     ctx.onCount?.(counts.total ?? 0);
+    // A ceremony pulses a few times after the viewer arrives at it, then holds a still ring (D19: nothing loops on its own).
     const anyPulse = features.some(f => f.properties.pulse);
-    if (anyPulse && !pulseRaf) pulseRaf = requestAnimationFrame(animatePulse);
+    if (anyPulse) {
+      pulseUntil = performance.now() + (reduceMotion.matches ? 0 : PULSE_MS);
+      if (!pulseRaf) pulseRaf = requestAnimationFrame(animatePulse);
+    }
   }
   map.setFilter('rec-selected', ['==', ['get', 'id'], s.selected ?? '']);
+  updateAnim(s, records);
 }
 
+const PULSE_MS = 4200;
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let pulseUntil = 0;
 function animatePulse(now) {
-  const phase = (now / 1400) % 1;
-  if (map.getLayer('rec-pulse')) {
-    map.setPaintProperty('rec-pulse', 'circle-radius', ['+', ['get', 'r'], 4 + phase * 20]);
-    map.setPaintProperty('rec-pulse', 'circle-opacity', 0.55 * (1 - phase));
+  if (!map.getLayer('rec-pulse')) { pulseRaf = 0; return; }
+  if (now >= pulseUntil) {
+    map.setPaintProperty('rec-pulse', 'circle-radius', ['+', ['get', 'r'], 7]);
+    map.setPaintProperty('rec-pulse', 'circle-opacity', 0.35);
+    pulseRaf = 0;
+    return;
   }
-  const features = map.querySourceFeatures('records', { filter: ['==', ['get', 'pulse'], true] });
-  pulseRaf = features.length ? requestAnimationFrame(animatePulse) : 0;
+  const phase = (now / 1400) % 1;
+  map.setPaintProperty('rec-pulse', 'circle-radius', ['+', ['get', 'r'], 4 + phase * 20]);
+  map.setPaintProperty('rec-pulse', 'circle-opacity', 0.55 * (1 - phase));
+  pulseRaf = requestAnimationFrame(animatePulse);
 }
 
 export function setLanguage(lang) {
@@ -292,6 +305,7 @@ export async function initMap(container, geo, context) {
           'icon-size': ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.55, ['get', 's']], 7, ['*', 0.9, ['get', 's']], 10, ['*', 1.3, ['get', 's']]] } }, 'river-labels');
       addPinIcons(map, CAT_COLOR, INK, PAPER);
       addRecordLayers();
+      HIT_LAYERS.push(...initAnim(map, geo.anim, context.animRecords ?? []));
       setupInteraction();
       container.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
       // tilt the board towards the viewer, like a diorama
