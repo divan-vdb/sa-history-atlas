@@ -25,12 +25,12 @@
       "notes": "Downloaded by .github/workflows/fetch-terrain.yml onto the terrain-raw branch; processed with scripts/build-terrain.py."
     },
     {
-      "file": "geo/anim.geojson",
-      "what": "Reservoir outlines (Gariep, Vaal) and the traced course of the N1, used for viewer-driven animations (D20)",
-      "source": "Natural Earth 1:10m lakes and roads",
-      "url": "https://www.naturalearthdata.com/",
+      "path": "geo/anim.geojson",
+      "title": "Reservoir outlines (Gariep and Vaal dams) and the traced course of the N1, for viewer-driven animations (D20)",
+      "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
       "licence": "Public domain",
-      "made_with": "scripts/build-anim.py (growing stages from each dam wall; N1 traced through road segments between town waypoints)"
+      "source_url": "https://github.com/nvkelso/natural-earth-vector",
+      "notes": "Built by scripts/build-anim.py: each reservoir is cut into 12 growing stages spreading from the dam wall; the N1 is traced through 1:10m road segments between town waypoints (about 2,030 km against the official 1,936 km)."
     }
   ]
 }

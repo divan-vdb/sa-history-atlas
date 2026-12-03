@@ -7,18 +7,18 @@
 |---|---------|--------|------|-------|
 | 0 | Plan | ✅ done | 2026-12-03 | Plan, inventory, log; first fact-checks |
 | 1 | Foundation | ✅ done (Pages switch pending) | 2026-12-03 | Engine, 27 seed records, schema, CI, **board look (D17)**. **Owner: switch on GitHub Pages** (see below) |
-| 1b | Registers (proposed, D18) | ⏳ next (owner to confirm order) | | People register and topic register: the complete list of everything to be added, with a status per entry |
+| 1b | Registers + owner's named topics (D18–D21) | 🔄 in progress | 2026-12-03 | Register scan running on GitHub; 28 new records (people, diamonds, currency, fossils, dams, N1); viewer-driven animation (D20); 5 new categories (D21); **owner requests register `04-owner-requests.md`** |
 | 2 | Art direction & era skins | ⬜ | | Now builds on the board look (D17) |
 | 3–23 | (see plan §10) | ⬜ | | |
 
-**Repo:** `divan-vdb/sa-history-atlas` · latest commit `a22e61a` on `main` · raw elevation tiles on branch `terrain-raw` · **Live site:** `https://divan-vdb.github.io/sa-history-atlas/` (once Pages is on)
+**Repo:** `divan-vdb/sa-history-atlas` · latest commit on `main`: see `git log` (S1b batch 1 = `63a8ba2`) · raw elevation tiles on branch `terrain-raw` · register scan output on branch `registers-raw` (when the scan finishes) · **Live site:** `https://divan-vdb.github.io/sa-history-atlas/` (once Pages is on)
 
 ---
 
 ## Before Session 2 (owner)
 1. **Switch on GitHub Pages (one-time, 30 seconds).** On GitHub: the repo → **Settings → Pages → Build and deployment → Source: "Deploy from a branch" → Branch: `main`, folder `/ (root)` → Save.** The site appears at the address above a minute or two later. (Claude's workspace is not allowed to call GitHub's Pages API, and Claude's built-in browser is not signed in to GitHub.)
 2. **SANBI biome map, for true-to-life textures:** download the *Vegetation Map of South Africa, Lesotho and Swaziland* (biomes layer, shapefile or GeoJSON) from SANBI's BGIS site (bgis.sanbi.org) and attach the zip in chat or put it in a connected folder. Claude's workspace cannot download it. Until then the board's biome colours are approximated by anchor points (see D17).
-3. Confirm the order: **S1b Registers** (the complete list of people and topics, D18) before S2, or S2 first.
+3. ~~Confirm the order~~ Owner (3 Dec): order is not important as long as everything is logged. S1b runs now; every request is tracked in `04-owner-requests.md`.
 4. Open the live site on phone and desktop and note anything that feels wrong.
 5. Optional for S2: any fonts, paper textures or reference images you like for the era skins.
 
@@ -28,6 +28,9 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ---
 
 ## Decision log
+- 2026-12-03 (S1b, owner): **D21 · Categories.** Five new filterable categories: *Infrastructure: roads, rail, dams & power* (split out of Monuments), *Discoveries, science & inventions*, *Fauna, flora & conservation*, *Sport & sporting heroes*, *Crime, justice & punishment*. Relabelled: *Warfare: wars & battles*, *Politics, leaders & government*, *Monuments & landmarks*. Preferences now store the categories a viewer has hidden, so new categories appear for returning viewers. *Plan §9 updated.*
+- 2026-12-03 (S1b, owner): **D20 · Viewer-driven animation.** "As the viewer scrolls the elements can very well animate when triggered, building of dams to animate water etc." Records may carry an `anim` block: `fill` (a dam's reservoir spreads up the valley from the wall between two dates) or `draw` (a route draws itself along its course between two dates). Crossing an event while scrubbing or playing makes it flash, styled by category (wars: double red ring; discoveries: triple ring; others: one ring in the category colour); jumps of more than 25 years (era chips, links) do not flash, and at most six flash at once. Animations are illustrations, and each record's panel says so ("How it moves on the map"). Geometry in `geo/anim.geojson`, built by `scripts/build-anim.py` from Natural Earth. `prefers-reduced-motion` turns the flashes and pulses off. *Plan §6.3 added.*
+- 2026-12-03 (S1b, owner): **D19 · The viewer is always in control.** "Map must not auto play, must just give viewer full control." The atlas opens paused; the timeline plays only when the viewer presses Play; the camera never flies on its own (no automatic flyovers on era changes; tours start only when the viewer starts them); ceremony pulses run for about four seconds after the viewer arrives and then hold still instead of looping. *Plan §6, §12.5 updated.*
 - 2026-12-03 (S1, owner): **D17 · Board look.** The map is a game-board diorama, like the owner's sample image (`Isomatric_sample.png`, 3 Dec 2026): South Africa, Lesotho and Eswatini as a raised slab with earth walls, tilted camera, top surface textured by biome (true to South Africa), real mountain relief, all nine provinces shown, teardrop pins. Built in code (D11): biome texture in `js/board.js`, relief from Terrain Tiles (SRTM/GMTED/ETOPO1) in `geo/terrain/` (zoom 3–8, flattened outside the board), walls drawn as screen-shifted copies of the outline. Biome colours currently come from ~50 anchor points following SANBI's biome extents; **swap in the SANBI biome layer when the owner supplies it.** Today's provinces are drawn as a reference layer at every date until S7 adds historical borders. Plan §12.1's per-era map styles now act as tints and paper effects over this board (S2), not as separate map designs. *Fold into plan §1 and §12 at the next plan revision.*
 - 2026-12-03 (S1, owner): **D18 · Complete coverage.** "If I mean everything needs to be added I mean it. From Sarah Baartman to J.G. Strijdom." The atlas aims for every person and every topic in South African history, not a curated sample. Approach: (1) a **people register** and a **topic register** built from Wikipedia's lists and categories of South African people, events, places and laws (Wikipedia as a starting map only, per D7), stored in the repo with a status per entry (listed → researched → verified → on the map); (2) data sessions are sized by the register and split into a/b/c… as needed, instead of ~60–90 hand-picked records; (3) every person still needs Tier-A verification before their card says "verified". Proposed: a new **S1b · Registers** session to build both registers before or alongside S2. *Fold into plan §2 and §10 at the next plan revision.*
 - 2026-12-03 (S1): **MapLibre GL JS 6.20.0** is ES-module only; vendored as `maplibre-gl.mjs` + `maplibre-gl-worker.mjs` side by side (the worker is loaded relative to the module). D3 7.9.0 and topojson-client 3.1.0 vendored as UMD globals. Versions in `vendor/VERSIONS.md`.
@@ -45,6 +48,46 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ---
 
 ## Session notes
+
+### S1b · 2026-12-03 · Registers and the owner's named topics (in progress)
+**Built**
+- **Register scan (D18):** `scripts/fetch-registers.py` and `.github/workflows/fetch-registers.yml` query Wikidata from GitHub's runner (Claude's workspace cannot reach Wikidata): every human linked to South Africa or its predecessor states (citizenship, birth or death place, offices, ethnic group, residence) and topics of ~60 kinds (battles, wars, massacres, laws, currencies, coins, mines, diamonds, gold rushes, monuments, forts, dams …). Output goes to the `registers-raw` branch. First run started 14:44 UTC and was still querying at 15:10.
+- **28 new records, all EN+AF, 103 new sources (258 total), 55 records in all:** Sarah Baartman (person; taken from Cape Town 1810; laid to rest at Hankey 2002) · Shaka (person; killed at KwaDukuza 1828) · Dingane · Sol Plaatje · John Dube · SANNC founded (8 Jan 1912) · J.G. Strijdom (person; MP for Waterberg) · Trevor Noah (person; born 1984) · Eureka diamond (1867) · Star of South Africa (1869) · the Big Hole, Kimberley (site, 1871–1914) · the Cullinan (26 Jan 1905) · sterling replaces the rixdollar (1825) · Decimal Day: the rand (14 Feb 1961) · Taung Child (1924) · Mrs Ples (18 Apr 1947) · Fossil Hominid Sites / Cradle of Humankind (site, 1999/2005) · Homo naledi (10 Sep 2015) · the coelacanth (22 Dec 1938) · first heart transplant (3 Dec 1967) · Gariep Dam (site, animated) · Vaal Dam (site, animated) · N1 national route (route, animated).
+- **Viewer-driven animation (D20)** in the new `js/anim.js`; **no-autoplay rules (D19)** applied to the pulse; **categories (D21)**.
+- Panel: "How it moves on the map" note for animated records; birth/death discrepancies labelled properly.
+- Schema: `anim` block; five new categories. Validator: checks `anim.geom` exists in `geo/anim.geojson` and dates are in order.
+- Checked in headless Chrome: Gariep fills in four visible stages from 1971 to 1973; the N1 head moves from Cape Town (1970) to Beitbridge (1980); the Cullinan flashes when scrubbing from Dec 1904 to Feb 1905; CI passed.
+
+**Figures-and-dates check (§7.4):** every date and figure in the new records was taken from sources opened this session. Single-source or still needing Tier A: Dingane's dates; John Dube's record; the N1's dates (needs SANRAL / Department of Transport); Big Hole width and depth; Gariep wall dimensions; Vaal Dam wall height; Mrs Ples's age; the shepherd's name "Booi" (Star of South Africa).
+
+**New discrepancies (shown on the cards)**
+
+| Field | Values found | Sources |
+|---|---|---|
+| Baartman's death | 29 Dec 1815 vs 26 Dec 1815 | SAHO, Wikipedia vs University of Exeter |
+| Baartman's remains reach SA | May 2002 vs Jan 2002 vs 6 Mar 2002 (French law) | UniGe vs Brand SA vs SAHO |
+| Shaka's death | 22 vs 24 Sep 1828 | Britannica, SAHO vs Military History Journal ("some accounts") |
+| Dingane's death | 29 Jan 1840 vs Feb 1840 | Wikipedia vs SAHO |
+| Plaatje's birth | 9 Oct 1876 vs 1877 | Presidency, SAHO, Wikipedia vs Britannica |
+| Plaatje's death place | Pimville, Johannesburg vs "Kimberley?" | SAHO, Wikipedia vs Britannica |
+| SANNC meeting place | Wesleyan school, Waaihoek vs Maphikela House, Mangaung | two SAHO pages |
+| Strijdom becomes PM | 30 Nov 1954 vs 3 Dec 1954 | SAHO, Wikipedia vs Britannica |
+| Noah's birth | Johannesburg vs Soweto; 20 Feb vs 24 Feb 1984 | Britannica, Wikipedia vs Biography.com; vs BlackPast |
+| Eureka find | 1867 vs 1866; 21.25 vs 24 carats | GIA reading list, Wikipedia vs GIA blog, Mining Weekly |
+| Big Hole finder | Esau Damoense vs Rawstorne's party | Wikipedia, Routledge vs Britannica (compatible) |
+| Cullinan found | 26 vs 25 Jan 1905 | SAHO, Guinness, WHE, Wikipedia vs GIA, HISTORY |
+| Sterling sole legal tender at the Cape | 1825 vs 1 Jan 1826 vs 1826 | Wikipedia (pound) vs Wikipedia (coins) vs Ditsong |
+| Union currency before 1921 | SA pound from 1910 vs sterling until 1921 | Wikipedia vs Britannica |
+| Mrs Ples's age | 2.1–2.5 Ma vs 2.35 Ma | Smithsonian vs Wikipedia |
+| Washkansky's age | 53 vs 54 vs 55 | UCT vs PBS vs The Conversation |
+| Gariep Dam | built 1965 vs 1966; completed 1971 vs 1972 | Wikipedia, Daily Maverick vs Britannica, Eskom |
+| Vaal Dam completed | 1938 vs 1937 | SAICE, Wikipedia vs Vaal Triangle History |
+| N1 present course | c. 1970 vs 1975 | Wikipedia (N1) vs Wikipedia (national routes) |
+
+**Next in S1b**
+1. Process the register scan into `data/registers/` (people and topics, status per line, priority by notability).
+2. Add a second scan pass for the newer categories: sport (Springbok tests, World Cups), treaties and agreements, protected areas and notable species, organisations (Black Sash, AWB), inventions (country of origin SA), crime cases.
+3. Research the owner's queued topics in `04-owner-requests.md` (Voortrekker Monument and Castle construction stories, pass laws, capital punishment, meetings and pacts, AWB sites, inventions, Black Sash, Dadoo, Shuttleworth, Terre'Blanche, Pienaar and the Springboks, Riaan Cruywagen, Australian commanders, fauna and flora).
 
 ### S1 · 2026-12-03 · Foundation
 **Built**
