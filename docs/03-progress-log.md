@@ -84,6 +84,8 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 | Vaal Dam completed | 1938 vs 1937 | SAICE, Wikipedia vs Vaal Triangle History |
 | N1 present course | c. 1970 vs 1975 | Wikipedia (N1) vs Wikipedia (national routes) |
 
+**Batch 3 (same session):** Voortrekker Monument (site, with builders, cost, granite source and two perspectives); the Castle's construction story (why, labour, materials); pass laws first to last (1760 → 1809 → 1952 → 1986); the last execution (14 Nov 1989) and S v Makwanyane (6 Jun 1995). 62 records, 293 sources. New discrepancies: first pass rules 1760 vs 1709 (FOSATU 1983, DSAE/Callinicos, Wikipedia vs SAHO); end of the pass laws 18 Apr vs 23 Apr (backdated) vs 24 Jul 1986 (Papers Past vs Wikipedia); last execution 14 Nov 1989 vs 2 Feb 1989 (Refworld, Taylor & Francis vs one Oxford blog post); moratorium Feb 1990 vs Nov 1989 (Wikipedia, SAHO vs a Wikipedia biography).
+
 **Next in S1b**
 1. Process the register scan into `data/registers/` (people and topics, status per line, priority by notability).
 2. Add a second scan pass for the newer categories: sport (Springbok tests, World Cups), treaties and agreements, protected areas and notable species, organisations (Black Sash, AWB), inventions (country of origin SA), crime cases.
