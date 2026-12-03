@@ -1,0 +1,35 @@
+name: Scan registers (people and topics)
+
+# Scans Wikidata for every person and topic tied to South African history (plan D18)
+# and saves the raw results on the `registers-raw` branch. Claude turns them into
+# data/registers/ with a status per entry. Wikidata is a starting map only (D7).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-registers.yml
+      - scripts/fetch-registers.py
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Wikidata
+        run: python3 scripts/fetch-registers.py
+      - name: Commit to the registers-raw branch
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp -r raw /tmp/out/ 2>/dev/null || true
+          cd /tmp/out
+          git init -q -b registers-raw
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Raw register scan from Wikidata (starting map only; not verified).\nSee raw/registers/log.txt for what each query returned.\n' > README.md
+          git add -A && git commit -q -m "Raw register scan $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" registers-raw
