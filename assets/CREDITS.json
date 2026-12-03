@@ -7,7 +7,7 @@
       "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
       "licence": "Public domain",
       "source_url": "https://github.com/nvkelso/natural-earth-vector",
-      "notes": "1:10m layers clipped to 8°E–43°E, 13°S–38°S and simplified with mapshaper (S1). Reservoirs removed, because dams appear in their own time. Afrikaans names added for labels."
+      "notes": "1:10m layers clipped to 8°E–43°E, 13°S–38°S and simplified with mapshaper (S1). Reservoirs removed, because dams appear in their own time. Afrikaans names added for labels. S1 (board look): country polygons for South Africa, Lesotho, Eswatini and neighbours, and the nine provinces with Afrikaans names, added from ne_10m_admin_0_countries and ne_10m_admin_1_states_provinces."
     },
     {
       "path": "assets/glyphs/",
@@ -15,6 +15,14 @@
       "author": "Steve Matteson (Open Sans); OpenMapTiles (glyph build)",
       "licence": "SIL Open Font License 1.1",
       "source_url": "https://github.com/openmaptiles/fonts"
+    },
+    {
+      "path": "geo/terrain/",
+      "title": "Elevation tiles for relief shading (zoom 3–8, Terrarium encoding), flattened outside South Africa, Lesotho and Eswatini",
+      "author": "Terrain Tiles on AWS (Mapzen / Linux Foundation); underlying data from SRTM, GMTED2010, ETOPO1 and other sources",
+      "licence": "Open data; attribution required (see https://github.com/tilezen/joerd/blob/master/docs/attribution.md)",
+      "source_url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Downloaded by .github/workflows/fetch-terrain.yml onto the terrain-raw branch; processed with scripts/build-terrain.py."
     }
   ]
 }

@@ -17,7 +17,7 @@ const state = {
   mode: 'upto',
   cats: new Set(CATEGORIES.map(c => c.id)),
   showPeople: true,
-  ref: { borders: true, provinces: false, physical: true },
+  ref: { borders: true, provinces: true, physical: true },
   selected: null,
 };
 
