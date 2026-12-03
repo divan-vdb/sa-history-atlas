@@ -6,18 +6,21 @@
 | S | Session | Status | Date | Notes |
 |---|---------|--------|------|-------|
 | 0 | Plan | ✅ done | 2026-12-03 | Plan, inventory, log; first fact-checks |
-| 1 | Foundation | ✅ done (Pages switch pending) | 2026-12-03 | Engine, 27 seed records, schema, CI. **Owner: switch on GitHub Pages** (see below) |
-| 2 | Art direction & era skins | ⏳ next | | |
+| 1 | Foundation | ✅ done (Pages switch pending) | 2026-12-03 | Engine, 27 seed records, schema, CI, **board look (D17)**. **Owner: switch on GitHub Pages** (see below) |
+| 1b | Registers (proposed, D18) | ⏳ next (owner to confirm order) | | People register and topic register: the complete list of everything to be added, with a status per entry |
+| 2 | Art direction & era skins | ⬜ | | Now builds on the board look (D17) |
 | 3–23 | (see plan §10) | ⬜ | | |
 
-**Repo:** `divan-vdb/sa-history-atlas` · first commit `326f90d` on `main` · **Live site:** `https://divan-vdb.github.io/sa-history-atlas/` (once Pages is on)
+**Repo:** `divan-vdb/sa-history-atlas` · latest commit `a22e61a` on `main` · raw elevation tiles on branch `terrain-raw` · **Live site:** `https://divan-vdb.github.io/sa-history-atlas/` (once Pages is on)
 
 ---
 
 ## Before Session 2 (owner)
 1. **Switch on GitHub Pages (one-time, 30 seconds).** On GitHub: the repo → **Settings → Pages → Build and deployment → Source: "Deploy from a branch" → Branch: `main`, folder `/ (root)` → Save.** The site appears at the address above a minute or two later. (Claude's workspace is not allowed to call GitHub's Pages API, and Claude's built-in browser is not signed in to GitHub.)
-2. Open the live site on phone and desktop and note anything that feels wrong; S2 (look and feel) is the place to change it.
-3. Optional for S2: any fonts, paper textures or reference images you like for the era skins.
+2. **SANBI biome map, for true-to-life textures:** download the *Vegetation Map of South Africa, Lesotho and Swaziland* (biomes layer, shapefile or GeoJSON) from SANBI's BGIS site (bgis.sanbi.org) and attach the zip in chat or put it in a connected folder. Claude's workspace cannot download it. Until then the board's biome colours are approximated by anchor points (see D17).
+3. Confirm the order: **S1b Registers** (the complete list of people and topics, D18) before S2, or S2 first.
+4. Open the live site on phone and desktop and note anything that feels wrong.
+5. Optional for S2: any fonts, paper textures or reference images you like for the era skins.
 
 ## Before Session 4 (owner)
 Download these free Quaternius packs (glTF versions) and attach them in chat, or put them in a folder connected to this chat: **Universal Base Characters**, **Universal Animation Library**, and any outfit or prop packs you like. Attach any of your own models, images or sounds whenever you want.
@@ -25,6 +28,8 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ---
 
 ## Decision log
+- 2026-12-03 (S1, owner): **D17 · Board look.** The map is a game-board diorama, like the owner's sample image (`Isomatric_sample.png`, 3 Dec 2026): South Africa, Lesotho and Eswatini as a raised slab with earth walls, tilted camera, top surface textured by biome (true to South Africa), real mountain relief, all nine provinces shown, teardrop pins. Built in code (D11): biome texture in `js/board.js`, relief from Terrain Tiles (SRTM/GMTED/ETOPO1) in `geo/terrain/` (zoom 3–8, flattened outside the board), walls drawn as screen-shifted copies of the outline. Biome colours currently come from ~50 anchor points following SANBI's biome extents; **swap in the SANBI biome layer when the owner supplies it.** Today's provinces are drawn as a reference layer at every date until S7 adds historical borders. Plan §12.1's per-era map styles now act as tints and paper effects over this board (S2), not as separate map designs. *Fold into plan §1 and §12 at the next plan revision.*
+- 2026-12-03 (S1, owner): **D18 · Complete coverage.** "If I mean everything needs to be added I mean it. From Sarah Baartman to J.G. Strijdom." The atlas aims for every person and every topic in South African history, not a curated sample. Approach: (1) a **people register** and a **topic register** built from Wikipedia's lists and categories of South African people, events, places and laws (Wikipedia as a starting map only, per D7), stored in the repo with a status per entry (listed → researched → verified → on the map); (2) data sessions are sized by the register and split into a/b/c… as needed, instead of ~60–90 hand-picked records; (3) every person still needs Tier-A verification before their card says "verified". Proposed: a new **S1b · Registers** session to build both registers before or alongside S2. *Fold into plan §2 and §10 at the next plan revision.*
 - 2026-12-03 (S1): **MapLibre GL JS 6.20.0** is ES-module only; vendored as `maplibre-gl.mjs` + `maplibre-gl-worker.mjs` side by side (the worker is loaded relative to the module). D3 7.9.0 and topojson-client 3.1.0 vendored as UMD globals. Versions in `vendor/VERSIONS.md`.
 - 2026-12-03 (S1): **Data conventions.** One JSON array per file, one record per line; `data/index.json` lists the files. Deep-past dates are astronomical years (`"-71000"`), shown as "years ago" counted from 2000 CE. English fields at top level, Afrikaans in `i18n.af` (top level) and `*_af` twins (nested). Discrepancies are structured: `{field, field_af, values:[{value, value_af, src}], note}`. Figures and field notes can carry their own `status`.
 - 2026-12-03 (S1): **Accuracy rules are enforced by the validator**: `status: "verified"` needs ≥2 sources incl. one Tier A; a figure without that must be marked `single-source` or `contested`; every source id must exist; missing Afrikaans fails the build. Engine tests (`scripts/test-engine.mjs`) run in the same Action.
@@ -60,7 +65,15 @@ Hartbeespoort Dam (checked in S0) was left for S20b to keep S1 at ~20 records pl
 
 **Figures-and-dates check (plan §7.4):** every date and figure was taken from a source opened in this session; values backed only by Tier B/C are marked `single-source` or `contested` on the card. Still needing a Tier-A source: Van Riebeeck's 82 men and 8 women (S10); c. 39,000 people freed at the Cape (S11); Ncome casualty count (S12); 1994 vote shares and turnout, from the IEC report (S17); Centurion renaming date, from the Government Gazette (S17); Paardekraal's 1936 declaration date (SAHO only); the day of Kruger's inauguration, 9 May 1883 (Wikipedia; Britannica confirms the year).
 
+**Board look (added late in S1 at the owner's request, D17)**
+- New `js/board.js`: biome texture painted in the browser (desert, Succulent and Nama Karoo, fynbos, Albany thicket, grassland, arid and moist savanna, Indian Ocean coastal belt, forest), seeded trees and shrubs by biome, teardrop pin icons per category, landmark pins, person tokens.
+- `geo/base.topo.json` gains the board outline (South Africa + Lesotho + Eswatini), country polygons and labels (EN/AF), the nine provinces with EN/AF names and label points.
+- `geo/terrain/`: 389 elevation tiles (8.5 MB) for hillshade and high-altitude rock tint, built by `scripts/build-terrain.py` from zoom-8 tiles that `.github/workflows/fetch-terrain.yml` downloads on GitHub's runner (Claude's workspace cannot reach the AWS bucket).
+- Camera tilted (pitch 48°, 38° on phones); map rotation and tilt now allowed (compass button resets); arrow keys stay with the timeline.
+
 **Not done / carried forward**
+- **D18 registers** not started (see proposed S1b).
+- Biome colours are approximations until the SANBI layer arrives.
 - **GitHub Pages is not switched on yet** (owner action above).
 - Copies of the master plan and content inventory in `docs/` (only the progress log and CONTRIBUTING are mirrored so far); do this when the plan next changes.
 - Mobile: when the detail sheet opens, the map does not yet shift the marker clear of the sheet (S22 polish).
