@@ -1,0 +1,169 @@
+polities resolved: 38 of 43 missing: ['Goshen (state)', 'Maroteng', 'Zoutpansberg (republic)', 'Winburg-Potchefstroom', 'Swaziland (protectorate)']
+citizen: 16454 rows, 16454 new, total 16454
+born-in-sa: 12892 rows, 3537 new, total 19991
+died-in-sa: 3458 rows, 1109 new, total 21100
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+office: FAILED giving up: https://query.wikidata.org/sparql
+ethnic-group-sa: 200 rows, 171 new, total 21271
+residence-sa: 464 rows, 119 new, total 21390
+  raw/registers/people.jsonl: 150 / 21390
+  raw/registers/people.jsonl: 3150 / 21390
+  raw/registers/people.jsonl: 6150 / 21390
+  raw/registers/people.jsonl: 9150 / 21390
+  raw/registers/people.jsonl: 12150 / 21390
+  raw/registers/people.jsonl: 15150 / 21390
+  raw/registers/people.jsonl: 18150 / 21390
+  raw/registers/people.jsonl: 21150 / 21390
+raw/registers/people.jsonl: wrote 21390
+topic battle: 80
+topic war: 11
+topic siege: 9
+topic massacre: 23
+topic rebellion: 7
+topic uprising: 0
+topic protest: 18
+topic strike: 10
+topic riot: 5
+topic treaty: 12
+topic peace-treaty: 4
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+topic election: 52
+topic referendum: 5
+topic natural-disaster: 5
+topic disaster: 19
+topic epidemic: 1
+topic shipwreck: 46
+topic terrorist-attack: 6
+topic assassination: 0
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+topic law: 49
+topic constitution: 6
+topic currency: 5
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 429: Too Many Requests; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic coin: FAILED giving up: https://query.wikidata.org/sparql
+topic mine: 253
+topic diamond: 1
+topic gold-rush: 0
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic monument: FAILED giving up: https://query.wikidata.org/sparql
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 429: Too Many Requests; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic memorial: FAILED giving up: https://query.wikidata.org/sparql
+topic museum: 132
+topic fort: 38
+topic blockhouse: 0
+topic castle: 1
+topic dam: 239
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+topic bridge: 40
+topic mountain-pass: 256
+topic lighthouse: 56
+topic railway-line: 28
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic railway-station: FAILED giving up: https://query.wikidata.org/sparql
+topic harbour: 7
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic archaeological-site: FAILED giving up: https://query.wikidata.org/sparql
+topic rock-art: 0
+topic concentration-camp: 27
+topic internment-camp: 0
+topic mission-station: 0
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+topic political-party: 199
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic organisation: FAILED giving up: https://query.wikidata.org/sparql
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+topic newspaper: 60
+topic university: 68
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic school: FAILED giving up: https://query.wikidata.org/sparql
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic church: FAILED giving up: https://query.wikidata.org/sparql
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic mosque: FAILED giving up: https://query.wikidata.org/sparql
+topic synagogue: 15
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 429: Too Many Requests; waiting 15s
+  retry 3 after error: HTTP Error 429: Too Many Requests; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic temple: FAILED giving up: https://query.wikidata.org/sparql
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic sports-event: FAILED giving up: https://query.wikidata.org/sparql
+topic historical-period: 2
+topic movement: 0
+topic commission: 5
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+topic ship: 6
+  retry 1 after error: HTTP Error 504: Gateway Timeout; waiting 5s
+  retry 2 after error: HTTP Error 504: Gateway Timeout; waiting 15s
+  retry 3 after error: HTTP Error 504: Gateway Timeout; waiting 25s
+  retry 4 after error: HTTP Error 504: Gateway Timeout; waiting 35s
+  retry 5 after error: HTTP Error 504: Gateway Timeout; waiting 45s
+  retry 6 after error: HTTP Error 504: Gateway Timeout; waiting 55s
+topic settlement: FAILED giving up: https://query.wikidata.org/sparql
+topic colony: 3
+topic homeland: 0
+raw/registers/topics.jsonl: wrote 1767
+done
