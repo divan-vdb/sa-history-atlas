@@ -1,0 +1,126 @@
+# SA History Atlas: Progress Log
+*Update at the end of every session. Newest entries first.*
+
+## Status
+
+| S | Session | Status | Date | Notes |
+|---|---------|--------|------|-------|
+| 0 | Plan | ✅ done | 2026-12-03 | Plan, inventory, log; first fact-checks |
+| 1 | Foundation | ✅ done (Pages switch pending) | 2026-12-03 | Engine, 27 seed records, schema, CI. **Owner: switch on GitHub Pages** (see below) |
+| 2 | Art direction & era skins | ⏳ next | | |
+| 3–23 | (see plan §10) | ⬜ | | |
+
+**Repo:** `divan-vdb/sa-history-atlas` · first commit `326f90d` on `main` · **Live site:** `https://divan-vdb.github.io/sa-history-atlas/` (once Pages is on)
+
+---
+
+## Before Session 2 (owner)
+1. **Switch on GitHub Pages (one-time, 30 seconds).** On GitHub: the repo → **Settings → Pages → Build and deployment → Source: "Deploy from a branch" → Branch: `main`, folder `/ (root)` → Save.** The site appears at the address above a minute or two later. (Claude's workspace is not allowed to call GitHub's Pages API, and Claude's built-in browser is not signed in to GitHub.)
+2. Open the live site on phone and desktop and note anything that feels wrong; S2 (look and feel) is the place to change it.
+3. Optional for S2: any fonts, paper textures or reference images you like for the era skins.
+
+## Before Session 4 (owner)
+Download these free Quaternius packs (glTF versions) and attach them in chat, or put them in a folder connected to this chat: **Universal Base Characters**, **Universal Animation Library**, and any outfit or prop packs you like. Attach any of your own models, images or sounds whenever you want.
+
+---
+
+## Decision log
+- 2026-12-03 (S1): **MapLibre GL JS 6.20.0** is ES-module only; vendored as `maplibre-gl.mjs` + `maplibre-gl-worker.mjs` side by side (the worker is loaded relative to the module). D3 7.9.0 and topojson-client 3.1.0 vendored as UMD globals. Versions in `vendor/VERSIONS.md`.
+- 2026-12-03 (S1): **Data conventions.** One JSON array per file, one record per line; `data/index.json` lists the files. Deep-past dates are astronomical years (`"-71000"`), shown as "years ago" counted from 2000 CE. English fields at top level, Afrikaans in `i18n.af` (top level) and `*_af` twins (nested). Discrepancies are structured: `{field, field_af, values:[{value, value_af, src}], note}`. Figures and field notes can carry their own `status`.
+- 2026-12-03 (S1): **Accuracy rules are enforced by the validator**: `status: "verified"` needs ≥2 sources incl. one Tier A; a figure without that must be marked `single-source` or `contested`; every source id must exist; missing Afrikaans fails the build. Engine tests (`scripts/test-engine.mjs`) run in the same Action.
+- 2026-12-03 (S1): **People on the map:** person records are not markers; appearances are. Events and site phases that list `people` generate appearances automatically (no duplicates with explicit ones). Between appearances people are hidden for now; "waiting at the last known place" and trails come in S3.
+- 2026-12-03 (S1): **Base geography:** Natural Earth 1:10m clipped to 8°E–43°E, 13°S–38°S. Reservoirs removed (dams will appear as sites in their own time). Today's borders shown faintly by default as a reference layer (toggle under Layers); today's provinces off by default.
+- 2026-12-03 (S1): Default view opens at **December 1891** (Kruger unveiling the Paardekraal Monument). URLs: `#y1891-12/site-paardekraal-monument/af`.
+- 2026-12-03: Website on GitHub Pages; no build step; MapLibre + D3; data in JSON-lines files; Grokipedia excluded as a source; portrait photos link out (owner may add his own files). See plan §1.
+- 2026-12-03: Game layer added (plan §12): era skins where the paper gets younger, game-style Dossier panel, Three.js 3D figures and monuments on Quaternius CC0 bases, sound design, cinematic map. Roadmap grows to 24 sessions (S0–S23).
+- 2026-12-03: Timeline scrubs by month and year; records keep exact days. People move across the map through dated appearances and stays, with Tier 1/2/3 coverage (plan §6.1). Images: open-licence only; stock thumbnails and watermarked previews excluded (plan §8).
+- 2026-12-03: Landmarks become living objects with build phases, ceremonies, status today and field notes (plan §6.2, D15). Monuments session split into S20a (memorials) and S20b (forts, dams and infrastructure).
+- 2026-12-03: **Bilingual EN/AF** from Session 1 (plan D16). Afrikaans spelling follows Afrikaans Wikipedia, with the Taalkommissie's AWS as tie-breaker. Every record needs both languages.
+
+---
+
+## Session notes
+
+### S1 · 2026-12-03 · Foundation
+**Built**
+- Static site, no build step: `index.html`, `css/atlas.css`, `js/` (`main`, `map`, `timeline`, `lifecycle`, `time`, `panels`, `filters`, `i18n`, `config`).
+- **Map:** MapLibre with zoom and drag (rotation off), Natural Earth land, coast, lakes, rivers, physical labels (EN/AF), modern borders/provinces as optional reference, self-hosted Open Sans glyphs. Markers coloured by the 16 category layers; landmarks drawn as icons (standing / under construction / ruin); people as tokens beside the place; pulse when a prominent event starts or a ceremony happens; hover tips; a chooser when several records share a spot.
+- **Timeline:** D3 scrubber on the plan's non-linear track (6/6/8/80%), month snapping from 1488, play and reverse play at 1 month to 25 years per second (deep past never crawls), ±month, ±year, ±event, era chips, era bands, event-density strip, keyboard shortcuts (← →, Shift, Alt, Space), shareable URL hash.
+- **Lifecycle engine:** the prominence table of plan §6 (5 landmark forever, 4 muted, 3 ghost for 50 years, 2 fades over 10 years, 1 hidden), `persist` overrides, "everything up to this date" vs "only what is happening now", site phases (scaffold → standing → ruin), place names that change over time (Lyttelton → Verwoerdburg → Centurion), appearances.
+- **Panel (basic dossier):** dates in full ("16 Desember 1838"), place and pin precision, status badge, summary and detail, offices, life story of a landmark with who was there, builders, heritage status, figures with per-figure status, **"Sources differ"** box, perspectives, field notes, related records and backlinks, numbered sources with tier badges, Go to date / Show on map / Copy link / **Report an error** (pre-filled GitHub issue).
+- **Filters:** 16 categories with colours, display mode, people on/off, reference layers, map key.
+- **EN/AF:** toggle in the top bar; all interface text in `assets/i18n/en.json` and `af.json`; content from each record's `i18n.af`; choice remembered and in the URL.
+- **Schema & CI:** `schema/record.schema.json`, `scripts/validate-data.mjs`, `scripts/test-engine.mjs` (12 test groups), `.github/workflows/validate-data.yml` (**first run passed**).
+- Repo housekeeping: README, `docs/CONTRIBUTING.md`, LICENSE (MIT), CONTENT-LICENSE (CC BY 4.0), `vendor/VERSIONS.md`, `assets/CREDITS.json`, `.nojekyll`.
+- Tested in headless Chrome at desktop (1400×900) and phone (390×844) sizes, in both languages: rendering, panel, chooser, filters, keyboard stepping, play.
+
+**Seed records (27, all in EN and AF, 155 sources)**
+Blombos drawing (c. 73,000 years ago) · Kingdom of Mapungubwe · Dias at Mossel Bay (1488) · Da Gama names Natal (1497) · Van Riebeeck arrives (1652) · Castle of Good Hope (site) · Blaauwberg (1806) · Cape emancipation (1834/1838) · Moshoeshoe at Thaba Bosiu (1824) · Blood River / Ncome (1838, three perspectives) · Paardekraal gathering (1880) · Paardekraal Monument (site, 1891) · Witwatersrand gold (1886) · Paul Kruger (person, Tier 1) · Kruger at Paardekraal (appearance) · Peace of Vereeniging (1902) · Fort Harlech blockhouse (site) · Union (1910) · National Women's Monument (site, 1913) · Sharpeville (1960, three perspectives) · Mandela's arrest (1962) · Nelson Mandela (person, Tier 1) · Mandela at Howick (appearance) · First democratic election (1994) · Mandela votes at Inanda (appearance) · Constitution signed at Sharpeville (1996) · Centurion (place with names over time).
+Hartbeespoort Dam (checked in S0) was left for S20b to keep S1 at ~20 records plus people.
+
+**Figures-and-dates check (plan §7.4):** every date and figure was taken from a source opened in this session; values backed only by Tier B/C are marked `single-source` or `contested` on the card. Still needing a Tier-A source: Van Riebeeck's 82 men and 8 women (S10); c. 39,000 people freed at the Cape (S11); Ncome casualty count (S12); 1994 vote shares and turnout, from the IEC report (S17); Centurion renaming date, from the Government Gazette (S17); Paardekraal's 1936 declaration date (SAHO only); the day of Kruger's inauguration, 9 May 1883 (Wikipedia; Britannica confirms the year).
+
+**Not done / carried forward**
+- **GitHub Pages is not switched on yet** (owner action above).
+- Copies of the master plan and content inventory in `docs/` (only the progress log and CONTRIBUTING are mirrored so far); do this when the plan next changes.
+- Mobile: when the detail sheet opens, the map does not yet shift the marker clear of the sheet (S22 polish).
+- The 1913 press cables giving about 10,000 at the Vrouemonument unveiling (S0) must be re-found and linked (S14/S20a).
+- Fonts and glyphs are placeholders until S2.
+
+### S0 · 2026-12-03
+Plan written. Constraints tested (GitHub reachable; Wikimedia downloads blocked in Claude's workspace, so media are fetched by a GitHub Action). Twelve items fact-checked (incl. Mandela's arrest, Fort Harlech, Pretoria forts, Hartbeespoort, blockhouses); ten discrepancies logged.
+
+---
+
+## Fact-check register (from Session 0)
+
+| Item | Finding | Status |
+|------|---------|--------|
+| Kruger's thumb | Lost his **left thumb** as a young man when his gun burst while hunting rhinoceros. He cut away the shattered thumb himself with a knife. **Not a battlefield injury.** The knife is shown at the Kruger Museum (Pretoria). Sources: Kruger's *Memoirs* (ch. 1, archive.org); 1890s newspapers (Papers Past); Kruger Museum. S1: Wikipedia adds 1845, Steelpoort River. | ✅ verified (in record) |
+| Lyttelton → Verwoerdburg → Centurion | Renamed Verwoerdburg in **1967** after Verwoerd's assassination. Renamed **Centurion in 1995**, the name taken from Centurion Park cricket ground. Became part of Tshwane in 2000. | ✅ in record as single-source; ⚠ discrepancies below |
+| Vrouemonument | Proposed by ex-President M.T. Steyn (1906). **Unveiled 16 Dec 1913** by Tibbie Steyn, because Emily Hobhouse fell ill and turned back at Beaufort West. 36.5 m obelisk of Kroonstad sandstone. Hobhouse's ashes were later placed at its foot. Inscription figure: **26,370** women and children. | ✅ in record; ⚠ discrepancies below |
+| Camp deaths, both systems | About 45 camps for Boers and **64 separate camps for Black Africans**. Boer deaths are usually given as c. 26,000–28,000; Black African deaths c. 14,000–20,000+ (records incomplete). Combined figures in references exceed 47,000. S1: the monument's own site says the 1913 figure was recalculated as 34,051 in 2013. | ⚠ ranges; refine in S14 |
+| Paardekraal | Mass gathering in **Dec 1880**. Burghers piled stones into a cairn. Formal monument built around it and **unveiled by Kruger on 16 Dec 1891**. Declared a national monument in 1936. Academic article (HTS) argues the "Paardekraal vow" is a later construction. | ✅ in records; ⚑ vow debate (S13) |
+| Kruger pond | Gold 1 pond, same standard as the British sovereign, **1892–1900**. The 1892 "double-shaft" issue was struck in **Berlin**; later years at the ZAR **Staatsmunt in Pretoria**. Designer Otto Schultz. | ✅ verified |
+| Veldpond | Emergency gold pond **struck in the field by Boer forces in 1902**. Mintage disputed (986 vs 530). | ✅ core; ⚠ mintage; confirm site in S14 |
+| Smuts "conspiracy" | Well documented: Afrikaner nationalists regarded him as a traitor to his people ("Slim Jannie"). He argued for peace at Vereeniging and later championed the Empire and Commonwealth. **No evidence found yet of a deliberate conspiracy** to hand the country to Britain. Research the specific versions in S15. Key source: *Reappraising the Life and Legacy of Jan C. Smuts* (UJ Press, 2024), with a chapter on the "traitor" charge. | ⚑ claim; S15 |
+| Mandela's arrest | **5 Aug 1962**, on the R103 outside Howick (KZN), while posing as a chauffeur. Capture Site sculpture (50 steel columns) unveiled Aug 2012; museum on site since 2016. | ✅ in record |
+| Fort Harlech, Krugersdorp | British blockhouse, **in Bill Taylor Park, corner Sarel Oosthuizen and Sarel Potgieter Streets**. The only survivor of five built in the town. Overlooked the Krugersdorp concentration camp. Garrison reported as seven soldiers plus four Black men as servants and watchmen. SAHRIS 2627BB12, Grade II. | ✅ in record (single-source); build date still unknown |
+| ZAR (Pretoria) forts | Executive Council decision March 1896 after the Jameson Raid; 8 planned, 4 built and complete by 1898 (Schanskop handed over 6 Apr 1897; Wonderboompoort completed 4 Sep 1897). Disarmed before Roberts shelled Schanskop and Klapperkop on 4 June 1900. | ✅ verified |
+| Hartbeespoort Dam | Built on Gen. Hendrik Schoeman's farm. His earlier private Sophia Dam was washed away. Authorised by the Hartebeestpoort Act No. 32 of 1914. Completed April 1923; road over the wall opened Sept 1923; first overflow March 1925. Arch dam, 59 m high, 149.5 m long. | ✅ core; ⚠ discrepancies below; record in S20b |
+| Blockhouses | ~441 masonry blockhouses (Tomlinson, SA Military History Society). Total of all types ~8,000 (Heritage Portal) vs ~9,000 (Green, 2020); about 80 survive (Green). Masonry ones began after the fall of Pretoria (5 June 1900). | ⚠ ranges |
+
+### Discrepancy register
+All S1 conflicts are stored in the records themselves and shown on the cards under "Sources differ".
+
+| Field | Values found | Sources | Found |
+|-------|--------------|---------|-------|
+| Lyttelton city-council status | 1962 vs 1964 | Wikipedia, SAHO place, Rekord vs SAHO dated event, FOTW | S0 |
+| Centurion renaming date | 28 June 1995 vs September 1995 vs **1994** | SAHO, Rekord vs FOTW vs Wikipedia renaming list | S0/S1 |
+| Vrouemonument death figure | 26,370 vs 26,251 vs "c. 27,000" vs **34,051 (2013 recount)** | inscription/SAHRIS/monument site vs SAHO vs Wikipedia vs monument site | S0/S1 |
+| Vrouemonument attendance | ~20,000 vs ~10,000 | SAHO/Wikipedia vs 1913 NZ cables (to re-link) | S0 |
+| Who read Hobhouse's speech | Charles Fichardt vs "Mrs Steyn represented Miss Hobhouse" | tourism site (Tier C) vs 1913 cable | S1 |
+| Paardekraal gathering | 8–13 Dec vs 10–14 Dec vs "set to begin 13 Dec"; 6,000–8,000 vs 8,000–10,000 vs "more than 6,000 men" | SAHO/Wikipedia vs SAHRIS (S0) vs NWU document; SAHO vs Wikipedia vs Wikipedia (Krugersdorp) | S0/S1 |
+| Veldpond mintage | 986 vs 530 | dealer catalogues; find a Tier-A numismatic source | S0 |
+| Sophia Dam built | 1896 (start) vs 1898 | local tourism site vs SAHO / Akroterion | S0 |
+| Sophia Dam washed away | "shortly after" 1898 vs 1909 | SAHO vs Akroterion journal | S0 |
+| Hartbeespoort construction start | 1916 vs 1921 | Farmer's Weekly vs Wikipedia infobox | S0 |
+| Blockhouses built (all types) | ~8,000 vs ~9,000 | Heritage Portal vs Green (2020) | S0 |
+| Mapungubwe dates | c. 1220–1300 vs 1220–1290/1300 vs 1050–1270 vs 1075–1220 | ICOMOS vs Met Museum text vs Met title vs one Wikipedia version | S1 |
+| Dias lands at Mossel Bay | 3 Feb 1488 vs 4 Feb 1488 | Western Cape Govt, SAHO vs Wikipedia | S1 |
+| Van Riebeeck's ships | all three on 6 Apr 1652 vs Reijger on 7 Apr | SAHO, Britannica vs Wikipedia | S1 |
+| Castle cornerstones | 2 Jan 1666 vs "August 1666" | SAHO, Cape Town Tourism vs 2016 ministerial speech (which also says 2 Jan) | S1 |
+| Janssens's capitulation | 18 Jan 1806 vs 10 Jan 1806 | SAHO, Wikipedia (Janssens) vs Wikipedia (1806 in SA) | S1 |
+| Batavian losses at Blaauwberg | 337 vs 353 vs "over 700" | Wikipedia vs Afrikaans Wikipedia vs Baird's letter (via Wikipedia) | S1 |
+| Cape emancipation date | 1 Dec 1834 vs 1 Aug 1834 vs 1 Jan 1834 | SAHO, Iziko, Ekama et al. vs Wikipedia (two places) | S1 |
+| Ncome forces | Trekkers 464 (+200 servants) vs 470; Zulu 10,000–20,000 vs ≥10,000 vs 25,000–30,000 | Wikipedia vs SAHO, af.wikipedia | S1 |
+| Witwatersrand find | Feb 1886 vs July 1886 | Wikipedia (Johannesburg), World History Encyclopedia vs Wikipedia (Gold Rush) | S1 |
+| Public diggings proclaimed | 8 Sep 1886 vs 20 Sep–11 Oct 1886 vs Gazette notice 16 Aug 1886 | SAHO, SAHRIS geoheritage report vs SAHRIS site record vs Heritage Portal | S1 |
+| Kruger's birthplace | Bulhoek (near Steynsburg) vs Vaalbank (Colesberg district, his own memoirs) vs Zoutpansdrift (near Venterstad) | SAHO, Wikipedia vs Memoirs ch. 1 vs Larousse | S1 |
+| Kruger leaves for Europe | 20 Oct 1900 vs 21 Oct 1899 (probably an error) | Wikipedia vs SAHO biography | S1 |
+| Kruger's presidency ends | 31 May 1902 vs 1900 | Wikipedia vs Britannica | S1 |
+| Fort Harlech position | -26.0969, 27.7887 vs -26.0967, 27.7810 (~770 m apart) | SA Military History Society GPS vs SAHRIS | S1 |
+| Sharpeville toll | killed 69 vs ≥91; wounded 180 vs >180 vs ~300 vs ≥238; crowd ~5,000 to ~20,000 | police record (Britannica, SAHO) vs Clark & Worger 2024 (via Wikipedia) vs EBSCO | S1 |
+| Capture Site sculpture unveiled | 4 Aug 2012 vs 5 Aug 2012 | artist's site, TimesLIVE vs South African Tourism | S1 |
+| 1994 vote shares | ANC 62.65% vs 62.60%; NP 20.39% vs 20.40% | SAHO article vs SAHO dated event | S1 |
+| Constitution in force | 4 Feb 1997 vs 3 Feb 1997 | ConCourt, Justice dept, gov.za vs SAHO dated event, Corruption Watch | S1 |
