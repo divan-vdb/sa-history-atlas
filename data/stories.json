@@ -369,5 +369,468 @@
    "src-concourt-walus",
    "src-wiki-hani-assassination"
   ]
+ },
+ {
+  "id": "story-retief-to-ncome",
+  "title": "From Retief's treaty to Ncome and Maqongqo, 1837–1843",
+  "title_af": "Van Retief se ooreenkoms tot Ncome en Maqongqo, 1837–1843",
+  "summary": "How a land deal between the Voortrekker leader Piet Retief and the Zulu king Dingane ended in killings at uMgungundlovu and along the Bloukrans, a failed punitive raid, the battle at Ncome, a Zulu civil war that put Mpande on the throne, and a short-lived Boer republic that Britain annexed.",
+  "summary_af": "Hoe 'n grondooreenkoms tussen die Voortrekkerleier Piet Retief en die Zoeloekoning Dingane geëindig het in moorde by uMgungundlovu en langs die Bloukrans, 'n mislukte strafkommando, die geveg by Ncome, 'n Zoeloe-burgeroorlog wat Mpande op die troon geplaas het, en 'n kortstondige Boererepubliek wat Brittanje geannekseer het.",
+  "sources": [
+   "src-britannica-retief",
+   "src-grobler-retief-2011",
+   "src-saho-great-trek-mfecane",
+   "src-samhs-blood-river",
+   "src-samhs-italeni-hlobane",
+   "src-britannica-dingane",
+   "src-wiki-natalia"
+  ],
+  "records": [
+   "evt-1838-retief-killed",
+   "evt-1838-weenen-massacre",
+   "evt-1838-italeni",
+   "evt-1838-ncome",
+   "evt-1840-maqongqo",
+   "per-dingane"
+  ],
+  "cast": [
+   {
+    "name": "Piet Retief",
+    "role": "Voortrekker leader who negotiated with Dingane for land in Natal",
+    "role_af": "Voortrekkerleier wat met Dingane oor grond in Natal onderhandel het",
+    "src": [
+     "src-britannica-retief",
+     "src-saho-retief"
+    ]
+   },
+   {
+    "name": "Dingane kaSenzangakhona",
+    "role": "Zulu king from 1828; ordered the killing of Retief's party",
+    "role_af": "Zoeloekoning vanaf 1828; het die doodmaak van Retief se geselskap beveel",
+    "record": "per-dingane"
+   },
+   {
+    "name": "Ndlela kaSompisi",
+    "role": "Dingane's chief commander; victor at Italeni, defeated at Maqongqo and executed by Dingane",
+    "role_af": "Dingane se hoofbevelvoerder; oorwinnaar by Italeni, verslaan by Maqongqo en deur Dingane tereggestel",
+    "src": [
+     "src-wiki-maqongqo",
+     "src-wiki-italeni"
+    ]
+   },
+   {
+    "name": "Piet Uys and Hendrik Potgieter",
+    "role": "Leaders of the punitive commando of April 1838; Uys was killed at Italeni",
+    "role_af": "Leiers van die strafkommando van April 1838; Uys het by Italeni gesneuwel",
+    "src": [
+     "src-samhs-italeni-hlobane"
+    ]
+   },
+   {
+    "name": "Andries Pretorius",
+    "role": "Commander at Ncome and of the Boer commando in 1840",
+    "role_af": "Bevelvoerder by Ncome en van die Boerekommando in 1840",
+    "src": [
+     "src-wiki-maqongqo"
+    ]
+   },
+   {
+    "name": "Mpande kaSenzangakhona",
+    "role": "Dingane's brother; allied with the Boers and became king in 1840",
+    "role_af": "Dingane se broer; het hom met die Boere verbind en in 1840 koning geword",
+    "src": [
+     "src-wiki-maqongqo",
+     "src-britannica-dingane"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1837-02-02",
+    "title": "Retief's manifesto",
+    "title_af": "Retief se manifes",
+    "text": "Retief's statement of the emigrants' grievances, dated 22 January, appeared in the Grahamstown Journal as parties began leaving the Cape Colony.",
+    "text_af": "Retief se verklaring van die emigrante se griewe, gedateer 22 Januarie, het in die Grahamstown Journal verskyn terwyl groepe die Kaapkolonie begin verlaat het.",
+    "src": [
+     "src-wiki-retief"
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1837-10",
+    "title": "Retief reaches Port Natal",
+    "title_af": "Retief bereik Port Natal",
+    "loc": [
+     31.03,
+     -29.87
+    ],
+    "text": "Riding ahead of his wagons over the Drakensberg, Retief reached the bay and chose a site for a future capital, later named Pietermaritzburg.",
+    "text_af": "Retief het voor sy waens uit oor die Drakensberg gery, die baai bereik en 'n terrein vir 'n toekomstige hoofstad gekies, later Pietermaritzburg genoem.",
+    "src": [
+     "src-wiki-retief",
+     "src-wiki-natalia"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1838-02-03",
+    "title": "The cattle returned",
+    "title_af": "Die vee terugbesorg",
+    "loc": [
+     31.27,
+     -28.4269
+    ],
+    "text": "Having recovered the cattle Dingane asked for from Sekonyela, Retief and his party arrived back at uMgungundlovu.",
+    "text_af": "Nadat hulle die vee wat Dingane gevra het van Sekonyela teruggekry het, het Retief en sy geselskap weer by uMgungundlovu aangekom.",
+    "src": [
+     "src-saho-great-trek-mfecane"
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1838-02-06",
+    "title": "The killing at kwaMatiwane",
+    "title_af": "Die moord by kwaMatiwane",
+    "loc": [
+     31.27,
+     -28.4269
+    ],
+    "record": "evt-1838-retief-killed",
+    "text": "Retief's party of about 100 was seized at a farewell gathering and killed on Dingane's orders.",
+    "text_af": "Retief se geselskap van sowat 100 is by 'n afskeidsbyeenkoms gegryp en op Dingane se bevel doodgemaak.",
+    "src": [
+     "src-britannica-retief",
+     "src-grobler-retief-2011"
+    ]
+   },
+   {
+    "n": 5,
+    "date": "1838-02-17",
+    "title": "The camps attacked",
+    "title_af": "Die kampe aangeval",
+    "loc": [
+     29.8431,
+     -28.8506
+    ],
+    "record": "evt-1838-weenen-massacre",
+    "text": "Zulu regiments struck the unwarned camps on the Bloukrans and Bushman's rivers before dawn.",
+    "text_af": "Zoeloe-regimente het die ongewaarskude kampe aan die Bloukrans- en Boesmansrivier voor dagbreek getref.",
+    "src": [
+     "src-saho-bloukrans-1838",
+     "src-samhs-blood-river"
+    ]
+   },
+   {
+    "n": 6,
+    "date": "1838-04",
+    "title": "Italeni",
+    "title_af": "Italeni",
+    "loc": [
+     31.2504,
+     -28.4605
+    ],
+    "record": "evt-1838-italeni",
+    "text": "A punitive commando without wagons was lured into a trap near uMgungundlovu; Piet Uys and his son were killed.",
+    "text_af": "'n Strafkommando sonder waens is naby uMgungundlovu in 'n lokval gelei; Piet Uys en sy seun het gesneuwel.",
+    "src": [
+     "src-samhs-italeni-hlobane",
+     "src-saho-italeni"
+    ]
+   },
+   {
+    "n": 7,
+    "date": "1838-04-17",
+    "title": "The Port Natal force destroyed",
+    "title_af": "Die Port Natal-mag vernietig",
+    "loc": [
+     31.43,
+     -29.22
+    ],
+    "text": "A force of Port Natal settlers and their African allies under Robert Biggar crossed the Tugela and was overwhelmed; the Zulu then attacked the settlement at the bay.",
+    "text_af": "'n Mag van Port Natal-setlaars en hul Afrika-bondgenote onder Robert Biggar het die Tugela oorgesteek en is oorweldig; die Zoeloes het toe die nedersetting by die baai aangeval.",
+    "src": [
+     "src-wiki-natalia"
+    ]
+   },
+   {
+    "n": 8,
+    "date": "1838-12-16",
+    "title": "Ncome (Blood River)",
+    "title_af": "Ncome (Bloedrivier)",
+    "record": "evt-1838-ncome",
+    "text": "Andries Pretorius's commando, in a wagon laager beside the river, broke the Zulu attack.",
+    "text_af": "Andries Pretorius se kommando, in 'n waenlaer langs die rivier, het die Zoeloe-aanval gebreek.",
+    "src": [
+     "src-britannica-kids-dingane"
+    ]
+   },
+   {
+    "n": 9,
+    "date": "1838-12-21",
+    "title": "Retief's remains found",
+    "title_af": "Retief se oorskot gevind",
+    "loc": [
+     31.27,
+     -28.4269
+    ],
+    "text": "Entering the abandoned capital, the commando found the remains of Retief's party on kwaMatiwane and buried them; the deed of cession was reported found with Retief.",
+    "text_af": "Toe die kommando die verlate hoofstad binnegaan, het hulle die oorskot van Retief se geselskap op kwaMatiwane gevind en begrawe; die akte van afstand is na bewering by Retief gevind.",
+    "src": [
+     "src-wiki-retief",
+     "src-wiki-retief-massacre"
+    ]
+   },
+   {
+    "n": 10,
+    "date": "1840-01-29",
+    "title": "Maqongqo",
+    "title_af": "Maqongqo",
+    "record": "evt-1840-maqongqo",
+    "text": "Mpande's army, allied to the Boers, defeated Dingane's; Dingane fled and was killed soon after, and Mpande became king.",
+    "text_af": "Mpande se leër, in bondgenootskap met die Boere, het Dingane s'n verslaan; Dingane het gevlug en is kort daarna doodgemaak, en Mpande het koning geword.",
+    "src": [
+     "src-britannica-dingane",
+     "src-wiki-maqongqo"
+    ]
+   },
+   {
+    "n": 11,
+    "date": "1843",
+    "title": "Natalia annexed",
+    "title_af": "Natalia geannekseer",
+    "loc": [
+     30.38,
+     -29.6
+    ],
+    "text": "Britain annexed the Boer republic of Natalia as the Colony of Natal; most of its Voortrekkers moved on over the Drakensberg.",
+    "text_af": "Brittanje het die Boererepubliek Natalia as die Kolonie Natal geannekseer; die meeste van sy Voortrekkers het oor die Drakensberg verder getrek.",
+    "src": [
+     "src-wiki-natalia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "story-jameson-raid-to-war",
+  "title": "From the Jameson Raid to the Anglo-Boer War, 1895–1899",
+  "title_af": "Van die Jameson-inval tot die Anglo-Boereoorlog, 1895–1899",
+  "summary": "How gold drew the Uitlanders to the Transvaal, how Rhodes tried to use them to topple Kruger's republic, and how the failed raid, the Kaiser's telegram, the franchise talks at Bloemfontein and Kruger's ultimatum led to war.",
+  "summary_af": "Hoe goud die Uitlanders na Transvaal gelok het, hoe Rhodes hulle probeer gebruik het om Kruger se republiek omver te werp, en hoe die mislukte inval, die keiser se telegram, die stemreggesprekke in Bloemfontein en Kruger se ultimatum tot oorlog gelei het.",
+  "sources": [
+   "src-britannica-rhodes-raid",
+   "src-saho-jameson-raid",
+   "src-tf-kruger-telegram",
+   "src-hansard-bloemfontein-080699",
+   "src-britannica-sa-war",
+   "src-nam-boer-war"
+  ],
+  "records": [
+   "evt-1886-witwatersrand-gold",
+   "evt-1895-jameson-raid",
+   "evt-1896-kruger-telegram",
+   "evt-1899-bloemfontein-conference",
+   "evt-1899-boer-ultimatum",
+   "evt-1902-vereeniging",
+   "per-paul-kruger"
+  ],
+  "cast": [
+   {
+    "name": "Paul Kruger",
+    "role": "President of the South African Republic",
+    "role_af": "President van die Zuid-Afrikaansche Republiek",
+    "record": "per-paul-kruger"
+   },
+   {
+    "name": "Cecil John Rhodes",
+    "role": "Cape prime minister and mining magnate; planned the raid",
+    "role_af": "Kaapse eerste minister en mynmagnaat; het die inval beplan",
+    "src": [
+     "src-britannica-rhodes-raid"
+    ]
+   },
+   {
+    "name": "Leander Starr Jameson",
+    "role": "Led the raid; surrendered at Doornkop",
+    "role_af": "Het die inval gelei; het by Doornkop oorgegee",
+    "src": [
+     "src-saho-jameson-raid",
+     "src-wiki-jameson-raid"
+    ]
+   },
+   {
+    "name": "Joseph Chamberlain",
+    "role": "British Colonial Secretary; knew of the plan",
+    "role_af": "Britse koloniale sekretaris; het van die plan geweet",
+    "src": [
+     "src-britannica-rhodes-raid",
+     "src-saho-jameson-raid"
+    ]
+   },
+   {
+    "name": "Sir Alfred Milner",
+    "role": "British High Commissioner; pressed the Uitlander franchise",
+    "role_af": "Britse hoë kommissaris; het op Uitlander-stemreg aangedring",
+    "src": [
+     "src-saho-milner",
+     "src-hansard-bloemfontein-080699"
+    ]
+   },
+   {
+    "name": "Marthinus Theunis Steyn",
+    "role": "President of the Orange Free State; hosted the Bloemfontein talks",
+    "role_af": "President van die Oranje-Vrystaat; gasheer van die gesprekke in Bloemfontein",
+    "src": [
+     "src-wiki-bloemfontein-conf"
+    ]
+   },
+   {
+    "name": "Kaiser Wilhelm II",
+    "role": "German emperor; congratulated Kruger",
+    "role_af": "Duitse keiser; het Kruger gelukgewens",
+    "src": [
+     "src-tf-kruger-telegram"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1886",
+    "title": "Gold on the Witwatersrand",
+    "title_af": "Goud aan die Witwatersrand",
+    "record": "evt-1886-witwatersrand-gold",
+    "text": "The goldfields drew tens of thousands of newcomers, the Uitlanders, who paid taxes but could not vote.",
+    "text_af": "Die goudvelde het tienduisende nuwelinge gelok, die Uitlanders, wat belasting betaal het maar nie kon stem nie.",
+    "src": [
+     "src-saho-jameson-raid",
+     "src-wiki-jameson-raid"
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1895-12-29",
+    "title": "Jameson rides in",
+    "title_af": "Jameson ry in",
+    "loc": [
+     25.6442,
+     -25.8652
+    ],
+    "record": "evt-1895-jameson-raid",
+    "text": "Jameson crossed from Bechuanaland with about 500 men, though the Johannesburg rising he was meant to support never came.",
+    "text_af": "Jameson het met sowat 500 man uit Betsjoeanaland oorgesteek, al het die opstand in Johannesburg wat hy moes steun, nooit gekom nie.",
+    "src": [
+     "src-saho-jameson-raid",
+     "src-britannica-rhodes-raid"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1896-01-02",
+    "title": "Surrender at Doornkop",
+    "title_af": "Oorgawe by Doornkop",
+    "loc": [
+     27.79,
+     -26.22
+    ],
+    "record": "evt-1895-jameson-raid",
+    "text": "Warned in time, Transvaal commandos stopped the column at Doornkop, and Jameson surrendered.",
+    "text_af": "Betyds gewaarsku, het Transvaalse kommando's die kolonne by Doornkop gestuit, en Jameson het oorgegee.",
+    "src": [
+     "src-ebsco-jameson-raid",
+     "src-wiki-jameson-raid"
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1896-01-03",
+    "title": "The Kaiser's telegram",
+    "title_af": "Die keiser se telegram",
+    "loc": [
+     28.1881,
+     -25.7461
+    ],
+    "record": "evt-1896-kruger-telegram",
+    "text": "Wilhelm II congratulated Kruger, to fury in Britain. In the weeks that followed, Rhodes had to give up almost all his offices, in the Cape government and in his company, though he would not disown Jameson.",
+    "text_af": "Wilhelm II het Kruger gelukgewens, tot woede in Brittanje. In die weke daarna moes Rhodes byna al sy ampte prysgee, in die Kaapse regering en in sy maatskappy, al wou hy Jameson nie verloën nie.",
+    "src": [
+     "src-tf-kruger-telegram",
+     "src-britannica-rhodes-raid"
+    ]
+   },
+   {
+    "n": 5,
+    "date": "1899-05-31",
+    "title": "Talks at Bloemfontein",
+    "title_af": "Gesprekke in Bloemfontein",
+    "loc": [
+     26.229,
+     -29.118
+    ],
+    "record": "evt-1899-bloemfontein-conference",
+    "text": "Milner demanded the vote for Uitlanders after five years; Kruger offered seven, with conditions.",
+    "text_af": "Milner het stemreg vir Uitlanders ná vyf jaar geëis; Kruger het sewe aangebied, met voorwaardes.",
+    "src": [
+     "src-hansard-bloemfontein-080699"
+    ]
+   },
+   {
+    "n": 6,
+    "date": "1899-06-05",
+    "title": "Milner walks out",
+    "title_af": "Milner stap uit",
+    "loc": [
+     26.229,
+     -29.118
+    ],
+    "text": "The conference broke up without agreement.",
+    "text_af": "Die konferensie het sonder ooreenkoms uiteengegaan.",
+    "src": [
+     "src-saho-bloemfontein-conf"
+    ]
+   },
+   {
+    "n": 7,
+    "date": "1899-10-09",
+    "title": "The ultimatum",
+    "title_af": "Die ultimatum",
+    "loc": [
+     28.1881,
+     -25.7461
+    ],
+    "record": "evt-1899-boer-ultimatum",
+    "text": "The South African Republic demanded that British troops be withdrawn from its borders within 48 hours.",
+    "text_af": "Die Zuid-Afrikaansche Republiek het geëis dat Britse troepe binne 48 uur van sy grense onttrek word.",
+    "src": [
+     "src-britannica-sa-war",
+     "src-paperspast-ultimatum-1899"
+    ]
+   },
+   {
+    "n": 8,
+    "date": "1899-10-11",
+    "title": "War",
+    "title_af": "Oorlog",
+    "record": "evt-1899-boer-ultimatum",
+    "text": "The ultimatum expired at 5 p.m. and the war began.",
+    "text_af": "Die ultimatum het om 17:00 verval en die oorlog het begin.",
+    "src": [
+     "src-nam-boer-war",
+     "src-saho-war-declared"
+    ]
+   },
+   {
+    "n": 9,
+    "date": "1902-05-31",
+    "title": "Vereeniging",
+    "title_af": "Vereeniging",
+    "record": "evt-1902-vereeniging",
+    "text": "After two and a half years, the war ended with the Peace of Vereeniging.",
+    "text_af": "Ná twee en 'n half jaar het die oorlog met die Vrede van Vereeniging geëindig.",
+    "src": [
+     "src-britannica-sa-war"
+    ]
+   }
+  ]
  }
 ]
