@@ -698,3 +698,15 @@ body.battle-mode .insight, body.story-mode .insight { display: none; }
   .insight .in-row { grid-template-columns: 92px 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .insight { animation: none; } }
+
+/* ---------------------------------------------------------------- battle simulation (owner, 4 Dec) */
+.hud-battle .hb-play { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; background: #e0352b; color: #fff; border: 0; cursor: pointer;
+  font: 700 12.5px/1 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; box-shadow: 0 0 14px rgba(224,53,43,0.5); }
+.hud-battle .hb-play:hover { background: #ff4a3d; }
+.hud-battle.playing .hb-play { background: #7a130d; }
+.hud-battle .hb-bar { height: 3px; background: rgba(255,255,255,0.12); margin-top: 5px; }
+.hud-battle .hb-bar i { display: block; height: 100%; width: 0; background: #e0352b; transition: width 400ms ease; }
+.btn-play { border-color: #e0352b !important; color: #fff !important; background: rgba(224,53,43,0.3) !important; }
+.btn-play:hover { background: rgba(224,53,43,0.5) !important; }
+body.battle-sim .hud-battle { border-color: #e0352b; box-shadow: 0 0 0 1px #000, 0 0 24px rgba(224,53,43,0.45); }
+@media (max-width: 760px) { .hud-battle .hb-play-l { display: none; } .hud-battle .hb-play { padding: 6px 9px; } }

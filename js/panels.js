@@ -28,6 +28,7 @@ export function initPanels(panelEl, context) {
     else if (act === 'copy') copyLink(btn);
     else if (act === 'battle-enter') ctx.onBattle?.(rec, 'enter');
     else if (act === 'battle-leave') ctx.onBattle?.(rec, 'leave');
+    else if (act === 'battle-play') ctx.onBattle?.(rec, 'play');
     else if (act === 'battle-phase') ctx.onBattle?.(rec, 'phase', Number(btn.dataset.n));
     else if (act === 'story') ctx.onStory?.(btn.dataset.story);
     else if (act === 'story-step') ctx.onStoryStep?.(el.dataset.id, Number(btn.dataset.n));
@@ -212,6 +213,7 @@ function battlePlan(rec, cite) {
     sec(CAT_ICON.wars, t('battle.plan'), `
       <div class="battle-cta">
         <button type="button" class="btn btn-primary" data-action="battle-enter"><span class="keycap" style="border-color:#1a1209">B</span>${esc(t('battle.enter'))}</button>
+        <button type="button" class="btn btn-play" data-action="battle-play">▶ ${esc(t('battle.play_full'))}</button>
         <button type="button" class="btn" data-action="battle-leave" hidden>${esc(t('battle.leave'))}</button>
       </div>
       <div style="margin-top:14px">${versus}</div>

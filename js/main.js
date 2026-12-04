@@ -298,7 +298,7 @@ async function boot() {
     },
     onEntryFly: (e) => { if (e.lng != null) mapView.flyTo({ loc: { lng: e.lng, lat: e.lat, precision: 'town' } }); },
     getMedia: (id) => db.media?.[id] ?? null,
-    onBattle: (rec, act, n) => { if (act === 'enter') battle.enter(rec); else if (act === 'leave') battle.leave(); else if (act === 'phase') { if (!battle.currentPhase()) battle.enter(rec); battle.setPhase(n); } },
+    onBattle: (rec, act, n) => { if (act === 'play') { insight.hide(); battle.play(rec); return; } if (act === 'enter') { insight.hide(); battle.enter(rec); return; } else if (act === 'leave') battle.leave(); else if (act === 'phase') { if (!battle.currentPhase()) battle.enter(rec); battle.setPhase(n); } },
     sfx: (name) => sound.sfx(name),
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),

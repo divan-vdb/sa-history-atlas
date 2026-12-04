@@ -5,9 +5,12 @@
 import { t, trx, getLang } from './i18n.js';
 
 let map, ctxCb, rec = null, phase = 0, geo = null, dashRaf = 0, hud;
+// simulation (owner, 4 Dec 2026): plays the phases in order only after the viewer presses Play (D19)
+let playing = false, playTimer = 0, fadeRaf = 0, marchRaf = 0, fadeK = 1;
+const PHASE_MS = 7600, FADE_MS = 1100, MARCH_MS = 5200;
 const LAYERS = ['battle-canvas', 'battle-canvas-edge', 'battle-grid', 'battle-marsh', 'battle-reeds', 'battle-hill', 'battle-hill-edge', 'battle-water',
   'battle-donga-casing', 'battle-donga', 'battle-ridge', 'battle-force', 'battle-force-edge', 'battle-laager', 'battle-laager-edge', 'battle-wagons',
-  'battle-fire', 'battle-move-casing', 'battle-move', 'battle-arrows', 'battle-guns', 'battle-fords', 'battle-labels', 'battle-line-labels'];
+  'battle-fire', 'battle-move-casing', 'battle-move', 'battle-arrows', 'battle-troops', 'battle-guns', 'battle-fords', 'battle-labels', 'battle-line-labels', 'battle-march', 'battle-flash'];
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const DASHES = [[0, 4, 3], [0.5, 4, 2.5], [1, 4, 2], [1.5, 4, 1.5], [2, 4, 1], [2.5, 4, 0.5], [3, 4, 0], [0, 0.5, 3, 3.5], [0, 1, 3, 3], [0, 1.5, 3, 2.5], [0, 2, 3, 2], [0, 2.5, 3, 1.5], [0, 3, 3, 1], [0, 3.5, 3, 0.5]];
 
@@ -22,18 +25,30 @@ export function initBattle(m, stageEl, callbacks) {
   map = m; ctxCb = callbacks;
   map.addImage('battle-arrow', sdfIcon(32, 32, (g) => { g.beginPath(); g.moveTo(16, 2); g.lineTo(30, 28); g.lineTo(16, 21); g.lineTo(2, 28); g.closePath(); g.fill(); }), { sdf: true, pixelRatio: 2 });
   map.addImage('battle-gun', sdfIcon(32, 32, (g) => { g.beginPath(); for (let i = 0; i < 16; i++) { const r = i % 2 ? 6 : 15, a = (i / 16) * Math.PI * 2; g.lineTo(16 + r * Math.cos(a), 16 + r * Math.sin(a)); } g.closePath(); g.fill(); }), { sdf: true, pixelRatio: 2 });
+  // a soldier figure: head, body, legs in stride and a slung rifle (drawn, not a likeness of anyone)
+  map.addImage('battle-soldier', sdfIcon(48, 48, (g) => {
+    g.beginPath(); g.arc(24, 9, 5.5, 0, Math.PI * 2); g.fill();                       // head
+    g.fillRect(19, 6, 10, 3);                                                         // hat brim
+    g.beginPath(); g.moveTo(18, 16); g.lineTo(30, 16); g.lineTo(31, 31); g.lineTo(17, 31); g.closePath(); g.fill(); // body
+    g.lineWidth = 4.5; g.lineCap = 'round'; g.strokeStyle = '#000';
+    g.beginPath(); g.moveTo(21, 30); g.lineTo(16, 44); g.moveTo(27, 30); g.lineTo(32, 44); g.stroke(); // legs
+    g.beginPath(); g.moveTo(30, 19); g.lineTo(36, 27); g.stroke();                    // arm
+    g.lineWidth = 2.6; g.beginPath(); g.moveTo(33, 33); g.lineTo(42, 6); g.stroke();  // rifle
+  }), { sdf: true, pixelRatio: 2 });
   map.addImage('battle-ford', sdfIcon(32, 32, (g) => { g.lineWidth = 4; for (const y of [10, 16, 22]) { g.beginPath(); g.moveTo(4, y); g.bezierCurveTo(10, y - 5, 16, y + 5, 28, y); g.strokeStyle = '#000'; g.stroke(); } }), { sdf: true, pixelRatio: 2 });
   hud = document.createElement('div');
   hud.className = 'hud-battle'; hud.hidden = true;
   hud.innerHTML = `<button type="button" class="icon-btn" data-b="prev" aria-label="">‹</button>
-    <div style="min-width:0"><div class="hb-title"></div><div class="hb-phase"></div><div class="hb-time"></div></div>
+    <button type="button" class="hb-play" data-b="play" aria-pressed="false"><span class="hb-play-i" aria-hidden="true">▶</span><span class="hb-play-l"></span></button>
+    <div style="min-width:0"><div class="hb-title"></div><div class="hb-phase"></div><div class="hb-time"></div><div class="hb-bar"><i></i></div></div>
     <button type="button" class="icon-btn" data-b="next" aria-label="">›</button>
     <button type="button" class="btn" data-b="leave"></button>`;
   hud.addEventListener('click', (e) => {
     const b = e.target.closest('[data-b]')?.dataset.b;
     if (!b || !rec) return;
-    if (b === 'prev') setPhase(Math.max(1, phase - 1));
-    if (b === 'next') setPhase(Math.min(rec.battle.phases.length, phase + 1));
+    if (b === 'prev') { stop(); setPhase(Math.max(1, phase - 1)); }
+    if (b === 'next') { stop(); setPhase(Math.min(rec.battle.phases.length, phase + 1)); }
+    if (b === 'play') { playing ? stop() : play(rec); }
     if (b === 'leave') leave();
   });
   stageEl.append(hud);
@@ -51,14 +66,16 @@ export async function showBattle(r) {
   try { geo = await (await fetch(`geo/battles/${r.battle.geom}.geojson`)).json(); }
   catch { rec = null; return; }
   if (rec !== r) return; // another record was opened meanwhile
-  addArrowheads(geo);
+  addArrowheads(geo); addTroops(geo);
   map.addSource('battle', { type: 'geojson', data: geo });
+  map.addSource('battle-march', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
   addLayers(r);
   applyPhase();
 }
 
 export function hideBattle() {
-  cancelAnimationFrame(dashRaf);
+  stop(); cancelAnimationFrame(dashRaf); cancelAnimationFrame(marchRaf); cancelAnimationFrame(fadeRaf);
+  if (map.getSource('battle-march')) { for (const id of ['battle-march', 'battle-flash']) if (map.getLayer(id)) map.removeLayer(id); map.removeSource('battle-march'); }
   for (const id of LAYERS) if (map.getLayer(id)) map.removeLayer(id);
   if (map.getSource('battle')) map.removeSource('battle');
   if (rec && phase) { ctxCb.battleMood?.(false); }
@@ -82,6 +99,7 @@ export function enter(r) {
 
 export function leave() {
   if (!rec) return;
+  stop(); clearMarch();
   const r = rec;
   phase = 0; applyPhase(); ctxCb.onPhase?.(0);
   hud.hidden = true;
@@ -94,7 +112,8 @@ export function leave() {
 export function setPhase(n, opts = {}) {
   if (!rec) return;
   phase = n;
-  applyPhase();
+  fadeIn();
+  march(n);
   const ph = rec.battle.phases[n - 1];
   if (ph) {
     hud.hidden = false;
@@ -104,6 +123,7 @@ export function setPhase(n, opts = {}) {
     hud.querySelector('[data-b="prev"]').setAttribute('aria-label', t('battle.prev'));
     hud.querySelector('[data-b="next"]').setAttribute('aria-label', t('battle.next'));
     hud.querySelector('[data-b="leave"]').textContent = t('battle.leave');
+    syncPlay();
   }
   ctxCb.onPhase?.(n);
   ctxCb.sfx?.('phase');
@@ -181,8 +201,8 @@ function addLayers(r) {
   add({ id: 'battle-donga', type: 'line', filter: role('donga'), layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { 'line-color': '#9c7646', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 11, 0.8, 14, 3, 16, 9], 'line-dasharray': [1.5, 1] } });
   add({ id: 'battle-ridge', type: 'line', filter: role('ridge'), paint: { 'line-color': '#6e5434', 'line-width': 2.5, 'line-dasharray': [3, 2] } });
-  add({ id: 'battle-force', type: 'fill', filter: role('force'), paint: { 'fill-color': sideColour, 'fill-opacity': 0.42 } });
-  add({ id: 'battle-force-edge', type: 'line', filter: role('force'), paint: { 'line-color': sideColour, 'line-width': 2, 'line-dasharray': [1, 1] } });
+  add({ id: 'battle-force', type: 'fill', filter: role('force'), paint: { 'fill-color': sideColour, 'fill-opacity': 0.5 } });
+  add({ id: 'battle-force-edge', type: 'line', filter: role('force'), paint: { 'line-color': sideColour, 'line-width': 3, 'line-dasharray': [1, 1] } });
   add({ id: 'battle-laager', type: 'fill', filter: role('laager'), paint: { 'fill-color': sideColour, 'fill-opacity': 0.35 } });
   add({ id: 'battle-laager-edge', type: 'line', filter: role('laager'), paint: { 'line-color': '#1f3e6e', 'line-width': ['interpolate', ['linear'], ['zoom'], 13, 1.5, 16, 4] } });
   add({ id: 'battle-wagons', type: 'circle', filter: role('wagon'), minzoom: 14.5, paint: { 'circle-color': '#5b3d1e', 'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 14.5, 1.5, 16, 4], 'circle-stroke-color': '#e9dcbd', 'circle-stroke-width': 0.8 } });
@@ -190,20 +210,32 @@ function addLayers(r) {
   add({ id: 'battle-move-casing', type: 'line', filter: role('move'), layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { 'line-color': '#1a1209', 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 4, 16, 11] } });
   add({ id: 'battle-move', type: 'line', filter: role('move'), layout: { 'line-cap': 'round', 'line-join': 'round' },
-    paint: { 'line-color': sideColour, 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 2.5, 16, 7], 'line-dasharray': [3, 1.2] } });
+    paint: { 'line-color': sideColour, 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 3.5, 16, 9], 'line-dasharray': [3, 1.2] } });
   add({ id: 'battle-arrows', type: 'symbol', filter: role('arrow', 'fire-head'),
     layout: { 'icon-image': 'battle-arrow', 'icon-rotate': ['get', 'bearing'], 'icon-rotation-alignment': 'map', 'icon-pitch-alignment': 'map', 'icon-allow-overlap': true, 'icon-ignore-placement': true,
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 12, 0.6, 16, 1.4] },
-    paint: { 'icon-color': ['case', ['==', ['get', 'role'], 'fire-head'], '#ff6a1f', sideColour], 'icon-halo-color': '#1a1209', 'icon-halo-width': 1.2 } });
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 12, 0.85, 16, 1.9] },
+    paint: { 'icon-color': ['case', ['==', ['get', 'role'], 'fire-head'], '#ff7a1f', sideColour], 'icon-halo-color': '#fff7e6', 'icon-halo-width': 1.6 } });
+  // soldier figures standing in each force's position, coloured by side
+  add({ id: 'battle-troops', type: 'symbol', filter: role('troop'), minzoom: 12.5,
+    layout: { 'icon-image': 'battle-soldier', 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-pitch-alignment': 'viewport',
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 12.5, 0.32, 14, 0.55, 16, 0.95] },
+    paint: { 'icon-color': sideColour, 'icon-halo-color': '#fff7e6', 'icon-halo-width': 1.6 } });
   add({ id: 'battle-guns', type: 'symbol', filter: role('gun'), minzoom: 13.5,
-    layout: { 'icon-image': 'battle-gun', 'icon-allow-overlap': true, 'icon-size': ['interpolate', ['linear'], ['zoom'], 13.5, 0.5, 16, 1] },
-    paint: { 'icon-color': '#ffcf4d', 'icon-halo-color': '#1a1209', 'icon-halo-width': 1.5 } });
+    layout: { 'icon-image': 'battle-gun', 'icon-allow-overlap': true, 'icon-size': ['interpolate', ['linear'], ['zoom'], 13.5, 0.75, 16, 1.4] },
+    paint: { 'icon-color': '#ffd84d', 'icon-halo-color': '#1a1209', 'icon-halo-width': 2 } });
+  // marching figures and muzzle flashes of the simulation (separate source, drawn on top)
+  map.addLayer({ id: 'battle-flash', type: 'circle', source: 'battle-march', filter: ['==', ['get', 'k'], 'flash'],
+    paint: { 'circle-color': '#ffcf4d', 'circle-radius': ['get', 'r'], 'circle-opacity': ['get', 'o'], 'circle-blur': 0.6 } });
+  map.addLayer({ id: 'battle-march', type: 'symbol', source: 'battle-march', filter: ['==', ['get', 'k'], 'man'],
+    layout: { 'icon-image': 'battle-soldier', 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-pitch-alignment': 'viewport',
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 12, 0.45, 14, 0.7, 16, 1.15] },
+    paint: { 'icon-color': sideColour, 'icon-halo-color': '#fff7e6', 'icon-halo-width': 2 } });
   add({ id: 'battle-fords', type: 'symbol', filter: role('ford'),
     layout: { 'icon-image': 'battle-ford', 'icon-allow-overlap': true, 'icon-size': 0.8, 'text-field': ['get', getLangField()], 'text-font': ['Open Sans Italic'], 'text-size': 12, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-optional': true },
     paint: { 'icon-color': '#1f5f8f', 'text-color': '#1f4f78', 'text-halo-color': '#f2e8cf', 'text-halo-width': 1.4 } });
   add({ id: 'battle-labels', type: 'symbol', filter: ['all', role('label', 'area-label'), ['!=', ['get', 'name'], '']],
     layout: { 'text-field': ['get', getLangField()], 'text-font': ['case', ['in', ['get', 'labelFor'], ['literal', ['force', 'laager']]], ['literal', ['Open Sans Semibold']], ['literal', ['Open Sans Italic']]],
-      'text-size': ['interpolate', ['linear'], ['zoom'], 12, 11, 16, 16], 'text-max-width': 10, 'text-padding': 2 },
+      'text-size': ['interpolate', ['linear'], ['zoom'], 12, 12.5, 16, 18], 'text-max-width': 10, 'text-padding': 2 },
     paint: { 'text-color': ['case', ['in', ['get', 'labelFor'], ['literal', ['force', 'laager']]], ['match', ['get', 'side'], 'a', '#173a6b', 'b', '#7a2214', '#3d2f1e'], '#4a3a22'],
       'text-halo-color': '#f2e8cf', 'text-halo-width': 1.8 } });
   add({ id: 'battle-line-labels', type: 'symbol', filter: ['all', role('water', 'donga', 'ridge', 'move', 'fire'), ['!=', ['get', 'name'], '']],
@@ -221,24 +253,27 @@ export function relabel() {
 }
 
 /** Phase 0: the whole battle at once, faint. Phase n: earlier phases faint, phase n strong, later ones hidden. */
-function applyPhase() {
+function applyPhase(k = 1) {
   if (!map.getSource('battle')) return;
   const P = phase;
   const visible = P ? ['<=', ['get', 'phase'], P] : true;
+  // the current phase fades in from nothing (k: 0 → 1) while earlier phases stay faint
   const op = (strong, faint, overview) => P
-    ? ['case', ['==', ['get', 'phase'], 0], strong, ['==', ['get', 'phase'], P], strong, faint]
+    ? ['case', ['==', ['get', 'phase'], 0], strong, ['==', ['get', 'phase'], P], strong * k, faint]
     : ['case', ['==', ['get', 'phase'], 0], strong, overview];
   const filt = (id, base) => map.getLayer(id) && map.setFilter(id, P ? ['all', base, visible] : base);
   const roleF = (...roles) => ['in', ['get', 'role'], ['literal', roles]];
   filt('battle-force', roleF('force')); filt('battle-force-edge', roleF('force'));
   filt('battle-move', roleF('move')); filt('battle-move-casing', roleF('move')); filt('battle-fire', roleF('fire'));
   filt('battle-arrows', roleF('arrow', 'fire-head'));
+  filt('battle-troops', roleF('troop'));
+  if (map.getLayer('battle-troops')) map.setPaintProperty('battle-troops', 'icon-opacity', op(1, 0.35, 0.8));
   filt('battle-labels', ['all', roleF('label', 'area-label'), ['!=', ['get', 'name'], '']]);
   filt('battle-line-labels', ['all', roleF('water', 'donga', 'ridge', 'move', 'fire'), ['!=', ['get', 'name'], '']]);
   map.setPaintProperty('battle-move', 'line-opacity', op(1, 0.3, 0.75));
   map.setPaintProperty('battle-move-casing', 'line-opacity', op(0.55, 0.15, 0.4));
   map.setPaintProperty('battle-arrows', 'icon-opacity', op(1, 0.3, 0.75));
-  map.setPaintProperty('battle-force', 'fill-opacity', op(0.48, 0.16, 0.3));
+  map.setPaintProperty('battle-force', 'fill-opacity', op(0.58, 0.18, 0.34));
   map.setPaintProperty('battle-labels', 'text-opacity', op(1, 0.45, 0.85));
   map.setPaintProperty('battle-line-labels', 'text-opacity', op(1, 0.4, 0.8));
 }
@@ -255,4 +290,114 @@ function animateDashes() {
     else map.setPaintProperty('battle-move', 'line-dasharray', [3, 1.2]); // hold still afterwards (D19)
   };
   dashRaf = requestAnimationFrame(step);
+}
+
+// ---------------------------------------------------------------- simulation
+/** Soldier figures inside each force and laager polygon: a small formation, more for bigger areas. */
+function addTroops(fc) {
+  const out = [];
+  for (const f of fc.features) {
+    if (!['force', 'laager'].includes(f.properties.role) || f.geometry.type !== 'Polygon') continue;
+    const ring = f.geometry.coordinates[0];
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const [x, y] of ring) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+    const inside = (x, y) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const [xi, yi] = ring[i], [xj, yj] = ring[j]; if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) c = !c; } return c; };
+    const n = f.properties.role === 'laager' ? 6 : 5;
+    const pts = [];
+    for (let gy = 1; gy <= 3 && pts.length < n; gy++) for (let gx = 1; gx <= 4 && pts.length < n; gx++) {
+      const x = x0 + ((gx - 0.5 + (gy % 2) * 0.4) / 4) * (x1 - x0), y = y0 + ((gy - 0.5) / 3) * (y1 - y0);
+      if (inside(x, y)) pts.push([x, y]);
+    }
+    for (const c of pts) out.push({ type: 'Feature', geometry: { type: 'Point', coordinates: c }, properties: { role: 'troop', side: f.properties.side, phase: f.properties.phase ?? 0, name: '' } });
+  }
+  fc.features.push(...out);
+}
+
+function fadeIn() {
+  cancelAnimationFrame(fadeRaf);
+  if (reduceMotion.matches) { fadeK = 1; applyPhase(1); return; }
+  const t0 = performance.now();
+  const step = (now) => {
+    fadeK = Math.min(1, (now - t0) / FADE_MS);
+    applyPhase(0.08 + 0.92 * fadeK);
+    if (fadeK < 1) fadeRaf = requestAnimationFrame(step);
+  };
+  fadeRaf = requestAnimationFrame(step);
+}
+
+function clearMarch() {
+  cancelAnimationFrame(marchRaf);
+  map?.getSource('battle-march')?.setData({ type: 'FeatureCollection', features: [] });
+}
+
+/** Figures march along this phase's movement arrows; guns and fire lines flash. Ends still (D19). */
+function march(n) {
+  clearMarch();
+  if (!geo || !n) return;
+  const lines = geo.features.filter(f => f.properties.phase === n && f.properties.role === 'move' && f.geometry.type === 'LineString');
+  const fires = geo.features.filter(f => f.properties.phase === n && (f.properties.role === 'fire' || f.properties.role === 'gun'));
+  const paths = lines.map(f => {
+    const c = f.geometry.coordinates, k = Math.cos((c[0][1] * Math.PI) / 180), seg = [0];
+    for (let i = 1; i < c.length; i++) seg.push(seg[i - 1] + Math.hypot((c[i][0] - c[i - 1][0]) * k, c[i][1] - c[i - 1][1]));
+    return { c, seg, len: seg[seg.length - 1], side: f.properties.side };
+  });
+  const at = (p, d) => { let i = 1; while (i < p.seg.length - 1 && p.seg[i] < d) i++; const a = p.c[i - 1], b = p.c[i], u = (d - p.seg[i - 1]) / ((p.seg[i] - p.seg[i - 1]) || 1); return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]; };
+  const firePts = fires.map(f => f.geometry.type === 'Point' ? f.geometry.coordinates : f.geometry.coordinates[f.geometry.coordinates.length - 1]);
+  const frame = (prog, now) => {
+    const feats = [];
+    for (const p of paths) for (let i = 0; i < 5; i++) {
+      const q = Math.max(0, Math.min(1, prog - i * 0.07));
+      feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: at(p, q * p.len) }, properties: { k: 'man', side: p.side } });
+    }
+    if (prog < 1) firePts.forEach((c, i) => {
+      const w = Math.max(0, Math.sin(now / 160 + i * 1.7));
+      feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: c }, properties: { k: 'flash', r: 6 + 10 * w, o: 0.15 + 0.6 * w } });
+    });
+    map.getSource('battle-march')?.setData({ type: 'FeatureCollection', features: feats });
+  };
+  if (reduceMotion.matches) { frame(1, 0); return; }
+  const t0 = performance.now();
+  const step = (now) => {
+    const prog = Math.min(1, (now - t0) / MARCH_MS);
+    frame(prog, now);
+    if (prog < 1) marchRaf = requestAnimationFrame(step);
+  };
+  marchRaf = requestAnimationFrame(step);
+}
+
+/** Play the battle from the current phase (or the first) to the last, then stop. Only on the viewer's press. */
+export function play(r) {
+  if (!r?.battle) return;
+  const total = r.battle.phases.length;
+  const start = () => {
+    playing = true; syncPlay();
+    if (!phase || phase >= total) setPhase(1); else setPhase(phase);
+    const tick = () => {
+      if (!playing || !rec) return;
+      if (phase >= total) { stop(); return; }
+      setPhase(phase + 1);
+      playTimer = setTimeout(tick, PHASE_MS);
+    };
+    clearTimeout(playTimer); playTimer = setTimeout(tick, PHASE_MS);
+  };
+  if (rec?.id === r.id && phase) start();
+  else { enter(r); setTimeout(start, 400); }
+}
+
+export function stop() {
+  playing = false; clearTimeout(playTimer); syncPlay();
+}
+
+export function isPlaying() { return playing; }
+
+function syncPlay() {
+  if (!hud) return;
+  const b = hud.querySelector('[data-b="play"]'); if (!b) return;
+  b.setAttribute('aria-pressed', String(playing));
+  b.querySelector('.hb-play-i').textContent = playing ? '❚❚' : '▶';
+  b.querySelector('.hb-play-l').textContent = playing ? t('battle.pause') : t('battle.play');
+  hud.classList.toggle('playing', playing);
+  const bar = hud.querySelector('.hb-bar i');
+  if (bar && rec?.battle) bar.style.width = `${(phase / rec.battle.phases.length) * 100}%`;
+  document.body.classList.toggle('battle-sim', playing);
 }

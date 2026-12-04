@@ -325,7 +325,10 @@
     "tactical": "Tactical view",
     "phase_of": "Phase {n} of {m}",
     "prev": "Previous phase",
-    "next": "Next phase"
+    "next": "Next phase",
+    "play": "Play",
+    "pause": "Pause",
+    "play_full": "Play the battle"
   },
   "poi": {
     "kicker": "Point of interest",

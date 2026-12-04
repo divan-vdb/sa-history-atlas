@@ -140,8 +140,8 @@ function addRecordLayers() {
   map.addLayer({ id: 'rec-pins', type: 'symbol', source: 'records', filter: ['in', ['get', 'mk'], ['literal', ['point', 'site']]],
     layout: { 'icon-image': ['get', 'icon'], 'icon-anchor': 'bottom', 'icon-offset': [0, 2], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
       'icon-pitch-alignment': 'viewport', 'symbol-sort-key': ['get', 'prom'], 'symbol-z-order': 'source',
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.85, ['get', 'sz']], 8, ['*', 1.05, ['get', 'sz']]] },
-    paint: { 'icon-opacity': ['get', 'op'] } });
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 4, ['*', 1.05, ['get', 'sz']], 8, ['*', 1.3, ['get', 'sz']]] },
+    paint: { 'icon-opacity': ['min', 1, ['*', 1.15, ['get', 'op']]] } }); // bigger, brighter markers (owner, 4 Dec)
   map.addLayer(label('rec-labels-2', 2, 6.5));
   map.addLayer(label('rec-labels-1', 1, 5));
   map.addLayer(label('rec-labels-0', 0, 0));
@@ -209,7 +209,7 @@ const POI_ALWAYS = new Set(['nature', 'cave', 'archaeology', 'mountain']); // na
 function addPoiLayers() {
   map.addSource('poi', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
   map.addLayer({ id: 'poi-dots', type: 'symbol', source: 'poi', minzoom: 6.3,
-    layout: { 'icon-image': 'poi-diamond', 'icon-size': ['interpolate', ['linear'], ['zoom'], 6.3, 0.55, 10, 0.9], 'icon-allow-overlap': true,
+    layout: { 'icon-image': 'poi-diamond', 'icon-size': ['interpolate', ['linear'], ['zoom'], 6.3, 0.7, 10, 1.15], 'icon-allow-overlap': true,
       'symbol-sort-key': ['get', 'sort'],
       'text-field': ['step', ['zoom'], '', 8.6, ['get', 'label']], 'text-font': ['Open Sans Italic'], 'text-size': 11.5, 'text-offset': [0, 0.9], 'text-anchor': 'top', 'text-optional': true, 'text-max-width': 9 },
     paint: { 'icon-opacity': ['interpolate', ['linear'], ['zoom'], 6.3, 0.4, 7, 0.95], 'text-color': '#1d3550', 'text-halo-color': 'rgba(240,248,255,0.9)', 'text-halo-width': 1.5 } }, 'rec-pulse');
