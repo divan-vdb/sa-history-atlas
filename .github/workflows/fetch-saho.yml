@@ -1,0 +1,57 @@
+name: Fetch SAHO (dated events, places, biographies)
+
+# South African History Online through the routes SAHO documents for programs (Timeline API and
+# page JSON-LD), one request at a time. Output goes to saho-raw-<part> branches; scripts/build-saho.py
+# builds the atlas files. SAHO content is CC BY-NC-SA 4.0: credited and linked on every item.
+on:
+  workflow_dispatch:
+    inputs:
+      parts:
+        description: "Which parts (comma list: timeline,archives,places,people)"
+        default: "timeline,archives,places,people"
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-saho.yml
+
+permissions:
+  contents: write
+
+jobs:
+  timeline:
+    if: github.event_name == 'push' || contains(github.event.inputs.parts, 'timeline')
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-saho.py timeline
+      - run: python3 scripts/fetch-saho.py archives
+      - name: Push saho-raw-timeline
+        if: always()
+        run: bash -c 'cd raw && git init -q -b saho-raw-timeline && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "SAHO timeline and archive list $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" saho-raw-timeline'
+
+  places:
+    needs: timeline
+    if: always() && (github.event_name == 'push' || contains(github.event.inputs.parts, 'places'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-saho.py places
+      - name: Push saho-raw-places
+        if: always()
+        run: bash -c 'cd raw && git init -q -b saho-raw-places && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "SAHO places $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" saho-raw-places'
+
+  people:
+    needs: places
+    if: always() && (github.event_name == 'push' || contains(github.event.inputs.parts, 'people'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SAHO_MAX_SECONDS: "19800"
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-saho.py people
+      - name: Push saho-raw-people
+        if: always()
+        run: bash -c 'cd raw && git init -q -b saho-raw-people && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "SAHO biographies $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" saho-raw-people'

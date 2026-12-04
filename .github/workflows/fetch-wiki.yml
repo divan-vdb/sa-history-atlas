@@ -1,0 +1,26 @@
+name: Fetch Wikipedia source text
+
+# Wikitext (with references) for the owner's reading list, every battle, heritage lists, cemeteries,
+# mountains, floods, shipwrecks and every town on the map. Research input only (plan D7).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-wiki.yml
+      - scripts/fetch-wiki.py
+      - docs/owner-links.md
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-wiki.py
+      - name: Push wiki-raw
+        if: always()
+        run: bash -c 'cd raw && git init -q -b wiki-raw && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "Wikipedia source text $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" wiki-raw'

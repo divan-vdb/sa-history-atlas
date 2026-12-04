@@ -74,6 +74,8 @@ CLASSES = {
  "university": ["Q3918"],
  "stadium": ["Q483110"],
  "historic-house": ["Q3947", "Q16560", "Q1802963", "Q41176"],  # house, palace, mansion, building
+ "cemetery": ["Q39614", "Q1707610", "Q19817101", "Q173387"],   # cemetery, war cemetery, burial ground (mass grave), grave
+ "mountain": ["Q46831", "Q8502", "Q207326", "Q1595289"],     # mountain range, mountain, summit, mountain peak
 }
 
 Q_CLASS = """
