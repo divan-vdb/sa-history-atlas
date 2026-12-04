@@ -1,0 +1,2 @@
+sitemap https://www.sahistory.org.za/sitemap.xml?page=8: not well-formed (invalid token): line 14538, column 67
+sitemap: 102978 URLs from 54 sitemap files
