@@ -14,6 +14,12 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Storylines: forward and back options | ✅ Back/Forward bar on the map and in the panel; current step highlighted | `js/story.js`, `js/panels.js` |
+| All storyline headings and boxes bright red | ✅ | `css/atlas.css` |
+| A secondary insight box (like the Laingsburg gauge) on most major points | ✅ for opened records (battles, sites, people, laws, events with figures) and for towns and points with pictures or facts | `js/insight.js` |
+| Main categories as a pop-up widget at the top left that appears and disappears | ✅ | `js/catwidget.js` |
+| Battles: a simulation option that plays out events with fading animations, soldier figures, bigger and brighter markers | ✅ for battles with a battle plan (Ncome, Blaauwberg); 📋 battle plans for the other battles so they can be played; markers bigger and brighter everywhere | `js/battle.js` |
+| Headshots of all people, credited to authors and photographers | ✗ not done: the site does not show photos of real people (copied or linked); illustrated tokens stay, and cards link to each person's page with its photos and credits | |
 | Donate button that pays into the owner's bank account | ⚙ built, waiting for the owner's payment link: "Support the atlas" in the top bar and About panel, hidden until `DONATE_URL` is set. The site never shows bank details; the link comes from a provider such as PayFast (individual account) or GitHub Sponsors | `js/config.js`, `index.html` |
 | Scan and verify lists of lesser-known milestones and "untold" stories | ✅ two lists checked item by item; 28 records, corrections on the cards, a verdict table in the progress log (S1e) | `docs/03-progress-log.md` |
 | Re-plan the build (much bigger than anticipated) | ✅ master plan v3: six tracks, D27–D38 | `docs/01-master-plan.md` |
@@ -31,7 +37,7 @@
 | Prominent mountain areas | ✅ D33: 24 ranges, 31 peaks | `geo/mountains.geojson` |
 | Famous cemeteries | 🔎 4 curated records (Heroes' Acre Pretoria, Braamfontein, Avalon, Tana Baru) + 5 points of interest; 📋 Thomas Nkobi, Westpark, Maitland, camp cemeteries, kramats | `data/sites.json`, `geo/poi.geojson` |
 | Interesting facts for every province (e.g. Brits' cloned cow; the Hertzoggie on J.B.M. Hertzog) | ✅ D37 mechanism + first 2 facts; 1,593 town cards with their Wikipedia openings. 📋 many more | `data/facts.json` |
-| All military battles listed and illustrated in detail (List of battles in South Africa) | 🔎 D38: every battle article fetched (wiki-raw); 📋 records era by era, battle plans for the major ones | Track D |
+| All military battles listed and illustrated in detail (List of battles in South Africa) | 🔎 D38: 9 battle records added on 4 Dec (Italeni, Maqongqo, Boomplaats, Bronkhorstspruit, Majuba, Chieveley, Colenso, Spioenkop, Leliefontein); every battle article fetched (wiki-raw); 📋 the rest era by era, battle plans for the major ones | Track D |
 | The owner's reading list (80+ Wikipedia articles: first contacts, Afrikaners, republics, Boer War commanders, Union politics, heritage) | 🔎 all fetched with references; 📋 records era by era | `docs/owner-links.md` |
 | Scrape SAHO timelines, biographies, places, archives | 🔎 D36: 3,517 timeline events now in the calendar; address list of 61,395 pages built (sitemap host bug fixed); places and biographies being fetched. D36: through SAHO's documented API and JSON-LD, credited, CC BY-NC-SA; archives listed and linked only (mostly others' copyright). Owner notified SAHO by letter (4 Dec) | `scripts/fetch-saho.py` |
 | Battle strategic layout (e.g. Blood River/Ncome): order of events, where each side stood and advanced from, incidents, day or night, casualties both sides, duration, weather, cause of the war, negotiations first, who was on which side of the river | ✅ D25 first two: Blood River/Ncome and Blaauwberg (battle plan in the dossier + tactical overlay on the map, five phases each). 📋 the other battles one by one (template ready) | `js/battle.js`, `scripts/build-battles.py`, `geo/battles/` |
@@ -159,3 +165,4 @@
 17. 4 Dec, 11:50 · SAHO letter sent (owner). Continue scouring Wikipedia. Scan and verify a list of lesser-known milestones (wine 1659 to the 2024 GNU).
 18. 4 Dec, 11:51 · A second list: Boer War on film, Gandhi's corps, blockhouses, Project Coast, Vela, enrichment, Vlakplaas, inventions, Hamilton Naki, Just Nuisance, radio and TV, Huberta, Wonderboom.
 19. 4 Dec, 11:53 · A donate button paying into the owner's bank account; add interesting information from the UNIDIR Project Coast study.
+20. 4 Dec, 15:38 · Storylines with forward and back; storyline headings and boxes bright red; an insight box like Laingsburg's on most major points; a categories pop-up at the top left; battle simulation with fading animations, soldier figures, bigger and brighter markers; headshots of all people with credits (declined: no photos of real people).

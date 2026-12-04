@@ -11,6 +11,7 @@
 | 1c | Cinematic redesign, battle plans, points of interest (D24–D26) | 🔄 first pass live | 2026-12-04 | In-game look, wider dossier, red timeline handle, emblem pins, ambient sound (off by default), credits and Contribute; battle plans for Blood River/Ncome and Blaauwberg; 1,535 points of interest in every province; open-licence images |
 | 1d | Re-plan v3 + first pieces of the bigger build (D27–D38) | 🔄 in progress | 2026-12-04 | Master plan v3 (tracks A–F). Built: plainer type, full month names, calendar of days, storylines (Chris Hani), sea and currents, ships of 1652, Laingsburg flood with depth gauge, town outlines 1975–2020, town cards, mountains, foliage, facts, cemeteries. Pipelines running: SAHO, Wikipedia text |
 | 1e | Owner's two lists of "untold" stories checked; Project Coast; Support button | ✅ live | 2026-12-04 | 28 new records checked against sources, with corrections on the cards where popular versions are wrong; Project Coast from the UNIDIR study; 16 town facts; field notes can be marked as claims; Support button ready, waiting for the owner's payment link |
+| 1f | Storyline controls, categories widget, insight boxes, battle simulation; SAHO places; 7 battles | ✅ live | 2026-12-04 | Back/Forward for storylines (bright red); categories pop-up at top left; on-map insight box for opened markers; Play the battle (Ncome, Blaauwberg); 800 SAHO places + 259 town links; Boomplaats, Bronkhorstspruit, Majuba, Chieveley, Colenso, Spioenkop, Leliefontein |
 | 2 | Art direction & era skins | ⬜ | | Now builds on the board look (D17) and the war-table theme (D24) |
 | 3–23 | (see plan §10) | ⬜ | | |
 
@@ -59,6 +60,19 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ---
 
 ## Session notes
+
+### S1f · 2026-12-04, 14:06 onwards · SAHO places, seven battles, and the owner's 15:38 requests
+**Built** (commits `82ddf99` to `095676f`)
+- **SAHO places:** `scripts/build-saho.py` turns SAHO's place pages into **800 points of interest** (`geo/saho-places.geojson`; name, position and link only; credited CC BY-NC-SA 4.0; "From SAHO · not yet verified"; SAHO's positions can be approximate and the card says so; 367 pages had latitude and longitude swapped and were corrected) and **259 town-card links** ("Read on SAHO", `data/saho-links.json`). A stale run of the old workflow, which would have overwritten the places branch with an empty one, was force-cancelled. SAHO credited in `assets/CREDITS.json`.
+- **Seven battles from the owner's list** as records: Boomplaats (1848), Bronkhorstspruit (1880), Majuba (1881), the Chieveley armoured train (1899), Colenso (1899), Spioenkop (1900), Leliefontein (1900). Disputed figures show as estimates with the differences on the card (Spioenkop losses, Colenso guns lost, Bronkhorstspruit Boer strength).
+- **Storylines (owner 15:38):** Back and Forward on a bar over the map and in the panel; the step the viewer is on is highlighted; all storyline headings, boxes, the hero and the "Follow the storyline" buttons in bright red.
+- **Categories widget (owner 15:38):** a button at the map's top left opens and closes a pop-up of the 21 categories with colour, emblem, the number of markers on the map at this date, and an "only" shortcut; it follows the same filters as Layers.
+- **Insight box (owner 15:38):** like the Laingsburg depth gauge, a second box on the map for the opened marker: the two sides of a battle (commanders, strength, losses), key figures marked est. or 1 source, a site's life (opened, declared, today), a person's dates, the image with its credit, "sources differ" count, the storyline (red) and up to three connections. Towns and points of interest with a picture or facts get one too. On phones it opens folded.
+- **Battle simulation (owner 15:38):** "Play the battle" in the battle plan and on the battle bar: phases play in order with fades, soldier figures stand in each force and march along the movement arrows, guns and fire lines flash, a progress bar runs; Pause, Back and Forward at any time; it stops after the last phase and starts only on the viewer's press (D19). Battlefield markers bigger and brighter; record pins and points of interest about 25% bigger and brighter across the map. Works for battles with a battle plan (Blood River/Ncome, Blaauwberg).
+- **Headshots (owner 15:38): not done.** The site does not show photos of real people, copied or linked; people keep their illustrated tokens and each card links to the person's own page, where photos and their credits are.
+- Checked in headless Chrome at desktop and phone sizes, English and Afrikaans: storyline Back/Forward, categories widget, insight boxes (Ncome, Avalon), the simulation (Ncome, Blaauwberg). Data validates; 12 engine test groups pass.
+
+**Not done yet (next):** battle plans (tactical overlays with sourced phases) for the seven new battles and the other big ones, so each can be played; SAHO biographies into the people register (job running; check scheduled for 19:20 SA time); the remaining ~14,000 SAHO dated-event pages; more province facts and cemeteries; the owner's decisions on the donate link and on extending past 2023.
 
 ### S1e · 2026-12-04, 11:50 onwards · The owner's two lists of "untold" stories, Project Coast, Support button
 **Built** (commits `f169ae0`, `81217dc`)
