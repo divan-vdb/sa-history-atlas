@@ -514,5 +514,13 @@
     "ended_by": "Het beëindig",
     "influenced": "Beïnvloed deur",
     "related": "Verwant aan"
+  },
+  "catw": {
+    "button": "Kategorieë {n}/{m}",
+    "title": "Kategorieë op die kaart",
+    "count_title": "Merkers van hierdie kategorie op die kaart op hierdie datum",
+    "only": "Wys net hierdie kategorie",
+    "only_short": "net",
+    "foot": "Getalle wys hoeveel merkers van elke kategorie op hierdie datum op die kaart is. Al die laagopsies is onder Lae."
   }
 }

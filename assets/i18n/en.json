@@ -514,5 +514,13 @@
     "ended_by": "Ended",
     "influenced": "Influenced by",
     "related": "Related to"
+  },
+  "catw": {
+    "button": "Categories {n}/{m}",
+    "title": "Categories on the map",
+    "count_title": "Markers of this category on the map at this date",
+    "only": "Show only this category",
+    "only_short": "only",
+    "foot": "Numbers show how many markers of each category are on the map at this date. The full layer options are under Layers."
   }
 }

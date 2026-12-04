@@ -1,7 +1,8 @@
 // Boot, shared state and URL hash (#y1891-12/site-paardekraal-monument/af).
 import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
-import { eventTimes } from './lifecycle.js';
+import { eventTimes, visualState } from './lifecycle.js';
+import { initCatWidget, render as renderCatWidget } from './catwidget.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
@@ -161,6 +162,7 @@ async function loadGeo() {
 // ---------------------------------------------------------------- actions
 function refresh() {
   mapView.update(db.mapRecords, state);
+  renderCatWidget();
   timeline?.render();
   writeHash();
 }
@@ -299,6 +301,16 @@ async function boot() {
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),
     permalink,
+  });
+  initCatWidget(document.querySelector('.stage'), state, () => { renderFilters(); savePrefs(); refresh(); }, () => {
+    // markers of each category on the map at the current date (whatever the filters say)
+    const n = {};
+    for (const r of db.mapRecords) {
+      if (!r.loc || r.kind === 'appearance') continue;
+      if (!visualState(r, state.t, { mode: state.mode, lang: state.lang })) continue;
+      for (const c of r.cats) n[c] = (n[c] ?? 0) + 1;
+    }
+    return n;
   });
   initFilters(document.getElementById('filters'), state, () => {
     mapView.setReference(state.ref);
