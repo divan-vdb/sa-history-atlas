@@ -1,0 +1,35 @@
+name: Scan registers, pass 2 (retries and owner topics)
+
+# Retries the register queries that timed out in pass 1 in smaller pieces and adds the kinds of
+# topic the owner asked for (police, bombings, floods, parks, legends, trials, inventions ...).
+# Output goes to the `registers-raw-2` branch. Wikidata is a starting map only (D7).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-registers-pass2.yml
+      - scripts/fetch-registers-pass2.py
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Wikidata
+        run: python3 scripts/fetch-registers-pass2.py
+      - name: Commit to the registers-raw-2 branch
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp -r raw /tmp/out/ 2>/dev/null || true
+          cd /tmp/out
+          git init -q -b registers-raw-2
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Raw register scan, pass 2 (starting map only; not verified).\nSee raw/registers2/log.txt.\n' > README.md
+          git add -A && git commit -q -m "Raw register scan pass 2 $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" registers-raw-2
