@@ -133,6 +133,20 @@ def main(raw_dirs):
                 "status": "on-map" if rec else "listed", "record": rec,
             }.items() if v not in (None, [], "")}
 
+    # people on the map that no Wikidata query returned (e.g. William Anderson Soga): add them from the records
+    seen = {p.get("record") for p in people.values()}
+    data = os.path.join(ROOT, "data")
+    for fname in json.load(open(os.path.join(data, "index.json")))["files"]:
+        for r in json.load(open(os.path.join(data, fname))):
+            if r["kind"] != "person" or r["id"] in seen: continue
+            key = wiki_key(r.get("portrait_link"))
+            people["rec:" + r["id"]] = {k: v for k, v in {
+                "qid": None, "name": r["title"], "name_af": r.get("i18n", {}).get("af", {}).get("title"),
+                "born": (r.get("born") or {}).get("date"), "died": (r.get("died") or {}).get("date"),
+                "born_place": (r.get("born") or {}).get("place"), "enwiki": r.get("portrait_link"), "sl": 0,
+                "reasons": ["atlas-record"], "priority": priority(0, key), "status": "on-map", "record": r["id"],
+            }.items() if v not in (None, [], "")}
+
     order = lambda e: (-e["sl"], e["name"])
     P = sorted(people.values(), key=order)
     T = sorted(topics.values(), key=order)

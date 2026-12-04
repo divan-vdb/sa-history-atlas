@@ -1,201 +1,210 @@
 {
- "people": 21220,
- "topics": 1767,
+ "people": 22920,
+ "topics": 9218,
  "people_by_status": {
-  "on-map": 16,
-  "listed": 21204
+  "on-map": 18,
+  "listed": 22902
  },
  "topics_by_status": {
-  "listed": 1757,
-  "on-map": 10
+  "listed": 9199,
+  "on-map": 19
  },
  "people_by_priority": {
-  "A": 98,
-  "B": 781,
-  "C": 5012,
-  "D": 15329
+  "A": 118,
+  "B": 850,
+  "C": 5379,
+  "D": 16573
  },
  "topics_by_priority": {
-  "A": 11,
-  "B": 50,
-  "C": 366,
-  "D": 1340
+  "A": 57,
+  "B": 392,
+  "C": 2413,
+  "D": 6356
  },
  "people_by_reason": {
   "born-in-sa": 12892,
   "citizen": 16454,
   "died-in-sa": 3458,
+  "educated-in-sa": 4591,
+  "office": 1665,
+  "party-member": 1164,
   "residence-sa": 464,
-  "ethnic-group-sa": 30
+  "member-of-sa-org": 144,
+  "ethnic-group-sa": 30,
+  "atlas-record": 2
  },
  "top_occupations": [
   [
    "cricketer",
-   2655
-  ],
-  [
-   "rugby union player",
-   2141
+   2671
   ],
   [
    "politician",
-   2098
+   2670
+  ],
+  [
+   "rugby union player",
+   2193
   ],
   [
    "writer",
-   1416
+   1521
   ],
   [
    "association football player",
-   1385
+   1387
   ],
   [
    "actor",
-   1168
-  ],
-  [
-   "journalist",
-   478
-  ],
-  [
-   "singer",
-   456
+   1190
   ],
   [
    "university teacher",
-   451
+   659
+  ],
+  [
+   "journalist",
+   534
+  ],
+  [
+   "singer",
+   461
   ],
   [
    "athletics competitor",
-   449
+   454
   ],
   [
    "film actor",
-   423
+   429
   ],
   [
    "musician",
-   400
-  ],
-  [
-   "poet",
-   390
+   408
   ],
   [
    "businessperson",
-   369
+   404
+  ],
+  [
+   "poet",
+   403
   ],
   [
    "military personnel",
-   339
+   349
   ],
   [
    "swimmer",
-   321
-  ],
-  [
-   "composer",
-   267
-  ],
-  [
-   "botanist",
-   267
+   336
   ],
   [
    "lawyer",
-   266
+   326
   ],
   [
-   "television actor",
-   266
+   "diplomat",
+   298
   ],
   [
-   "painter",
-   257
-  ],
-  [
-   "artist",
-   252
-  ],
-  [
-   "tennis player",
-   250
-  ],
-  [
-   "film director",
-   246
-  ],
-  [
-   "sport cyclist",
-   225
-  ],
-  [
-   "anti-apartheid activist",
-   223
-  ],
-  [
-   "minister",
-   208
-  ],
-  [
-   "field hockey player",
-   204
-  ],
-  [
-   "physician",
-   182
-  ],
-  [
-   "judge",
-   179
+   "botanist",
+   290
   ],
   [
    "researcher",
-   179
+   281
+  ],
+  [
+   "composer",
+   277
+  ],
+  [
+   "television actor",
+   270
+  ],
+  [
+   "artist",
+   267
+  ],
+  [
+   "painter",
+   267
+  ],
+  [
+   "film director",
+   261
+  ],
+  [
+   "minister",
+   253
+  ],
+  [
+   "tennis player",
+   252
+  ],
+  [
+   "sport cyclist",
+   228
+  ],
+  [
+   "anti-apartheid activist",
+   227
+  ],
+  [
+   "physician",
+   220
+  ],
+  [
+   "field hockey player",
+   206
+  ],
+  [
+   "judge",
+   199
   ],
   [
    "activist",
-   176
+   194
   ],
   [
    "screenwriter",
-   174
+   183
+  ],
+  [
+   "academic",
+   181
   ],
   [
    "golfer",
    172
   ],
   [
-   "diplomat",
-   170
-  ],
-  [
-   "songwriter",
-   165
+   "photographer",
+   171
   ],
   [
    "model",
-   163
+   168
+  ],
+  [
+   "songwriter",
+   168
   ],
   [
    "boxer",
    163
   ],
   [
-   "photographer",
+   "botanical collector",
    162
   ],
   [
-   "botanical collector",
-   154
-  ],
-  [
-   "academic",
-   144
-  ],
-  [
    "engineer",
-   141
+   160
+  ],
+  [
+   "historian",
+   149
   ],
   [
    "association football coach",
@@ -203,81 +212,113 @@
   ],
   [
    "novelist",
-   126
+   137
   ],
   [
-   "stage actor",
-   113
+   "jurist",
+   127
   ],
   [
-   "Christian minister",
-   113
-  ],
-  [
-   "historian",
-   112
+   "teacher",
+   127
   ],
   [
    "entrepreneur",
-   112
-  ],
-  [
-   "record producer",
-   112
+   123
   ],
   [
    "architect",
-   112
+   121
+  ],
+  [
+   "stage actor",
+   116
+  ],
+  [
+   "Christian minister",
+   116
   ],
   [
    "sculptor",
-   111
+   115
+  ],
+  [
+   "record producer",
+   115
+  ],
+  [
+   "Catholic priest",
+   114
+  ],
+  [
+   "author",
+   113
   ],
   [
    "athlete",
    109
   ],
   [
-   "teacher",
-   105
-  ],
-  [
-   "amateur wrestler",
-   102
-  ],
-  [
-   "author",
-   99
-  ],
-  [
-   "film producer",
-   97
-  ],
-  [
-   "military officer",
-   96
-  ],
-  [
-   "Catholic priest",
-   95
-  ],
-  [
-   "trade unionist",
-   93
+   "zoologist",
+   106
   ],
   [
    "entomologist",
-   92
+   106
+  ],
+  [
+   "film producer",
+   105
+  ],
+  [
+   "trade unionist",
+   105
   ]
  ],
  "topic_classes": [
+  [
+   "settlement",
+   1612
+  ],
+  [
+   "town",
+   1443
+  ],
+  [
+   "endemic-species",
+   740
+  ],
+  [
+   "protected-area",
+   475
+  ],
+  [
+   "military-unit",
+   475
+  ],
+  [
+   "legal-case",
+   390
+  ],
+  [
+   "sports-event",
+   338
+  ],
   [
    "mountain-pass",
    256
   ],
   [
+   "sports-team",
+   253
+  ],
+  [
    "mine",
    253
+  ],
+  [
+   "nature-reserve",
+   251
   ],
   [
    "dam",
@@ -288,12 +329,76 @@
    199
   ],
   [
+   "organisation",
+   171
+  ],
+  [
+   "temple",
+   157
+  ],
+  [
+   "airport",
+   151
+  ],
+  [
+   "church",
+   151
+  ],
+  [
+   "literary-work-by-sa-author",
+   144
+  ],
+  [
    "museum",
    132
   ],
   [
+   "stadium",
+   130
+  ],
+  [
+   "school",
+   123
+  ],
+  [
+   "hospital",
+   111
+  ],
+  [
+   "radio-station",
+   107
+  ],
+  [
+   "made-by-sa-manufacturer",
+   103
+  ],
+  [
+   "village",
+   100
+  ],
+  [
+   "archaeological-site",
+   94
+  ],
+  [
+   "literary-work-from-sa",
+   84
+  ],
+  [
+   "attack",
+   83
+  ],
+  [
    "battle",
    80
+  ],
+  [
+   "monument",
+   78
+  ],
+  [
+   "railway-station",
+   71
   ],
   [
    "university",
@@ -302,6 +407,10 @@
   [
    "newspaper",
    60
+  ],
+  [
+   "national-team",
+   57
   ],
   [
    "lighthouse",
@@ -320,6 +429,14 @@
    46
   ],
   [
+   "memorial",
+   46
+  ],
+  [
+   "power-station",
+   45
+  ],
+  [
    "bridge",
    40
   ],
@@ -336,16 +453,40 @@
    27
   ],
   [
+   "national-park",
+   25
+  ],
+  [
    "massacre",
    23
+  ],
+  [
+   "murder",
+   20
   ],
   [
    "disaster",
    19
   ],
   [
+   "city",
+   18
+  ],
+  [
    "protest",
    18
+  ],
+  [
+   "television-station",
+   18
+  ],
+  [
+   "skyscraper",
+   17
+  ],
+  [
+   "military-base",
+   17
   ],
   [
    "synagogue",
@@ -353,6 +494,14 @@
   ],
   [
    "treaty",
+   12
+  ],
+  [
+   "prison",
+   12
+  ],
+  [
+   "mosque",
    12
   ],
   [
@@ -366,6 +515,14 @@
   [
    "siege",
    9
+  ],
+  [
+   "flood",
+   9
+  ],
+  [
+   "food-or-drink-from-sa",
+   8
   ],
   [
    "rebellion",
@@ -396,6 +553,10 @@
    5
   ],
   [
+   "trial",
+   5
+  ],
+  [
    "riot",
    5
   ],
@@ -408,11 +569,35 @@
    5
   ],
   [
+   "earthquake",
+   4
+  ],
+  [
+   "fire",
+   4
+  ],
+  [
    "peace-treaty",
    4
   ],
   [
+   "tower",
+   4
+  ],
+  [
+   "law-enforcement-agency",
+   4
+  ],
+  [
+   "national-symbol",
+   3
+  ],
+  [
    "colony",
+   3
+  ],
+  [
+   "wildfire",
    3
   ],
   [
@@ -420,11 +605,27 @@
    2
   ],
   [
+   "police",
+   2
+  ],
+  [
    "epidemic",
    1
   ],
   [
+   "tropical-cyclone",
+   1
+  ],
+  [
+   "world-heritage-site",
+   1
+  ],
+  [
    "diamond",
+   1
+  ],
+  [
+   "storm",
    1
   ],
   [
