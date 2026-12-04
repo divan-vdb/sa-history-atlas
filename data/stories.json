@@ -1,0 +1,373 @@
+[
+ {
+  "id": "story-hani-assassination",
+  "title": "The assassination of Chris Hani: plot, killing and aftermath",
+  "title_af": "Die sluipmoord op Chris Hani: komplot, moord en nadraai",
+  "summary": "How two men planned to kill the most popular leader after Mandela in order to plunge the country into chaos at the height of the negotiations, how they were caught within days, why the Truth Commission refused them amnesty, and how the killing hastened the very election it was meant to stop.",
+  "summary_af": "Hoe twee mans beplan het om die gewildste leier ná Mandela dood te maak om die land op die hoogtepunt van die onderhandelinge in chaos te dompel, hoe hulle binne dae gevang is, waarom die Waarheidskommissie hulle amnestie geweier het, en hoe die moord juis die verkiesing verhaas het wat dit moes keer.",
+  "records": [
+   "evt-1993-hani-assassinated",
+   "evt-1993-hani-arrests",
+   "evt-1993-mandela-hani-address",
+   "evt-1993-hani-funeral",
+   "evt-1993-election-date-set",
+   "evt-1993-hani-verdict",
+   "evt-1995-death-penalty-abolished",
+   "evt-1999-hani-amnesty-refused",
+   "evt-2022-walus-parole",
+   "per-chris-hani"
+  ],
+  "cast": [
+   {
+    "name": "Chris Hani",
+    "role": "General Secretary of the SACP and former MK chief of staff; the target",
+    "role_af": "Hoofsekretaris van die SAKP en voormalige MK-stafhoof; die teiken",
+    "record": "per-chris-hani"
+   },
+   {
+    "name": "Janusz Waluś",
+    "role": "Polish immigrant (in South Africa from 1981) with far-right views; fired the shots",
+    "role_af": "Poolse immigrant (sedert 1981 in Suid-Afrika) met verregse sienings; het die skote afgevuur",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-wiki-walus"
+    ]
+   },
+   {
+    "name": "Clive Derby-Lewis",
+    "role": "Founder member of the Conservative Party, member of the President's Council; planned the killing and supplied the pistol",
+    "role_af": "Stigterslid van die Konserwatiewe Party, lid van die Presidentsraad; het die moord beplan en die pistool verskaf",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-trc-v6-hani-challenge"
+    ]
+   },
+   {
+    "name": "Gaye Derby-Lewis",
+    "role": "His wife; had the list of names drawn up; acquitted",
+    "role_af": "Sy vrou; het die lys name laat opstel; vrygespreek",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "name": "Arthur Kemp",
+    "role": "Journalist who shortened the list for Gaye Derby-Lewis",
+    "role_af": "Joernalis wat die lys vir Gaye Derby-Lewis verkort het",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "name": "Margareta (Retha) Harmse",
+    "role": "Neighbour who noted the car and called the police",
+    "role_af": "Buurvrou wat die motor raakgesien en die polisie gebel het",
+    "src": [
+     "src-wiki-hani-assassination"
+    ]
+   },
+   {
+    "name": "Nelson Mandela",
+    "role": "ANC president; appealed for calm",
+    "role_af": "ANC-president; het om kalmte gepleit",
+    "record": "per-nelson-mandela"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1990-02-02",
+    "title": "The ANC and SACP are unbanned",
+    "title_af": "Die ANC en SAKP word ontban",
+    "text": "With the liberation movements legal again, Conservative Party leaders began to speak of a 'third freedom struggle' against a negotiated handover; the party adopted a mobilisation plan in March 1993.",
+    "text_af": "Met die bevrydingsbewegings weer wettig, het leiers van die Konserwatiewe Party begin praat van 'n 'derde vryheidstryd' teen 'n onderhandelde oorhandiging; die party het in Maart 1993 'n mobiliseringsplan aanvaar.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1993-02",
+    "title": "The decision",
+    "title_af": "Die besluit",
+    "text": "Waluś visited Derby-Lewis in December 1992 and again in February 1993; during the February visit the two decided that Hani should be shot.",
+    "text_af": "Waluś het Derby-Lewis in Desember 1992 en weer in Februarie 1993 besoek; tydens die besoek in Februarie het die twee besluit dat Hani geskiet moet word.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1993-03",
+    "title": "The list of names",
+    "title_af": "Die lys name",
+    "text": "Gaye Derby-Lewis had the journalist Arthur Kemp shorten a list of names, she said for articles on politicians' lifestyles. Derby-Lewis gave it to Waluś, who numbered it: Mandela first, Joe Slovo second, Hani third. The Amnesty Committee found it was a hit list.",
+    "text_af": "Gaye Derby-Lewis het die joernalis Arthur Kemp 'n lys name laat verkort, glo vir artikels oor politici se leefstyl. Derby-Lewis het dit aan Waluś gegee, wat dit genommer het: Mandela eerste, Joe Slovo tweede, Hani derde. Die Amnestiekomitee het bevind dit was 'n trefferlys.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1993-03",
+    "title": "The pistol and silencer",
+    "title_af": "Die pistool en knaldemper",
+    "text": "Derby-Lewis obtained an unlicensed Z88 pistol through an old acquaintance, Faan Venter, and another friend, Keith Darrel, had a silencer fitted in Cape Town. On 6 April he handed Waluś the pistol, the silencer and subsonic ammunition.",
+    "text_af": "Derby-Lewis het 'n ongelisensieerde Z88-pistool deur 'n ou kennis, Faan Venter, bekom, en 'n ander vriend, Keith Darrel, het in Kaapstad 'n knaldemper daarop laat aanbring. Op 6 April het hy die pistool, die knaldemper en subsoniese ammunisie aan Waluś oorhandig.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ],
+    "discrepancy": {
+     "text": "Wikipedia's account says the pistol had been stolen from the military and passed on through other people; the Amnesty Committee's decision names Faan Venter as the source.",
+     "text_af": "Wikipedia se weergawe sê die pistool is uit die weermag gesteel en deur ander mense aangegee; die Amnestiekomitee se beslissing noem Faan Venter as die bron.",
+     "src": [
+      "src-wiki-hani-assassination",
+      "src-trc-amnesty-hani"
+     ]
+    }
+   },
+   {
+    "n": 5,
+    "date": "1993-04-10",
+    "title": "The killing",
+    "title_af": "Die moord",
+    "loc": [
+     28.2625,
+     -26.2125
+    ],
+    "record": "evt-1993-hani-assassinated",
+    "text": "On Easter Saturday morning Waluś saw Hani drive to the shops without bodyguards, followed him home to Dawn Park and shot him in the driveway. Hani's fifteen-year-old daughter, Nomakhwezi, was with him.",
+    "text_af": "Op Paassaterdagoggend het Waluś gesien hoe Hani sonder lyfwagte winkel toe ry, hom huis toe na Dawn Park gevolg en hom in die oprit geskiet. Hani se vyftienjarige dogter, Nomakhwezi, was by hom.",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-wiki-hani-assassination"
+    ]
+   },
+   {
+    "n": 6,
+    "date": "1993-04-10",
+    "title": "Caught within the hour",
+    "title_af": "Binne die uur gevang",
+    "loc": [
+     28.2625,
+     -26.2125
+    ],
+    "record": "evt-1993-hani-arrests",
+    "text": "A neighbour, Margareta (Retha) Harmse, recognised the car and called the police; Waluś was stopped with the Z88 in his car. Clive Derby-Lewis was arrested on 17 April and Gaye Derby-Lewis on 21 April.",
+    "text_af": "'n Buurvrou, Margareta (Retha) Harmse, het die motor herken en die polisie gebel; Waluś is voorgekeer met die Z88 in sy motor. Clive Derby-Lewis is op 17 April gearresteer en Gaye Derby-Lewis op 21 April.",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-wiki-hani-assassination"
+    ]
+   },
+   {
+    "n": 7,
+    "date": "1993-04-13",
+    "title": "Mandela appeals for calm",
+    "title_af": "Mandela pleit om kalmte",
+    "loc": [
+     28.0473,
+     -26.2041
+    ],
+    "record": "evt-1993-mandela-hani-address",
+    "text": "Protests and violence spread. Mandela spoke to the nation on television, pointing out that it was an Afrikaner woman who had helped catch the killer, and asked for discipline.",
+    "text_af": "Betogings en geweld het versprei. Mandela het die nasie op televisie toegespreek, daarop gewys dat dit 'n Afrikanervrou was wat gehelp het om die moordenaar te vang, en om dissipline gevra.",
+    "src": [
+     "src-anc-mandela-130493",
+     "src-nmf-hani"
+    ]
+   },
+   {
+    "n": 8,
+    "date": "1993-04-19",
+    "title": "The funeral",
+    "title_af": "Die begrafnis",
+    "loc": [
+     27.9824,
+     -26.2349
+    ],
+    "record": "evt-1993-hani-funeral",
+    "text": "At the mass funeral Mandela said the best way to honour Hani was to make sure an election date was set.",
+    "text_af": "By die massabegrafnis het Mandela gesê die beste manier om Hani te eer, is om te sorg dat 'n verkiesingsdatum vasgestel word.",
+    "src": [
+     "src-nmf-hani"
+    ]
+   },
+   {
+    "n": 9,
+    "date": "1993-06",
+    "title": "The election date is fixed",
+    "title_af": "Die verkiesingsdatum word vasgestel",
+    "loc": [
+     28.237,
+     -26.124
+    ],
+    "record": "evt-1993-election-date-set",
+    "text": "The negotiators agreed on 27 April 1994 as election day. The killing meant to stop the transition had hastened it.",
+    "text_af": "Die onderhandelaars het op 27 April 1994 as verkiesingsdag ooreengekom. Die moord wat die oorgang moes keer, het dit verhaas.",
+    "src": [
+     "src-vice-hani",
+     "src-hansard-120593"
+    ]
+   },
+   {
+    "n": 10,
+    "date": "1993-10-14",
+    "title": "Convicted and sentenced to death",
+    "title_af": "Skuldig bevind en ter dood veroordeel",
+    "loc": [
+     28.0473,
+     -26.2041
+    ],
+    "record": "evt-1993-hani-verdict",
+    "text": "Waluś and Derby-Lewis were convicted of murder and sentenced to death; Gaye Derby-Lewis was acquitted.",
+    "text_af": "Waluś en Derby-Lewis is skuldig bevind aan moord en ter dood veroordeel; Gaye Derby-Lewis is vrygespreek.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "n": 11,
+    "date": "1995-06-06",
+    "title": "The death penalty falls",
+    "title_af": "Die doodstraf val weg",
+    "record": "evt-1995-death-penalty-abolished",
+    "text": "The Constitutional Court ruled the death penalty unconstitutional (S v Makwanyane); the two men were later resentenced to life imprisonment.",
+    "text_af": "Die Konstitusionele Hof het die doodstraf ongrondwetlik verklaar (S v Makwanyane); die twee mans is later tot lewenslange gevangenisstraf hervonnis.",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-dm-walus-2022"
+    ]
+   },
+   {
+    "n": 12,
+    "date": "1999-04-07",
+    "title": "Amnesty refused",
+    "title_af": "Amnestie geweier",
+    "loc": [
+     28.3208,
+     -26.1885
+    ],
+    "record": "evt-1999-hani-amnesty-refused",
+    "text": "The Amnesty Committee found that the Conservative Party had not authorised the killing and that the two had not made full disclosure, and refused amnesty. Their challenge in the High Court (judgment of 15 December 2000) did not free them.",
+    "text_af": "Die Amnestiekomitee het bevind dat die Konserwatiewe Party nie die moord goedgekeur het nie en dat die twee nie volle openbaarmaking gedoen het nie, en het amnestie geweier. Hul aanvegting in die Hooggeregshof (uitspraak van 15 Desember 2000) het hulle nie vrygekry nie.",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-trc-pr-hani-amnesty",
+     "src-trc-v6-hani-challenge"
+    ]
+   },
+   {
+    "n": 13,
+    "date": "2015-06",
+    "title": "Derby-Lewis released on medical parole",
+    "title_af": "Derby-Lewis op mediese parool vrygelaat",
+    "text": "Clive Derby-Lewis was released on medical parole in June 2015 and died of lung cancer on 3 November 2016.",
+    "text_af": "Clive Derby-Lewis is in Junie 2015 op mediese parool vrygelaat en is op 3 November 2016 aan longkanker oorlede.",
+    "src": [
+     "src-dm-walus-2022",
+     "src-wiki-derby-lewis"
+    ]
+   },
+   {
+    "n": 14,
+    "date": "2022-12-07",
+    "title": "Waluś paroled; deported in 2024",
+    "title_af": "Waluś op parool; in 2024 gedeporteer",
+    "loc": [
+     28.184,
+     -25.7525
+    ],
+    "record": "evt-2022-walus-parole",
+    "text": "The Constitutional Court ordered Waluś's parole on 21 November 2022; he was released on 7 December 2022 and deported to Poland when his parole ended in December 2024.",
+    "text_af": "Die Konstitusionele Hof het op 21 November 2022 Waluś se parool beveel; hy is op 7 Desember 2022 vrygelaat en na Pole gedeporteer toe sy parool in Desember 2024 verstryk het.",
+    "src": [
+     "src-concourt-walus",
+     "src-sanews-walus-parole",
+     "src-govza-walus-deport"
+    ]
+   }
+  ],
+  "motives": [
+   {
+    "who": "Clive Derby-Lewis (his own account to the Amnesty Committee)",
+    "who_af": "Clive Derby-Lewis (sy eie weergawe voor die Amnestiekomitee)",
+    "text": "He feared communist domination under the ANC–SACP alliance, saw Hani as 'enemy number one' of the Afrikaner nation, and said the aim was to cause chaos that would let the security forces and the right wing take over.",
+    "text_af": "Hy het kommunistiese oorheersing onder die ANC–SAKP-alliansie gevrees, Hani as 'vyand nommer een' van die Afrikanervolk gesien, en gesê die doel was om chaos te veroorsaak sodat die veiligheidsmagte en die regses kon oorneem.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "who": "Janusz Waluś (his own account to the Amnesty Committee)",
+    "who_af": "Janusz Waluś (sy eie weergawe voor die Amnestiekomitee)",
+    "text": "Drawing on his experience of communist Poland, he said he believed killing Hani would prevent a communist takeover and the destruction of the Afrikaner nation, and lead to chaos and a right-wing takeover.",
+    "text_af": "Op grond van sy ervaring van kommunistiese Pole het hy gesê hy het geglo om Hani dood te maak sou 'n kommunistiese oorname en die vernietiging van die Afrikanervolk voorkom, en tot chaos en 'n regse oorname lei.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   }
+  ],
+  "findings": [
+   {
+    "by": "TRC Amnesty Committee, 7 April 1999",
+    "by_af": "WVK se Amnestiekomitee, 7 April 1999",
+    "text": "The Conservative Party never authorised, approved or knew of the killing beforehand; the two did not act on behalf of a political organisation as the Act required, nor within any authority they could reasonably believe they had; and they did not make full disclosure (about the list, the pistol's purpose and who gave orders). Amnesty refused.",
+    "text_af": "Die Konserwatiewe Party het die moord nooit vooraf goedgekeur, aanvaar of daarvan geweet nie; die twee het nie, soos die Wet vereis, namens 'n politieke organisasie opgetree nie, en ook nie binne enige gesag wat hulle redelikerwys kon glo hulle het nie; en hulle het nie volle openbaarmaking gedoen nie (oor die lys, die doel van die pistool en wie bevele gegee het). Amnestie geweier.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "by": "TRC Report, volume 6",
+    "by_af": "WVK-verslag, deel 6",
+    "text": "The Committee found 'compelling arguments' for a wider conspiracy to kill Hani, but the evidence did not conclusively establish one.",
+    "text_af": "Die Komitee het 'dwingende argumente' vir 'n wyer sameswering om Hani dood te maak gevind, maar die getuienis het dit nie afdoende bewys nie.",
+    "src": [
+     "src-trc-v6-hani-conspiracy"
+    ]
+   }
+  ],
+  "perspectives": [
+   {
+    "view": "The SACP and Hani's family",
+    "view_af": "Die SAKP en Hani se familie",
+    "text": "They opposed amnesty and every bid for parole, saw the killing as a political assassination meant to derail democracy, and pressed for the full truth about who else was involved.",
+    "text_af": "Hulle het amnestie en elke poging tot parool teengestaan, die moord as 'n politieke sluipmoord beskou wat die demokrasie moes ontspoor, en aangedring op die volle waarheid oor wie nog betrokke was.",
+    "src": [
+     "src-trc-amnesty-hani",
+     "src-dm-walus-2022"
+    ]
+   },
+   {
+    "view": "The Conservative Party",
+    "view_af": "Die Konserwatiewe Party",
+    "text": "Its leaders publicly disowned the killing, said they had not known of it, and pointed to the party's stated rejection of violence; the TRC accepted that the party had not authorised it.",
+    "text_af": "Sy leiers het die moord in die openbaar verwerp, gesê hulle het nie daarvan geweet nie, en gewys op die party se verklaarde afwysing van geweld; die WVK het aanvaar dat die party dit nie goedgekeur het nie.",
+    "src": [
+     "src-trc-v6-hani-conspiracy",
+     "src-trc-amnesty-hani"
+    ]
+   },
+   {
+    "view": "Was it racial, or anti-communist?",
+    "view_af": "Was dit rassisties, of anti-kommunisties?",
+    "text": "In their own words the motive was fear of communism and of the end of Afrikaner rule; the target was the Black communist leader the right wing most feared, and the aim was a white right-wing takeover. The sources therefore show political and racial-nationalist motives intertwined rather than one alone.",
+    "text_af": "In hul eie woorde was die motief vrees vir kommunisme en vir die einde van Afrikanerheerskappy; die teiken was die swart kommunistiese leier wat die regses die meeste gevrees het, en die doel was 'n wit regse oorname. Die bronne toon dus politieke en rasnasionalistiese motiewe wat verweef is, eerder as een alleen.",
+    "src": [
+     "src-trc-amnesty-hani"
+    ]
+   }
+  ],
+  "sources": [
+   "src-trc-amnesty-hani",
+   "src-trc-v6-hani-conspiracy",
+   "src-trc-v6-hani-challenge",
+   "src-trc-pr-hani-amnesty",
+   "src-anc-mandela-130493",
+   "src-nmf-hani",
+   "src-concourt-walus",
+   "src-wiki-hani-assassination"
+  ]
+ }
+]

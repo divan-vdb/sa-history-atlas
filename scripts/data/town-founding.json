@@ -1,0 +1,4328 @@
+{
+"Q5465": {
+"year": 1652,
+"src": "wikipedia-text",
+"evidence": "In 1652, the Dutch established",
+"title": "Cape Town"
+},
+"Q3926": {
+"year": 1855,
+"src": "wikipedia-infobox",
+"evidence": "18 November 1855",
+"title": "Pretoria"
+},
+"Q34647": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning",
+"title": "Johannesburg"
+},
+"Q3909": {
+"year": 1869,
+"src": "wikipedia-infobox",
+"evidence": "1869",
+"title": "Maseru"
+},
+"Q37701": {
+"year": 1846,
+"src": "wikipedia-infobox",
+"evidence": "1846<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bloemfontein"
+},
+"Q5468": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning",
+"title": "Durban"
+},
+"Q3904": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Mbabane"
+},
+"Q125434": {
+"year": 1820,
+"src": "wikipedia-text",
+"evidence": "established in 1820",
+"title": "Gqeberha"
+},
+"Q3921": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "12 September 1890",
+"title": "Harare"
+},
+"Q3889": {
+"year": 1781,
+"src": "wikipedia-infobox",
+"evidence": "1781",
+"title": "Maputo"
+},
+"Q3935": {
+"year": 1840,
+"src": "wikipedia-text",
+"evidence": "In 1840 Jonker Afrikaner established",
+"title": "Windhoek"
+},
+"Q3919": {
+"year": 1964,
+"src": "wikipedia-infobox",
+"evidence": "1964<ref name=history>{{cite web |first=Neil |last=Parsons |title=Botswana History Page 7: Geography |url=http://www.thu",
+"title": "Gaborone"
+},
+"Q217426": {
+"year": 1891,
+"src": "wikipedia-text",
+"evidence": "in 1891, on land which formed",
+"title": "Soweto"
+},
+"Q101418": {
+"year": 1750,
+"src": "wikipedia-text",
+"evidence": "was established in 1750",
+"title": "Lobamba"
+},
+"Q125905": {
+"year": 1871,
+"src": "wikipedia-text",
+"evidence": "was proclaimed on 27 October 1871",
+"title": "Kimberley, South Africa"
+},
+"Q209537": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning",
+"title": "East London, South Africa"
+},
+"Q170313": {
+"year": 1905,
+"src": "wikipedia-infobox",
+"evidence": "1905",
+"title": "Mbombela"
+},
+"Q193250": {
+"year": 1840,
+"src": "wikipedia-infobox",
+"evidence": "1840",
+"title": "Bulawayo"
+},
+"Q211563": {
+"year": 1887,
+"src": "wikipedia-infobox",
+"evidence": "1887",
+"title": "Beira, Mozambique"
+},
+"Q1580709": {
+"year": 1957,
+"src": "wikipedia-infobox",
+"evidence": "1957",
+"title": "Thembisa"
+},
+"Q2612280": {
+"year": 1945,
+"src": "wikipedia-text",
+"evidence": "established in 1945",
+"title": "Katlehong"
+},
+"Q818106": {
+"year": 1881,
+"src": "wikipedia-infobox",
+"evidence": "1881",
+"title": "Benoni, South Africa"
+},
+"Q370456": {
+"year": 1811,
+"src": "wikipedia-infobox",
+"evidence": "1811<ref>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning in the Cape ",
+"title": "George, South Africa"
+},
+"Q1054450": {
+"year": 1841,
+"src": "wikipedia-text",
+"evidence": "In 1841, the Erasmus family arrived and settled",
+"title": "Centurion, South Africa"
+},
+"Q211055": {
+"year": 1852,
+"src": "wikipedia-infobox",
+"evidence": "1852<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Mafikeng"
+},
+"Q131662": {
+"year": 1886,
+"src": "wikipedia-infobox",
+"evidence": "1886",
+"title": "Polokwane"
+},
+"Q185591": {
+"year": 1839,
+"src": "wikipedia-infobox",
+"evidence": "1839<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Pietermaritzburg"
+},
+"Q182049": {
+"year": 1851,
+"src": "wikipedia-text",
+"evidence": "established in 1851",
+"title": "Rustenburg"
+},
+"Q495730": {
+"year": 1995,
+"src": "wikipedia-text",
+"evidence": "was established in 1995",
+"title": "Manzini"
+},
+"Q5460": {
+"year": 1679,
+"src": "wikipedia-infobox",
+"evidence": "1679; 344 years ago",
+"title": "Stellenbosch"
+},
+"Q605167": {
+"year": 1838,
+"src": "wikipedia-infobox",
+"evidence": "1838",
+"title": "Potchefstroom"
+},
+"Q503056": {
+"year": 1892,
+"src": "wikipedia-infobox",
+"evidence": "1892",
+"title": "Vereeniging"
+},
+"Q1020914": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "established in 1876",
+"title": "Mthatha"
+},
+"Q1018144": {
+"year": 1839,
+"src": "wikipedia-infobox",
+"evidence": "1839",
+"title": "Paarl"
+},
+"Q575780": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873",
+"title": "Upington"
+},
+"Q844423": {
+"year": 1886,
+"src": "wikipedia-infobox",
+"evidence": "1886",
+"title": "Teyateyaneng"
+},
+"Q989955": {
+"year": 1942,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in 1942",
+"title": "Vanderbijlpark"
+},
+"Q951049": {
+"year": 1857,
+"src": "wikipedia-infobox",
+"evidence": "1857<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Oudtshoorn"
+},
+"Q1025649": {
+"year": 1820,
+"src": "wikipedia-infobox",
+"evidence": "1820<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Worcester, South Africa"
+},
+"Q1020192": {
+"year": 1804,
+"src": "wikipedia-infobox",
+"evidence": "1804<ref name=\"established\">{{Cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and Settlement Pl",
+"title": "Uitenhage"
+},
+"Q1637702": {
+"year": 1943,
+"src": "wikipedia-text",
+"evidence": "was established in 1943",
+"title": "Alberton, South Africa"
+},
+"Q995615": {
+"year": 1848,
+"src": "wikipedia-infobox",
+"evidence": "1848",
+"title": "Mossel Bay"
+},
+"Q165422": {
+"year": 1897,
+"src": "wikipedia-infobox",
+"evidence": "1897",
+"title": "Francistown"
+},
+"Q251137": {
+"year": 1871,
+"src": "wikipedia-infobox",
+"evidence": "1871<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Knysna"
+},
+"Q456577": {
+"year": 1534,
+"src": "wikipedia-text",
+"evidence": "established a permanent trading post at settlement in 1534",
+"title": "Inhambane"
+},
+"Q1025654": {
+"year": 1977,
+"src": "wikipedia-infobox",
+"evidence": "1977 by the Vhavenda King",
+"title": "Thohoyandou"
+},
+"Q220843": {
+"year": 1911,
+"src": "wikipedia-text",
+"evidence": "was settled in 1911",
+"title": "Walvis Bay"
+},
+"Q1025661": {
+"year": 1904,
+"src": "wikipedia-infobox",
+"evidence": "1904",
+"title": "Musina"
+},
+"Q5518488": {
+"year": 1878,
+"src": "wikipedia-text",
+"evidence": "was founded in 1878",
+"title": "Galeshewe"
+},
+"Q7019937": {
+"year": 1946,
+"src": "wikipedia-text",
+"evidence": "was established in 1946",
+"title": "Nyanga, Western Cape"
+},
+"Q1011020": {
+"year": 1991,
+"src": "wikipedia-infobox",
+"evidence": "1991",
+"title": "Orania"
+},
+"Q585092": {
+"year": 1849,
+"src": "wikipedia-text",
+"evidence": "established in 1849",
+"title": "Jeffreys Bay"
+},
+"Q1013421": {
+"year": 1873,
+"src": "wikipedia-text",
+"evidence": "established in 1873",
+"title": "Ulundi"
+},
+"Q2620432": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875",
+"title": "Vredenburg"
+},
+"Q3113320": {
+"year": 1745,
+"src": "wikipedia-infobox",
+"evidence": "1745<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Malmesbury, South Africa"
+},
+"Q1023257": {
+"year": 1745,
+"src": "wikipedia-infobox",
+"evidence": "1745<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Swellendam"
+},
+"Q536114": {
+"year": 1960,
+"src": "wikipedia-infobox",
+"evidence": "1960",
+"title": "Carletonville"
+},
+"Q2671213": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873",
+"title": "Lichtenburg, South Africa"
+},
+"Q1896233": {
+"year": 1951,
+"src": "wikipedia-text",
+"evidence": "Founded in 1951",
+"title": "Phalaborwa"
+},
+"Q831326": {
+"year": 1859,
+"src": "wikipedia-text",
+"evidence": "established in 1859",
+"title": "Bethlehem, South Africa"
+},
+"Q927671": {
+"year": 1858,
+"src": "wikipedia-text",
+"evidence": "In 1858, a group of Voortrekkers settled",
+"title": "Bronkhorstspruit"
+},
+"Q2096823": {
+"year": 1853,
+"src": "wikipedia-infobox",
+"evidence": "1853<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Robertson, South Africa"
+},
+"Q5188787": {
+"year": 1986,
+"src": "wikipedia-text",
+"evidence": "was established in 1986",
+"title": "Crossroads, Western Cape"
+},
+"Q1003318": {
+"year": 1877,
+"src": "wikipedia-text",
+"evidence": "was established in 1877",
+"title": "Quthing"
+},
+"Q1800611": {
+"year": 1856,
+"src": "wikipedia-infobox",
+"evidence": "1856<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Montagu, South Africa"
+},
+"Q160884": {
+"year": 1866,
+"src": "wikipedia-infobox",
+"evidence": "14 April 1866",
+"title": "Keetmanshoop"
+},
+"Q382249": {
+"year": 1884,
+"src": "wikipedia-text",
+"evidence": "was founded in 1884",
+"title": "Butha-Buthe"
+},
+"Q777884": {
+"year": 1797,
+"src": "wikipedia-infobox",
+"evidence": "1797",
+"title": "Caledon, South Africa"
+},
+"Q1013428": {
+"year": 1947,
+"src": "wikipedia-text",
+"evidence": "established with Maseru, the capital city, in 1947",
+"title": "Mokhotlong"
+},
+"Q1003332": {
+"year": 1882,
+"src": "wikipedia-infobox",
+"evidence": "1882<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Moorreesburg"
+},
+"Q2006534": {
+"year": 1840,
+"src": "wikipedia-infobox",
+"evidence": "1840<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Piketberg"
+},
+"Q1003369": {
+"year": 1851,
+"src": "wikipedia-text",
+"evidence": "established in 1851",
+"title": "Darling, South Africa"
+},
+"Q993990": {
+"year": 1890,
+"src": "wikipedia-text",
+"evidence": "was founded in 1890",
+"title": "Velddrif"
+},
+"Q1992773": {
+"year": 1838,
+"src": "wikipedia-text",
+"evidence": "established in 1838",
+"title": "Dysselsdorp"
+},
+"Q991643": {
+"year": 1862,
+"src": "wikipedia-text",
+"evidence": "Founded in 1862",
+"title": "Roma, Lesotho"
+},
+"Q1003349": {
+"year": 1841,
+"src": "wikipedia-infobox",
+"evidence": "1841<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Villiersdorp"
+},
+"Q1015631": {
+"year": 1947,
+"src": "wikipedia-text",
+"evidence": "established in 1947",
+"title": "Welkom"
+},
+"Q951161": {
+"year": 1812,
+"src": "wikipedia-infobox",
+"evidence": "1812<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Makhanda, South Africa"
+},
+"Q264014": {
+"year": 1854,
+"src": "wikipedia-infobox",
+"evidence": "1854<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Kroonstad"
+},
+"Q1004667": {
+"year": 1786,
+"src": "wikipedia-infobox",
+"evidence": "1786<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Graaff-Reinet"
+},
+"Q874262": {
+"year": 1850,
+"src": "wikipedia-infobox",
+"evidence": "1850<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ladysmith, KwaZulu-Natal"
+},
+"Q1015647": {
+"year": 1837,
+"src": "wikipedia-text",
+"evidence": "established in 1837",
+"title": "Klerksdorp"
+},
+"Q644506": {
+"year": 1887,
+"src": "wikipedia-infobox",
+"evidence": "1887",
+"title": "Krugersdorp"
+},
+"Q891229": {
+"year": 1887,
+"src": "wikipedia-infobox",
+"evidence": "1887<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Boksburg"
+},
+"Q1013370": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "<ref>{{Cite thesis |type=Ph.D. |chapter=Annexure A [Chronological order of town establishment in South Africa...] |title",
+"title": "Simon's Town"
+},
+"Q1471757": {
+"year": 1969,
+"src": "wikipedia-infobox",
+"evidence": "1969",
+"title": "Richards Bay"
+},
+"Q761408": {
+"year": 1904,
+"src": "wikipedia-infobox",
+"evidence": "1904",
+"title": "Springs, South Africa"
+},
+"Q1016100": {
+"year": 1835,
+"src": "wikipedia-infobox",
+"evidence": "1835<ref name=\"established\">{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement pl",
+"title": "Qonce"
+},
+"Q2143142": {
+"year": 1849,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1849",
+"title": "Aliwal North"
+},
+"Q1027294": {
+"year": 1864,
+"src": "wikipedia-infobox",
+"evidence": "1864<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Newcastle, KwaZulu-Natal"
+},
+"Q311700": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "1890",
+"title": "Witbank"
+},
+"Q610600": {
+"year": 1853,
+"src": "wikipedia-infobox",
+"evidence": "1853",
+"title": "Queenstown, South Africa"
+},
+"Q993721": {
+"year": 1886,
+"src": "wikipedia-infobox",
+"evidence": "1886<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Germiston"
+},
+"Q1023254": {
+"year": 1884,
+"src": "wikipedia-infobox",
+"evidence": "1884<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Vryheid"
+},
+"Q1025086": {
+"year": 1688,
+"src": "wikipedia-infobox",
+"evidence": "1688",
+"title": "Franschhoek"
+},
+"Q473216": {
+"year": 1822,
+"src": "wikipedia-infobox",
+"evidence": "1822<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Fort Beaufort"
+},
+"Q639518": {
+"year": 1981,
+"src": "wikipedia-text",
+"evidence": "was established as a municipality in 1981",
+"title": "Midrand"
+},
+"Q813395": {
+"year": 1818,
+"src": "wikipedia-infobox",
+"evidence": "1818<ref name=\"established\">{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement pl",
+"title": "Beaufort West"
+},
+"Q815085": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873",
+"title": "Bela-Bela"
+},
+"Q1138465": {
+"year": 1816,
+"src": "wikipedia-infobox",
+"evidence": "1816",
+"title": "Nxuba"
+},
+"Q993076": {
+"year": 1859,
+"src": "wikipedia-text",
+"evidence": "founded in 1859",
+"title": "Hlotse"
+},
+"Q1025965": {
+"year": 1821,
+"src": "wikipedia-text",
+"evidence": "founded by Robert Moffat in 1821",
+"title": "Kuruman"
+},
+"Q1931836": {
+"year": 1864,
+"src": "wikipedia-infobox",
+"evidence": "1864",
+"title": "Middelburg, Mpumalanga"
+},
+"Q1576076": {
+"year": 1903,
+"src": "wikipedia-infobox",
+"evidence": "1903",
+"title": "Kempton Park, Gauteng"
+},
+"Q1836921": {
+"year": 1849,
+"src": "wikipedia-text",
+"evidence": "founded by Afrikaners Category:Populated places established in 1849",
+"title": "Lydenburg"
+},
+"Q326927": {
+"year": 1852,
+"src": "wikipedia-infobox",
+"evidence": "1852",
+"title": "Mokopane"
+},
+"Q2003910": {
+"year": 1824,
+"src": "wikipedia-text",
+"evidence": "In 1824, the town was settled",
+"title": "Alice, South Africa"
+},
+"Q3948": {
+"year": 1921,
+"src": "wikipedia-text",
+"evidence": "was established in 1921",
+"title": "Brits, South Africa"
+},
+"Q1640898": {
+"year": 1838,
+"src": "wikipedia-infobox",
+"evidence": "1838",
+"title": "Bredasdorp"
+},
+"Q238991": {
+"year": 1835,
+"src": "wikipedia-infobox",
+"evidence": "1835<ref>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning in the Cape ",
+"title": "Winburg"
+},
+"Q742514": {
+"year": 1878,
+"src": "wikipedia-infobox",
+"evidence": "14 December 1878",
+"title": "Standerton"
+},
+"Q744437": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "established these are some of the oldest buildings in Randfontein: 1857",
+"title": "Randfontein"
+},
+"Q1021715": {
+"year": 1939,
+"src": "wikipedia-text",
+"evidence": "formed on 1 September 1939",
+"title": "Hoedspruit"
+},
+"Q2301363": {
+"year": 1862,
+"src": "wikipedia-text",
+"evidence": "In 1862 the town of Springbokfontein was laid out",
+"title": "Springbok, South Africa"
+},
+"Q1111613": {
+"year": 1866,
+"src": "wikipedia-text",
+"evidence": "established in 1866",
+"title": "Modimolle"
+},
+"Q1437581": {
+"year": 1974,
+"src": "wikipedia-infobox",
+"evidence": "1974",
+"title": "Phuthaditjhaba"
+},
+"Q2835080": {
+"year": 1882,
+"src": "wikipedia-infobox",
+"evidence": "1882<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Parys"
+},
+"Q747174": {
+"year": 1898,
+"src": "wikipedia-infobox",
+"evidence": "1898<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bethal"
+},
+"Q807828": {
+"year": 1884,
+"src": "wikipedia-infobox",
+"evidence": "1884<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Barberton, South Africa"
+},
+"Q1014910": {
+"year": 1846,
+"src": "wikipedia-infobox",
+"evidence": "1846<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Burgersdorp"
+},
+"Q1027048": {
+"year": 1909,
+"src": "wikipedia-infobox",
+"evidence": "1909",
+"title": "Calitzdorp"
+},
+"Q1027521": {
+"year": 1880,
+"src": "wikipedia-infobox",
+"evidence": "1880<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ermelo, South Africa"
+},
+"Q1395427": {
+"year": 1882,
+"src": "wikipedia-infobox",
+"evidence": "1882",
+"title": "Piet Retief, South Africa"
+},
+"Q1503458": {
+"year": 1850,
+"src": "wikipedia-infobox",
+"evidence": "1850<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Howick, South Africa"
+},
+"Q1534385": {
+"year": 1685,
+"src": "wikipedia-infobox",
+"evidence": "1685",
+"title": "Wellington, South Africa"
+},
+"Q1641474": {
+"year": 1946,
+"src": "wikipedia-infobox",
+"evidence": "1946",
+"title": "Louis Trichardt"
+},
+"Q1856529": {
+"year": 1925,
+"src": "wikipedia-text",
+"evidence": "established in 1925",
+"title": "Alexander Bay, South Africa"
+},
+"Q1937242": {
+"year": 1795,
+"src": "wikipedia-infobox",
+"evidence": "1795<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Tulbagh"
+},
+"Q1025657": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "1806<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Clanwilliam, South Africa"
+},
+"Q943414": {
+"year": 1661,
+"src": "wikipedia-text",
+"evidence": "was founded as Trutro (\"TroeTroe\") after the area was first explored by Europeans in 1661",
+"title": "Vanrhynsdorp"
+},
+"Q1003362": {
+"year": 1916,
+"src": "wikipedia-infobox",
+"evidence": "1916",
+"title": "Citrusdal"
+},
+"Q993081": {
+"year": 1844,
+"src": "wikipedia-text",
+"evidence": "established in 1844",
+"title": "Hopefield, South Africa"
+},
+"Q1003379": {
+"year": 1863,
+"src": "wikipedia-text",
+"evidence": "established in 1863",
+"title": "Porterville, South Africa"
+},
+"Q3642609": {
+"year": 1848,
+"src": "wikipedia-text",
+"evidence": "was established by the Rhenish Missionary Society in 1848",
+"title": "Saron, South Africa"
+},
+"Q2788523": {
+"year": 1683,
+"src": "wikipedia-text",
+"evidence": "In 1683 the Dutch East India Company and established",
+"title": "Klapmuts"
+},
+"Q1501295": {
+"year": 1738,
+"src": "wikipedia-infobox",
+"evidence": "1738",
+"title": "Genadendal"
+},
+"Q809120": {
+"year": 1832,
+"src": "wikipedia-infobox",
+"evidence": "1832",
+"title": "Barrydale"
+},
+"Q667534": {
+"year": 1923,
+"src": "wikipedia-text",
+"evidence": "was established in 1923",
+"title": "Riviersonderend"
+},
+"Q1003376": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "established in 1876",
+"title": "Steytlerville"
+},
+"Q2742675": {
+"year": 1856,
+"src": "wikipedia-infobox",
+"evidence": "1856<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Stanford, South Africa"
+},
+"Q2319575": {
+"year": 1879,
+"src": "wikipedia-text",
+"evidence": "established at Rawsonville and on 14 October 1879",
+"title": "Rawsonville"
+},
+"Q3642486": {
+"year": 1948,
+"src": "wikipedia-text",
+"evidence": "was formed by the Voortrekkers in the 1850s and was only proclaimed in 1948",
+"title": "Groot Marico"
+},
+"Q2609896": {
+"year": 1851,
+"src": "wikipedia-text",
+"evidence": "In 1851 Fraserburg was established",
+"title": "Fraserburg"
+},
+"Q1950487": {
+"year": 1884,
+"src": "wikipedia-text",
+"evidence": "was founded around gold prospecting in 1884",
+"title": "Piggs Peak"
+},
+"Q898384": {
+"year": 1862,
+"src": "wikipedia-infobox",
+"evidence": "1862",
+"title": "Brandvlei"
+},
+"Q540535": {
+"year": 1812,
+"src": "wikipedia-infobox",
+"evidence": "1812",
+"title": "Suurbraak"
+},
+"Q6146167": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Jamestown, Western Cape"
+},
+"Q148289": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Zastron"
+},
+"Q2795307": {
+"year": 1889,
+"src": "wikipedia-infobox",
+"evidence": "1889<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bothaville"
+},
+"Q118638": {
+"year": 1888,
+"src": "wikipedia-infobox",
+"evidence": "1888",
+"title": "Volksrust"
+},
+"Q608877": {
+"year": 1868,
+"src": "wikipedia-infobox",
+"evidence": "1868<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ladybrand"
+},
+"Q743069": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "De Aar"
+},
+"Q963786": {
+"year": 1954,
+"src": "wikipedia-text",
+"evidence": "established in 1954",
+"title": "Sasolburg"
+},
+"Q1021900": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning",
+"title": "Somerset East"
+},
+"Q1689721": {
+"year": 1878,
+"src": "wikipedia-infobox",
+"evidence": "1878<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Vredefort"
+},
+"Q1002188": {
+"year": 1852,
+"src": "wikipedia-infobox",
+"evidence": "1852<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Middelburg, Eastern Cape"
+},
+"Q1014580": {
+"year": 1867,
+"src": "wikipedia-infobox",
+"evidence": "1867<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ficksburg"
+},
+"Q1018158": {
+"year": 1827,
+"src": "wikipedia-text",
+"evidence": "established as a Wesleyan mission station in 1827",
+"title": "Butterworth, South Africa"
+},
+"Q2232441": {
+"year": 1830,
+"src": "wikipedia-infobox",
+"evidence": "1830<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Colesberg"
+},
+"Q1027291": {
+"year": 1882,
+"src": "wikipedia-text",
+"evidence": "established in 1882",
+"title": "Vryburg"
+},
+"Q1586262": {
+"year": 1849,
+"src": "wikipedia-infobox",
+"evidence": "1849<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Harrismith"
+},
+"Q1671256": {
+"year": 1863,
+"src": "wikipedia-text",
+"evidence": "settled here in 1863",
+"title": "Kokstad"
+},
+"Q10676708": {
+"year": 1825,
+"src": "wikipedia-infobox",
+"evidence": "1825 as Dukuza, 1873 as Stanger",
+"title": "KwaDukuza"
+},
+"Q1946653": {
+"year": 1921,
+"src": "wikipedia-text",
+"evidence": "In 1921, the village was renamed Mooi River when it was declared a town",
+"title": "Mooi River (town)"
+},
+"Q2805770": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Brandfort"
+},
+"Q2842892": {
+"year": 1907,
+"src": "wikipedia-infobox",
+"evidence": "13 September 1907",
+"title": "Theunissen"
+},
+"Q3642582": {
+"year": 1888,
+"src": "wikipedia-text",
+"evidence": "in 1888, and proclaimed",
+"title": "Wolmaransstad"
+},
+"Q121395": {
+"year": 1867,
+"src": "wikipedia-text",
+"evidence": "was founded in 1867",
+"title": "Port Shepstone"
+},
+"Q184412": {
+"year": 1867,
+"src": "wikipedia-text",
+"evidence": "established in 1867",
+"title": "Zeerust"
+},
+"Q927822": {
+"year": 1727,
+"src": "wikipedia-text",
+"evidence": "in 1727–1728, the area was settled",
+"title": "Laingsburg, South Africa"
+},
+"Q2000158": {
+"year": 1866,
+"src": "wikipedia-infobox",
+"evidence": "1866",
+"title": "Ventersdorp"
+},
+"Q2038408": {
+"year": 1854,
+"src": "wikipedia-infobox",
+"evidence": "1854<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ceres, South Africa"
+},
+"Q2120963": {
+"year": 1838,
+"src": "wikipedia-infobox",
+"evidence": "1838<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Riversdale, South Africa"
+},
+"Q2450605": {
+"year": 1903,
+"src": "wikipedia-infobox",
+"evidence": "1903",
+"title": "Cullinan, South Africa"
+},
+"Q1184513": {
+"year": 1907,
+"src": "wikipedia-text",
+"evidence": "established in 1907",
+"title": "Delmas, South Africa"
+},
+"Q1265538": {
+"year": 1835,
+"src": "wikipedia-infobox",
+"evidence": "1835<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Dundee, KwaZulu-Natal"
+},
+"Q1367652": {
+"year": 1880,
+"src": "wikipedia-infobox",
+"evidence": "1880<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Eshowe"
+},
+"Q1788096": {
+"year": 1940,
+"src": "wikipedia-text",
+"evidence": "established in 1940",
+"title": "Orkney, South Africa"
+},
+"Q1800028": {
+"year": 1999,
+"src": "wikipedia-text",
+"evidence": "In 1999 the Ladismith Cheese Company (PTY) ltd was established",
+"title": "Ladismith"
+},
+"Q1983656": {
+"year": 1876,
+"src": "wikipedia-infobox",
+"evidence": "1876<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Vrede"
+},
+"Q2568047": {
+"year": 1888,
+"src": "wikipedia-text",
+"evidence": "Founded on 1 October 1888",
+"title": "Schweizer-Reneke"
+},
+"Q2633575": {
+"year": 1864,
+"src": "wikipedia-infobox",
+"evidence": "1864<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bloemhof"
+},
+"Q2671197": {
+"year": 1948,
+"src": "wikipedia-infobox",
+"evidence": "1948",
+"title": "Westonaria"
+},
+"Q269474": {
+"year": 1848,
+"src": "wikipedia-text",
+"evidence": "established in 1848",
+"title": "Douglas, South Africa"
+},
+"Q319416": {
+"year": 1856,
+"src": "wikipedia-infobox",
+"evidence": "1856<ref name=\"established\">{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement pl",
+"title": "Aberdeen, South Africa"
+},
+"Q454587": {
+"year": 1836,
+"src": "wikipedia-text",
+"evidence": "established a mission station in 1836",
+"title": "Amanzimtoti"
+},
+"Q1021877": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "established in 1912",
+"title": "Clarens, South Africa"
+},
+"Q1021891": {
+"year": 1854,
+"src": "wikipedia-infobox",
+"evidence": "1854<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Greytown, South Africa"
+},
+"Q1993670": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Hoopstad"
+},
+"Q1996236": {
+"year": 1887,
+"src": "wikipedia-text",
+"evidence": "established in 1887",
+"title": "Nongoma"
+},
+"Q2110377": {
+"year": 1974,
+"src": "wikipedia-text",
+"evidence": "established in 1974",
+"title": "Secunda, South Africa"
+},
+"Q2188373": {
+"year": 1897,
+"src": "wikipedia-text",
+"evidence": "established in 1897",
+"title": "Balfour, Mpumalanga"
+},
+"Q2302331": {
+"year": 1919,
+"src": "wikipedia-text",
+"evidence": "Surveyed in 1919",
+"title": "Modjadjiskloof"
+},
+"Q3643767": {
+"year": 1953,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in 1953",
+"title": "Thabazimbi"
+},
+"Q3644544": {
+"year": 1858,
+"src": "wikipedia-infobox",
+"evidence": "1858",
+"title": "Dutywa"
+},
+"Q18108": {
+"year": 1853,
+"src": "wikipedia-infobox",
+"evidence": "1853<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Utrecht, South Africa"
+},
+"Q1256430": {
+"year": 1892,
+"src": "wikipedia-infobox",
+"evidence": "1892<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Thaba 'Nchu"
+},
+"Q1533623": {
+"year": 1842,
+"src": "wikipedia-infobox",
+"evidence": "1842<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Prince Albert, South Africa"
+},
+"Q2568503": {
+"year": 1907,
+"src": "wikipedia-infobox",
+"evidence": "1907",
+"title": "Mookgophong"
+},
+"Q3136256": {
+"year": 1869,
+"src": "wikipedia-text",
+"evidence": "in 1869, before the town had even been founded",
+"title": "UMhlanga, KwaZulu-Natal"
+},
+"Q3642271": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "was established on the farm Kromfontein which was owned by PA Venter who died in 1857",
+"title": "Ventersburg"
+},
+"Q625378": {
+"year": 1853,
+"src": "wikipedia-infobox",
+"evidence": "1853",
+"title": "Carnarvon, South Africa"
+},
+"Q808291": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873",
+"title": "Ekhephini"
+},
+"Q808304": {
+"year": 1869,
+"src": "wikipedia-text",
+"evidence": "established in 1869",
+"title": "Barkly West"
+},
+"Q933028": {
+"year": 1860,
+"src": "wikipedia-infobox",
+"evidence": "1860<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Scottburgh"
+},
+"Q993170": {
+"year": 1854,
+"src": "wikipedia-infobox",
+"evidence": "1854",
+"title": "Port Nolloth"
+},
+"Q993842": {
+"year": 1937,
+"src": "wikipedia-infobox",
+"evidence": "1937",
+"title": "Yzerfontein"
+},
+"Q1013403": {
+"year": 1898,
+"src": "wikipedia-infobox",
+"evidence": "1898",
+"title": "Kakamas"
+},
+"Q1013413": {
+"year": 1888,
+"src": "wikipedia-infobox",
+"evidence": "1888<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Paulpietersburg"
+},
+"Q2119634": {
+"year": 1849,
+"src": "wikipedia-text",
+"evidence": "was founded in 1849",
+"title": "Humansdorp"
+},
+"Q2327720": {
+"year": 1949,
+"src": "wikipedia-text",
+"evidence": "established in 1949",
+"title": "Stilfontein"
+},
+"Q1341350": {
+"year": 1933,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1933",
+"title": "Vredendal"
+},
+"Q1493629": {
+"year": 1881,
+"src": "wikipedia-text",
+"evidence": "was founded, according to local storytellers, in 1881",
+"title": "Gansbaai"
+},
+"Q1594009": {
+"year": 1886,
+"src": "wikipedia-infobox",
+"evidence": "1886<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Heidelberg, Gauteng"
+},
+"Q1820072": {
+"year": 1960,
+"src": "wikipedia-text",
+"evidence": "established in 1960",
+"title": "Lephalale"
+},
+"Q2549949": {
+"year": 1900,
+"src": "wikipedia-text",
+"evidence": "established in 1900",
+"title": "Albertinia, South Africa"
+},
+"Q2593872": {
+"year": 1921,
+"src": "wikipedia-text",
+"evidence": "established in 1921",
+"title": "Viljoenskroon"
+},
+"Q3041130": {
+"year": 1883,
+"src": "wikipedia-infobox",
+"evidence": "1883",
+"title": "Dullstroom"
+},
+"Q3070760": {
+"year": 1876,
+"src": "wikipedia-infobox",
+"evidence": "1876",
+"title": "Mount Frere"
+},
+"Q3642274": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875",
+"title": "Venterstad"
+},
+"Q3643094": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "was founded in 1876",
+"title": "Maclear, South Africa"
+},
+"Q593434": {
+"year": 1880,
+"src": "wikipedia-infobox",
+"evidence": "1880<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Dewetsdorp"
+},
+"Q652552": {
+"year": 1856,
+"src": "wikipedia-text",
+"evidence": "was founded in 1856",
+"title": "Dordrecht, South Africa"
+},
+"Q726350": {
+"year": 1897,
+"src": "wikipedia-text",
+"evidence": "established in 1897",
+"title": "Ashton, South Africa"
+},
+"Q805287": {
+"year": 1954,
+"src": "wikipedia-text",
+"evidence": "was established in 1954",
+"title": "Ballito"
+},
+"Q816070": {
+"year": 1861,
+"src": "wikipedia-infobox",
+"evidence": "1861",
+"title": "Bellville, South Africa"
+},
+"Q827319": {
+"year": 1862,
+"src": "wikipedia-text",
+"evidence": "established in 1862",
+"title": "Willowmore"
+},
+"Q985819": {
+"year": 1850,
+"src": "wikipedia-infobox",
+"evidence": "1850<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Richmond, KwaZulu-Natal"
+},
+"Q985827": {
+"year": 1848,
+"src": "wikipedia-infobox",
+"evidence": "1848<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Estcourt"
+},
+"Q1013435": {
+"year": 1975,
+"src": "wikipedia-text",
+"evidence": "Established in August 1975",
+"title": "Skukuza"
+},
+"Q1021731": {
+"year": 1882,
+"src": "wikipedia-text",
+"evidence": "established in 1882",
+"title": "Prieska"
+},
+"Q1021742": {
+"year": 1877,
+"src": "wikipedia-infobox",
+"evidence": "1877<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Senekal"
+},
+"Q2119900": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "was proclaimed on 15 June 1886",
+"title": "Carolina, South Africa"
+},
+"Q1082602": {
+"year": 1870,
+"src": "wikipedia-infobox",
+"evidence": "1870<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Christiana, South Africa"
+},
+"Q1102116": {
+"year": 1906,
+"src": "wikipedia-infobox",
+"evidence": "1906",
+"title": "Clocolan"
+},
+"Q1339143": {
+"year": 1851,
+"src": "wikipedia-text",
+"evidence": "In 1851, the Norwegian Missionary Society established",
+"title": "Empangeni"
+},
+"Q1565776": {
+"year": 1814,
+"src": "wikipedia-text",
+"evidence": "was laid out on the farm Gryshoek by Dirk Cornelis (Swart Dirk) Uys (1814",
+"title": "Wakkerstroom"
+},
+"Q1750319": {
+"year": 1855,
+"src": "wikipedia-infobox",
+"evidence": "1855",
+"title": "Sutherland, South Africa"
+},
+"Q1832033": {
+"year": 1880,
+"src": "wikipedia-infobox",
+"evidence": "1880",
+"title": "Warrenton, South Africa"
+},
+"Q1928316": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "was established by Max Carl Gustav Liebnitz in 1902",
+"title": "Graskop"
+},
+"Q2539888": {
+"year": 1938,
+"src": "wikipedia-text",
+"evidence": "in 1938, and the town was proclaimed",
+"title": "Jan Kempdorp"
+},
+"Q2568514": {
+"year": 1922,
+"src": "wikipedia-text",
+"evidence": "was founded in 1922",
+"title": "Langebaan"
+},
+"Q2678218": {
+"year": 1823,
+"src": "wikipedia-infobox",
+"evidence": "1823<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Philippolis"
+},
+"Q2750593": {
+"year": 1877,
+"src": "wikipedia-text",
+"evidence": "Founded about 1877",
+"title": "Petrusville"
+},
+"Q827295": {
+"year": 1855,
+"src": "wikipedia-infobox",
+"evidence": "1855",
+"title": "Jansenville"
+},
+"Q2460230": {
+"year": 1892,
+"src": "wikipedia-infobox",
+"evidence": "1892<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Koffiefontein"
+},
+"Q3642180": {
+"year": 1879,
+"src": "wikipedia-text",
+"evidence": "was established 1879",
+"title": "Lady Frere"
+},
+"Q155456": {
+"year": 1857,
+"src": "wikipedia-infobox",
+"evidence": "1857",
+"title": "Lady Grey, South Africa"
+},
+"Q367465": {
+"year": 1812,
+"src": "wikipedia-infobox",
+"evidence": "1812<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Griekwastad"
+},
+"Q543861": {
+"year": 1845,
+"src": "wikipedia-infobox",
+"evidence": "1845<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ohrigstad"
+},
+"Q631231": {
+"year": 1908,
+"src": "wikipedia-text",
+"evidence": "In 1908, Henry Richardson, an English surveyor laid out",
+"title": "Margate, South Africa"
+},
+"Q1003348": {
+"year": 1874,
+"src": "wikipedia-text",
+"evidence": "established in 1874",
+"title": "Molteno, South Africa"
+},
+"Q1014271": {
+"year": 1870,
+"src": "wikipedia-text",
+"evidence": "established in 1870",
+"title": "Marikana"
+},
+"Q1017486": {
+"year": 1884,
+"src": "wikipedia-text",
+"evidence": "established in 1884",
+"title": "Bushbuckridge"
+},
+"Q2082049": {
+"year": 1914,
+"src": "wikipedia-text",
+"evidence": "established in 1914",
+"title": "Delareyville"
+},
+"Q2208947": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "1890<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Reitz, Free State"
+},
+"Q1027757": {
+"year": 1851,
+"src": "wikipedia-infobox",
+"evidence": "1851<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Calvinia"
+},
+"Q1229689": {
+"year": 1933,
+"src": "wikipedia-text",
+"evidence": "was founded in 1933",
+"title": "District Six"
+},
+"Q1233509": {
+"year": 1872,
+"src": "wikipedia-infobox",
+"evidence": "1872<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Heilbron"
+},
+"Q1517405": {
+"year": 1903,
+"src": "wikipedia-text",
+"evidence": "was surveyed in 1903",
+"title": "Sophiatown"
+},
+"Q1540958": {
+"year": 1856,
+"src": "wikipedia-text",
+"evidence": "established in 1856",
+"title": "Grabouw"
+},
+"Q1880498": {
+"year": 1885,
+"src": "wikipedia-text",
+"evidence": "was established in 1885",
+"title": "Elliot, South Africa"
+},
+"Q2580907": {
+"year": 1892,
+"src": "wikipedia-text",
+"evidence": "was proclaimed a town on 6 June 1892",
+"title": "Postmasburg"
+},
+"Q2695453": {
+"year": 1872,
+"src": "wikipedia-text",
+"evidence": "established in 1872",
+"title": "Steynsburg"
+},
+"Q3152900": {
+"year": 1866,
+"src": "wikipedia-text",
+"evidence": "established in 1866",
+"title": "Amsterdam, South Africa"
+},
+"Q2460816": {
+"year": 1948,
+"src": "wikipedia-text",
+"evidence": "established in 1948",
+"title": "Hartswater"
+},
+"Q3642568": {
+"year": 1927,
+"src": "wikipedia-infobox",
+"evidence": "1927",
+"title": "Hennenman"
+},
+"Q3643036": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875",
+"title": "Swartruggens"
+},
+"Q358762": {
+"year": 1994,
+"src": "wikipedia-text",
+"evidence": "in 1994, Bophuthatswana was integrated into the newly established",
+"title": "Mmabatho"
+},
+"Q440672": {
+"year": 1830,
+"src": "wikipedia-text",
+"evidence": "established in 1830",
+"title": "Wupperthal"
+},
+"Q493459": {
+"year": 1906,
+"src": "wikipedia-text",
+"evidence": "Established in 1906",
+"title": "Aurora, South Africa"
+},
+"Q618063": {
+"year": 1850,
+"src": "wikipedia-text",
+"evidence": "established in 1850",
+"title": "Hopetown"
+},
+"Q736360": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "established in 1904",
+"title": "Springfontein"
+},
+"Q820535": {
+"year": 1849,
+"src": "wikipedia-infobox",
+"evidence": "1849<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Smithfield, South Africa"
+},
+"Q841619": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Wepener"
+},
+"Q862008": {
+"year": 1909,
+"src": "wikipedia-text",
+"evidence": "established in 1909",
+"title": "Paul Roux"
+},
+"Q892830": {
+"year": 1922,
+"src": "wikipedia-text",
+"evidence": "established in 1922",
+"title": "Bonnievale, South Africa"
+},
+"Q917030": {
+"year": 1858,
+"src": "wikipedia-infobox",
+"evidence": "1858<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Cathcart, South Africa"
+},
+"Q994009": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bultfontein"
+},
+"Q1003313": {
+"year": 1875,
+"src": "wikipedia-text",
+"evidence": "established in 1875",
+"title": "Nieu-Bethesda"
+},
+"Q1021722": {
+"year": 1968,
+"src": "wikipedia-text",
+"evidence": "was laid out in the 1880s, and formally purchased in 1968",
+"title": "Matjiesfontein"
+},
+"Q1021915": {
+"year": 1894,
+"src": "wikipedia-text",
+"evidence": "was founded in 1894",
+"title": "Kranskop"
+},
+"Q1021918": {
+"year": 1728,
+"src": "wikipedia-infobox",
+"evidence": "1728",
+"title": "Heidelberg, Western Cape"
+},
+"Q2046203": {
+"year": 2006,
+"src": "wikipedia-text",
+"evidence": "was established in 2006",
+"title": "White River, Mpumalanga"
+},
+"Q2081633": {
+"year": 1926,
+"src": "wikipedia-text",
+"evidence": "In 1926 the area was proclaimed",
+"title": "Malalane"
+},
+"Q2082023": {
+"year": 1942,
+"src": "wikipedia-text",
+"evidence": "Laid out in 1942",
+"title": "Marble Hall"
+},
+"Q2096887": {
+"year": 1861,
+"src": "wikipedia-infobox",
+"evidence": "1861",
+"title": "Umkomaas"
+},
+"Q2174536": {
+"year": 1900,
+"src": "wikipedia-text",
+"evidence": "established themselves in the valley and during 1900",
+"title": "Riebeek-Kasteel"
+},
+"Q2256832": {
+"year": 1856,
+"src": "wikipedia-infobox",
+"evidence": "1856<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Boshof"
+},
+"Q2331526": {
+"year": 1947,
+"src": "wikipedia-infobox",
+"evidence": "1947",
+"title": "Allanridge"
+},
+"Q2370739": {
+"year": 1920,
+"src": "wikipedia-text",
+"evidence": "was established as an agricultural centre in 1920",
+"title": "Fochville"
+},
+"Q1681268": {
+"year": 1858,
+"src": "wikipedia-infobox",
+"evidence": "1858",
+"title": "Patensie"
+},
+"Q1956442": {
+"year": 1936,
+"src": "wikipedia-text",
+"evidence": "established in 1936",
+"title": "Deneysville"
+},
+"Q2553018": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "settled by Europeans in 1876",
+"title": "Amersfoort, Mpumalanga"
+},
+"Q2866207": {
+"year": 1856,
+"src": "wikipedia-infobox",
+"evidence": "1856",
+"title": "Uniondale, South Africa"
+},
+"Q3132723": {
+"year": 1894,
+"src": "wikipedia-infobox",
+"evidence": "1894",
+"title": "Hillbrow"
+},
+"Q3642193": {
+"year": 1844,
+"src": "wikipedia-infobox",
+"evidence": "1844<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Victoria West"
+},
+"Q3642328": {
+"year": 1878,
+"src": "wikipedia-infobox",
+"evidence": "1878<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Frankfort, Free State"
+},
+"Q3642342": {
+"year": 1862,
+"src": "wikipedia-infobox",
+"evidence": "1862<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Edenburg"
+},
+"Q3642588": {
+"year": 1912,
+"src": "wikipedia-infobox",
+"evidence": "1912",
+"title": "Odendaalsrus"
+},
+"Q3642949": {
+"year": 1820,
+"src": "wikipedia-infobox",
+"evidence": "1820<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bathurst, South Africa"
+},
+"Q3643016": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "was founded in 1912",
+"title": "Nqweba, South Africa"
+},
+"Q3643025": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "was established in 1886",
+"title": "Haenertsburg"
+},
+"Q3643291": {
+"year": 1685,
+"src": "wikipedia-text",
+"evidence": "founded in 1685",
+"title": "Hankey"
+},
+"Q646067": {
+"year": 1863,
+"src": "wikipedia-infobox",
+"evidence": "1863<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bethulie"
+},
+"Q849888": {
+"year": 1877,
+"src": "wikipedia-text",
+"evidence": "established in 1877",
+"title": "Britstown"
+},
+"Q862002": {
+"year": 1863,
+"src": "wikipedia-infobox",
+"evidence": "1863<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Rouxville"
+},
+"Q862013": {
+"year": 1898,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1898",
+"title": "Petrus Steyn"
+},
+"Q985813": {
+"year": 1849,
+"src": "wikipedia-infobox",
+"evidence": "1849<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Fauresmith"
+},
+"Q993209": {
+"year": 1795,
+"src": "wikipedia-text",
+"evidence": "settled in Tarkastad in 1795",
+"title": "Tarkastad"
+},
+"Q1003352": {
+"year": 1917,
+"src": "wikipedia-text",
+"evidence": "was established in 1917",
+"title": "Underberg, KwaZulu-Natal"
+},
+"Q1003389": {
+"year": 1877,
+"src": "wikipedia-infobox",
+"evidence": "1877",
+"title": "Touws River (town)"
+},
+"Q1021911": {
+"year": 1861,
+"src": "wikipedia-infobox",
+"evidence": "1861<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "McGregor, South Africa"
+},
+"Q2234104": {
+"year": 1920,
+"src": "wikipedia-infobox",
+"evidence": "1920",
+"title": "Wesselsbron"
+},
+"Q2343782": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "founded by Afrikaners Category:Populated places established in 1912",
+"title": "Morgenzon"
+},
+"Q2426070": {
+"year": 1891,
+"src": "wikipedia-text",
+"evidence": "established in 1891",
+"title": "Trompsburg"
+},
+"Q2446136": {
+"year": 1895,
+"src": "wikipedia-text",
+"evidence": "established in 1895",
+"title": "Waterval Boven"
+},
+"Q3643680": {
+"year": 1892,
+"src": "wikipedia-infobox",
+"evidence": "1892<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Fouriesburg"
+},
+"Q3643783": {
+"year": 1913,
+"src": "wikipedia-text",
+"evidence": "established in 1913",
+"title": "Koster, South Africa"
+},
+"Q4692190": {
+"year": 1976,
+"src": "wikipedia-text",
+"evidence": "established in 1976",
+"title": "Aggeneys"
+},
+"Q1150364": {
+"year": 1890,
+"src": "wikipedia-text",
+"evidence": "established here in 1890",
+"title": "Senwabarwana"
+},
+"Q1853724": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "1890",
+"title": "Leydsdorp"
+},
+"Q1921038": {
+"year": 2008,
+"src": "wikipedia-text",
+"evidence": "was established in 2008",
+"title": "Still Bay"
+},
+"Q2465269": {
+"year": 1929,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in 1929",
+"title": "Sedgefield, South Africa"
+},
+"Q2514168": {
+"year": 1861,
+"src": "wikipedia-infobox",
+"evidence": "1861<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Reddersburg"
+},
+"Q2884412": {
+"year": 1855,
+"src": "wikipedia-text",
+"evidence": "was established in 1855",
+"title": "Colenso, South Africa"
+},
+"Q2460233": {
+"year": 1852,
+"src": "wikipedia-infobox",
+"evidence": "1852<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Jagersfontein"
+},
+"Q3545448": {
+"year": 1936,
+"src": "wikipedia-infobox",
+"evidence": "1936",
+"title": "Groblershoop"
+},
+"Q3642191": {
+"year": 1835,
+"src": "wikipedia-text",
+"evidence": "established in 1835",
+"title": "Peddie, South Africa"
+},
+"Q3642292": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "established in 1912",
+"title": "Hobhouse, South Africa"
+},
+"Q3642324": {
+"year": 1765,
+"src": "wikipedia-text",
+"evidence": "founded in 1765",
+"title": "Joubertina"
+},
+"Q3642577": {
+"year": 1898,
+"src": "wikipedia-text",
+"evidence": "was founded in 1898",
+"title": "Kylemore, South Africa"
+},
+"Q3642967": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Lindley, Free State"
+},
+"Q3643061": {
+"year": 1894,
+"src": "wikipedia-infobox",
+"evidence": "1894",
+"title": "Rhodes, South Africa"
+},
+"Q646845": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "founded by Afrikaners Category:Populated places established in 1912",
+"title": "Warden, Free State"
+},
+"Q656049": {
+"year": 1887,
+"src": "wikipedia-text",
+"evidence": "established in 1887",
+"title": "Melmoth, South Africa"
+},
+"Q676470": {
+"year": 1838,
+"src": "wikipedia-infobox",
+"evidence": "1838<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Napier, South Africa"
+},
+"Q827309": {
+"year": 1750,
+"src": "wikipedia-text",
+"evidence": "was established by white settlers around the year 1750",
+"title": "Kareedouw"
+},
+"Q985839": {
+"year": 1806,
+"src": "wikipedia-infobox",
+"evidence": "<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement planning",
+"title": "Pinetown"
+},
+"Q993112": {
+"year": 1860,
+"src": "wikipedia-text",
+"evidence": "founded by Afrikaners Category:Populated places established in 1860",
+"title": "Chrissiesmeer"
+},
+"Q1021895": {
+"year": 1858,
+"src": "wikipedia-text",
+"evidence": "was established as a parish of the Dutch Reformed Church in 1858",
+"title": "Riebeek West"
+},
+"Q2096873": {
+"year": 1839,
+"src": "wikipedia-infobox",
+"evidence": "1839<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Weenen"
+},
+"Q2168232": {
+"year": 1861,
+"src": "wikipedia-text",
+"evidence": "In 1861 the first school was established",
+"title": "Prince Alfred Hamlet"
+},
+"Q2208720": {
+"year": 1892,
+"src": "wikipedia-text",
+"evidence": "established in 1892",
+"title": "Kroondal"
+},
+"Q2213261": {
+"year": 1909,
+"src": "wikipedia-text",
+"evidence": "was founded in 1909",
+"title": "Greylingstad"
+},
+"Q3643578": {
+"year": 1910,
+"src": "wikipedia-text",
+"evidence": "established in 1910",
+"title": "Steynsrus"
+},
+"Q3643589": {
+"year": 1881,
+"src": "wikipedia-text",
+"evidence": "was declared a municipality in 1881",
+"title": "Williston, South Africa"
+},
+"Q1164458": {
+"year": 1937,
+"src": "wikipedia-text",
+"evidence": "was proclaimed a village in 1937",
+"title": "Dannhauser"
+},
+"Q1572867": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "was established in 1857",
+"title": "Hamburg, South Africa"
+},
+"Q1878933": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "established in 1876",
+"title": "Badplaas"
+},
+"Q7594032": {
+"year": 1822,
+"src": "wikipedia-text",
+"evidence": "In 1822, St Lucia was proclaimed",
+"title": "St Lucia, South Africa"
+},
+"Q120694366": {
+"year": 1852,
+"src": "wikipedia-text",
+"evidence": "established in 1852",
+"title": "Ga-Motlatla"
+},
+"Q1708628": {
+"year": 1914,
+"src": "wikipedia-text",
+"evidence": "established in 1914",
+"title": "Memel, South Africa"
+},
+"Q4664288": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Abbotsford, Johannesburg"
+},
+"Q3642686": {
+"year": 1831,
+"src": "wikipedia-text",
+"evidence": "was surveyed for a Phillip Fourie Senior in 1831",
+"title": "Baardskeerdersbos"
+},
+"Q2753004": {
+"year": 1914,
+"src": "wikipedia-text",
+"evidence": "established in 1914",
+"title": "Hendrina"
+},
+"Q2982574": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "was established in 1905",
+"title": "Coligny, South Africa"
+},
+"Q827279": {
+"year": 1878,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1878",
+"title": "Ixopo"
+},
+"Q3642267": {
+"year": 1992,
+"src": "wikipedia-text",
+"evidence": "In 1992, the Noupoort Christian Care Centre was established",
+"title": "Noupoort"
+},
+"Q3642472": {
+"year": 1915,
+"src": "wikipedia-text",
+"evidence": "established in 1915",
+"title": "Hertzogville"
+},
+"Q3642507": {
+"year": 1863,
+"src": "wikipedia-text",
+"evidence": "was established in May 1863",
+"title": "Philipstown, South Africa"
+},
+"Q3642525": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "established in 1904",
+"title": "Koppies"
+},
+"Q3642608": {
+"year": 1874,
+"src": "wikipedia-infobox",
+"evidence": "1874",
+"title": "Jamestown, Eastern Cape"
+},
+"Q3642956": {
+"year": 1883,
+"src": "wikipedia-infobox",
+"evidence": "1883",
+"title": "Klipplaat"
+},
+"Q3643033": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "established in 1905",
+"title": "Kestell"
+},
+"Q3643045": {
+"year": 1882,
+"src": "wikipedia-text",
+"evidence": "Founded in 1882",
+"title": "Tlokoeng"
+},
+"Q3643053": {
+"year": 1863,
+"src": "wikipedia-text",
+"evidence": "established in 1863",
+"title": "Ugie, South Africa"
+},
+"Q3643067": {
+"year": 1877,
+"src": "wikipedia-text",
+"evidence": "established in 1877",
+"title": "Cofimvaba"
+},
+"Q3643543": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "established in 1905",
+"title": "Marquard"
+},
+"Q250300": {
+"year": 1959,
+"src": "wikipedia-infobox",
+"evidence": "1959",
+"title": "Namakgale"
+},
+"Q506170": {
+"year": 1897,
+"src": "wikipedia-text",
+"evidence": "established in 1897",
+"title": "Nieuwoudtville"
+},
+"Q580468": {
+"year": 1966,
+"src": "wikipedia-text",
+"evidence": "was founded by the Chipperfields Circus in November, 1966",
+"title": "Broederstroom"
+},
+"Q5597866": {
+"year": 1916,
+"src": "wikipedia-text",
+"evidence": "was established in 1916",
+"title": "Gravelotte, South Africa"
+},
+"Q5638501": {
+"year": 1920,
+"src": "wikipedia-infobox",
+"evidence": "1920",
+"title": "Haga Haga"
+},
+"Q861704": {
+"year": 1891,
+"src": "wikipedia-infobox",
+"evidence": "1891<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Petrusburg"
+},
+"Q933049": {
+"year": 1874,
+"src": "wikipedia-text",
+"evidence": "was established as a military outpost following the British annexation of East Griqualand in 1874",
+"title": "Harding, South Africa"
+},
+"Q985837": {
+"year": 1850,
+"src": "wikipedia-text",
+"evidence": "established in 1850",
+"title": "New Hanover, KwaZulu-Natal"
+},
+"Q1003353": {
+"year": 1894,
+"src": "wikipedia-text",
+"evidence": "established in 1894",
+"title": "Loeriesfontein"
+},
+"Q1003356": {
+"year": 1852,
+"src": "wikipedia-text",
+"evidence": "established in 1852",
+"title": "Okiep"
+},
+"Q1021157": {
+"year": 1854,
+"src": "wikipedia-text",
+"evidence": "established in 1854",
+"title": "Hanover, South Africa"
+},
+"Q2082061": {
+"year": 1891,
+"src": "wikipedia-text",
+"evidence": "was established in 1891",
+"title": "Meyerton, Gauteng"
+},
+"Q2219930": {
+"year": 1928,
+"src": "wikipedia-infobox",
+"evidence": "1928",
+"title": "Sannieshof"
+},
+"Q2243420": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "was established on the farm Vanderbylskraal in 1904",
+"title": "Merweville"
+},
+"Q3643780": {
+"year": 1920,
+"src": "wikipedia-text",
+"evidence": "established in 1920",
+"title": "Louwsburg"
+},
+"Q3644419": {
+"year": 1854,
+"src": "wikipedia-text",
+"evidence": "established in 1854",
+"title": "Komga"
+},
+"Q3644445": {
+"year": 1854,
+"src": "wikipedia-text",
+"evidence": "Founded as a mission school by Bishop of Grahamstown John Armstrong in 1854",
+"title": "Keiskammahoek"
+},
+"Q1027839": {
+"year": 1849,
+"src": "wikipedia-text",
+"evidence": "Founded in 1849",
+"title": "Whittlesea, South Africa"
+},
+"Q1866599": {
+"year": 1877,
+"src": "wikipedia-text",
+"evidence": "established in 1877",
+"title": "Flagstaff, South Africa"
+},
+"Q10610936": {
+"year": 1881,
+"src": "wikipedia-text",
+"evidence": "established at Engcobo in 1881",
+"title": "Ngcobo"
+},
+"Q2607381": {
+"year": 1859,
+"src": "wikipedia-infobox",
+"evidence": "1859<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Jacobsdal"
+},
+"Q2780999": {
+"year": 1865,
+"src": "wikipedia-text",
+"evidence": "was established in 1865",
+"title": "Herbertsdale"
+},
+"Q3643557": {
+"year": 1873,
+"src": "wikipedia-infobox",
+"evidence": "1873",
+"title": "Hofmeyr"
+},
+"Q3495899": {
+"year": 1909,
+"src": "wikipedia-text",
+"evidence": "In 1909, a prospector by the name of Edwells settled",
+"title": "Onseepkans"
+},
+"Q3642303": {
+"year": 1875,
+"src": "wikipedia-infobox",
+"evidence": "1875<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Sterkstroom"
+},
+"Q3642314": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "established in 1912",
+"title": "Edenville, South Africa"
+},
+"Q3642331": {
+"year": 1869,
+"src": "wikipedia-text",
+"evidence": "was founded in 1869",
+"title": "Windsorton"
+},
+"Q3642338": {
+"year": 1903,
+"src": "wikipedia-text",
+"evidence": "In 1903 the Transkeian Territories General Council was established",
+"title": "Libode"
+},
+"Q3642499": {
+"year": 1859,
+"src": "wikipedia-infobox",
+"evidence": "1859",
+"title": "Pearston"
+},
+"Q3642626": {
+"year": 1920,
+"src": "wikipedia-text",
+"evidence": "established in 1920",
+"title": "Leeudoringstad"
+},
+"Q3643012": {
+"year": 1776,
+"src": "wikipedia-text",
+"evidence": "In 1776 a South African Dutch farmer called Coenraad Feijt settled",
+"title": "Pella, South Africa"
+},
+"Q3643076": {
+"year": 1920,
+"src": "wikipedia-text",
+"evidence": "established in 1920",
+"title": "Tweeling"
+},
+"Q3643099": {
+"year": 1868,
+"src": "wikipedia-infobox",
+"evidence": "1868",
+"title": "Kenhardt"
+},
+"Q3643216": {
+"year": 1923,
+"src": "wikipedia-text",
+"evidence": "Founded at Warren's Camp in 1923",
+"title": "Koringberg"
+},
+"Q127067": {
+"year": 1990,
+"src": "wikipedia-text",
+"evidence": "was established in 1990",
+"title": "Langa, South Africa"
+},
+"Q478285": {
+"year": 1897,
+"src": "wikipedia-text",
+"evidence": "was founded in 1897",
+"title": "Van Wyksdorp"
+},
+"Q504984": {
+"year": 1979,
+"src": "wikipedia-infobox",
+"evidence": "1979",
+"title": "Lulekani"
+},
+"Q813857": {
+"year": 1854,
+"src": "wikipedia-infobox",
+"evidence": "1854<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Bedford, South Africa"
+},
+"Q841592": {
+"year": 1920,
+"src": "wikipedia-text",
+"evidence": "established in 1920",
+"title": "Dwarskersbos"
+},
+"Q917011": {
+"year": 1884,
+"src": "wikipedia-text",
+"evidence": "established in 1884",
+"title": "Umzimkhulu"
+},
+"Q1003335": {
+"year": 1854,
+"src": "wikipedia-text",
+"evidence": "established a freehold agricultural village on Weltevreden in 1854",
+"title": "Greyton"
+},
+"Q1003342": {
+"year": 1824,
+"src": "wikipedia-text",
+"evidence": "was established in August 1824",
+"title": "Elim, Western Cape"
+},
+"Q2188357": {
+"year": 1856,
+"src": "wikipedia-text",
+"evidence": "established in 1856",
+"title": "Haarlem, South Africa"
+},
+"Q2315287": {
+"year": 1881,
+"src": "wikipedia-text",
+"evidence": "was founded in 1881",
+"title": "Vanwyksvlei"
+},
+"Q2319046": {
+"year": 1843,
+"src": "wikipedia-text",
+"evidence": "established in 1843",
+"title": "Pniel, Western Cape"
+},
+"Q2365106": {
+"year": 1856,
+"src": "wikipedia-text",
+"evidence": "established in 1856",
+"title": "Murraysburg"
+},
+"Q3643600": {
+"year": 1920,
+"src": "wikipedia-text",
+"evidence": "established in 1920",
+"title": "Van Stadensrus"
+},
+"Q3643615": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "established in 1876",
+"title": "Cornelia, South Africa"
+},
+"Q3643684": {
+"year": 1819,
+"src": "wikipedia-text",
+"evidence": "formed the eastern boundary of the Cape Colony until 1819",
+"title": "Cookhouse, South Africa"
+},
+"Q3644240": {
+"year": 1894,
+"src": "wikipedia-text",
+"evidence": "was formed in Kimberley in late 1894",
+"title": "Indwe"
+},
+"Q3644422": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "established in 1905",
+"title": "Loxton, South Africa"
+},
+"Q3644436": {
+"year": 1964,
+"src": "wikipedia-text",
+"evidence": "was established in 1964",
+"title": "Oviston"
+},
+"Q5912944": {
+"year": 2011,
+"src": "wikipedia-text",
+"evidence": "was established in the east of the suburb, and, in 2011",
+"title": "Houghton Estate"
+},
+"Q1619054": {
+"year": 1890,
+"src": "wikipedia-text",
+"evidence": "established as a police outpost and a branch of the Border Mounted Rifles in 1890",
+"title": "Himeville"
+},
+"Q7144572": {
+"year": 1879,
+"src": "wikipedia-text",
+"evidence": "established in 1879",
+"title": "Paterson, South Africa"
+},
+"Q7330730": {
+"year": 1843,
+"src": "wikipedia-infobox",
+"evidence": "1843<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Richmond, Northern Cape"
+},
+"Q7672894": {
+"year": 1894,
+"src": "wikipedia-text",
+"evidence": "in 1894 owned by Blenkinsop and Meth while the village was laid out",
+"title": "Ntabankulu"
+},
+"Q3347043": {
+"year": 1959,
+"src": "wikipedia-infobox",
+"evidence": "1959",
+"title": "KwaMashu"
+},
+"Q2511466": {
+"year": 1957,
+"src": "wikipedia-text",
+"evidence": "was established in 1957",
+"title": "Wemmershoek"
+},
+"Q3070767": {
+"year": 1977,
+"src": "wikipedia-infobox",
+"evidence": "1977",
+"title": "Marloth Park"
+},
+"Q3114526": {
+"year": 1898,
+"src": "wikipedia-text",
+"evidence": "was established in 1898",
+"title": "Kalbaskraal"
+},
+"Q2462251": {
+"year": 1895,
+"src": "wikipedia-text",
+"evidence": "established in 1895",
+"title": "Vosburg"
+},
+"Q3643560": {
+"year": 1853,
+"src": "wikipedia-text",
+"evidence": "established in 1853",
+"title": "Seymour, South Africa"
+},
+"Q3642187": {
+"year": 1927,
+"src": "wikipedia-text",
+"evidence": "in 1927, which was then incorporated",
+"title": "Kleinzee"
+},
+"Q3642286": {
+"year": 1817,
+"src": "wikipedia-text",
+"evidence": "was founded near Besondermeid in 1817",
+"title": "Steinkopf, South Africa"
+},
+"Q3642306": {
+"year": 1899,
+"src": "wikipedia-text",
+"evidence": "established in 1899",
+"title": "Dealesville"
+},
+"Q3642336": {
+"year": 1830,
+"src": "wikipedia-text",
+"evidence": "was established here in 1830",
+"title": "Riebeek East"
+},
+"Q3642542": {
+"year": 1852,
+"src": "wikipedia-text",
+"evidence": "established as a Rhenish mission station in 1852",
+"title": "Concordia, South Africa"
+},
+"Q3642762": {
+"year": 1895,
+"src": "wikipedia-text",
+"evidence": "established in 1895",
+"title": "Waterval Onder"
+},
+"Q3643057": {
+"year": 1828,
+"src": "wikipedia-text",
+"evidence": "was established as a mission station of the Glasgow Missionary Society in 1828",
+"title": "Balfour, Eastern Cape"
+},
+"Q363299": {
+"year": 1903,
+"src": "wikipedia-infobox",
+"evidence": "1903",
+"title": "Kloof"
+},
+"Q901864": {
+"year": 1866,
+"src": "wikipedia-text",
+"evidence": "established by the Lutherans in 1866",
+"title": "Braunschweig, South Africa"
+},
+"Q1003374": {
+"year": 1910,
+"src": "wikipedia-text",
+"evidence": "in 1910, the town Graafwater was established",
+"title": "Graafwater"
+},
+"Q2011842": {
+"year": 1923,
+"src": "wikipedia-text",
+"evidence": "Established in August 1923",
+"title": "Lutzville"
+},
+"Q2156005": {
+"year": 1967,
+"src": "wikipedia-infobox",
+"evidence": "1967",
+"title": "Oyster Bay, South Africa"
+},
+"Q2304161": {
+"year": 1913,
+"src": "wikipedia-infobox",
+"evidence": "1913<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Ottosdal"
+},
+"Q2322296": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "founded the Griqua National Conference in 1904",
+"title": "Kranshoek"
+},
+"Q2344448": {
+"year": 1892,
+"src": "wikipedia-text",
+"evidence": "established in 1892",
+"title": "Strydenburg"
+},
+"Q3643597": {
+"year": 1891,
+"src": "wikipedia-infobox",
+"evidence": "1891<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Villiers, South Africa"
+},
+"Q3644379": {
+"year": 1878,
+"src": "wikipedia-text",
+"evidence": "settled by Scottish immigrants, it was surveyed in 1878",
+"title": "Lothair, Mpumalanga"
+},
+"Q3644425": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "proclaimed a township in 1902",
+"title": "Irene, Gauteng"
+},
+"Q3644429": {
+"year": 1915,
+"src": "wikipedia-infobox",
+"evidence": "1915",
+"title": "Kinross, Mpumalanga"
+},
+"Q3644440": {
+"year": 1883,
+"src": "wikipedia-text",
+"evidence": "established in 1883",
+"title": "Reivilo"
+},
+"Q3644552": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "was founded in 1886",
+"title": "Rosettenville"
+},
+"Q4892343": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "was founded in 1857",
+"title": "Ntabozuko, South Africa"
+},
+"Q6081161": {
+"year": 1870,
+"src": "wikipedia-text",
+"evidence": "founded in 1870",
+"title": "Isipingo"
+},
+"Q4936332": {
+"year": 1855,
+"src": "wikipedia-text",
+"evidence": "settled the area to the north of what is today Pretoria in 1855",
+"title": "Hammanskraal"
+},
+"Q5254489": {
+"year": 1871,
+"src": "wikipedia-infobox",
+"evidence": "1871",
+"title": "Delportshoop"
+},
+"Q1614521": {
+"year": 1879,
+"src": "wikipedia-text",
+"evidence": "Founded in 1879",
+"title": "Herschel, South Africa"
+},
+"Q1869336": {
+"year": 2000,
+"src": "wikipedia-text",
+"evidence": "was proclaimed by UNESCO in 2000",
+"title": "Grotto Bay"
+},
+"Q1925174": {
+"year": 1860,
+"src": "wikipedia-text",
+"evidence": "Founded in 1860",
+"title": "Nababeep"
+},
+"Q6754535": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "was established in 1902",
+"title": "Marabastad, Pretoria"
+},
+"Q6933861": {
+"year": 1866,
+"src": "wikipedia-text",
+"evidence": "settled in 1840s as farmland and the area acquired its name in 1866",
+"title": "Muldersdrift"
+},
+"Q8025492": {
+"year": 1875,
+"src": "wikipedia-text",
+"evidence": "established in 1875",
+"title": "Winklespruit"
+},
+"Q12726467": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "in 1905 surveyed",
+"title": "De Wildt"
+},
+"Q13034381": {
+"year": 1897,
+"src": "wikipedia-text",
+"evidence": "established in 1897",
+"title": "Bushman's River Mouth"
+},
+"Q1947814": {
+"year": 1833,
+"src": "wikipedia-text",
+"evidence": "founded in 1833",
+"title": "Morija"
+},
+"Q2467337": {
+"year": 1829,
+"src": "wikipedia-text",
+"evidence": "established his royal kraal in 1829",
+"title": "UMgungundlovu"
+},
+"Q2516019": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "Founded in 1904",
+"title": "Babanango"
+},
+"Q2546981": {
+"year": 2003,
+"src": "wikipedia-text",
+"evidence": "in 2003, the land was proclaimed",
+"title": "Brenton-on-Sea"
+},
+"Q2566863": {
+"year": 2007,
+"src": "wikipedia-text",
+"evidence": "was founded in 2007",
+"title": "Groenkloof"
+},
+"Q2911831": {
+"year": 1865,
+"src": "wikipedia-text",
+"evidence": "established by Alexander Merensky of the Berlin Missionary Society (BMS), in February 1865",
+"title": "Botshabelo, Mpumalanga"
+},
+"Q3387032": {
+"year": 1879,
+"src": "wikipedia-infobox",
+"evidence": "1879",
+"title": "Leeu-Gamka"
+},
+"Q3642309": {
+"year": 1924,
+"src": "wikipedia-text",
+"evidence": "established in 1924",
+"title": "Kamieskroon"
+},
+"Q3642344": {
+"year": 1910,
+"src": "wikipedia-text",
+"evidence": "established in 1910",
+"title": "Excelsior, South Africa"
+},
+"Q3642970": {
+"year": 1906,
+"src": "wikipedia-infobox",
+"evidence": "1906",
+"title": "Trichardt"
+},
+"Q3643549": {
+"year": 1822,
+"src": "wikipedia-text",
+"evidence": "In 1822 the town was established",
+"title": "Makwassie"
+},
+"Q306688": {
+"year": 1600,
+"src": "wikipedia-text",
+"evidence": "was founded on a 1600",
+"title": "Abbotsdale"
+},
+"Q625374": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "was established in 1902",
+"title": "Marydale"
+},
+"Q14860542": {
+"year": 1908,
+"src": "wikipedia-text",
+"evidence": "was laid out in July 1908",
+"title": "De Hoop, South Africa"
+},
+"Q5350627": {
+"year": 1972,
+"src": "wikipedia-text",
+"evidence": "was established in 1972",
+"title": "Ekuvukeni"
+},
+"Q5521543": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "established the British Bechuanaland colony in 1886",
+"title": "Ganyesa"
+},
+"Q5764449": {
+"year": 1948,
+"src": "wikipedia-text",
+"evidence": "founded in 1948",
+"title": "Hilton, KwaZulu-Natal"
+},
+"Q985875": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "was established for Parow in 1902",
+"title": "Parow, South Africa"
+},
+"Q998580": {
+"year": 1895,
+"src": "wikipedia-infobox",
+"evidence": "22 January 1895",
+"title": "Hillcrest, KwaZulu-Natal"
+},
+"Q1003309": {
+"year": 1992,
+"src": "wikipedia-infobox",
+"evidence": "1992",
+"title": "Kleinfontein"
+},
+"Q3643586": {
+"year": 1882,
+"src": "wikipedia-text",
+"evidence": "settled in the area in 1882",
+"title": "Stella, South Africa"
+},
+"Q3644189": {
+"year": 1838,
+"src": "wikipedia-text",
+"evidence": "established in 1838",
+"title": "Slangrivier"
+},
+"Q3644260": {
+"year": 1955,
+"src": "wikipedia-text",
+"evidence": "was founded in 1955",
+"title": "Evander, South Africa"
+},
+"Q3644432": {
+"year": 1928,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1928",
+"title": "Ogies"
+},
+"Q4891158": {
+"year": 1893,
+"src": "wikipedia-infobox",
+"evidence": "1893",
+"title": "Berea, Gauteng"
+},
+"Q6180441": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "was established in or after 1886",
+"title": "Jeppestown"
+},
+"Q6395826": {
+"year": 1898,
+"src": "wikipedia-text",
+"evidence": "was established in 1898",
+"title": "Mahlabatini"
+},
+"Q7060747": {
+"year": 1848,
+"src": "wikipedia-infobox",
+"evidence": "1848",
+"title": "Norvalspont"
+},
+"Q7067519": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "was established in 1876",
+"title": "Nqamakwe"
+},
+"Q7272770": {
+"year": 1876,
+"src": "wikipedia-text",
+"evidence": "established in 1876",
+"title": "Qumbu"
+},
+"Q7876579": {
+"year": 1890,
+"src": "wikipedia-text",
+"evidence": "established in 1890",
+"title": "Ubombo"
+},
+"Q7913800": {
+"year": 1832,
+"src": "wikipedia-text",
+"evidence": "was founded by 6 Trekboer families in 1832",
+"title": "Van Zylsrus"
+},
+"Q7989769": {
+"year": 1956,
+"src": "wikipedia-text",
+"evidence": "was proclaimed a borough in 1956",
+"title": "Westville, KwaZulu-Natal"
+},
+"Q10925601": {
+"year": 1894,
+"src": "wikipedia-text",
+"evidence": "was founded in 1894",
+"title": "Impendle"
+},
+"Q10969056": {
+"year": 1853,
+"src": "wikipedia-text",
+"evidence": "Established in 1853",
+"title": "Healdtown"
+},
+"Q11022849": {
+"year": 1887,
+"src": "wikipedia-text",
+"evidence": "was founded on 26 October 1887",
+"title": "Nottingham Road"
+},
+"Q12720150": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "was established as a residential township in 1904",
+"title": "Akasia"
+},
+"Q12739584": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in January 1886",
+"title": "Roossenekal"
+},
+"Q3643239": {
+"year": 2006,
+"src": "wikipedia-infobox",
+"evidence": "2006",
+"title": "Bulembu"
+},
+"Q2946336": {
+"year": 1831,
+"src": "wikipedia-text",
+"evidence": "was established here by a German named Wurmb in 1831",
+"title": "Ebenhaeser"
+},
+"Q2949835": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "established in 1857",
+"title": "Breidbach"
+},
+"Q3110404": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "formed a semi-independent community, and in 1857",
+"title": "Zoutpansberg"
+},
+"Q3445665": {
+"year": 1904,
+"src": "wikipedia-infobox",
+"evidence": "1904",
+"title": "Henley on Klip"
+},
+"Q3642298": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "founded in 1912",
+"title": "Olifantshoek"
+},
+"Q3642961": {
+"year": 1867,
+"src": "wikipedia-text",
+"evidence": "established in 1867",
+"title": "Pomeroy, South Africa"
+},
+"Q3642981": {
+"year": 1892,
+"src": "wikipedia-text",
+"evidence": "established in 1892",
+"title": "Luckhoff"
+},
+"Q3642987": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "was established in 1857",
+"title": "Park Rynie"
+},
+"Q3643020": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "was laid out on the farm Modderfontein in 1902",
+"title": "Niekerkshoop"
+},
+"Q3643047": {
+"year": 1883,
+"src": "wikipedia-text",
+"evidence": "was founded on the arrival of the railway line from Cape Town in 1883",
+"title": "Hutchinson, South Africa"
+},
+"Q3643553": {
+"year": 1846,
+"src": "wikipedia-text",
+"evidence": "was established at Umzinto on the 6 July 1846",
+"title": "Umzinto"
+},
+"Q143395": {
+"year": 1884,
+"src": "wikipedia-text",
+"evidence": "In 1884, a pioneer named Alfred Eyles established",
+"title": "Southbroom"
+},
+"Q14080276": {
+"year": 1919,
+"src": "wikipedia-text",
+"evidence": "surveyed farms in the Kuruman river in 1919",
+"title": "Askham, South Africa"
+},
+"Q15198721": {
+"year": 1864,
+"src": "wikipedia-text",
+"evidence": "established in 1864",
+"title": "Bethanie, North West"
+},
+"Q15975794": {
+"year": 1894,
+"src": "wikipedia-infobox",
+"evidence": "1894",
+"title": "Balmoral, South Africa"
+},
+"Q18128022": {
+"year": 1875,
+"src": "wikipedia-text",
+"evidence": "established in 1875",
+"title": "Middleton, South Africa"
+},
+"Q2093759": {
+"year": 1858,
+"src": "wikipedia-text",
+"evidence": "In 1858, Captain Pilkington surveyed",
+"title": "Victoria Bay"
+},
+"Q2170906": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "established in 1904",
+"title": "Randvaal"
+},
+"Q2263903": {
+"year": 1972,
+"src": "wikipedia-text",
+"evidence": "was founded in 1972",
+"title": "Elgin, South Africa"
+},
+"Q3643565": {
+"year": 1915,
+"src": "wikipedia-infobox",
+"evidence": "1915",
+"title": "Sezela"
+},
+"Q3643575": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "established a ferry in 1857",
+"title": "Viljoensdrif"
+},
+"Q3643594": {
+"year": 1927,
+"src": "wikipedia-text",
+"evidence": "established in 1927",
+"title": "Amalia, South Africa"
+},
+"Q3643608": {
+"year": 1889,
+"src": "wikipedia-infobox",
+"evidence": "1889<ref name=established>{{cite thesis |last=Robson |first=Linda Gillian |title=The Royal Engineers and settlement plan",
+"title": "Charlestown, South Africa"
+},
+"Q3644236": {
+"year": 1879,
+"src": "wikipedia-text",
+"evidence": "was established as a military post in 1879",
+"title": "Willowvale, South Africa"
+},
+"Q3644253": {
+"year": 1850,
+"src": "wikipedia-infobox",
+"evidence": "1850",
+"title": "Dalton, KwaZulu-Natal"
+},
+"Q3644375": {
+"year": 1895,
+"src": "wikipedia-text",
+"evidence": "was laid out along a spur of the main NZASM railway line, which was completed in 1895",
+"title": "Rayton"
+},
+"Q6389285": {
+"year": 1906,
+"src": "wikipedia-infobox",
+"evidence": "1906",
+"title": "Kenilworth, Johannesburg"
+},
+"Q6426314": {
+"year": 1970,
+"src": "wikipedia-text",
+"evidence": "Established in 1970",
+"title": "Koingnaas"
+},
+"Q6741236": {
+"year": 1960,
+"src": "wikipedia-infobox",
+"evidence": "1960",
+"title": "Malamulele"
+},
+"Q15212535": {
+"year": 1911,
+"src": "wikipedia-text",
+"evidence": "In 1911, he established",
+"title": "Daggakraal"
+},
+"Q15214117": {
+"year": 1830,
+"src": "wikipedia-infobox",
+"evidence": "1830",
+"title": "Dirkiesdorp"
+},
+"Q15241240": {
+"year": 1907,
+"src": "wikipedia-infobox",
+"evidence": "1907",
+"title": "Laersdrif"
+},
+"Q5138677": {
+"year": 1895,
+"src": "wikipedia-text",
+"evidence": "was founded by Sir Charles Saunders of Eshowe in 1895",
+"title": "Ingwavuma"
+},
+"Q5297240": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "was proclaimed a public diggings after the discovery of gold on the Witwatersrand in 1886",
+"title": "Doornfontein"
+},
+"Q1536549": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "established in 1905",
+"title": "Leipoldtville"
+},
+"Q1752035": {
+"year": 1857,
+"src": "wikipedia-infobox",
+"evidence": "1857/8",
+"title": "Arcadia, Pretoria"
+},
+"Q1831572": {
+"year": 1810,
+"src": "wikipedia-infobox",
+"evidence": "1810",
+"title": "Goedverwacht"
+},
+"Q15962431": {
+"year": 1962,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1962",
+"title": "Strandfontein, Cape Town"
+},
+"Q15975633": {
+"year": 1941,
+"src": "wikipedia-text",
+"evidence": "was established in 1941",
+"title": "Wattville"
+},
+"Q7162703": {
+"year": 1907,
+"src": "wikipedia-text",
+"evidence": "was established after amosite was discovered there in 1907",
+"title": "Penge, Limpopo"
+},
+"Q7913620": {
+"year": 1952,
+"src": "wikipedia-infobox",
+"evidence": "1952",
+"title": "Van Riebeeck Park"
+},
+"Q7969700": {
+"year": 1910,
+"src": "wikipedia-text",
+"evidence": "established in 1910",
+"title": "Warner Beach"
+},
+"Q10954427": {
+"year": 1937,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in 1937",
+"title": "Venterspos"
+},
+"Q11007003": {
+"year": 1925,
+"src": "wikipedia-text",
+"evidence": "in 1925; one-hundred-and-four diggings on one farm were proclaimed",
+"title": "Bakerville"
+},
+"Q13034496": {
+"year": 1839,
+"src": "wikipedia-text",
+"evidence": "was established by Bishop Hans Peter Hallbeck in 1839",
+"title": "Clarkson, South Africa"
+},
+"Q2463927": {
+"year": 1937,
+"src": "wikipedia-text",
+"evidence": "Established in 1937",
+"title": "Blyvooruitzicht"
+},
+"Q3642944": {
+"year": 1803,
+"src": "wikipedia-infobox",
+"evidence": "1803",
+"title": "Bethelsdorp"
+},
+"Q619523": {
+"year": 1893,
+"src": "wikipedia-text",
+"evidence": "established in 1893",
+"title": "Fordsburg"
+},
+"Q794527": {
+"year": 2010,
+"src": "wikipedia-text",
+"evidence": "Established in August 2010",
+"title": "Shelly Beach, South Africa"
+},
+"Q13035984": {
+"year": 1820,
+"src": "wikipedia-text",
+"evidence": "established in 1820",
+"title": "Salem, South Africa"
+},
+"Q13036419": {
+"year": 1857,
+"src": "wikipedia-text",
+"evidence": "established in 1857",
+"title": "Wittewater"
+},
+"Q14806526": {
+"year": 1820,
+"src": "wikipedia-text",
+"evidence": "established in 1820",
+"title": "Valdezia"
+},
+"Q5367473": {
+"year": 1887,
+"src": "wikipedia-text",
+"evidence": "Laid out on the farm Klippoortjie in 1887",
+"title": "Elsburg"
+},
+"Q5681356": {
+"year": 1923,
+"src": "wikipedia-text",
+"evidence": "was established in 1923",
+"title": "Hatfield, Pretoria"
+},
+"Q3644267": {
+"year": 1912,
+"src": "wikipedia-text",
+"evidence": "In 1912, a village management board was established",
+"title": "Cedarville, South Africa"
+},
+"Q4680379": {
+"year": 1836,
+"src": "wikipedia-text",
+"evidence": "Established in 1836",
+"title": "Adams Mission"
+},
+"Q4707832": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Brooklyn, Pretoria"
+},
+"Q4711417": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "1890",
+"title": "Florida, Gauteng"
+},
+"Q20972623": {
+"year": 1964,
+"src": "wikipedia-infobox",
+"evidence": "1964",
+"title": "Sangoma, South Africa"
+},
+"Q6749193": {
+"year": 1948,
+"src": "wikipedia-text",
+"evidence": "founded by the Methodist Church in 1948",
+"title": "KwaNgwanase"
+},
+"Q6094912": {
+"year": 1963,
+"src": "wikipedia-text",
+"evidence": "established in 1963",
+"title": "Itsoseng"
+},
+"Q6391402": {
+"year": 1897,
+"src": "wikipedia-infobox",
+"evidence": "1897",
+"title": "Kensington, Gauteng"
+},
+"Q6421122": {
+"year": 1943,
+"src": "wikipedia-infobox",
+"evidence": "1943",
+"title": "Klipriviersberg"
+},
+"Q6428067": {
+"year": 1828,
+"src": "wikipedia-infobox",
+"evidence": "1828",
+"title": "Komaggas"
+},
+"Q6464922": {
+"year": 1895,
+"src": "wikipedia-infobox",
+"evidence": "1895",
+"title": "La Rochelle, Johannesburg"
+},
+"Q6520888": {
+"year": 1816,
+"src": "wikipedia-text",
+"evidence": "established in 1816",
+"title": "Leliefontein, South Africa"
+},
+"Q6530571": {
+"year": 1939,
+"src": "wikipedia-text",
+"evidence": "was laid out on the farm Brakkefontein and proclaimed in December 1939",
+"title": "Leslie, Mpumalanga"
+},
+"Q6740507": {
+"year": 1977,
+"src": "wikipedia-text",
+"evidence": "were established in 1977",
+"title": "Makwane"
+},
+"Q5000105": {
+"year": 1831,
+"src": "wikipedia-text",
+"evidence": "established at the foot of the Amathole Mountains in 1831",
+"title": "Burnshill"
+},
+"Q5183992": {
+"year": 1865,
+"src": "wikipedia-text",
+"evidence": "Laid out in 1865",
+"title": "Creighton, KwaZulu-Natal"
+},
+"Q5274963": {
+"year": 1979,
+"src": "wikipedia-infobox",
+"evidence": "1979|",
+"title": "Diepdale"
+},
+"Q1030948": {
+"year": 1865,
+"src": "wikipedia-text",
+"evidence": "established in 1865",
+"title": "Camperdown, South Africa"
+},
+"Q6933782": {
+"year": 2008,
+"src": "wikipedia-text",
+"evidence": "was established in November 2008",
+"title": "Mulbarton, Johannesburg"
+},
+"Q7308129": {
+"year": 1904,
+"src": "wikipedia-infobox",
+"evidence": "1904",
+"title": "Regents Park, Gauteng"
+},
+"Q7368060": {
+"year": 1913,
+"src": "wikipedia-text",
+"evidence": "was established in 1913",
+"title": "Rosebank, Gauteng"
+},
+"Q7368551": {
+"year": 1908,
+"src": "wikipedia-text",
+"evidence": "established in 1908",
+"title": "Rosendal, Free State"
+},
+"Q7534828": {
+"year": 1971,
+"src": "wikipedia-text",
+"evidence": "was founded in 1971",
+"title": "Skhiming"
+},
+"Q7616061": {
+"year": 1885,
+"src": "wikipedia-text",
+"evidence": "established in 1885",
+"title": "Steynsdorp"
+},
+"Q7660238": {
+"year": 1902,
+"src": "wikipedia-text",
+"evidence": "was founded in 1902",
+"title": "Sydney on Vaal"
+},
+"Q7796418": {
+"year": 1860,
+"src": "wikipedia-text",
+"evidence": "settled in the Storms River area and bought Lot 4 of the Blueliliesbush farm on 10 May 1860",
+"title": "Thornham, South Africa"
+},
+"Q7847056": {
+"year": 1891,
+"src": "wikipedia-infobox",
+"evidence": "1891",
+"title": "Troyeville"
+},
+"Q7854856": {
+"year": 1923,
+"src": "wikipedia-infobox",
+"evidence": "1923",
+"title": "Turf Club, Gauteng"
+},
+"Q7854876": {
+"year": 1886,
+"src": "wikipedia-infobox",
+"evidence": "1886",
+"title": "Turffontein"
+},
+"Q7857519": {
+"year": 1765,
+"src": "wikipedia-text",
+"evidence": "surveyed and registered under that name already on 14 February 1765",
+"title": "Twee Riviere"
+},
+"Q7943717": {
+"year": 1955,
+"src": "wikipedia-infobox",
+"evidence": "1955",
+"title": "Vuwani"
+},
+"Q7983826": {
+"year": 1823,
+"src": "wikipedia-text",
+"evidence": "Founded by William Shaw of the Wesleyan Missionary Society in 1823",
+"title": "Wesley, South Africa"
+},
+"Q8026530": {
+"year": 1905,
+"src": "wikipedia-text",
+"evidence": "was founded in 1905",
+"title": "Winterton, South Africa"
+},
+"Q11142530": {
+"year": 1701,
+"src": "wikipedia-text",
+"evidence": "was established there in 1701",
+"title": "Mamre, South Africa"
+},
+"Q13035375": {
+"year": 1854,
+"src": "wikipedia-text",
+"evidence": "Established in 1854",
+"title": "Lüneburg, KwaZulu-Natal"
+},
+"Q15198723": {
+"year": 1834,
+"src": "wikipedia-text",
+"evidence": "established in 1834",
+"title": "Bethany, Free State"
+},
+"Q15205835": {
+"year": 1965,
+"src": "wikipedia-text",
+"evidence": "established, in around 1965",
+"title": "Bungeni"
+},
+"Q5316291": {
+"year": 1964,
+"src": "wikipedia-text",
+"evidence": "established in 1964",
+"title": "Durban North"
+},
+"Q5317963": {
+"year": 1687,
+"src": "wikipedia-text",
+"evidence": "settled there in 1687",
+"title": "Romansrivier"
+},
+"Q5364613": {
+"year": 1955,
+"src": "wikipedia-infobox",
+"evidence": "1955",
+"title": "Elladoone"
+},
+"Q5379390": {
+"year": 1818,
+"src": "wikipedia-text",
+"evidence": "established in 1818",
+"title": "Enon, South Africa"
+},
+"Q5430743": {
+"year": 1895,
+"src": "wikipedia-infobox",
+"evidence": "1895",
+"title": "Fairview, Gauteng"
+},
+"Q5445283": {
+"year": 1886,
+"src": "wikipedia-infobox",
+"evidence": "1886",
+"title": "Ferreirasdorp"
+},
+"Q5468908": {
+"year": 1903,
+"src": "wikipedia-infobox",
+"evidence": "1903",
+"title": "Forest Hill, Gauteng"
+},
+"Q5471292": {
+"year": 1835,
+"src": "wikipedia-text",
+"evidence": "established in 1835",
+"title": "Fort Hare"
+},
+"Q5562438": {
+"year": 1963,
+"src": "wikipedia-infobox",
+"evidence": "1963",
+"title": "Gillview"
+},
+"Q5568138": {
+"year": 1976,
+"src": "wikipedia-text",
+"evidence": "was established there in 1976",
+"title": "Glenanda"
+},
+"Q5568487": {
+"year": 1931,
+"src": "wikipedia-infobox",
+"evidence": "1931",
+"title": "Glenesk"
+},
+"Q5637687": {
+"year": 1919,
+"src": "wikipedia-infobox",
+"evidence": "1919",
+"title": "Haddon, Gauteng"
+},
+"Q5641947": {
+"year": 1890,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1890",
+"title": "Halfway House Estate"
+},
+"Q5738590": {
+"year": 1946,
+"src": "wikipedia-infobox",
+"evidence": "1946",
+"title": "Heriotdale"
+},
+"Q15975801": {
+"year": 1884,
+"src": "wikipedia-text",
+"evidence": "established in 1884",
+"title": "Vleischfontein"
+},
+"Q16890495": {
+"year": 1932,
+"src": "wikipedia-text",
+"evidence": "Established in 1932",
+"title": "Clovelly, Cape Town"
+},
+"Q879903": {
+"year": 1903,
+"src": "wikipedia-infobox",
+"evidence": "1903",
+"title": "Blackheath, Gauteng"
+},
+"Q4712277": {
+"year": 1896,
+"src": "wikipedia-infobox",
+"evidence": "1896",
+"title": "Albertskroon"
+},
+"Q4712299": {
+"year": 1896,
+"src": "wikipedia-text",
+"evidence": "surveyed in 1896",
+"title": "Albertville, Gauteng"
+},
+"Q4883886": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "1890",
+"title": "Bellevue, Gauteng"
+},
+"Q4890182": {
+"year": 1952,
+"src": "wikipedia-infobox",
+"evidence": "1952",
+"title": "Benrose"
+},
+"Q4895842": {
+"year": 1889,
+"src": "wikipedia-infobox",
+"evidence": "1889",
+"title": "Bertrams, Gauteng"
+},
+"Q6554487": {
+"year": 1947,
+"src": "wikipedia-infobox",
+"evidence": "1947",
+"title": "Linmeyer"
+},
+"Q6680550": {
+"year": 1892,
+"src": "wikipedia-infobox",
+"evidence": "1892",
+"title": "Lorentzville"
+},
+"Q6692063": {
+"year": 1824,
+"src": "wikipedia-text",
+"evidence": "was founded in 1824",
+"title": "Lovedale (South Africa)"
+},
+"Q6745040": {
+"year": 1904,
+"src": "wikipedia-infobox",
+"evidence": "1904",
+"title": "Malvern, Johannesburg"
+},
+"Q15214077": {
+"year": 1849,
+"src": "wikipedia-text",
+"evidence": "established in 1849",
+"title": "Dinokana"
+},
+"Q15221744": {
+"year": 1993,
+"src": "wikipedia-text",
+"evidence": "established in 1993",
+"title": "Glen Cowie"
+},
+"Q15227306": {
+"year": 1955,
+"src": "wikipedia-infobox",
+"evidence": "1955",
+"title": "Hyde Park, Gauteng"
+},
+"Q15229818": {
+"year": 1896,
+"src": "wikipedia-infobox",
+"evidence": "1896",
+"title": "Judith's Paarl"
+},
+"Q5123527": {
+"year": 1896,
+"src": "wikipedia-infobox",
+"evidence": "1896",
+"title": "City and Suburban, Gauteng"
+},
+"Q5189363": {
+"year": 1950,
+"src": "wikipedia-infobox",
+"evidence": "1950",
+"title": "Crown Gardens"
+},
+"Q5209481": {
+"year": 1985,
+"src": "wikipedia-text",
+"evidence": "Established in 1985",
+"title": "Dainfern"
+},
+"Q1613385": {
+"year": 1854,
+"src": "wikipedia-infobox",
+"evidence": "2 August 1854",
+"title": "Hermannsburg, KwaZulu-Natal"
+},
+"Q6755285": {
+"year": 1882,
+"src": "wikipedia-text",
+"evidence": "was established in 1882",
+"title": "Marburg, South Africa"
+},
+"Q6773867": {
+"year": 1886,
+"src": "wikipedia-text",
+"evidence": "proclaimed as the township of Johannesburg on 8 November 1886",
+"title": "Marshalltown, Johannesburg"
+},
+"Q6797105": {
+"year": 1896,
+"src": "wikipedia-infobox",
+"evidence": "1896",
+"title": "Mayfair, Johannesburg"
+},
+"Q6898697": {
+"year": 1958,
+"src": "wikipedia-infobox",
+"evidence": "1958",
+"title": "Mondeor"
+},
+"Q7007784": {
+"year": 1843,
+"src": "wikipedia-text",
+"evidence": "in 1843 and established",
+"title": "New Germany, KwaZulu-Natal"
+},
+"Q7018324": {
+"year": 1897,
+"src": "wikipedia-infobox",
+"evidence": "1897",
+"title": "Newlands, Johannesburg"
+},
+"Q7057562": {
+"year": 1946,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in 1946",
+"title": "Northam, South Africa"
+},
+"Q7074743": {
+"year": 1939,
+"src": "wikipedia-text",
+"evidence": "Laid out on the farm Wonderfontein, it was proclaimed in March 1939",
+"title": "Oberholzer"
+},
+"Q7099887": {
+"year": 1964,
+"src": "wikipedia-infobox",
+"evidence": "~1964",
+"title": "Gariep Dam (town)"
+},
+"Q15272387": {
+"year": 1963,
+"src": "wikipedia-text",
+"evidence": "proclaimed as suburb on 22 May 1963",
+"title": "Reuven, Gauteng"
+},
+"Q15273302": {
+"year": 1947,
+"src": "wikipedia-infobox",
+"evidence": "1947",
+"title": "Roseacre, Gauteng"
+},
+"Q15275701": {
+"year": 1861,
+"src": "wikipedia-text",
+"evidence": "was established in 1861",
+"title": "Schoonoord, South Africa"
+},
+"Q15506998": {
+"year": 1908,
+"src": "wikipedia-text",
+"evidence": "established in 1908",
+"title": "Pienaarsrivier"
+},
+"Q15728117": {
+"year": 1847,
+"src": "wikipedia-text",
+"evidence": "established in 1847",
+"title": "Lesseyton"
+},
+"Q7137666": {
+"year": 1955,
+"src": "wikipedia-infobox",
+"evidence": "1955",
+"title": "Park Central, Gauteng"
+},
+"Q7138613": {
+"year": 1907,
+"src": "wikipedia-infobox",
+"evidence": "1907",
+"title": "Parkmore"
+},
+"Q7192727": {
+"year": 1839,
+"src": "wikipedia-text",
+"evidence": "was founded in 1839",
+"title": "Piet Plessis"
+},
+"Q7319675": {
+"year": 1930,
+"src": "wikipedia-infobox",
+"evidence": "1930",
+"title": "Reynolds View"
+},
+"Q7352072": {
+"year": 1948,
+"src": "wikipedia-infobox",
+"evidence": "1948",
+"title": "Robertsham"
+},
+"Q7404755": {
+"year": 1921,
+"src": "wikipedia-infobox",
+"evidence": "1921",
+"title": "Salisbury Claims"
+},
+"Q7428860": {
+"year": 1925,
+"src": "wikipedia-infobox",
+"evidence": "1925",
+"title": "Saxonwold"
+},
+"Q7431945": {
+"year": 1848,
+"src": "wikipedia-infobox",
+"evidence": "1848",
+"title": "Schoemansdal, Limpopo"
+},
+"Q7447540": {
+"year": 1928,
+"src": "wikipedia-infobox",
+"evidence": "1928",
+"title": "Selby, Johannesburg"
+},
+"Q7567477": {
+"year": 1942,
+"src": "wikipedia-infobox",
+"evidence": "1942",
+"title": "South Hills, Gauteng"
+},
+"Q7569262": {
+"year": 1964,
+"src": "wikipedia-infobox",
+"evidence": "1964",
+"title": "Southdale, Johannesburg"
+},
+"Q7576430": {
+"year": 1896,
+"src": "wikipedia-infobox",
+"evidence": "1896",
+"title": "Spes Bona"
+},
+"Q7596592": {
+"year": 1937,
+"src": "wikipedia-infobox",
+"evidence": "1937",
+"title": "Stafford, Gauteng"
+},
+"Q7739675": {
+"year": 1919,
+"src": "wikipedia-infobox",
+"evidence": "1919",
+"title": "The Hill, Gauteng"
+},
+"Q7810498": {
+"year": 1960,
+"src": "wikipedia-text",
+"evidence": "was established in 1960",
+"title": "Tiyani"
+},
+"Q7829807": {
+"year": 1953,
+"src": "wikipedia-infobox",
+"evidence": "1953",
+"title": "Towerby"
+},
+"Q7849847": {
+"year": 1877,
+"src": "wikipedia-infobox",
+"evidence": "1877",
+"title": "Tsomo"
+},
+"Q7852098": {
+"year": 1952,
+"src": "wikipedia-infobox",
+"evidence": "1952",
+"title": "Tulisa Park"
+},
+"Q7907808": {
+"year": 1944,
+"src": "wikipedia-text",
+"evidence": "incorporated in 1944",
+"title": "Vaal Reefs"
+},
+"Q7921512": {
+"year": 1855,
+"src": "wikipedia-text",
+"evidence": "was established in 1855",
+"title": "Vermaaklikheid"
+},
+"Q7930665": {
+"year": 1924,
+"src": "wikipedia-infobox",
+"evidence": "1924",
+"title": "Village Main, Gauteng"
+},
+"Q7982095": {
+"year": 2007,
+"src": "wikipedia-text",
+"evidence": "was incorporated into the Gables Office Estate in 2007",
+"title": "Weltevredenpark"
+},
+"Q12740300": {
+"year": 1964,
+"src": "wikipedia-text",
+"evidence": "established in 1964",
+"title": "Sada, South Africa"
+},
+"Q13034808": {
+"year": 1895,
+"src": "wikipedia-infobox",
+"evidence": "1895",
+"title": "Geysdorp"
+},
+"Q13035130": {
+"year": 1941,
+"src": "wikipedia-text",
+"evidence": "was founded in 1941",
+"title": "Karatara"
+},
+"Q3006868": {
+"year": 1951,
+"src": "wikipedia-infobox",
+"evidence": "1951",
+"title": "Menlo Park, Pretoria"
+},
+"Q13035739": {
+"year": 1831,
+"src": "wikipedia-text",
+"evidence": "established in 1831",
+"title": "Papendorp"
+},
+"Q15205874": {
+"year": 1830,
+"src": "wikipedia-text",
+"evidence": "established by the Reverend W B Boyce in 1830",
+"title": "Buntingville, South Africa"
+},
+"Q15208623": {
+"year": 1910,
+"src": "wikipedia-text",
+"evidence": "was founded as a mission clinic in 1910",
+"title": "Ceza, KwaZulu-Natal"
+},
+"Q15210835": {
+"year": 1830,
+"src": "wikipedia-infobox",
+"evidence": "1830",
+"title": "Clarkebury"
+},
+"Q5315350": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "was laid out in 1904",
+"title": "Dunkeld, Gauteng"
+},
+"Q5315354": {
+"year": 1928,
+"src": "wikipedia-text",
+"evidence": "was proclaimed in 1928",
+"title": "Dunkeld West"
+},
+"Q5358128": {
+"year": 1949,
+"src": "wikipedia-infobox",
+"evidence": "1949",
+"title": "Electron, Gauteng"
+},
+"Q5442416": {
+"year": 1907,
+"src": "wikipedia-text",
+"evidence": "established in 1907",
+"title": "Felixton"
+},
+"Q5445046": {
+"year": 1909,
+"src": "wikipedia-infobox",
+"evidence": "1909",
+"title": "Ferndale, Gauteng"
+},
+"Q18111459": {
+"year": 1820,
+"src": "wikipedia-text",
+"evidence": "established by the 1820",
+"title": "Cuylerville, South Africa"
+},
+"Q950305": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Mountain View, Johannesburg"
+},
+"Q3847738": {
+"year": 1882,
+"src": "wikipedia-text",
+"evidence": "In 1882, Trappist missionary Father Franz Pfanner established",
+"title": "Mariannhill"
+},
+"Q4819538": {
+"year": 1888,
+"src": "wikipedia-infobox",
+"evidence": "1888",
+"title": "Auckland Park"
+},
+"Q4891002": {
+"year": 1946,
+"src": "wikipedia-infobox",
+"evidence": "1946",
+"title": "Berario"
+},
+"Q6344296": {
+"year": 1967,
+"src": "wikipedia-text",
+"evidence": "established in 1967",
+"title": "Kabokweni"
+},
+"Q6497896": {
+"year": 1961,
+"src": "wikipedia-infobox",
+"evidence": "1961",
+"title": "Laudium"
+},
+"Q6552244": {
+"year": 1901,
+"src": "wikipedia-infobox",
+"evidence": "1901",
+"title": "Linden, Gauteng"
+},
+"Q6741295": {
+"year": 1961,
+"src": "wikipedia-infobox",
+"evidence": "1961",
+"title": "Malanshof"
+},
+"Q15216146": {
+"year": 1868,
+"src": "wikipedia-text",
+"evidence": "Laid out in 1868",
+"title": "Eerstegoud"
+},
+"Q15222188": {
+"year": 1844,
+"src": "wikipedia-text",
+"evidence": "Established in 1844",
+"title": "Groutville"
+},
+"Q15228840": {
+"year": 1949,
+"src": "wikipedia-infobox",
+"evidence": "1949",
+"title": "Isando"
+},
+"Q4924207": {
+"year": 1928,
+"src": "wikipedia-infobox",
+"evidence": "1928",
+"title": "Blairgowrie, Gauteng"
+},
+"Q4944452": {
+"year": 1940,
+"src": "wikipedia-infobox",
+"evidence": "1940",
+"title": "Bordeaux, Gauteng"
+},
+"Q4947313": {
+"year": 1954,
+"src": "wikipedia-infobox",
+"evidence": "1954",
+"title": "Bosmont"
+},
+"Q4982457": {
+"year": 1938,
+"src": "wikipedia-infobox",
+"evidence": "1938",
+"title": "Buccleuch, Gauteng"
+},
+"Q5004123": {
+"year": 1624,
+"src": "wikipedia-text",
+"evidence": "settled at Wakkerstroom and then Seokodibeng around 1624",
+"title": "Byldrift"
+},
+"Q5113691": {
+"year": 1948,
+"src": "wikipedia-infobox",
+"evidence": "1948",
+"title": "Chrisville"
+},
+"Q5181670": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Craighall"
+},
+"Q5181846": {
+"year": 1954,
+"src": "wikipedia-infobox",
+"evidence": "1954",
+"title": "Cramerview"
+},
+"Q5200939": {
+"year": 1938,
+"src": "wikipedia-infobox",
+"evidence": "1938",
+"title": "Cyrildene"
+},
+"Q6917597": {
+"year": 1984,
+"src": "wikipedia-text",
+"evidence": "established in 1984",
+"title": "Motherwell, South Africa"
+},
+"Q7005676": {
+"year": 1855,
+"src": "wikipedia-text",
+"evidence": "In 1855, Stranger's Location, known as Emaxambeni in isiXhosa was established",
+"title": "New Brighton, Eastern Cape"
+},
+"Q7075455": {
+"year": 1903,
+"src": "wikipedia-text",
+"evidence": "established in early 1903",
+"title": "Observatory, Johannesburg"
+},
+"Q15962428": {
+"year": 1863,
+"src": "wikipedia-text",
+"evidence": "established in 1863",
+"title": "Philadelphia, South Africa"
+},
+"Q15975758": {
+"year": 1976,
+"src": "wikipedia-text",
+"evidence": "was established in 1976",
+"title": "Tentergate"
+},
+"Q15975778": {
+"year": 1948,
+"src": "wikipedia-infobox",
+"evidence": "1948",
+"title": "Kragbron"
+},
+"Q28223122": {
+"year": 1960,
+"src": "wikipedia-text",
+"evidence": "established in 1960",
+"title": "Yellowwood Park"
+},
+"Q30139258": {
+"year": 1890,
+"src": "wikipedia-infobox",
+"evidence": "1890",
+"title": "Silverton, Pretoria"
+},
+"Q7108018": {
+"year": 1957,
+"src": "wikipedia-text",
+"evidence": "was established on 5 June 1957",
+"title": "Osummit"
+},
+"Q7138502": {
+"year": 1904,
+"src": "wikipedia-text",
+"evidence": "in 1904 by the African Realty Trust, founded",
+"title": "Parkhurst, Gauteng"
+},
+"Q7138740": {
+"year": 1958,
+"src": "wikipedia-text",
+"evidence": "established in 1958",
+"title": "Parkview, Gauteng"
+},
+"Q7242178": {
+"year": 1878,
+"src": "wikipedia-text",
+"evidence": "settled in 1878",
+"title": "Pretoria North"
+},
+"Q7594172": {
+"year": 1855,
+"src": "wikipedia-text",
+"evidence": "established in 1855",
+"title": "St Mark's, South Africa"
+},
+"Q7926503": {
+"year": 1902,
+"src": "wikipedia-infobox",
+"evidence": "1902",
+"title": "Victoria, Johannesburg"
+},
+"Q7974522": {
+"year": 1554,
+"src": "wikipedia-text",
+"evidence": "In 1554, Lourenço Marques, a Portuguese trader, settled",
+"title": "Waterval"
+},
+"Q7987273": {
+"year": 1905,
+"src": "wikipedia-infobox",
+"evidence": "1905",
+"title": "Westcliff, Gauteng"
+},
+"Q11165068": {
+"year": 1880,
+"src": "wikipedia-text",
+"evidence": "was founded in 1880",
+"title": "Rosmead"
+},
+"Q12313898": {
+"year": 1901,
+"src": "wikipedia-text",
+"evidence": "was founded as a direct response to the outbreak of bubonic plague in the Cape Colony in 1901",
+"title": "Ginsberg, South Africa"
+},
+"Q13034814": {
+"year": 1906,
+"src": "wikipedia-text",
+"evidence": "Formed in 1906",
+"title": "Glückstadt, KwaZulu-Natal"
+},
+"Q32927225": {
+"year": 1978,
+"src": "wikipedia-text",
+"evidence": "was established in 1978",
+"title": "KaNyamazane"
+},
+"Q6733047": {
+"year": 1844,
+"src": "wikipedia-text",
+"evidence": "was established here in 1844",
+"title": "Mahamba, Eswatini"
+},
+"Q6787972": {
+"year": 1965,
+"src": "wikipedia-text",
+"evidence": "was established as an industrial park in 1965",
+"title": "Matsapha"
+}
+}

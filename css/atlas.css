@@ -1,16 +1,22 @@
 /* SA History Atlas: "war table" look (owner's direction, 4 Dec 2026: cinematic, in-game).
-   Dark leather and gilt HUD around a lit diorama board; parchment for reading. Fonts: Cinzel and
-   EB Garamond (SIL Open Font Licence, assets/fonts). Colours live in custom properties so the
+   Dark leather and gilt HUD around a lit diorama board; parchment for reading. Fonts: Barlow Condensed and
+   Barlow (SIL Open Font Licence, assets/fonts; plan D27). Colours live in custom properties so the
    era skins (S2) can blend them by year. */
-@font-face { font-family: "Cinzel"; src: url("../assets/fonts/cinzel-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Cinzel"; src: url("../assets/fonts/cinzel-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
-@font-face { font-family: "Cinzel"; src: url("../assets/fonts/cinzel-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Cinzel Decorative"; src: url("../assets/fonts/cinzel-decorative-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "EB Garamond"; src: url("../assets/fonts/eb-garamond-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215; }
-@font-face { font-family: "EB Garamond"; src: url("../assets/fonts/eb-garamond-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: "EB Garamond"; src: url("../assets/fonts/eb-garamond-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "EB Garamond"; src: url("../assets/fonts/eb-garamond-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
-@font-face { font-family: "EB Garamond"; src: url("../assets/fonts/eb-garamond-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-ext-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-ext-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow Condensed"; src: url("../assets/fonts/barlow-condensed-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow Condensed"; src: url("../assets/fonts/barlow-condensed-latin-ext-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow Condensed"; src: url("../assets/fonts/barlow-condensed-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow Condensed"; src: url("../assets/fonts/barlow-condensed-latin-ext-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow Condensed"; src: url("../assets/fonts/barlow-condensed-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow Condensed"; src: url("../assets/fonts/barlow-condensed-latin-ext-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Barlow"; src: url("../assets/fonts/barlow-latin-ext-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 :root {
   --night: #0f0c08;
@@ -33,9 +39,9 @@
   --line-strong: rgba(201, 162, 74, 0.55);
   --shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
   --radius: 4px;
-  --font-ui: "EB Garamond", Georgia, "Times New Roman", serif;
-  --font-head: "Cinzel", "Trajan Pro", Georgia, serif;
-  --font-deco: "Cinzel Decorative", "Cinzel", Georgia, serif;
+  --font-ui: "Barlow", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-head: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-deco: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --drawer-w: clamp(460px, 36vw, 640px);
   --filters-w: 380px;
@@ -50,7 +56,7 @@ html, body { height: 100%; margin: 0; }
 body {
   display: grid; grid-template-rows: auto minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr);
   height: 100dvh; overflow: hidden; background: var(--night); color: var(--parch);
-  font: 17px/1.5 var(--font-ui); -webkit-font-smoothing: antialiased;
+  font: 16px/1.5 var(--font-ui); -webkit-font-smoothing: antialiased;
 }
 a { color: var(--gilt-2); }
 a:hover { color: #fff3cf; }
@@ -454,3 +460,113 @@ body.battle-mode .callout, body.battle-mode .hud-era { display: none; }
   .hud-battle .hb-phase { font-size: 14px; }
   .hud-battle .hb-time { font-size: 12.5px; }
 }
+
+/* ---------------------------------------------------------------- flood depth gauge (D31) */
+.flood-gauge { position: absolute; left: 16px; bottom: 56px; z-index: 6; width: 320px; max-height: calc(100% - 140px); overflow: auto;
+  background: linear-gradient(180deg, rgba(20,34,44,0.95), rgba(12,22,30,0.96)); color: #e8f2f6; border: 1px solid rgba(150,200,225,0.45);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45); padding: 10px 12px 12px; font: 14px/1.4 var(--font-ui); }
+.flood-gauge header { display: grid; gap: 2px; margin-bottom: 6px; }
+.flood-gauge .hud-k { font: 600 11px/1 var(--font-head); letter-spacing: 0.22em; text-transform: uppercase; color: #8fd0ee; }
+.flood-gauge header b { font: 600 17px/1.2 var(--font-head); letter-spacing: 0.04em; }
+.gauge-svg { width: 100%; height: auto; display: block; }
+.gauge-svg .ground { stroke: #c9b48a; stroke-width: 2; }
+.gauge-svg .ruler line { stroke: #f2e7c9; stroke-width: 1.2; }
+.gauge-svg text { fill: #e8f2f6; font: 11px var(--font-ui); }
+.gauge-svg .water { fill: rgba(63,134,184,0.55); }
+.gauge-svg .peak { stroke: #7fd0ff; stroke-width: 2; }
+.gauge-svg .peak-t { fill: #9fdcff; font-weight: 600; }
+.gauge-svg .mark { stroke: #f2c76b; stroke-width: 1.4; stroke-dasharray: 4 3; }
+.gauge-svg .mark-t { fill: #f2c76b; }
+.gauge-svg .person circle, .gauge-svg .person rect { fill: #f6e7c0; }
+.gauge-svg .person text { fill: #f6e7c0; font-weight: 600; }
+.gauge-peak { margin: 4px 0 6px; font-weight: 600; color: #bfe6fa; }
+.gauge-steps { margin: 0 0 6px; padding-left: 18px; font-size: 13px; }
+.gauge-steps li { margin: 2px 0; }
+.gauge-steps b { color: #8fd0ee; font-family: var(--font-head); letter-spacing: 0.04em; margin-right: 4px; }
+.gauge-note { margin: 0; font-size: 12px; color: #a9c2cf; }
+@media (max-width: 760px) { .flood-gauge { left: 8px; right: 8px; width: auto; top: 60px; bottom: auto; max-height: 40%; } }
+
+/* ---------------------------------------------------------------- timeline month and year buttons (D28) */
+.tl-readout { display: flex; gap: 6px; align-items: baseline; min-width: 0; }
+.tl-cal { background: none; border: 0; padding: 2px 4px; color: inherit; font: inherit; letter-spacing: inherit; cursor: pointer; border-bottom: 2px solid rgba(224,53,43,0.55); }
+.tl-cal:hover, .tl-cal:focus-visible { color: #fff; border-bottom-color: #e0352b; background: rgba(224,53,43,0.12); }
+.tl-cal:disabled { border-bottom-color: transparent; cursor: default; background: none; }
+
+/* ---------------------------------------------------------------- calendar dialog */
+.cal-dialog { width: min(1080px, 96vw); max-height: 92vh; padding: 0; border: 1px solid var(--line-strong); background: linear-gradient(180deg, #221a12, #15100b); color: var(--parch); box-shadow: 0 20px 60px rgba(0,0,0,0.6); overflow: auto; }
+.cal-dialog::backdrop { background: rgba(8,6,4,0.65); }
+.cal-head { display: flex; align-items: center; gap: 10px; padding: 14px 18px 4px; position: sticky; top: 0; background: #221a12; z-index: 1; }
+.cal-title { flex: 1; text-align: center; }
+.cal-title h2 { margin: 2px 0 0; font: 700 28px/1.1 var(--font-head); letter-spacing: 0.06em; color: #f6e7c0; }
+.cal-dialog .hud-k { font: 600 11px/1 var(--font-head); letter-spacing: 0.26em; text-transform: uppercase; color: var(--gilt); }
+.cal-nav, .cal-close, .cal-up { background: #1d1710; color: var(--parch); border: 1px solid var(--line-strong); min-width: 40px; height: 40px; font: 600 22px/1 var(--font-head); cursor: pointer; }
+.cal-up { font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; padding: 0 12px; }
+.cal-nav:hover, .cal-close:hover, .cal-up:hover { border-color: var(--gilt); color: #fff; }
+.cal-hint { margin: 0 18px 8px; text-align: center; color: var(--parch-dim); font-size: 13.5px; }
+.cal-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 18px 10px; justify-content: center; }
+.cal-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--line-strong); background: #1a140e; color: var(--parch); font: 500 12.5px/1.2 var(--font-ui); cursor: pointer; }
+.cal-chip i, .cal-group h4 i, .cal-day .dots i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+.cal-chip.off { opacity: 0.4; text-decoration: line-through; }
+.cal-body { display: grid; grid-template-columns: minmax(300px, 420px) 1fr; gap: 16px; padding: 0 18px 12px; align-items: start; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; position: sticky; top: 70px; }
+.cal-wd { text-align: center; font: 600 11px/1 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--parch-dim); padding: 4px 0; }
+.cal-day { position: relative; aspect-ratio: 1 / 0.92; border: 1px solid rgba(201,162,74,0.18); background: rgba(255,255,255,0.02); color: var(--parch-dim); font: 600 15px/1 var(--font-head); text-align: left; padding: 5px 6px; cursor: default; }
+.cal-day.has { color: var(--parch); background: rgba(201,162,74,0.08); cursor: pointer; border-color: rgba(201,162,74,0.35); }
+.cal-day.has-rec { box-shadow: inset 0 0 0 1px rgba(224,178,74,0.8); background: rgba(224,178,74,0.16); }
+.cal-day.sel { background: #e0352b; color: #fff; border-color: #ff8a7a; }
+.cal-day .c { position: absolute; right: 5px; top: 5px; font: 500 10.5px/1 var(--font-ui); opacity: 0.85; }
+.cal-day .dots { position: absolute; left: 6px; bottom: 5px; display: flex; gap: 2px; }
+.cal-day .dots i { width: 6px; height: 6px; }
+.cal-list h3 { margin: 2px 0 8px; font: 700 20px/1.2 var(--font-head); letter-spacing: 0.05em; color: #f6e7c0; }
+.cal-group { margin-bottom: 10px; }
+.cal-group h4 { display: flex; align-items: center; gap: 7px; margin: 8px 0 4px; font: 600 12px/1.2 var(--font-head); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gilt); }
+.cal-group h4 small { color: var(--parch-dim); letter-spacing: 0; }
+.cal-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; }
+.cal-group ul.clip li:nth-child(n+13) { display: none; }
+.cal-group ul.clip.show-all li { display: list-item; }
+.cal-group.show-all ul.clip li { display: block; }
+.cal-item { width: 100%; text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 6px 8px; background: rgba(255,255,255,0.03); border: 1px solid transparent; color: var(--parch); font: 14.5px/1.35 var(--font-ui); cursor: pointer; }
+.cal-item:hover, .cal-item:focus-visible { border-color: var(--gilt-dim); background: rgba(201,162,74,0.1); }
+.cal-item.rec { background: rgba(224,178,74,0.12); }
+.cal-item .sw { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.cal-item .lead { color: var(--parch-dim); }
+.cal-item .note { flex-basis: 100%; color: var(--parch-dim); font-size: 13px; }
+.cal-item .src, .cal-item .badge { margin-left: auto; font: 600 10px/1 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; color: var(--parch-dim); border: 1px solid rgba(201,162,74,0.3); padding: 2px 5px; }
+.cal-item .badge { color: #1a120a; background: #e0b24a; border-color: #e0b24a; }
+.lang-flag { font: 600 9.5px/1 var(--font-head); border: 1px solid currentColor; padding: 1px 3px; opacity: 0.7; }
+.cal-more { margin-top: 4px; background: none; border: 1px dashed var(--line-strong); color: var(--gilt); padding: 4px 10px; cursor: pointer; font: 600 12px var(--font-head); letter-spacing: 0.1em; text-transform: uppercase; }
+.cal-year { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 8px 18px 16px; }
+.cal-mtile { padding: 16px 12px; text-align: left; background: rgba(255,255,255,0.03); border: 1px solid rgba(201,162,74,0.3); color: var(--parch); cursor: pointer; display: grid; gap: 4px; }
+.cal-mtile b { font: 700 18px/1.1 var(--font-head); letter-spacing: 0.06em; }
+.cal-mtile span { color: var(--parch-dim); font-size: 13px; }
+.cal-mtile.has-rec { box-shadow: inset 0 0 0 1px rgba(224,178,74,0.8); }
+.cal-mtile:hover { border-color: var(--gilt); background: rgba(201,162,74,0.1); }
+.cal-foot { padding: 8px 18px 14px; font-size: 12px; color: var(--parch-dim); border-top: 1px solid rgba(201,162,74,0.2); }
+@media (max-width: 760px) {
+  .cal-body { grid-template-columns: 1fr; } .cal-grid { position: static; } .cal-year { grid-template-columns: repeat(3, 1fr); }
+  .cal-title h2 { font-size: 22px; } .cal-up { display: none; }
+}
+
+/* ---------------------------------------------------------------- storylines and connections (D29) */
+.story-cta { width: 100%; text-align: left; display: grid; gap: 3px; padding: 12px 14px; margin: 4px 0; background: linear-gradient(90deg, rgba(224,53,43,0.22), rgba(224,53,43,0.05)); border: 1px solid rgba(224,53,43,0.6); color: var(--parch); cursor: pointer; }
+.story-cta b { font: 700 17px/1.25 var(--font-head); letter-spacing: 0.03em; }
+.story-cta:hover { background: linear-gradient(90deg, rgba(224,53,43,0.35), rgba(224,53,43,0.1)); }
+.story-cta .hud-k { font: 600 10.5px/1 var(--font-head); letter-spacing: 0.24em; text-transform: uppercase; color: #ff9b8a; }
+.story-steps { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 2px solid rgba(224,53,43,0.5); }
+.story-step { position: relative; padding: 0 0 12px 18px; }
+.story-step > button { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; width: 100%; text-align: left; background: none; border: 0; padding: 0; color: var(--parch); cursor: pointer; }
+.story-step > button b { grid-column: 2; font: 600 16px/1.25 var(--font-head); letter-spacing: 0.03em; }
+.story-step > button:hover b { color: #fff; text-decoration: underline; text-decoration-color: #e0352b; }
+.step-n { grid-row: span 2; width: 26px; height: 26px; display: grid; place-items: center; margin-left: -32px; background: #7a130d; color: #fff7e6; border: 2px solid #ffe7b0; border-radius: 50%; font: 700 12px/1 var(--font-head); }
+.story-step.has-loc .step-n { background: #e0352b; }
+.step-when { font: 600 11.5px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt); }
+.story-step p { margin: 4px 0 2px; }
+.step-rec { font-size: 13px; }
+.step-differ { font-size: 13px; color: var(--parch-dim); border-left: 2px solid var(--gilt-dim); padding-left: 8px; }
+.link-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.link-type { display: inline-block; font: 600 10.5px/1 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: #1a120a; background: var(--gilt); padding: 3px 6px; margin-right: 4px; }
+.ship-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ship-table th, .ship-table td { text-align: left; padding: 5px 6px; border-bottom: 1px solid rgba(201,162,74,0.2); vertical-align: top; }
+.ship-table thead th { font: 600 11px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt); }
+.flood-steps { padding-left: 18px; } .flood-steps .time { color: var(--gilt); font-family: var(--font-head); letter-spacing: 0.04em; }
+h4.sub { margin: 10px 0 4px; font: 600 12px/1.2 var(--font-head); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gilt); }

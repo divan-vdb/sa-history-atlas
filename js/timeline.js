@@ -20,7 +20,7 @@ const ICON = {
 const svgIcon = (p) => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${p}</svg>`;
 
 export function initTimeline(root, opts) {
-  const { getT, setT, eventTimes, recordStarts, onRender } = opts;
+  const { getT, setT, eventTimes, recordStarts, onRender, onCalendar } = opts;
   let playing = 0;          // -1 reverse, 0 paused, 1 forward
   let speed = localStorage.getItem('atlas.speed') || '1y';
   let tCont = getT();
@@ -29,7 +29,10 @@ export function initTimeline(root, opts) {
 
   root.innerHTML = `
     <div class="tl-top">
-      <output class="tl-readout" id="tl-readout" aria-live="polite"></output>
+      <div class="tl-readout" id="tl-readout" aria-live="polite">
+        <button type="button" class="tl-cal tl-cal-m" data-cal="month"></button>
+        <button type="button" class="tl-cal tl-cal-y" data-cal="year"></button>
+      </div>
       <div class="tl-controls" role="toolbar" data-i18n-attr="aria-label:timeline.label">
         <button type="button" class="tl-btn" data-act="prevEvent">${svgIcon(ICON.prevEvent)}</button>
         <button type="button" class="tl-btn tl-wide" data-act="backYear">${svgIcon(ICON.backYear)}</button>
@@ -48,6 +51,12 @@ export function initTimeline(root, opts) {
     <div class="tl-eras" role="group" id="tl-eras"></div>`;
 
   const readout = root.querySelector('#tl-readout');
+  const calM = readout.querySelector('.tl-cal-m'), calY = readout.querySelector('.tl-cal-y');
+  readout.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-cal]'); if (!b || b.disabled) return;
+    const { y, m } = yearMonth(getT());
+    onCalendar?.(y, m, b.dataset.cal);
+  });
   const track = root.querySelector('#tl-track');
   const speedSel = root.querySelector('#tl-speed');
   const erasEl = root.querySelector('#tl-eras');
@@ -121,7 +130,12 @@ export function initTimeline(root, opts) {
     gHandle.select('.tl-handle-ring').attr('cx', px).attr('cy', AXIS_Y);
     gHandle.selectAll('.tl-handle-knob, .tl-handle-core').attr('transform', `translate(${px},${AXIS_Y})`);
     const label = fmtSlider(tv);
-    readout.textContent = label;
+    // the month and the year are buttons that open the calendar of days (D28); before 1488 only the year shows
+    if (tv >= 1488) {
+      const { y, m } = yearMonth(tv);
+      calM.hidden = false; calM.textContent = tx('months.long')[m - 1]; calY.textContent = String(y); calY.disabled = false;
+      calM.title = tx('calendar.open_month'); calY.title = tx('calendar.open_year');
+    } else { calM.hidden = true; calY.textContent = label; calY.disabled = true; calY.title = ''; }
     onRender?.(tv, label, currentEra(tv));
     track.setAttribute('aria-valuenow', String(Math.round(tToFrac(tv) * 1000)));
     track.setAttribute('aria-valuetext', label);

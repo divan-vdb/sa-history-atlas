@@ -8,16 +8,16 @@ export const BOARD_BBOX = [16.2, -35.1, 33.1, -21.9]; // W, S, E, N of the textu
 // Rutherford), approximated by anchor points until the owner supplies the SANBI biome layer.
 // Colours are for a summer-green game board; `veg` drives tree density, `tree` the tree kind.
 export const BIOMES = {
-  desert: { colour: '#dcb173', veg: 0.02, tree: 'shrub' },
-  'succulent-karoo': { colour: '#c99d6b', veg: 0.08, tree: 'shrub' },
-  'nama-karoo': { colour: '#c9a568', veg: 0.1, tree: 'shrub' },
-  fynbos: { colour: '#8e9a5c', veg: 0.35, tree: 'shrub' },
-  'albany-thicket': { colour: '#5f7f3b', veg: 0.65, tree: 'tree-round' },
-  grassland: { colour: '#a8b75d', veg: 0.12, tree: 'tree-round' },
-  'savanna-arid': { colour: '#c2ac63', veg: 0.35, tree: 'tree-acacia' },
-  savanna: { colour: '#93a54a', veg: 0.6, tree: 'tree-acacia' },
-  'coastal-belt': { colour: '#4f9b3a', veg: 0.8, tree: 'tree-round' },
-  forest: { colour: '#2f6f2c', veg: 1.0, tree: 'tree-round' },
+  desert: { colour: '#dcb173', veg: 0.02, tree: ['karoo'] },
+  'succulent-karoo': { colour: '#c99d6b', veg: 0.08, tree: ['karoo'] },
+  'nama-karoo': { colour: '#c9a568', veg: 0.1, tree: ['karoo'] },
+  fynbos: { colour: '#8e9a5c', veg: 0.35, tree: ['fynbos'] },
+  'albany-thicket': { colour: '#5f7f3b', veg: 0.65, tree: ['thicket'] },
+  grassland: { colour: '#a8b75d', veg: 0.12, tree: ['tuft', 'tuft', 'grove'] },
+  'savanna-arid': { colour: '#c2ac63', veg: 0.35, tree: ['acacia', 'acacia', 'karoo'] },
+  savanna: { colour: '#93a54a', veg: 0.6, tree: ['acacia', 'grove', 'acacia'] },
+  'coastal-belt': { colour: '#4f9b3a', veg: 0.8, tree: ['grove', 'thicket'] },
+  forest: { colour: '#2f6f2c', veg: 1.0, tree: ['forest', 'grove'] },
 };
 // [lng, lat, biome, sigma in degrees]
 const ANCHORS = [
@@ -196,7 +196,7 @@ export async function makeBoardTexture(board, biomes = null, width = 2048) {
 }
 
 /** Decorative trees and shrubs, denser where the land is greener (seeded, so stable). */
-export function scatterTrees(sample, count = 1400) {
+export function scatterTrees(sample, count = 2600) {
   const [W, S, E, N] = BOARD_BBOX;
   const rand = rng(1838);
   const features = [];
@@ -205,7 +205,8 @@ export function scatterTrees(sample, count = 1400) {
     const here = sample(lng, lat);
     if (!here) continue;
     if (rand() > 0.04 + here.veg ** 1.3 * 0.6) continue;
-    const kind = BIOMES[here.biome].tree;
+    const kinds = BIOMES[here.biome].tree;
+    const kind = `${kinds[Math.floor(rand() * kinds.length)]}-${Math.floor(rand() * 3)}`; // three drawn variants of each
     features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [lng, lat] }, properties: { kind, s: 0.75 + rand() * 0.5 } });
   }
   return { type: 'FeatureCollection', features };
@@ -223,25 +224,95 @@ function shade(hexc, f) {
   return `rgb(${m(r)},${m(g)},${m(b)})`;
 }
 
-/** Trees: a rounded crown, a flat-topped acacia and a low shrub, with a soft ground shadow. */
+/**
+ * Vegetation (plan D34): clumps of foliage painted from many small leaf dabs, so they read as
+ * vegetation rather than lollipop trees. Kinds by biome: grove (several crowns together), forest
+ * (dense canopy), thicket (low tangled scrub), acacia (umbrella crowns), fynbos (fine-leaved bushes
+ * with a few flower heads), karoo (sparse grey-green bushes), tuft (grass clumps). Three seeded
+ * variants of each.
+ */
 export function addDecorIcons(map) {
-  const shadow = (g, cx, cy, rx, ry) => { g.fillStyle = 'rgba(40,30,10,0.22)'; g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2); g.fill(); };
-  map.addImage('tree-round', canvasIcon(36, 40, (g) => {
-    shadow(g, 21, 35, 11, 4);
-    g.fillStyle = '#5b3d1e'; g.fillRect(16, 22, 4, 13);
-    const grad = g.createRadialGradient(14, 11, 2, 18, 16, 14); grad.addColorStop(0, '#7cc24f'); grad.addColorStop(1, '#2f6f22');
-    g.fillStyle = grad; g.beginPath(); g.arc(18, 16, 12, 0, Math.PI * 2); g.fill();
-  }), { pixelRatio: 2 });
-  map.addImage('tree-acacia', canvasIcon(44, 36, (g) => {
-    shadow(g, 25, 31, 14, 3.5);
-    g.strokeStyle = '#5b3d1e'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(22, 31); g.lineTo(22, 16); g.moveTo(22, 20); g.lineTo(15, 14); g.moveTo(22, 19); g.lineTo(29, 13); g.stroke();
-    const grad = g.createLinearGradient(0, 6, 0, 16); grad.addColorStop(0, '#86b84f'); grad.addColorStop(1, '#3f7a28');
-    g.fillStyle = grad; g.beginPath(); g.ellipse(22, 11, 18, 6, 0, 0, Math.PI * 2); g.fill();
-  }), { pixelRatio: 2 });
-  map.addImage('shrub', canvasIcon(24, 18, (g) => {
-    shadow(g, 13, 14, 8, 2.5);
-    g.fillStyle = '#7d8a3c'; g.beginPath(); g.arc(9, 10, 5, 0, Math.PI * 2); g.arc(15, 9, 5.5, 0, Math.PI * 2); g.fill();
-  }), { pixelRatio: 2 });
+  const PAL = {
+    grove: ['#2f5e22', '#3f7a2b', '#5a9637', '#7fb24c'],
+    forest: ['#1f4a1c', '#2c6024', '#3e7a2d', '#5d9440'],
+    thicket: ['#3d5a26', '#4f6f2e', '#66843a', '#86a04c'],
+    acacia: ['#4a6a2a', '#5f8234', '#7c9b42', '#9bb35a'],
+    fynbos: ['#56653a', '#6b7a44', '#859252', '#a2a862'],
+    karoo: ['#7a7b55', '#8e8d62', '#a6a172', '#bcb585'],
+    tuft: ['#7f8b3e', '#97a24a', '#b0b65a', '#c9c770'],
+  };
+  const SIZE = { grove: [60, 50], forest: [72, 56], thicket: [56, 38], acacia: [64, 46], fynbos: [44, 32], karoo: [36, 24], tuft: [30, 20] };
+  const dabs = (g, rand, cx, cy, rx, ry, pal, n, rMin, rMax) => {
+    // a crown: dark dabs first (shade side, lower right), light dabs last (sunlit, upper left)
+    const pts = [];
+    for (let i = 0; i < n; i++) {
+      const a = rand() * Math.PI * 2, d = Math.sqrt(rand());
+      const x = cx + Math.cos(a) * d * rx, y = cy + Math.sin(a) * d * ry;
+      const light = (cx - x) / rx * 0.5 + (cy - y) / ry * 0.6 + (rand() - 0.5) * 0.6; // -1..1
+      pts.push({ x, y, r: rMin + rand() * (rMax - rMin), k: Math.max(0, Math.min(3, Math.round(1.5 + light * 1.6))) });
+    }
+    pts.sort((a, b) => a.k - b.k);
+    for (const p of pts) { g.fillStyle = pal[p.k]; g.beginPath(); g.arc(p.x, p.y, p.r, 0, Math.PI * 2); g.fill(); }
+  };
+  const shadow = (g, cx, cy, rx, ry, a = 0.22) => { g.fillStyle = `rgba(40,30,10,${a})`; g.beginPath(); g.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2); g.fill(); };
+  const trunk = (g, x, y0, y1, w = 2) => { g.strokeStyle = '#4b3219'; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, y1); g.stroke(); };
+  const draw = {
+    grove(g, w, h, rand, pal) {
+      shadow(g, w * 0.55, h - 6, w * 0.42, 5);
+      const crowns = 3 + Math.floor(rand() * 3);
+      const cs = Array.from({ length: crowns }, (_, i) => ({ x: 12 + rand() * (w - 24), y: 14 + rand() * (h - 32), r: 8 + rand() * 6 })).sort((a, b) => a.y - b.y);
+      for (const c of cs) { trunk(g, c.x, c.y + c.r * 0.6, Math.min(h - 6, c.y + c.r + 6)); }
+      for (const c of cs) dabs(g, rand, c.x, c.y, c.r, c.r * 0.85, pal, 46, 1.6, 3.2);
+    },
+    forest(g, w, h, rand, pal) {
+      shadow(g, w / 2, h - 6, w * 0.46, 6, 0.28);
+      for (let row = 0; row < 3; row++) for (let i = 0; i < 4; i++) {
+        const x = 10 + i * (w - 20) / 3 + (rand() - 0.5) * 6, y = 14 + row * 11 + (rand() - 0.5) * 4;
+        dabs(g, rand, x, y, 10, 8, pal, 40, 1.6, 3.0);
+      }
+    },
+    thicket(g, w, h, rand, pal) {
+      shadow(g, w / 2, h - 5, w * 0.44, 4);
+      for (let i = 0; i < 5; i++) dabs(g, rand, 9 + rand() * (w - 18), h * 0.42 + rand() * 8, 9, 6, pal, 30, 1.2, 2.4);
+    },
+    acacia(g, w, h, rand, pal) {
+      const n = 1 + (rand() < 0.4 ? 1 : 0);
+      shadow(g, w * 0.55, h - 5, w * 0.36, 3.5);
+      for (let t = 0; t < n; t++) {
+        const x = n === 1 ? w / 2 : (t ? w * 0.68 : w * 0.32), top = (n === 1 ? 10 : 12 + t * 4);
+        g.strokeStyle = '#4b3219'; g.lineCap = 'round'; g.lineWidth = 2;
+        g.beginPath(); g.moveTo(x, h - 6); g.lineTo(x, top + 8); g.moveTo(x, top + 12); g.lineTo(x - 9, top + 3); g.moveTo(x, top + 11); g.lineTo(x + 10, top + 2); g.stroke();
+        dabs(g, rand, x, top, n === 1 ? 24 : 16, 5.5, pal, n === 1 ? 90 : 60, 1.3, 2.4);
+      }
+    },
+    fynbos(g, w, h, rand, pal) {
+      shadow(g, w / 2, h - 4, w * 0.42, 3);
+      for (let i = 0; i < 4; i++) dabs(g, rand, 8 + rand() * (w - 16), h * 0.5 + rand() * 6, 7, 6, pal, 26, 1.0, 1.9);
+      for (let i = 0; i < 3; i++) { g.fillStyle = rand() < 0.5 ? '#e7a3a8' : '#f2d27a'; g.beginPath(); g.arc(8 + rand() * (w - 16), 8 + rand() * 10, 1.8, 0, Math.PI * 2); g.fill(); }
+    },
+    karoo(g, w, h, rand, pal) {
+      shadow(g, w / 2, h - 4, w * 0.38, 2.5, 0.16);
+      for (let i = 0; i < 3; i++) dabs(g, rand, 7 + rand() * (w - 14), h * 0.5 + rand() * 4, 5, 4, pal, 16, 0.9, 1.7);
+    },
+    tuft(g, w, h, rand, pal) {
+      g.lineCap = 'round';
+      for (let c = 0; c < 2; c++) {
+        const x0 = 8 + c * 13 + rand() * 4;
+        for (let i = 0; i < 9; i++) {
+          g.strokeStyle = pal[Math.floor(rand() * 4)]; g.lineWidth = 1.3;
+          const a = -Math.PI / 2 + (rand() - 0.5) * 1.3, L = 7 + rand() * 7;
+          g.beginPath(); g.moveTo(x0, h - 4); g.lineTo(x0 + Math.cos(a) * L, h - 4 + Math.sin(a) * L); g.stroke();
+        }
+      }
+    },
+  };
+  for (const [kind, fn] of Object.entries(draw)) {
+    for (let v = 0; v < 3; v++) {
+      const rand = rng(1652 + v * 97 + kind.length * 13);
+      const [w, h] = SIZE[kind];
+      map.addImage(`${kind}-${v}`, canvasIcon(w, h, (g) => fn(g, w, h, rand, PAL[kind])), { pixelRatio: 2 });
+    }
+  }
 }
 
 /** Teardrop pins (one per category colour), landmark pins and person tokens. */

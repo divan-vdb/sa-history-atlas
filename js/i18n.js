@@ -86,11 +86,11 @@ export function fmtRange(start, end, precision) {
   return t('dates.range', { a, b: fmtDate(end, precision) });
 }
 
-/** Slider readout: "Dec 1891", "1220", "73,000 years ago". */
+/** Slider readout: "December 1891", "1220", "73,000 years ago" (months in full, owner 4 Dec). */
 export function fmtSlider(tv) {
   if (tv >= 1488) {
     const { y, m } = yearMonth(tv);
-    return `${t('months.short')[m - 1]} ${y}`;
+    return `${t('months.long')[m - 1]} ${y}`;
   }
   return yearLabel(Math.round(tv));
 }

@@ -42,11 +42,11 @@
     },
     {
       "path": "assets/fonts/",
-      "title": "Cinzel, Cinzel Decorative and EB Garamond typefaces",
-      "author": "The Cinzel Project Authors (Natanael Gama); Georg Duffner and Octavio Pardo",
+      "title": "Barlow and Barlow Condensed typefaces",
+      "author": "Jeremy Tribby (The Barlow Project Authors)",
       "licence": "SIL Open Font License 1.1",
-      "source_url": "https://fontsource.org/",
-      "notes": "Self-hosted WOFF2 files from Fontsource; licence texts in assets/fonts/OFL-*.txt."
+      "source_url": "https://github.com/jpt/barlow",
+      "notes": "Self-hosted woff2 files from @fontsource (npm). Plan D27. Licence text: assets/fonts/OFL-Barlow.txt."
     },
     {
       "path": "geo/biomes.geojson",

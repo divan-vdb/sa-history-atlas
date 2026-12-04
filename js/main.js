@@ -5,7 +5,10 @@ import { eventTimes } from './lifecycle.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
-import { initPanels, openRecord, openChooser, openPoi, close as closePanel, currentId, markPhase } from './panels.js';
+import { relabelWorld } from './world.js';
+import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase } from './panels.js';
+import { initCalendar, openCalendar } from './calendar.js';
+import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
@@ -92,6 +95,19 @@ async function loadData() {
     for (const p of r.people ?? []) addBack(r.id, typeof p === 'string' ? p : p.id);
     if (r.kind === 'appearance' && r.person) addBack(r.id, r.person);
   }
+  // typed links (D29): reverse index, so each record can show what led to it
+  db.linksIn = new Map();
+  for (const r of db.records) for (const l of r.links ?? []) {
+    if (!db.linksIn.has(l.to)) db.linksIn.set(l.to, []);
+    db.linksIn.get(l.to).push({ from: r.id, link: l });
+  }
+  // storylines (D29)
+  try { db.stories = await getJSON('data/stories.json'); } catch { db.stories = []; }
+  db.storiesByRec = new Map();
+  for (const st of db.stories) for (const id of new Set([...(st.records ?? []), ...st.steps.map(s => s.record).filter(Boolean)])) {
+    if (!db.storiesByRec.has(id)) db.storiesByRec.set(id, []);
+    db.storiesByRec.get(id).push(st);
+  }
   db.mapRecords = [...db.records, ...syntheticAppearances()].filter(r => r.loc);
   db.times = eventTimes(db.records);
   db.starts = db.records.filter(r => !['person', 'appearance'].includes(r.kind)).map(r => recordSpan(r).s);
@@ -133,6 +149,9 @@ async function loadGeo() {
   try { out.biomes = await getJSON('geo/biomes.geojson'); } catch { out.biomes = null; } // biome boundaries for the board texture
   try { out.poi = await getJSON('geo/poi.geojson'); } catch { out.poi = null; } // points of interest (Wikipedia, unverified)
   try { db.media = await getJSON('data/media.json'); } catch { db.media = {}; } // open-licence images for records
+  try { out.sea = await getJSON('geo/sea.geojson'); } catch { out.sea = null; }               // depth, currents, oceans (D30)
+  try { out.mountains = await getJSON('geo/mountains.geojson'); } catch { out.mountains = null; } // ranges and peaks (D33)
+  try { out.water = await getJSON('geo/water.geojson'); } catch { out.water = null; }         // flood outlines (D31)
   return out;
 }
 
@@ -195,6 +214,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
+  relabelWorld();
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -244,7 +264,22 @@ async function boot() {
     getSource: (id) => db.sources.get(id),
     backlinks: (id) => [...(db.backlinks.get(id) ?? [])],
     onOpen: (id) => selectRecord(id),
-    onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); refresh(); },
+    onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory(); refresh(); },
+    storiesFor: (id) => db.storiesByRec.get(id) ?? [],
+    linksTo: (id) => db.linksIn.get(id) ?? [],
+    onStory: (id) => {
+      const st = db.stories.find(s => s.id === id); if (!st) return;
+      state.selected = null; mapView.setCallout(null); battle.hideBattle();
+      openStory(st); story.showStory(st); sound.sfx('open'); refresh();
+    },
+    onStoryStep: (id, n) => {
+      const st = db.stories.find(s => s.id === id); const sp = st?.steps.find(s => s.n === n); if (!sp) return;
+      timeline.pause(); setTime(dateStartT(sp.date));
+      story.showStory(st, n);
+      if (sp.loc) mapView.flyTo({ loc: { lng: sp.loc[0], lat: sp.loc[1], precision: 'town' } });
+      sound.sfx('phase');
+    },
+    onEntryFly: (e) => { if (e.lng != null) mapView.flyTo({ loc: { lng: e.lng, lat: e.lat, precision: 'town' } }); },
     getMedia: (id) => db.media?.[id] ?? null,
     onBattle: (rec, act, n) => { if (act === 'enter') battle.enter(rec); else if (act === 'leave') battle.leave(); else if (act === 'phase') { if (!battle.currentPhase()) battle.enter(rec); battle.setPhase(n); } },
     sfx: (name) => sound.sfx(name),
@@ -266,6 +301,26 @@ async function boot() {
     recordStarts: () => db.starts,
     onPlayStop: () => writeHash(),
     onRender: updateHud,
+    onCalendar: (y, m, mode) => { timeline.pause(); openCalendar(y, m, mode); },
+  });
+  initCalendar({
+    getJSON,
+    recordDays: (prefix) => {
+      const out = [];
+      for (const r of db.records) {
+        if (r.kind === 'appearance') continue;
+        const add = (date, title) => { if (date?.startsWith(prefix) && date.length >= 10) out.push({ date: date.slice(0, 10), type: 'rec', id: r.id, title, cat: r.cats?.[0] }); };
+        if (r.kind === 'person') { add(r.born?.date, `${tr(r, 'title')} ${t('calendar.born_tail')}`); add(r.died?.date, `${tr(r, 'title')} ${t('calendar.died_tail')}`); }
+        else add(r.start, tr(r, 'title'));
+      }
+      return out;
+    },
+    onRecord: (id) => { const r = db.byId.get(id); if (!r) return; timeline.pause(); if (r.kind !== 'person') setTime(recordSpan(r).s); selectRecord(id, { fly: !!r.loc }); },
+    onEntry: (e) => {
+      timeline.pause(); setTime(dateStartT(e.date));
+      state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory();
+      openEntry(e); refresh();
+    },
   });
   await mapView.initMap(document.getElementById('map'), geo, {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
@@ -273,6 +328,7 @@ async function boot() {
     onCount: setCount,
     people: db.people,
     animRecords: [...db.byId.values()].filter(r => r.anim),
+    worldRecords: [...db.byId.values()].filter(r => r.voyage || r.water),
     placeRecords: db.records.filter(r => r.kind === 'place'),
     onPoi: async (p) => {
       if (!p) return;
@@ -283,6 +339,7 @@ async function boot() {
   });
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
+  story.initStory(mapView.getMap());
   battle.initBattle(mapView.getMap(), document.querySelector('.stage'), {
     onPhase: (n) => markPhase(n),
     sfx: (name) => sound.sfx(name),

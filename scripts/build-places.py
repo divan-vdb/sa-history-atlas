@@ -221,6 +221,14 @@ def main():
     Path(a.out).write_text(json.dumps({"type": "FeatureCollection", "features": feats}, ensure_ascii=False, separators=(",", ":")) + "\n")
     by_rank = {}
     for f in feats: by_rank[f["properties"]["rank"]] = by_rank.get(f["properties"]["rank"], 0) + 1
+    # founding years from Wikipedia for towns Wikidata leaves undated (scripts/build-town-years.py, plan D32)
+    fy = ROOT / "scripts/data/town-founding.json"
+    if fy.exists():
+        years = json.load(open(fy))
+        for f in feats:
+            p = f["properties"]
+            if p["from"] is None and p.get("qid") in years:
+                p["from"] = years[p["qid"]]["year"]; p["from_src"] = years[p["qid"]]["src"]
     dated = sum(1 for f in feats if f["properties"]["from"])
     print(f"{len(feats)} places; by rank {dict(sorted(by_rank.items()))}; {dated} with a founding year; {sum(1 for f in feats if 'names' in f['properties'])} renamed")
 

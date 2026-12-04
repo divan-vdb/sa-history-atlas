@@ -1,7 +1,21 @@
 # SA History Atlas: Master Plan
-*Version 2 · 3 December 2026 · read this at the start of every build session · v2 folds in decisions D17–D21 from Sessions 1 and 1b*
+*Version 3 · 4 December 2026 · read this at the start of every build session · v3 re-plans the build for the owner's 4 Dec (10:31) brief and folds in D22–D38*
 
 An interactive, zoomable map of South Africa with a time slider running from the deep past to 2023. It covers peoples, polities, borders, wars, leaders, laws, symbols, money, disasters, monuments, infrastructure, discoveries, nature, sport, crime and justice, and families, with every fact sourced and its confidence shown.
+
+---
+
+## 0. What v3 changes (owner, 4 Dec 2026, 10:31)
+
+The owner: *"You can tell this is a much, much bigger build than initially anticipated. Please re-plan it."* The atlas grows from a map with sourced pins into **a connected history engine**:
+
+1. **Storylines and connections (D29).** Every person, event, war, treaty, meeting, organisation and region is linked to what caused it, what it led to, who was involved and why. A viewer can follow a chain of events across the map (e.g. the assassination of Chris Hani: the plan, the gun, the arrest, the motives, the trial, the TRC hearing, the aftermath) with the evidence for every link.
+2. **A calendar of days (D28).** Clicking the month and year opens that month as a calendar; each day lists what happened: births, deaths, battles, offices taken, organisations formed, letters sent, construction started. Fed by the atlas's records, the registers (17,000+ dated births), SAHO's 17,600 dated events and Wikidata.
+3. **A living world map (D30–D34).** The ocean around the country with depth and currents; ships at sea when they sailed (the *Drommedaris*, *Reijger* and *Goede Hoop* in 1652); dams that stay full once built; floods drawn where the water stood, with a depth gauge beside a human figure; towns drawn as shapes that grow; named mountain ranges and peaks; vegetation that looks like foliage.
+4. **Much more content, in tiers (D35).** Researched *records* (sourced, bilingual, verified) sit on top of *index entries* (dated facts from SAHO, Wikidata and Wikipedia, credited and marked unverified) and the *registers* (everything still to do). Every province gets many points of interest and "did you know" facts (D37); every battle in Wikipedia's list gets a record and the major ones a full battle plan (D38); the owner's reading list (`docs/owner-links.md`, 80+ articles) is worked through.
+5. **Plainer type (D27):** a clean condensed sans for headings and a sans for text, instead of ornate serifs.
+
+The roadmap (§10) is rebuilt as **tracks** that run side by side, each split into sessions small enough to finish and log. The owner's standing rule still holds: order does not matter as long as everything is logged.
 
 ---
 
@@ -30,6 +44,23 @@ An interactive, zoomable map of South Africa with a time slider running from the
 | D19 | **The viewer is always in control.** The atlas opens paused. The timeline plays only when the viewer presses Play; the camera never flies by itself (no automatic flyovers on era changes; tours start only when the viewer starts them); nothing loops while the viewer is not acting (ceremony pulses stop after a few seconds). | Owner's direction, 3 Dec 2026: "map must not auto play, must just give viewer full control". |
 | D20 | **Viewer-driven animation** (§6.3). Things animate *in response to the viewer moving time*: dams fill with water up the valley after their walls are completed, roads and railways draw themselves along their course, and events flash as the viewer passes them, styled by category. Each animation is labelled an illustration on its card. Reduced-motion settings are respected. | Owner's direction, 3 Dec 2026: "as the viewer scrolls the elements can very well animate when triggered". |
 | D21 | **Categories** grow from 16 to 21 (§9): Infrastructure, Discoveries & inventions, Fauna & flora, Sport, and Crime & justice are added; Wars, Leaders and Monuments are relabelled as Warfare, Politics and Monuments & landmarks. | Owner's direction, 3 Dec 2026. |
+| D22 | **The whole country first; more detail as you zoom.** Provinces, then cities, then towns and villages, each town from its founding year under its name at the time. | Owner, 4 Dec (06:10). |
+| D23 | **Biome texture from open data** (RESOLVE Ecoregions 2017, CC BY 4.0) until SANBI permits VEGMAP 2018. | SANBI's terms forbid redistribution without permission. |
+| D24 | **In-game look:** dark war-table theme, wider dossier, category emblems on pins, red timeline handle, HUD, callouts, ambient sound (off until turned on), credits to D. van den Berg, Contribute dialog. | Owner, 4 Dec (06:57) and mockups. |
+| D25 | **Battle plans:** sides, commanders, strength, losses, time of day, duration, weather, terrain, cause, negotiations; a phased tactical overlay the viewer steps through. Disputed figures shown as estimates with ranges. | Owner, 4 Dec (06:57). |
+| D26 | **Points of interest and images:** places and events from Wikidata/Wikipedia in every province, marked unverified; images only from Wikimedia Commons under free licences, never of people. | Owner, 4 Dec (06:57). |
+| D27 | **Plainer type.** Headings, HUD and labels in a condensed sans (Barlow Condensed); text in Barlow. No decorative capitals. Era skins (§12.1) may still tint and age the paper, but not swap in ornate faces. | Owner, 4 Dec (10:31): "a little less serif and ornate". |
+| D28 | **Calendar of days.** The month and year on the timeline are buttons. They open a calendar of that month (and a year view of its months); each day lists its entries by type: events, battles, births, deaths, offices, organisations, laws, constructions, letters and documents. An entry jumps the map to that day and opens its card. Sources: records, registers, SAHO dated events, Wikidata. | Owner, 4 Dec (10:31). |
+| D29 | **Storylines and connections.** Records carry typed **links** (caused, led to, responded to, planned, carried out, supplied, member of, tried in, amnesty hearing, commemorated by, part of, ended by …), each with evidence and a status. A **story** is an ordered chain of steps with a narrative, the motives in the actors' own recorded words where possible (court records, TRC hearings, memoirs) and the findings of courts and commissions; contested motives are shown as labelled perspectives with their evidence. On the map, story mode draws numbered steps and arrows between their places; the panel shows the chain; a **connections web** shows everything linked to a record. | Owner, 4 Dec (10:31): "show how people, events, wars, treaties, meetings connected … almost as if to create a storyline". |
+| D30 | **The ocean and the coast.** Sea around the board with depth bands, currents (Agulhas, Benguela), named waters, coastal features. **Ships at sea:** voyages are routes at sea with dates; vessels appear on them when they sailed (e.g. the *Drommedaris*, *Reijger* and *Goede Hoop*, arriving in Table Bay on 6 April 1652). Shipwrecks sit where they sank. | Owner, 4 Dec (10:31). |
+| D31 | **Water through time.** A dam's reservoir stays visible from completion onward (and is removed if the dam is). **Floods** are temporary water areas for their dates, drawn where sources place the water, with an on-map legend: a human figure of normal height beside a ruler at the recorded water level. Fires and droughts follow the same pattern (temporary areas). | Owner, 4 Dec (10:31). |
+| D32 | **Towns as shapes.** Every town gets a founding year (from Wikipedia infoboxes and sources, replacing the "undated until 1950" stopgap). Built-up outlines come from the Global Human Settlement Layer (JRC, CC BY 4.0) for 1975–2020 in five-year steps, so cities visibly grow; before 1975 towns show as markers (historic footprints for the main cities later, from out-of-copyright maps). | Owner, 4 Dec (10:31): "I still do not see towns and cities outlined." |
+| D33 | **Mountains and landforms.** Named ranges labelled along their length, peaks with heights, passes; stronger relief. | Owner, 4 Dec (10:31). |
+| D34 | **Vegetation:** foliage clusters drawn by biome (thicket, savanna trees, fynbos, grassland tufts, forest canopy), not lollipop trees. | Owner, 4 Dec (10:31). |
+| D35 | **Content tiers.** (1) **Records**: researched, bilingual, two sources incl. Tier A, on the map; (2) **index entries**: dated facts from SAHO, Wikidata and Wikipedia with title, date, place and link, credited and marked "not yet verified", shown in the calendar, search and as faint points; English-only entries are flagged in Afrikaans mode until translated; (3) **registers**: everything still to do. Index entries are promoted to records as they are researched. | Scale: tens of thousands of dated facts cannot all be hand-written at once, but none should be left out. |
+| D36 | **SAHO as a source.** SAHO is used through the routes it documents for programs (Timeline API, page JSON-LD), one request at a time; every item credits SAHO and links to its page; SAHO-derived files keep SAHO's CC BY-NC-SA 4.0 licence; its archive items (mostly other people's copyrighted material) are only listed and linked. SAHO stays Tier B. The owner notifies SAHO, as its policy asks (draft supplied). | SAHO policy and llm.txt, checked 4 Dec 2026. |
+| D37 | **"Did you know" facts** for every province, town, person and site (e.g. Brits: the first cloned animal in Africa, a cow; J.B.M. Hertzog: his supporters invented the Hertzoggie). Each fact is sourced; shown on cards and as a deck per province. | Owner, 4 Dec (10:31). |
+| D38 | **Every battle.** Every battle in Wikipedia's *List of battles in South Africa* (and the frontier, Zulu, Basotho, Pedi and Boer war lists) gets a record: why it happened, who started it, intentions, forces, commanders, outcome; the major ones get a full battle plan (D25). The commando system is explained in its own records. | Owner, 4 Dec (10:31). |
 
 ---
 
@@ -42,7 +73,9 @@ An interactive, zoomable map of South Africa with a time slider running from the
 5. **Our own words.** Summaries are written fresh, never pasted from sources. Quotes are short, attributed and rare.
 6. **Precision is honest.** Every date and location records its precision, and every number keeps its range and the source of each value.
 7. **Complete coverage (D18).** Nothing is left out silently: if it is in the registers, it has a status, and the status shows how far it has got.
-8. **Crime and violence are told with dignity.** Crimes (including serial killings), executions and extremist violence are documented from court records and reliable sources, without graphic detail or glorification; victims are named only where that is already public and respectful.
+8. **Motives and blame are evidenced, not asserted.** "Who caused what, and why" is answered from court judgments, commission findings (e.g. the TRC), the actors' recorded statements and historians, each named; where motives are disputed, each reading is a labelled perspective with its evidence.
+9. **Nothing is left out because of scale (D35).** What cannot yet be researched still appears as a credited, unverified index entry.
+10. **Crime and violence are told with dignity.** Crimes (including serial killings), executions and extremist violence are documented from court records and reliable sources, without graphic detail or glorification; victims are named only where that is already public and respectful.
 
 ---
 
@@ -54,6 +87,8 @@ An interactive, zoomable map of South Africa with a time slider running from the
 - GitHub is linked: account `divan-vdb`, push access confirmed. The Pages API is blocked from the workspace, so the owner switches Pages on once by hand.
 - Claude's workspace **can** install `three` and `@gltf-transform/cli` (npm) and Blender as a Python module (`bpy`, PyPI). It **cannot** reach quaternius.com, poly.pizza or kenney.nl. The owner downloads asset packs once and attaches them.
 - Quaternius packs (e.g. Universal Base Characters, glTF format, ~13k triangles per character) are licensed **CC0**, free for commercial use.
+- **SAHO** documents a Timeline API (`/api/timeline/v2/index`, `/api/timeline/v2/events/{decade}`: ~17,600 dated events with sources), JSON-LD on every page (~10,800 biographies, ~1,900 places with coordinates) and a citation API; robots.txt allows crawling with a 1-second delay; bulk datasets on request from info@sahistory.org.za. Reached from GitHub Actions (`fetch-saho.yml`).
+- **GHSL** built-up grids (JRC, CC BY 4.0) and **Wikipedia/Wikidata** are reached from GitHub Actions (`fetch-ghsl.yml`, `fetch-wiki.yml`, `fetch-poi.yml`, `fetch-registers.yml`, `fetch-places.yml`). Natural Earth (incl. bathymetry and geographic regions) comes straight from its GitHub repository.
 - If a quick private preview is ever wanted, a Claude artifact can mirror the site. Artifacts cannot load remote images or tiles, though, so GitHub Pages stays the real home.
 
 ---
@@ -79,7 +114,13 @@ sa-history-atlas/
 │  ├─ dossier.js           game-style person/place codex (§12.2)
 │  ├─ viewer3d.js          Three.js viewer for figures, busts, monuments
 │  ├─ map3d.js             3D landmarks on the map (MapLibre custom layer), terrain
-│  ├─ audio.js             UI sounds + era ambience, volume and mute
+│  ├─ audio.js / sound.js  UI sounds + era ambience, volume and mute
+│  ├─ battle.js            battle plans and tactical overlays (D25)
+│  ├─ calendar.js          calendar of days from the month and year (D28)
+│  ├─ story.js             storylines on the map and in the panel (D29)
+│  ├─ web.js               connections web for any record (D29)
+│  ├─ water.js             ocean, dams that stay full, floods with the depth gauge (D30, D31)
+│  ├─ ships.js             vessels on their voyages (D30)
 │  └─ tours.js             guided stories, started by the viewer (later)
 ├─ assets/
 │  ├─ 3d/people/<person-id>.glb · 3d/monuments/<id>.glb · 3d/props/
@@ -93,8 +134,13 @@ sa-history-atlas/
 │  ├─ polities.json  offices.json  symbols.json  claims.json
 │  ├─ routes.json          trek routes, campaigns, roads, railways, life paths
 │  ├─ registers/           people and topic registers with a status per line (D18)
+│  ├─ stories.json         storylines (D29); links live on the records themselves
+│  ├─ calendar/            index entries by period for the calendar (D28, D35)
+│  ├─ saho/                SAHO-derived index files (CC BY-NC-SA 4.0, credited per item, D36)
 │  └─ sources.json         bibliography; records cite source ids
-├─ geo/                    base geography (TopoJSON), terrain tiles, anim.geojson (D20), time-sliced polity shapes
+├─ geo/                    base geography (TopoJSON), terrain tiles, anim.geojson (D20), places, poi, biomes, battles/,
+│                          urban/ (built-up outlines by epoch, D32), sea.geojson (depth bands, D30), voyages.geojson,
+│                          mountains.geojson (D33), floods/ (D31), time-sliced polity shapes
 ├─ media/                  flags (SVG drawn from specs), coins, monuments (licensed files + credits)
 ├─ vendor/                 maplibre-gl, d3, topojson-client, fuse.js (pinned)
 ├─ schema/record.schema.json
@@ -150,6 +196,13 @@ Every record shares one core shape. Fields specific to a kind are added on top.
 - **claim:** claim text, origin (who, when), evidence for, evidence against, scholarly view, rating `documented|disputed|unsupported|debunked`.
 - **route:** a road, railway, trek or campaign with a geometry in `geo/anim.geojson` and usually an `anim` block of type `draw`.
 - **appearance** (where a person was, and when): `{"id":"app-kruger-1891-12-paardekraal","kind":"appearance","person":"per-paul-kruger","start":"1891-12-16","end":"1891-12-16","date_precision":"day","loc":{…},"place":"plc-krugersdorp","activity":"Unveils the Paardekraal Monument","role":"State President","event":"site-paardekraal-monument","sources":[…]}`. A **stay** is the same record spanning a range, e.g. Mandela on Robben Island 1964–1982, or Kruger at Pretoria as president. Events list their participants as `people: [{"id":…, "role":…}]`, and an appearance is generated for each one automatically.
+
+- **links** (on any record, D29): `[{"type": "led_to|caused|responded_to|planned|carried_out|supplied|member_of|tried_in|amnesty|commemorated_by|part_of|ended_by|influenced|related", "to": "<record id>", "note": "…", "note_af": "…", "src": [...], "status": "verified|single-source|contested|claim"}]`. Reverse links are derived.
+- **story** (D29): `steps: [{n, record?, date, place?, title, text (+_af), src}]`, `motives: [{who, stated, src, finding?}]`, `perspectives`, `cast` (people with roles), `aftermath`.
+- **vessel / voyage** (D30): a vessel record (type, owner such as the VOC, built, fate) and voyages as routes at sea with dated waypoints; the vessel shows at its interpolated position.
+- **flood** (D31): `water: {geom, from, to, peak_depth_m, depth_src, gauge_note}` plus areas affected; the gauge compares a 1.7 m figure with the recorded level.
+- **facts** (D37): `[{text, text_af, src}]` on places, people and sites.
+- **index entry** (D35): `{date, precision, title, place?, loc?, type, source: "saho|wikidata|wikipedia", url, credit}`; no AF text needed until promoted.
 
 **Source record:** id, title, author or publisher, url, type (`primary|official|academic|reference|secondary|news`), tier (A/B/C, see §7), accessed date.
 
@@ -256,42 +309,65 @@ Every record shares one core shape. Fields specific to a kind are added on top.
 
 ---
 
-## 10. Session roadmap
+## 10. Roadmap (v3: tracks)
 
-Each session is sized to stay comfortably within usage limits: one engine module, or about 60–90 well-sourced records. Every session ends by **pushing to GitHub, updating `03-progress-log.md` and `04-owner-requests.md` in this project, and stopping at a clean checkpoint.** The owner has said the order of sessions is not important as long as everything is logged.
+Work runs in **tracks**. Each track is split into sessions small enough to finish, push and log; any track can go next (the owner has said order does not matter as long as everything is logged). Every session ends by pushing to GitHub and updating `03-progress-log.md` and `04-owner-requests.md` in the repo and in this project.
 
-| S | Session | Delivers |
-|---|---------|----------|
-| 0 | Plan *(done 3 Dec 2026)* | This plan, content inventory, progress log, first fact-checks, game-layer design |
-| 1 | **Foundation** *(done 3 Dec 2026)* | Repo set up, base geography, MapLibre map, timeline scrubber, lifecycle engine, basic panel, filters, EN/AF toggle, 27 seed records, schema and validation Action, **board look (D17)**. Pages switch-on pending (owner) |
-| 1b | **Registers + owner's named topics** *(in progress)* | Wikidata register scan (D18) → `data/registers/`; the owner's named people and topics (see `04-owner-requests.md`); viewer-driven animation (D20); new categories (D21) |
-| 2 | Art direction & era skins | Procedural paper ageing (old to new), era type, colour and map styles blended by year as tints over the board (D17), UI chrome (frames, cartouches, seals), transitions. **Kruger dossier mock-up for owner approval** |
-| 3 | The Dossier | Full game-style codex panel (§12.2), with Paul Kruger fully researched as the showcase: life timeline, animated movements, tenure, influence web, family, field notes, sources |
-| 4 | 3D pipeline | Three.js viewer; Blender/glTF-Transform pipeline on Quaternius bases; **Kruger figure and bust**; Vrouemonument and Paardekraal models. *Needs the Quaternius packs attached* |
-| 5 | Cinematic map | Era lighting and fog, 3D landmark layer, Cinematic/Lite modes, camera moves on the viewer's request only (D19) |
-| 6 | Sound design | UI sounds, era ambience, volume and mute, asset slots |
-| 7 | Borders engine + shapes v1 | Time-sliced polity polygons (Cape frontier stages, Boer republics incl. Stellaland, Goshen, Nieuwe Republiek; Natal and Zululand; Basutoland; 4 provinces; homelands; 9 provinces), place names that change over time, neighbours |
-| 8 | Nation HUD + leaders | Names, flags (SVG), arms, anthems, capitals, currencies; every office-holder 1652–2023 incl. major traditional leaders |
-| 9 | Data: Deep past → 1652 | Prologue sites, San, Khoikhoi, farming communities, Mapungubwe, Portuguese voyages, the 1652 arrival |
-| 10 | Data: VOC Cape 1652–1795 | Van Riebeeck, Krotoa, the Castle, slavery, Khoikhoi–Dutch wars, Stellenbosch, the Huguenots, trekboers, smallpox, first Frontier War |
-| 11 | Data: 1795–1836 | British occupations, Batavian interlude, Frontier Wars, Slagtersnek, 1820 Settlers, Zulu kingdom, Mfecane/Difaqane, Moshoeshoe, abolition |
-| 12 | Data: Great Trek 1835–1854 | Trek parties with **animated routes**, Vegkop, Retief, Blood River/Ncome, Natalia, annexation of Natal, Boomplaats, the conventions |
-| 13 | Data: 1854–1899 | Cattle-Killing, Indian indenture, Basotho wars, diamonds and gold, Anglo-Zulu War, Pedi wars, Paardekraal, First Anglo-Boer War, Kruger era, coins, Jameson Raid, rinderpest, first Springbok tests |
-| 14 | Data: Anglo-Boer War 1899–1902 | Battles and sieges, commanders (incl. Australian and other foreign contingents), scorched earth, **both camp systems with figures**, Hobhouse, Vereeniging, Veldpond, POW camps |
-| 15 | Data: 1902–1948 | Union, Smuts and Doornkloof (Irene), the ANC's founding, the Land Act, 1914 Rebellion, world wars, the Mendi, the Vrouemonument, 1922, the 1928 flag, the **Smuts claims module** |
-| 16 | Data: 1948–1994 | Apartheid laws, resistance, Sharpeville, Republic 1961, homelands, Soweto 1976, Border War, sanctions-era innovation, the AWB, the transition and its accords, 1994 |
-| 17 | Data: 1994–2023 | Constitution, TRC, symbols, presidents, **renamings** (Centurion, Polokwane, Makhanda, Gqeberha…), disasters, World Cups |
-| 18 | 3D roster I | ~12 figures before 1900, from every community (see inventory) |
-| 19 | 3D roster II | ~12 figures 1900–2023 + a batch of 3D monuments |
-| 20a | Monuments & memorials | ~200 memorials, statues and heritage sites: unveiling dates, ceremonies and attendees, why built, cost, years, stone, field notes, status today (from SAHRIS and official sources) |
-| 20b | Forts, dams & infrastructure | ZAR and British forts, surviving blockhouses, dams (animated), bridges and passes, railways (animated), lighthouses, harbours, landmark buildings, mines: build phases, builders, status today |
-| 21 | Families & ancestry | Founding families; trees for ~20 figures; person browser; animated life paths |
-| 22 | Polish & stories | Viewer-started guided tours, two-year compare, search, deep links, list mode, mobile, accessibility, performance |
-| 23 | Independent accuracy audit | Fresh-eyes verification of every prominence 4–5 record and every figure; corrections log |
+**Done so far:** S0 plan · S1 foundation · S1b registers and the owner's first topics (89 records) · S1c in-game look, battle plans (Ncome, Blaauwberg), 1,535 points of interest, Commons images.
 
-**Every data session (S9–S17)** also writes the **appearances and stays** for the people of its era (§6.1), and works through its share of the registers (D18). Tier 1 itineraries are completed month by month. If a session runs long, it splits into "a" and "b" rather than cutting corners. Kruger's complete itinerary is built in S3 as the template.
+### Track A · The world map
+| # | Session | Delivers |
+|---|---|---|
+| A1 | Type and labels | Plainer fonts (D27), full month names, "1 jaar / 2 jare" |
+| A2 | Ocean and coast | Depth bands, currents, named waters, foam line; ships layer and the 1652 voyage (D30) |
+| A3 | Towns as shapes | Founding years for all towns (Wikipedia infoboxes), GHSL outlines 1975–2020, town cards with facts (D32, D37) |
+| A4 | Mountains and foliage | Named ranges and peaks, stronger relief, foliage by biome (D33, D34) |
+| A5 | Water through time | Dams stay full; floods with gauge: Laingsburg 1981, Natal 1987, KZN 2022, Western/Eastern Cape 2023; then droughts and fires (D31) |
+| A6 | Borders engine | Time-sliced polity shapes (old S7) |
+| A7 | Voyages at sea | Dias, Da Gama, VOC fleets, 1820 Settlers, *Birkenhead*, *Waratah*, *Mendi*, shipwrecks (D30) |
 
-**After v1:** bulk monument import (the SAHRA register holds far more sites than v1 can cover), more tours, more languages (e.g. isiZulu, isiXhosa, Sesotho).
+### Track B · Time and connections
+| # | Session | Delivers |
+|---|---|---|
+| B1 | Calendar of days | Month and year buttons, calendar pop-up, day lists by type, jump to day (D28) |
+| B2 | Storyline engine | Links on records, story mode on the map, story panel, connections web (D29) |
+| B3 | Storylines I | Chris Hani's assassination (first), then Retief → Ncome, Jameson Raid → Second Boer War, Sharpeville, Soweto 1976, the Rivonia Trial, Maritz Rebellion |
+| B4 | Search | One search over records, index entries and registers |
+| B5 | State of the nation and leaders | Names, flags, arms, anthems, capitals, currencies; every office-holder (old S8) |
+
+### Track C · Data pipelines (GitHub Actions → index entries, D35)
+| # | Session | Delivers |
+|---|---|---|
+| C1 | SAHO | Dated events → calendar; places → points of interest; biographies → people register with SAHO links (D36) |
+| C2 | Wikipedia text | Town founding dates, "did you know" candidates, the owner's reading list parsed into the topic register (D37) |
+| C3 | Battles | Every battle in the lists → skeleton records with dates, places and sides (D38) |
+| C4 | Heritage | SAHRA national and provincial heritage sites; cemeteries; monuments (old S20a) |
+| C5 | Built-up areas | GHSL outlines (D32) |
+
+### Track D · Researched records, era by era (old S9–S17, now split as deep as needed)
+Each era session adds records (bilingual, Tier-A checked), **storylines** (D29), **battle plans** for its major battles (D38), people's appearances (§6.1), facts (D37) and works through its share of the registers and the owner's reading list.
+
+| # | Era | Includes (from the owner's list among others) |
+|---|---|---|
+| D1 | Deep past → 1652 | San, Khoekhoe, Damara, Mapungubwe, Portuguese voyages |
+| D2 | VOC Cape 1652–1795 | Free burghers, the Dutch Republic and VOC, trekboers, slavery, Khoikhoi–Dutch wars, Arabic Afrikaans |
+| D3 | 1795–1836 | Batavian and British Cape, frontier (Xhosa) wars, 1820 Settlers, Zulu kingdom, Mfecane |
+| D4 | Great Trek 1835–1854 | Retief, Pretorius, Natalia and its annexation, Boomplaats, Sand River Convention, the Colony of Natal |
+| D5 | Republics and minerals 1854–1899 | OFS, ZAR Volksraad and burghers, M.W. Pretorius, Janse van Rensburg, Joubert, Shepstone, the Genootskap van Regte Afrikaners, the gold rush, railways, Adolf Schiel, Jameson Raid |
+| D6 | First Boer War 1880–1881 | Bronkhorstspruit, Laing's Nek, Majuba, Paardekraal |
+| D7a–d | Second Boer War 1899–1902 | Every battle and siege (Spioenkop, Colenso I–II, Chieveley, Leliefontein, Wagon Hill …), commanders (Botha, De la Rey, De Wet, Cronjé, Meyer, Burger, Kock, Prinsloo, Snyman, Grobler, Steyn, Wessels), foreign volunteers (Ricchiardi), bittereinders, camps, Vereeniging, the Boer Argentines |
+| D8 | 1902–1948 | Union, WWI, the Maritz Rebellion and Jopie Fourie, Hertzog, Kuyper's influence, the National Party, Hofmeyr |
+| D9a–c | 1948–1994 | Malan, Verwoerd, Sauer, Louw, Jansen, P.G.W. Grobler, apartheid laws, resistance, the transition, Hani |
+| D10 | 1994–2023 | Constitution, TRC, renamings, disasters incl. the 2022 and 2023 floods |
+| D11 | Owner's topic backlog | Writers, disasters, bombings, earliest treason and murder cases, inventions, sport, Black Sash, AWB, Dadoo, Shuttleworth, Cruywagen … (see `04-owner-requests.md`) |
+
+### Track E · Presentation (old S2–S6, S18–S19)
+E1 era skins (as tints, D27) · E2 the full Dossier with the Kruger showcase · E3 3D pipeline (needs the Quaternius packs) · E4 cinematic map · E5 sound beds · E6–E7 3D rosters.
+
+### Track F · Finish (old S20–S23)
+F1 monuments and memorials in bulk · F2 forts, dams and infrastructure · F3 families and ancestry · F4 polish, tours, list mode, accessibility, performance · F5 independent accuracy audit.
+
+**Scale (for planning):** ~17,600 SAHO dated events, ~17,200 dated births in the registers, ~10,800 SAHO biographies, 22,920 people and 9,218 topics in the registers, 1,600+ towns, ~250+ battles, 80+ articles on the owner's list. Records are added at roughly 60–90 per data session; index entries arrive by the thousand from the pipelines.
 
 ---
 
@@ -361,5 +437,8 @@ Dossiers can be **pinned** to compare two side by side. Everything is keyboard- 
 ### 12.5 Cinematic map
 Relief and tilt are in place (D17). Still to come: era lighting and fog; camera moves **only when the viewer asks** (a "show me" or fly-to button, or a tour the viewer starts; never automatically on era changes, D19); animated wagon routes and, for major battles, unit movements (D20). **Cinematic** mode for desktops, **Lite** mode for phones and older PCs, auto-detected.
 
-### 12.6 Owner assets: full flexibility
+### 12.6 Type (D27)
+Headings, HUD and labels: **Barlow Condensed** (SIL OFL), uppercase with light tracking. Text: **Barlow** (SIL OFL). Self-hosted from `@fontsource`. Era skins may add texture and colour, not ornate faces.
+
+### 12.7 Owner assets: full flexibility
 Attach files in chat (GLB/GLTF/FBX/OBJ/BLEND, PNG/JPG/SVG, WAV/MP3/OGG, fonts) or drop them into a connected folder. Claude converts, compresses, names, credits and wires them in. An owner file always overrides the default in its slot (e.g. `assets/3d/people/per-paul-kruger.glb`). Note the licence of anything you didn't make yourself.

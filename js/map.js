@@ -5,6 +5,7 @@ import { CAT_COLOR, INK, PAPER } from './config.js';
 import { t, tr, getLang, fmtRange } from './i18n.js';
 import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons } from './board.js';
 import { initAnim, updateAnim } from './anim.js';
+import { initWorld, updateWorld, relabelWorld } from './world.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 
 const SA_BOUNDS = [[16.2, -35.2], [33.2, -21.9]];
@@ -350,6 +351,7 @@ export function update(records, s) {
   updatePlaces(Math.floor(s.t), s.lang);
   updatePoi(Math.floor(s.t), s.lang);
   updateAnim(s, records);
+  updateWorld(s, s.selected ? ctx.getRecord?.(s.selected) : null);
 }
 
 const PULSE_MS = 4200;
@@ -528,6 +530,7 @@ export async function initMap(container, geo, context) {
       map.addImage('poi-diamond', poiIcon(), { pixelRatio: 2 });
       addPoiLayers();
       HIT_LAYERS.push(...initAnim(map, geo.anim, context.animRecords ?? []));
+      initWorld(map, geo, { records: context.worldRecords ?? [], onSelect: (ids) => ctx.onSelect(ids), baseUrl: baseUrl() });
       setupInteraction();
       container.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
       // tilt the board towards the viewer, like a diorama, with the whole country in view

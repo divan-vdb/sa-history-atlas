@@ -46,7 +46,7 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
@@ -119,6 +119,8 @@ try {
 } catch { /* no animation geometry yet */ }
 
 const usedSources = new Set();
+let waterIds = new Set();
+try { waterIds = new Set(JSON.parse(readFileSync(join(ROOT, 'geo/water.geojson'), 'utf8')).features.map(f => f.properties.id)); } catch { /* no water file yet */ }
 for (const r of records) {
   const where = `${r.__file}/${r.id}`;
   const walk = (v) => {
@@ -138,6 +140,22 @@ for (const r of records) {
 
   if (r.end && sortKey(r.end) < sortKey(r.start)) err(where, `end ${r.end} is before start ${r.start}`);
   checkSrc(where, r.sources);
+
+  // links (D29): targets exist, sources exist
+  (r.links ?? []).forEach((l, i) => { checkRef(`${where} links[${i}]`, l.to); checkSrc(`${where} links[${i}]`, l.src); if ((l.note && !l.note_af) || (!l.note && l.note_af)) err(where, `links[${i}] needs note and note_af together`); });
+  // flood water (D31): the outline exists in geo/water.geojson
+  if (r.water) {
+    if (!waterIds.has(r.water.geom)) err(where, `water.geom: ${r.water.geom} not found in geo/water.geojson`);
+    checkSrc(`${where} water.peak`, r.water.peak_src);
+    (r.water.timeline ?? []).forEach((t, i) => checkSrc(`${where} water.timeline[${i}]`, t.src));
+    (r.water.marks ?? []).forEach((m, i) => checkSrc(`${where} water.marks[${i}]`, m.src));
+  }
+  // ships at sea (D30)
+  if (r.voyage) {
+    r.voyage.vessels.forEach((v, i) => checkSrc(`${where} voyage.vessels[${i}]`, v.src));
+    const ds = r.voyage.track.map(p => p.date);
+    if (ds.some((d, i) => i && d < ds[i - 1])) err(where, 'voyage.track dates must be in order');
+  }
 
   // strategic battle layout: overlay file exists, every cited source exists, phases numbered 1..n
   if (r.battle) {
@@ -193,6 +211,26 @@ for (const r of records) {
   if (r.detail && af.detail === r.detail) err(where, 'Afrikaans detail is identical to English (untranslated?)');
   if ((r.summary ?? '').length > 700) warn(where, `summary is long (${r.summary.length} chars)`);
 }
+
+// ---------------------------------------------------------------- storylines (D29)
+let stories = [];
+try { stories = JSON.parse(readFileSync(join(DATA, 'stories.json'), 'utf8')); } catch (e) { if (existsSync(join(DATA, 'stories.json'))) err('data/stories.json', `invalid JSON: ${e.message}`); }
+for (const st of stories) {
+  const where = `stories/${st.id}`;
+  for (const k of ['id', 'title', 'title_af', 'summary', 'summary_af', 'steps', 'sources']) if (!st[k]) err(where, `missing ${k}`);
+  (st.records ?? []).forEach(id => checkRef(where, id));
+  checkSrc(where, st.sources); (st.sources ?? []).forEach(id => usedSources.add(id));
+  (st.steps ?? []).forEach((sp, i) => {
+    if (sp.n !== i + 1) err(where, `steps[${i}].n should be ${i + 1}`);
+    if (!sp.title_af || !sp.text_af) err(where, `steps[${i}] needs Afrikaans`);
+    if (sp.record) checkRef(`${where} steps[${i}]`, sp.record);
+    checkSrc(`${where} steps[${i}]`, sp.src); (sp.src ?? []).forEach(id => usedSources.add(id));
+    if (sp.discrepancy) { checkSrc(`${where} steps[${i}].discrepancy`, sp.discrepancy.src); sp.discrepancy.src.forEach(id => usedSources.add(id)); }
+    if (i && sp.date < st.steps[i - 1].date) err(where, `steps[${i}] is earlier than the step before it`);
+  });
+  for (const k of ['motives', 'findings', 'perspectives', 'cast']) (st[k] ?? []).forEach((m, i) => { checkSrc(`${where} ${k}[${i}]`, m.src); (m.src ?? []).forEach(id => usedSources.add(id)); if (m.record) checkRef(`${where} ${k}[${i}]`, m.record); });
+}
+
 for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');
 
 // ---------------------------------------------------------------- interface strings

@@ -769,6 +769,252 @@
           "$ref": "#/$defs/text"
         }
       }
+    },
+    "links": {
+      "type": "array",
+      "description": "Typed connections to other records (plan D29). Reverse links are derived in the browser.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "to"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "led_to",
+              "caused",
+              "responded_to",
+              "planned",
+              "carried_out",
+              "supplied",
+              "member_of",
+              "tried_in",
+              "amnesty",
+              "commemorated_by",
+              "part_of",
+              "ended_by",
+              "influenced",
+              "related"
+            ]
+          },
+          "to": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "note_af": {
+            "type": "string"
+          },
+          "src": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "single-source",
+              "contested",
+              "claim"
+            ]
+          }
+        }
+      }
+    },
+    "water": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "geom",
+        "from",
+        "to",
+        "note",
+        "note_af"
+      ],
+      "description": "Temporary water on the map for a flood (plan D31); geom names a feature in geo/water.geojson.",
+      "properties": {
+        "geom": {
+          "type": "string"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string"
+        },
+        "peak_m": {
+          "type": "number"
+        },
+        "peak_label": {
+          "type": "string"
+        },
+        "peak_label_af": {
+          "type": "string"
+        },
+        "peak_src": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "marks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "m",
+              "label",
+              "label_af"
+            ],
+            "properties": {
+              "m": {
+                "type": "number"
+              },
+              "label": {
+                "type": "string"
+              },
+              "label_af": {
+                "type": "string"
+              },
+              "src": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "timeline": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "time",
+              "text",
+              "text_af"
+            ],
+            "properties": {
+              "time": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "text_af": {
+                "type": "string"
+              },
+              "src": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "note": {
+          "type": "string"
+        },
+        "note_af": {
+          "type": "string"
+        }
+      }
+    },
+    "voyage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vessels",
+        "track",
+        "note",
+        "note_af"
+      ],
+      "description": "Ships at sea (plan D30): vessels and a dated track; points marked illustrative are not recorded positions.",
+      "properties": {
+        "vessels": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              },
+              "type_af": {
+                "type": "string"
+              },
+              "master": {
+                "type": "string"
+              },
+              "arrived": {
+                "type": "string"
+              },
+              "left": {
+                "type": "string"
+              },
+              "left_for": {
+                "type": "string"
+              },
+              "left_for_af": {
+                "type": "string"
+              },
+              "src": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "track": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "date",
+              "at"
+            ],
+            "properties": {
+              "date": {
+                "type": "string"
+              },
+              "at": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "illustrative": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "note": {
+          "type": "string"
+        },
+        "note_af": {
+          "type": "string"
+        }
+      }
     }
   },
   "dependentSchemas": {
