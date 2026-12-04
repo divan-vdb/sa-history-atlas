@@ -762,7 +762,6 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "date",
         "place",
         "place_af"
       ],
@@ -782,7 +781,8 @@
         "loc": {
           "$ref": "#/$defs/loc"
         }
-      }
+      },
+      "description": "Birth, death or burial. The date may be left out when no source records it (e.g. Coree, c. 1600)."
     },
     "roleTerm": {
       "type": "object",

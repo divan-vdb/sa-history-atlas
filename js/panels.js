@@ -135,7 +135,7 @@ export function openRecord(rec) {
   // facts
   const facts = [];
   if (rec.kind === 'person') {
-    for (const k of ['born', 'died', 'buried']) if (rec[k]) facts.push([t(`panel.${k}`), `${esc(fmtDate(rec[k].date, 'day'))}<br><span class="muted">${esc(trx(rec[k], 'place'))}</span>`]);
+    for (const k of ['born', 'died', 'buried']) if (rec[k]) facts.push([t(`panel.${k}`), `${rec[k].date ? esc(fmtDate(rec[k].date, 'day')) + '<br>' : ''}<span class="muted">${esc(trx(rec[k], 'place'))}</span>`]);
   } else if (rec.kind !== 'site' && rec.kind !== 'place') {
     facts.push([t(rec.end && rec.end !== rec.start ? 'panel.dates' : 'panel.date'), esc(fmtRange(rec.start, rec.end, rec.date_precision))]);
   }

@@ -1,0 +1,435 @@
+{
+ "people": 21220,
+ "topics": 1767,
+ "people_by_status": {
+  "on-map": 16,
+  "listed": 21204
+ },
+ "topics_by_status": {
+  "listed": 1757,
+  "on-map": 10
+ },
+ "people_by_priority": {
+  "A": 98,
+  "B": 781,
+  "C": 5012,
+  "D": 15329
+ },
+ "topics_by_priority": {
+  "A": 11,
+  "B": 50,
+  "C": 366,
+  "D": 1340
+ },
+ "people_by_reason": {
+  "born-in-sa": 12892,
+  "citizen": 16454,
+  "died-in-sa": 3458,
+  "residence-sa": 464,
+  "ethnic-group-sa": 30
+ },
+ "top_occupations": [
+  [
+   "cricketer",
+   2655
+  ],
+  [
+   "rugby union player",
+   2141
+  ],
+  [
+   "politician",
+   2098
+  ],
+  [
+   "writer",
+   1416
+  ],
+  [
+   "association football player",
+   1385
+  ],
+  [
+   "actor",
+   1168
+  ],
+  [
+   "journalist",
+   478
+  ],
+  [
+   "singer",
+   456
+  ],
+  [
+   "university teacher",
+   451
+  ],
+  [
+   "athletics competitor",
+   449
+  ],
+  [
+   "film actor",
+   423
+  ],
+  [
+   "musician",
+   400
+  ],
+  [
+   "poet",
+   390
+  ],
+  [
+   "businessperson",
+   369
+  ],
+  [
+   "military personnel",
+   339
+  ],
+  [
+   "swimmer",
+   321
+  ],
+  [
+   "composer",
+   267
+  ],
+  [
+   "botanist",
+   267
+  ],
+  [
+   "lawyer",
+   266
+  ],
+  [
+   "television actor",
+   266
+  ],
+  [
+   "painter",
+   257
+  ],
+  [
+   "artist",
+   252
+  ],
+  [
+   "tennis player",
+   250
+  ],
+  [
+   "film director",
+   246
+  ],
+  [
+   "sport cyclist",
+   225
+  ],
+  [
+   "anti-apartheid activist",
+   223
+  ],
+  [
+   "minister",
+   208
+  ],
+  [
+   "field hockey player",
+   204
+  ],
+  [
+   "physician",
+   182
+  ],
+  [
+   "judge",
+   179
+  ],
+  [
+   "researcher",
+   179
+  ],
+  [
+   "activist",
+   176
+  ],
+  [
+   "screenwriter",
+   174
+  ],
+  [
+   "golfer",
+   172
+  ],
+  [
+   "diplomat",
+   170
+  ],
+  [
+   "songwriter",
+   165
+  ],
+  [
+   "model",
+   163
+  ],
+  [
+   "boxer",
+   163
+  ],
+  [
+   "photographer",
+   162
+  ],
+  [
+   "botanical collector",
+   154
+  ],
+  [
+   "academic",
+   144
+  ],
+  [
+   "engineer",
+   141
+  ],
+  [
+   "association football coach",
+   140
+  ],
+  [
+   "novelist",
+   126
+  ],
+  [
+   "stage actor",
+   113
+  ],
+  [
+   "Christian minister",
+   113
+  ],
+  [
+   "historian",
+   112
+  ],
+  [
+   "entrepreneur",
+   112
+  ],
+  [
+   "record producer",
+   112
+  ],
+  [
+   "architect",
+   112
+  ],
+  [
+   "sculptor",
+   111
+  ],
+  [
+   "athlete",
+   109
+  ],
+  [
+   "teacher",
+   105
+  ],
+  [
+   "amateur wrestler",
+   102
+  ],
+  [
+   "author",
+   99
+  ],
+  [
+   "film producer",
+   97
+  ],
+  [
+   "military officer",
+   96
+  ],
+  [
+   "Catholic priest",
+   95
+  ],
+  [
+   "trade unionist",
+   93
+  ],
+  [
+   "entomologist",
+   92
+  ]
+ ],
+ "topic_classes": [
+  [
+   "mountain-pass",
+   256
+  ],
+  [
+   "mine",
+   253
+  ],
+  [
+   "dam",
+   239
+  ],
+  [
+   "political-party",
+   199
+  ],
+  [
+   "museum",
+   132
+  ],
+  [
+   "battle",
+   80
+  ],
+  [
+   "university",
+   68
+  ],
+  [
+   "newspaper",
+   60
+  ],
+  [
+   "lighthouse",
+   56
+  ],
+  [
+   "election",
+   52
+  ],
+  [
+   "law",
+   49
+  ],
+  [
+   "shipwreck",
+   46
+  ],
+  [
+   "bridge",
+   40
+  ],
+  [
+   "fort",
+   38
+  ],
+  [
+   "railway-line",
+   28
+  ],
+  [
+   "concentration-camp",
+   27
+  ],
+  [
+   "massacre",
+   23
+  ],
+  [
+   "disaster",
+   19
+  ],
+  [
+   "protest",
+   18
+  ],
+  [
+   "synagogue",
+   15
+  ],
+  [
+   "treaty",
+   12
+  ],
+  [
+   "war",
+   11
+  ],
+  [
+   "strike",
+   10
+  ],
+  [
+   "siege",
+   9
+  ],
+  [
+   "rebellion",
+   7
+  ],
+  [
+   "harbour",
+   7
+  ],
+  [
+   "constitution",
+   6
+  ],
+  [
+   "ship",
+   6
+  ],
+  [
+   "terrorist-attack",
+   6
+  ],
+  [
+   "natural-disaster",
+   5
+  ],
+  [
+   "currency",
+   5
+  ],
+  [
+   "riot",
+   5
+  ],
+  [
+   "referendum",
+   5
+  ],
+  [
+   "commission",
+   5
+  ],
+  [
+   "peace-treaty",
+   4
+  ],
+  [
+   "colony",
+   3
+  ],
+  [
+   "historical-period",
+   2
+  ],
+  [
+   "epidemic",
+   1
+  ],
+  [
+   "diamond",
+   1
+  ],
+  [
+   "castle",
+   1
+  ]
+ ]
+}
