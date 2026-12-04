@@ -14,6 +14,18 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Battle strategic layout (e.g. Blood River/Ncome): order of events, where each side stood and advanced from, incidents, day or night, casualties both sides, duration, weather, cause of the war, negotiations first, who was on which side of the river | ✅ D25 first two: Blood River/Ncome and Blaauwberg (battle plan in the dossier + tactical overlay on the map, five phases each). 📋 the other battles one by one (template ready) | `js/battle.js`, `scripts/build-battles.py`, `geo/battles/` |
+| "Don't show contested, just show estimated" | ✅ D24/D25: disputed figures show "est." with a range; the source differences sit in the collapsed Sources & notes footer | `js/panels.js` |
+| Every map marker needs intense, in-depth detail, on the map and in the side bar | 🔎 dossier now has a hero, stat tiles, people tokens, images, callout on the map; battle records have full plans. 📋 deepen the older records one by one; more battle plans | |
+| Red, designed timeline marker that stands out | ✅ D24: red gem-and-needle handle | `js/timeline.js` |
+| Colour-code categories and map markers | ✅ D24: distinct palette; each pin carries its category emblem; filter swatches match | `js/config.js`, `js/icons.js`, `js/board.js` |
+| Cinematic, in-game side bar and overall look (owner's mockups); wider side bar | ✅ D24 first pass: war-table theme, wider dossier (460–640 px), HUD corners, era banner, callouts. Further polish continues in S2 (era skins) | `css/atlas.css`, `index.html` |
+| Ambient sound effects | ✅ D24: synthesised wind, birds, drone, battle drums and UI clicks; off until the viewer turns it on | `js/sound.js` |
+| Credit D. van den Berg; mention open-source data from multiple sources | ✅ About panel: "Created by D. van den Berg" with the credits text | `index.html`, `assets/i18n/` |
+| Separate section on how to contribute factual edits via GitHub | ✅ Contribute dialog (top bar) + "Suggest a correction" on every card | `index.html`, `docs/CONTRIBUTING.md` |
+| Citations and sources smaller, lower down, separate from the main information | ✅ D24: collapsible Sources & notes footer at the bottom of each card | `js/panels.js` |
+| Multiple points of interest in each province (people, events, incidents, animals, first sightings, political and historical figures) | ✅ D26 places and events: 1,535 points in all nine provinces plus Lesotho and Eswatini, each with a Wikipedia summary and "not yet verified" badge. 📋 people, animals and first sightings as their own points (people are in the registers: 22,920) | `geo/poi.geojson`, `data/poi-text.json` |
+| Historical images pulled in automatically from open, free-licence libraries | ✅ D26: Wikimedia Commons only (free licences, credited, linked not copied): 761 points, 12 records. No pictures of people. Britannica and Wêreldspektrum are copyrighted, so not used. 📋 more record images | `data/media.json`, `scripts/build-poi.py` |
 | Pins placed correctly in relation to areas, regions and provinces | ✅ D22: all 72 pins checked against province and country polygons and the nearest towns; 3 fixed (Lodge De Goede Hoop, Blombos, coelacanth). Re-run `scripts/check-locations.py` after every data batch | `docs/location-check.md` |
 | Whole South Africa visible first; zooming in (at the cursor or on a pin) shows provinces, then cities, then towns | ✅ D22: whole-country fit on any screen, ⌂ button, province names fade in, 1,614 towns and cities by zoom, each from its founding year under its name at the time; double-click a pin to zoom in on it | `js/map.js`, `geo/places.geojson`, `scripts/build-places.py` |
 | Use SANBI vegetation and water-source maps | 🔎 Their terms forbid redistribution on a website without permission: owner to email Vegmap@sanbi.org.za (draft supplied). Meanwhile the board uses RESOLVE Ecoregions 2017 (CC BY 4.0), D23 | `geo/biomes.geojson` |
@@ -23,7 +35,7 @@
 | Categorised events: warfare, political, infrastructure | ✅ D21: categories relabelled and added (see plan §9) | `js/config.js`, `assets/i18n/` |
 | Board look: extruded, textured, true shape, provinces | ✅ D17 (S1) | `js/board.js` |
 | Textures true to South Africa, mountain ranges especially | ✅ real relief from elevation tiles; ✅ biome colours now follow real boundaries (RESOLVE Ecoregions 2017, D23); SANBI's own map if they give permission | `geo/terrain/` |
-| More animations: railways laying track, battles with unit movements, trek routes moving, cities growing | 📋 S12 (trek routes), S13–S14 (railways, battles), S20b (all dams and passes) | |
+| More animations: railways laying track, battles with unit movements, trek routes moving, cities growing | 🔎 battles with unit movements ✅ for Blood River/Ncome and Blaauwberg (D25); towns appear in their founding year (D22). 📋 S12 (trek routes), S13–S14 (railways, more battles), S20b (all dams and passes) | |
 
 ## People named by the owner
 
@@ -48,11 +60,11 @@
 | Mark Shuttleworth | 📋 | Thawte; first African in space (2002) |
 | Eugène Terre'Blanche | 📋 | AWB founder; with AWB rallies and clashes (below) |
 | Riaan Cruywagen | 📋 | SABC TV news reader: first appearance and last broadcast (verify both dates) |
-| All historic Black figures, from first contacts to now | 🔎 | People register built (21,220 people, `docs/registers.md`); pass 2 running; Black figures are a named priority |
+| All historic Black figures, from first contacts to now | 🔎 | People register: 22,920 people after pass 2 (`docs/registers.md`); Black figures are a named priority |
 | Australian commanders and units in the Anglo-Boer War | 📋 | S14; e.g. Breaker Morant and Handcock, the Bushmen contingents, Elands River |
 | Immigrants who played important parts | 📋 | Register query on birthplace outside SA + residence or citizenship in SA |
 | Serial killers from South African history | 📋 | Crime & justice category; 26 already in the register; court records and convictions only, no graphic detail, victims treated with dignity |
-| Every notable public figure, all categories | 🔎 | People register (D18): 21,220 people listed, 98 priority A; pass 2 adds office-holders, party members, people educated in SA |
+| Every notable public figure, all categories | 🔎 | People register (D18): 22,920 people after pass 2 (office-holders, party members, people educated in SA added); 9,218 topics |
 
 ## Topics named by the owner
 
@@ -105,3 +117,4 @@
 12. 4 Dec, 06:10 · Pins placed correctly in relation to areas, regions and provinces; whole South Africa visible; zooming in on the cursor or a pin shows provinces, towns and cities.
 13. 4 Dec, 06:27 · GitHub Pages: settings showed Verified Domains (account settings, not the repo's); step-by-step instructions given; Pages now live.
 14. 4 Dec, 06:35 · Can SANBI's vegetation, map collection and water-source viewers be used? (Not without SANBI's permission; open alternative used for now.)
+15. 4 Dec, 06:57 · Full redesign: battle strategic layouts (Blood River/Ncome as the example: order of events, positions, incidents, day or night, casualties, duration, weather, cause, negotiations, sides of the river; estimates, not "contested"); in-depth detail on every marker; red timeline marker; colour-coded categories and pins; cinematic in-game side bar, wider; credit D. van den Berg and open-source data; a Contribute section via GitHub; multiple points of interest per province; ambient sound, HUD, callouts; sources smaller and lower; historical images from open libraries automatically (Britannica, Wêreldspektrum named; only Wikimedia Commons is free to use).
