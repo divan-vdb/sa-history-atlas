@@ -16,9 +16,11 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      - name: Start from the previous extract
+        run: mkdir -p raw/osm && (git fetch -q --depth 1 origin osm-raw && git show origin/osm-raw:osm/footprints.json > raw/osm/footprints.json) || true
       - run: python3 scripts/fetch-osm.py
       - name: Push osm-raw
         if: always()

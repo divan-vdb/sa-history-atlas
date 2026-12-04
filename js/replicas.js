@@ -38,7 +38,7 @@ export const MODELS = [
         'Omring deur \'n granietlaer van 64 ossewaens; standbeelde van Retief, Pretorius, Potgieter en \'n "onbekende leier" staan op die hoeke, en Anton van Wouw se Voortrekkervrou en kinders aan die voet.',
         'https://en.wikipedia.org/wiki/Voortrekker_Monument'],
     ] },
-  { id: 'site-union-buildings', lng: 28.2121, lat: -25.7404, radius: 200, build: buildUnionBuildings,
+  { id: 'site-union-buildings', lng: 28.211905, lat: -25.740478, radius: 200, build: buildUnionBuildings,
     title: 'Union Buildings', title_af: 'Uniegebou',
     facts: [
       ['285 m long in three sections of about 95 m: two office wings joined by a semicircular colonnade around the amphitheatre, with domed towers 60 m high.',
@@ -48,7 +48,7 @@ export const MODELS = [
         'Ontwerp deur Herbert Baker in ligte sandsteen; Atlas-beelde staan op die torings, en \'n 9 m-bronsbeeld van Nelson Mandela (2013) in die tuine.',
         'https://en.wikipedia.org/wiki/Union_Buildings'],
     ] },
-  { id: 'site-castle-of-good-hope', lng: 18.4278, lat: -33.9258, radius: 170, build: buildCastle,
+  { id: 'site-castle-of-good-hope', lng: 18.427584, lat: -33.925809, radius: 170, build: buildCastle,
     title: 'Castle of Good Hope', title_af: 'Kasteel die Goeie Hoop',
     facts: [
       ['A pentagon with five bastions, about 180 m apart, and curtain walls about 10 m high; a cross wall, the Kat, 116 m long and 12 m high, divides the courtyard.',
@@ -394,11 +394,10 @@ function buildUnionBuildings(model) {
   // the long axis follows the building's OSM outline if there is one; otherwise east–west
   const near = (r) => { const [x, y] = centroid(r); return Math.hypot(x, y) < model.radius * 0.6; };
   const fp = rings(model, 'building').map(r => r.ring).filter(near).sort((a, b) => Math.abs(ringArea(b)) - Math.abs(ringArea(a)))[0];
-  if (fp) {
-    let best = 0, ang = 0; const r = fp;
-    for (let i = 0; i < r.length - 1; i++) { const dx = r[i + 1][0] - r[i][0], dy = r[i + 1][1] - r[i][1], L = Math.hypot(dx, dy); if (L > best) { best = L; ang = Math.atan2(dy, dx); } }
-    if (ang > Math.PI / 2) ang -= Math.PI; if (ang < -Math.PI / 2) ang += Math.PI;
-    g.rotation.y = ang;
+  if (fp) {   // the long axis of the real outline (principal axis of its vertices); OpenStreetMap gives about 13° off east–west
+    const [cx, cy] = centroid(fp); let sxx = 0, syy = 0, sxy = 0;
+    for (const [x, y] of fp) { sxx += (x - cx) ** 2; syy += (y - cy) ** 2; sxy += (x - cx) * (y - cy); }
+    g.rotation.y = 0.5 * Math.atan2(2 * sxy, sxx - syy);
   }
   // wings: basement + three floors, with red-tiled hipped roofs and end pavilions
   for (const s of [-1, 1]) {

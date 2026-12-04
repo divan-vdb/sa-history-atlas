@@ -52,6 +52,10 @@ def query(lat, lng, r):
 def main():
     os.makedirs("raw/osm", exist_ok=True)
     out = {}
+    try:   # the previous extract (copied from branch osm-raw by the workflow): keep what this run cannot refetch
+        out = json.load(open("raw/osm/footprints.json"))
+    except Exception:
+        pass
     for tid, lat, lng, r in TARGETS:
         els = query(lat, lng, r)
         if els is None: print(tid, "FAILED", flush=True); continue
