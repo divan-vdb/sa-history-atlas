@@ -21,17 +21,7 @@
    "status": "single-source"
   }
  ],
- "Swartland": [
-  {
-   "text": "The Swartland ('black land') is named for the renosterbos (rhinoceros bush) that once covered its hills: wet with rain, its hairy grey leaves make whole slopes look dark from a distance.",
-   "text_af": "Die Swartland is genoem na die renosterbos wat eens sy heuwels bedek het: nat van die reën laat die harige grys blare hele hange van ver af donker lyk.",
-   "src": [
-    "src-wiki-swartland",
-    "src-britannica-swartland"
-   ]
-  }
- ],
- "Malmesbury,_Western_Cape": [
+ "Malmesbury,_South_Africa": [
   {
    "text": "Malmesbury is the main town of the Swartland, named 'het Zwarte Land' after the renosterbos that turns the hills dark when wet.",
    "text_af": "Malmesbury is die hoofdorp van die Swartland, 'het Zwarte Land' genoem na die renosterbos wat die heuwels donker maak as dit nat is.",
@@ -41,7 +31,7 @@
    ]
   }
  ],
- "Kimberley,_Northern_Cape": [
+ "Kimberley,_South_Africa": [
   {
    "text": "On 2 September 1882 Kimberley switched on sixteen electric street lamps, the first electric street lighting in Africa.",
    "text_af": "Op 2 September 1882 het Kimberley sestien elektriese straatlampe aangeskakel, die eerste elektriese straatbeligting in Afrika.",
@@ -51,7 +41,7 @@
    ]
   }
  ],
- "Kariega": [
+ "Uitenhage": [
   {
    "text": "At Uitenhage station in the 1880s a chacma baboon called Jack worked the railway signals for his disabled master, James Wide.",
    "text_af": "By die Uitenhage-stasie het 'n kaapse bobbejaan genaamd Jack in die 1880's die spoorwegseine vir sy gestremde baas, James Wide, bedien.",
@@ -91,17 +81,7 @@
    ]
   }
  ],
- "Macassar,_Western_Cape": [
-  {
-   "text": "Macassar is named after Sheikh Yusuf's birthplace in Sulawesi; his kramat on the hill is the most important Muslim shrine in the Western Cape.",
-   "text_af": "Macassar is genoem na sjeik Joesoef se geboorteplek in Sulawesi; sy kramat op die heuwel is die belangrikste Moslem-heiligdom in die Wes-Kaap.",
-   "src": [
-    "src-govza-sheikh-yusuf",
-    "src-ctmuseum-sheikh-yusuf"
-   ]
-  }
- ],
- "Mahikeng": [
+ "Mafikeng": [
   {
    "text": "During the 1899–1900 siege, boys of the Mafeking Cadet Corps carried messages and kept watch; they helped inspire Baden-Powell's Scout movement.",
    "text_af": "Tydens die beleg van 1899–1900 het seuns van die Mafeking-kadetkorps boodskappe gedra en wag gestaan; hulle het Baden-Powell se Padvindersbeweging help inspireer.",
@@ -118,6 +98,86 @@
    "src": [
     "src-sasol-heritage",
     "src-engnews-sasol-65"
+   ]
+  }
+ ],
+ "Pretoria": [
+  {
+   "text": "In the Wonderboom valley on Pretoria's northern edge lies a Stone Age site, found in 1955, with masses of Earlier Stone Age (Acheulean) hand axes and cleavers and younger Middle Stone Age tools above them; it has not yet been dated by radiometric methods.",
+   "text_af": "In die Wonderboomvallei aan Pretoria se noordrand lê 'n Steentydperk-terrein, in 1955 gevind, met massas handbyle en kloofbyle uit die Vroeë Steentydperk (Acheuleaans) en jonger werktuie uit die Middel-Steentydperk daarbo; dit is nog nie met radiometriese metodes gedateer nie.",
+   "src": [
+    "src-sahra-wonderboom-2022",
+    "src-uj-wonderboom-msa"
+   ]
+  }
+ ],
+ "Simon's_Town": [
+  {
+   "text": "Just Nuisance, a Great Dane, was enlisted in the Royal Navy here on 25 August 1939 so that he could ride the train with the sailors for free; he is the only dog ever officially enlisted.",
+   "text_af": "Just Nuisance, 'n Deense hond, is op 25 Augustus 1939 hier by die Koninklike Vloot ingeskryf sodat hy gratis saam met die matrose trein kon ry; hy is die enigste hond wat ooit amptelik ingeskryf is.",
+   "src": [
+    "src-samhs-just-nuisance",
+    "src-rmg-just-nuisance"
+   ]
+  }
+ ],
+ "Springs,_South_Africa": [
+  {
+   "text": "The Kreepy Krauly automatic pool cleaner was made here in 1974 by Ferdinand Chauvier, first from wood and rubber tubing melted together on the kitchen stove.",
+   "text_af": "Die Kreepy Krauly-swembadskoonmaker is in 1974 hier deur Ferdinand Chauvier gemaak, eers van hout en rubberbuise wat op die kombuisstoof saamgesmelt is.",
+   "src": [
+    "src-iol-pool-inventions",
+    "src-kreepykrauly-about"
+   ]
+  }
+ ],
+ "Pinetown": [
+  {
+   "text": "Q20 was invented in Pinetown in 1950 by a Mr Robertson, to drive water out of damp car distributors; the name came from its '20 answers to 20 questions'.",
+   "text_af": "Q20 is in 1950 in Pinetown deur 'n mnr. Robertson uitgevind, om water uit klam motorverdelers te dryf; die naam kom van sy '20 antwoorde op 20 vrae'.",
+   "src": [
+    "src-bizcommunity-q20",
+    "src-finglobal-q20"
+   ]
+  }
+ ],
+ "Krugersdorp": [
+  {
+   "text": "Pratley Putty, described as the world's first epoxy putty, was developed here in the early 1960s by George Pratley.",
+   "text_af": "Pratley Putty, beskryf as die wêreld se eerste epoksiestopverf, is in die vroeë 1960's hier deur George Pratley ontwikkel.",
+   "src": [
+    "src-iol-pratley-2011",
+    "src-wiki-pratley-putty"
+   ]
+  }
+ ],
+ "Stellenbosch": [
+  {
+   "text": "Henri Johnson's Stellenbosch firm built the radar speed gun that has measured cricket bowling since the 1999 World Cup.",
+   "text_af": "Henri Johnson se Stellenbosse firma het die radarsnelheidsmeter gebou wat krieketbouwerk sedert die Wêreldbeker van 1999 meet.",
+   "src": [
+    "src-businesstech-inventions",
+    "src-cricinfo-speed-gun"
+   ]
+  }
+ ],
+ "Peddie,_South_Africa": [
+  {
+   "text": "Huberta the wandering hippo, a national celebrity after walking some 1,600 km from Zululand, was shot in the Keiskamma River near Peddie in April 1931.",
+   "text_af": "Huberta die swerwende seekoei, 'n nasionale beroemdheid nadat sy sowat 1 600 km uit Zoeloeland geloop het, is in April 1931 in die Keiskammarivier naby Peddie geskiet.",
+   "src": [
+    "src-amathole-huberta",
+    "src-wiki-huberta"
+   ]
+  }
+ ],
+ "Qonce": [
+  {
+   "text": "The Amathole Museum here keeps Huberta, the hippo who walked about 1,600 km from St Lucia between 1928 and 1931.",
+   "text_af": "Die Amathole-museum hier bewaar Huberta, die seekoei wat tussen 1928 en 1931 sowat 1 600 km van St Lucia af geloop het.",
+   "src": [
+    "src-amathole-huberta",
+    "src-witz-huberta"
    ]
   }
  ]

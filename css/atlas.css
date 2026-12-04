@@ -573,3 +573,4 @@ h4.sub { margin: 10px 0 4px; font: 600 12px/1.2 var(--font-head); letter-spacing
 .facts-box { margin: 12px 0; padding: 10px 12px; border: 1px solid rgba(224,178,74,0.45); background: rgba(224,178,74,0.08); }
 .facts-box .fact-src { display: block; font-size: 12px; color: var(--parch-dim); margin-top: 2px; }
 .claim-tag { display: inline-block; font: 600 10px/1 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; color: #1a120a; background: #d05ce3; padding: 2px 5px; margin-right: 4px; vertical-align: 1px; }
+.btn-donate { border-color: #e0352b; color: #ffd9c9; } .btn-donate:hover { background: rgba(224,53,43,0.2); color: #fff; }

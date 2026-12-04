@@ -16,7 +16,8 @@
     "sound_on": "Sound on",
     "sound_off": "Sound off",
     "sound": "Ambient sound",
-    "contribute": "Contribute"
+    "contribute": "Contribute",
+    "donate": "Support the atlas"
   },
   "timeline": {
     "label": "Timeline",
@@ -372,7 +373,8 @@
     "title": "Credits",
     "by": "Created by D. van den Berg",
     "body": "Built by D. van den Berg from open-source data and information gathered from many sources online: encyclopaedias, museums, government and heritage records, academic journals, newspaper archives, Wikipedia and Wikidata, Wikimedia Commons, Natural Earth and others. Every fact on a record card links to its sources.",
-    "contribute_link": "How to suggest corrections and additions"
+    "contribute_link": "How to suggest corrections and additions",
+    "donate_text": "The atlas is free and has no adverts. If it is useful to you, you can support the work. Contributions go to the person who makes the atlas, not to a registered charity, so they are not tax-deductible. All content stays free for everyone."
   },
   "contribute": {
     "title": "Contribute",

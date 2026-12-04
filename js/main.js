@@ -2,7 +2,7 @@
 import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { eventTimes } from './lifecycle.js';
-import { CATEGORIES, DEFAULT_T, REPO_URL } from './config.js';
+import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
@@ -231,6 +231,11 @@ function initChrome() {
   document.getElementById('btn-about').addEventListener('click', () => about.showModal());
   about.addEventListener('click', (e) => { if (e.target === about || e.target.closest('[data-action="close"]')) about.close(); });
   document.getElementById('about-repo').href = REPO_URL;
+  // Support button: shown only once the owner has set a payment link in js/config.js
+  if (DONATE_URL) {
+    for (const id of ['btn-donate', 'about-donate-link']) { const a = document.getElementById(id); if (a) { a.href = DONATE_URL; a.hidden = false; } }
+    const p = document.getElementById('about-donate'); if (p) p.hidden = false;
+  }
   const contrib = document.getElementById('contribute');
   const openContrib = () => { about.close(); contrib.showModal(); };
   document.getElementById('btn-contribute')?.addEventListener('click', openContrib);
@@ -335,8 +340,8 @@ async function boot() {
     onTown: async (p) => {
       if (!db.townText) { try { db.townText = await getJSON('data/town-text.json'); } catch { db.townText = {}; } }
       const tx = db.townText[p.qid] ?? {};
-      const key = (tx.url ?? '').split('/wiki/')[1];
-      openPoi({ qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, facts: db.facts[key] ?? [], getSource: (id) => db.sources.get(id) });
+      const key = tx.url?.includes('/wiki/') ? decodeURIComponent(tx.url.split('/wiki/')[1]) : null;
+      openPoi({ qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) });
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     },
     onPoi: async (p) => {

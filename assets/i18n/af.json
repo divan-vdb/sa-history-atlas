@@ -16,7 +16,8 @@
     "sound_on": "Klank aan",
     "sound_off": "Klank af",
     "sound": "Agtergrondklank",
-    "contribute": "Dra by"
+    "contribute": "Dra by",
+    "donate": "Steun die atlas"
   },
   "timeline": {
     "label": "Tydlyn",
@@ -372,7 +373,8 @@
     "title": "Erkenning",
     "by": "Geskep deur D. van den Berg",
     "body": "Gebou deur D. van den Berg uit oopbron-data en inligting wat uit baie bronne aanlyn versamel is: ensiklopedieë, museums, regerings- en erfenisrekords, akademiese tydskrifte, koerantargiewe, Wikipedia en Wikidata, Wikimedia Commons, Natural Earth en ander. Elke feit op 'n inskrywing skakel na sy bronne.",
-    "contribute_link": "Hoe om regstellings en byvoegings voor te stel"
+    "contribute_link": "Hoe om regstellings en byvoegings voor te stel",
+    "donate_text": "Die atlas is gratis en het geen advertensies nie. As dit vir jou nuttig is, kan jy die werk steun. Bydraes gaan aan die persoon wat die atlas maak, nie aan 'n geregistreerde liefdadigheidsorganisasie nie, en is dus nie belastingaftrekbaar nie. Alle inhoud bly vir almal gratis."
   },
   "contribute": {
     "title": "Dra by",

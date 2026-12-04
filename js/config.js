@@ -3,6 +3,9 @@ import { fromYearMonth } from './time.js';
 
 export const REPO = 'divan-vdb/sa-history-atlas';
 export const REPO_URL = `https://github.com/${REPO}`;
+// Donations: paste the owner's own payment link here (a PayFast "Pay Now" or payment-request link, a GitHub
+// Sponsors page, etc.). While it is empty the Support button stays hidden. Never put bank details here.
+export const DONATE_URL = '';
 
 /** The 16 category layers of plan §9, in order, with map colours. */
 export const CATEGORIES = [
