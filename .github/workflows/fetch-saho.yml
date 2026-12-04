@@ -17,24 +17,46 @@ on:
 permissions:
   contents: write
 
+# One SAHO fetch at a time, so the site only ever sees one request at a time.
+concurrency:
+  group: fetch-saho
+  cancel-in-progress: false
+
 jobs:
+  # Each part is its own job and stops itself (SAHO_MAX_SECONDS) well before the job's time limit,
+  # so its push step always runs. SAHO's sitemap uses a placeholder host; fetch-saho.py fixes it.
   timeline:
     if: github.event_name == 'push' || contains(github.event.inputs.parts, 'timeline')
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      SAHO_MAX_SECONDS: "5400"
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/fetch-saho.py timeline
-      - run: python3 scripts/fetch-saho.py archives
       - name: Push saho-raw-timeline
         if: always()
-        run: bash -c 'cd raw && git init -q -b saho-raw-timeline && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "SAHO timeline and archive list $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" saho-raw-timeline'
+        run: bash -c 'cd raw && git init -q -b saho-raw-timeline && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "SAHO timeline $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" saho-raw-timeline'
+
+  archives:
+    needs: timeline
+    if: always() && (github.event_name == 'push' || contains(github.event.inputs.parts, 'archives'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: timeout 45m python3 scripts/fetch-saho.py archives
+      - name: Push saho-raw-archives
+        if: always()
+        run: bash -c 'cd raw && git init -q -b saho-raw-archives && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "SAHO address list $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" saho-raw-archives'
 
   places:
-    needs: timeline
+    needs: archives
     if: always() && (github.event_name == 'push' || contains(github.event.inputs.parts, 'places'))
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
+    env:
+      SAHO_MAX_SECONDS: "12600"
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/fetch-saho.py places

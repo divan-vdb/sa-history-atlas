@@ -81,6 +81,12 @@ def timeline():
     log(f"timeline: {n} events")
 
 
+def fix_host(u):
+    """SAHO's sitemap writes every address with the placeholder host "http://default" (seen 4 Dec 2026),
+    which does not resolve; put the real site back."""
+    return re.sub(r"^https?://default(?=/)", BASE, u.strip())
+
+
 def sitemap_urls():
     seen, urls, queue = set(), [], [f"{BASE}/sitemap.xml"]
     while queue:
@@ -94,10 +100,10 @@ def sitemap_urls():
         except ET.ParseError as e:
             log(f"sitemap {sm}: {e}"); continue
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-        for loc in root.findall(".//s:sitemap/s:loc", ns): queue.append(loc.text.strip())
+        for loc in root.findall(".//s:sitemap/s:loc", ns): queue.append(fix_host(loc.text))
         for u in root.findall(".//s:url", ns):
             loc = u.find("s:loc", ns); lm = u.find("s:lastmod", ns)
-            if loc is not None: urls.append((loc.text.strip(), lm.text.strip() if lm is not None else None))
+            if loc is not None: urls.append((fix_host(loc.text), lm.text.strip() if lm is not None else None))
     log(f"sitemap: {len(urls)} URLs from {len(seen)} sitemap files")
     return urls
 
@@ -141,7 +147,7 @@ def pages(kind):
 def archives():
     """The archive holds ~30,000 items, mostly made by others and protected by copyright (SAHO's
     policy): only their addresses and dates are listed here, to be linked, never copied."""
-    with open(f"{OUT}/urls.tsv", "w") as f:
+    with open(f"{OUT}/urls.tsv", "w") as f:  # every listed address, archives included
         for u, lm in sitemap_urls():
             if re.search(r"sahistory\.org\.za/(archive|article|dated-event|people|place|organisations|topic)/", u):
                 f.write(f"{u}\t{lm or ''}\n")
