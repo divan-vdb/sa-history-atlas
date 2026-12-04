@@ -1,0 +1,25 @@
+  retry 1: HTTP Error 504: Gateway Timeout; waiting 10s
+  retry 2: HTTP Error 504: Gateway Timeout; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 504: Gateway Timeout; waiting 70s
+  retry 5: HTTP Error 504: Gateway Timeout; waiting 90s
+ZA subclass walk: failed; falling back to direct classes
+ZA subclass walk: 3499 rows in 608s
+ZA with population: 2066 rows in 15s
+  retry 1: HTTP Error 429: Too Many Requests; waiting 10s
+  retry 2: HTTP Error 504: Gateway Timeout; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 504: Gateway Timeout; waiting 70s
+  retry 5: HTTP Error 504: Gateway Timeout; waiting 90s
+LS subclass walk: failed; falling back to direct classes
+LS subclass walk: 69 rows in 512s
+LS with population: 320 rows in 7s
+  retry 1: HTTP Error 504: Gateway Timeout; waiting 10s
+  retry 2: HTTP Error 504: Gateway Timeout; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 500: Internal Server Error; waiting 70s
+  retry 5: HTTP Error 504: Gateway Timeout; waiting 90s
+SZ subclass walk: failed; falling back to direct classes
+SZ subclass walk: 121 rows in 580s
+SZ with population: 273 rows in 4s
+done: 6348 rows
