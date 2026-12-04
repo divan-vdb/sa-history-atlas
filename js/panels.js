@@ -92,7 +92,9 @@ function statusChip(status) {
   const k = { verified: 'verified', contested: 'estimated', 'single-source': 'checking', claim: 'claim' }[status] ?? 'checking';
   return `<span class="status-chip s-${k}" title="${esc(t(`status_ui.${k}_title`))}">${esc(t(`status_ui.${k}`))}</span>`;
 }
-const estTag = (status) => (status === 'contested' || status === 'single-source')
+const estTag = (status) => status === 'claim'
+  ? `<span class="claim-tag" title="${esc(t('status_ui.claim_title'))}">${esc(t('status.claim'))}</span> `
+  : (status === 'contested' || status === 'single-source')
   ? `<abbr class="est" title="${esc(t('panel.est_title'))}">${esc(t('panel.est'))}</abbr>` : '';
 
 function catChips(rec) {

@@ -20,5 +20,105 @@
    ],
    "status": "single-source"
   }
+ ],
+ "Swartland": [
+  {
+   "text": "The Swartland ('black land') is named for the renosterbos (rhinoceros bush) that once covered its hills: wet with rain, its hairy grey leaves make whole slopes look dark from a distance.",
+   "text_af": "Die Swartland is genoem na die renosterbos wat eens sy heuwels bedek het: nat van die reën laat die harige grys blare hele hange van ver af donker lyk.",
+   "src": [
+    "src-wiki-swartland",
+    "src-britannica-swartland"
+   ]
+  }
+ ],
+ "Malmesbury,_Western_Cape": [
+  {
+   "text": "Malmesbury is the main town of the Swartland, named 'het Zwarte Land' after the renosterbos that turns the hills dark when wet.",
+   "text_af": "Malmesbury is die hoofdorp van die Swartland, 'het Zwarte Land' genoem na die renosterbos wat die heuwels donker maak as dit nat is.",
+   "src": [
+    "src-wiki-swartland",
+    "src-britannica-swartland"
+   ]
+  }
+ ],
+ "Kimberley,_Northern_Cape": [
+  {
+   "text": "On 2 September 1882 Kimberley switched on sixteen electric street lamps, the first electric street lighting in Africa.",
+   "text_af": "Op 2 September 1882 het Kimberley sestien elektriese straatlampe aangeskakel, die eerste elektriese straatbeligting in Afrika.",
+   "src": [
+    "src-eskom-early-years",
+    "src-kimberley-org-lights"
+   ]
+  }
+ ],
+ "Kariega": [
+  {
+   "text": "At Uitenhage station in the 1880s a chacma baboon called Jack worked the railway signals for his disabled master, James Wide.",
+   "text_af": "By die Uitenhage-stasie het 'n kaapse bobbejaan genaamd Jack in die 1880's die spoorwegseine vir sy gestremde baas, James Wide, bedien.",
+   "src": [
+    "src-paperspast-baboon-1920",
+    "src-wiki-jack-baboon"
+   ]
+  }
+ ],
+ "Oudtshoorn": [
+  {
+   "text": "Ostrich feathers made Oudtshoorn rich until 1914: in 1913 feather exports were worth almost £3 million, and the 'feather barons' built the palaces still standing in town.",
+   "text_af": "Volstruisvere het Oudtshoorn tot 1914 ryk gemaak: in 1913 was veeruitvoer byna £3 miljoen werd, en die 'veerbarons' het die paleise gebou wat nog in die dorp staan.",
+   "src": [
+    "src-giannini-ostrich",
+    "src-wiki-oudtshoorn"
+   ]
+  }
+ ],
+ "Soweto": [
+  {
+   "text": "Vilakazi Street in Orlando West is the only street in the world where two Nobel Peace Prize laureates have lived: Nelson Mandela and Desmond Tutu.",
+   "text_af": "Vilakazistraat in Orlando-Wes is die enigste straat ter wêreld waar twee Nobelprys-vredeswenners gewoon het: Nelson Mandela en Desmond Tutu.",
+   "src": [
+    "src-joburg-vilakazi",
+    "src-satourism-vilakazi"
+   ]
+  }
+ ],
+ "Carletonville": [
+  {
+   "text": "In water from 2.8 km down the nearby Mponeng gold mine, scientists found Desulforudis audaxviator, a bacterium living alone on energy from natural radioactivity.",
+   "text_af": "In water van 2,8 km diep in die nabygeleë Mponeng-goudmyn het wetenskaplikes Desulforudis audaxviator gevind, 'n bakterie wat alleen leef van energie uit natuurlike radioaktiwiteit.",
+   "src": [
+    "src-lbnl-audaxviator",
+    "src-nasa-life-without-sun"
+   ]
+  }
+ ],
+ "Macassar,_Western_Cape": [
+  {
+   "text": "Macassar is named after Sheikh Yusuf's birthplace in Sulawesi; his kramat on the hill is the most important Muslim shrine in the Western Cape.",
+   "text_af": "Macassar is genoem na sjeik Joesoef se geboorteplek in Sulawesi; sy kramat op die heuwel is die belangrikste Moslem-heiligdom in die Wes-Kaap.",
+   "src": [
+    "src-govza-sheikh-yusuf",
+    "src-ctmuseum-sheikh-yusuf"
+   ]
+  }
+ ],
+ "Mahikeng": [
+  {
+   "text": "During the 1899–1900 siege, boys of the Mafeking Cadet Corps carried messages and kept watch; they helped inspire Baden-Powell's Scout movement.",
+   "text_af": "Tydens die beleg van 1899–1900 het seuns van die Mafeking-kadetkorps boodskappe gedra en wag gestaan; hulle het Baden-Powell se Padvindersbeweging help inspireer.",
+   "src": [
+    "src-wiki-mafeking-cadets",
+    "src-nationaltrust-brownsea"
+   ]
+  }
+ ],
+ "Sasolburg": [
+  {
+   "text": "Sasolburg was built around Sasol One, where on 23 August 1955 South Africa made its first petrol from coal.",
+   "text_af": "Sasolburg is rondom Sasol Een gebou, waar Suid-Afrika op 23 Augustus 1955 sy eerste petrol uit steenkool gemaak het.",
+   "src": [
+    "src-sasol-heritage",
+    "src-engnews-sasol-65"
+   ]
+  }
  ]
 }

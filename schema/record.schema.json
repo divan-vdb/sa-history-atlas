@@ -1528,7 +1528,12 @@
           "$ref": "#/$defs/srcList"
         },
         "status": {
-          "$ref": "#/$defs/factStatus"
+          "enum": [
+            "verified",
+            "single-source",
+            "contested",
+            "claim"
+          ]
         }
       }
     },
