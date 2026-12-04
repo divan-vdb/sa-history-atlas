@@ -39,7 +39,7 @@
 | Interesting facts for every province (e.g. Brits' cloned cow; the Hertzoggie on J.B.M. Hertzog) | ✅ D37 mechanism + first 2 facts; 1,593 town cards with their Wikipedia openings. 📋 many more | `data/facts.json` |
 | All military battles listed and illustrated in detail (List of battles in South Africa) | 🔎 D38: 9 battle records added on 4 Dec (Italeni, Maqongqo, Boomplaats, Bronkhorstspruit, Majuba, Chieveley, Colenso, Spioenkop, Leliefontein); every battle article fetched (wiki-raw); 📋 the rest era by era, battle plans for the major ones | Track D |
 | The owner's reading list (80+ Wikipedia articles: first contacts, Afrikaners, republics, Boer War commanders, Union politics, heritage) | 🔎 all fetched with references; 📋 records era by era | `docs/owner-links.md` |
-| Scrape SAHO timelines, biographies, places, archives | 🔎 D36: 3,517 timeline events now in the calendar; address list of 61,395 pages built (sitemap host bug fixed); places and biographies being fetched. D36: through SAHO's documented API and JSON-LD, credited, CC BY-NC-SA; archives listed and linked only (mostly others' copyright). Owner notified SAHO by letter (4 Dec) | `scripts/fetch-saho.py` |
+| Scrape SAHO timelines, biographies, places, archives | ✅ first pass (D36): 3,517 timeline events in the calendar; 800 places as points of interest and 259 town links; 10,743 biographies (1,043 linked to the register, 9,700 added); archive addresses listed (28,302). 📋 the other ~14,000 dated-event pages. D36: through SAHO's documented API and JSON-LD, credited, CC BY-NC-SA; archives listed and linked only (mostly others' copyright). Owner notified SAHO by letter (4 Dec) | `scripts/fetch-saho.py` |
 | Battle strategic layout (e.g. Blood River/Ncome): order of events, where each side stood and advanced from, incidents, day or night, casualties both sides, duration, weather, cause of the war, negotiations first, who was on which side of the river | ✅ D25 first two: Blood River/Ncome and Blaauwberg (battle plan in the dossier + tactical overlay on the map, five phases each). 📋 the other battles one by one (template ready) | `js/battle.js`, `scripts/build-battles.py`, `geo/battles/` |
 | "Don't show contested, just show estimated" | ✅ D24/D25: disputed figures show "est." with a range; the source differences sit in the collapsed Sources & notes footer | `js/panels.js` |
 | Every map marker needs intense, in-depth detail, on the map and in the side bar | 🔎 dossier now has a hero, stat tiles, people tokens, images, callout on the map; battle records have full plans. 📋 deepen the older records one by one; more battle plans | |
@@ -90,7 +90,7 @@
 | Australian commanders and units in the Anglo-Boer War | 📋 | S14; e.g. Breaker Morant and Handcock, the Bushmen contingents, Elands River |
 | Immigrants who played important parts | 📋 | Register query on birthplace outside SA + residence or citizenship in SA |
 | Serial killers from South African history | 📋 | Crime & justice category; 26 already in the register; court records and convictions only, no graphic detail, victims treated with dignity |
-| Every notable public figure, all categories | 🔎 | People register (D18): 22,920 people after pass 2 (office-holders, party members, people educated in SA added); 9,218 topics |
+| Every notable public figure, all categories | 🔎 | People register (D18): 32,620 people after adding SAHO's biographies (4 Dec); 22,920 after pass 2 (office-holders, party members, people educated in SA added); 9,218 topics |
 
 ## Topics named by the owner
 

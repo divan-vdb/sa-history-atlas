@@ -72,7 +72,9 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 - **Headshots (owner 15:38): not done.** The site does not show photos of real people, copied or linked; people keep their illustrated tokens and each card links to the person's own page, where photos and their credits are.
 - Checked in headless Chrome at desktop and phone sizes, English and Afrikaans: storyline Back/Forward, categories widget, insight boxes (Ncome, Avalon), the simulation (Ncome, Blaauwberg). Data validates; 12 engine test groups pass.
 
-**Not done yet (next):** battle plans (tactical overlays with sourced phases) for the seven new battles and the other big ones, so each can be played; SAHO biographies into the people register (job running; check scheduled for 19:20 SA time); the remaining ~14,000 SAHO dated-event pages; more province facts and cemeteries; the owner's decisions on the donate link and on extending past 2023.
+**Scheduled follow-up (19:20 SA time):** the SAHO biography job finished all 10,748 pages. `scripts/build-saho-people.py` linked **1,043 register people** to their SAHO biography (full name; given name or nickname with surname; or surname with birth date or year; a birth year more than a year apart blocks a match) and added **9,700 people** known only from SAHO (status listed, priority D, credited). SAHO's dates sit beside Wikidata's, never over them (30 birth years differ). No SAHO photos or biography text are used. The people register now holds 32,620 people; the calendar gained SAHO-only births and deaths (30,440 entries).
+
+**Not done yet (next):** battle plans (tactical overlays with sourced phases) for the seven new battles and the other big ones, so each can be played; the remaining ~14,000 SAHO dated-event pages; more province facts and cemeteries; the owner's decisions on the donate link and on extending past 2023.
 
 ### S1e · 2026-12-04, 11:50 onwards · The owner's two lists of "untold" stories, Project Coast, Support button
 **Built** (commits `f169ae0`, `81217dc`)
