@@ -14,6 +14,24 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Re-plan the build (much bigger than anticipated) | ✅ master plan v3: six tracks, D27–D38 | `docs/01-master-plan.md` |
+| Font less serif and ornate | ✅ D27: Barlow Condensed and Barlow | `css/atlas.css`, `assets/fonts/` |
+| "1 jaar/s" wrong: 1 jaar, 2 jare | ✅ "1 jaar per sek.", "5 jare per sek.", "jare gelede" | `assets/i18n/af.json` |
+| Months written out in full on the slider | ✅ | `js/i18n.js` |
+| Month and year clickable: a pop-up of the days with clickable events (birthdays, battles, offices, movements formed, assassination attempts, letters, construction …) | ✅ D28 first version: calendar of days with 24,960 dated entries plus atlas records; 🔎 SAHO's ~17,600 dated events being fetched | `js/calendar.js`, `data/calendar/` |
+| Show how people, events, wars, treaties, meetings connect: storylines, order of events, motives (e.g. Chris Hani: aftermath, retaliation, arrest, who supplied the gun, Clive Derby-Lewis's connections, motives) | ✅ D29 engine + the Hani storyline (14 steps, cast, motives, TRC findings, 7 new records). 📋 more storylines in every era | `js/story.js`, `data/stories.json` |
+| Towns and cities outlined when zooming in | ✅ D32: built-up outlines 1975–2020 (GHSL), 343 more founding years, town cards. 📋 historic footprints before 1975; 845 towns still undated | `geo/urban.geojson`, `data/town-text.json` |
+| Oceanic waters around South Africa | ✅ D30: depth, currents, ocean names, surf | `geo/sea.geojson`, `js/world.js` |
+| Ships in the ocean (e.g. the Drommedaris, Reijger and Goede Hoop in 1652) | ✅ D30 first voyage. 📋 Dias, Da Gama, 1820 Settlers, Birkenhead, Mendi, shipwrecks | `js/world.js` |
+| Dams' water stays visible once built | ✅ for animated dams (Gariep, Vaal). 📋 outlines for all dams (OpenStreetMap) | `js/anim.js` |
+| Floods: temporary water where it stood, info on the map, a human beside a ruler at the recorded level (e.g. Laingsburg) | ✅ D31 Laingsburg 1981. 📋 2023 floods, 1987 Natal, 2022 KZN | `js/world.js`, `geo/water.geojson` |
+| Trees less like lollipops, more like foliage | ✅ D34 | `js/board.js` |
+| Prominent mountain areas | ✅ D33: 24 ranges, 31 peaks | `geo/mountains.geojson` |
+| Famous cemeteries | 🔎 5 as points of interest; 📋 curated records | `geo/poi.geojson` |
+| Interesting facts for every province (e.g. Brits' cloned cow; the Hertzoggie on J.B.M. Hertzog) | ✅ D37 mechanism + first 2 facts; 1,593 town cards with their Wikipedia openings. 📋 many more | `data/facts.json` |
+| All military battles listed and illustrated in detail (List of battles in South Africa) | 🔎 D38: every battle article fetched (wiki-raw); 📋 records era by era, battle plans for the major ones | Track D |
+| The owner's reading list (80+ Wikipedia articles: first contacts, Afrikaners, republics, Boer War commanders, Union politics, heritage) | 🔎 all fetched with references; 📋 records era by era | `docs/owner-links.md` |
+| Scrape SAHO timelines, biographies, places, archives | 🔎 D36: through SAHO's documented API and JSON-LD, credited, CC BY-NC-SA; archives listed and linked only (mostly others' copyright). Owner to notify SAHO | `scripts/fetch-saho.py` |
 | Battle strategic layout (e.g. Blood River/Ncome): order of events, where each side stood and advanced from, incidents, day or night, casualties both sides, duration, weather, cause of the war, negotiations first, who was on which side of the river | ✅ D25 first two: Blood River/Ncome and Blaauwberg (battle plan in the dossier + tactical overlay on the map, five phases each). 📋 the other battles one by one (template ready) | `js/battle.js`, `scripts/build-battles.py`, `geo/battles/` |
 | "Don't show contested, just show estimated" | ✅ D24/D25: disputed figures show "est." with a range; the source differences sit in the collapsed Sources & notes footer | `js/panels.js` |
 | Every map marker needs intense, in-depth detail, on the map and in the side bar | 🔎 dossier now has a hero, stat tiles, people tokens, images, callout on the map; battle records have full plans. 📋 deepen the older records one by one; more battle plans | |
@@ -118,3 +136,4 @@
 13. 4 Dec, 06:27 · GitHub Pages: settings showed Verified Domains (account settings, not the repo's); step-by-step instructions given; Pages now live.
 14. 4 Dec, 06:35 · Can SANBI's vegetation, map collection and water-source viewers be used? (Not without SANBI's permission; open alternative used for now.)
 15. 4 Dec, 06:57 · Full redesign: battle strategic layouts (Blood River/Ncome as the example: order of events, positions, incidents, day or night, casualties, duration, weather, cause, negotiations, sides of the river; estimates, not "contested"); in-depth detail on every marker; red timeline marker; colour-coded categories and pins; cinematic in-game side bar, wider; credit D. van den Berg and open-source data; a Contribute section via GitHub; multiple points of interest per province; ambient sound, HUD, callouts; sources smaller and lower; historical images from open libraries automatically (Britannica, Wêreldspektrum named; only Wikimedia Commons is free to use).
+16. 4 Dec, 10:31 · Less ornate font; "1 jaar / 2 jare"; foliage not lollipops; prominent mountains; famous cemeteries; months in full; clickable month and year with a calendar of days; storylines and connections (Chris Hani in depth); re-plan the build; towns and cities outlined; the ocean; ships of 1652; dams stay full; floods with temporary water and a depth gauge (Laingsburg); a long reading list of Wikipedia articles; all battles; province facts (Brits, Hertzoggie); scrape SAHO timelines, biographies, places and archives.
