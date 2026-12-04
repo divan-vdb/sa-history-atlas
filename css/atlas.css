@@ -446,3 +446,11 @@ body.battle-mode .callout, body.battle-mode .hud-era { display: none; }
   .prompt-bar { gap: 2px 12px; padding: 7px 14px 8px; }
   .prompt { font-size: 10.5px; }
 }
+/* phones: on the battlefield the dossier shrinks so the map stays visible; the phase bar moves to the top */
+@media (max-width: 760px) {
+  body.battle-mode .drawer-right { height: 38%; }
+  .hud-battle { top: 8px; bottom: auto; padding: 6px 8px; gap: 6px; width: calc(100% - 16px); }
+  .hud-battle .btn { padding: 4px 8px; font-size: 10px; }
+  .hud-battle .hb-phase { font-size: 14px; }
+  .hud-battle .hb-time { font-size: 12.5px; }
+}

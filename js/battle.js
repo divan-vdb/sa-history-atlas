@@ -75,7 +75,7 @@ export function enter(r) {
     document.body.classList.add('battle-mode');
     ctxCb.battleMood?.(true);
     hidePin(r.id);
-    setPhase(1);
+    requestAnimationFrame(() => setPhase(1)); // after the layout has settled (the sheet shrinks on phones)
   };
   if (rec?.id === r.id) go(); else showBattle(r).then(go);
 }
@@ -124,6 +124,11 @@ function focusPhase(n) {
     const r = panel.getBoundingClientRect();
     if (r.width < box.width * 0.9) pad.right += Math.max(0, box.right - r.left); else pad.bottom += Math.max(0, box.bottom - r.top);
   }
+  if (box.width < 760) { pad.top = 86; pad.bottom = 20; pad.left = pad.right = 24; } // phase bar on top; the sheet shrinks
+  const panelNow = document.getElementById('panel');
+  if (box.width < 760 && panelNow && !panelNow.hidden) pad.bottom += Math.max(0, box.bottom - panelNow.getBoundingClientRect().top);
+  const maxV = box.height * 0.85;
+  if (pad.top + pad.bottom > maxV) { const k = maxV / (pad.top + pad.bottom); pad.top *= k; pad.bottom *= k; }
   const cam = map.cameraForBounds([[x0, y0], [x1, y1]], { padding: pad });
   if (!cam) return;
   const v = rec.battle.view ?? {};
