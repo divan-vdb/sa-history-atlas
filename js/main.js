@@ -3,6 +3,7 @@ import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
+import * as insight from './insight.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
@@ -181,6 +182,7 @@ function selectRecord(id, opts = {}) {
   openRecord(rec);
   mapView.setCallout(rec.kind === 'person' ? null : rec);
   if (rec.battle) battle.showBattle(rec); else battle.hideBattle();
+  insight.showRecord(rec);
   sound.sfx('select');
   if (opts.fly) mapView.flyTo(rec);
   refresh();
@@ -219,7 +221,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld(); story.relabelStory();
+  relabelWorld(); story.relabelStory(); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -274,13 +276,13 @@ async function boot() {
     getSource: (id) => db.sources.get(id),
     backlinks: (id) => [...(db.backlinks.get(id) ?? [])],
     onOpen: (id) => selectRecord(id),
-    onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory(); refresh(); },
+    onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory(); insight.hide(); refresh(); },
     storiesFor: (id) => db.storiesByRec.get(id) ?? [],
     linksTo: (id) => db.linksIn.get(id) ?? [],
     onStory: (id) => {
       const st = db.stories.find(s => s.id === id); if (!st) return;
       state.selected = null; mapView.setCallout(null); battle.hideBattle();
-      openStory(st); story.showStory(st); sound.sfx('open'); refresh();
+      openStory(st); story.showStory(st); insight.hide(); sound.sfx('open'); refresh();
     },
     onStoryStep: (id, n) => {
       const st = db.stories.find(s => s.id === id); const sp = st?.steps.find(s => s.n === n); if (!sp) return;
@@ -301,6 +303,14 @@ async function boot() {
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),
     permalink,
+  });
+  insight.initInsight(document.querySelector('.stage'), {
+    getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
+    storiesFor: (id) => db.storiesByRec.get(id) ?? [],
+    linksTo: (id) => db.linksIn.get(id) ?? [],
+    getMedia: (id) => db.media?.[id] ?? null,
+    onOpen: (id) => selectRecord(id, { fly: true }),
+    onStory: (id) => ctxRef.onStory(id),
   });
   initCatWidget(document.querySelector('.stage'), state, () => { renderFilters(); savePrefs(); refresh(); }, () => {
     // markers of each category on the map at the current date (whatever the filters say)
@@ -361,13 +371,14 @@ async function boot() {
       const tx = db.townText[p.qid] ?? {};
       const key = tx.url?.includes('/wiki/') ? decodeURIComponent(tx.url.split('/wiki/')[1]) : null;
       if (!db.sahoLinks) { try { db.sahoLinks = await getJSON('data/saho-links.json'); } catch { db.sahoLinks = {}; } }
-      openPoi({ qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) });
+      const town = { qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) };
+      openPoi(town); insight.showPoi(town);
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     },
     onPoi: async (p) => {
       if (!p) return;
       if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }
-      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
+      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}) }); insight.showPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     },
   });
