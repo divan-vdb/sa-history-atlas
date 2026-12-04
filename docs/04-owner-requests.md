@@ -30,16 +30,25 @@
 | Sol Plaatje | ✅ | Person + SANNC founded (1912); John Dube added too |
 | J.G. Strijdom | ✅ | Person + MP for Waterberg (1929–58) |
 | Trevor Noah | ✅ | Person + born in Johannesburg (1984) |
+| Joe Slovo | ✅ | Person + Kabwe conference (1985) |
+| Chris Hani | ✅ | Person + assassination (10 Apr 1993) |
+| William Anderson Soga, first Black doctor | ✅ | Person (qualified Glasgow 1883) + practice at Elliotdale (1885) |
+| James Stevenson-Hamilton (who built the Kruger Park) | ✅ | Person + Sabi Game Reserve (1898) + Kruger National Park (1926) |
+| Breyten Breytenbach and his exile | ✅ | Person + 1975 trial; exile in Paris in the record |
+| Wolraad Woltemade (legend) | ✅ | Person + the 1773 rescue |
+| Earliest South African figure famous overseas | ✅ (claim) | Coree the Saldanian, taken to London in 1613; marked as a claim. Sarah Baartman (1810s) already on the map |
+| ANC members in exile in other African countries | ✅ (first part) | Kabwe conference (1985), raids on Matola (1981), Maseru (1982), Gaborone (1985). 📋 Morogoro (1969, off the map extent), Lusaka HQ site, camps in Angola and Tanzania, Ruth First (Maputo 1982) |
+| Famous writers | 📋 | Olive Schreiner, Nadine Gordimer, J.M. Coetzee, Alan Paton, Athol Fugard, Eugène Marais, C.J. Langenhoven, Es'kia Mphahlele, Zakes Mda … (Breytenbach ✅) |
 | Francois Pienaar | 📋 | With the 1995 Rugby World Cup (sport) |
-| Dr Yusuf Dadoo | 📋 | SAIC, Communist Party, Congress Alliance; overlooked figures |
+| Dr Yusuf Dadoo | 📋 | SAIC, Communist Party, Congress Alliance; overlooked figures (in the people register, priority A) |
 | Mark Shuttleworth | 📋 | Thawte; first African in space (2002) |
 | Eugène Terre'Blanche | 📋 | AWB founder; with AWB rallies and clashes (below) |
 | Riaan Cruywagen | 📋 | SABC TV news reader: first appearance and last broadcast (verify both dates) |
-| All historic Black figures, from first contacts to now | 🔎 | People register (D18) is being built; Black figures are a named priority |
+| All historic Black figures, from first contacts to now | 🔎 | People register built (21,220 people, `docs/registers.md`); pass 2 running; Black figures are a named priority |
 | Australian commanders and units in the Anglo-Boer War | 📋 | S14; e.g. Breaker Morant and Handcock, the Bushmen contingents, Elands River |
 | Immigrants who played important parts | 📋 | Register query on birthplace outside SA + residence or citizenship in SA |
-| Serial killers from South African history | 📋 | Crime & justice category; court records and convictions only, no graphic detail, victims treated with dignity |
-| Every notable public figure, all categories | 🔎 | People register (D18) |
+| Serial killers from South African history | 📋 | Crime & justice category; 26 already in the register; court records and convictions only, no graphic detail, victims treated with dignity |
+| Every notable public figure, all categories | 🔎 | People register (D18): 21,220 people listed, 98 priority A; pass 2 adds office-holders, party members, people educated in SA |
 
 ## Topics named by the owner
 
@@ -62,6 +71,18 @@
 | Voortrekker Monument: who built it, why, budget, years, granite source | ✅ | Architect Gerard Moerdijk (sculptor Anton van Wouw); why: to honour the Voortrekkers and Blood River/Ncome, idea from 1888; built 13 Jul 1937 – 16 Dec 1949 (cornerstone 16 Dec 1938); cost about £360,000, mostly government (early estimate £130,000; final figure still needs Tier A); granite from farms beyond the Soutpansberg, about 30 miles from Messina (Musina), per 1930s press clippings in Moerdijk's archive at the University of Pretoria; two perspectives |
 | Castle of Good Hope: who built it, why, budget, years, stone source | ✅ (cost still open) | Why: rumours of Anglo-Dutch war in the 1660s; built 2 Jan 1666 – 26 Apr 1679 by soldiers and sailors, with enslaved people fetching materials; engineer Pieter Dombaer and others; stone from the Signal Hill granite outcrop, slate and shell lime from Robben Island, timber from Hout Bay. 📋 no reliable cost figure found yet |
 | Springboks: first mention, first match, world champions | 📋 | Sport category: first test 1891, the 1906 tour and the name, World Cups 1995, 2007, 2019, 2023 |
+| First official police force | ✅ | Cape Town's fiscal's men (1652) and night watch (1686), single-source; South African Police (1 Apr 1913) |
+| First freemasons in South Africa | ✅ | Lodge De Goede Hoop (1772) |
+| Creation of the Rooivalk | ✅ | First flight 11 Feb 1990 (gov.za says April 1990) |
+| The Casspir ("casper car") | ✅ | Mine-protected vehicle (1980), two perspectives |
+| Bombings | ✅ (first) | Church Street, Pretoria (1983). 📋 Amanzimtoti (1985), Magoo's Bar (1986), 1994 pre-election bombings, Koeberg (1982), Sasolburg (1980), Boeremag (2002) |
+| Flooding incidents and natural disasters | ✅ (first) | Laingsburg flood (1981). 📋 Tulbagh–Ceres earthquake (1969), Natal floods (1987), KZN floods (2022), Knysna fires (2017), Day Zero drought |
+| Ponte Tower | ✅ | Completed 1975, 173 m, designers named |
+| Who built the Kruger National Park | ✅ | Kruger's 1898 proclamation, Stevenson-Hamilton, Piet Grobler's 1926 Act; dispossession perspective |
+| Heart transplant, Groote Schuur | ✅ | 3 Dec 1967 (from batch 1) |
+| Uniqueness of rooibos tea | ✅ | Grows only in the Cederberg; Ginsberg (1904), Nortier (c. 1930); EU protected designation (28 May 2021) |
+| Earliest recorded treason case and murder case | 🔎 | Not yet found in a reliable source. Searched VOC Council of Justice literature; the case first found (Gerrit Coetzee, 1733) turned out to be a different offence, so it was not added |
+| Famous legends and myths | ✅ (first) | Woltemade. 📋 the Flying Dutchman, Van Hunks and the Devil (Table Mountain's 'tablecloth'), the Uniondale ghost, the Kruger millions, Adamastor |
 | Meetings and pacts | 📋 | Conventions (Sand River 1852, Bloemfontein 1854, Pretoria 1881, London 1884), Vereeniging (✅), Mahlabatini Declaration (1974), Nkomati Accord (1984), Dakar meeting (1987), Groote Schuur and Pretoria Minutes (1990), National Peace Accord (1991), CODESA (1991–92), Record of Understanding (1992) |
 | Oldest Afrikaans surname in South Africa | 📋 | S21 families; treat as a claim until sourced (first free burghers 1657 and earliest settler families) |
 
@@ -76,3 +97,4 @@
 8. 16:56 · Voortrekker Monument and Castle: who built them, why, budget, years, where the stone came from.
 9. 16:59 · Serial killers; Australian commanders in the Boer War; the Springboks (first mention, first match, world titles, Francois Pienaar); all notable public figures.
 10. 17:01 · Meetings and pacts; the oldest Afrikaans surname; leave no stone unturned; Riaan Cruywagen (first appearance, last broadcast).
+11. 4 Dec, 05:26 · First official police force; first Black doctor; the Rooivalk; the Casspir; first freemasons; Joe Slovo; Chris Hani; ANC members in exile in other African countries; earliest recorded treason and murder cases; floods and natural disasters; bombings; Ponte Tower; who built the Kruger National Park; earliest South African figure famous overseas; famous writers; Breyten Breytenbach and his exile; legends and myths (Wolraad Woltemade); the Groote Schuur heart transplant; the uniqueness of rooibos.
