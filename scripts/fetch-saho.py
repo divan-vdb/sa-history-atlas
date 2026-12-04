@@ -98,7 +98,13 @@ def sitemap_urls():
         try:
             root = ET.fromstring(txt.encode("utf-8"))
         except ET.ParseError as e:
-            log(f"sitemap {sm}: {e}"); continue
+            # one page (page=8 on 4 Dec 2026) holds a character XML rejects: read its entries by pattern instead
+            n0 = len(urls)
+            for blk in re.findall(r"<url>(.*?)</url>", txt, re.S):
+                m = re.search(r"<loc>\s*(.*?)\s*</loc>", blk, re.S); lm = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", blk, re.S)
+                if m: urls.append((fix_host(m.group(1)), lm.group(1) if lm else None))
+            for m in re.findall(r"<sitemap>.*?<loc>\s*(.*?)\s*</loc>", txt, re.S): queue.append(fix_host(m))
+            log(f"sitemap {sm}: {e}; read {len(urls) - n0} entries by pattern"); continue
         ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
         for loc in root.findall(".//s:sitemap/s:loc", ns): queue.append(fix_host(loc.text))
         for u in root.findall(".//s:url", ns):
