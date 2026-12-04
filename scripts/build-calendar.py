@@ -36,12 +36,17 @@ people = json.load(open(ROOT / "data/registers/people.json"))
 for p in people:
     desc = (p.get("desc") or "")[:90] or None
     wiki = p.get("enwiki")
-    if p.get("born") and DAY.match(p["born"]):
+    # people known only from a SAHO biography (no Wikidata item) are credited to SAHO and link to its page
+    ref, src = (wiki or p["qid"], "wd") if p.get("qid") else (p.get("saho"), "saho")
+    if not ref: continue
+    born = p.get("born") or p.get("saho_born"); died = p.get("died") or p.get("saho_died")
+    bsrc = src if p.get("born") else "saho"; dsrc = src if p.get("died") else "saho"
+    if born and DAY.match(born):
         at = p.get("born_at") or [None, None]
-        add(p["born"], "b", p["name"], p.get("name_af") if p.get("name_af") != p["name"] else None, wiki or p["qid"], at[0], at[1], "wd", desc)
-    if p.get("died") and DAY.match(p["died"]):
+        add(born, "b", p["name"], p.get("name_af") if p.get("name_af") != p["name"] else None, ref if bsrc == src else (p.get("saho") or ref), at[0], at[1], bsrc, desc)
+    if died and DAY.match(died):
         at = p.get("died_at") or [None, None]
-        add(p["died"], "d", p["name"], p.get("name_af") if p.get("name_af") != p["name"] else None, wiki or p["qid"], at[0], at[1], "wd", desc)
+        add(died, "d", p["name"], p.get("name_af") if p.get("name_af") != p["name"] else None, ref if dsrc == src else (p.get("saho") or ref), at[0], at[1], dsrc, desc)
 
 TOPIC_TYPE = [({"battle", "siege"}, "bt"), ({"law", "act", "legal-case"}, "l"), ({"organisation", "political-party", "newspaper", "sports-team"}, "o"),
               ({"disaster", "flood", "earthquake", "fire", "epidemic", "shipwreck", "explosion", "accident"}, "z"),

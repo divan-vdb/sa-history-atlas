@@ -632,5 +632,18 @@
    "castle",
    1
   ]
- ]
+ ],
+ "saho": {
+  "biographies": 10743,
+  "new_lines": 9700,
+  "matched_pair+year": 322,
+  "matched_full": 604,
+  "born_differs": 30,
+  "matched_pair": 38,
+  "matched_surname+date": 69,
+  "matched_surname+year": 9,
+  "ambiguous": 1,
+  "people_total": 32620,
+  "note": "SAHO biographies linked by name (CC BY-NC-SA 4.0, credited, unverified); see scripts/build-saho-people.py"
+ }
 }
