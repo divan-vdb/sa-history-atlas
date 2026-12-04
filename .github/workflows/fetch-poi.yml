@@ -1,0 +1,35 @@
+name: Fetch points of interest
+
+# Points of interest across South Africa, Lesotho and Eswatini (Wikidata, Wikipedia summaries,
+# Wikimedia Commons image credits). Output goes to the `poi-raw` branch; scripts/build-poi.py builds
+# geo/poi.geojson and data/media.json from it. A starting map only (plan D7).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-poi.yml
+      - scripts/fetch-poi.py
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Wikidata, Wikipedia and Commons
+        run: python3 scripts/fetch-poi.py
+      - name: Commit to the poi-raw branch
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp -r raw /tmp/out/ 2>/dev/null || true
+          cd /tmp/out
+          git init -q -b poi-raw
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Raw points of interest (Wikidata/Wikipedia/Commons; a starting map only).\nSee raw/poi/log.txt.\n' > README.md
+          git add -A && git commit -q -m "Raw points of interest $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" poi-raw
