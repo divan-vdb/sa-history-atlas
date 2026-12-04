@@ -562,5 +562,14 @@
     "phase_construction": "Built",
     "phase_renamed": "Renamed",
     "state_museum": "Museum"
+  },
+  "replica": {
+    "label": "Replica (illustration):",
+    "how_short": "How it's made",
+    "how": "How these replicas are made",
+    "note": "Illustrations built from published measurements and, where available, real outlines from OpenStreetMap. Details are simplified; statues are stand-in figures, not portraits.",
+    "source": "source",
+    "osm": "Outlines © OpenStreetMap contributors (ODbL)",
+    "view": "View the 3D replica"
   }
 }

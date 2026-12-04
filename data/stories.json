@@ -832,5 +832,522 @@
     ]
    }
   ]
+ },
+ {
+  "id": "story-voc-cape",
+  "title": "The Company's Cape, 1652–1795",
+  "title_af": "Die Kompanjie se Kaap, 1652–1795",
+  "summary": "How a vegetable garden for passing ships became a colony: free burghers on Khoikhoi land, two wars with the Khoikhoi, the arrival of slavery, the Huguenots, a burgher revolt against a corrupt governor, the spread of the frontier districts, the first republics, and the British guns at Muizenberg that ended 143 years of Dutch East India Company rule.",
+  "summary_af": "Hoe 'n groentetuin vir verbyvarende skepe 'n kolonie geword het: vryburgers op Khoikhoi-grond, twee oorloë met die Khoikhoi, die koms van slawerny, die Hugenote, 'n burgeropstand teen 'n korrupte goewerneur, die uitbreiding van die grensdistrikte, die eerste republieke, en die Britse kanonne by Muizenberg wat 143 jaar van VOC-bewind beëindig het.",
+  "sources": [
+   "src-britannica-van-riebeeck",
+   "src-iziko-slave-routes",
+   "src-coertzen-huguenots-ngtt",
+   "src-hipsa-tas-diary",
+   "src-britannica-swellendam-graaff-reinet",
+   "src-scientia-elphinstone-1795"
+  ],
+  "records": [
+   "evt-1652-van-riebeeck-arrives",
+   "evt-1657-free-burghers",
+   "evt-1658-first-slave-ships",
+   "evt-1659-first-khoikhoi-dutch-war",
+   "evt-1673-second-khoikhoi-dutch-war",
+   "evt-1679-stellenbosch-founded",
+   "evt-1688-huguenots-arrive",
+   "evt-1706-burgher-protest",
+   "evt-1786-graaff-reinet-founded",
+   "evt-1795-burgher-republics",
+   "evt-1795-muizenberg"
+  ],
+  "cast": [
+   {
+    "name": "Jan van Riebeeck",
+    "role": "First commander of the Cape, 1652–1662",
+    "role_af": "Eerste kommandeur van die Kaap, 1652–1662",
+    "record": "per-jan-van-riebeeck"
+   },
+   {
+    "name": "Krotoa (Eva)",
+    "role": "Khoikhoi interpreter between the Company and her people",
+    "role_af": "Khoikhoi-tolk tussen die Kompanjie en haar mense",
+    "record": "per-krotoa"
+   },
+   {
+    "name": "Doman (Nommoa)",
+    "role": "Led the Khoikhoi in the first war, 1659–1660",
+    "role_af": "Het die Khoikhoi in die eerste oorlog, 1659–1660, gelei",
+    "record": "per-doman"
+   },
+   {
+    "name": "Simon van der Stel",
+    "role": "Commander and governor, 1679–1699; founder of Stellenbosch",
+    "role_af": "Kommandeur en goewerneur, 1679–1699; stigter van Stellenbosch",
+    "record": "per-simon-van-der-stel"
+   },
+   {
+    "name": "Adam Tas",
+    "role": "Free burgher who led the petition against W.A. van der Stel",
+    "role_af": "Vryburger wat die petisie teen W.A. van der Stel gelei het",
+    "record": "per-adam-tas"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1652-04-06",
+    "title": "A station for ships",
+    "title_af": "'n Pos vir skepe",
+    "text": "Jan van Riebeeck lands in Table Bay to build a fort and garden for the Dutch East India Company's ships. The Khoikhoi of the Peninsula, who had traded cattle with passing ships for decades, are not asked.",
+    "text_af": "Jan van Riebeeck land in Tafelbaai om 'n fort en tuin vir die VOC se skepe te bou. Die Khoikhoi van die Skiereiland, wat al dekades lank vee met verbyvarende skepe verruil het, word nie gevra nie.",
+    "src": [
+     "src-britannica-van-riebeeck"
+    ],
+    "loc": [
+     18.423,
+     -33.922
+    ],
+    "record": "evt-1652-van-riebeeck-arrives"
+   },
+   {
+    "n": 2,
+    "date": "1657-02-21",
+    "title": "Free burghers on the Liesbeek",
+    "title_af": "Vryburgers aan die Liesbeek",
+    "text": "Nine Company servants are freed to farm along the Liesbeek River. Their farms take Khoikhoi summer grazing.",
+    "text_af": "Nege Kompanjiedienaars word vrygestel om langs die Liesbeekrivier te boer. Hul plase neem Khoikhoi-somerweiding in.",
+    "src": [
+     "src-saho-van-riebeeck-station",
+     "src-eggsa-letters-of-freedom"
+    ],
+    "loc": [
+     18.477,
+     -33.957
+    ],
+    "record": "evt-1657-free-burghers"
+   },
+   {
+    "n": 3,
+    "date": "1658-03-28",
+    "title": "The first slave ships",
+    "title_af": "Die eerste slaweskepe",
+    "text": "The Amersfoort brings about 170 enslaved people taken from a Portuguese slaver; in May the Hasselt brings 228 from Dahomey. Slavery becomes the colony's labour system.",
+    "text_af": "Die Amersfoort bring sowat 170 verslaafdes wat van 'n Portugese slaweskip geneem is; in Mei bring die Hasselt 228 uit Dahomey. Slawerny word die kolonie se arbeidstelsel.",
+    "src": [
+     "src-iziko-slave-routes",
+     "src-saho-first-enslaved-arrive"
+    ],
+    "loc": [
+     18.43,
+     -33.905
+    ],
+    "record": "evt-1658-first-slave-ships"
+   },
+   {
+    "n": 4,
+    "date": "1659-05-19",
+    "title": "Doman's war",
+    "title_af": "Doman se oorlog",
+    "text": "In the rain, when Dutch guns cannot fire, Doman leads raids on the burghers' cattle. The war ends in a stalemate peace in April 1660, and a hedge of wild almond marks the colony's edge.",
+    "text_af": "In die reën, wanneer Nederlandse gewere nie kan skiet nie, lei Doman strooptogte op die burgers se vee. Die oorlog eindig in 'n vrede sonder oorwinnaar in April 1660, en 'n heining van wilde amandel merk die kolonie se grens.",
+    "src": [
+     "src-saho-khoikhoi-raids-1659",
+     "src-saho-doman"
+    ],
+    "loc": [
+     18.47,
+     -33.957
+    ],
+    "record": "evt-1659-first-khoikhoi-dutch-war"
+   },
+   {
+    "n": 5,
+    "date": "1673-06",
+    "title": "Gonnema's war",
+    "title_af": "Gonnema se oorlog",
+    "text": "The Cochoqua under Gonnema resist the Company's push inland. Four years of raids and commandos break the last strong Khoikhoi chiefdom near the Cape.",
+    "text_af": "Die Cochoqua onder Gonnema verset hulle teen die Kompanjie se opmars die binneland in. Vier jaar van strooptogte en kommando's breek die laaste sterk Khoikhoi-hoofskap naby die Kaap.",
+    "src": [
+     "src-wiki-khoikhoi-dutch-wars",
+     "src-wiki-gonnema"
+    ],
+    "loc": [
+     18.85,
+     -33.35
+    ],
+    "record": "evt-1673-second-khoikhoi-dutch-war"
+   },
+   {
+    "n": 6,
+    "date": "1679-11",
+    "title": "Stellenbosch",
+    "title_af": "Stellenbosch",
+    "text": "Simon van der Stel founds the colony's second town in the Eerste River valley, the first settlement beyond the Peninsula.",
+    "text_af": "Simon van der Stel stig die kolonie se tweede dorp in die Eersterivier-vallei, die eerste nedersetting buite die Skiereiland.",
+    "src": [
+     "src-britannica-stellenbosch",
+     "src-historia-simon-van-der-stel"
+    ],
+    "loc": [
+     18.861,
+     -33.9346
+    ],
+    "record": "evt-1679-stellenbosch-founded"
+   },
+   {
+    "n": 7,
+    "date": "1688-04-13",
+    "title": "The Huguenots",
+    "title_af": "Die Hugenote",
+    "text": "French Protestant refugees arrive and are given farms at Drakenstein and Franschhoek, mixed among Dutch farmers.",
+    "text_af": "Franse Protestantse vlugtelinge kom aan en kry plase by Drakenstein en Franschhoek, tussen Nederlandse boere ingemeng.",
+    "src": [
+     "src-coertzen-huguenots-ngtt",
+     "src-wcg-huguenot-museum-2019"
+    ],
+    "loc": [
+     19.1218,
+     -33.9116
+    ],
+    "record": "evt-1688-huguenots-arrive"
+   },
+   {
+    "n": 8,
+    "date": "1706-02-28",
+    "title": "'Victorie!'",
+    "title_af": "'Victorie!'",
+    "text": "Adam Tas is arrested for organising a petition against Governor W.A. van der Stel's corruption. The Company sides with the burghers and recalls the governor; Stellenbosch celebrates in February 1707.",
+    "text_af": "Adam Tas word gearresteer omdat hy 'n petisie teen goewerneur W.A. van der Stel se korrupsie gereël het. Die Kompanjie kies die burgers se kant en roep die goewerneur terug; Stellenbosch vier fees in Februarie 1707.",
+    "src": [
+     "src-hipsa-tas-diary",
+     "src-saho-victorie-1707"
+    ],
+    "loc": [
+     18.8606,
+     -33.9358
+    ],
+    "record": "evt-1706-burgher-protest"
+   },
+   {
+    "n": 9,
+    "date": "1786",
+    "title": "The frontier districts",
+    "title_af": "Die grensdistrikte",
+    "text": "Trekboers push east. After Swellendam (1745) the Company creates Graaff-Reinet on the Sundays River, deep in the zone contested with the Xhosa, Khoikhoi and San.",
+    "text_af": "Trekboere trek oos. Ná Swellendam (1745) skep die Kompanjie Graaff-Reinet aan die Sondagsrivier, diep in die gebied waaroor met die Xhosa, Khoikhoi en San meegeding word.",
+    "src": [
+     "src-britannica-swellendam-graaff-reinet"
+    ],
+    "loc": [
+     24.5308,
+     -32.2522
+    ],
+    "record": "evt-1786-graaff-reinet-founded"
+   },
+   {
+    "n": 10,
+    "date": "1795-02",
+    "title": "The first republics",
+    "title_af": "Die eerste republieke",
+    "text": "With the Company bankrupt, the burghers of Graaff-Reinet and then Swellendam expel their magistrates and declare republics.",
+    "text_af": "Met die Kompanjie bankrot verdryf die burgers van Graaff-Reinet en daarna Swellendam hul landdroste en verklaar hulle republieke.",
+    "src": [
+     "src-britannica-swellendam-graaff-reinet",
+     "src-wiki-republic-swellendam"
+    ],
+    "loc": [
+     24.5308,
+     -32.2522
+    ],
+    "record": "evt-1795-burgher-republics"
+   },
+   {
+    "n": 11,
+    "date": "1795-08-07",
+    "title": "Muizenberg: the end of the VOC",
+    "title_af": "Muizenberg: die einde van die VOC",
+    "text": "A British force storms the Muizenberg pass; on 16 September the governor capitulates. The Company's Cape is over.",
+    "text_af": "'n Britse mag bestorm die Muizenbergpas; op 16 September kapituleer die goewerneur. Die Kompanjie se Kaap is verby.",
+    "src": [
+     "src-scientia-elphinstone-1795",
+     "src-capetown-muizenberg-1795"
+    ],
+    "loc": [
+     18.4697,
+     -34.1075
+    ],
+    "record": "evt-1795-muizenberg"
+   }
+  ]
+ },
+ {
+  "id": "story-great-trek",
+  "title": "The Great Trek, 1835–1854",
+  "title_af": "Die Groot Trek, 1835–1854",
+  "summary": "Why thousands of Boer families left the Cape, and what happened when they met the Ndebele, the Zulu and the British: from Tregardt's lonely trek to Delagoa Bay, through Vegkop, Mosega, the death of Retief, the Vow and Blood River, Congella and the conventions that recognised the Transvaal and the Orange Free State.",
+  "summary_af": "Waarom duisende Boeregesinne die Kaap verlaat het, en wat gebeur het toe hulle die Ndebele, die Zoeloes en die Britte teëkom: van Tregardt se eensame trek na Delagoabaai, deur Vegkop, Mosega, Retief se dood, die Gelofte en Bloedrivier, Congella en die konvensies wat die Transvaal en die Oranje-Vrystaat erken het.",
+  "sources": [
+   "src-britannica-potgieter",
+   "src-britannica-retief",
+   "src-samhs-vegkop-retief",
+   "src-samhs-blood-river",
+   "src-wiki-tregardt",
+   "src-wiki-sand-river",
+   "src-wiki-orange-river-convention"
+  ],
+  "records": [
+   "evt-1815-slagtersnek",
+   "evt-1834-cape-emancipation",
+   "evt-1835-great-trek-tregardt",
+   "evt-1836-vegkop",
+   "evt-1837-mosega",
+   "evt-1837-retief-manifesto",
+   "evt-1838-retief-killed",
+   "evt-1838-tregardt-delagoa-bay",
+   "evt-1838-the-vow",
+   "evt-1838-ncome",
+   "evt-1842-congella",
+   "evt-1852-sand-river-convention",
+   "evt-1854-orange-river-convention"
+  ],
+  "cast": [
+   {
+    "name": "Louis Tregardt",
+    "role": "Led one of the first two treks, to the Soutpansberg and Delagoa Bay",
+    "role_af": "Het een van die eerste twee treks gelei, na die Soutpansberg en Delagoabaai",
+    "record": "per-louis-tregardt"
+   },
+   {
+    "name": "Hendrik Potgieter",
+    "role": "Trek leader; Vegkop and the war with the Ndebele",
+    "role_af": "Trekleier; Vegkop en die oorlog met die Ndebele",
+    "record": "per-hendrik-potgieter"
+   },
+   {
+    "name": "Mzilikazi",
+    "role": "King of the Ndebele on the Highveld",
+    "role_af": "Koning van die Ndebele op die Hoëveld",
+    "record": "per-mzilikazi"
+   },
+   {
+    "name": "Piet Retief",
+    "role": "Author of the trekkers' manifesto; killed at uMgungundlovu",
+    "role_af": "Skrywer van die trekkers se manifes; by uMgungundlovu doodgemaak",
+    "record": "per-piet-retief"
+   },
+   {
+    "name": "Andries Pretorius",
+    "role": "Commander at Blood River; signed the Sand River Convention",
+    "role_af": "Bevelvoerder by Bloedrivier; het die Sandrivier-konvensie onderteken",
+    "record": "per-andries-pretorius"
+   },
+   {
+    "name": "Sarel Cilliers",
+    "role": "Spiritual leader who led the Vow",
+    "role_af": "Geestelike leier wat die Gelofte gelei het",
+    "record": "per-sarel-cilliers"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1816-03-09",
+    "title": "Old grievances",
+    "title_af": "Ou griewe",
+    "text": "The hanging of the Slagtersnek rebels, when the ropes broke, the freeing of the slaves in 1834–1838, Ordinance 50 and the frontier wars all feed the frontier Boers' anger at British rule.",
+    "text_af": "Die hang van die Slagtersnek-rebelle, toe die toue breek, die vrystelling van die slawe in 1834–1838, Ordonnansie 50 en die grensoorloë voed almal die grensboere se woede oor Britse bewind.",
+    "src": [
+     "src-wiki-slachters-nek",
+     "src-saho-slavery-abolished"
+    ],
+    "loc": [
+     25.81,
+     -32.74
+    ],
+    "record": "evt-1815-slagtersnek"
+   },
+   {
+    "n": 2,
+    "date": "1835",
+    "title": "The first treks",
+    "title_af": "Die eerste treks",
+    "text": "Louis Tregardt and Hans van Rensburg lead the first parties north. Van Rensburg's people are killed at the Limpopo in June 1836; Tregardt waits alone in the Soutpansberg.",
+    "text_af": "Louis Tregardt en Hans van Rensburg lei die eerste groepe noord. Van Rensburg se mense word in Junie 1836 by die Limpopo doodgemaak; Tregardt wag alleen in die Soutpansberg.",
+    "src": [
+     "src-wiki-tregardt"
+    ],
+    "loc": [
+     29.9,
+     -23.05
+    ],
+    "record": "evt-1835-great-trek-tregardt"
+   },
+   {
+    "n": 3,
+    "date": "1836-10-16",
+    "title": "Vegkop",
+    "title_af": "Vegkop",
+    "text": "Potgieter's laager of 46 wagons beats off Mzilikazi's impi, but the trekkers lose nearly all their livestock.",
+    "text_af": "Potgieter se laer van 46 waens slaan Mzilikazi se impi af, maar die trekkers verloor byna al hul vee.",
+    "src": [
+     "src-samhs-vegkop-retief",
+     "src-wiki-vegkop"
+    ],
+    "loc": [
+     27.85,
+     -27.41
+    ],
+    "record": "evt-1836-vegkop"
+   },
+   {
+    "n": 4,
+    "date": "1837-01-17",
+    "title": "Mosega",
+    "title_af": "Mosega",
+    "text": "Potgieter and Maritz destroy Mosega; by November Mzilikazi has led the Ndebele north across the Limpopo.",
+    "text_af": "Potgieter en Maritz verwoes Mosega; teen November het Mzilikazi die Ndebele noord oor die Limpopo gelei.",
+    "src": [
+     "src-britannica-potgieter",
+     "src-historia-mzilikazi"
+    ],
+    "loc": [
+     26.08,
+     -25.62
+    ],
+    "record": "evt-1837-mosega"
+   },
+   {
+    "n": 5,
+    "date": "1837-02-02",
+    "title": "Retief's manifesto",
+    "title_af": "Retief se manifes",
+    "text": "Piet Retief publishes the trekkers' reasons for leaving in the Grahamstown Journal and sets out for the north.",
+    "text_af": "Piet Retief publiseer die trekkers se redes vir hul vertrek in die Grahamstown Journal en vertrek noord.",
+    "src": [
+     "src-britannica-retief",
+     "src-wiki-retief"
+    ],
+    "loc": [
+     26.5256,
+     -33.3106
+    ],
+    "record": "evt-1837-retief-manifesto"
+   },
+   {
+    "n": 6,
+    "date": "1838-02-06",
+    "title": "Death at uMgungundlovu",
+    "title_af": "Dood by uMgungundlovu",
+    "text": "After seeking land from Dingane, Retief and his party are killed; Zulu regiments then attack the trekker camps along the Bloukrans.",
+    "text_af": "Nadat hy grond by Dingane gevra het, word Retief en sy geselskap doodgemaak; Zoeloe-regimente val daarna die trekkerkampe langs die Bloukrans aan.",
+    "src": [
+     "src-britannica-retief",
+     "src-grobler-retief-2011"
+    ],
+    "loc": [
+     31.27,
+     -28.4269
+    ],
+    "record": "evt-1838-retief-killed"
+   },
+   {
+    "n": 7,
+    "date": "1838-04",
+    "title": "Delagoa Bay",
+    "title_af": "Delagoabaai",
+    "text": "Tregardt's starving, fever-stricken party reaches the Portuguese fort at Delagoa Bay; he dies there in October.",
+    "text_af": "Tregardt se uitgehongerde, koorsige geselskap bereik die Portugese fort by Delagoabaai; hy sterf daar in Oktober.",
+    "src": [
+     "src-wiki-tregardt"
+    ],
+    "loc": [
+     32.5732,
+     -25.9692
+    ],
+    "record": "evt-1838-tregardt-delagoa-bay"
+   },
+   {
+    "n": 8,
+    "date": "1838-12-09",
+    "title": "The Vow",
+    "title_af": "Die Gelofte",
+    "text": "Andries Pretorius's commando, led by Sarel Cilliers, vows to keep the day of victory holy if God grants it.",
+    "text_af": "Andries Pretorius se kommando, gelei deur Sarel Cilliers, belowe om die dag van oorwinning heilig te hou as God dit skenk.",
+    "src": [
+     "src-samhs-blood-river",
+     "src-wiki-day-of-vow"
+    ],
+    "loc": [
+     30.36,
+     -28.33
+    ],
+    "record": "evt-1838-the-vow"
+   },
+   {
+    "n": 9,
+    "date": "1838-12-16",
+    "title": "Ncome (Blood River)",
+    "title_af": "Ncome (Bloedrivier)",
+    "text": "The laager at the Ncome River defeats Dingane's army; thousands of Zulu warriors are killed.",
+    "text_af": "Die laer by die Ncomerivier verslaan Dingane se leër; duisende Zoeloekrygers word gedood.",
+    "src": [
+     "src-samhs-blood-river"
+    ],
+    "loc": [
+     30.54,
+     -28.105
+    ],
+    "record": "evt-1838-ncome"
+   },
+   {
+    "n": 10,
+    "date": "1842-05-23",
+    "title": "Congella",
+    "title_af": "Congella",
+    "text": "The trekkers' Republic of Natalia fights the British at Port Natal; Dick King rides for help, and Britain annexes Natal in 1843.",
+    "text_af": "Die trekkers se Republiek Natalia veg teen die Britte by Port Natal; Dick King ry om hulp, en Brittanje annekseer Natal in 1843.",
+    "src": [
+     "src-wiki-congella",
+     "src-wiki-dick-king"
+    ],
+    "loc": [
+     31.003,
+     -29.876
+    ],
+    "record": "evt-1842-congella"
+   },
+   {
+    "n": 11,
+    "date": "1852-01-17",
+    "title": "The Sand River Convention",
+    "title_af": "Die Sandrivier-konvensie",
+    "text": "Britain recognises the independence of the trekkers north of the Vaal: the birth of the South African Republic.",
+    "text_af": "Brittanje erken die onafhanklikheid van die trekkers noord van die Vaal: die geboorte van die Zuid-Afrikaansche Republiek.",
+    "src": [
+     "src-wiki-sand-river"
+    ],
+    "loc": [
+     27.1,
+     -28.15
+    ],
+    "record": "evt-1852-sand-river-convention"
+   },
+   {
+    "n": 12,
+    "date": "1854-02-23",
+    "title": "The Orange Free State",
+    "title_af": "Die Oranje-Vrystaat",
+    "text": "At Bloemfontein, Britain gives up the Orange River Sovereignty and recognises the Orange Free State.",
+    "text_af": "In Bloemfontein gee Brittanje die Oranjeriviersoewereiniteit prys en erken die Oranje-Vrystaat.",
+    "src": [
+     "src-wiki-orange-river-convention"
+    ],
+    "loc": [
+     26.2236,
+     -29.1186
+    ],
+    "record": "evt-1854-orange-river-convention"
+   }
+  ]
  }
 ]

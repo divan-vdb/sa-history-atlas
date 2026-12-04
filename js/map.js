@@ -3,7 +3,7 @@ import * as maplibregl from '../vendor/maplibre-gl/maplibre-gl.mjs';
 import { visualState } from './lifecycle.js';
 import { CAT_COLOR, INK, PAPER } from './config.js';
 import { t, tr, getLang, fmtRange } from './i18n.js';
-import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons } from './board.js';
+import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons, addBiomeTextures } from './board.js';
 import { initAnim, updateAnim } from './anim.js';
 import { initWorld, updateWorld, relabelWorld } from './world.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
@@ -59,6 +59,7 @@ function baseStyle(geo, texture) {
       texture: { type: 'image', url: texture.url, coordinates: texture.coordinates },
       dem: { type: 'raster-dem', tiles: [`${baseUrl()}geo/terrain/{z}/{x}/{y}.png`], tileSize: 256, encoding: 'terrarium', minzoom: 3, maxzoom: 8, bounds: TERRAIN_BOUNDS },
       trees: { type: 'geojson', data: texture.trees },
+      'biomes-hi': { type: 'geojson', data: `${baseUrl()}geo/biomes-hi.geojson` },
       places: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       records: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
     },
@@ -71,12 +72,17 @@ function baseStyle(geo, texture) {
           'fill-translate': ['interpolate', ['linear'], ['zoom'], 3, ['literal', [4, 9]], 5, ['literal', [8, 22]], 10, ['literal', [14, 44]]] } },
       ...walls,
       { id: 'board-base', type: 'fill', source: 'board', paint: { 'fill-color': '#b8a668' } },
-      { id: 'board-texture', type: 'raster', source: 'texture', paint: { 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
+      { id: 'board-texture', type: 'raster', source: 'texture', paint: { 'raster-fade-duration': 0, 'raster-resampling': 'linear',
+        'raster-opacity': ['interpolate', ['linear'], ['zoom'], 7, 1, 8.6, 0] } },
+      // close up, the biomes are filled with seamless textures that stay sharp at any zoom (owner, 4 Dec)
+      { id: 'board-texture-hi', type: 'fill', source: 'biomes-hi', minzoom: 6.8,
+        paint: { 'fill-pattern': ['concat', 'tex-', ['get', 'biome']], 'fill-antialias': false,
+          'fill-opacity': ['interpolate', ['linear'], ['zoom'], 6.8, 0, 8.2, 1] } },
       { id: 'relief-colour', type: 'color-relief', source: 'dem',
         paint: { 'color-relief-opacity': 0.9, 'color-relief-color': ['interpolate', ['linear'], ['elevation'],
           0, 'rgba(0,0,0,0)', 1700, 'rgba(0,0,0,0)', 2200, 'rgba(124,104,74,0.28)', 2700, 'rgba(118,102,84,0.5)', 3200, 'rgba(205,198,186,0.55)', 3500, 'rgba(240,238,232,0.7)'] } },
       { id: 'hillshade', type: 'hillshade', source: 'dem',
-        paint: { 'hillshade-method': 'multidirectional', 'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4, 1, 7, 0.8, 10, 0.55],
+        paint: { 'hillshade-method': 'multidirectional', 'hillshade-exaggeration': ['interpolate', ['linear'], ['zoom'], 4, 1, 7, 0.8, 10, 0.55, 12, 0.3, 15, 0.12], // elevation tiles stop at zoom 8: soften so close-ups stay crisp
           'hillshade-accent-color': '#5b4a2a',
           'hillshade-illumination-direction': [270, 315, 0, 360], 'hillshade-illumination-altitude': [30, 30, 30, 30],
           'hillshade-highlight-color': ['rgba(255,247,222,0.55)', 'rgba(255,247,222,0.6)', 'rgba(255,247,222,0.4)', 'rgba(255,247,222,0.3)'],
@@ -510,7 +516,7 @@ export async function initMap(container, geo, context) {
       fitBoundsOptions: { padding: narrow ? 10 : 30 },
       maxBounds: MAX_BOUNDS,
       minZoom: 3,
-      maxZoom: 16.5,
+      maxZoom: 18.2, // close enough to walk round the 3D replicas
       maxPitch: 60,
       attributionControl: false,
       renderWorldCopies: false,
@@ -521,10 +527,10 @@ export async function initMap(container, geo, context) {
     map.addControl(homeControl, 'top-right');
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left');
     map.addControl(new maplibregl.AttributionControl({ compact: true,
-      customAttribution: 'Natural Earth · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · MapLibre' }), 'bottom-right');
+      customAttribution: 'Natural Earth · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · Landmark outlines © OpenStreetMap contributors (ODbL) · MapLibre · three.js' }), 'bottom-right');
     map.on('error', (e) => console.warn('map:', e?.error?.message ?? e));
     map.once('load', () => {
-      addDecorIcons(map);
+      addDecorIcons(map); addBiomeTextures(map);
       map.addLayer({ id: 'trees', type: 'symbol', source: 'trees',
         layout: { 'icon-image': ['get', 'kind'], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true,
           'icon-pitch-alignment': 'viewport', 'symbol-z-order': 'viewport-y',

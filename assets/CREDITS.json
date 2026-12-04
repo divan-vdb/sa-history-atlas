@@ -95,6 +95,38 @@
       "licence": "CC BY-NC-SA 4.0 (SAHO's own content); archive items belong to their own rights holders and are only linked",
       "source_url": "https://www.sahistory.org.za/",
       "notes": "Fetched one request at a time by scripts/fetch-saho.py (GitHub Action). Every item is credited and links back to its SAHO page; shown as 'not yet verified'. SAHO was notified by the owner on 4 Dec 2026."
+    },
+    {
+      "path": "geo/footprints.geojson",
+      "title": "Outlines of landmarks for the 3D replicas (the Big Hole, the Voortrekker Monument and its laager wall, statues at the Union Buildings, and others)",
+      "author": "OpenStreetMap contributors",
+      "licence": "ODbL 1.0",
+      "source_url": "https://www.openstreetmap.org/copyright",
+      "notes": "Fetched with the Overpass API by .github/workflows/fetch-osm.yml (branch osm-raw) and built by scripts/build-footprints.py. Attribution is shown on the map and in the replica panel."
+    },
+    {
+      "path": "vendor/three/three.min.mjs",
+      "title": "three.js 0.187.0",
+      "author": "three.js authors",
+      "licence": "MIT",
+      "source_url": "https://github.com/mrdoob/three.js",
+      "notes": "Draws the 3D replicas; loaded only when one comes into view."
+    },
+    {
+      "path": "js/replicas.js",
+      "title": "3D replicas of landmarks (procedural models)",
+      "author": "SA History Atlas",
+      "licence": "Same as the atlas",
+      "source_url": "https://github.com/divan-vdb/sa-history-atlas",
+      "notes": "Illustrations built from published measurements, each cited in the replica panel; not surveys. Statues are stand-in figures, not portraits."
+    },
+    {
+      "path": "geo/biomes-hi.geojson",
+      "title": "Biome polygons cut to the board, for the sharp close-up textures",
+      "author": "Dinerstein et al. (RESOLVE Ecoregions 2017)",
+      "licence": "CC BY 4.0",
+      "source_url": "https://ecoregions.appspot.com/",
+      "notes": "Built by scripts/build-biomes-hi.py from geo/biomes.geojson; textures drawn in js/board.js."
     }
   ]
 }

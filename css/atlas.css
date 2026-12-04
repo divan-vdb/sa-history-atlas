@@ -710,3 +710,24 @@ body.battle-mode .insight, body.story-mode .insight { display: none; }
 .btn-play:hover { background: rgba(224,53,43,0.5) !important; }
 body.battle-sim .hud-battle { border-color: #e0352b; box-shadow: 0 0 0 1px #000, 0 0 24px rgba(224,53,43,0.45); }
 @media (max-width: 760px) { .hud-battle .hb-play-l { display: none; } .hud-battle .hb-play { padding: 6px 9px; } }
+
+/* 3D replicas (owner, 4 Dec 2026) */
+.replica-chip { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 6; display: flex; align-items: center; gap: 8px;
+  max-width: min(92%, 760px); padding: 6px 8px 6px 6px; border-radius: 999px; background: rgba(22, 17, 10, 0.88); color: #f3e7c8;
+  font: 600 12.5px/1.2 var(--font-ui, system-ui); box-shadow: 0 4px 14px rgba(0,0,0,.35); border: 1px solid rgba(214, 178, 90, .45); }
+.replica-chip[hidden], .replica-pop[hidden] { display: none; }
+.replica-chip .rc-names { font-weight: 500; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.replica-chip .rc-label { color: #d9c08a; white-space: nowrap; }
+.rc-badge { display: inline-grid; place-items: center; min-width: 26px; height: 20px; padding: 0 5px; border-radius: 999px; background: #d6a73c; color: #1a1209;
+  font: 800 11px/1 var(--font-ui, system-ui); letter-spacing: .04em; }
+.replica-chip .rc-how { margin-left: 4px; border: 1px solid rgba(214,178,90,.6); background: transparent; color: #f3d98f; border-radius: 999px; padding: 4px 10px; font: inherit; cursor: pointer; white-space: nowrap; }
+.replica-chip .rc-how:hover, .replica-chip .rc-how:focus-visible { background: rgba(214,178,90,.18); }
+.replica-pop { position: absolute; left: 50%; bottom: 58px; transform: translateX(-50%); z-index: 7; width: min(92%, 560px); max-height: 52vh; overflow: auto;
+  padding: 14px 16px; border-radius: 10px; background: rgba(250, 244, 230, 0.97); color: #2a2014; box-shadow: 0 8px 26px rgba(0,0,0,.35); font: 13.5px/1.45 var(--font-body, Georgia, serif); }
+.replica-pop h4 { margin: 0 0 6px; font: 700 14px/1.2 var(--font-ui, system-ui); letter-spacing: .02em; }
+.replica-pop .rc-note, .replica-pop .rc-osm { margin: 0 0 10px; color: #6a5636; font-size: 12.5px; }
+.replica-pop .rc-model ul { margin: 4px 0 10px 18px; padding: 0; }
+.replica-pop a { color: #8a4b12; }
+.replica-cta { margin: 10px 0 4px; }
+.btn-replica { display: inline-flex; align-items: center; gap: 8px; }
+@media (max-width: 640px) { .replica-chip .rc-label { display: none; } .replica-chip { bottom: 8px; } }

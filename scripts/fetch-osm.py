@@ -36,7 +36,7 @@ KEYS = ['["building"]', '["historic"]', '["barrier"="wall"]', '["landuse"~"quarr
 
 def query(lat, lng, r):
     parts = "".join(f"nwr(around:{r},{lat},{lng}){k};" for k in KEYS)
-    q = f"[out:json][timeout:50];({parts});out geom tags;"
+    q = f"[out:json][timeout:50];({parts});out geom;"   # full verbosity, so relations (the Castle) come with their members
     data = urllib.parse.urlencode({"data": q}).encode()
     for attempt in range(8):
         api = APIS[attempt % len(APIS)]

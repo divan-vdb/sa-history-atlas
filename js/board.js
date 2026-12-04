@@ -371,3 +371,64 @@ export function addPlaceIcons(map) {
     g.strokeStyle = '#3d3220'; g.lineWidth = 2; g.beginPath(); g.arc(8, 8, 4.2, 0, Math.PI * 2); g.stroke();
   }), { pixelRatio: 2 });
 }
+
+// ---------------------------------------------------------------- close-up textures (owner, 4 Dec 2026)
+// The painted board texture is one picture of the whole country (about 1 km a pixel), so it blurs when
+// the viewer zooms in. From zoom 7 it hands over to the biome polygons filled with seamless, repeating
+// textures drawn here, which repeat at screen scale and stay sharp at any zoom.
+
+/** Tileable value noise on a size×size grid with `cells` cells across (wraps at the edges). */
+function tileNoise(size, cells, rand) {
+  const g = new Float32Array(cells * cells).map(() => rand());
+  const out = new Float32Array(size * size);
+  const sm = (t) => t * t * (3 - 2 * t);
+  for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
+    const fx = (x / size) * cells, fy = (y / size) * cells;
+    const x0 = Math.floor(fx), y0 = Math.floor(fy), tx = sm(fx - x0), ty = sm(fy - y0);
+    const a = g[(y0 % cells) * cells + (x0 % cells)], b = g[(y0 % cells) * cells + ((x0 + 1) % cells)];
+    const c = g[((y0 + 1) % cells) * cells + (x0 % cells)], d = g[((y0 + 1) % cells) * cells + ((x0 + 1) % cells)];
+    out[y * size + x] = (a + (b - a) * tx) * (1 - ty) + (c + (d - c) * tx) * ty;
+  }
+  return out;
+}
+
+function hexRgb(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+
+/** One seamless 256×256 texture per biome: soil and grass patches, grain, and marks that suit the biome. */
+export function addBiomeTextures(map) {
+  const S = 256;
+  for (const [id, b] of Object.entries(BIOMES)) {
+    if (map.hasImage(`tex-${id}`)) continue;
+    const rand = rng(id.length * 977 + id.charCodeAt(0));
+    const [r0, g0, b0] = hexRgb(b.colour);
+    const n1 = tileNoise(S, 4, rand), n2 = tileNoise(S, 16, rand), n3 = tileNoise(S, 64, rand);
+    const c = document.createElement('canvas'); c.width = S; c.height = S;
+    const g = c.getContext('2d');
+    const img = g.createImageData(S, S), d = img.data;
+    for (let p = 0, k = 0; p < S * S; p++, k += 4) {
+      const lift = 1 + (n1[p] - 0.5) * 0.2 + (n2[p] - 0.5) * 0.13 + (n3[p] - 0.5) * 0.09 + (rand() - 0.5) * 0.05;
+      let r = r0 * lift, gg = g0 * lift, bb = b0 * lift;
+      if (n3[p] > 0.74 && b.veg > 0.3) { r *= 0.84; gg *= 0.92; bb *= 0.8; }           // darker vegetation flecks
+      if (n2[p] > 0.7 && b.veg < 0.2) { r *= 1.06; gg *= 1.05; bb *= 1.03; }            // pale sand where it is dry
+      d[k] = r; d[k + 1] = gg; d[k + 2] = bb; d[k + 3] = 255;
+    }
+    g.putImageData(img, 0, 0);
+    // small marks, drawn wrapped so the tile repeats without seams
+    const marks = Math.round(60 + b.veg * 160);
+    const wrap = (fn, x, y) => { for (const dx of [-S, 0, S]) for (const dy of [-S, 0, S]) fn(x + dx, y + dy); };
+    for (let i = 0; i < marks; i++) {
+      const x = rand() * S, y = rand() * S, s = 0.6 + rand() * 0.9;
+      if (b.veg >= 0.55) {        // bush and tree clumps seen from above
+        const col = `rgba(${Math.round(r0 * 0.55)},${Math.round(g0 * 0.7)},${Math.round(b0 * 0.45)},${0.35 + rand() * 0.25})`;
+        wrap((X, Y) => { g.fillStyle = col; g.beginPath(); g.arc(X, Y, 2.2 * s, 0, Math.PI * 2); g.arc(X + 2.4 * s, Y + 0.8 * s, 1.7 * s, 0, Math.PI * 2); g.fill(); }, x, y);
+      } else if (b.veg >= 0.2) {  // grass tufts
+        const col = `rgba(${Math.round(r0 * 0.62)},${Math.round(g0 * 0.75)},${Math.round(b0 * 0.5)},${0.3 + rand() * 0.25})`;
+        wrap((X, Y) => { g.strokeStyle = col; g.lineWidth = 0.9; g.beginPath(); g.moveTo(X - 2 * s, Y + 2 * s); g.lineTo(X - 0.5 * s, Y - 2.5 * s); g.moveTo(X, Y + 2 * s); g.lineTo(X + 0.3 * s, Y - 3 * s); g.moveTo(X + 2 * s, Y + 2 * s); g.lineTo(X + 1 * s, Y - 2 * s); g.stroke(); }, x, y);
+      } else {                    // karoo bushes and pebbles
+        const col = rand() < 0.5 ? `rgba(${Math.round(r0 * 0.66)},${Math.round(g0 * 0.66)},${Math.round(b0 * 0.55)},0.45)` : `rgba(255,248,230,0.35)`;
+        wrap((X, Y) => { g.fillStyle = col; g.beginPath(); g.arc(X, Y, 1.1 * s, 0, Math.PI * 2); g.fill(); }, x, y);
+      }
+    }
+    map.addImage(`tex-${id}`, g.getImageData(0, 0, S, S), { pixelRatio: 2 });
+  }
+}

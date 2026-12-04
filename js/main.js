@@ -4,6 +4,7 @@ import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
 import * as insight from './insight.js';
+import * as replicas from './replicas.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
@@ -15,6 +16,7 @@ import * as battle from './battle.js';
 import * as sound from './sound.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
 let ctxRef = null; // the panel callbacks, also used by the storyline bar
+let replicaUi = null; // the 3D replica chip (relabelled on language change)
 
 const topojson = window.topojson;
 const REC_ID = /^(evt|pol|site|per|app|plc|law|sym|clm|rte|off|auto)-[a-z0-9-]+$/;
@@ -221,7 +223,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld(); story.relabelStory(); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
+  relabelWorld(); story.relabelStory(); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -300,6 +302,8 @@ async function boot() {
     getMedia: (id) => db.media?.[id] ?? null,
     onBattle: (rec, act, n) => { if (act === 'play') { insight.hide(); battle.play(rec); return; } if (act === 'enter') { insight.hide(); battle.enter(rec); return; } else if (act === 'leave') battle.leave(); else if (act === 'phase') { if (!battle.currentPhase()) battle.enter(rec); battle.setPhase(n); } },
     sfx: (name) => sound.sfx(name),
+    hasReplica: (id) => !!replicas.replicaFor(id),
+    onReplica: (rec) => { insight.hide(); if (window.matchMedia('(max-width: 760px)').matches) closePanel(); replicas.viewReplica(rec.id); }, // on phones the sheet would hide it
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),
     permalink,
@@ -384,6 +388,7 @@ async function boot() {
   });
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
+  replicaUi = replicas.initReplicas(mapView.getMap(), document.querySelector('.stage'), { t: (k, fb) => { const v = t(k); return v === k ? fb : v; }, getLang: () => state.lang });
   story.initStory(mapView.getMap(), document.querySelector('.stage'), (n) => {
     const a = story.activeStory(); if (!a) return;
     if (n < 0) { story.hideStory(); closePanel(); refresh(); return; }

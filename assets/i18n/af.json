@@ -562,5 +562,14 @@
     "phase_construction": "Gebou",
     "phase_renamed": "Hernoem",
     "state_museum": "Museum"
+  },
+  "replica": {
+    "label": "Replika (illustrasie):",
+    "how_short": "Hoe dit gemaak is",
+    "how": "Hoe hierdie replikas gemaak is",
+    "note": "Illustrasies gebou volgens gepubliseerde afmetings en, waar beskikbaar, werklike buitelyne van OpenStreetMap. Besonderhede is vereenvoudig; standbeelde is plekhouerfigure, nie portrette nie.",
+    "source": "bron",
+    "osm": "Buitelyne © OpenStreetMap-bydraers (ODbL)",
+    "view": "Bekyk die 3D-replika"
   }
 }
