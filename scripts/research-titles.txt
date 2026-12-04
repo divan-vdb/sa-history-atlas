@@ -1,0 +1,129 @@
+# Wikipedia pages to read for the next content batches (one title per line; "af:" for Afrikaans Wikipedia).
+# Fetched by .github/workflows/fetch-wiki-titles.yml into branch wiki-raw-titles. Research input only.
+# VOC era (owner, 4 Dec 2026: "the VOC era and key figures feel underwhelming")
+Zacharias Wagenaer
+Simon van der Stel
+Willem Adriaan van der Stel
+Ryk Tulbagh
+Krotoa
+Autshumao
+Doman (Khoikhoi)
+Free burgher
+Slavery in South Africa
+Adam Tas
+Battle of Muizenberg
+Cape Colony
+Company's Garden
+Groote Kerk
+Van Riebeeck's Hedge
+Wynberg Hill
+Gonnema
+Stellenbosch
+Graaff-Reinet
+Swellendam
+Cape Malays
+Tuan Guru
+Slave Lodge
+Hendrik Biebouw
+Constantia, Cape Town
+Groot Constantia
+Willem Barentsz Wijlant
+Joan Gideon Loten
+Abraham Bogaert
+Jan de la Fontaine
+Hendrik Swellengrebel
+Joachim van Plettenberg
+Pieter Gysbert Noodt
+Rijk Tulbagh
+Cornelis Jacob van de Graaff
+Gilbert de Fontaine
+Abraham Gabbema
+Pieter van Meerhof
+Eva (Krotoa)
+Hottentot Holland
+Huguenot Monument
+Le Roux
+Tulbagh earthquake
+Sheikh Yusuf
+1713 smallpox epidemic
+Cape Patriots
+Graaff-Reinet Republic
+Swellendam Republic
+# frontier, commandos, settlers
+Cape Frontier Wars
+Slachter's Nek Rebellion
+Commando
+Trekboer
+1820 Settlers National Monument
+Grahamstown
+Makhanda
+Bathurst, Eastern Cape
+Thomas Pringle
+German settlers in South Africa
+Port Elizabeth
+Rufane Donkin
+Lord Charles Somerset
+Ordinance 50
+Hintsa
+War of the Axe
+Xhosa cattle-killing movement
+Mfengu
+Kat River Settlement
+Andries Botha
+Harry Smith (British Army officer)
+Benjamin d'Urban
+Queen Adelaide Province
+# Great Trek
+Voortrekkers
+Hans van Rensburg
+Louis Tregardt
+Battle of Vegkop
+Thaba Nchu
+Mzilikazi
+Battle of Mosega
+Kapain
+Retief Manifesto
+Sarel Cilliers
+Karel Landman
+Anna Steenkamp
+Erasmus Smit
+Day of the Vow
+Church of the Vow
+Symbolic Ox Wagon Trek
+Thirstland Trek
+Schoemansdal
+Ohrigstad
+Battle of Boomplaats
+Bloemfontein Convention
+Sand River Convention
+Andries Pretorius
+Marthinus Wessel Pretorius
+Johannes Uys
+Dirkie Uys
+Battle of Congella
+Siege of Durban
+Dick King
+Port Natal
+Bloukrans Monument
+Blood River Monument
+Ncome Museum
+Voortrekker Monument
+Union Buildings
+Afrikaans Language Monument
+Freedom Park (South Africa)
+Rhodes Memorial
+Hector Pieterson Memorial
+1820 Settlers
+af:Voortrekkermonument
+af:Uniegebou
+af:Groot Trek
+af:Kommandostelsel
+af:Vegkop
+af:Simon van der Stel
+af:Willem Adriaan van der Stel
+af:Ryk Tulbagh
+af:Krotoa
+af:Adam Tas
+af:Slag van Muizenberg
+af:Vrybooier
+af:Taalmonument
