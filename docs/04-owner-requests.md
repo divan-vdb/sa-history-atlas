@@ -14,11 +14,15 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Pins placed correctly in relation to areas, regions and provinces | ✅ D22: all 72 pins checked against province and country polygons and the nearest towns; 3 fixed (Lodge De Goede Hoop, Blombos, coelacanth). Re-run `scripts/check-locations.py` after every data batch | `docs/location-check.md` |
+| Whole South Africa visible first; zooming in (at the cursor or on a pin) shows provinces, then cities, then towns | ✅ D22: whole-country fit on any screen, ⌂ button, province names fade in, 1,614 towns and cities by zoom, each from its founding year under its name at the time; double-click a pin to zoom in on it | `js/map.js`, `geo/places.geojson`, `scripts/build-places.py` |
+| Use SANBI vegetation and water-source maps | 🔎 Their terms forbid redistribution on a website without permission: owner to email Vegmap@sanbi.org.za (draft supplied). Meanwhile the board uses RESOLVE Ecoregions 2017 (CC BY 4.0), D23 | `geo/biomes.geojson` |
+| GitHub Pages | ✅ live at https://divan-vdb.github.io/sa-history-atlas/ (owner, 4 Dec) | |
 | No autoplay; viewer has full control | ✅ D19: opens paused; nothing plays, flies or loops on its own; ceremony pulses stop after ~4 s | `js/timeline.js`, `js/map.js` |
 | Elements animate when triggered while scrubbing: dams fill with water, roads draw, etc. | ✅ D20 first version: Gariep and Vaal dams fill, the N1 draws across the 1970s, events flash as the viewer passes them (by category); respects reduced-motion | `js/anim.js`, `geo/anim.geojson`, `scripts/build-anim.py` |
 | Categorised events: warfare, political, infrastructure | ✅ D21: categories relabelled and added (see plan §9) | `js/config.js`, `assets/i18n/` |
 | Board look: extruded, textured, true shape, provinces | ✅ D17 (S1) | `js/board.js` |
-| Textures true to South Africa, mountain ranges especially | ✅ real relief from elevation tiles; ⏳ biome colours still approximate until the SANBI layer is supplied (owner) | `geo/terrain/` |
+| Textures true to South Africa, mountain ranges especially | ✅ real relief from elevation tiles; ✅ biome colours now follow real boundaries (RESOLVE Ecoregions 2017, D23); SANBI's own map if they give permission | `geo/terrain/` |
 | More animations: railways laying track, battles with unit movements, trek routes moving, cities growing | 📋 S12 (trek routes), S13–S14 (railways, battles), S20b (all dams and passes) | |
 
 ## People named by the owner
@@ -98,3 +102,6 @@
 9. 16:59 · Serial killers; Australian commanders in the Boer War; the Springboks (first mention, first match, world titles, Francois Pienaar); all notable public figures.
 10. 17:01 · Meetings and pacts; the oldest Afrikaans surname; leave no stone unturned; Riaan Cruywagen (first appearance, last broadcast).
 11. 4 Dec, 05:26 · First official police force; first Black doctor; the Rooivalk; the Casspir; first freemasons; Joe Slovo; Chris Hani; ANC members in exile in other African countries; earliest recorded treason and murder cases; floods and natural disasters; bombings; Ponte Tower; who built the Kruger National Park; earliest South African figure famous overseas; famous writers; Breyten Breytenbach and his exile; legends and myths (Wolraad Woltemade); the Groote Schuur heart transplant; the uniqueness of rooibos.
+12. 4 Dec, 06:10 · Pins placed correctly in relation to areas, regions and provinces; whole South Africa visible; zooming in on the cursor or a pin shows provinces, towns and cities.
+13. 4 Dec, 06:27 · GitHub Pages: settings showed Verified Domains (account settings, not the repo's); step-by-step instructions given; Pages now live.
+14. 4 Dec, 06:35 · Can SANBI's vegetation, map collection and water-source viewers be used? (Not without SANBI's permission; open alternative used for now.)
