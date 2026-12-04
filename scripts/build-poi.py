@@ -59,15 +59,30 @@ def main():
     def km(a, b):
         return math.hypot((a[0] - b[0]) * 111 * math.cos(math.radians(a[1])), (a[1] - b[1]) * 111)
 
+    def clean(meta):
+        m = dict(meta)
+        m["thumb"] = (m.get("thumb") or "").split("?")[0]
+        a = (m.get("author") or "").strip()
+        h = len(a) // 2
+        if a and len(a) % 2 == 0 and a[:h] == a[h:]: a = a[:h]  # "Unknown authorUnknown author"
+        m["author"] = a
+        return m
+
     def usable(meta):
         return meta and meta.get("thumb") and not meta.get("depicts_human") and FREE.search(meta.get("licence") or "") and (meta.get("mime") or "").startswith("image/")
 
     feats, texts, dropped = [], {}, {"outside": 0, "duplicate": 0, "nocoord": 0}
+    dup_images = {}  # record id -> Commons file of the Wikidata item about the same article
+    rec_by_title = {r["title"]: r["id"] for r in recs if r.get("title")}
+    SENSITIVE = {"evt-1960-sharpeville"}  # no images of the killings themselves
     for it in items:
         m = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", it.get("coord") or "")
         if not m: dropped["nocoord"] += 1; continue
         lng, lat = float(m.group(1)), float(m.group(2))
         if not board.contains(Point(lng, lat)): dropped["outside"] += 1; continue
+        # the same Wikipedia article as an atlas record: its image can illustrate the record
+        rid = rec_by_title.get((it.get("en") or "").replace("_", " "))
+        if rid and it.get("image"): dup_images.setdefault(rid, it["image"])
         kind = next((k for k in PRIORITY if k in it["kinds"]), it["kinds"][0])
         en = sum_by.get(("en", it["en"])) if it.get("en") else None
         af = sum_by.get(("af", it["af"])) if it.get("af") else None
@@ -76,8 +91,10 @@ def main():
         name_af = (af or {}).get("display") or it.get("af_label") or ""
         # drop if an atlas record covers the same thing
         nw = words(name)
-        if any(km((lng, lat), (r["loc"]["lng"], r["loc"]["lat"])) < 3 and nw & (words(r.get("title")) | {w for a in r.get("alt_titles", []) for w in words(a)}) for r in records):
-            dropped["duplicate"] += 1; continue
+        dup = next((r for r in records if km((lng, lat), (r["loc"]["lng"], r["loc"]["lat"])) < 3 and nw & (words(r.get("title")) | {w for a in r.get("alt_titles", []) for w in words(a)})), None)
+        if dup:
+            dropped["duplicate"] += 1
+            continue
         years = sorted(y for y in (year_of(d) for d in it.get("dates", [])) if y is not None and y <= 2023)
         year = years[0] if years else None
         props = {"qid": it["qid"], "name": name, "kind": kind, "cat": CAT.get(kind, "landmarks"), "sort": -int(it.get("sl", 0))}
@@ -91,6 +108,7 @@ def main():
         if af and af.get("url"): tx["url_af"] = af["url"]
         meta = img_by.get(it.get("image"))
         if usable(meta):
+            meta = clean(meta)
             tx.update({"thumb": meta["thumb"], "img_page": meta["page"], "img_author": meta.get("author") or "", "img_licence": meta.get("licence") or ""})
         texts[it["qid"]] = tx
 
@@ -98,10 +116,22 @@ def main():
     (ROOT / "geo/poi.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "Wikidata (CC0), Wikipedia (CC BY-SA 4.0); unverified starting map (plan D7)", "features": feats}, ensure_ascii=False, separators=(",", ":")) + "\n")
     (ROOT / "data/poi-text.json").write_text(json.dumps(texts, ensure_ascii=False, separators=(",", ":")) + "\n")
 
+    # names of the people linked to each record: an image named after one of them is a portrait, not used
+    people = {r["id"]: r for fn in idx["files"] for r in json.load(open(ROOT / "data" / fn)) if r.get("kind") == "person"}
+    allrecs = {r["id"]: r for fn in idx["files"] for r in json.load(open(ROOT / "data" / fn))}
+    common = {"battle", "south", "african", "cape", "town", "river", "great", "king", "queen", "general", "chief"}
+    pnames = {w.lower() for pr in people.values() for w in re.findall(r"[A-Za-zÀ-ÿ]{4,}", pr["title"] + " " + " ".join(pr.get("alt_titles", []))) if w.lower() not in common}
+    def person_words(rid):
+        return pnames
     media = {}
+    recs = list(recs) + [{"id": rid, "image": f} for rid, f in dup_images.items() if rid not in {x["id"] for x in recs if img_by.get(x.get("image"))}]
     for r in recs:
+        if r["id"] in media or r["id"] in SENSITIVE: continue
         meta = img_by.get(r.get("image"))
+        if meta and any(w in meta["file"].lower() for w in person_words(r["id"])) and allrecs.get(r["id"], {}).get("kind") != "site":
+            continue  # likely a portrait of a person
         if usable(meta):
+            meta = clean(meta)
             media[r["id"]] = {"thumb": meta["thumb"], "page": meta["page"], "author": meta.get("author") or "", "licence": meta.get("licence") or "", "file": meta["file"]}
     (ROOT / "data/media.json").write_text(json.dumps(media, ensure_ascii=False, indent=1) + "\n")
 

@@ -119,7 +119,57 @@ def ncome():
     return F
 
 
-BATTLES = {"evt-1838-ncome": ncome}
+# ---------------------------------------------------------------- Blaauwberg, 8 January 1806
+# After W. Steenkamp and A. Gordon, Military History Journal 13(4) (2005), and the Highlanders' Museum:
+# the British landed at Losperd's Bay to the north-west and took the heights of Blaauwberg; Janssens
+# formed a line on the plain below with his left on the Kleinberg; after about two hours he withdrew
+# about 4 km to his camp at Rietvlei. The exact lines are known only from rough sketch maps, so this
+# is a schematic layout, kept east of the present coastline.
+def blaauwberg():
+    o = (18.4656, -33.7561)
+    F = []
+    add = lambda *a, **k: F.append(feat(o, *a, **k))
+    add("Polygon", [(-900, -3600), (5200, -3600), (5200, 3400), (-900, 3400)], role="canvas")
+    for gx in range(-500, 5201, 500): add("LineString", [(gx, -3600), (gx, 3400)], role="grid")
+    for gy in range(-3500, 3401, 500): add("LineString", [(-900, gy), (5200, gy)], role="grid")
+    add("Polygon", [(1200, 900), (2300, 800), (3300, 1300), (3100, 2300), (1900, 2500), (1100, 1800)], role="hill", name="Heights of Blaauwberg", name_af="Blaauwberg-hoogtes")
+    add("Polygon", arc(250, 50, 260, 0, 360), role="hill", name="Kleinberg", name_af="Kleinberg")
+    add("Polygon", [(2600, -3550), (3700, -3500), (3900, -3050), (2900, -2950)], role="marsh", name="Rietvlei (Janssens's camp)", name_af="Rietvlei (Janssens se kamp)")
+    add("Point", (-450, 3050), role="label", name="From Losperd's Bay (Melkbosstrand)", name_af="Van Losperdsbaai (Melkbosstrand)")
+    add("Point", (4500, -500), role="label", name="Bloubergsvlei farm: hospital for both sides", name_af="Bloubergsvlei-plaas: hospitaal vir albei kante")
+    add("Point", (1600, -3300), role="label", name="To Cape Town (about 20 km)", name_af="Na Kaapstad (sowat 20 km)")
+    add("Point", (2600, 300), role="label", name="Sandy plain with dunes and bush", name_af="Sanderige vlakte met duine en bosse")
+    # phase 1: landing, march over the dunes; Batavian march from Rietvlei
+    add("LineString", smooth([(-600, 3300), (100, 2700), (700, 2100), (1300, 1500)]), role="move", side="a", phase=1, name="British march from the landing", name_af="Britse opmars van die landing af")
+    add("LineString", smooth([(3100, -3100), (2600, -2200), (1800, -1200), (1500, -700)]), role="move", side="b", phase=1, name="Batavian army marches from Rietvlei", name_af="Bataafse leër marsjeer van Rietvlei af")
+    add("Polygon", [(900, 1050), (1250, 1050), (1250, 1600), (900, 1600)], role="force", side="a", phase=1, name="Right brigade (24th, 59th, 83rd)", name_af="Regterbrigade (24ste, 59ste, 83ste)")
+    add("Polygon", [(1650, 1050), (2000, 1050), (2000, 1600), (1650, 1600)], role="force", side="a", phase=1, name="Highland Brigade (71st, 72nd, 93rd)", name_af="Hooglandbrigade (71ste, 72ste, 93ste)")
+    # phase 2: the Batavian line, the attack on the Kleinberg, the guns
+    add("Polygon", [(550, -560), (1250, -560), (1250, -380), (550, -380)], role="force", side="b", phase=2, name="22nd battalion (left wing)", name_af="22ste bataljon (linkervleuel)")
+    add("Polygon", [(1350, -560), (1900, -560), (1900, -380), (1350, -380)], role="force", side="b", phase=2, name="Waldeck battalion (centre)", name_af="Waldeck-bataljon (middel)")
+    add("Polygon", [(2000, -560), (2700, -560), (2700, -380), (2000, -380)], role="force", side="b", phase=2, name="French sailors, riflemen, Hottentot Light Infantry", name_af="Franse matrose, skutters, Hottentot-ligte infanterie")
+    add("Polygon", arc(250, 50, 170, 0, 360, 16), role="force", side="b", phase=2, name="Burghers and dragoons", name_af="Burgers en dragonders")
+    add("Point", (1500, -330), role="gun", side="b", name="Javanese artillery", name_af="Javaanse artillerie", phase=2)
+    add("Point", (1850, -330), role="gun", side="b", phase=2)
+    add("Point", (1450, 1000), role="gun", side="a", phase=2)
+    add("LineString", smooth([(1000, 1000), (800, 600), (500, 280)]), role="move", side="a", phase=2, name="Attack on the Kleinberg", name_af="Aanval op die Kleinberg")
+    add("LineString", [(1450, 1000), (1650, -360)], role="fire", side="a", phase=2, name="Artillery duel", name_af="Kanonduel")
+    add("LineString", [(1500, -330), (1500, 950)], role="fire", side="b", phase=2)
+    # phase 3: the Highland charge; the Waldeckers break
+    add("LineString", smooth([(1700, 1000), (1650, 500), (1600, -330)]), role="move", side="a", phase=3, name="Highland charge", name_af="Hooglanderstorm")
+    add("LineString", smooth([(1950, 1000), (1900, 400), (1800, -330)]), role="move", side="a", phase=3)
+    add("LineString", smooth([(1620, -600), (1700, -1100), (1900, -1700)]), role="move", side="b", phase=3, name="Waldeckers break and run", name_af="Waldeckers breek en vlug")
+    # phase 4: the line gives way; the rearguard holds
+    add("LineString", smooth([(900, -600), (1100, -1200), (1500, -1800)]), role="move", side="b", phase=4, name="22nd falls back", name_af="22ste val terug")
+    add("LineString", smooth([(1100, 900), (1150, 200), (1250, -400)]), role="move", side="a", phase=4)
+    add("Polygon", [(1400, -1500), (3000, -1500), (3000, -1250), (1400, -1250)], role="force", side="b", phase=4, name="Rearguard: Hottentot Light Infantry, burghers, horse artillery", name_af="Agterhoede: Hottentot-ligte infanterie, burgers, perde-artillerie")
+    # phase 5: withdrawal to Rietvlei
+    add("LineString", smooth([(2000, -1500), (2400, -2200), (2900, -2900)]), role="move", side="b", phase=5, name="Withdrawal to Rietvlei (about 4 km)", name_af="Terugtog na Rietvlei (sowat 4 km)")
+    add("Point", (1700, -700), role="label", side="a", phase=5, name="British too exhausted to pursue closely", name_af="Britte te uitgeput om kort agterna te volg")
+    return F
+
+
+BATTLES = {"evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg}
 
 
 def main():

@@ -147,6 +147,13 @@ function addArrowheads(fc) {
     const bearing = (Math.atan2((b[0] - a[0]) * k, b[1] - a[1]) * 180) / Math.PI;
     heads.push({ type: 'Feature', geometry: { type: 'Point', coordinates: b }, properties: { ...f.properties, role: f.properties.role === 'fire' ? 'fire-head' : 'arrow', bearing, name: '' } });
   }
+  // one label point per named area (polygon labels would repeat across tile edges)
+  for (const f of fc.features) {
+    if (f.geometry.type !== 'Polygon' || !f.properties.name) continue;
+    const ring = f.geometry.coordinates[0];
+    const c = ring.reduce((a, p) => [a[0] + p[0] / ring.length, a[1] + p[1] / ring.length], [0, 0]);
+    heads.push({ type: 'Feature', geometry: { type: 'Point', coordinates: c }, properties: { ...f.properties, labelFor: f.properties.role, role: 'area-label' } });
+  }
   fc.features.push(...heads);
 }
 
@@ -189,10 +196,10 @@ function addLayers(r) {
   add({ id: 'battle-fords', type: 'symbol', filter: role('ford'),
     layout: { 'icon-image': 'battle-ford', 'icon-allow-overlap': true, 'icon-size': 0.8, 'text-field': ['get', getLangField()], 'text-font': ['Open Sans Italic'], 'text-size': 12, 'text-offset': [0, 1.1], 'text-anchor': 'top', 'text-optional': true },
     paint: { 'icon-color': '#1f5f8f', 'text-color': '#1f4f78', 'text-halo-color': '#f2e8cf', 'text-halo-width': 1.4 } });
-  add({ id: 'battle-labels', type: 'symbol', filter: ['all', role('label', 'force', 'hill', 'marsh', 'reeds', 'laager'), ['!=', ['get', 'name'], '']],
-    layout: { 'text-field': ['get', getLangField()], 'text-font': ['case', ['in', ['get', 'role'], ['literal', ['force', 'laager']]], ['literal', ['Open Sans Semibold']], ['literal', ['Open Sans Italic']]],
+  add({ id: 'battle-labels', type: 'symbol', filter: ['all', role('label', 'area-label'), ['!=', ['get', 'name'], '']],
+    layout: { 'text-field': ['get', getLangField()], 'text-font': ['case', ['in', ['get', 'labelFor'], ['literal', ['force', 'laager']]], ['literal', ['Open Sans Semibold']], ['literal', ['Open Sans Italic']]],
       'text-size': ['interpolate', ['linear'], ['zoom'], 12, 11, 16, 16], 'text-max-width': 10, 'text-padding': 2 },
-    paint: { 'text-color': ['case', ['in', ['get', 'role'], ['literal', ['force', 'laager']]], ['match', ['get', 'side'], 'a', '#173a6b', 'b', '#7a2214', '#3d2f1e'], '#4a3a22'],
+    paint: { 'text-color': ['case', ['in', ['get', 'labelFor'], ['literal', ['force', 'laager']]], ['match', ['get', 'side'], 'a', '#173a6b', 'b', '#7a2214', '#3d2f1e'], '#4a3a22'],
       'text-halo-color': '#f2e8cf', 'text-halo-width': 1.8 } });
   add({ id: 'battle-line-labels', type: 'symbol', filter: ['all', role('water', 'donga', 'ridge', 'move', 'fire'), ['!=', ['get', 'name'], '']],
     layout: { 'symbol-placement': 'line-center', 'text-field': ['get', getLangField()], 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 12, 11, 16, 15], 'text-offset': [0, -0.9], 'text-keep-upright': true },
@@ -221,7 +228,7 @@ function applyPhase() {
   filt('battle-force', roleF('force')); filt('battle-force-edge', roleF('force'));
   filt('battle-move', roleF('move')); filt('battle-move-casing', roleF('move')); filt('battle-fire', roleF('fire'));
   filt('battle-arrows', roleF('arrow', 'fire-head'));
-  filt('battle-labels', ['all', roleF('label', 'force', 'hill', 'marsh', 'reeds', 'laager'), ['!=', ['get', 'name'], '']]);
+  filt('battle-labels', ['all', roleF('label', 'area-label'), ['!=', ['get', 'name'], '']]);
   filt('battle-line-labels', ['all', roleF('water', 'donga', 'ridge', 'move', 'fire'), ['!=', ['get', 'name'], '']]);
   map.setPaintProperty('battle-move', 'line-opacity', op(1, 0.3, 0.75));
   map.setPaintProperty('battle-move-casing', 'line-opacity', op(0.55, 0.15, 0.4));

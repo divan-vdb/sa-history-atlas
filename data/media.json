@@ -1,0 +1,86 @@
+{
+ "evt-blombos-drawing": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Blombos.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Blombos.jpg",
+  "author": "Vincent Mourre / Inrap",
+  "licence": "CC BY-SA 3.0",
+  "file": "Blombos.jpg"
+ },
+ "evt-1806-blaauwberg": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Undated-painting-showing-the-1806-Battle-of-Blaauwberg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Undated-painting-showing-the-1806-Battle-of-Blaauwberg.jpg",
+  "author": "Unknown author",
+  "licence": "Public domain",
+  "file": "Undated-painting-showing-the-1806-Battle-of-Blaauwberg.jpg"
+ },
+ "plc-centurion": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/CenturionGautrainStation.jpg/960px-CenturionGautrainStation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CenturionGautrainStation.jpg",
+  "author": "George Thomas Stevenson",
+  "licence": "CC BY-SA 3.0",
+  "file": "CenturionGautrainStation.jpg"
+ },
+ "site-gariep-dam": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/GariepDam.jpg/960px-GariepDam.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:GariepDam.jpg",
+  "author": "Nic Roets at wikitravel.org",
+  "licence": "Public domain",
+  "file": "GariepDam.jpg"
+ },
+ "pol-mapungubwe": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/de/MapungubweHill.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MapungubweHill.jpg",
+  "author": "JJ van Zyl",
+  "licence": "CC BY-SA 3.0",
+  "file": "MapungubweHill.jpg"
+ },
+ "evt-1838-ncome": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bloedrivier.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Bloedrivier.gif",
+  "author": "Unknown author",
+  "licence": "Public domain",
+  "file": "Bloedrivier.gif"
+ },
+ "site-voortrekker-monument": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Voortrekker_Monument.jpg/960px-Voortrekker_Monument.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Voortrekker_Monument.jpg",
+  "author": "John Walker, Images of Africa Taken from de-Wikipedia, where it had been uploaded by Head under the same filename.",
+  "licence": "Public domain",
+  "file": "Voortrekker Monument.jpg"
+ },
+ "site-castle-of-good-hope": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Castle_of_Good_Hope_Entrance_%281682%29.jpg/960px-Castle_of_Good_Hope_Entrance_%281682%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Castle_of_Good_Hope_Entrance_(1682).jpg",
+  "author": "Martinvl",
+  "licence": "CC BY-SA 4.0",
+  "file": "Castle of Good Hope Entrance (1682).jpg"
+ },
+ "site-kruger-national-park": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Impalas_and_Zebras_at_Duke%27s_Waterhole_%2816589771331%29.jpg/960px-Impalas_and_Zebras_at_Duke%27s_Waterhole_%2816589771331%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Impalas_and_Zebras_at_Duke%27s_Waterhole_(16589771331).jpg",
+  "author": "Bernard DUPONT from FRANCE",
+  "licence": "CC BY-SA 2.0",
+  "file": "Impalas and Zebras at Duke's Waterhole (16589771331).jpg"
+ },
+ "site-vaal-dam": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vaal_Dam_during_2010_flooding.jpg/960px-Vaal_Dam_during_2010_flooding.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vaal_Dam_during_2010_flooding.jpg",
+  "author": "Dawidl (talk)",
+  "licence": "CC BY 3.0",
+  "file": "Vaal Dam during 2010 flooding.jpg"
+ },
+ "site-ponte-city": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Ponte_City_%283464450399%29.jpg/960px-Ponte_City_%283464450399%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ponte_City_(3464450399).jpg",
+  "author": "Geoffrey Hancock",
+  "licence": "CC BY-SA 2.0",
+  "file": "Ponte City (3464450399).jpg"
+ },
+ "evt-1824-thaba-bosiu": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/685_Thaba_Bosiu.jpg/960px-685_Thaba_Bosiu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:685_Thaba_Bosiu.jpg",
+  "author": "Marduk",
+  "licence": "CC0",
+  "file": "685 Thaba Bosiu.jpg"
+ }
+}

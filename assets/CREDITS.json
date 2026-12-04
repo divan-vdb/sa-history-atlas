@@ -63,6 +63,30 @@
       "licence": "CC BY 4.0",
       "source_url": "https://github.com/divan-vdb/sa-history-atlas",
       "notes": "Built by scripts/build-battles.py; schematic, not a survey."
+    },
+    {
+      "path": "geo/poi.geojson",
+      "title": "Points of interest across South Africa, Lesotho and Eswatini (1,535)",
+      "author": "Wikidata contributors; Wikipedia contributors",
+      "licence": "CC0 1.0 (Wikidata); text CC BY-SA 4.0 (Wikipedia)",
+      "source_url": "https://www.wikidata.org/",
+      "notes": "Fetched by .github/workflows/fetch-poi.yml, built by scripts/build-poi.py. Unverified starting map (D7); each card says so and credits Wikipedia."
+    },
+    {
+      "path": "data/poi-text.json",
+      "title": "Summaries and image credits for the points of interest",
+      "author": "Wikipedia contributors; image authors as credited per file on Wikimedia Commons",
+      "licence": "Text CC BY-SA 4.0; images under each file's own free licence (shown on the card)",
+      "source_url": "https://commons.wikimedia.org/",
+      "notes": "Images are linked from Wikimedia Commons, not copied; files that depict people are not used."
+    },
+    {
+      "path": "data/media.json",
+      "title": "Images for atlas records",
+      "author": "Image authors as credited per file on Wikimedia Commons",
+      "licence": "Each file's own free licence (shown in the dossier)",
+      "source_url": "https://commons.wikimedia.org/",
+      "notes": "Only for places and events, never for people; linked from Commons, not copied."
     }
   ]
 }
