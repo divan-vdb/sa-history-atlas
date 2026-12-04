@@ -21,7 +21,7 @@ export function initPanels(panelEl, context) {
     if (!act) return;
     const rec = ctx.getRecord(el.dataset.id);
     if (act === 'close') { close(); return; }
-    if (!rec && !['story', 'story-step', 'entry-fly'].includes(act)) return;
+    if (!rec && !['story', 'story-step', 'story-nav', 'entry-fly'].includes(act)) return;
     if (act === 'close') close();
     else if (act === 'goto') ctx.goToDate(rec);
     else if (act === 'fly') ctx.flyTo(rec);
@@ -31,6 +31,7 @@ export function initPanels(panelEl, context) {
     else if (act === 'battle-phase') ctx.onBattle?.(rec, 'phase', Number(btn.dataset.n));
     else if (act === 'story') ctx.onStory?.(btn.dataset.story);
     else if (act === 'story-step') ctx.onStoryStep?.(el.dataset.id, Number(btn.dataset.n));
+    else if (act === 'story-nav') ctx.onStoryNav?.(Number(btn.dataset.d));
     else if (act === 'entry-fly') ctx.onEntryFly?.(JSON.parse(btn.dataset.e));
   });
   document.addEventListener('keydown', (e) => {
@@ -76,6 +77,13 @@ async function copyLink(btn) {
 }
 
 /** Set which battle phase is highlighted in the open dossier. */
+/** Highlight the storyline step the viewer is on, and bring it into view in the panel. */
+export function markStoryStep(n) {
+  if (!el?.dataset.story) return;
+  el.querySelectorAll('.story-step').forEach(li => li.classList.toggle('on', Number(li.dataset.n) === n));
+  el.querySelector(`.story-step[data-n="${n}"]`)?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+}
+
 export function markPhase(n) {
   el?.querySelectorAll('.battle-steps li').forEach(li => li.classList.toggle('on', Number(li.dataset.n) === n));
   const leave = el?.querySelector('[data-action="battle-leave"]');
@@ -380,7 +388,7 @@ export function openStory(st) {
   const lang = getLang(), af = lang === 'af';
   const { cite, order } = makeCiter({ sources: st.sources });
   const L = (o, k) => (af && o[`${k}_af`]) ? o[`${k}_af`] : o[k];
-  const steps = st.steps.map(sp => `<li class="story-step${sp.loc ? ' has-loc' : ''}"><button type="button" data-action="story-step" data-n="${sp.n}">
+  const steps = st.steps.map(sp => `<li class="story-step${sp.loc ? ' has-loc' : ''}" data-n="${sp.n}"><button type="button" data-action="story-step" data-n="${sp.n}">
       <span class="step-n">${sp.n}</span><span class="step-when">${esc(fmtDate(sp.date, sp.date.length > 7 ? 'day' : 'month'))}</span><b>${esc(L(sp, 'title'))}</b></button>
       <p>${esc(L(sp, 'text'))}${cite(sp.src)}</p>
       ${sp.record ? `<a class="step-rec" href="#${esc(sp.record)}" data-open="${esc(sp.record)}">${esc(t('story.open_record'))} →</a>` : ''}
@@ -397,7 +405,7 @@ export function openStory(st) {
     <div class="panel-body">
       <p class="summary">${esc(L(st, 'summary'))}</p>
       <p class="anim-note">${esc(t('story.how'))}</p>
-      ${sec(CAT_ICON.exploration, t('story.chain'), `<ol class="story-steps">${steps}</ol>`)}
+      ${sec(CAT_ICON.exploration, t('story.chain'), `<div class="story-nav"><button type="button" class="btn" data-action="story-nav" data-d="-1">◀ ${esc(t('story.back'))}</button><button type="button" class="btn story-fwd" data-action="story-nav" data-d="1">${esc(t('story.forward'))} ▶</button></div><ol class="story-steps">${steps}</ol>`)}
       ${cast ? sec(KIND_ICON.person, t('story.cast'), `<ul class="people-list story-cast">${cast}</ul>`) : ''}
       ${st.motives?.length ? sec(CAT_ICON['crime-justice'], t('story.motives'), `<p class="muted">${esc(t('story.motives_note'))}</p>${block(st.motives, 'who', 'text')}`) : ''}
       ${st.findings?.length ? sec(CAT_ICON.laws, t('story.findings'), block(st.findings, 'by', 'text')) : ''}

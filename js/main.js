@@ -6,12 +6,13 @@ import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
-import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase } from './panels.js';
+import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js';
 import { initCalendar, openCalendar } from './calendar.js';
 import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
+let ctxRef = null; // the panel callbacks, also used by the storyline bar
 
 const topojson = window.topojson;
 const REC_ID = /^(evt|pol|site|per|app|plc|law|sym|clm|rte|off|auto)-[a-z0-9-]+$/;
@@ -216,7 +217,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld();
+  relabelWorld(); story.relabelStory();
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -266,7 +267,7 @@ async function boot() {
 
   const [geo] = await Promise.all([loadGeo(), loadData()]);
 
-  initPanels(document.getElementById('panel'), {
+  initPanels(document.getElementById('panel'), ctxRef = {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
     getSource: (id) => db.sources.get(id),
     backlinks: (id) => [...(db.backlinks.get(id) ?? [])],
@@ -282,9 +283,14 @@ async function boot() {
     onStoryStep: (id, n) => {
       const st = db.stories.find(s => s.id === id); const sp = st?.steps.find(s => s.n === n); if (!sp) return;
       timeline.pause(); setTime(dateStartT(sp.date));
-      story.showStory(st, n);
+      story.showStory(st, n); markStoryStep(n);
       if (sp.loc) mapView.flyTo({ loc: { lng: sp.loc[0], lat: sp.loc[1], precision: 'town' } });
       sound.sfx('phase');
+    },
+    onStoryNav: (d) => {
+      const a = story.activeStory(); const st = a && db.stories.find(s => s.id === a.id); if (!st) return;
+      const n = Math.max(1, Math.min(st.steps.length, (a.n || 0) + d));
+      if (n !== a.n) ctxRef.onStoryStep(st.id, n);
     },
     onEntryFly: (e) => { if (e.lng != null) mapView.flyTo({ loc: { lng: e.lng, lat: e.lat, precision: 'town' } }); },
     getMedia: (id) => db.media?.[id] ?? null,
@@ -355,7 +361,11 @@ async function boot() {
   });
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
-  story.initStory(mapView.getMap());
+  story.initStory(mapView.getMap(), document.querySelector('.stage'), (n) => {
+    const a = story.activeStory(); if (!a) return;
+    if (n < 0) { story.hideStory(); closePanel(); refresh(); return; }
+    ctxRef.onStoryStep(a.id, n);
+  });
   battle.initBattle(mapView.getMap(), document.querySelector('.stage'), {
     onPhase: (n) => markPhase(n),
     sfx: (name) => sound.sfx(name),

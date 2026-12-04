@@ -574,3 +574,46 @@ h4.sub { margin: 10px 0 4px; font: 600 12px/1.2 var(--font-head); letter-spacing
 .facts-box .fact-src { display: block; font-size: 12px; color: var(--parch-dim); margin-top: 2px; }
 .claim-tag { display: inline-block; font: 600 10px/1 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; color: #1a120a; background: #d05ce3; padding: 2px 5px; margin-right: 4px; vertical-align: 1px; }
 .btn-donate { border-color: #e0352b; color: #ffd9c9; } .btn-donate:hover { background: rgba(224,53,43,0.2); color: #fff; }
+
+/* ---------------------------------------------------------------- storylines in bright red (owner, 4 Dec) */
+:root { --story-red: #ff2a1f; --story-red-deep: #b3140b; }
+.hud-story { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 6; display: flex; align-items: center; gap: 10px;
+  background: linear-gradient(180deg, rgba(120,12,6,0.97), rgba(70,6,3,0.97)); border: 2px solid var(--story-red); padding: 8px 10px;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.6), 0 8px 26px rgba(255,42,31,0.35); max-width: calc(100% - 40px); }
+body.panel-open .hud-story { transform: translateX(calc(-50% - var(--drawer-w) / 2)); }
+.hud-story .hs-mid { min-width: 0; max-width: 420px; }
+.hud-story .hs-kicker { font: 700 11.5px/1.2 var(--font-head); letter-spacing: 0.18em; text-transform: uppercase; color: #ffd2c8; }
+.hud-story .hs-title { font: 700 17px/1.2 var(--font-head); letter-spacing: 0.02em; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hud-story .hs-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; background: var(--story-red); color: #fff; border: 0;
+  font: 700 13px/1 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; }
+.hud-story .hs-btn:hover:not(:disabled) { background: #ff5247; }
+.hud-story .hs-btn:disabled { opacity: 0.35; cursor: default; }
+.hud-story .hs-close { background: none; border: 1px solid rgba(255,210,200,0.5); color: #ffd2c8; width: 30px; height: 30px; font-size: 18px; cursor: pointer; }
+body.story-mode .hud-era { display: none; }
+#panel[data-story] .story-hero { background: linear-gradient(160deg, #c8170d, #6a0904 70%); border-bottom: 3px solid var(--story-red); }
+#panel[data-story] .story-hero .hero-kicker { color: #ffe1da; }
+#panel[data-story] .story-hero .hero-title { color: #fff; }
+#panel[data-story] .story-hero .hero-emblem { background: var(--story-red); border-color: #ffd2c8; color: #fff; }
+#panel[data-story] .sec > h3 { color: var(--story-red); }
+#panel[data-story] .sec > h3 .ico { color: var(--story-red); }
+#panel[data-story] .sec > h3::after { background: linear-gradient(90deg, var(--story-red), transparent); }
+#panel[data-story] .anim-note { border-left: 3px solid var(--story-red); background: rgba(255,42,31,0.1); }
+#panel[data-story] .perspective { border-left: 3px solid var(--story-red); background: rgba(255,42,31,0.07); padding: 8px 12px; }
+#panel[data-story] .perspective h4 { color: #ff7a70; }
+.story-steps { border-left-color: var(--story-red) !important; }
+.story-step .step-n { background: var(--story-red-deep); }
+.story-step.has-loc .step-n { background: var(--story-red); }
+.story-step.on { background: rgba(255,42,31,0.14); outline: 2px solid var(--story-red); outline-offset: 2px; }
+.story-step.on > button b { color: #fff; }
+.story-nav { display: flex; gap: 8px; margin: 0 0 14px; }
+.story-nav .btn { border-color: var(--story-red); color: #fff; background: rgba(255,42,31,0.2); }
+.story-nav .btn:hover { background: rgba(255,42,31,0.4); }
+.story-cta { background: linear-gradient(90deg, rgba(255,42,31,0.45), rgba(255,42,31,0.12)) !important; border: 2px solid var(--story-red) !important; }
+.story-cta .hud-k { color: #ffd2c8 !important; }
+@media (max-width: 760px) {
+  .hud-story { top: 8px; bottom: auto; width: calc(100% - 16px); padding: 6px 8px; gap: 6px; }
+  body.panel-open .hud-story { transform: translateX(-50%); }
+  .hud-story .hs-lab { display: none; }
+  .hud-story .hs-title { font-size: 14.5px; }
+}
+@media (prefers-reduced-motion: reduce) { .hud-story { transition: none; } }

@@ -467,7 +467,12 @@
     "motives_note": "Wat die betrokkenes gesê het hul redes was, uit die rekord. Hul bewerings is nie die atlas se bevindings nie.",
     "findings": "Wat die howe en kommissies bevind het",
     "open_record": "Maak hierdie gebeurtenis oop",
-    "how": "Kies 'n stap om die kaart en die tydlyn soontoe te skuif. Genommerde merkers op die kaart wys waar elke stap gebeur het; pyle wys die volgorde."
+    "how": "Gebruik Terug en Vorentoe, hier of op die kaart, of kies enige stap: die kaart en die tydlyn skuif daarheen. Genommerde merkers wys waar elke stap gebeur het; pyle wys die volgorde.",
+    "back": "Terug",
+    "forward": "Vorentoe",
+    "begin": "Begin",
+    "step_of": "stap {n} van {m}",
+    "leave": "Sluit die storielyn"
   },
   "ships": {
     "section": "Skepe",

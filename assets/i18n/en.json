@@ -467,7 +467,12 @@
     "motives_note": "What the people involved said their reasons were, from the record. Their claims are not the atlas's findings.",
     "findings": "What the courts and commissions found",
     "open_record": "Open this event",
-    "how": "Choose a step to move the map and the timeline there. Numbered markers on the map show where each step happened; arrows show the order."
+    "how": "Use Back and Forward, here or on the map, or choose any step: the map and the timeline move there. Numbered markers show where each step happened; arrows show the order.",
+    "back": "Back",
+    "forward": "Forward",
+    "begin": "Start",
+    "step_of": "step {n} of {m}",
+    "leave": "Close the storyline"
   },
   "ships": {
     "section": "Ships",
