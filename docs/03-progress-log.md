@@ -10,6 +10,7 @@
 | 1b | Registers + owner's named topics (D18–D21) | 🔄 in progress | 2026-12-03 | Register scan running on GitHub; 28 new records (people, diamonds, currency, fossils, dams, N1); viewer-driven animation (D20); 5 new categories (D21); **owner requests register `04-owner-requests.md`** |
 | 1c | Cinematic redesign, battle plans, points of interest (D24–D26) | 🔄 first pass live | 2026-12-04 | In-game look, wider dossier, red timeline handle, emblem pins, ambient sound (off by default), credits and Contribute; battle plans for Blood River/Ncome and Blaauwberg; 1,535 points of interest in every province; open-licence images |
 | 1d | Re-plan v3 + first pieces of the bigger build (D27–D38) | 🔄 in progress | 2026-12-04 | Master plan v3 (tracks A–F). Built: plainer type, full month names, calendar of days, storylines (Chris Hani), sea and currents, ships of 1652, Laingsburg flood with depth gauge, town outlines 1975–2020, town cards, mountains, foliage, facts, cemeteries. Pipelines running: SAHO, Wikipedia text |
+| 1e | Owner's two lists of "untold" stories checked; Project Coast; Support button | ✅ live | 2026-12-04 | 28 new records checked against sources, with corrections on the cards where popular versions are wrong; Project Coast from the UNIDIR study; 18 town facts; field notes can be marked as claims; Support button ready, waiting for the owner's payment link |
 | 2 | Art direction & era skins | ⬜ | | Now builds on the board look (D17) and the war-table theme (D24) |
 | 3–23 | (see plan §10) | ⬜ | | |
 
@@ -23,7 +24,8 @@
 3. ~~Confirm the order~~ Owner (3 Dec): order is not important as long as everything is logged. S1b runs now; every request is tracked in `04-owner-requests.md`.
 4. Open the live site on phone and desktop and note anything that feels wrong.
 5. Optional for S2: any fonts, paper textures or reference images you like for the era skins.
-6. **Notify SAHO** (info@sahistory.org.za) that the atlas uses its dated events, places and biographies with credit and links, as SAHO's copyright policy asks; optionally ask for their bulk dataset. Claude drafted the email on 4 Dec.
+6. ~~Notify SAHO~~ Done by the owner on 4 Dec 2026 (letter sent to SAHO).
+7. **Donations (optional).** To switch on the "Support the atlas" button, open an account with a payment provider that pays into your own bank account (for example a PayFast individual account, or GitHub Sponsors, which supports South Africa), create a donation or payment link there, and send Claude the link (never bank details). It goes into `DONATE_URL` in `js/config.js`. Since SAHO's material is licensed NonCommercial, mention the donate button to SAHO when you next write to them.
 
 ## Before Session 4 (owner)
 Download these free Quaternius packs (glTF versions) and attach them in chat, or put them in a folder connected to this chat: **Universal Base Characters**, **Universal Animation Library**, and any outfit or prop packs you like. Attach any of your own models, images or sounds whenever you want.
@@ -57,6 +59,55 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ---
 
 ## Session notes
+
+### S1e · 2026-12-04, 11:50 onwards · The owner's two lists of "untold" stories, Project Coast, Support button
+**Built** (commits `f169ae0`, `81217dc`)
+- **28 new records**, each checked against sources, EN+AF, with the popular version corrected on the card where it is wrong (see the table). Field notes can now carry the status *claim*, shown with a purple "Claim" tag.
+- **Project Coast** from Gould & Folb's UNIDIR study (2002), which the owner linked: approval (1981), front companies and where they were, what was made (about 20 t of CR; a ton each of MDMA and Mandrax, purpose unknown), RRL's covert poisons, the anti-fertility claims set against the evidence (no race-specific weapon found), the Chikane poisoning (who supplied the poison is unproven), wind-down (1991 to 1995); Basson's arrest (1997), the TRC hearings (1998) and his acquittal (11 April 2002).
+- **18 town facts** (Malmesbury/Swartland, Kimberley, Uitenhage, Oudtshoorn, Soweto/Vilakazi Street, Carletonville, Mafikeng, Sasolburg, Pretoria/Wonderboom, Simon's Town, Springs, Pinetown, Krugersdorp, Stellenbosch, Peddie, Qonce). Town-card fact keys are now URL-decoded (Simon's Town works).
+- **Support button:** "Support the atlas" in the top bar and the About panel, hidden until a payment link is set in `js/config.js` (`DONATE_URL`). No bank details on the site. Says plainly that contributions go to the maker, are not tax-deductible, and that all content stays free.
+
+**Verification of the owner's lists (4 Dec, 11:50 and 11:51)**
+
+| Claim as sent | Verdict | On the atlas as |
+|---|---|---|
+| VOC outpost was a "floating hospital" | Partly: a refreshment station (fort, garden, cattle trade) with a hospital for the sick, scurvy above all; not a colony at first | note on `evt-1652-van-riebeeck-arrives` |
+| First wine 2 Feb 1659 | True (journal entry); "only wine industry that knows its birthday" is a claim | `evt-1659-first-cape-wine` |
+| Sheikh Yusuf's first Muslim congregation, 1694 | First cohesive Muslim community at Zandvliet, yes; not the first Muslims at the Cape; "secret" unsupported; arrival 2 Apr vs 31 Mar | `evt-1694-sheikh-yusuf-arrives` |
+| Swartland named for renosterbos | True | fact (Malmesbury) |
+| Jack the baboon signalman | True; 9 years vs "nearly eight" | `evt-1881-jack-baboon-signalman` |
+| Kimberley street lights before London | Lights true (Sept 1882, 16 lamps, first in Africa); "before London" contested (Newcastle 1879, Holborn Viaduct and the Embankment earlier) | `evt-1882-kimberley-street-lights` |
+| Ostrich-feather crash | True (1914); motor-car cause is anecdote; "richest town in the world" not supported | `evt-1914-ostrich-feather-crash` |
+| Mafeking Cadet Corps → Scouting | True, but formed by Lord Edward Cecil, not Baden-Powell | `evt-1899-mafeking-cadet-corps` |
+| Nuclear disarmament (1989) | Six weapons; dismantling ordered 26 Feb 1990; NPT 10 Jul 1991; disclosed 24 Mar 1993 | `evt-1993-nuclear-weapons-disclosed` |
+| Cormack invented the CAT scan, 1972 | Wrong: maths 1963–64, scanner was Hounsfield's; Nobel 1979 shared | `per-allan-cormack` |
+| Sasol world's first oil from coal, 1955 | Wrong: German Fischer–Tropsch came first; Sasol's first petrol 23 Aug 1955 | `evt-1955-sasol-first-petrol` |
+| Space Shuttle / Faget born in SA | Wrong: Faget was born in British Honduras; the Baharav claim could not be found | not mapped |
+| Pool noodle invented in SA | Wrong: credited to Steve Hartman, Canada | not mapped |
+| Vilakazi Street, two Nobel laureates | True as commonly stated ("said to be the only street") | fact (Soweto) |
+| Mponeng "deepest lab" bacterium, ~4 km | Organism true (Desulforudis audaxviator, *Science* 2008), but 2.8 km down | `evt-2008-desulforudis-mponeng` |
+| Same-sex marriage 2006, fifth country | True (fifth, first in Africa); Home Affairs' "14th" counts all forms of recognition | `law-2006-civil-union-act` |
+| Comrades oldest and largest | True (Guinness); first run 24 May 1921 | `evt-1921-first-comrades-marathon` |
+| 2024 election and GNU | True, but after the atlas's 2023 end; waiting for the owner's decision on extending | not mapped |
+| First war filmed (Boer War) | Partly: first major war of the film era; no real battle filmed; fakes shot near Blackburn (golf courses not confirmed) | `evt-1899-boer-war-on-film` |
+| Gandhi's corps of 1,100 at Spion Kop, carrying Churchill's comrades | Corps and numbers true; the Churchill link is not in the sources | `evt-1899-indian-ambulance-corps` |
+| Boer "ghost radio" telegraph hoax | Not found in any source; there was no field radio for the Boers | not mapped |
+| First modern guerrilla war; 8,000 blockhouses | Blockhouses true (about 8,000, about 6,000 km); "first modern guerrilla war" is a popular label | `evt-1901-blockhouse-lines` |
+| Project Coast: race-targeting bacteria, anthrax envelopes, poison umbrellas | Programme true; race-specific weapon: testimony about intent only, no product; envelopes and umbrellas not documented | `evt-1981-project-coast` |
+| Vela incident: joint SA–Israel test | Flash true; attribution unproven | `evt-1979-vela-incident` (contested) |
+| "Safari-1" uranium enrichment | Wrong name: enrichment was the Y-Plant (Helikon process); SAFARI-1 is a research reactor | `evt-1975-y-plant-enrichment` |
+| Vlakplaas | True | `evt-1979-vlakplaas-unit` |
+| Speed gun 1992 | Supported by SA sources (launched at the 1999 World Cup); radar guns existed earlier | `evt-1992-cricket-speed-gun` |
+| Kreepy Krauly 1974 | True; "first commercially successful", not the first pool cleaner | `evt-1974-kreepy-krauly` |
+| Q20 1950, Pinetown | Supported; the Beetle story fits awkwardly (Beetles arrived Aug 1951) | `evt-1950-q20-invented` |
+| Pratley Putty on the Moon | Invention true (early 1960s, not 1969); the Moon story traces back to the company | `evt-1960-pratley-putty` (claim) |
+| Hamilton Naki did the transplant work | Wrong: obituaries retracted; he was a gifted lab surgeon and teacher, not in the 1967 theatre | `per-hamilton-naki` |
+| Just Nuisance | True | `evt-1939-just-nuisance` |
+| Radio dramas cut crime; cinemas paused films | Not confirmed; TV did arrive only on 5 Jan 1976 | `evt-1976-television-begins` |
+| Huberta the hippo | True; shot near Peddie, ~30 km from King William's Town | `evt-1928-huberta-the-hippo` |
+| Wonderboom "gold rush cave", 100,000-year tools | Wrong framing: an Earlier Stone Age (Acheulean) site, found 1955, not yet dated | fact (Pretoria) |
+
+**Not done yet (next):** as in S1d, plus: ask the owner whether to extend the atlas past 2023 (2024 election and GNU); set `DONATE_URL` when the owner sends a link.
 
 ### S1d · 2026-12-04, 10:31 onwards · Re-plan v3 and the first pieces of the bigger build
 **Built** (commits `1049e97`, `e59a6a8`, `e255f1c`)
@@ -249,3 +300,9 @@ All S1 conflicts are stored in the records themselves and shown on the cards und
 | Capture Site sculpture unveiled | 4 Aug 2012 vs 5 Aug 2012 | artist's site, TimesLIVE vs South African Tourism | S1 |
 | 1994 vote shares | ANC 62.65% vs 62.60%; NP 20.39% vs 20.40% | SAHO article vs SAHO dated event | S1 |
 | Constitution in force | 4 Feb 1997 vs 3 Feb 1997 | ConCourt, Justice dept, gov.za vs SAHO dated event, Corruption Watch | S1 |
+| Sheikh Yusuf's arrival | 2 Apr 1694 vs 31 Mar 1694 | Cassiem (journal) vs SAHO | S1e |
+| Jack the baboon's years of service | 9 years vs "nearly eight years" | Wikipedia vs Taranaki Daily News (1920) | S1e |
+| Kimberley street lights switched on | 2 Sep 1882 vs 1 Sep 1882 | kimberley.org.za, Wikipedia vs Mining Weekly | S1e |
+| Same-sex marriage, place in the world | fifth country vs "14th" | Wikipedia, Japan Times vs Home Affairs (counts all recognition) | S1e |
+| Hamilton Naki's birth year | 1926 vs 1930 | Wikipedia, Encyclopedia.com vs SAHO | S1e |
+| Q20 and the Beetle | invented 1950 on a Beetle vs Beetles on SA roads only from Aug 1951 | FinGlobal vs Bizcommunity | S1e |

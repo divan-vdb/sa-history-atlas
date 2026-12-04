@@ -14,6 +14,8 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Donate button that pays into the owner's bank account | ⚙ built, waiting for the owner's payment link: "Support the atlas" in the top bar and About panel, hidden until `DONATE_URL` is set. The site never shows bank details; the link comes from a provider such as PayFast (individual account) or GitHub Sponsors | `js/config.js`, `index.html` |
+| Scan and verify lists of lesser-known milestones and "untold" stories | ✅ two lists checked item by item; 28 records, corrections on the cards, a verdict table in the progress log (S1e) | `docs/03-progress-log.md` |
 | Re-plan the build (much bigger than anticipated) | ✅ master plan v3: six tracks, D27–D38 | `docs/01-master-plan.md` |
 | Font less serif and ornate | ✅ D27: Barlow Condensed and Barlow | `css/atlas.css`, `assets/fonts/` |
 | "1 jaar/s" wrong: 1 jaar, 2 jare | ✅ "1 jaar per sek.", "5 jare per sek.", "jare gelede" | `assets/i18n/af.json` |
@@ -88,6 +90,23 @@
 
 | Topic | Status | Notes |
 |---|---|---|
+| Project Coast (UNIDIR study linked by the owner) | ✅ | `evt-1981-project-coast`, `evt-2002-basson-acquitted`; race-specific weapons: testimony about intent, no product |
+| Vela incident (1979) | ✅ contested | attribution unproven |
+| Uranium enrichment (Y-Plant, Helikon process) | ✅ | not SAFARI-1 |
+| Vlakplaas and the askaris | ✅ | commanders 1979–93 |
+| Gandhi's Indian Ambulance Corps | ✅ | Colenso, Spioenkop |
+| Anglo-Boer War on film | ✅ | staged fakes near Blackburn |
+| Blockhouse lines | ✅ | about 8,000 |
+| Inventions: Q20, Pratley Putty, Kreepy Krauly, speed gun | ✅ | Pratley's Moon story marked as a claim |
+| Hamilton Naki | ✅ | retracted transplant story corrected |
+| Just Nuisance | ✅ | |
+| Television arrives (1976) | ✅ | radio-drama crime story not confirmed |
+| Huberta the hippo | ✅ | |
+| Wonderboom Stone Age site | ✅ fact | |
+| First Cape wine (1659); Sheikh Yusuf (1694); Jack the baboon; Kimberley street lights; ostrich-feather crash; Mafeking Cadet Corps; nuclear disclosure (1993); Allan Cormack; Sasol (1955); Civil Union Act (2006); first Comrades (1921); Desulforudis audaxviator | ✅ | from the 11:50 list; corrections on the cards |
+| Swartland name; Vilakazi Street | ✅ facts | |
+| Space Shuttle claims (Faget, Baharav); pool noodle | ✗ not mapped | not supported by sources |
+| 2024 election and Government of National Unity | 📋 | after the atlas's 2023 end; owner to decide whether to extend |
 | Biggest diamond discovery | ✅ | Cullinan (26 Jan 1905); also Eureka (1867), Star of South Africa (1869), the Big Hole (1871–1914) |
 | Gold rush | ✅ | Witwatersrand (1886), from S1 |
 | Pounds and shillings to the rand | ✅ | Sterling replaces the rixdollar (1825) and Decimal Day (14 Feb 1961). 📋 still to add: VOC paper rixdollars (1782), ZAR coinage and the Staatsmunt (1892), SA Reserve Bank and first notes (1921–22), Veldpond (1902) |
@@ -137,3 +156,6 @@
 14. 4 Dec, 06:35 · Can SANBI's vegetation, map collection and water-source viewers be used? (Not without SANBI's permission; open alternative used for now.)
 15. 4 Dec, 06:57 · Full redesign: battle strategic layouts (Blood River/Ncome as the example: order of events, positions, incidents, day or night, casualties, duration, weather, cause, negotiations, sides of the river; estimates, not "contested"); in-depth detail on every marker; red timeline marker; colour-coded categories and pins; cinematic in-game side bar, wider; credit D. van den Berg and open-source data; a Contribute section via GitHub; multiple points of interest per province; ambient sound, HUD, callouts; sources smaller and lower; historical images from open libraries automatically (Britannica, Wêreldspektrum named; only Wikimedia Commons is free to use).
 16. 4 Dec, 10:31 · Less ornate font; "1 jaar / 2 jare"; foliage not lollipops; prominent mountains; famous cemeteries; months in full; clickable month and year with a calendar of days; storylines and connections (Chris Hani in depth); re-plan the build; towns and cities outlined; the ocean; ships of 1652; dams stay full; floods with temporary water and a depth gauge (Laingsburg); a long reading list of Wikipedia articles; all battles; province facts (Brits, Hertzoggie); scrape SAHO timelines, biographies, places and archives.
+17. 4 Dec, 11:50 · SAHO letter sent (owner). Continue scouring Wikipedia. Scan and verify a list of lesser-known milestones (wine 1659 to the 2024 GNU).
+18. 4 Dec, 11:51 · A second list: Boer War on film, Gandhi's corps, blockhouses, Project Coast, Vela, enrichment, Vlakplaas, inventions, Hamilton Naki, Just Nuisance, radio and TV, Huberta, Wonderboom.
+19. 4 Dec, 11:53 · A donate button paying into the owner's bank account; add interesting information from the UNIDIR Project Coast study.
