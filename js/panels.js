@@ -428,7 +428,7 @@ export function openEntry(e, getSource) {
       <div class="hero-kicker">${esc(t('calendar.entry_kicker'))} · ${esc(typeLabel)}</div>
       <h2 class="hero-title" tabindex="-1">${e.type === 'b' ? esc(t('calendar.born_lead')) + ' ' : e.type === 'd' ? esc(t('calendar.died_lead')) + ' ' : ''}${esc(title)}</h2>
       <div class="hero-sub">${esc(fmtDate(e.date, 'day'))}</div>
-      <span class="poi-badge">${esc(t('poi.badge'))}</span>${closeBtn()}
+      <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>${closeBtn()}
     </header>
     <div class="panel-body">
       ${e.note ? `<p class="summary">${esc(e.note)}</p>` : ''}${factsBox(e.facts, getSource)}
@@ -469,14 +469,16 @@ export function openPoi(p) {
       <div class="hero-kicker">${esc(t('poi.kicker'))} · ${esc(kindLabel)}</div>
       <h2 class="hero-title" tabindex="-1">${esc(title)}</h2>
       ${p.year ? `<div class="hero-sub">${p.kind === 'town' ? esc(t('poi.founded', { y: p.year })) : esc(p.year < 0 ? fmtRange(String(p.year), null, 'year') : String(p.year))}</div>` : ''}
-      <span class="poi-badge">${esc(t('poi.badge'))}</span>
+      <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>
       ${closeBtn()}
     </header>
     <div class="panel-body">
-      ${extract ? `<p class="poi-extract">${esc(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
-      <p class="wiki-credit">${esc(t('poi.text_credit'))}${wiki ? ` · <a href="${esc(wiki)}" target="_blank" rel="noopener">${esc(t('poi.read_more'))} ↗</a>` : ''}</p>
+      ${p.src === 'saho' ? `<p class="poi-extract">${esc(t('poi.saho_intro'))}</p>
+      <p class="wiki-credit">${esc(t('poi.saho_credit'))} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : `${extract ? `<p class="poi-extract">${esc(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
+      <p class="wiki-credit">${esc(t('poi.text_credit'))}${wiki ? ` · <a href="${esc(wiki)}" target="_blank" rel="noopener">${esc(t('poi.read_more'))} ↗</a>` : ''}</p>`}
+      ${p.saho_url ? `<p class="wiki-credit">${esc(t('poi.saho_town'))} <a href="${esc(p.saho_url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : ''}
       ${p.kind === 'town' ? `<p class="status-note">${esc(p.year ? t(`poi.year_${p.year_src ?? 'wikidata'}`) : t('poi.year_unknown'))}${p.year_evidence ? ` (“${esc(p.year_evidence)}”)` : ''}</p>` : ''}
-      <p class="status-note">${esc(t('poi.note'))}</p>
+      <p class="status-note">${esc(t(p.src === 'saho' ? 'poi.note_saho' : 'poi.note'))}</p>
     </div>
     <div class="prompt-bar"><a class="prompt primary" href="${esc(issue)}" target="_blank" rel="noopener"><span class="lbl">${esc(t('poi.suggest'))} ↗</span></a></div>`, '');
 }

@@ -341,7 +341,13 @@
     "year_wikidata": "Stigtingsjaar van Wikidata, nog nie nagegaan nie.",
     "year_wikipedia-infobox": "Stigtingsjaar uit die Wikipedia-artikel se inligtingsblok, nog nie nagegaan nie.",
     "year_wikipedia-text": "Stigtingsjaar uit 'n sin in die Wikipedia-artikel, nog nie nagegaan nie",
-    "year_unknown": "Nog geen stigtingsjaar is gevind nie, dus verskyn die dorp eers vanaf 1950 op die kaart."
+    "year_unknown": "Nog geen stigtingsjaar is gevind nie, dus verskyn die dorp eers vanaf 1950 op die kaart.",
+    "badge_saho": "Van SAHO · nog nie nagegaan nie",
+    "saho_intro": "'n Plek wat South African History Online, die niewinsgewende geskiedenisargief, lys. Sy blad vertel die plek se storie.",
+    "saho_credit": "Plek en ligging: South African History Online (sahistory.org.za), CC BY-NC-SA 4.0",
+    "saho_read": "Lees op SAHO",
+    "saho_town": "South African History Online het 'n blad oor hierdie dorp:",
+    "note_saho": "Punte soos hierdie word outomaties uit SAHO se lys plekke getrek, met die naam, ligging en 'n skakel. Hulle word volle atlasrekords sodra hulle teen 'n tweede, onafhanklike bron nagegaan is. Die ligging is SAHO s'n en kan benaderd of verkeerd wees; regstellings is welkom."
   },
   "poi_kinds": {
     "battle": "Veldslag",
@@ -367,7 +373,8 @@
     "heritage": "Erfenisterrein",
     "cemetery": "Begraafplaas of graf",
     "mountain": "Berg",
-    "town": "Dorp of stad"
+    "town": "Dorp of stad",
+    "place": "Historiese plek"
   },
   "credits": {
     "title": "Erkenning",

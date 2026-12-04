@@ -46,7 +46,7 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);

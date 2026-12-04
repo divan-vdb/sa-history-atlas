@@ -341,7 +341,13 @@
     "year_wikidata": "Founding year from Wikidata, not yet checked.",
     "year_wikipedia-infobox": "Founding year from the Wikipedia article's information box, not yet checked.",
     "year_wikipedia-text": "Founding year from a sentence in the Wikipedia article, not yet checked",
-    "year_unknown": "No founding year has been found yet, so the town appears on the map only from 1950."
+    "year_unknown": "No founding year has been found yet, so the town appears on the map only from 1950.",
+    "badge_saho": "From SAHO · not yet verified",
+    "saho_intro": "A place listed by South African History Online, the non-profit history archive. Its page tells the place's story.",
+    "saho_credit": "Place and position: South African History Online (sahistory.org.za), CC BY-NC-SA 4.0",
+    "saho_read": "Read on SAHO",
+    "saho_town": "South African History Online has a page on this town:",
+    "note_saho": "Points like this are drawn automatically from SAHO's list of places, with its name, position and a link. They become full atlas records once checked against a second, independent source. The position is SAHO's and can be approximate or wrong; corrections are welcome."
   },
   "poi_kinds": {
     "battle": "Battle",
@@ -367,7 +373,8 @@
     "heritage": "Heritage site",
     "cemetery": "Cemetery or grave",
     "mountain": "Mountain",
-    "town": "Town or city"
+    "town": "Town or city",
+    "place": "Historic place"
   },
   "credits": {
     "title": "Credits",

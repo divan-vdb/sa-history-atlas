@@ -149,6 +149,7 @@ async function loadGeo() {
   try { out.places = await getJSON('geo/places.geojson'); } catch { out.places = null; } // towns and cities
   try { out.biomes = await getJSON('geo/biomes.geojson'); } catch { out.biomes = null; } // biome boundaries for the board texture
   try { out.poi = await getJSON('geo/poi.geojson'); } catch { out.poi = null; } // points of interest (Wikipedia, unverified)
+  try { const saho = await getJSON('geo/saho-places.geojson'); if (out.poi) out.poi.features.push(...saho.features); } catch { /* optional: SAHO places (D36) */ }
   try { db.media = await getJSON('data/media.json'); } catch { db.media = {}; } // open-licence images for records
   try { out.sea = await getJSON('geo/sea.geojson'); } catch { out.sea = null; }               // depth, currents, oceans (D30)
   try { out.mountains = await getJSON('geo/mountains.geojson'); } catch { out.mountains = null; } // ranges and peaks (D33)
@@ -341,7 +342,8 @@ async function boot() {
       if (!db.townText) { try { db.townText = await getJSON('data/town-text.json'); } catch { db.townText = {}; } }
       const tx = db.townText[p.qid] ?? {};
       const key = tx.url?.includes('/wiki/') ? decodeURIComponent(tx.url.split('/wiki/')[1]) : null;
-      openPoi({ qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) });
+      if (!db.sahoLinks) { try { db.sahoLinks = await getJSON('data/saho-links.json'); } catch { db.sahoLinks = {}; } }
+      openPoi({ qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) });
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     },
     onPoi: async (p) => {

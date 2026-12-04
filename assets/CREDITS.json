@@ -87,6 +87,14 @@
       "licence": "Each file's own free licence (shown in the dossier)",
       "source_url": "https://commons.wikimedia.org/",
       "notes": "Only for places and events, never for people; linked from Commons, not copied."
+    },
+    {
+      "path": "data/calendar/ (SAHO entries), geo/saho-places.geojson, data/saho-links.json",
+      "title": "Dated events (Timeline API), place names and positions, and page links from South African History Online",
+      "author": "South African History Online (SAHO), sahistory.org.za",
+      "licence": "CC BY-NC-SA 4.0 (SAHO's own content); archive items belong to their own rights holders and are only linked",
+      "source_url": "https://www.sahistory.org.za/",
+      "notes": "Fetched one request at a time by scripts/fetch-saho.py (GitHub Action). Every item is credited and links back to its SAHO page; shown as 'not yet verified'. SAHO was notified by the owner on 4 Dec 2026."
     }
   ]
 }
