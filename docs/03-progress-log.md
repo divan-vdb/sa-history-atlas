@@ -6,7 +6,7 @@
 | S | Session | Status | Date | Notes |
 |---|---------|--------|------|-------|
 | 0 | Plan | ✅ done | 2026-12-03 | Plan, inventory, log; first fact-checks |
-| 1 | Foundation | ✅ done (live on GitHub Pages) | 2026-12-03 | Engine, 27 seed records, schema, CI, **board look (D17)**. **Owner: switch on GitHub Pages** (see below) |
+| 1 | Foundation | ✅ done (live on GitHub Pages) | 2026-12-03 | Engine, 27 seed records, schema, CI, **board look (D17)**. Live at divan-vdb.github.io/sa-history-atlas |
 | 1b | Registers + owner's named topics (D18–D21) | 🔄 in progress | 2026-12-03 | Register scan running on GitHub; 28 new records (people, diamonds, currency, fossils, dams, N1); viewer-driven animation (D20); 5 new categories (D21); **owner requests register `04-owner-requests.md`** |
 | 2 | Art direction & era skins | ⬜ | | Now builds on the board look (D17) |
 | 3–23 | (see plan §10) | ⬜ | | |
