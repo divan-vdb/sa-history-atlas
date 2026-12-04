@@ -1,0 +1,174 @@
+office: 1144 rows, 1144 new
+office: 1619 rows, 479 new
+office: 21 rows, 3 new
+office: 12 rows, 0 new
+office: 0 rows, 0 new
+office: 7 rows, 7 new
+office: 8 rows, 7 new
+office: 8 rows, 0 new
+office: 18 rows, 17 new
+office: 8 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 7 rows, 7 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 3 rows, 1 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+office: 0 rows, 0 new
+party-member: 1164 rows, 396 new
+member-of-sa-org: 144 rows, 126 new
+educated-in-sa: 4591 rows, 4102 new
+  retry 1: HTTP Error 504: Gateway Timeout; waiting 10s
+  retry 2: HTTP Error 504: Gateway Timeout; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 504: Gateway Timeout; waiting 70s
+  retry 5: HTTP Error 504: Gateway Timeout; waiting 90s
+topic coin [Q258 P17]: FAILED gave up
+  retry 1: HTTP Error 504: Gateway Timeout; waiting 10s
+  retry 2: HTTP Error 504: Gateway Timeout; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 504: Gateway Timeout; waiting 70s
+  retry 5: HTTP Error 504: Gateway Timeout; waiting 90s
+topic coin [Q258 P131]: FAILED gave up
+  retry 1: HTTP Error 504: Gateway Timeout; waiting 10s
+  retry 2: HTTP Error 504: Gateway Timeout; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 500: Internal Server Error; waiting 70s
+  retry 5: HTTP Error 504: Gateway Timeout; waiting 90s
+topic coin [Q258 P276]: FAILED gave up
+topic coin: 0 new
+topic monument: 87 new
+topic memorial: 5 new
+topic railway-station: 76 new
+topic archaeological-site: 96 new
+topic mosque: 12 new
+topic temple: 161 new
+topic sports-event: 361 new
+topic organisation: 178 new
+topic school: 123 new
+topic church: 0 new
+topic settlement: 1647 new
+topic town: 1564 new
+topic city: 18 new
+topic village: 100 new
+topic municipality: 0 new
+topic police: 2 new
+topic law-enforcement-agency: 3 new
+topic masonic-lodge: 0 new
+topic flood: 9 new
+topic earthquake: 4 new
+topic wildfire: 4 new
+topic fire: 5 new
+topic drought: 1 new
+topic storm: 0 new
+topic tropical-cyclone: 1 new
+topic bombing: 0 new
+topic car-bombing: 0 new
+topic attack: 88 new
+topic skyscraper: 18 new
+topic tower: 4 new
+topic national-park: 27 new
+topic nature-reserve: 274 new
+topic protected-area: 233 new
+topic world-heritage-site: 1 new
+topic legend: 0 new
+topic trial: 5 new
+topic legal-case: 390 new
+topic murder: 21 new
+topic sports-team: 264 new
+topic national-team: 39 new
+topic stadium: 131 new
+topic hospital: 113 new
+topic prison: 12 new
+topic airport: 156 new
+topic power-station: 45 new
+topic military-unit: 476 new
+topic military-base: 14 new
+topic radio-station: 108 new
+topic television-station: 18 new
+made-by-sa-manufacturer: 106 rows, 105 new
+  retry 1: HTTP Error 504: Gateway Timeout; waiting 10s
+  retry 2: HTTP Error 429: Too Many Requests; waiting 30s
+  retry 3: HTTP Error 504: Gateway Timeout; waiting 50s
+  retry 4: HTTP Error 504: Gateway Timeout; waiting 70s
+  retry 5: HTTP Error 502: Bad Gateway; waiting 90s
+invented-or-discovered-by-south-african: FAILED gave up
+literary-work-from-sa: 86 rows, 86 new
+literary-work-by-sa-author: 149 rows, 72 new
+food-or-drink-from-sa: 10 rows, 10 new
+endemic-species: 758 rows, 758 new
+national-symbol: 7 rows, 7 new
+raw/registers2/people.jsonl: wrote 6289 of 6289
+  retry 1: HTTP Error 400: Bad Request; waiting 10s
+  retry 2: HTTP Error 400: Bad Request; waiting 30s
+  retry 3: HTTP Error 400: Bad Request; waiting 50s
+  retry 4: HTTP Error 400: Bad Request; waiting 70s
+  retry 5: HTTP Error 400: Bad Request; waiting 90s
+  raw/registers2/topics.jsonl batch 0: FAILED gave up
+  retry 1: HTTP Error 400: Bad Request; waiting 10s
+  retry 2: HTTP Error 400: Bad Request; waiting 30s
+  retry 3: HTTP Error 400: Bad Request; waiting 50s
+  retry 4: HTTP Error 400: Bad Request; waiting 70s
+  retry 5: HTTP Error 400: Bad Request; waiting 90s
+  raw/registers2/topics.jsonl batch 7800: FAILED gave up
+raw/registers2/topics.jsonl: wrote 7600 of 7932
+done
