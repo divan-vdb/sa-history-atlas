@@ -97,7 +97,8 @@
     "legend_site": "Landmark standing",
     "legend_scaffold": "Under construction",
     "legend_ruin": "Ruin or removed",
-    "legend_person": "Person, where they were this month"
+    "legend_person": "Person, where they were this month",
+    "places": "Towns and cities"
   },
   "panel": {
     "date": "Date",
@@ -252,7 +253,7 @@
     "title": "About this atlas",
     "body": "An interactive map of South Africa's history, from the deep past to 2023. Every fact carries its sources and how sure we are of it. Where sources disagree, the card says so instead of picking one quietly. Contested events are told from the sides that lived them.",
     "build": "Session 1 (foundation): the map, timeline and first seed records. Much more is on the way.",
-    "data": "Base geography: Natural Earth (public domain). Map engine: MapLibre GL JS. Timeline: D3.",
+    "data": "Base geography: Natural Earth (public domain). Map engine: MapLibre GL JS. Timeline: D3. Towns and cities: Wikidata (CC0) and Natural Earth.",
     "licence": "Code: MIT licence. Text: CC BY 4.0.",
     "repo": "Source code and data on GitHub"
   },
@@ -262,10 +263,18 @@
     "shift": "Shift + ← → : one year",
     "alt": "Alt + ← → : previous or next event",
     "space": "Space : play or pause",
-    "esc": "Esc : close panels"
+    "esc": "Esc : close panels",
+    "map_title": "On the map",
+    "zoom": "Scroll, pinch or double-click to zoom in where you point; provinces, then cities, then towns appear as you go closer.",
+    "pin": "Double-click a pin to zoom in on it.",
+    "home": "⌂ button: back to the whole country.",
+    "towns": "Towns appear from the year they were founded, under the name they had then. Towns whose founding date has not been checked yet appear from 1950."
   },
   "report": {
     "issue_title": "Correction: {title} ({id})",
     "issue_body": "Record: {id}\nTitle: {title}\nLink: {url}\n\nWhat is wrong?\n\n\nWhat is the correct information, and which source supports it?\n\n"
+  },
+  "map": {
+    "whole_country": "Show the whole country"
   }
 }

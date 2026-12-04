@@ -97,7 +97,8 @@
     "legend_site": "Landmerk staan",
     "legend_scaffold": "In aanbou",
     "legend_ruin": "Ruïne of verwyder",
-    "legend_person": "Persoon, waar hy of sy hierdie maand was"
+    "legend_person": "Persoon, waar hy of sy hierdie maand was",
+    "places": "Dorpe en stede"
   },
   "panel": {
     "date": "Datum",
@@ -252,7 +253,7 @@
     "title": "Oor hierdie atlas",
     "body": "'n Interaktiewe kaart van Suid-Afrika se geskiedenis, van die diep verlede tot 2023. Elke feit dra sy bronne en hoe seker ons daarvan is. Waar bronne verskil, sê die kaart dit eerder as om stilweg een te kies. Betwiste gebeure word vertel uit die oogpunt van almal wat dit beleef het.",
     "build": "Sessie 1 (fondament): die kaart, die tydlyn en die eerste saadinskrywings. Baie meer is op pad.",
-    "data": "Basisgeografie: Natural Earth (publieke domein). Kaartenjin: MapLibre GL JS. Tydlyn: D3.",
+    "data": "Basisgeografie: Natural Earth (publieke domein). Kaartenjin: MapLibre GL JS. Tydlyn: D3. Dorpe en stede: Wikidata (CC0) en Natural Earth.",
     "licence": "Kode: MIT-lisensie. Teks: CC BY 4.0.",
     "repo": "Bronkode en data op GitHub"
   },
@@ -262,10 +263,18 @@
     "shift": "Shift + ← → : een jaar",
     "alt": "Alt + ← → : vorige of volgende gebeurtenis",
     "space": "Spasie : speel of wag",
-    "esc": "Esc : maak panele toe"
+    "esc": "Esc : maak panele toe",
+    "map_title": "Op die kaart",
+    "zoom": "Rol, knyp of dubbelklik om in te zoem waar jy wys; provinsies, dan stede, dan dorpe verskyn hoe nader jy kom.",
+    "pin": "Dubbelklik op 'n speld om daarop in te zoem.",
+    "home": "⌂-knoppie: terug na die hele land.",
+    "towns": "Dorpe verskyn vanaf die jaar waarin hulle gestig is, onder die naam wat hulle toe gehad het. Dorpe waarvan die stigtingsdatum nog nie nagegaan is nie, verskyn vanaf 1950."
   },
   "report": {
     "issue_title": "Regstelling: {title} ({id})",
     "issue_body": "Inskrywing: {id}\nTitel: {title}\nSkakel: {url}\n\nWat is verkeerd?\n\n\nWat is die korrekte inligting, en watter bron staaf dit?\n\n"
+  },
+  "map": {
+    "whole_country": "Wys die hele land"
   }
 }

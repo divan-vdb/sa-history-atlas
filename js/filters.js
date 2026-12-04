@@ -60,7 +60,7 @@ export function render() {
         <span class="legend-actions"><button type="button" class="link-btn" data-action="all">${esc(t('filters.all'))}</button> · <button type="button" class="link-btn" data-action="none">${esc(t('filters.none'))}</button></span></legend>
         <ul class="cat-list">${cats}</ul></fieldset>
       <fieldset><legend>${esc(t('filters.reference'))}</legend>
-        ${ref('borders', 'filters.modern_borders')}${ref('provinces', 'filters.modern_provinces')}${ref('physical', 'filters.physical_labels')}</fieldset>
+        ${ref('places', 'filters.places')}${ref('borders', 'filters.modern_borders')}${ref('provinces', 'filters.modern_provinces')}${ref('physical', 'filters.physical_labels')}</fieldset>
       <fieldset class="key"><legend>${esc(t('filters.legend'))}</legend>
         <ul class="key-list">
           <li><span class="k k-active"></span>${esc(t('filters.legend_active'))}</li>

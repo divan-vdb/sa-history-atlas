@@ -31,6 +31,14 @@
       "licence": "Public domain",
       "source_url": "https://github.com/nvkelso/natural-earth-vector",
       "notes": "Built by scripts/build-anim.py: each reservoir is cut into 12 growing stages spreading from the dam wall; the N1 is traced through 1:10m road segments between town waypoints (about 2,030 km against the official 1,936 km)."
+    },
+    {
+      "path": "geo/places.geojson",
+      "title": "Towns and cities (names in English and Afrikaans, population, founding year)",
+      "author": "Wikidata contributors; Natural Earth",
+      "licence": "CC0 1.0 (Wikidata); public domain (Natural Earth)",
+      "source_url": "https://www.wikidata.org/",
+      "notes": "Fetched by .github/workflows/fetch-places.yml, built by scripts/build-places.py. Founding years are Wikidata's inception dates, a starting map only (D7). Name changes after Wikipedia's 'List of renamed places in South Africa' (CC BY-SA 4.0)."
     }
   ]
 }

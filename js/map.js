@@ -2,8 +2,8 @@
 import * as maplibregl from '../vendor/maplibre-gl/maplibre-gl.mjs';
 import { visualState } from './lifecycle.js';
 import { CAT_COLOR, INK, PAPER } from './config.js';
-import { tr, getLang, fmtRange } from './i18n.js';
-import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons } from './board.js';
+import { t, tr, getLang, fmtRange } from './i18n.js';
+import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons } from './board.js';
 import { initAnim, updateAnim } from './anim.js';
 
 const SA_BOUNDS = [[16.2, -35.2], [33.2, -21.9]];
@@ -11,6 +11,11 @@ const MAX_BOUNDS = [[2, -44], [50, -8]];
 const HIT_LAYERS = ['rec-pins', 'rec-people', 'rec-places']; // animated dams and routes are added on load
 const TERRAIN_BOUNDS = [12.66, -37.71, 37.96, -19.32];
 const WALL_STEPS = 10;
+// Towns and cities appear as the viewer zooms in: rank 0 (capitals, metros) first, villages last.
+const PLACE_MINZOOM = [3.8, 5.2, 6.2, 7.1, 8.0, 9.0];
+// A town with no recorded founding date is shown only from this year, so the map never shows a
+// town before it existed; it moves to its true year once its founding date is checked.
+const UNDATED_FROM = 1950;
 
 let map;
 let ctx;              // { getRecord, onSelect, onCount }
@@ -18,6 +23,10 @@ let lastKey = '';
 let pulseRaf = 0;
 let hoverPopup;
 let peopleById = new Map();
+let placeFeatures = [];   // geo/places.geojson features (towns and cities)
+let placesKey = '';
+let boardPts = [];        // sampled outline of the board, for fitting the whole country on screen
+let narrowView = false;
 
 function baseUrl() { return location.origin + location.pathname.replace(/[^/]*$/, ''); }
 
@@ -48,6 +57,7 @@ function baseStyle(geo, texture) {
       texture: { type: 'image', url: texture.url, coordinates: texture.coordinates },
       dem: { type: 'raster-dem', tiles: [`${baseUrl()}geo/terrain/{z}/{x}/{y}.png`], tileSize: 256, encoding: 'terrarium', minzoom: 3, maxzoom: 8, bounds: TERRAIN_BOUNDS },
       trees: { type: 'geojson', data: texture.trees },
+      places: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       records: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
     },
     layers: [
@@ -71,9 +81,12 @@ function baseStyle(geo, texture) {
           'hillshade-shadow-color': ['rgba(58,42,18,0.6)', 'rgba(58,42,18,0.7)', 'rgba(58,42,18,0.45)', 'rgba(58,42,18,0.35)'] } },
       { id: 'board-rim', type: 'line', source: 'board', paint: { 'line-color': 'rgba(255,246,214,0.85)', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1, 9, 2] } },
       { id: 'lakes', type: 'fill', source: 'lakes', paint: { 'fill-color': '#7fb6cf', 'fill-outline-color': '#4f8fb0' } },
-      { id: 'provinces-casing', type: 'line', source: 'provinces', paint: { 'line-color': 'rgba(70,52,24,0.35)', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 2.2, 9, 4] } },
+      { id: 'provinces-casing', type: 'line', source: 'provinces',
+        paint: { 'line-color': 'rgba(70,52,24,0.35)', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 2.2, 9, 4],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0.35, 5, 0.75, 6.5, 1] } },
       { id: 'provinces', type: 'line', source: 'provinces',
-        paint: { 'line-color': 'rgba(255,248,226,0.9)', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1, 9, 1.8], 'line-dasharray': [3, 2] } },
+        paint: { 'line-color': 'rgba(255,248,226,0.9)', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1, 9, 1.8], 'line-dasharray': [3, 2],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0.45, 5, 0.85, 6.5, 1] } },
       { id: 'borders', type: 'line', source: 'borders',
         paint: { 'line-color': '#5e4a2c', 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1.2, 9, 2.4], 'line-dasharray': [4, 2], 'line-opacity': 0.8 } },
       { id: 'rivers', type: 'line', source: 'rivers', filter: ['<=', ['get', 'rank'], 7],
@@ -89,10 +102,11 @@ function baseStyle(geo, texture) {
         layout: { 'text-field': nameField, 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 8, 15],
           'text-transform': 'uppercase', 'text-letter-spacing': 0.2 },
         paint: { 'text-color': '#8f8572', 'text-halo-color': 'rgba(238,232,217,0.9)', 'text-halo-width': 1.2 } },
-      { id: 'province-labels', type: 'symbol', source: 'province_labels',
-        layout: { 'text-field': nameField, 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 10, 8, 15],
+      { id: 'province-labels', type: 'symbol', source: 'province_labels', minzoom: 4, maxzoom: 9,
+        layout: { 'text-field': nameField, 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 10, 6, 13, 8, 16],
           'text-transform': 'uppercase', 'text-letter-spacing': 0.18, 'text-max-width': 7, 'text-padding': 4 },
-        paint: { 'text-color': 'rgba(70,52,24,0.78)', ...halo } },
+        paint: { 'text-color': 'rgba(70,52,24,0.78)', ...halo,
+          'text-opacity': ['interpolate', ['linear'], ['zoom'], 4, 0, 4.6, 0.85, 7.6, 0.85, 8.8, 0] } },
       { id: 'physical-labels', type: 'symbol', source: 'labels', minzoom: 5,
         layout: { 'text-field': nameField, 'text-font': ['Open Sans Italic'],
           'text-size': ['match', ['get', 'kind'], 'water', 15, 'region', 12, 11],
@@ -120,20 +134,117 @@ function addRecordLayers() {
     paint: { 'circle-radius': 13, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': '#f3c14b', 'circle-stroke-width': 3.5, 'circle-pitch-alignment': 'map' } });
   map.addLayer({ id: 'rec-places', type: 'circle', source: 'records', filter: ['==', ['get', 'mk'], 'place'],
     paint: { 'circle-radius': 4.5, 'circle-color': PAPER, 'circle-stroke-color': INK, 'circle-stroke-width': 1.6 } });
+  addPlaceLayers([1]);
   map.addLayer({ id: 'rec-pins', type: 'symbol', source: 'records', filter: ['in', ['get', 'mk'], ['literal', ['point', 'site']]],
-    layout: { 'icon-image': ['get', 'icon'], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true,
+    layout: { 'icon-image': ['get', 'icon'], 'icon-anchor': 'bottom', 'icon-offset': [0, 2], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
       'icon-pitch-alignment': 'viewport', 'symbol-sort-key': ['get', 'prom'], 'symbol-z-order': 'source',
       'icon-size': ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.85, ['get', 'sz']], 8, ['*', 1.05, ['get', 'sz']]] },
     paint: { 'icon-opacity': ['get', 'op'] } });
-  map.addLayer(label('rec-labels-0', 0, 0));
-  map.addLayer(label('rec-labels-1', 1, 5));
   map.addLayer(label('rec-labels-2', 2, 6.5));
+  map.addLayer(label('rec-labels-1', 1, 5));
+  map.addLayer(label('rec-labels-0', 0, 0));
   map.addLayer({ id: 'rec-people', type: 'symbol', source: 'records', filter: ['==', ['get', 'mk'], 'person'],
     layout: { 'icon-image': 'person', 'icon-size': ['interpolate', ['linear'], ['zoom'], 4, 0.8, 9, 1.1], 'icon-offset': [24, -22], 'icon-pitch-alignment': 'viewport',
       'icon-allow-overlap': true, 'icon-ignore-placement': true,
       'text-field': ['get', 'label'], 'text-font': ['Open Sans Semibold'], 'text-size': 12.5, 'text-anchor': 'left', 'text-offset': [3.3, -1.7], 'text-optional': true },
     paint: { 'text-color': '#5e3f0b', 'text-halo-color': 'rgba(250,244,228,0.95)', 'text-halo-width': 1.8 } });
+  // Capitals and the biggest cities on top: MapLibre places the top layer first, so record labels make way for them.
+  addPlaceLayers([0]);
 }
+
+// ---------------------------------------------------------------- towns and cities
+/**
+ * One symbol layer per rank, so that bigger places win when labels collide (MapLibre places the
+ * top layer first). Towns go just above the trees; cities and capitals go between the record
+ * labels (see addRecordLayers), so a city's name beats a minor record's label but not a major one.
+ */
+function addPlaceLayers(ranks, beforeId) {
+  for (const rank of ranks) {
+    const key = rank === 0; // capitals and the biggest cities: always shown; record labels make way for them
+    map.addLayer({
+      id: `places-${rank}`, type: 'symbol', source: 'places', minzoom: PLACE_MINZOOM[rank], filter: ['==', ['get', 'rank'], rank],
+      layout: {
+        'icon-image': ['get', 'icon'], 'icon-size': ['interpolate', ['linear'], ['zoom'], 4, 0.8, 9, 1.1],
+        'text-field': ['get', 'label'], 'text-font': [rank <= 1 ? 'Open Sans Semibold' : 'Open Sans Regular'],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 4, [11.5, 11, 10.5, 10.5, 10, 10][rank], 9, [16, 15, 13.5, 12.5, 12, 11.5][rank]],
+        ...(key ? { 'text-anchor': ['get', 'anchor'], 'text-offset': ['get', 'offset'], 'text-allow-overlap': true, 'icon-allow-overlap': true }
+          : { 'text-variable-anchor': ['left', 'right', 'top', 'bottom'], 'text-radial-offset': 0.55, 'text-justify': 'auto' }),
+        'text-max-width': 9, 'text-padding': 3, 'symbol-sort-key': ['get', 'sort'],
+      },
+      paint: { 'text-color': ['case', ['get', 'capital'], '#2b2112', '#3d3220'], 'text-halo-color': 'rgba(250,244,228,0.92)', 'text-halo-width': 1.5,
+        'icon-opacity': ['interpolate', ['linear'], ['zoom'], PLACE_MINZOOM[rank], 0.5, PLACE_MINZOOM[rank] + 0.4, 1],
+        'text-opacity': ['interpolate', ['linear'], ['zoom'], PLACE_MINZOOM[rank], 0.4, PLACE_MINZOOM[rank] + 0.4, 1] },
+    }, beforeId);
+  }
+}
+
+/** Show each town from the year it was founded, under the name it had in that year. */
+function updatePlaces(year, lang) {
+  const key = `${year}|${lang}`;
+  if (key === placesKey || !map.getSource('places')) return;
+  placesKey = key;
+  const af = lang === 'af';
+  const features = [];
+  for (const f of placeFeatures) {
+    const p = f.properties;
+    if (year < (p.from ?? UNDATED_FROM)) continue;
+    const old = (p.names ?? []).find(n => year < n.until);
+    const label = old ? (af ? old.af ?? old.en : old.en) : (af ? p.name_af || p.name_en : p.name_en);
+    const anchor = p.anchor ?? 'left';
+    const offset = { left: [0.75, 0], right: [-0.75, 0], 'bottom-left': [0.55, -0.25], 'top-left': [0.55, 0.25], 'bottom-right': [-0.55, -0.25], 'top-right': [-0.55, 0.25] }[anchor] ?? [0.75, 0];
+    features.push({ type: 'Feature', geometry: f.geometry,
+      properties: { rank: p.rank, sort: p.sort, capital: !!p.capital, icon: p.capital ? 'place-capital' : p.rank <= 1 ? 'place-city' : 'place-town', label, anchor, offset } });
+  }
+  map.getSource('places').setData({ type: 'FeatureCollection', features });
+}
+
+// ---------------------------------------------------------------- whole-country view
+/** Fit the whole board (South Africa, Lesotho, Eswatini) on screen at the diorama tilt, clear of any open panel. */
+export function fitBoard({ animate = false } = {}) {
+  if (!map || !boardPts.length) return;
+  const el = map.getContainer();
+  const W = el.clientWidth, H = el.clientHeight;
+  const pad = narrowView ? { top: 14, bottom: 30, left: 12, right: 12 } : { top: 34, bottom: 56, left: 36, right: 36 };
+  const panel = document.getElementById('panel');
+  if (panel && !panel.hidden) {
+    const r = panel.getBoundingClientRect(), m = el.getBoundingClientRect();
+    if (narrowView) pad.bottom += Math.max(0, m.bottom - r.top);
+    else pad.right += Math.max(0, m.right - r.left);
+  }
+  const start = { center: map.getCenter(), zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() };
+  map.jumpTo({ center: [25.6, -28.9], zoom: narrowView ? 4.2 : 5.4, pitch: narrowView ? 38 : 48, bearing: 0 });
+  for (let i = 0; i < 6; i++) {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (const p of boardPts) { const q = map.project(p); x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); }
+    const aw = W - pad.left - pad.right, ah = H - pad.top - pad.bottom;
+    const scale = Math.min(aw / (x1 - x0), ah / (y1 - y0));
+    const dx = (x0 + x1) / 2 - (pad.left + aw / 2), dy = (y0 + y1) / 2 - (pad.top + ah / 2);
+    map.jumpTo({ center: map.unproject([W / 2 + dx, H / 2 + dy]), zoom: map.getZoom() + Math.log2(scale) });
+    if (Math.abs(Math.log2(scale)) < 0.005 && Math.abs(dx) < 1 && Math.abs(dy) < 1) break;
+  }
+  if (!animate) return;
+  const end = { center: map.getCenter(), zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() };
+  map.jumpTo(start);
+  map.easeTo({ ...end, duration: reduceMotion.matches ? 0 : 900 });
+}
+
+class HomeControl {
+  onAdd() {
+    this.div = document.createElement('div');
+    this.div.className = 'maplibregl-ctrl maplibregl-ctrl-group';
+    this.btn = document.createElement('button');
+    this.btn.type = 'button';
+    this.btn.className = 'atlas-home';
+    this.btn.innerHTML = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 9.2 10 3.5l7 5.7v7.3h-4.6v-4.7H7.6v4.7H3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+    this.btn.addEventListener('click', () => fitBoard({ animate: true }));
+    this.setLabel();
+    this.div.append(this.btn);
+    return this.div;
+  }
+  setLabel() { const l = t('map.whole_country'); this.btn.title = l; this.btn.setAttribute('aria-label', l); }
+  onRemove() { this.div.remove(); }
+}
+let homeControl;
 
 // ---------------------------------------------------------------- data → features
 const RADIUS = { 5: 8, 4: 6.5, 3: 5.5, 2: 4.5, 1: 4 };
@@ -193,6 +304,7 @@ export function update(records, s) {
     }
   }
   map.setFilter('rec-selected', ['==', ['get', 'id'], s.selected ?? '']);
+  updatePlaces(Math.floor(s.t), s.lang);
   updateAnim(s, records);
 }
 
@@ -216,12 +328,15 @@ function animatePulse(now) {
 export function setLanguage(lang) {
   const nameField = ['get', lang === 'af' ? 'name_af' : 'name_en'];
   for (const id of ['river-labels', 'physical-labels', 'water-labels', 'province-labels', 'country-labels']) if (map.getLayer(id)) map.setLayoutProperty(id, 'text-field', nameField);
+  homeControl?.setLabel();
   lastKey = '';
+  placesKey = '';
 }
 
-export function setReference({ borders, provinces, physical }) {
+export function setReference({ borders, provinces, physical, places = true }) {
   if (!map) return;
   const vis = (on) => (on ? 'visible' : 'none');
+  for (const id of PLACE_MINZOOM.map((_, r) => `places-${r}`)) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', vis(places));
   map.setLayoutProperty('borders', 'visibility', vis(borders));
   for (const id of ['provinces', 'provinces-casing', 'province-labels']) map.setLayoutProperty(id, 'visibility', vis(provinces));
   for (const id of ['physical-labels', 'river-labels', 'water-labels']) map.setLayoutProperty(id, 'visibility', vis(physical));
@@ -234,6 +349,7 @@ export function flyTo(rec) {
 }
 
 export function resize() { map?.resize(); }
+export function getMap() { return map; }
 
 // ---------------------------------------------------------------- interaction
 function idsAt(point, pad) {
@@ -247,6 +363,16 @@ function setupInteraction() {
   map.on('click', (e) => {
     const ids = idsAt(e.point, coarse ? 14 : 7);
     if (ids.length) ctx.onSelect(ids);
+  });
+  // Double-click (or double-tap) a marker to zoom in on it; elsewhere the map zooms in at the pointer.
+  map.on('dblclick', (e) => {
+    const feats = map.queryRenderedFeatures([[e.point.x - 8, e.point.y - 8], [e.point.x + 8, e.point.y + 8]], { layers: HIT_LAYERS });
+    const pt = feats.find(f => f.geometry.type === 'Point');
+    if (!pt) return;
+    e.preventDefault();
+    const center = pt.geometry.coordinates, zoom = Math.min(map.getMaxZoom(), map.getZoom() + 1.5);
+    // after MapLibre has finished handling the double-click, or it cancels the move straight away
+    setTimeout(() => map.easeTo({ center, zoom, duration: reduceMotion.matches ? 0 : 600 }), 0);
   });
   hoverPopup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12, className: 'atlas-tip', maxWidth: '260px' });
   map.on('mousemove', (e) => {
@@ -263,6 +389,22 @@ function setupInteraction() {
   map.on('mouseout', () => hoverPopup.remove());
 }
 
+/** Every ~nth vertex of the board outline, for fitting the view. */
+function samplePoints(fc, n) {
+  const pts = [];
+  const walk = (c) => { if (typeof c[0] === 'number') pts.push(c); else c.forEach(walk); };
+  for (const f of fc?.features ?? []) walk(f.geometry.coordinates);
+  const step = Math.max(1, Math.floor(pts.length / n));
+  return pts.filter((_, i) => i % step === 0);
+}
+
+/** Drop a town when the atlas has its own record for that place (e.g. Centurion's names over time). */
+function placesWithoutRecords(fc, placeRecords) {
+  if (!fc?.features) return [];
+  const near = (a, b) => Math.abs(a[0] - b.lng) < 0.03 && Math.abs(a[1] - b.lat) < 0.03;
+  return fc.features.filter(f => !placeRecords.some(r => r.loc && near(f.geometry.coordinates, r.loc)));
+}
+
 export function escapeHtml(s) {
   return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
@@ -275,9 +417,12 @@ export function escapeHtml(s) {
 export async function initMap(container, geo, context) {
   ctx = context;
   peopleById = context.people;
-  const texture = await makeBoardTexture(geo.board);
+  placeFeatures = placesWithoutRecords(geo.places, context.placeRecords ?? []);
+  boardPts = samplePoints(geo.board, 240);
+  const texture = await makeBoardTexture(geo.board, geo.biomes);
   texture.trees = scatterTrees(texture.sample);
   const narrow = container.clientWidth < 700;
+  narrowView = narrow;
   return new Promise((resolve, reject) => {
     map = new maplibregl.Map({
       container,
@@ -293,9 +438,11 @@ export async function initMap(container, geo, context) {
     });
     map.keyboard.disable(); // arrow keys move the timeline instead (plan §6)
     map.addControl(new maplibregl.NavigationControl({ showCompass: true, visualizePitch: true }), 'top-right');
+    homeControl = new HomeControl();
+    map.addControl(homeControl, 'top-right');
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left');
     map.addControl(new maplibregl.AttributionControl({ compact: true,
-      customAttribution: 'Natural Earth · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · MapLibre' }), 'bottom-right');
+      customAttribution: 'Natural Earth · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · MapLibre' }), 'bottom-right');
     map.on('error', (e) => console.warn('map:', e?.error?.message ?? e));
     map.once('load', () => {
       addDecorIcons(map);
@@ -304,12 +451,14 @@ export async function initMap(container, geo, context) {
           'icon-pitch-alignment': 'viewport', 'symbol-z-order': 'viewport-y',
           'icon-size': ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.55, ['get', 's']], 7, ['*', 0.9, ['get', 's']], 10, ['*', 1.3, ['get', 's']]] } }, 'river-labels');
       addPinIcons(map, CAT_COLOR, INK, PAPER);
+      addPlaceIcons(map);
+      addPlaceLayers([5, 4, 3, 2], 'river-labels');
       addRecordLayers();
       HIT_LAYERS.push(...initAnim(map, geo.anim, context.animRecords ?? []));
       setupInteraction();
       container.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
-      // tilt the board towards the viewer, like a diorama
-      map.jumpTo({ pitch: narrow ? 38 : 48, zoom: map.getZoom() + (narrow ? 0.15 : 0.3), center: [map.getCenter().lng + 0.3, map.getCenter().lat - 1.1] });
+      // tilt the board towards the viewer, like a diorama, with the whole country in view
+      fitBoard();
       resolve(map);
     });
     setTimeout(() => { if (!map.loaded()) reject(new Error('Map did not finish loading')); }, 30000);

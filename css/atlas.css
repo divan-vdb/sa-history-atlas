@@ -250,3 +250,9 @@ legend { font: 600 13px/1.3 var(--font-ui); text-transform: uppercase; letter-sp
 
 /* D20: note under records that animate as the viewer scrubs */
 .anim-note { font-size: 0.86rem; color: #5b5346; background: rgba(92, 107, 192, 0.08); border-left: 3px solid #5c6bc0; padding: 0.45rem 0.6rem; border-radius: 4px; }
+/* "Whole country" button under the zoom controls */
+.maplibregl-ctrl button.atlas-home { display: flex; align-items: center; justify-content: center; color: var(--ink); }
+/* Keep the zoom, compass and whole-country buttons visible beside an open record panel */
+@media (min-width: 761px) {
+  body:has(#panel:not([hidden])) .maplibregl-ctrl-top-right { right: min(var(--drawer-w), 94vw); transition: right 0.18s ease-out; }
+}

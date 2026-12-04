@@ -17,7 +17,7 @@ const state = {
   mode: 'upto',
   cats: new Set(CATEGORIES.map(c => c.id)),
   showPeople: true,
-  ref: { borders: true, provinces: true, physical: true },
+  ref: { borders: true, provinces: true, physical: true, places: true },
   selected: null,
 };
 
@@ -125,6 +125,8 @@ async function loadGeo() {
   const out = {};
   for (const name of Object.keys(topo.objects)) out[name] = topojson.feature(topo, topo.objects[name]);
   try { out.anim = await getJSON('geo/anim.geojson'); } catch { out.anim = null; } // dams and routes that animate (D20)
+  try { out.places = await getJSON('geo/places.geojson'); } catch { out.places = null; } // towns and cities
+  try { out.biomes = await getJSON('geo/biomes.geojson'); } catch { out.biomes = null; } // biome boundaries for the board texture
   return out;
 }
 
@@ -227,6 +229,7 @@ async function boot() {
     onCount: setCount,
     people: db.people,
     animRecords: [...db.byId.values()].filter(r => r.anim),
+    placeRecords: db.records.filter(r => r.kind === 'place'),
   });
   mapView.setReference(state.ref);
 
@@ -235,7 +238,7 @@ async function boot() {
   document.body.classList.remove('loading');
   refresh();
   if (fromHash.rec) selectRecord(fromHash.rec, { fly: true });
-  window.atlas = { state, db, setTime, selectRecord }; // handy for debugging in the console
+  window.atlas = { state, db, setTime, selectRecord, map: mapView.getMap() }; // handy for debugging in the console
 }
 
 boot().catch((e) => {

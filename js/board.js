@@ -91,41 +91,70 @@ function geometriesOf(fc) {
   return [fc.geometry ?? fc];
 }
 
+/** Nearest biome to an RGB colour (used to read biome ids back from a painted canvas). */
+const BIOME_RGB = BIOME_IDS.map(id => hex(BIOMES[id].colour));
+function nearestBiome(r, g, b) {
+  let best = 0, bd = Infinity;
+  BIOME_RGB.forEach(([R, G, B], i) => { const d = (R - r) ** 2 + (G - g) ** 2 + (B - b) ** 2; if (d < bd) { bd = d; best = i; } });
+  return best;
+}
+function paintBiomes(ctx, biomes, toPx, blur = 0) {
+  ctx.save();
+  if (blur && 'filter' in ctx) ctx.filter = `blur(${blur}px)`;
+  for (const f of biomes.features) {
+    const b = BIOMES[f.properties.biome];
+    if (!b) continue;
+    ctx.beginPath(); tracePolygons(ctx, f.geometry, toPx);
+    ctx.fillStyle = b.colour; ctx.fill('evenodd');
+  }
+  ctx.restore();
+}
+
 /**
- * Paint the board's top surface. Returns a blob URL for a MapLibre image source, its corner
- * coordinates, and a sampler for decorations.
+ * Paint the board's top surface. With `biomes` (geo/biomes.geojson: real boundaries), the colours
+ * follow them; without it, they come from the anchor points above. Returns a blob URL for a
+ * MapLibre image source, its corner coordinates, and a sampler for decorations.
  */
-export async function makeBoardTexture(board, width = 2048) {
+export async function makeBoardTexture(board, biomes = null, width = 2048) {
   const [W, S, E, N] = BOARD_BBOX;
   const x0 = mercX(W), x1 = mercX(E), y0 = mercY(N), y1 = mercY(S);
   const height = Math.round(width * (y1 - y0) / (x1 - x0));
   const toPx = (lng, lat) => [((mercX(lng) - x0) / (x1 - x0)) * width, ((mercY(lat) - y0) / (y1 - y0)) * height];
   const rand = rng(1652);
 
-  // 1. coarse biome field, scaled up smoothly
-  const cw = 160, ch = Math.round(cw * height / width);
+  // 1. biome field: a coarse grid of biome ids and vegetation, and the colours at full size
+  const cw = biomes ? 320 : 160, ch = Math.round(cw * height / width);
   const coarse = document.createElement('canvas'); coarse.width = cw; coarse.height = ch;
-  const cctx = coarse.getContext('2d');
-  const cimg = cctx.createImageData(cw, ch);
+  const cctx = coarse.getContext('2d', { willReadFrequently: true });
   const veg = new Float32Array(cw * ch);
   const dom = new Uint8Array(cw * ch);
-  for (let j = 0; j < ch; j++) {
-    const lat = invMercY(y0 + ((j + 0.5) / ch) * (y1 - y0));
-    for (let i = 0; i < cw; i++) {
-      const lng = W + ((i + 0.5) / cw) * (E - W);
-      const b = biomeAt(lng, lat);
-      const k = (j * cw + i) * 4;
-      cimg.data[k] = b.r; cimg.data[k + 1] = b.g; cimg.data[k + 2] = b.b; cimg.data[k + 3] = 255;
-      veg[j * cw + i] = b.veg;
-      dom[j * cw + i] = BIOME_IDS.indexOf(b.biome);
-    }
-  }
-  cctx.putImageData(cimg, 0, 0);
-
   const canvas = document.createElement('canvas'); canvas.width = width; canvas.height = height;
   const ctx = canvas.getContext('2d', { willReadFrequently: true });
   ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
-  ctx.drawImage(coarse, 0, 0, width, height);
+  if (biomes?.features?.length) {
+    const toCoarse = (lng, lat) => { const [px, py] = toPx(lng, lat); return [px * cw / width, py * ch / height]; };
+    cctx.fillStyle = BIOMES.grassland.colour; cctx.fillRect(0, 0, cw, ch);
+    paintBiomes(cctx, biomes, toCoarse);
+    const cd = cctx.getImageData(0, 0, cw, ch).data;
+    for (let p = 0; p < cw * ch; p++) { const bi = nearestBiome(cd[p * 4], cd[p * 4 + 1], cd[p * 4 + 2]); dom[p] = bi; veg[p] = BIOMES[BIOME_IDS[bi]].veg; }
+    ctx.fillStyle = BIOMES.grassland.colour; ctx.fillRect(0, 0, width, height);
+    paintBiomes(ctx, biomes, toPx, Math.round(width / 300)); // soft edges between biomes
+  } else {
+    const cimg = cctx.createImageData(cw, ch);
+    for (let j = 0; j < ch; j++) {
+      const lat = invMercY(y0 + ((j + 0.5) / ch) * (y1 - y0));
+      for (let i = 0; i < cw; i++) {
+        const lng = W + ((i + 0.5) / cw) * (E - W);
+        const b = biomeAt(lng, lat);
+        const k = (j * cw + i) * 4;
+        cimg.data[k] = b.r; cimg.data[k + 1] = b.g; cimg.data[k + 2] = b.b; cimg.data[k + 3] = 255;
+        veg[j * cw + i] = b.veg;
+        dom[j * cw + i] = BIOME_IDS.indexOf(b.biome);
+      }
+    }
+    cctx.putImageData(cimg, 0, 0);
+    ctx.drawImage(coarse, 0, 0, width, height);
+  }
 
   // 2. texture: patches, grain and grass speckle
   const img = ctx.getImageData(0, 0, width, height);
@@ -245,5 +274,22 @@ export function addPinIcons(map, colours, ink, paper) {
     g.beginPath(); g.arc(22, 21, 17, 0, Math.PI * 2); g.fillStyle = paper; g.fill(); g.lineWidth = 3.5; g.strokeStyle = '#b8862b'; g.stroke();
     g.fillStyle = ink; g.beginPath(); g.arc(22, 16.5, 5, 0, Math.PI * 2); g.fill();
     g.beginPath(); g.ellipse(22, 31, 9.5, 7, 0, Math.PI, 0); g.fill();
+  }), { pixelRatio: 2 });
+}
+
+/** Town and city markers: a ringed square for capitals, a filled dot for cities, a small dot for towns. */
+export function addPlaceIcons(map) {
+  map.addImage('place-capital', canvasIcon(26, 26, (g) => {
+    g.fillStyle = 'rgba(250,244,228,0.95)'; g.fillRect(3, 3, 20, 20);
+    g.strokeStyle = '#2b2112'; g.lineWidth = 2.6; g.strokeRect(4.5, 4.5, 17, 17);
+    g.fillStyle = '#2b2112'; g.beginPath(); g.arc(13, 13, 4.2, 0, Math.PI * 2); g.fill();
+  }), { pixelRatio: 2 });
+  map.addImage('place-city', canvasIcon(22, 22, (g) => {
+    g.fillStyle = 'rgba(250,244,228,0.95)'; g.beginPath(); g.arc(11, 11, 9.5, 0, Math.PI * 2); g.fill();
+    g.fillStyle = '#3d3220'; g.beginPath(); g.arc(11, 11, 6.5, 0, Math.PI * 2); g.fill();
+  }), { pixelRatio: 2 });
+  map.addImage('place-town', canvasIcon(16, 16, (g) => {
+    g.fillStyle = 'rgba(250,244,228,0.95)'; g.beginPath(); g.arc(8, 8, 7, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = '#3d3220'; g.lineWidth = 2; g.beginPath(); g.arc(8, 8, 4.2, 0, Math.PI * 2); g.stroke();
   }), { pixelRatio: 2 });
 }
