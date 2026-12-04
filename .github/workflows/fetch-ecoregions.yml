@@ -1,0 +1,51 @@
+name: Fetch ecoregions (biome texture)
+
+# RESOLVE Ecoregions 2017 (Dinerstein et al. 2017, CC BY 4.0), clipped to southern Africa, for the
+# board's biome texture until SANBI's vegetation map can be used with permission. Output goes to
+# the `ecoregions-raw` branch; scripts/build-biomes.py turns it into geo/biomes.geojson.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-ecoregions.yml
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download and clip
+        run: |
+          set -e
+          pip install --quiet geopandas shapely pyogrio
+          mkdir -p /tmp/eco /tmp/out/raw/ecoregions && cd /tmp/eco
+          for u in https://storage.googleapis.com/teow2016/Ecoregions2017.zip https://storage.googleapis.com/teow2017/Ecoregions2017.zip; do
+            if curl -sSfL -o eco.zip "$u"; then echo "downloaded $u"; echo "$u" > /tmp/out/raw/ecoregions/source.txt; break; fi
+          done
+          unzip -q eco.zip
+          python3 - <<'PY'
+          import geopandas as gpd, glob, json
+          shp = glob.glob('/tmp/eco/**/*.shp', recursive=True)[0]
+          g = gpd.read_file(shp, bbox=(8, -38, 43, -13))
+          g = g.to_crs(4326)
+          g = g.clip((8, -38, 43, -13))
+          g['geometry'] = g.geometry.simplify(0.01, preserve_topology=True)
+          keep = ['ECO_NAME', 'ECO_ID', 'BIOME_NAME', 'BIOME_NUM', 'REALM', 'COLOR', 'COLOR_BIO', 'LICENSE']
+          g = g[[c for c in keep if c in g.columns] + ['geometry']]
+          g.to_file('/tmp/out/raw/ecoregions/ecoregions-southern-africa.geojson', driver='GeoJSON')
+          print(len(g), 'ecoregions'); print(sorted(set(g['ECO_NAME'])))
+          PY
+      - name: Commit to the ecoregions-raw branch
+        if: always()
+        run: |
+          cd /tmp/out
+          git init -q -b ecoregions-raw
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'RESOLVE Ecoregions 2017 (Dinerstein et al. 2017, CC BY 4.0), clipped to 8-43E, 13-38S and simplified.\n' > README.md
+          git add -A && git commit -q -m "Ecoregions clip $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ecoregions-raw
