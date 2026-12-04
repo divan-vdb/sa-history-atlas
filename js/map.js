@@ -195,7 +195,8 @@ function updatePlaces(year, lang) {
     const anchor = p.anchor ?? 'left';
     const offset = { left: [0.75, 0], right: [-0.75, 0], 'bottom-left': [0.55, -0.25], 'top-left': [0.55, 0.25], 'bottom-right': [-0.55, -0.25], 'top-right': [-0.55, 0.25] }[anchor] ?? [0.75, 0];
     features.push({ type: 'Feature', geometry: f.geometry,
-      properties: { rank: p.rank, sort: p.sort, capital: !!p.capital, icon: p.capital ? 'place-capital' : p.rank <= 1 ? 'place-city' : 'place-town', label, anchor, offset } });
+      properties: { rank: p.rank, sort: p.sort, capital: !!p.capital, icon: p.capital ? 'place-capital' : p.rank <= 1 ? 'place-city' : 'place-town', label, anchor, offset,
+        qid: p.qid ?? '', from: p.from ?? null, from_src: p.from_src ?? null, name_en: label, name_af: label } });
   }
   map.getSource('places').setData({ type: 'FeatureCollection', features });
 }
@@ -204,7 +205,7 @@ function updatePlaces(year, lang) {
 let poiFeatures = [];
 const poiById = new Map();
 let poiKey = '';
-const POI_ALWAYS = new Set(['nature', 'cave', 'archaeology']); // natural and ancient places: shown at every date
+const POI_ALWAYS = new Set(['nature', 'cave', 'archaeology', 'mountain']); // natural and ancient places: shown at every date
 function addPoiLayers() {
   map.addSource('poi', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
   map.addLayer({ id: 'poi-dots', type: 'symbol', source: 'poi', minzoom: 6.3,
@@ -413,7 +414,12 @@ function setupInteraction() {
     if (!map.getLayer('poi-dots')) return;
     const pad = coarse ? 14 : 7;
     const poi = map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['poi-dots'] })[0];
-    if (poi) ctx.onPoi?.(poiById.get(poi.properties.qid));
+    if (poi) { ctx.onPoi?.(poiById.get(poi.properties.qid)); return; }
+    // towns and cities: a card with the opening of their Wikipedia article and where the founding year came from
+    const placeLayers = [0, 1, 2, 3, 4, 5].map(r => `places-${r}`).filter(id => map.getLayer(id));
+    const tp = pad + 6; // town names are small targets
+    const town = map.queryRenderedFeatures([[e.point.x - tp, e.point.y - tp], [e.point.x + tp, e.point.y + tp]], { layers: placeLayers })[0];
+    if (town) ctx.onTown?.(town.properties);
   });
   // Double-click (or double-tap) a marker to zoom in on it; elsewhere the map zooms in at the pointer.
   map.on('dblclick', (e) => {

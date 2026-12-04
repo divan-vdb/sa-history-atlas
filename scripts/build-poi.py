@@ -25,11 +25,13 @@ spec = importlib.util.spec_from_file_location("cl", ROOT / "scripts/check-locati
 cl = importlib.util.module_from_spec(spec); spec.loader.exec_module(cl)
 
 PRIORITY = ["battle", "massacre", "conflict-event", "disaster", "shipwreck", "archaeology", "cave", "fort", "mine", "prison", "monument",
-            "museum", "religious", "university", "stadium", "lighthouse", "dam", "bridge", "nature", "historic-house", "heritage"]
+            "cemetery", "museum", "religious", "university", "stadium", "lighthouse", "dam", "bridge", "nature", "mountain", "historic-house", "heritage"]
 CAT = {"battle": "wars", "massacre": "wars", "conflict-event": "resistance", "disaster": "disasters", "shipwreck": "disasters",
        "archaeology": "deep-past", "cave": "deep-past", "fort": "landmarks", "mine": "economy", "prison": "crime-justice", "monument": "landmarks",
        "museum": "culture-faith", "religious": "culture-faith", "university": "culture-faith", "stadium": "sport", "lighthouse": "infrastructure",
-       "dam": "infrastructure", "bridge": "infrastructure", "nature": "nature", "historic-house": "landmarks", "heritage": "landmarks"}
+       "dam": "infrastructure", "bridge": "infrastructure", "nature": "nature", "historic-house": "landmarks", "heritage": "landmarks",
+       "cemetery": "landmarks", "mountain": "nature"}
+BURIAL = re.compile(r"cemet|grave|burial|kramat|tomb|begraaf|memorial park|necropol|heroes'? acre|garden of remembrance|mausoleum", re.I)
 FREE = re.compile(r"^(cc|public domain|pd|gfdl|attribution|no restrictions|copyrighted free use)", re.I)
 
 
@@ -83,6 +85,11 @@ def main():
         # the same Wikipedia article as an atlas record: its image can illustrate the record
         rid = rec_by_title.get((it.get("en") or "").replace("_", " "))
         if rid and it.get("image"): dup_images.setdefault(rid, it["image"])
+        # Wikidata's burial-place classes also catch bays and harbours; keep "cemetery" only for real burial grounds
+        label0 = it.get("en_label") or it.get("en") or ""
+        if "cemetery" in it["kinds"] and not BURIAL.search(label0):
+            it["kinds"] = [k for k in it["kinds"] if k != "cemetery"]
+            if not it["kinds"]: dropped["outside"] += 0; continue
         kind = next((k for k in PRIORITY if k in it["kinds"]), it["kinds"][0])
         en = sum_by.get(("en", it["en"])) if it.get("en") else None
         af = sum_by.get(("af", it["af"])) if it.get("af") else None
@@ -112,6 +119,35 @@ def main():
             tx.update({"thumb": meta["thumb"], "img_page": meta["page"], "img_author": meta.get("author") or "", "img_licence": meta.get("licence") or ""})
         texts[it["qid"]] = tx
 
+    # cemeteries with a Wikipedia article but no matching Wikidata class (fetch-wiki.yml category scan)
+    if len(sys.argv) > 2:
+        import mwparserfromhell as mw
+        have = {f["properties"]["name"] for f in feats}
+        for fn in sorted(Path(sys.argv[2]).glob("pages-*.jsonl")):
+            for line in open(fn, encoding="utf-8"):
+                r = json.loads(line)
+                if r["lang"] != "en" or r["seed"] not in ("category", "extra") or not BURIAL.search(r["title"]) or r["title"] in have: continue
+                m = re.search(r"\{\{\s*coord\s*\|([^}]*)\}\}", r["wikitext"], re.I)
+                if not m: continue
+                parts = [x.strip() for x in m.group(1).split("|") if x.strip() and "=" not in x]
+                try:
+                    if any(x.upper() in "NSEW" and len(x) == 1 for x in parts):
+                        vals, cur, res = [], [], []
+                        for x in parts:
+                            if x.upper() in ("N", "S", "E", "W"):
+                                v = sum(float(c) / 60 ** i for i, c in enumerate(cur)); res.append(-v if x.upper() in "SW" else v); cur = []
+                            else: cur.append(x)
+                        lat, lng = res[0], res[1]
+                    else: lat, lng = float(parts[0]), float(parts[1])
+                except (ValueError, IndexError): continue
+                if not board.contains(Point(lng, lat)): continue
+                lead = re.split(r"\n==", r["wikitext"], 1)[0]
+                text = re.sub(r"\s+", " ", mw.parse(re.sub(r"<ref[^>]*>.*?</ref>|<ref[^/]*/>|\{\{[^{}]*\}\}", "", lead, flags=re.S)).strip_code()).strip()
+                qid = r.get("qid") or f"wp-{r['title']}"
+                have.add(r["title"])
+                feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(lng, 5), round(lat, 5)]},
+                              "properties": {"qid": qid, "name": r["title"], "kind": "cemetery", "cat": "landmarks", "sort": -5}})
+                texts[qid] = {"extract": text[:900], "url": "https://en.wikipedia.org/wiki/" + r["title"].replace(" ", "_")}
     feats.sort(key=lambda f: f["properties"]["sort"])
     (ROOT / "geo/poi.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "Wikidata (CC0), Wikipedia (CC BY-SA 4.0); unverified starting map (plan D7)", "features": feats}, ensure_ascii=False, separators=(",", ":")) + "\n")
     (ROOT / "data/poi-text.json").write_text(json.dumps(texts, ensure_ascii=False, separators=(",", ":")) + "\n")

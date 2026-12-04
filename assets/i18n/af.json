@@ -163,7 +163,8 @@
     "image": "Beeld",
     "unknown_author": "onbekend",
     "the_site": "Die terrein",
-    "connections": "Verbande"
+    "connections": "Verbande",
+    "did_you_know": "Het jy geweet?"
   },
   "precision": {
     "exact": "presies",
@@ -334,7 +335,12 @@
     "note": "Besienswaardighede word outomaties uit Wikidata en Wikipedia getrek om te wys wat oral in die land gebeur het. Hulle word volle atlasinskrywings sodra hulle teen 'n tweede, onafhanklike bron nagegaan is.",
     "suggest": "Stel dit vir die atlas voor",
     "issue_title": "Voorstel: voeg {name} as 'n atlasinskrywing by",
-    "issue_body": "Besienswaardigheid: {name}\nWikipedia: {url}\nWikidata: {qid}\n\nWaarom dit belangrik is, en watter bronne dit staaf:\n\n"
+    "issue_body": "Besienswaardigheid: {name}\nWikipedia: {url}\nWikidata: {qid}\n\nWaarom dit belangrik is, en watter bronne dit staaf:\n\n",
+    "founded": "Gestig {y}",
+    "year_wikidata": "Stigtingsjaar van Wikidata, nog nie nagegaan nie.",
+    "year_wikipedia-infobox": "Stigtingsjaar uit die Wikipedia-artikel se inligtingsblok, nog nie nagegaan nie.",
+    "year_wikipedia-text": "Stigtingsjaar uit 'n sin in die Wikipedia-artikel, nog nie nagegaan nie",
+    "year_unknown": "Nog geen stigtingsjaar is gevind nie, dus verskyn die dorp eers vanaf 1950 op die kaart."
   },
   "poi_kinds": {
     "battle": "Veldslag",
@@ -357,7 +363,10 @@
     "university": "Universiteit",
     "stadium": "Stadion",
     "historic-house": "Historiese gebou",
-    "heritage": "Erfenisterrein"
+    "heritage": "Erfenisterrein",
+    "cemetery": "Begraafplaas of graf",
+    "mountain": "Berg",
+    "town": "Dorp of stad"
   },
   "credits": {
     "title": "Erkenning",

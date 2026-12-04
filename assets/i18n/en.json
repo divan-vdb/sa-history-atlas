@@ -163,7 +163,8 @@
     "image": "Image",
     "unknown_author": "unknown",
     "the_site": "The site",
-    "connections": "Connections"
+    "connections": "Connections",
+    "did_you_know": "Did you know?"
   },
   "precision": {
     "exact": "exact",
@@ -334,7 +335,12 @@
     "note": "Points of interest are drawn automatically from Wikidata and Wikipedia to show what happened all over the country. They become full atlas records once checked against a second, independent source.",
     "suggest": "Suggest it for the atlas",
     "issue_title": "Suggestion: add {name} as an atlas record",
-    "issue_body": "Point of interest: {name}\nWikipedia: {url}\nWikidata: {qid}\n\nWhy it matters, and which sources support it:\n\n"
+    "issue_body": "Point of interest: {name}\nWikipedia: {url}\nWikidata: {qid}\n\nWhy it matters, and which sources support it:\n\n",
+    "founded": "Founded {y}",
+    "year_wikidata": "Founding year from Wikidata, not yet checked.",
+    "year_wikipedia-infobox": "Founding year from the Wikipedia article's information box, not yet checked.",
+    "year_wikipedia-text": "Founding year from a sentence in the Wikipedia article, not yet checked",
+    "year_unknown": "No founding year has been found yet, so the town appears on the map only from 1950."
   },
   "poi_kinds": {
     "battle": "Battle",
@@ -357,7 +363,10 @@
     "university": "University",
     "stadium": "Stadium",
     "historic-house": "Historic building",
-    "heritage": "Heritage site"
+    "heritage": "Heritage site",
+    "cemetery": "Cemetery or grave",
+    "mountain": "Mountain",
+    "town": "Town or city"
   },
   "credits": {
     "title": "Credits",

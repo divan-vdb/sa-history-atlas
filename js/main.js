@@ -103,6 +103,7 @@ async function loadData() {
   }
   // storylines (D29)
   try { db.stories = await getJSON('data/stories.json'); } catch { db.stories = []; }
+  try { db.facts = await getJSON('data/facts.json'); } catch { db.facts = {}; }   // "did you know" (D37), by Wikipedia title
   db.storiesByRec = new Map();
   for (const st of db.stories) for (const id of new Set([...(st.records ?? []), ...st.steps.map(s => s.record).filter(Boolean)])) {
     if (!db.storiesByRec.has(id)) db.storiesByRec.set(id, []);
@@ -319,7 +320,8 @@ async function boot() {
     onEntry: (e) => {
       timeline.pause(); setTime(dateStartT(e.date));
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory();
-      openEntry(e); refresh();
+      const key = /wikipedia\.org\/wiki\//.test(e.ref ?? '') ? decodeURIComponent(e.ref.split('/wiki/')[1]) : null;
+      openEntry({ ...e, facts: (key && db.facts[key]) || [] }, (id) => db.sources.get(id)); refresh();
     },
   });
   await mapView.initMap(document.getElementById('map'), geo, {
@@ -330,6 +332,13 @@ async function boot() {
     animRecords: [...db.byId.values()].filter(r => r.anim),
     worldRecords: [...db.byId.values()].filter(r => r.voyage || r.water),
     placeRecords: db.records.filter(r => r.kind === 'place'),
+    onTown: async (p) => {
+      if (!db.townText) { try { db.townText = await getJSON('data/town-text.json'); } catch { db.townText = {}; } }
+      const tx = db.townText[p.qid] ?? {};
+      const key = (tx.url ?? '').split('/wiki/')[1];
+      openPoi({ qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, facts: db.facts[key] ?? [], getSource: (id) => db.sources.get(id) });
+      state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
+    },
     onPoi: async (p) => {
       if (!p) return;
       if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }

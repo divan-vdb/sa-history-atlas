@@ -570,3 +570,5 @@ body.battle-mode .callout, body.battle-mode .hud-era { display: none; }
 .ship-table thead th { font: 600 11px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt); }
 .flood-steps { padding-left: 18px; } .flood-steps .time { color: var(--gilt); font-family: var(--font-head); letter-spacing: 0.04em; }
 h4.sub { margin: 10px 0 4px; font: 600 12px/1.2 var(--font-head); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gilt); }
+.facts-box { margin: 12px 0; padding: 10px 12px; border: 1px solid rgba(224,178,74,0.45); background: rgba(224,178,74,0.08); }
+.facts-box .fact-src { display: block; font-size: 12px; color: var(--parch-dim); margin-top: 2px; }

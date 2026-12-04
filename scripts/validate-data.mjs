@@ -46,7 +46,7 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json', 'stories.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
@@ -231,6 +231,14 @@ for (const st of stories) {
   for (const k of ['motives', 'findings', 'perspectives', 'cast']) (st[k] ?? []).forEach((m, i) => { checkSrc(`${where} ${k}[${i}]`, m.src); (m.src ?? []).forEach(id => usedSources.add(id)); if (m.record) checkRef(`${where} ${k}[${i}]`, m.record); });
 }
 
+// "did you know" facts (D37)
+try {
+  const facts = JSON.parse(readFileSync(join(DATA, 'facts.json'), 'utf8'));
+  for (const [key, list] of Object.entries(facts)) list.forEach((f, i) => {
+    if (!f.text || !f.text_af) err(`facts/${key}[${i}]`, 'needs text and text_af');
+    checkSrc(`facts/${key}[${i}]`, f.src); (f.src ?? []).forEach(id => usedSources.add(id));
+  });
+} catch (e) { if (existsSync(join(DATA, 'facts.json'))) err('data/facts.json', e.message); }
 for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');
 
 // ---------------------------------------------------------------- interface strings
