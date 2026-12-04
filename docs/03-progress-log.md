@@ -107,7 +107,14 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 | Huberta the hippo | True; shot near Peddie, ~30 km from King William's Town | `evt-1928-huberta-the-hippo` |
 | Wonderboom "gold rush cave", 100,000-year tools | Wrong framing: an Earlier Stone Age (Acheulean) site, found 1955, not yet dated | fact (Pretoria) |
 
-**Not done yet (next):** as in S1d, plus: ask the owner whether to extend the atlas past 2023 (2024 election and GNU); set `DONATE_URL` when the owner sends a link.
+**Scheduled follow-up (12:35, same day)**
+- **SAHO fetch fixed and restarted.** SAHO's sitemap lists every address with the placeholder host `http://default/`, so the old run spent two hours retrying an address that does not exist and found nothing. `fetch-saho.py` now restores the real host (and reads one malformed sitemap page by pattern); the workflow runs timeline → archives → places → people as separate jobs, one at a time, each stopping itself in time so its results are always pushed. The address list now has 61,395 SAHO pages: 28,302 archive items, 17,655 dated events, 10,748 biographies, 2,815 articles, 1,875 places. Places and biographies were still being fetched at the time of writing (`saho-raw-places`, `saho-raw-people`).
+- **Calendar:** 3,517 dated events from SAHO's Timeline API added (credited, linked, CC BY-NC-SA): 28,476 entries in all. The other ~14,000 SAHO dated events exist only as pages; fetching them is a further job (next).
+- **Two new storylines** (8 records): *From Retief's treaty to Ncome and Maqongqo, 1837–1843* (Retief's killing with three perspectives, Bloukrans/Weenen, Italeni, Ncome, Maqongqo, Natalia annexed) and *From the Jameson Raid to the Anglo-Boer War, 1895–1899* (gold, the raid, the Kaiser's telegram, Rhodes's fall, Bloemfontein, the ultimatum, Vereeniging).
+- **Cemeteries as curated records:** Heroes' Acre (Pretoria), Braamfontein (Enoch Sontonga's grave), Avalon (Soweto), Tana Baru (Bo-Kaap).
+- New discrepancies on the cards: Italeni 9 vs 10 vs 11 April 1838; Retief's deed signed 4 vs 6 February 1838; Bloemfontein Conference began 30 vs 31 May 1899.
+
+**Not done yet (next):** SAHO places → points of interest and biographies → people register when their jobs finish; a job for the remaining SAHO dated-event pages; battle records from the owner's list; more province facts; more cemeteries (Thomas Nkobi Memorial Park, Westpark, Maitland, concentration-camp cemeteries, kramats); ask the owner whether to extend past 2023; set `DONATE_URL` when the owner sends a link.
 
 ### S1d · 2026-12-04, 10:31 onwards · Re-plan v3 and the first pieces of the bigger build
 **Built** (commits `1049e97`, `e59a6a8`, `e255f1c`)
