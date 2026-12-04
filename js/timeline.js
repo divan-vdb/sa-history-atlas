@@ -20,7 +20,7 @@ const ICON = {
 const svgIcon = (p) => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${p}</svg>`;
 
 export function initTimeline(root, opts) {
-  const { getT, setT, eventTimes, recordStarts } = opts;
+  const { getT, setT, eventTimes, recordStarts, onRender } = opts;
   let playing = 0;          // -1 reverse, 0 paused, 1 forward
   let speed = localStorage.getItem('atlas.speed') || '1y';
   let tCont = getT();
@@ -61,8 +61,12 @@ export function initTimeline(root, opts) {
   const gDensity = svg.append('g').attr('class', 'tl-density');
   const gAxis = svg.append('g').attr('class', 'tl-axis');
   const gHandle = svg.append('g').attr('class', 'tl-handle');
+  // the red marker: a glowing line, a cap at the top, and a diamond knob with a light core
   gHandle.append('line').attr('class', 'tl-handle-line');
-  gHandle.append('circle').attr('class', 'tl-handle-knob').attr('r', 8);
+  gHandle.append('path').attr('class', 'tl-handle-cap').attr('d', 'M-6,0 L6,0 L0,7 Z');
+  gHandle.append('circle').attr('class', 'tl-handle-ring').attr('r', 15);
+  gHandle.append('path').attr('class', 'tl-handle-knob').attr('d', 'M0,-11 L11,0 L0,11 L-11,0 Z');
+  gHandle.append('path').attr('class', 'tl-handle-core').attr('d', 'M0,-4 L4,0 L0,4 L-4,0 Z');
   let W = 600; const H = 58; const AXIS_Y = 38;
   const x = (tv) => tToFrac(tv) * W;
 
@@ -112,10 +116,13 @@ export function initTimeline(root, opts) {
   function render() {
     const tv = getT();
     const px = x(tv);
-    gHandle.select('line').attr('x1', px).attr('x2', px).attr('y1', 0).attr('y2', AXIS_Y + 8);
-    gHandle.select('circle').attr('cx', px).attr('cy', AXIS_Y);
+    gHandle.select('line').attr('x1', px).attr('x2', px).attr('y1', 0).attr('y2', AXIS_Y + 12);
+    gHandle.select('.tl-handle-cap').attr('transform', `translate(${px},0)`);
+    gHandle.select('.tl-handle-ring').attr('cx', px).attr('cy', AXIS_Y);
+    gHandle.selectAll('.tl-handle-knob, .tl-handle-core').attr('transform', `translate(${px},${AXIS_Y})`);
     const label = fmtSlider(tv);
     readout.textContent = label;
+    onRender?.(tv, label, currentEra(tv));
     track.setAttribute('aria-valuenow', String(Math.round(tToFrac(tv) * 1000)));
     track.setAttribute('aria-valuetext', label);
     const cur = currentEra(tv);

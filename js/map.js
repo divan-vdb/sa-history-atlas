@@ -5,6 +5,7 @@ import { CAT_COLOR, INK, PAPER } from './config.js';
 import { t, tr, getLang, fmtRange } from './i18n.js';
 import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons } from './board.js';
 import { initAnim, updateAnim } from './anim.js';
+import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 
 const SA_BOUNDS = [[16.2, -35.2], [33.2, -21.9]];
 const MAX_BOUNDS = [[2, -44], [50, -8]];
@@ -122,7 +123,7 @@ function baseStyle(geo, texture) {
 
 function addRecordLayers() {
   const label = (id, tier, minzoom) => ({
-    id, type: 'symbol', source: 'records', minzoom,
+    id, type: 'symbol', source: 'records', minzoom, maxzoom: 12.5,
     filter: ['all', ['==', ['get', 'labelTier'], tier], ['!=', ['get', 'mk'], 'person']],
     layout: { 'text-field': ['get', 'label'], 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11.5, 8, 13.5],
       'text-anchor': 'top', 'text-offset': [0, 0.45], 'text-max-width': 11, 'text-optional': true, 'symbol-sort-key': ['-', 10, ['get', 'prom']] },
@@ -196,6 +197,48 @@ function updatePlaces(year, lang) {
       properties: { rank: p.rank, sort: p.sort, capital: !!p.capital, icon: p.capital ? 'place-capital' : p.rank <= 1 ? 'place-city' : 'place-town', label, anchor, offset } });
   }
   map.getSource('places').setData({ type: 'FeatureCollection', features });
+}
+
+// ---------------------------------------------------------------- points of interest (Wikidata/Wikipedia, unverified)
+let poiFeatures = [];
+const poiById = new Map();
+let poiKey = '';
+const POI_ALWAYS = new Set(['nature', 'cave', 'archaeology']); // natural and ancient places: shown at every date
+function addPoiLayers() {
+  map.addSource('poi', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addLayer({ id: 'poi-dots', type: 'symbol', source: 'poi', minzoom: 6.3,
+    layout: { 'icon-image': 'poi-diamond', 'icon-size': ['interpolate', ['linear'], ['zoom'], 6.3, 0.55, 10, 0.9], 'icon-allow-overlap': true,
+      'symbol-sort-key': ['get', 'sort'],
+      'text-field': ['step', ['zoom'], '', 8.6, ['get', 'label']], 'text-font': ['Open Sans Italic'], 'text-size': 11.5, 'text-offset': [0, 0.9], 'text-anchor': 'top', 'text-optional': true, 'text-max-width': 9 },
+    paint: { 'icon-opacity': ['interpolate', ['linear'], ['zoom'], 6.3, 0.4, 7, 0.95], 'text-color': '#1d3550', 'text-halo-color': 'rgba(240,248,255,0.9)', 'text-halo-width': 1.5 } }, 'rec-pulse');
+}
+function updatePoi(year, lang) {
+  const key = `${year}|${lang}`;
+  if (key === poiKey || !map.getSource('poi')) return;
+  poiKey = key;
+  const af = lang === 'af';
+  const feats = [];
+  for (const p of poiFeatures) {
+    const from = POI_ALWAYS.has(p.kind) ? -Infinity : (p.year ?? UNDATED_FROM);
+    if (year < from) continue;
+    feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [p.lng, p.lat] }, properties: { qid: p.qid, sort: p.sort, label: af && p.name_af ? p.name_af : p.name } });
+  }
+  map.getSource('poi').setData({ type: 'FeatureCollection', features: feats });
+}
+export function setPoiVisible(on) { if (map?.getLayer('poi-dots')) map.setLayoutProperty('poi-dots', 'visibility', on ? 'visible' : 'none'); }
+
+// ---------------------------------------------------------------- callout for the selected record
+let callout = null;
+export function setCallout(rec) {
+  callout?.remove(); callout = null;
+  if (!rec?.loc || !map) return;
+  const el = document.createElement('div');
+  el.className = 'callout';
+  const title = rec.kind === 'appearance' ? `${tr(peopleById.get(rec.person) ?? rec, 'title')}` : tr(rec, 'title');
+  const when = rec.kind === 'site' || rec.kind === 'place' ? t(`kinds.${rec.kind}`) : fmtRange(rec.start, rec.end, rec.date_precision);
+  el.innerHTML = `<div class="callout-inner"><svg class="callout-line" width="40" height="40" viewBox="0 -40 40 40"><path d="M0 0 L22 -26 L34 -26"/></svg>
+    <div class="callout-plate"><b>${escapeHtml(title)}</b><span>${escapeHtml(when)}</span></div></div>`;
+  callout = new maplibregl.Marker({ element: el, anchor: 'bottom-left' }).setLngLat([rec.loc.lng, rec.loc.lat]).addTo(map);
 }
 
 // ---------------------------------------------------------------- whole-country view
@@ -305,6 +348,7 @@ export function update(records, s) {
   }
   map.setFilter('rec-selected', ['==', ['get', 'id'], s.selected ?? '']);
   updatePlaces(Math.floor(s.t), s.lang);
+  updatePoi(Math.floor(s.t), s.lang);
   updateAnim(s, records);
 }
 
@@ -331,6 +375,7 @@ export function setLanguage(lang) {
   homeControl?.setLabel();
   lastKey = '';
   placesKey = '';
+  poiKey = '';
 }
 
 export function setReference({ borders, provinces, physical, places = true }) {
@@ -362,7 +407,11 @@ function setupInteraction() {
   const coarse = matchMedia('(pointer: coarse)').matches;
   map.on('click', (e) => {
     const ids = idsAt(e.point, coarse ? 14 : 7);
-    if (ids.length) ctx.onSelect(ids);
+    if (ids.length) { ctx.onSelect(ids); return; }
+    if (!map.getLayer('poi-dots')) return;
+    const pad = coarse ? 14 : 7;
+    const poi = map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['poi-dots'] })[0];
+    if (poi) ctx.onPoi?.(poiById.get(poi.properties.qid));
   });
   // Double-click (or double-tap) a marker to zoom in on it; elsewhere the map zooms in at the pointer.
   map.on('dblclick', (e) => {
@@ -377,16 +426,36 @@ function setupInteraction() {
   hoverPopup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12, className: 'atlas-tip', maxWidth: '260px' });
   map.on('mousemove', (e) => {
     const ids = idsAt(e.point, 6);
+    if (!ids.length && map.getLayer('poi-dots')) {
+      const poi = map.queryRenderedFeatures([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], { layers: ['poi-dots'] })[0];
+      if (poi) {
+        const p = poiById.get(poi.properties.qid);
+        map.getCanvas().style.cursor = 'pointer';
+        hoverPopup.setLngLat(e.lngLat).setHTML(`<div class="tip-row" style="--c:#5aa9e6">${svg(CAT_ICON[p.cat] ?? CAT_ICON.discoveries, 16)}<div><strong>${escapeHtml(getLang() === 'af' && p.name_af ? p.name_af : p.name)}</strong><span>${escapeHtml(t(`poi_kinds.${p.kind}`))}${p.year ? ` · ${p.year}` : ''}</span></div></div>`).addTo(map);
+        return;
+      }
+    }
     map.getCanvas().style.cursor = ids.length ? 'pointer' : '';
     if (!ids.length) { hoverPopup.remove(); return; }
     const recs = ids.map(ctx.getRecord).filter(Boolean);
     const html = recs.slice(0, 4).map(r => {
       const title = r.kind === 'appearance' ? `${tr(peopleById.get(r.person) ?? r, 'title')}: ${tr(r, 'activity')}` : tr(r, 'title');
-      return `<div class="tip-row"><strong>${escapeHtml(title)}</strong><span>${escapeHtml(fmtRange(r.start, r.end, r.date_precision))}</span></div>`;
+      const icon = r.kind === 'appearance' ? KIND_ICON.person : (CAT_ICON[r.cats?.[0]] ?? KIND_ICON.site);
+      return `<div class="tip-row" style="--c:${CAT_COLOR[r.cats?.[0]] ?? '#c9a24a'}">${svg(icon, 16)}<div><strong>${escapeHtml(title)}</strong><span>${escapeHtml(r.kind === 'site' ? t('kinds.site') : fmtRange(r.start, r.end, r.date_precision))}</span></div></div>`;
     }).join('') + (recs.length > 4 ? `<div class="tip-more">+${recs.length - 4}</div>` : '');
     hoverPopup.setLngLat(e.lngLat).setHTML(html).addTo(map);
   });
   map.on('mouseout', () => hoverPopup.remove());
+}
+
+function poiIcon() {
+  const c = document.createElement('canvas'); c.width = 22; c.height = 22;
+  const g = c.getContext('2d');
+  g.translate(11, 11); g.rotate(Math.PI / 4);
+  g.fillStyle = '#1d3550'; g.fillRect(-7, -7, 14, 14);
+  g.fillStyle = '#9fd3ff'; g.fillRect(-5, -5, 10, 10);
+  g.fillStyle = '#ffffff'; g.fillRect(-1.6, -1.6, 3.2, 3.2);
+  return { width: 22, height: 22, data: new Uint8Array(g.getImageData(0, 0, 22, 22).data.buffer) };
 }
 
 /** Every ~nth vertex of the board outline, for fitting the view. */
@@ -418,6 +487,8 @@ export async function initMap(container, geo, context) {
   ctx = context;
   peopleById = context.people;
   placeFeatures = placesWithoutRecords(geo.places, context.placeRecords ?? []);
+  poiFeatures = geo.poi?.features?.map(f => ({ ...f.properties, lng: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] })) ?? [];
+  for (const p of poiFeatures) poiById.set(p.qid, p);
   boardPts = samplePoints(geo.board, 240);
   const texture = await makeBoardTexture(geo.board, geo.biomes);
   texture.trees = scatterTrees(texture.sample);
@@ -431,7 +502,7 @@ export async function initMap(container, geo, context) {
       fitBoundsOptions: { padding: narrow ? 10 : 30 },
       maxBounds: MAX_BOUNDS,
       minZoom: 3,
-      maxZoom: 12,
+      maxZoom: 16.5,
       maxPitch: 60,
       attributionControl: false,
       renderWorldCopies: false,
@@ -450,10 +521,12 @@ export async function initMap(container, geo, context) {
         layout: { 'icon-image': ['get', 'kind'], 'icon-anchor': 'bottom', 'icon-allow-overlap': true, 'icon-ignore-placement': true,
           'icon-pitch-alignment': 'viewport', 'symbol-z-order': 'viewport-y',
           'icon-size': ['interpolate', ['linear'], ['zoom'], 4, ['*', 0.55, ['get', 's']], 7, ['*', 0.9, ['get', 's']], 10, ['*', 1.3, ['get', 's']]] } }, 'river-labels');
-      addPinIcons(map, CAT_COLOR, INK, PAPER);
+      addPinIcons(map, CAT_COLOR, INK, PAPER, CAT_ICON);
       addPlaceIcons(map);
       addPlaceLayers([5, 4, 3, 2], 'river-labels');
       addRecordLayers();
+      map.addImage('poi-diamond', poiIcon(), { pixelRatio: 2 });
+      addPoiLayers();
       HIT_LAYERS.push(...initAnim(map, geo.anim, context.animRecords ?? []));
       setupInteraction();
       container.querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');

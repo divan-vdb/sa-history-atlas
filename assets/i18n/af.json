@@ -12,7 +12,11 @@
     "switch_to": "English",
     "about": "Oor die atlas",
     "close": "Maak toe",
-    "help": "Sleutelbordkortpaaie"
+    "help": "Sleutelbordkortpaaie",
+    "sound_on": "Klank aan",
+    "sound_off": "Klank af",
+    "sound": "Agtergrondklank",
+    "contribute": "Dra by"
   },
   "timeline": {
     "label": "Tydlyn",
@@ -98,7 +102,8 @@
     "legend_scaffold": "In aanbou",
     "legend_ruin": "Ruïne of verwyder",
     "legend_person": "Persoon, waar hy of sy hierdie maand was",
-    "places": "Dorpe en stede"
+    "places": "Dorpe en stede",
+    "poi": "Besienswaardighede (Wikipedia)"
   },
   "panel": {
     "date": "Datum",
@@ -137,7 +142,7 @@
     "at_event": "Deel van",
     "sources": "Bronne",
     "tier": "Vlak {t}",
-    "report_error": "Meld 'n fout aan",
+    "report_error": "Stel 'n regstelling voor",
     "go_to_date": "Gaan na hierdie datum",
     "fly_to": "Wys op kaart",
     "copy_link": "Kopieer skakel",
@@ -151,7 +156,13 @@
     "precision_label": "Posisie op kaart is {p}",
     "artistic_reconstruction": "Artistieke rekonstruksie",
     "grade": "Graad {g}",
-    "animation": "Hoe dit op die kaart beweeg:"
+    "animation": "Hoe dit op die kaart beweeg:",
+    "est": "gesk.",
+    "est_title": "Skatting: bronne verskil of net een bron gee hierdie syfer. Besonderhede onder Bronne en notas.",
+    "sources_notes": "Bronne en notas ({n})",
+    "image": "Beeld",
+    "unknown_author": "onbekend",
+    "the_site": "Die terrein"
   },
   "precision": {
     "exact": "presies",
@@ -252,8 +263,8 @@
   "about": {
     "title": "Oor hierdie atlas",
     "body": "'n Interaktiewe kaart van Suid-Afrika se geskiedenis, van die diep verlede tot 2023. Elke feit dra sy bronne en hoe seker ons daarvan is. Waar bronne verskil, sê die kaart dit eerder as om stilweg een te kies. Betwiste gebeure word vertel uit die oogpunt van almal wat dit beleef het.",
-    "build": "Sessie 1 (fondament): die kaart, die tydlyn en die eerste saadinskrywings. Baie meer is op pad.",
-    "data": "Basisgeografie: Natural Earth (publieke domein). Kaartenjin: MapLibre GL JS. Tydlyn: D3. Dorpe en stede: Wikidata (CC0) en Natural Earth.",
+    "build": "Werk in wording: die kaart, die tydlyn, die eerste honderd inskrywings met hul bronne, slagplanne, besienswaardighede oor elke provinsie, en die mense- en onderwerpregisters. Baie meer is op pad.",
+    "data": "Basisgeografie: Natural Earth (publieke domein). Reliëf: Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1). Biome: RESOLVE Ecoregions 2017 (CC BY 4.0). Dorpe, stede en besienswaardighede: Wikidata (CC0) en Wikipedia (CC BY-SA 4.0). Beelde: Wikimedia Commons, elk met sy eie erkenning en lisensie. Lettertipes: Cinzel en EB Garamond (SIL OFL). Kaartenjin: MapLibre GL JS. Tydlyn: D3.",
     "licence": "Kode: MIT-lisensie. Teks: CC BY 4.0.",
     "repo": "Bronkode en data op GitHub"
   },
@@ -276,5 +287,97 @@
   },
   "map": {
     "whole_country": "Wys die hele land"
+  },
+  "status_ui": {
+    "verified": "Bevestig",
+    "verified_title": "Bevestig deur minstens twee onafhanklike bronne, een daarvan uit vlak A.",
+    "estimated": "Skattings",
+    "estimated_title": "Syfers hier is skattings; die bronne gee verskillende getalle (sien Bronne en notas).",
+    "checking": "Word nagegaan",
+    "checking_title": "Tot dusver op een bron gegrond; 'n tweede, onafhanklike bron word gesoek.",
+    "claim": "Aanspraak",
+    "claim_title": "'n Aanspraak of oorlewering, nie 'n vasstaande feit nie.",
+    "note_verified": "Elke sleutelfeit word deur minstens twee onafhanklike bronne gestaaf, een daarvan uit vlak A.",
+    "note_contested": "Bronne verskil oor sommige syfers; die kaart toon skattings en lys die verskille hierbo.",
+    "note_single-source": "Sommige feite berus tot dusver op een bron; 'n tweede bron word gesoek.",
+    "note_claim": "Dit is 'n aanspraak of oorlewering en word as sodanig aangebied."
+  },
+  "battle": {
+    "plan": "Slagplan",
+    "enter": "Bekyk die slagveld",
+    "leave": "Verlaat die slagveld",
+    "commanders": "Aanvoerders",
+    "strength": "Sterkte",
+    "losses": "Verliese",
+    "position": "Posisie",
+    "vs": "TEEN",
+    "time_of_day": "Tyd van die dag",
+    "duration": "Hoe lank dit geduur het",
+    "weather": "Weer",
+    "terrain": "Die terrein",
+    "why": "Waarom dit gebeur het",
+    "talks": "Was daar eers onderhandelinge?",
+    "unfolded": "Hoe die dag verloop het",
+    "show_phase": "Wys fase {n} op die slagveld",
+    "tactical": "Taktiese aansig",
+    "phase_of": "Fase {n} van {m}",
+    "prev": "Vorige fase",
+    "next": "Volgende fase"
+  },
+  "poi": {
+    "kicker": "Besienswaardigheid",
+    "badge": "Uit Wikipedia · nog nie nagegaan nie",
+    "no_summary": "Geen opsomming beskikbaar nie.",
+    "text_credit": "Teks: Wikipedia, CC BY-SA 4.0",
+    "read_more": "Lees die volledige artikel",
+    "note": "Besienswaardighede word outomaties uit Wikidata en Wikipedia getrek om te wys wat oral in die land gebeur het. Hulle word volle atlasinskrywings sodra hulle teen 'n tweede, onafhanklike bron nagegaan is.",
+    "suggest": "Stel dit vir die atlas voor",
+    "issue_title": "Voorstel: voeg {name} as 'n atlasinskrywing by",
+    "issue_body": "Besienswaardigheid: {name}\nWikipedia: {url}\nWikidata: {qid}\n\nWaarom dit belangrik is, en watter bronne dit staaf:\n\n"
+  },
+  "poi_kinds": {
+    "battle": "Veldslag",
+    "massacre": "Slagting",
+    "conflict-event": "Opstand, protes of aanval",
+    "disaster": "Ramp",
+    "archaeology": "Argeologiese terrein",
+    "cave": "Grot",
+    "monument": "Monument of gedenkteken",
+    "museum": "Museum",
+    "fort": "Fort",
+    "mine": "Myn",
+    "religious": "Kerk, moskee of sending",
+    "nature": "Natuur",
+    "shipwreck": "Skipbreuk",
+    "lighthouse": "Vuurtoring",
+    "dam": "Dam",
+    "bridge": "Brug",
+    "prison": "Tronk",
+    "university": "Universiteit",
+    "stadium": "Stadion",
+    "historic-house": "Historiese gebou",
+    "heritage": "Erfenisterrein"
+  },
+  "credits": {
+    "title": "Erkenning",
+    "by": "Geskep deur D. van den Berg",
+    "body": "Gebou deur D. van den Berg uit oopbron-data en inligting wat uit baie bronne aanlyn versamel is: ensiklopedieë, museums, regerings- en erfenisrekords, akademiese tydskrifte, koerantargiewe, Wikipedia en Wikidata, Wikimedia Commons, Natural Earth en ander. Elke feit op 'n inskrywing skakel na sy bronne.",
+    "contribute_link": "Hoe om regstellings en byvoegings voor te stel"
+  },
+  "contribute": {
+    "title": "Dra by",
+    "intro": "Hierdie atlas is oop. Enigeen kan via GitHub 'n regstelling of 'n nuwe inskrywing voorstel; elke verandering word teen bronne nagegaan voordat dit op die kaart kom.",
+    "how": "Hoe om 'n feitelike verandering voor te stel",
+    "step1": "Maak die inskrywing op die kaart oop en druk \"Stel 'n regstelling voor\". Dit open 'n vooraf ingevulde GitHub-kwessie ('n gratis GitHub-rekening is nodig).",
+    "step2": "Sê wat verkeerd is of ontbreek, en gee die bron wat dit staaf: 'n boek, museum, argief, tydskrifartikel of amptelike rekord, met 'n skakel waar moontlik.",
+    "step3": "Die voorstel word teen minstens een ander onafhanklike bron nagegaan. As dit klop, word die inskrywing bygewerk en word jy in die veranderingsgeskiedenis erken.",
+    "step4": "Gemaklik met GitHub? Jy kan ook die datalêers direk wysig en 'n trekversoek (pull request) indien; die bydraersgids verduidelik die formaat en die bronreëls.",
+    "rules": "Huisreëls",
+    "rule1": "Elke feit het 'n bron nodig; \"bevestig\" vereis twee onafhanklike bronne, een daarvan 'n primêre, amptelike, akademiese of museumbron.",
+    "rule2": "Waar bronne verskil, word albei syfers behou en gewys, nooit stilweg opgelos nie.",
+    "rule3": "Skryf neutraal, en in Engels en Afrikaans waar jy kan (ander kan help vertaal).",
+    "issues": "Maak die kwessielys oop",
+    "guide": "Lees die bydraersgids",
+    "new": "Stel iets nuuts voor"
   }
 }

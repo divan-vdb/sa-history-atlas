@@ -12,7 +12,11 @@
     "switch_to": "Afrikaans",
     "about": "About",
     "close": "Close",
-    "help": "Keyboard shortcuts"
+    "help": "Keyboard shortcuts",
+    "sound_on": "Sound on",
+    "sound_off": "Sound off",
+    "sound": "Ambient sound",
+    "contribute": "Contribute"
   },
   "timeline": {
     "label": "Timeline",
@@ -98,7 +102,8 @@
     "legend_scaffold": "Under construction",
     "legend_ruin": "Ruin or removed",
     "legend_person": "Person, where they were this month",
-    "places": "Towns and cities"
+    "places": "Towns and cities",
+    "poi": "Points of interest (Wikipedia)"
   },
   "panel": {
     "date": "Date",
@@ -137,7 +142,7 @@
     "at_event": "Part of",
     "sources": "Sources",
     "tier": "Tier {t}",
-    "report_error": "Report an error",
+    "report_error": "Suggest a correction",
     "go_to_date": "Go to this date",
     "fly_to": "Show on map",
     "copy_link": "Copy link",
@@ -151,7 +156,13 @@
     "precision_label": "Map position is {p}",
     "artistic_reconstruction": "Artistic reconstruction",
     "grade": "Grade {g}",
-    "animation": "How it moves on the map:"
+    "animation": "How it moves on the map:",
+    "est": "est.",
+    "est_title": "Estimate: sources differ or only one source gives this figure. Details under Sources & notes.",
+    "sources_notes": "Sources & notes ({n})",
+    "image": "Image",
+    "unknown_author": "unknown",
+    "the_site": "The site"
   },
   "precision": {
     "exact": "exact",
@@ -252,8 +263,8 @@
   "about": {
     "title": "About this atlas",
     "body": "An interactive map of South Africa's history, from the deep past to 2023. Every fact carries its sources and how sure we are of it. Where sources disagree, the card says so instead of picking one quietly. Contested events are told from the sides that lived them.",
-    "build": "Session 1 (foundation): the map, timeline and first seed records. Much more is on the way.",
-    "data": "Base geography: Natural Earth (public domain). Map engine: MapLibre GL JS. Timeline: D3. Towns and cities: Wikidata (CC0) and Natural Earth.",
+    "build": "A work in progress: the map, the timeline, the first hundred records with their sources, battle layouts, points of interest across every province, and the people and topic registers. Much more is on the way.",
+    "data": "Base geography: Natural Earth (public domain). Relief: Terrain Tiles (Mapzen; SRTM, GMTED, ETOPO1). Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0). Towns, cities and points of interest: Wikidata (CC0) and Wikipedia (CC BY-SA 4.0). Images: Wikimedia Commons, each with its own credit and licence. Fonts: Cinzel and EB Garamond (SIL OFL). Map engine: MapLibre GL JS. Timeline: D3.",
     "licence": "Code: MIT licence. Text: CC BY 4.0.",
     "repo": "Source code and data on GitHub"
   },
@@ -276,5 +287,97 @@
   },
   "map": {
     "whole_country": "Show the whole country"
+  },
+  "status_ui": {
+    "verified": "Verified",
+    "verified_title": "Confirmed by at least two independent sources, one of them Tier A.",
+    "estimated": "Estimates",
+    "estimated_title": "Figures here are estimates; the sources give different numbers (see Sources & notes).",
+    "checking": "Being checked",
+    "checking_title": "Based on one source so far; a second, independent source is being looked for.",
+    "claim": "Claim",
+    "claim_title": "A claim or tradition, not an established fact.",
+    "note_verified": "Every key fact is backed by at least two independent sources, one of them Tier A.",
+    "note_contested": "Sources disagree on some figures; the card shows estimates and lists the differences above.",
+    "note_single-source": "Some facts rest on a single source so far; a second source is being looked for.",
+    "note_claim": "This is a claim or tradition and is presented as one."
+  },
+  "battle": {
+    "plan": "Battle plan",
+    "enter": "View the battlefield",
+    "leave": "Leave the battlefield",
+    "commanders": "Commanders",
+    "strength": "Strength",
+    "losses": "Losses",
+    "position": "Position",
+    "vs": "VS",
+    "time_of_day": "Time of day",
+    "duration": "How long it lasted",
+    "weather": "Weather",
+    "terrain": "The ground",
+    "why": "Why it happened",
+    "talks": "Were there talks first?",
+    "unfolded": "How the day unfolded",
+    "show_phase": "Show phase {n} on the battlefield",
+    "tactical": "Tactical view",
+    "phase_of": "Phase {n} of {m}",
+    "prev": "Previous phase",
+    "next": "Next phase"
+  },
+  "poi": {
+    "kicker": "Point of interest",
+    "badge": "From Wikipedia · not yet verified",
+    "no_summary": "No summary available.",
+    "text_credit": "Text: Wikipedia, CC BY-SA 4.0",
+    "read_more": "Read the full article",
+    "note": "Points of interest are drawn automatically from Wikidata and Wikipedia to show what happened all over the country. They become full atlas records once checked against a second, independent source.",
+    "suggest": "Suggest it for the atlas",
+    "issue_title": "Suggestion: add {name} as an atlas record",
+    "issue_body": "Point of interest: {name}\nWikipedia: {url}\nWikidata: {qid}\n\nWhy it matters, and which sources support it:\n\n"
+  },
+  "poi_kinds": {
+    "battle": "Battle",
+    "massacre": "Massacre",
+    "conflict-event": "Uprising, protest or attack",
+    "disaster": "Disaster",
+    "archaeology": "Archaeological site",
+    "cave": "Cave",
+    "monument": "Monument or memorial",
+    "museum": "Museum",
+    "fort": "Fort",
+    "mine": "Mine",
+    "religious": "Church, mosque or mission",
+    "nature": "Nature",
+    "shipwreck": "Shipwreck",
+    "lighthouse": "Lighthouse",
+    "dam": "Dam",
+    "bridge": "Bridge",
+    "prison": "Prison",
+    "university": "University",
+    "stadium": "Stadium",
+    "historic-house": "Historic building",
+    "heritage": "Heritage site"
+  },
+  "credits": {
+    "title": "Credits",
+    "by": "Created by D. van den Berg",
+    "body": "Built by D. van den Berg from open-source data and information gathered from many sources online: encyclopaedias, museums, government and heritage records, academic journals, newspaper archives, Wikipedia and Wikidata, Wikimedia Commons, Natural Earth and others. Every fact on a record card links to its sources.",
+    "contribute_link": "How to suggest corrections and additions"
+  },
+  "contribute": {
+    "title": "Contribute",
+    "intro": "This atlas is open. Anyone can suggest a correction or a new record through GitHub; every change is checked against sources before it goes on the map.",
+    "how": "How to suggest a factual change",
+    "step1": "Open the record on the map and press \"Suggest a correction\". This opens a pre-filled GitHub issue (a free GitHub account is needed).",
+    "step2": "Say what is wrong or missing, and give the source that supports it: a book, museum, archive, journal article or official record, with a link where possible.",
+    "step3": "The suggestion is checked against at least one other independent source. If it holds, the record is updated and you are credited in the change history.",
+    "step4": "Comfortable with GitHub? You can also edit the data files directly and open a pull request; the contributor guide explains the format and the source rules.",
+    "rules": "House rules",
+    "rule1": "Every fact needs a source; \"verified\" needs two independent sources, one of them a primary, official, academic or museum source.",
+    "rule2": "Where sources disagree, both figures are kept and shown, never silently resolved.",
+    "rule3": "Write neutrally, and in both English and Afrikaans where you can (others can help translate).",
+    "issues": "Open the issue list",
+    "guide": "Read the contributor guide",
+    "new": "Suggest something new"
   }
 }

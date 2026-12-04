@@ -493,6 +493,282 @@
     "updated": {
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "battle": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Strategic layout of a battle: the two sides, key facts, the causes and talks before it, and the phases of the day. geom names geo/battles/<geom>.geojson (schematic positions, built by scripts/build-battles.py).",
+      "required": [
+        "geom",
+        "view",
+        "sides",
+        "phases",
+        "time_of_day",
+        "duration",
+        "weather",
+        "cause",
+        "negotiations",
+        "note",
+        "note_af"
+      ],
+      "properties": {
+        "geom": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "view": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "zoom"
+          ],
+          "properties": {
+            "zoom": {
+              "type": "number"
+            },
+            "pitch": {
+              "type": "number"
+            },
+            "bearing": {
+              "type": "number"
+            }
+          }
+        },
+        "sides": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "name_af",
+              "colour",
+              "commanders",
+              "commanders_af",
+              "strength",
+              "strength_af",
+              "losses",
+              "losses_af",
+              "position",
+              "position_af",
+              "src"
+            ],
+            "properties": {
+              "name": {
+                "$ref": "#/$defs/text"
+              },
+              "name_af": {
+                "$ref": "#/$defs/text"
+              },
+              "colour": {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              },
+              "commanders": {
+                "$ref": "#/$defs/text"
+              },
+              "commanders_af": {
+                "$ref": "#/$defs/text"
+              },
+              "strength": {
+                "$ref": "#/$defs/text"
+              },
+              "strength_af": {
+                "$ref": "#/$defs/text"
+              },
+              "losses": {
+                "$ref": "#/$defs/text"
+              },
+              "losses_af": {
+                "$ref": "#/$defs/text"
+              },
+              "position": {
+                "$ref": "#/$defs/text"
+              },
+              "position_af": {
+                "$ref": "#/$defs/text"
+              },
+              "src": {
+                "$ref": "#/$defs/srcList"
+              }
+            }
+          }
+        },
+        "phases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "n",
+              "time",
+              "time_af",
+              "title",
+              "title_af",
+              "text",
+              "text_af",
+              "src"
+            ],
+            "properties": {
+              "n": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 12
+              },
+              "time": {
+                "$ref": "#/$defs/text"
+              },
+              "time_af": {
+                "$ref": "#/$defs/text"
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "title_af": {
+                "$ref": "#/$defs/text"
+              },
+              "text": {
+                "$ref": "#/$defs/longText"
+              },
+              "text_af": {
+                "$ref": "#/$defs/longText"
+              },
+              "src": {
+                "$ref": "#/$defs/srcList"
+              }
+            }
+          }
+        },
+        "time_of_day": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "text_af",
+            "src"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/longText"
+            },
+            "text_af": {
+              "$ref": "#/$defs/longText"
+            },
+            "src": {
+              "$ref": "#/$defs/srcList"
+            }
+          }
+        },
+        "duration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "text_af",
+            "src"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/longText"
+            },
+            "text_af": {
+              "$ref": "#/$defs/longText"
+            },
+            "src": {
+              "$ref": "#/$defs/srcList"
+            }
+          }
+        },
+        "weather": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "text_af",
+            "src"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/longText"
+            },
+            "text_af": {
+              "$ref": "#/$defs/longText"
+            },
+            "src": {
+              "$ref": "#/$defs/srcList"
+            }
+          }
+        },
+        "terrain": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "text_af",
+            "src"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/longText"
+            },
+            "text_af": {
+              "$ref": "#/$defs/longText"
+            },
+            "src": {
+              "$ref": "#/$defs/srcList"
+            }
+          }
+        },
+        "cause": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "text_af",
+            "src"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/longText"
+            },
+            "text_af": {
+              "$ref": "#/$defs/longText"
+            },
+            "src": {
+              "$ref": "#/$defs/srcList"
+            }
+          }
+        },
+        "negotiations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "text_af",
+            "src"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/longText"
+            },
+            "text_af": {
+              "$ref": "#/$defs/longText"
+            },
+            "src": {
+              "$ref": "#/$defs/srcList"
+            }
+          }
+        },
+        "note": {
+          "$ref": "#/$defs/text"
+        },
+        "note_af": {
+          "$ref": "#/$defs/text"
+        }
+      }
     }
   },
   "dependentSchemas": {

@@ -245,13 +245,14 @@ export function addDecorIcons(map) {
 }
 
 /** Teardrop pins (one per category colour), landmark pins and person tokens. */
-export function addPinIcons(map, colours, ink, paper) {
+export function addPinIcons(map, colours, ink, paper, icons = {}) {
   const pin = (fill, glyph) => canvasIcon(44, 58, (g) => {
     g.fillStyle = 'rgba(30,20,5,0.25)'; g.beginPath(); g.ellipse(22, 54, 8, 3, 0, 0, Math.PI * 2); g.fill();
     const grad = g.createLinearGradient(6, 4, 38, 40); grad.addColorStop(0, shade(fill, 0.35)); grad.addColorStop(1, shade(fill, -0.25));
     g.beginPath(); g.moveTo(22, 54); g.bezierCurveTo(16, 42, 5, 34, 5, 21); g.arc(22, 21, 17, Math.PI, 0); g.bezierCurveTo(39, 34, 28, 42, 22, 54); g.closePath();
-    g.fillStyle = grad; g.fill(); g.lineWidth = 2.5; g.strokeStyle = 'rgba(255,255,255,0.9)'; g.stroke();
-    g.fillStyle = 'rgba(255,255,255,0.95)'; g.beginPath(); g.arc(22, 21, 9.5, 0, Math.PI * 2); g.fill();
+    g.fillStyle = grad; g.fill(); g.lineWidth = 2.6; g.strokeStyle = 'rgba(255,232,170,0.95)'; g.stroke();
+    g.lineWidth = 1; g.strokeStyle = 'rgba(40,25,5,0.55)'; g.stroke();
+    g.fillStyle = 'rgba(255,250,236,0.97)'; g.beginPath(); g.arc(22, 21, 10.5, 0, Math.PI * 2); g.fill();
     glyph(g);
   });
   const dot = (fill) => (g) => { g.fillStyle = shade(fill, -0.1); g.beginPath(); g.arc(22, 21, 5, 0, Math.PI * 2); g.fill(); };
@@ -261,7 +262,13 @@ export function addPinIcons(map, colours, ink, paper) {
     g.fillRect(16, 25, 12, 3.5);
     if (broken) { g.clearRect(18, 16, 9, 2); }
   };
-  for (const [id, c] of Object.entries(colours)) map.addImage(`pin-${id}`, pin(c, dot(c)), { pixelRatio: 2 });
+  // category emblem inside the pin's white disc (falls back to a dot)
+  const emblem = (fill, path) => (g) => {
+    if (!path || typeof Path2D === 'undefined') { dot(fill)(g); return; }
+    g.save(); g.translate(22 - 7.5, 21 - 7.5); g.scale(15 / 24, 15 / 24);
+    g.fillStyle = shade(fill, -0.25); g.fill(new Path2D(path)); g.restore();
+  };
+  for (const [id, c] of Object.entries(colours)) map.addImage(`pin-${id}`, pin(c, emblem(c, icons[id])), { pixelRatio: 2 });
   map.addImage('pin-site', pin('#7a5634', monument(ink)), { pixelRatio: 2 });
   map.addImage('pin-site-scaffold', pin('#a08a6a', (g) => {
     g.strokeStyle = ink; g.lineWidth = 1.4;

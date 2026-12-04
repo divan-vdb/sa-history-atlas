@@ -137,6 +137,16 @@ for (const r of records) {
   if (r.end && sortKey(r.end) < sortKey(r.start)) err(where, `end ${r.end} is before start ${r.start}`);
   checkSrc(where, r.sources);
 
+  // strategic battle layout: overlay file exists, every cited source exists, phases numbered 1..n
+  if (r.battle) {
+    const b = r.battle;
+    if (r.kind !== 'battle') err(where, 'battle layout on a record that is not kind "battle"');
+    if (!existsSync(join(ROOT, 'geo/battles', `${b.geom}.geojson`))) err(where, `battle.geom: geo/battles/${b.geom}.geojson not found`);
+    b.sides.forEach((sd, i) => checkSrc(`${where} battle.sides[${i}]`, sd.src));
+    b.phases.forEach((ph, i) => { checkSrc(`${where} battle.phases[${i}]`, ph.src); if (ph.n !== i + 1) err(where, `battle.phases[${i}].n should be ${i + 1}`); });
+    for (const k of ['time_of_day', 'duration', 'weather', 'terrain', 'cause', 'negotiations']) if (b[k]) checkSrc(`${where} battle.${k}`, b[k].src);
+  }
+
   // accuracy protocol §7.1: verified needs two independent sources, at least one Tier A
   if (r.status === 'verified') {
     if ((r.sources ?? []).length < 2) err(where, 'status "verified" needs at least two sources');

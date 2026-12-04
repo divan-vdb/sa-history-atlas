@@ -39,6 +39,30 @@
       "licence": "CC0 1.0 (Wikidata); public domain (Natural Earth)",
       "source_url": "https://www.wikidata.org/",
       "notes": "Fetched by .github/workflows/fetch-places.yml, built by scripts/build-places.py. Founding years are Wikidata's inception dates, a starting map only (D7). Name changes after Wikipedia's 'List of renamed places in South Africa' (CC BY-SA 4.0)."
+    },
+    {
+      "path": "assets/fonts/",
+      "title": "Cinzel, Cinzel Decorative and EB Garamond typefaces",
+      "author": "The Cinzel Project Authors (Natanael Gama); Georg Duffner and Octavio Pardo",
+      "licence": "SIL Open Font License 1.1",
+      "source_url": "https://fontsource.org/",
+      "notes": "Self-hosted WOFF2 files from Fontsource; licence texts in assets/fonts/OFL-*.txt."
+    },
+    {
+      "path": "geo/biomes.geojson",
+      "title": "Biome boundaries for the board texture",
+      "author": "Dinerstein et al. 2017, RESOLVE Ecoregions 2017 (BioScience 67:534-545)",
+      "licence": "CC BY 4.0",
+      "source_url": "https://ecoregions.appspot.com/",
+      "notes": "Fetched by .github/workflows/fetch-ecoregions.yml, built by scripts/build-biomes.py: each ecoregion assigned to one of the board's ten biome colours, clipped to the board and simplified. Not SANBI's classification (D23)."
+    },
+    {
+      "path": "geo/battles/",
+      "title": "Battle layouts (schematic positions and movements)",
+      "author": "SA History Atlas, drawn from the written accounts cited in each battle record",
+      "licence": "CC BY 4.0",
+      "source_url": "https://github.com/divan-vdb/sa-history-atlas",
+      "notes": "Built by scripts/build-battles.py; schematic, not a survey."
     }
   ]
 }

@@ -1,6 +1,7 @@
 // Layers & filters drawer: 16 category layers, display mode, people, modern reference layers, map key.
 import { t } from './i18n.js';
 import { CATEGORIES } from './config.js';
+import { CAT_ICON, svg } from './icons.js';
 import { escapeHtml as esc } from './map.js';
 
 let el, state, onChange;
@@ -44,7 +45,7 @@ export function setCount(n) {
 export function render() {
   const cats = CATEGORIES.map(c => `
     <li><label class="check"><input type="checkbox" name="cat" value="${c.id}" ${state.cats.has(c.id) ? 'checked' : ''}>
-      <span class="swatch" style="--c:${c.color}"></span>${esc(t(`cats.${c.id}`))}</label></li>`).join('');
+      <span class="swatch" style="--c:${c.color}">${svg(CAT_ICON[c.id] ?? '', 13)}</span>${esc(t(`cats.${c.id}`))}</label></li>`).join('');
   const radio = (v) => `<label class="check"><input type="radio" name="mode" value="${v}" ${state.mode === v ? 'checked' : ''}>${esc(t(`filters.mode_${v}`))}</label>`;
   const ref = (k, key) => `<label class="check"><input type="checkbox" name="ref" value="${k}" ${state.ref[k] ? 'checked' : ''}>${esc(t(key))}</label>`;
   el.innerHTML = `
@@ -60,7 +61,7 @@ export function render() {
         <span class="legend-actions"><button type="button" class="link-btn" data-action="all">${esc(t('filters.all'))}</button> · <button type="button" class="link-btn" data-action="none">${esc(t('filters.none'))}</button></span></legend>
         <ul class="cat-list">${cats}</ul></fieldset>
       <fieldset><legend>${esc(t('filters.reference'))}</legend>
-        ${ref('places', 'filters.places')}${ref('borders', 'filters.modern_borders')}${ref('provinces', 'filters.modern_provinces')}${ref('physical', 'filters.physical_labels')}</fieldset>
+        ${ref('poi', 'filters.poi')}${ref('places', 'filters.places')}${ref('borders', 'filters.modern_borders')}${ref('provinces', 'filters.modern_provinces')}${ref('physical', 'filters.physical_labels')}</fieldset>
       <fieldset class="key"><legend>${esc(t('filters.legend'))}</legend>
         <ul class="key-list">
           <li><span class="k k-active"></span>${esc(t('filters.legend_active'))}</li>
@@ -70,6 +71,7 @@ export function render() {
           <li><span class="k k-scaffold"></span>${esc(t('filters.legend_scaffold'))}</li>
           <li><span class="k k-ruin"></span>${esc(t('filters.legend_ruin'))}</li>
           <li><span class="k k-person"></span>${esc(t('filters.legend_person'))}</li>
+          <li><span class="k k-poi"></span>${esc(t('filters.poi'))}</li>
         </ul></fieldset>
     </div>`;
 }

@@ -5,7 +5,9 @@ import { eventTimes } from './lifecycle.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL } from './config.js';
 import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
-import { initPanels, openRecord, openChooser, close as closePanel, currentId } from './panels.js';
+import { initPanels, openRecord, openChooser, openPoi, close as closePanel, currentId, markPhase } from './panels.js';
+import * as battle from './battle.js';
+import * as sound from './sound.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
 
 const topojson = window.topojson;
@@ -17,7 +19,8 @@ const state = {
   mode: 'upto',
   cats: new Set(CATEGORIES.map(c => c.id)),
   showPeople: true,
-  ref: { borders: true, provinces: true, physical: true, places: true },
+  ref: { borders: true, provinces: true, physical: true, places: true, poi: true },
+  sound: false,
   selected: null,
 };
 
@@ -34,6 +37,7 @@ function readPrefs() {
     if (p.mode) state.mode = p.mode;
     if (typeof p.showPeople === 'boolean') state.showPeople = p.showPeople;
     if (p.ref) Object.assign(state.ref, p.ref);
+    if (typeof p.sound === 'boolean') state.sound = p.sound;
     // Hidden categories are stored, so categories added later start visible.
     if (Array.isArray(p.hiddenCats)) state.cats = new Set(CATEGORIES.map(c => c.id).filter(id => !p.hiddenCats.includes(id)));
     else if (Array.isArray(p.cats)) state.cats = new Set(CATEGORIES.map(c => c.id).filter(id => p.cats.includes(id) || !LEGACY_CATS.includes(id)));
@@ -43,7 +47,7 @@ function readPrefs() {
 }
 function savePrefs() {
   try {
-    localStorage.setItem('atlas.prefs', JSON.stringify({ mode: state.mode, showPeople: state.showPeople, ref: state.ref, hiddenCats: CATEGORIES.map(c => c.id).filter(id => !state.cats.has(id)), lang: state.lang }));
+    localStorage.setItem('atlas.prefs', JSON.stringify({ mode: state.mode, showPeople: state.showPeople, ref: state.ref, sound: state.sound, hiddenCats: CATEGORIES.map(c => c.id).filter(id => !state.cats.has(id)), lang: state.lang }));
   } catch { /* ignore */ }
 }
 function parseHash() {
@@ -127,6 +131,8 @@ async function loadGeo() {
   try { out.anim = await getJSON('geo/anim.geojson'); } catch { out.anim = null; } // dams and routes that animate (D20)
   try { out.places = await getJSON('geo/places.geojson'); } catch { out.places = null; } // towns and cities
   try { out.biomes = await getJSON('geo/biomes.geojson'); } catch { out.biomes = null; } // biome boundaries for the board texture
+  try { out.poi = await getJSON('geo/poi.geojson'); } catch { out.poi = null; } // points of interest (Wikipedia, unverified)
+  try { db.media = await getJSON('data/media.json'); } catch { db.media = {}; } // open-licence images for records
   return out;
 }
 
@@ -149,8 +155,31 @@ function selectRecord(id, opts = {}) {
   if (!rec) return;
   state.selected = rec.kind === 'person' ? null : rec.id;
   openRecord(rec);
+  mapView.setCallout(rec.kind === 'person' ? null : rec);
+  if (rec.battle) battle.showBattle(rec); else battle.hideBattle();
+  sound.sfx('select');
   if (opts.fly) mapView.flyTo(rec);
   refresh();
+}
+
+/** Era banner over the map: the era and the date, like a game HUD. */
+function updateHud(tv, label, era) {
+  const hud = document.getElementById('hud-era');
+  if (!hud) return;
+  hud.querySelector('.era-name').textContent = t(`eras.${era}`);
+  hud.querySelector('.era-date').textContent = label;
+}
+
+function setSound(on) {
+  state.sound = on;
+  sound.setOn(on);
+  const b = document.getElementById('btn-sound');
+  if (b) {
+    b.setAttribute('aria-pressed', String(on));
+    b.title = t(on ? 'nav.sound_off' : 'nav.sound_on');
+    b.querySelector('.snd-on').hidden = !on; b.querySelector('.snd-off').hidden = on;
+  }
+  savePrefs();
 }
 
 function onMapSelect(ids) {
@@ -165,6 +194,7 @@ async function setLang(lang) {
   applyStatic();
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
+  battle.relabel();
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -180,6 +210,15 @@ function initChrome() {
   document.getElementById('btn-about').addEventListener('click', () => about.showModal());
   about.addEventListener('click', (e) => { if (e.target === about || e.target.closest('[data-action="close"]')) about.close(); });
   document.getElementById('about-repo').href = REPO_URL;
+  const contrib = document.getElementById('contribute');
+  const openContrib = () => { about.close(); contrib.showModal(); };
+  document.getElementById('btn-contribute')?.addEventListener('click', openContrib);
+  document.getElementById('about-contribute')?.addEventListener('click', (e) => { e.preventDefault(); openContrib(); });
+  contrib.addEventListener('click', (e) => { if (e.target === contrib || e.target.closest('[data-action="close"]')) contrib.close(); });
+  contrib.querySelector('#c-issues').href = `${REPO_URL}/issues`;
+  contrib.querySelector('#c-guide').href = `${REPO_URL}/blob/main/docs/CONTRIBUTING.md`;
+  contrib.querySelector('#c-new').href = `${REPO_URL}/issues/new?labels=suggestion`;
+  document.getElementById('btn-sound').addEventListener('click', () => setSound(!state.sound));
   window.addEventListener('hashchange', () => {
     const h = parseHash();
     if (h.lang && h.lang !== state.lang) setLang(h.lang);
@@ -205,13 +244,17 @@ async function boot() {
     getSource: (id) => db.sources.get(id),
     backlinks: (id) => [...(db.backlinks.get(id) ?? [])],
     onOpen: (id) => selectRecord(id),
-    onClose: () => { state.selected = null; refresh(); },
+    onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); refresh(); },
+    getMedia: (id) => db.media?.[id] ?? null,
+    onBattle: (rec, act, n) => { if (act === 'enter') battle.enter(rec); else if (act === 'leave') battle.leave(); else if (act === 'phase') { if (!battle.currentPhase()) battle.enter(rec); battle.setPhase(n); } },
+    sfx: (name) => sound.sfx(name),
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),
     permalink,
   });
   initFilters(document.getElementById('filters'), state, () => {
     mapView.setReference(state.ref);
+    mapView.setPoiVisible(state.ref.poi);
     refresh();
     savePrefs();
   });
@@ -222,6 +265,7 @@ async function boot() {
     eventTimes: () => db.times,
     recordStarts: () => db.starts,
     onPlayStop: () => writeHash(),
+    onRender: updateHud,
   });
   await mapView.initMap(document.getElementById('map'), geo, {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
@@ -230,11 +274,24 @@ async function boot() {
     people: db.people,
     animRecords: [...db.byId.values()].filter(r => r.anim),
     placeRecords: db.records.filter(r => r.kind === 'place'),
+    onPoi: async (p) => {
+      if (!p) return;
+      if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }
+      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
+      state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
+    },
   });
   mapView.setReference(state.ref);
+  mapView.setPoiVisible(state.ref.poi);
+  battle.initBattle(mapView.getMap(), document.querySelector('.stage'), {
+    onPhase: (n) => markPhase(n),
+    sfx: (name) => sound.sfx(name),
+    battleMood: (on) => sound.battleMood(on),
+  });
 
   initChrome();
   applyStatic();
+  setSound(false); // browsers allow sound only after a click; the viewer turns it on
   document.body.classList.remove('loading');
   refresh();
   if (fromHash.rec) selectRecord(fromHash.rec, { fly: true });
