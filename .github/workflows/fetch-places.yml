@@ -1,0 +1,35 @@
+name: Fetch towns and cities
+
+# Settlements of South Africa, Lesotho and Eswatini from Wikidata, for the map's town and city
+# layer (names in English and Afrikaans, population, founding date). Output goes to the
+# `places-raw` branch; scripts/build-places.py builds geo/places.geojson from it.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-places.yml
+      - scripts/fetch-places.py
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Wikidata
+        run: python3 scripts/fetch-places.py
+      - name: Commit to the places-raw branch
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp -r raw /tmp/out/ 2>/dev/null || true
+          cd /tmp/out
+          git init -q -b places-raw
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Raw settlement data from Wikidata (starting map only).\nSee raw/places/log.txt.\n' > README.md
+          git add -A && git commit -q -m "Raw settlements $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" places-raw
