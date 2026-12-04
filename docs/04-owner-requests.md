@@ -18,6 +18,10 @@
 | All storyline headings and boxes bright red | ✅ | `css/atlas.css` |
 | A secondary insight box (like the Laingsburg gauge) on most major points | ✅ for opened records (battles, sites, people, laws, events with figures) and for towns and points with pictures or facts | `js/insight.js` |
 | Main categories as a pop-up widget at the top left that appears and disappears | ✅ | `js/catwidget.js` |
+| The map must not pixelate when zoomed in; keep its authentic textures and appearance | ✅ from zoom 7 the biomes are filled with seamless textures that stay sharp at any zoom; terrain shading softened close up (elevation data stops at zoom 8) | `js/board.js`, `js/map.js`, `geo/biomes-hi.geojson` |
+| The actual Kimberley hole on the map, not just a marker | ✅ a 3D pit 175 m deep with layered walls and water, on its real outline from OpenStreetMap | `js/replicas.js`, `geo/footprints.geojson` |
+| Actual 3D replicas of all the monuments | ✅ first set: Big Hole, Voortrekker Monument with laager, Union Buildings, Castle of Good Hope, Women's Monument, Paardekraal, Fort Harlech, built from cited measurements and labelled as illustrations. 📋 Taal Monument, 1820 Settlers Monument, Freedom Park, Rhodes Memorial, Hector Pieterson Memorial (outlines already fetched; records needed first) | `js/replicas.js` |
+| Union Buildings replica | ✅ with a new site record; the Mandela and Botha statues at their real positions. 📋 exact outline once OpenStreetMap's relation is fetched | `js/replicas.js`, `data/sites.json` |
 | Battles: a simulation option that plays out events with fading animations, soldier figures, bigger and brighter markers | ✅ for battles with a battle plan (Ncome, Blaauwberg); 📋 battle plans for the other battles so they can be played; markers bigger and brighter everywhere | `js/battle.js` |
 | Headshots of all people, credited to authors and photographers | ✗ not done: the site does not show photos of real people (copied or linked); illustrated tokens stay, and cards link to each person's page with its photos and credits | |
 | Donate button that pays into the owner's bank account | ⚙ built, waiting for the owner's payment link: "Support the atlas" in the top bar and About panel, hidden until `DONATE_URL` is set. The site never shows bank details; the link comes from a provider such as PayFast (individual account) or GitHub Sponsors | `js/config.js`, `index.html` |
@@ -96,6 +100,11 @@
 
 | Topic | Status | Notes |
 |---|---|---|
+| VOC era and its key figures (owner: "underwhelming and lacking") | ✅ deepened: 21 records (free burghers, slave ships, both Khoikhoi–Dutch wars, Stellenbosch, Huguenots, Adam Tas's protest, Biebouw, Swellendam, Graaff-Reinet, the 1795 republics, Muizenberg) and 9 people (Van Riebeeck, Krotoa, Autshumao, Doman, Wagenaer, both Van der Stels, Tas, Tulbagh); storyline "The Company's Cape". 📋 Goske, Swellengrebel, Van Plettenberg, the Slave Lodge, Tuan Guru, the 1713 smallpox | `data/events-02-voc-cape.json`, `data/people.json` |
+| Boer era, the kommandos | ✅ the commando system; frontier wars; Slagtersnek; conventions recognising the Transvaal and Free State. 📋 the Boer republics' governments, presidents and wars of the 1850s–60s | `data/events-0[2-5]-*.json` |
+| Settlers | ✅ 1820 Settlers; Huguenots; free burghers. 📋 German settlers (1857–58), the 1820 Settlers Monument replica | |
+| Groot Trek | ✅ 9 events and 11 people, storyline "The Great Trek, 1835–1854" (12 steps) joined to the existing Retief → Ncome storyline | `data/stories.json` |
+| Voortrekker Monument | ✅ 3D replica with laager and statues; height discrepancy (40 vs 62 m) shown; position corrected by 173 m from OpenStreetMap | `data/sites.json`, `js/replicas.js` |
 | Project Coast (UNIDIR study linked by the owner) | ✅ | `evt-1981-project-coast`, `evt-2002-basson-acquitted`; race-specific weapons: testimony about intent, no product |
 | Vela incident (1979) | ✅ contested | attribution unproven |
 | Uranium enrichment (Y-Plant, Helikon process) | ✅ | not SAFARI-1 |
@@ -166,3 +175,4 @@
 18. 4 Dec, 11:51 · A second list: Boer War on film, Gandhi's corps, blockhouses, Project Coast, Vela, enrichment, Vlakplaas, inventions, Hamilton Naki, Just Nuisance, radio and TV, Huberta, Wonderboom.
 19. 4 Dec, 11:53 · A donate button paying into the owner's bank account; add interesting information from the UNIDIR Project Coast study.
 20. 4 Dec, 15:38 · Storylines with forward and back; storyline headings and boxes bright red; an insight box like Laingsburg's on most major points; a categories pop-up at the top left; battle simulation with fading animations, soldier figures, bigger and brighter markers; headshots of all people with credits (declined: no photos of real people).
+21. 4 Dec, 22:12 · The VOC era and key figures, the Boer era, the kommandos, settlers, the Groot Trek and the Voortrekker Monument feel underwhelming; the actual Kimberley hole on the map, not just a marker; actual 3D replicas of all the monuments; the map must not pixelate when zoomed in and must keep its authentic textures; a Union Buildings replica.

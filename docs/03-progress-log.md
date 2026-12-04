@@ -12,6 +12,7 @@
 | 1d | Re-plan v3 + first pieces of the bigger build (D27–D38) | 🔄 in progress | 2026-12-04 | Master plan v3 (tracks A–F). Built: plainer type, full month names, calendar of days, storylines (Chris Hani), sea and currents, ships of 1652, Laingsburg flood with depth gauge, town outlines 1975–2020, town cards, mountains, foliage, facts, cemeteries. Pipelines running: SAHO, Wikipedia text |
 | 1e | Owner's two lists of "untold" stories checked; Project Coast; Support button | ✅ live | 2026-12-04 | 28 new records checked against sources, with corrections on the cards where popular versions are wrong; Project Coast from the UNIDIR study; 16 town facts; field notes can be marked as claims; Support button ready, waiting for the owner's payment link |
 | 1f | Storyline controls, categories widget, insight boxes, battle simulation; SAHO places; 7 battles | ✅ live | 2026-12-04 | Back/Forward for storylines (bright red); categories pop-up at top left; on-map insight box for opened markers; Play the battle (Ncome, Blaauwberg); 800 SAHO places + 259 town links; Boomplaats, Bronkhorstspruit, Majuba, Chieveley, Colenso, Spioenkop, Leliefontein |
+| 1g | Sharp map at every zoom; 3D replicas; the real Big Hole; a much deeper VOC and Boer era | ✅ live | 2026-12-04 | Close-up textures that never blur; 3D replicas of the Big Hole (a 175 m pit on its real outline), Voortrekker Monument and laager, Union Buildings, Castle, Women's Monument, Paardekraal, Fort Harlech; 50 new records and two storylines (VOC Cape, Great Trek); three pins moved onto the real landmarks |
 | 2 | Art direction & era skins | ⬜ | | Now builds on the board look (D17) and the war-table theme (D24) |
 | 3–23 | (see plan §10) | ⬜ | | |
 
@@ -60,6 +61,27 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ---
 
 ## Session notes
+
+### S1g · 2026-12-04, 22:12 onwards · Sharp close-ups, 3D replicas, the real Big Hole, and the VOC and Boer eras
+**Owner (22:12):** the VOC era and its key figures, the Boer era, the kommandos, settlers, the Groot Trek and the Voortrekker Monument feel underwhelming; the actual Kimberley hole on the map, not just a marker; actual 3D replicas of all the monuments; the map must not pixelate when zoomed in and must keep its authentic textures; a Union Buildings replica.
+
+**Built** (commits `640d379` to `aaddd44`)
+- **Sharp at every zoom:** the board texture is one painted picture of the whole country (about 1 km a pixel), so it blurred close up. From zoom 7 it now hands over to the real biome polygons (`geo/biomes-hi.geojson`, cut to the board) filled with seamless 256 px textures drawn per biome (`addBiomeTextures` in `js/board.js`: soil patches, grass tufts, bush clumps, karoo pebbles) that repeat at screen scale and stay crisp at any zoom. Terrain shading is softened close up, because the elevation tiles stop at zoom 8. Maximum zoom raised to 18.2.
+- **3D replicas** (`js/replicas.js`; three.js 0.187 vendored, bundled and minified, 190 KB compressed, loaded only when a replica first comes into view at zoom 12+), drawn as a MapLibre custom layer under the labels, with stone, sandstone, roof-tile and plaster textures drawn in metres:
+  - **The Big Hole** as a pit going down 175 m to the water, with a sloping upper funnel, terraced rock walls coloured red-brown, ochre, then grey-blue shale and kimberlite, green water, a rim fence, and the ground hiding what the near rim would hide. It sits on its **real outline from OpenStreetMap** (18 ha, matching the published 17 ha and 463 m width).
+  - **Voortrekker Monument**: 40 × 40 m base, 40 m high, battered walls, chevron band, rounded crown and oculus, arched amber windows, the four corner statues (stand-in figures), the Voortrekker woman and children, wildebeest reliefs, and the **64-wagon granite laager**, its radius (about 54 m) measured from OpenStreetMap's wall lines, with the gate on the north.
+  - **Union Buildings** (new site record `site-union-buildings`): two wings and the semicircular colonnade (285 m in three 95 m sections), twin domed towers with Atlas figures (60 m), red roofs, the amphitheatre, terraced gardens, and the Mandela (9 m) and Louis Botha statues **at their OpenStreetMap positions**.
+  - **Castle of Good Hope** (pentagon with five bastions about 180 m apart, 10 m curtain walls, yellow buildings, the Kat wall 116 × 12 × 3.5 m), **Women's Monument** (35 m obelisk, semicircular walls, bronze group), **Paardekraal** (18 m, simplified), **Fort Harlech** blockhouse.
+  - A **3D chip** names the replicas in view; "How it's made" lists each one's measurements with links to the sources and the OpenStreetMap credit. Every replica is labelled an illustration; statues are stand-in figures, not portraits. Site cards with a replica get **"View the 3D replica"** (on phones the card closes so the replica can be seen).
+- **OpenStreetMap outlines** (`.github/workflows/fetch-osm.yml` → branch `osm-raw` → `scripts/build-footprints.py` → `geo/footprints.geojson`, ODbL, credited on the map and in CREDITS). They showed that three pins were off: the **Voortrekker Monument's quoted coordinates are 173 m east of the building** (now corrected, with a note on the card), the Big Hole's 64 m and the Women's Monument's 75 m.
+- **VOC era (21 records):** free burghers 1657; the slave ships Amersfoort and Hasselt 1658; the First (Doman, 1659–60) and Second (Gonnema, 1673–77) Khoikhoi–Dutch wars; Stellenbosch 1679; the Huguenots 1688; Adam Tas and the burghers against W.A. van der Stel 1706–07; Hendrik Biebouw's "Ik ben een Afrikaander" 1707; Swellendam 1745; Graaff-Reinet 1786; the republics of Graaff-Reinet and Swellendam 1795; Muizenberg and the end of VOC rule 1795. People: Jan van Riebeeck, Krotoa, Autshumao, Doman, Zacharias Wagenaer, Simon and Willem Adriaan van der Stel, Adam Tas, Ryk Tulbagh.
+- **Commandos, frontier, settlers (9):** the commando system (from 1659), the frontier wars begin (1779), Slagtersnek and the broken ropes (1815–16), Makhanda's attack on Grahamstown (1819), the 1820 Settlers, Ordinance 50 (1828), emancipation (1834–38), the Sixth Frontier War and Hintsa's killing (1835), Nongqawuse and the cattle-killing (1856–57).
+- **Great Trek (9 events, 11 people):** Tregardt and Van Rensburg (1835–36), Vegkop, Mosega and Kapain, Retief's manifesto, Tregardt at Delagoa Bay, the Vow, Congella and Dick King's ride, the Sand River (1852) and Orange River (1854) conventions; Retief, Pretorius, Potgieter, Maritz, Tregardt, Cilliers, Mzilikazi, Hintsa, Nongqawuse, Makhanda, Dick King.
+- **Storylines:** "The Company's Cape, 1652–1795" (11 steps) and "The Great Trek, 1835–1854" (12 steps), with Back/Forward.
+- **Accuracy:** each draft was checked against the sources; details that could not be found in them were cut (for example a quoted text of Retief's manifesto, the Pandour corps at Muizenberg, numbers at Grahamstown and Vegkop not in the sources). Most VOC and trek records have a Tier A source (Britannica, SAHRIS, Iziko, Historia, Scientia Militaria, the Military History Journal, African Studies Quarterly, the Cory Library, Western Cape Government, HiPSA); the rest are marked single-source. Reading list fetched by a new small workflow (`fetch-wiki-titles.yml`, 88 pages).
+- Checked in headless Chrome: close-up textures, each replica, the replica chip and panel (phone, Afrikaans), both storylines (desktop English, phone Afrikaans). Data validates; 12 engine test groups pass.
+
+**Not done yet (next):** the Castle's and the Union Buildings' exact outlines (they are relations in OpenStreetMap; the fetch is fixed and re-running, the replicas use the published plan until then); replicas of monuments that are not yet records (Afrikaans Language Monument, 1820 Settlers Monument, Freedom Park, Rhodes Memorial, Hector Pieterson Memorial; their outlines are already fetched); battle plans for Vegkop, Congella and the seven battles of S1f; more trek and VOC figures (Piet Uys, Karel Landman, Anna Steenkamp, Erasmus Smit, Isbrand Goske, Hendrik Swellengrebel, Joachim van Plettenberg); the owner's decisions on the donate link and on extending past 2023.
 
 ### S1f · 2026-12-04, 14:06 onwards · SAHO places, seven battles, and the owner's 15:38 requests
 **Built** (commits `82ddf99` to `095676f`)
@@ -298,6 +320,19 @@ All S1 conflicts are stored in the records themselves and shown on the cards und
 | Centurion renaming date | 28 June 1995 vs September 1995 vs **1994** | SAHO, Rekord vs FOTW vs Wikipedia renaming list | S0/S1 |
 | Vrouemonument death figure | 26,370 vs 26,251 vs "c. 27,000" vs **34,051 (2013 recount)** | inscription/SAHRIS/monument site vs SAHO vs Wikipedia vs monument site | S0/S1 |
 | Vrouemonument attendance | ~20,000 vs ~10,000 | SAHO/Wikipedia vs 1913 NZ cables (to re-link) | S0 |
+| Voortrekker Monument height | 40 m (41 m) vs 62 m | Britannica Kids, Rand Daily Mail 1936 (130 ft), Structurae vs current English Wikipedia ("citation needed") | S1g |
+| Voortrekker Monument position | 25°46′35″S 28°10′39″E (Wikipedia) is 173 m east of the building | OpenStreetMap outline, Structurae | S1g |
+| Battle of Vegkop date | 16 vs 19 vs 20 vs 2 October 1836 | Wikipedia, SAHO vs Military History Journal (Kotzé's calculation) vs MHJ title vs some monuments | S1g |
+| Huguenots' first arrival | 13 April 1688 (Saldanha Bay) vs 26 April 1688 (Oosterland, Table Bay) | Western Cape Government, SAHO vs Coertzen (NGTT) | S1g |
+| Krotoa's marriage | 26 April vs 2 June 1664 (betrothal vs wedding) | SAHRIS, Wikipedia vs SAHO | S1g |
+| W.A. van der Stel's death | 1733 vs 1723 | Wikipedia vs EBSCO | S1g |
+| Graaff-Reinet revolt | 29 January vs 4 February 1795 | Wikipedia (two articles) | S1g |
+| Swellendam district | 1743 vs 1745 (village 1746) | Wikipedia vs Britannica | S1g |
+| Stellenbosch founding | November vs December 1679 | Wikipedia vs Historia | S1g |
+| Amersfoort slaves landed | 174 vs about 170 of 250 | SAHO dated event vs Iziko, SAHO article | S1g |
+| Dick King's ride | 10 vs 14 days | Wikipedia (two articles) | S1g |
+| Mzilikazi's death | 9 vs 5 September 1868 | the same Wikipedia article | S1g |
+| Union Buildings start | 1909 vs corner stone November 1910 | the same Wikipedia article | S1g |
 | Who read Hobhouse's speech | Charles Fichardt vs "Mrs Steyn represented Miss Hobhouse" | tourism site (Tier C) vs 1913 cable | S1 |
 | Paardekraal gathering | 8–13 Dec vs 10–14 Dec vs "set to begin 13 Dec"; 6,000–8,000 vs 8,000–10,000 vs "more than 6,000 men" | SAHO/Wikipedia vs SAHRIS (S0) vs NWU document; SAHO vs Wikipedia vs Wikipedia (Krugersdorp) | S0/S1 |
 | Veldpond mintage | 986 vs 530 | dealer catalogues; find a Tier-A numismatic source | S0 |
