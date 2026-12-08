@@ -1,0 +1,40 @@
+sitemaps 10 ['https://afrikanergeskiedenis.co.za/post-sitemap.xml', 'https://afrikanergeskiedenis.co.za/post-sitemap2.xml', 'https://afrikanergeskiedenis.co.za/page-sitemap.xml', 'https://afrikanergeskiedenis.co.za/avada_portfolio-sitemap.xml', 'https://afrikanergeskiedenis.co.za/category-sitemap.xml', 'https://afrikanergeskiedenis.co.za/post_tag-sitemap.xml', 'https://afrikanergeskiedenis.co.za/fusion_tb_category-sitemap.xml', 'https://afrikanergeskiedenis.co.za/portfolio_category-sitemap.xml', 'https://afrikanergeskiedenis.co.za/element_category-sitemap.xml', 'https://afrikanergeskiedenis.co.za/slide-page-sitemap.xml']
+articles 1677
+100 articles read
+200 articles read
+retry https://afrikanergeskiedenis.co.za/volksargitektuur-8-hoe-het-die-voortrekkers-n-bootvormige-hartbeeshuis-gebou-deel-v-vensters/ The read operation timed out
+retry https://afrikanergeskiedenis.co.za/volksargitektuur-19-hoe-het-die-voortrekkers-n-ontwikkelde-dakhuis-gebou/ The read operation timed out
+retry https://afrikanergeskiedenis.co.za/louis-botha-1862-1919/ <urlopen error timed out>
+retry https://afrikanergeskiedenis.co.za/dc-esterhuyse-1815-1897/ <urlopen error _ssl.c:1063: The handshake operation timed out>
+300 articles read
+400 articles read
+retry https://afrikanergeskiedenis.co.za/al-debbo-1924-2011/ The read operation timed out
+500 articles read
+retry https://afrikanergeskiedenis.co.za/tobie-muller-philippolis/ The read operation timed out
+600 articles read
+retry https://afrikanergeskiedenis.co.za/op-82-vat-van-der-merwe-sy-goed-en-trek-die-dorsland-deur/ Remote end closed connection without response
+700 articles read
+retry https://afrikanergeskiedenis.co.za/port-elizabeth-konsentrasiekamp/ The read operation timed out
+retry https://afrikanergeskiedenis.co.za/die-kompanjiestuin-en-sy-gedenkwaardighede/ The read operation timed out
+800 articles read
+retry https://afrikanergeskiedenis.co.za/magersfontein-naby-kimberley/ The read operation timed out
+retry https://afrikanergeskiedenis.co.za/h-a-fagan-1889-1963/ <urlopen error [Errno 111] Connection refused>
+900 articles read
+retry https://afrikanergeskiedenis.co.za/20-augustus/ The read operation timed out
+retry https://afrikanergeskiedenis.co.za/8-september/ The read operation timed out
+1000 articles read
+1100 articles read
+retry https://afrikanergeskiedenis.co.za/20-november/ <urlopen error [Errno 111] Connection refused>
+retry https://afrikanergeskiedenis.co.za/20-november/ <urlopen error timed out>
+retry https://afrikanergeskiedenis.co.za/20-november/ <urlopen error timed out>
+retry https://afrikanergeskiedenis.co.za/21-november/ <urlopen error timed out>
+retry https://afrikanergeskiedenis.co.za/21-november/ <urlopen error timed out>
+retry https://afrikanergeskiedenis.co.za/21-november/ <urlopen error timed out>
+1200 articles read
+1300 articles read
+retry https://afrikanergeskiedenis.co.za/9-maart-afrikaners-kry-tydskrifte-en-koerante/ HTTP Error 508: Loop Detected
+retry https://afrikanergeskiedenis.co.za/9-maart-afrikaners-kry-tydskrifte-en-koerante/ HTTP Error 508: Loop Detected
+1400 articles read
+1500 articles read
+1600 articles read
+done 1675
