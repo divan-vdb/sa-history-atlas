@@ -1,0 +1,246 @@
+category en Category:Boer generals 44
+category en Category:Boer military personnel of the Second Boer War 69
+category en Category:South African Republic generals 31
+category en Category:South African Republic military personnel 0
+category en Category:Orange Free State military personnel 0
+category en Category:Members of the Volksraad of the South African Republic 16
+category en Category:Members of the Volksraad of the Orange Free State 17
+category en Category:Presidents of the South African Republic 15
+category en Category:State Presidents of the Orange Free State 0
+category en Category:Voortrekkers 0
+category en Category:Boer prisoners of war 0
+category en Category:Bittereinders 0
+category en Category:People of the First Boer War 24
+category en Category:Afrikaner nationalists 87
+category en Category:South African military personnel of the Second Boer War 0
+category en Category:Cape Colony military personnel 37
+category en Category:Colony of Natal military personnel 0
+category en Category:Zulu royalty 35
+category en Category:Zulu kings 20
+category en Category:Xhosa people 476
+category en Category:Basotho royalty 0
+category af Kategorie:Boeregeneraals 39
+category af Kategorie:Boere-offisiere 0
+category af Kategorie:Voortrekkers 28
+category af Kategorie:Persone in die Tweede Vryheidsoorlog 0
+category af Kategorie:Persone in die Eerste Vryheidsoorlog 0
+category af Kategorie:Bittereinders 0
+category af Kategorie:Volksraadslede van die ZAR 0
+per-francisco-de-almeida -> Q337066 Francisco de Almeida (asked Francisco de Almeida)
+per-antonio-de-saldanha -> Q933601 António de Saldanha (asked António de Saldanha)
+per-coree -> Q121692956 Coree the Saldanian (asked Coree the Saldanian)
+per-zacharias-wagenaer -> Q66501 Zacharias Wagenaer (asked Zacharias Wagenaer)
+per-jan-van-riebeeck -> Q294769 Jan van Riebeeck (asked Jan van Riebeeck)
+per-autshumao -> Q4827114 Autshumato (asked Autshumato)
+per-simon-van-der-stel -> Q982270 Simon van der Stel (asked Simon van der Stel)
+per-krotoa -> Q6439076 Krotoa (asked Krotoa)
+per-doman -> Q116980591 Doman (Khoikhoi) (asked Doman (Khoikhoi))
+per-willem-adriaan-van-der-stel -> Q765624 Willem Adriaan van der Stel (asked Willem Adriaan van der Stel)
+per-adam-tas -> Q4679883 Adam Tas (asked Adam Tas)
+per-ryk-tulbagh -> Q995952 Ryk Tulbagh (asked Ryk Tulbagh)
+per-wolraad-woltemade -> Q2257954 Wolraad Woltemade (asked Wolraad Woltemade)
+per-abraham-josias-sluysken -> Q13034176 Abraham Josias Sluysken (asked Abraham Josias Sluysken)
+per-james-henry-craig -> Q1372092 James Henry Craig (asked James Henry Craig)
+per-david-baird -> Q1791677 Sir David Baird, 1st Baronet (asked Sir David Baird, 1st Baronet)
+per-jan-willem-janssens -> Q2201389 Jan Willem Janssens (asked Jan Willem Janssens)
+per-benjamin-durban -> Q3642847 Benjamin D'Urban (asked Benjamin d'Urban)
+per-hintsa -> None None (asked Hintsa kaKhawuta)
+per-makhanda -> Q25705628 Makhanda (prophet) (asked Makhanda (prophet))
+per-piet-retief -> Q982129 Piet Retief (asked Piet Retief)
+per-louis-tregardt -> Q3263213 Louis Tregardt (asked Louis Tregardt)
+per-moshoeshoe-i -> Q469775 Moshoeshoe I (asked Moshoeshoe I)
+per-shaka -> Q27695 Shaka (asked Shaka)
+per-sir-harry-smith -> Q1606789 Sir Harry Smith, 1st Baronet (asked Sir Harry Smith, 1st Baronet)
+per-sarah-baartman -> Q232041 Sarah Baartman (asked Sarah Baartman)
+per-thomas-willshire -> Q18762111 Thomas Willshire (asked Thomas Willshire)
+per-mzilikazi -> Q1249008 Mzilikazi (asked Mzilikazi)
+per-hendrik-potgieter -> Q510522 Hendrik Potgieter (asked Hendrik Potgieter)
+per-henry-somerset -> Q18526281 Abraham Josias Cloëté (asked Henry Somerset (British Army officer, born 1794))
+per-dingane -> Q470145 Dingane (asked Dingane)
+per-pieter-lafras-uys -> Q3903506 Piet Uys (asked Piet Uys)
+per-gerrit-maritz -> Q3642733 Gerrit Maritz (asked Gerrit Maritz)
+per-maqoma -> Q5975566 Maqoma (asked Maqoma)
+per-mpande-kasenzangakhona -> Q737703 Mpande kaSenzangakhona (asked Mpande)
+per-andries-pretorius -> Q440155 Andries Pretorius (asked Andries Pretorius)
+per-galant -> None None (asked Galant (rebel))
+per-sarel-cilliers -> Q726209 Sarel Cilliers (asked Sarel Cilliers)
+per-louis-van-mauritius -> Q27468308 Louis van Mauritius (asked Louis of Mauritius)
+per-dick-king -> Q5273092 Dick King (asked Dick King)
+per-sekhukhune-i -> Q17592221 Sekhukhune (asked Sekhukhune)
+per-ndlambe -> Q25705628 Makhanda (prophet) (asked Ndlambe kaRharhabe)
+per-zwide-kalanga -> Q8075667 Zwide kaLanga (asked Zwide)
+per-sandile -> Q6826840 Sandile kaNgqika (asked Sandile kaNgqika)
+per-piet-potgieter -> Q9400853 Pieter Johannes Potgieter (asked Piet Potgieter)
+per-johannes-henricus-brand -> Q1390594 Johannes Brand (asked Johannes Brand)
+per-nyabela -> Q25613821 Nyabêla (asked Nyabêla)
+per-paul-kruger -> Q244407 Paul Kruger (asked Paul Kruger)
+per-cetshwayo-kampande -> Q380403 Cetshwayo (asked Cetshwayo)
+per-sikhunyana -> Q6297989 João Albasini (asked Sikhunyana)
+per-frans-joubert -> None None (asked Frans Joubert)
+per-lord-chelmsford -> Q336300 Frederic Thesiger, 2nd Baron Chelmsford (asked Frederic Thesiger, 2nd Baron Chelmsford)
+per-piet-joubert -> Q469797 Piet Joubert (asked Piet Joubert)
+per-lord-roberts -> Q335008 Frederick Roberts, 1st Earl Roberts (asked Frederick Roberts, 1st Earl Roberts)
+per-charles-pearson -> Q5081554 Charles Pearson (British Army officer) (asked Charles Knight Pearson)
+per-garnet-wolseley -> Q336077 Garnet Wolseley, 1st Viscount Wolseley (asked Garnet Wolseley, 1st Viscount Wolseley)
+per-george-pomeroy-colley -> Q679286 George Colley (British Army officer) (asked George Pomeroy Colley)
+per-george-white -> Q1359312 George White (British Army officer) (asked George Stuart White)
+per-sarhili -> Q7424080 Sarili kaHintsa (asked Sarhili)
+per-piet-cronje -> Q591879 Piet Cronjé (asked Piet Cronjé)
+per-nicolaas-smit -> Q13035631 Nicolaas Smit (asked Nicolaas Smit)
+per-evelyn-wood -> Q1359672 Evelyn Wood (British Army officer) (asked Evelyn Wood (British Army officer))
+per-henry-pulleine -> Q5727281 Henry Pulleine (asked Henry Pulleine)
+per-martinus-prinsloo -> Q13035419 Marthinus Prinsloo (asked Marthinus Prinsloo)
+per-dabulamanzi-kampande -> Q2602280 Dabulamanzi kaMpande (asked Dabulamanzi kaMpande)
+per-redvers-buller -> Q726293 Redvers Buller (asked Redvers Buller)
+per-charles-warren -> Q74338 Charles Warren (asked Charles Warren)
+per-nongqawuse -> Q2143186 Nongqawuse (asked Nongqawuse)
+per-philip-robert-anstruther -> None None (asked Philip Anstruther (British Army officer))
+per-zibhebhu-kamaphitha -> Q3575471 Zibhebhu kaMaphitha (asked Zibhebhu kaMaphitha)
+per-ndongeni-kaxoki -> None None (asked Ndongeni kaXoki)
+per-thomas-charlton-smith -> None None (asked Thomas Charlton Smith)
+per-william-gatacre -> Q138969 William Forbes Gatacre (asked William Forbes Gatacre)
+per-william-penn-symons -> Q1494843 Penn Symons (asked William Penn Symons)
+per-gonville-bromhead -> Q329337 Gonville Bromhead (asked Gonville Bromhead)
+per-lord-methuen -> Q336745 Paul Methuen, 3rd Baron Methuen (asked Paul Methuen, 3rd Baron Methuen)
+per-lucas-meyer -> Q1159741 Lucas Johannes Meyer (asked Lucas Johannes Meyer)
+per-koos-de-la-rey -> Q380938 Koos de la Rey (asked Koos de la Rey)
+per-john-chard -> Q1388865 John Chard (asked John Chard)
+per-francis-rhodes -> Q5489199 Frank Rhodes (British Army officer) (asked Frank Rhodes (British Army officer))
+per-herbert-kitchener -> Q216129 Herbert Kitchener, 1st Earl Kitchener (asked Herbert Kitchener, 1st Earl Kitchener)
+per-hermanus-matroos-ngxukumeshe -> Q5975566 Maqoma (asked Hermanus Matroos)
+per-alfred-beit -> Q77802 Alfred Beit (asked Alfred Beit)
+per-ian-hamilton -> Q699617 Ian Hamilton (British Army officer) (asked Ian Hamilton (British Army officer))
+per-leander-starr-jameson -> Q1390901 Leander Starr Jameson (asked Leander Starr Jameson)
+per-cecil-john-rhodes -> Q19825 Cecil Rhodes (asked Cecil Rhodes)
+per-makopane -> None None (asked Mokopane)
+per-christiaan-de-wet -> Q547828 Christiaan de Wet (asked Christiaan de Wet)
+per-john-hays-hammond -> Q3181717 John Hays Hammond (asked John Hays Hammond)
+per-lionel-phillips -> Q6555746 Lionel Phillips (asked Lionel Phillips)
+per-ralph-clements -> Q56163373 R. A. P. Clements (asked Ralph Clements)
+per-robert-baden-powell -> Q12665 Robert Baden-Powell, 1st Baron Baden-Powell (asked Robert Baden-Powell)
+per-horace-smith-dorrien -> Q532574 Horace Smith-Dorrien (asked Horace Smith-Dorrien)
+per-william-anderson-soga -> Q114418346 William Anderson Soga (asked William Anderson Soga)
+per-duncan-mckenzie -> None None (asked Duncan McKenzie (British Army officer))
+per-george-farrar -> Q5540526 George Farrar (asked George Farrar)
+per-john-christopher-willoughby -> Q58892315 John Christopher Willoughby, 5th Baronet (asked Sir John Willoughby, 5th Baronet)
+per-henry-jenner-scobell -> Q5723921 Harry Scobell (asked Henry Scobell)
+per-bambatha-kamancinza -> None None (asked Bambatha)
+per-george-benson -> None None (asked George Elliott Benson)
+per-paul-roux -> Q13035752 Paul Hendrik Roux (asked Paul Roux (general))
+per-sarel-oosthuizen -> Q20605071 Sarel Oosthuizen (asked Sarel Oosthuizen)
+per-louis-botha -> Q159397 Louis Botha (asked Louis Botha)
+per-james-stevenson-hamilton -> Q11056893 James Stevenson-Hamilton (asked James Stevenson-Hamilton)
+per-dinuzulu-kacetshwayo -> Q888215 Dinuzulu KaCetshwayo (asked Dinuzulu)
+per-enoch-mgijima -> Q3725525 Enoch Mgijima (asked Enoch Mgijima)
+per-christiaan-frederik-beyers -> Q3643251 Christiaan Frederik Beyers (asked Christiaan Frederick Beyers)
+per-ben-viljoen -> Q3642875 Ben Viljoen (asked Ben Viljoen)
+per-jan-smuts -> Q214321 Jan Smuts (asked Jan Smuts)
+per-john-dube -> Q1700787 John Langalibalele Dube (asked John Langalibalele Dube)
+per-jan-kemp -> Q3161690 Jan Kemp (general) (asked Jan Kemp (general))
+per-jaap-van-deventer -> Q6119575 Jacob van Deventer (general) (asked Jacob van Deventer)
+per-winston-churchill -> Q8016 Winston Churchill (asked Winston Churchill)
+per-johannes-lotter -> Q25615209 Johannes Lötter (asked Johannes Lötter)
+per-manie-maritz -> Q3643428 Manie Maritz (asked Manie Maritz)
+per-sol-plaatje -> Q2143151 Sol Plaatje (asked Sol Plaatje)
+per-charles-griffith -> Q19974477 Charles Duncan Griffith (asked Charles Duncan Griffith)
+per-veldman-bikitsha -> None None (asked Veldman Bikitsha)
+per-ntshingwayo-kamahole -> Q1477522 Ntshingwayo Khoza (asked Ntshingwayo kaMahole)
+per-mampuru-ii -> Q92162394 Mampuru II (asked Mampuru II)
+per-jg-strijdom -> Q359536 J. G. Strijdom (asked J. G. Strijdom)
+per-mmaleboho -> Q2348491 Daniel Theron (asked Malaboch)
+per-mamphoku-makgoba -> Q107008284 Chief Makgoba (asked Makgoba)
+per-mphephu -> Q338892 Patrick Mphephu (asked Mphephu Ramabulana)
+per-a-p-cronje -> Q118978642 Andries Petrus Cronjé (asked Andries Petrus Cronjé)
+per-colonel-lowe -> Q14479469 William Lowe (British Army officer) (asked Colonel Lowe)
+per-freek-grobler -> Q43659577 Hendrik Frederik Prinsloo (1861–1900) (asked Frederik Grobler)
+per-p-r-oosthuizen -> Q20605071 Sarel Oosthuizen (asked P. R. Oosthuizen)
+per-w-f-pohlman -> None None (asked W. F. Pohlman)
+per-sikhobobo -> None None (asked Sikhobobo)
+per-hermann-ritter -> Q1612486 Hermann Ritter (asked Hermann Ritter)
+per-nelson-mandela -> Q8023 Nelson Mandela (asked Nelson Mandela)
+per-lucas-mangope -> Q859895 Lucas Mangope (asked Lucas Mangope)
+per-allan-cormack -> Q223542 Allan MacLeod Cormack (asked Allan MacLeod Cormack)
+per-joe-slovo -> Q561520 Joe Slovo (asked Joe Slovo)
+per-hamilton-naki -> Q1573535 Hamilton Naki (asked Hamilton Naki)
+per-breyten-breytenbach -> Q364207 Breyten Breytenbach (asked Breyten Breytenbach)
+per-chris-hani -> Q547988 Chris Hani (asked Chris Hani)
+per-trevor-noah -> Q7839350 Trevor Noah (asked Trevor Noah)
+asked Ben Viljoen -> Q3642875 Ben Viljoen
+asked Hendrik Muller -> None None
+asked Tobias Smuts -> Q122910381 Tobias Smuts
+asked Chris Botha -> Q19623167 Chris Botha
+asked Jan Kock -> None None
+asked Daniel Erasmus -> Q5217077 Daniel Erasmus
+asked Schalk Burger -> Q284846 Schalk Burger
+asked Marthinus Theunis Steyn -> Q2355196 Martinus Theunis Steyn
+asked Kootjie Opperman -> None None
+asked Arthur Paget (British Army officer) -> Q3624271 Arthur Paget (British Army officer)
+asked Richard Pole-Carew -> None None
+asked John Brabazon (British Army officer) -> None None
+asked Ralph Clements -> None None
+asked Horace Smith-Dorrien -> Q532574 Horace Smith-Dorrien
+asked Christiaan Muller (general) -> None None
+asked Gideon Scheepers -> Q13034810 Gideon Scheepers
+asked Wynand Malan -> Q3570219 Wynand Malan
+asked Pieter Kritzinger -> None None
+asked Jan Kemp (general) -> Q3161690 Jan Kemp (general)
+asked Petrus Johannes Joubert -> None None
+asked Hendrik Prinsloo -> Q5713920 Hendrik Prinsloo
+asked Danie Theron -> Q2348491 Daniel Theron
+asked Jacobus Herculaas de la Rey -> Q380938 Koos de la Rey
+asked Commandant Jopie Fourie -> None None
+asked Jopie Fourie -> Q11065645 Jopie Fourie
+asked Salmon van As -> None None
+asked Piet de Wet -> Q11816848 Piet de Wet
+asked Andries Cronjé -> None None
+asked Sarel du Toit -> Q117934779 Sarel du Toit
+asked Gert Spruyt -> None None
+asked Willem Mears -> None None
+asked Adolf Schiel -> Q20981911 Adolf Schiel
+asked Philip Botha -> Q20605175 Philip Botha
+asked Frederik Wolmarans -> None None
+asked Johannes Kock -> Q1681956 Johannes Hermanus Michiel Kock
+asked Ignatius Ferreira -> Q20666685 Ignatius Ferreira
+asked Jacobus Petrus Steyn -> None None
+asked John French, 1st Earl of Ypres -> Q335059 John French, 1st Earl of Ypres
+asked Francis Clery -> Q5480551 Francis Clery
+asked Neville Lyttelton -> Q7004775 Neville Lyttelton
+asked Charles Tucker -> None Charles Tucker
+asked Hector MacDonald -> Q737355 Hector MacDonald
+asked Andrew Wauchope -> Q504845 Andrew Wauchope
+asked Edward Woodgate -> Q5345982 Edward Woodgate
+asked Fitzroy Hart -> None None
+asked Henry Hildyard -> Q5723012 Henry Hildyard
+asked Arthur Hart -> None Arthur Hart
+asked Bindon Blood -> Q4914039 Bindon Blood
+asked Herbert Plumer -> Q336040 Herbert Plumer, 1st Viscount Plumer
+asked Robert Kekewich -> Q279218 Robert Kekewich
+asked Bryan Mahon -> Q2081060 Bryan Mahon
+asked Michael Rimington -> Q6833866 Michael Rimington
+asked Alfred Milner, 1st Viscount Milner -> Q356361 Alfred Milner, 1st Viscount Milner
+asked Emily Hobhouse -> Q1377789 Emily Hobhouse
+asked Deneys Reitz -> Q3643756 Deneys Reitz
+asked Siener van Rensburg -> Q3643386 Siener van Rensburg
+asked Petrus Jacobus Joubert -> Q469797 Piet Joubert
+sparql wars 1169 rows; 1835 people so far
+sparql states 24 rows; 1843 people so far
+0 written
+100 written
+200 written
+300 written
+400 written
+500 written
+600 written
+700 written
+800 written
+900 written
+1000 written
+1100 written
+1200 written
+1300 written
+1400 written
+1500 written
+1600 written
+1700 written
+1800 written
+done: 139 atlas people, 126 matched; 1843 found by SPARQL
