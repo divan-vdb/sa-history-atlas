@@ -168,7 +168,8 @@
     "the_site": "Die terrein",
     "connections": "Verbande",
     "did_you_know": "Het jy geweet?",
-    "active_from": "aktief {when}"
+    "active_from": "aktief {when}",
+    "photo_elsewhere": "Sien 'n foto op {site}"
   },
   "precision": {
     "exact": "presies",
@@ -604,6 +605,22 @@
     "photograph": "Foto",
     "drawing": "Tekening",
     "caricature": "Karikatuur",
-    "lithograph": "Litografie"
+    "lithograph": "Litografie",
+    "ai": "KI-gegenereerde beeld (nie 'n foto nie)",
+    "ai_badge": "KI-beeld · nie 'n foto nie"
+  },
+  "pplw": {
+    "button": "Mense {n} van {m}",
+    "title": "Mense in volgorde van verskyning",
+    "search": "Soek 'n persoon",
+    "f_all": "Almal",
+    "f_alive": "Lewend op dié datum",
+    "f_so_far": "Tot dusver",
+    "now": "Jy is hier op die tydlyn",
+    "born": "gebore",
+    "first_event": "verskyn eerste",
+    "goto": "Gaan na die datum waarop dié persoon eerste verskyn",
+    "none": "Niemand pas nie.",
+    "foot": "Gerangskik volgens elke persoon se eerste gebeurtenis op die kaart, of volgens geboorte as nog geen gebeurtenis van hulle op die kaart is nie. Kies 'n naam om die profiel oop te maak; kies die jaar om na daardie oomblik te gaan."
   }
 }

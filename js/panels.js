@@ -288,7 +288,8 @@ export function openRecord(rec) {
   if (portrait?.thumb) {
     const kindLabel = portrait.kind ? t(`portrait.${portrait.kind}`) : t('panel.image');
     const author = esc(portrait.author || t('panel.unknown_author'));
-    parts.push(`<figure class="portrait"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))}" loading="lazy">
+    const aiBadge = portrait.kind === 'ai' ? `<span class="ai-badge">${esc(t('portrait.ai_badge'))}</span>` : '';
+    parts.push(`<figure class="portrait${portrait.kind === 'ai' ? ' is-ai' : ''}"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))} (${esc(kindLabel)})" loading="lazy">${aiBadge}
       <figcaption><b>${esc(kindLabel)}</b> · ${portrait.page ? `<a href="${esc(portrait.page)}" target="_blank" rel="noopener">${author}</a>` : author}, ${esc(portrait.licence || '')}${portrait.note ? `<br><span class="muted">${esc(trx(portrait, 'note'))}</span>` : ''}</figcaption></figure>`);
   }
   parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
@@ -319,6 +320,9 @@ export function openRecord(rec) {
   if (rec.roles?.length) {
     parts.push(sec(CAT_ICON.leaders, t('panel.offices'), `<ul class="plain">${rec.roles.map(r =>
       `<li><strong>${esc(trx(r, 'office'))}</strong>, ${esc(fmtRange(r.from, r.to, 'day'))}${r.note ? `<br><span class="muted">${esc(trx(r, 'note'))}</span>` : ''}${cite(r.src)}</li>`).join('')}</ul>`));
+  }
+  if (media?.link_only && media.page) {
+    parts.push(`<p class="photo-link"><a class="ext" href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a><br><span class="muted">${esc(trx(media, 'note'))} © ${esc(media.author || '')}</span></p>`);
   }
   if (rec.portrait_link) {
     const href = lang === 'af' && rec.portrait_link_af ? rec.portrait_link_af : rec.portrait_link;

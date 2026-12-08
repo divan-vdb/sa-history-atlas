@@ -168,7 +168,8 @@
     "the_site": "The site",
     "connections": "Connections",
     "did_you_know": "Did you know?",
-    "active_from": "active {when}"
+    "active_from": "active {when}",
+    "photo_elsewhere": "See a photograph on {site}"
   },
   "precision": {
     "exact": "exact",
@@ -604,6 +605,22 @@
     "photograph": "Photograph",
     "drawing": "Drawing",
     "caricature": "Caricature",
-    "lithograph": "Lithograph"
+    "lithograph": "Lithograph",
+    "ai": "AI-generated image (not a photograph)",
+    "ai_badge": "AI image · not a photograph"
+  },
+  "pplw": {
+    "button": "People {n} of {m}",
+    "title": "People in order of appearance",
+    "search": "Find a person",
+    "f_all": "All",
+    "f_alive": "Alive at this date",
+    "f_so_far": "Met so far",
+    "now": "You are here on the timeline",
+    "born": "born",
+    "first_event": "first appears",
+    "goto": "Go to the date this person first appears",
+    "none": "No one matches.",
+    "foot": "Ordered by each person's first event on the map, or by birth when none of their events is on the map yet. Choose a name to open the profile; choose the year to go to that moment."
   }
 }

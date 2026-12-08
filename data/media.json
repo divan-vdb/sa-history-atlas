@@ -182,5 +182,34 @@
   "kind": "engraving",
   "note": "Engraving after a portrait by Henry Raeburn, published 1856.",
   "note_af": "Gravure na 'n portret deur Henry Raeburn, in 1856 gepubliseer."
+ },
+ "per-ben-viljoen": {
+  "thumb": "assets/portraits/ben-viljoen-ai.jpg",
+  "page": "",
+  "file": "ben-viljoen-ai.jpg",
+  "author": "Atlas owner (made with AI)",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "note": "Created with AI and supplied by the atlas owner (8 December 2026). It is an imagined likeness, styled as an old photograph: it is not a photograph of Ben Viljoen and was not made from life. Photographs of Viljoen do exist, for example in his memoir of 1902.",
+  "note_af": "Met KI geskep en deur die eienaar van die atlas verskaf (8 Desember 2026). Dit is 'n verbeelde gelykenis in die styl van 'n ou foto: dit is nie 'n foto van Ben Viljoen nie en is nie na die lewe gemaak nie. Foto's van Viljoen bestaan wel, byvoorbeeld in sy memoires van 1902."
+ },
+ "per-piet-retief": {
+  "thumb": "assets/portraits/piet-retief-ai.jpg",
+  "page": "",
+  "file": "piet-retief-ai.jpg",
+  "author": "Atlas owner (made with AI)",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "note": "Created with AI and supplied by the atlas owner (8 December 2026). It is an imagined likeness, styled as an old photograph: it is not a photograph of Piet Retief and was not made from life. Retief died in 1838, before photography reached South Africa.",
+  "note_af": "Met KI geskep en deur die eienaar van die atlas verskaf (8 Desember 2026). Dit is 'n verbeelde gelykenis in die styl van 'n ou foto: dit is nie 'n foto van Piet Retief nie en is nie na die lewe gemaak nie. Retief is in 1838 oorlede, voordat fotografie Suid-Afrika bereik het."
+ },
+ "site-fort-mistake": {
+  "link_only": true,
+  "page": "https://www.battlefieldsroute.co.za/place/fort-mistake/",
+  "author": "Battlefields Route photographers (Ken Gillings, Dave Sutcliffe, Terry Worley, Rex Duke, Pam McFadden, Vincent Horn)",
+  "licence": "© reproduced only with the photographers' consent",
+  "site": "Battlefields Route",
+  "note": "Photograph of Fort Mistake on the Battlefields Route website. Linked, not copied, because the photographers' consent is needed to reproduce it.",
+  "note_af": "Foto van Fort Mistake op die Battlefields Route-webwerf. Gekoppel, nie gekopieer nie, omdat die fotograwe se toestemming nodig is om dit te reproduseer."
  }
 }

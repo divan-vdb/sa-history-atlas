@@ -3,6 +3,7 @@ import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
+import { initPeopleWidget, render as renderPeopleWidget } from './peoplewidget.js';
 import * as insight from './insight.js';
 import * as replicas from './replicas.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
@@ -167,6 +168,7 @@ async function loadGeo() {
 function refresh() {
   mapView.update(db.mapRecords, state);
   renderCatWidget();
+  renderPeopleWidget();
   timeline?.render();
   writeHash();
 }
@@ -224,7 +226,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld(); story.relabelStory(); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
+  relabelWorld(); story.relabelStory(); renderPeopleWidget(); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -326,6 +328,14 @@ async function boot() {
       for (const c of r.cats) n[c] = (n[c] ?? 0) + 1;
     }
     return n;
+  });
+  // people in the order they first appear on the timeline (owner, 8 Dec 2026)
+  initPeopleWidget(document.querySelector('.stage'), {
+    people: db.people,
+    appearances: () => db.mapRecords.filter(r => r.kind === 'appearance'),
+    getT: () => state.t,
+    onOpen: (id) => selectRecord(id),
+    onGoTo: (id, tv, ev) => { timeline?.pause(); setTime(tv); selectRecord(ev && db.byId.has(ev) ? ev : id, { fly: !!ev }); },
   });
   initFilters(document.getElementById('filters'), state, () => {
     mapView.setReference(state.ref);
