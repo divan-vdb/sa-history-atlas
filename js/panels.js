@@ -30,6 +30,7 @@ export function initPanels(panelEl, context) {
     else if (act === 'battle-leave') ctx.onBattle?.(rec, 'leave');
     else if (act === 'battle-play') ctx.onBattle?.(rec, 'play');
     else if (act === 'replica') ctx.onReplica?.(rec);
+    else if (act === 'model3d') ctx.onModel3d?.(rec);
     else if (act === 'battle-phase') ctx.onBattle?.(rec, 'phase', Number(btn.dataset.n));
     else if (act === 'story') ctx.onStory?.(btn.dataset.story);
     else if (act === 'story-step') ctx.onStoryStep?.(el.dataset.id, Number(btn.dataset.n));
@@ -335,7 +336,7 @@ export function openRecord(rec) {
 
   // site extras
   if (rec.kind === 'site') {
-    if (ctx?.hasReplica?.(rec.id)) parts.push(`<div class="replica-cta"><button type="button" class="btn btn-replica" data-action="replica"><span class="rc-badge">3D</span> ${esc(t('replica.view'))}</button></div>`);
+    if (ctx?.hasReplica?.(rec.id)) parts.push(`<div class="replica-cta">${ctx?.hasModel3d?.(rec.id) ? `<button type="button" class="btn btn-replica" data-action="model3d"><span class="rc-badge">3D</span> ${esc(t('rv.view3d'))}</button> ` : ''}<button type="button" class="btn btn-replica" data-action="replica"><span class="rc-badge">3D</span> ${esc(t('replica.view'))}</button></div>`);
     if (rec.phases?.length) {
       parts.push(sec(CAT_ICON.landmarks, t('panel.life_story'), `<ol class="phases">${rec.phases.map(p => {
         const who = [...(p.people ?? []).map(pp => (typeof pp === 'string' ? link(pp) : `${link(pp.id)}${pp.role ? ` <span class="muted">(${esc(trx(pp, 'role'))})</span>` : ''}`)),

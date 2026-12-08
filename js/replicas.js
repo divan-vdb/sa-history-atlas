@@ -31,6 +31,9 @@ export const MODELS = [
   { id: 'site-voortrekker-monument', lng: 28.175778, lat: -25.776271, radius: 120, build: buildVoortrekker,
     title: 'Voortrekker Monument', title_af: 'Voortrekkermonument',
     facts: [
+      ['Proportions measured from Gerard Moerdijk\'s 1938 elevation and section (University of Pretoria): a 27.5 m square tower on a podium whose walls flare out at the foot, a band of chevrons at 26 m, faces that curve back above 30 m, and a 15.8 m parapet round the top. Open "Explore the 3D model" on the card to turn it, cut it open and see the sunbeam of 16 December.',
+        'Verhoudings afgemeet van Gerard Moerdijk se aansig en deursnee van 1938 (Universiteit van Pretoria): \'n toring van 27,5 m in die vierkant op \'n podium waarvan die mure onder uitswaai, \'n band chevrons op 26 m, kante wat bo 30 m terugbuig, en \'n borswering van 15,8 m bo-op. Kies "Verken die 3D-model" op die kaart om dit te draai, oop te sny en die sonstraal van 16 Desember te sien.',
+        'https://repository.up.ac.za/items/1532bc8a-f1fb-4060-a372-a8b561cfbcd8'],
       ['Built 40 m high on a 40 m × 40 m base (most sources; some give 62 m, which the atlas notes as a discrepancy).',
         'Gebou 40 m hoog op \'n basis van 40 m × 40 m (meeste bronne; sommige noem 62 m, wat die atlas as \'n teenstrydigheid aanteken).',
         'https://kids.britannica.com/students/article/Voortrekker-Monument/610210'],
@@ -314,76 +317,229 @@ function buildBigHole(model) {
 
 // ------------------------------------------------------------------ Voortrekker Monument
 function buildVoortrekker(model) {
-  const M = materials();
-  const g = new T.Group();
-  const laagerR = (() => {
-    const d = [];
-    for (const f of footprints?.features ?? []) {
-      if (f.properties.target !== model.id || f.properties.role !== 'wall' || f.geometry.type !== 'LineString') continue;
-      for (const [lng, lat] of f.geometry.coordinates) { const [x, y] = local(model, lng, lat); const r = Math.hypot(x, y); if (r > 35 && r < 80) d.push(r); }
-    }
-    d.sort((a, b) => a - b);
-    return d.length >= 10 ? d[Math.floor(d.length / 2)] : 52;   // OpenStreetMap gives about 54 m
-  })();
-  // terrace inside the laager and the monument's stepped podium
-  g.add(mesh(new T.CylinderGeometry(laagerR + 2, laagerR + 3, 1.5, 96), M.paving, 0, 0.75, 0, 4));
-  g.add(mesh(box(50, 1.5, 50), M.granite, 0, 2.25, 0));
-  g.add(mesh(box(46, 1.5, 46), M.granite, 0, 3.75, 0));
-  // stairs on the north side (the entrance faces north)
-  for (let s = 0; s < 5; s++) g.add(mesh(box(16, 0.6, 2), M.granite, 0, 1.5 + s * 0.6, -(25 + 8 - s * 1.6), 2));
-  // the body: battered walls, a chevron band, then the rounded crown that gives the monument its profile
-  // (40 m in all from the podium's foot)
-  const B = 4.5, BODY = 19.5, BAND = 1.2, TOP = 40;
-  g.add(mesh(frustum(40, 40, 38.6, 38.6, B, B + BODY), M.granite));
-  g.add(mesh(box(39.2, BAND, 39.2), M.granite, 0, B + BODY + BAND / 2, 0));
-  const y0 = B + BODY + BAND, H = TOP - 0.6 - y0, STEPS = 12;
-  for (let i = 0; i < STEPS; i++) {
-    const t0 = i / STEPS, t1 = (i + 1) / STEPS;
-    const w = (t) => 22 + (38.6 - 22) * Math.sqrt(Math.max(0, 1 - t * t));   // a quarter-ellipse shoulder
-    g.add(mesh(frustum(w(t0), w(t0), w(t1), w(t1), y0 + t0 * H, y0 + t1 * H), M.granite));
-  }
-  // the dome's oculus ring on top
-  g.add(mesh(new T.TorusGeometry(3.2, 0.5, 6, 24).rotateX(Math.PI / 2), M.granite, 0, TOP - 0.4, 0));
-  // the great arched window in each face (amber glass in a stone surround)
-  const arch = new T.Shape(); const aw = 3.6, ay0 = 0, ay1 = 10;
-  arch.moveTo(-aw, ay0); arch.lineTo(aw, ay0); arch.lineTo(aw, ay1); arch.absarc(0, ay1, aw, 0, Math.PI, false); arch.lineTo(-aw, ay0);
-  const archGeo = new T.ExtrudeGeometry(arch, { depth: 0.5, bevelEnabled: false });
-  for (let f = 0; f < 4; f++) {
-    const w = new T.Mesh(metric(archGeo.clone(), 4), M.amberGlass);
-    const r = new T.Group(); r.add(w); w.position.set(0, B + 6.5, 19.7);
-    r.rotation.y = f * Math.PI / 2; g.add(r);
-    // the stone frame around it
-    const frame = new T.Mesh(metric(new T.TorusGeometry(aw + 0.6, 0.6, 6, 20, Math.PI), 2), M.granite);
-    frame.position.set(0, B + 6.5 + ay1, 19.95); r.add(frame);
-  }
-  // the four corner statues: Retief, Pretorius, Potgieter and the "unknown leader" (each about 5.5 m)
-  for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) {
-    g.add(mesh(box(4, 3.2, 4), M.granite, sx * 21.5, B + 1.6, sz * 21.5));
-    const fig = figure(M.granite, 5.5, { hat: true }); fig.position.set(sx * 21.5, B + 3.2, sz * 21.5); fig.rotation.y = Math.atan2(sx, sz); g.add(fig);
-  }
-  // Anton van Wouw's bronze Voortrekker woman and children at the foot (about 4 m), with the black wildebeest
-  // reliefs on either side
-  g.add(mesh(box(5, 2.2, 3), M.granite, 0, B + 1.1, -22.2));
-  const mother = figure(M.bronze, 4); mother.position.set(0, B + 2.2, -22.2); g.add(mother);
-  for (const s of [-1, 1]) { const c = figure(M.bronze, 1.9); c.position.set(s * 1.1, B + 2.2, -22.6); g.add(c); }
-  for (const s of [-1, 1]) g.add(mesh(box(7, 3.2, 0.5), M.darkGlass, s * 9, B + 4, -20.3, 2));
-  // the laager: 64 granite ox-wagons in a ring, with a gap for the gate on the north side
-  const wheel = new T.CylinderGeometry(0.85, 0.85, 0.25, 14).rotateZ(Math.PI / 2);
-  const gate = 0.11;
-  for (let i = 0; i < 64; i++) {
-    const a = -Math.PI / 2 + gate / 2 + (i + 0.5) * (Math.PI * 2 - gate) / 64;
-    const x = Math.cos(a) * laagerR, z = Math.sin(a) * laagerR;
-    const wg = new T.Group(); wg.position.set(x, 1.5, z); wg.rotation.y = -a - Math.PI / 2;
-    const len = (Math.PI * 2 - gate) * laagerR / 64 * 0.96;
-    wg.add(mesh(box(len, 1.5, 1.3), M.granite, 0, 1.15, 0, 2));
-    const hood = new T.Mesh(metric(new T.CylinderGeometry(0.75, 0.75, len * 0.86, 10, 1, false, 0, Math.PI).rotateZ(Math.PI / 2), 2), M.granite);
-    hood.position.set(0, 1.9, 0); wg.add(hood);
-    for (const s of [-1, 1]) for (const f of [-1, 1]) { const w = new T.Mesh(metric(wheel.clone(), 2), M.granite); w.position.set(s * len * 0.3, 0.85, f * 0.72); w.rotation.y = Math.PI / 2; wg.add(w); }
-    g.add(wg);
-  }
-  // the wrought-iron gate with its assegai motif
-  for (let i = -6; i <= 6; i++) g.add(mesh(box(0.12, 2.6, 0.12), M.iron, i * 0.45, 2.8, -laagerR, 1));
+  const g = buildVTM({ interior: false, laagerR: laagerRadius(model) }).group;
   return g;
+}
+
+/** The laager's radius from OpenStreetMap's wall lines (about 54 m), or 52 m without them. */
+function laagerRadius(model) {
+  const d = [];
+  for (const f of footprints?.features ?? []) {
+    if (f.properties.target !== model.id || f.properties.role !== 'wall' || f.geometry.type !== 'LineString') continue;
+    for (const [lng, lat] of f.geometry.coordinates) { const [x, y] = local(model, lng, lat); const r = Math.hypot(x, y); if (r > 35 && r < 80) d.push(r); }
+  }
+  d.sort((a, b) => a - b);
+  return d.length >= 10 ? d[Math.floor(d.length / 2)] : 54;
+}
+
+// ------------------------------------------------------------------ Voortrekker Monument, after Moerdijk's drawings
+// Proportions are measured from Gerard Moerdijk's elevation and section of 1938 (drawing no. 15, "aansig" and
+// "deursny", scale 1/8 inch to the foot; University of Pretoria repository), scaled so the monument stands
+// 40 m from the foot of its podium, which matches the published 40 m on a 40 m × 40 m base. Where the built
+// monument differs from the drawing in a way photographs show (the buffalo head over the door, the four corner
+// statues), the as-built form is used. Everything is in metres: x east, y up, z south; the entrance faces north.
+export const VTM = {
+  podiumTop: 8.0, half: 13.75, wall: 1.2, hallHalf: 12.55, bandY: [26.0, 27.0], shoulder: [29.9, 37.6], shoulderTop: 10.2,
+  capHalf: 7.9, top: 40.0, lowerFloor: 1.9, openingR: 3.1, domeSpring: 26.8, domeOpenY: 34.3, domeOpenR: 4.6,
+  winHalf: 6.05, winSill: 11.8, winSpring: 17.2, archOuter: 8.0, archInner: 6.4, doorHalf: 1.2, doorTop: 11.4,
+};
+
+function chevronTex() {
+  return canvasTex('chevron', 256, (g, S) => {
+    speckle(g, S, '#b9a587', ['#a18d70', '#cdbb9d'], 6000, 0.6, 1.4, 43);
+    g.strokeStyle = 'rgba(60,45,28,0.75)'; g.lineWidth = S / 22;
+    for (const yy of [0.3, 0.7]) { g.beginPath(); for (let i = 0; i <= 4; i++) g.lineTo(i * S / 4, S * (yy + (i % 2 ? -0.16 : 0.16))); g.stroke(); }
+  });
+}
+function friezeTex() {
+  // a pattern standing in for the marble frieze: figures, wagons and horses in low relief (not the actual panels)
+  return canvasTex('frieze', 512, (g, S) => {
+    g.fillStyle = '#e8e1d3'; g.fillRect(0, 0, S, S); const rand = rng(47);
+    for (let i = 0; i < 26; i++) {
+      const x = rand() * S, h = S * (0.45 + rand() * 0.35), w = S * 0.05, y = S * 0.92 - h;
+      g.fillStyle = `rgba(150,135,110,${0.35 + rand() * 0.3})`;
+      g.beginPath(); g.ellipse(x, y, w * 0.45, w * 0.55, 0, 0, Math.PI * 2); g.fill();
+      g.fillRect(x - w / 2, y + w * 0.5, w, h - w * 0.5);
+      if (rand() < 0.25) { g.fillStyle = 'rgba(130,115,92,0.4)'; g.fillRect(x, S * 0.6, S * 0.22, S * 0.22); g.beginPath(); g.arc(x + S * 0.05, S * 0.85, S * 0.05, 0, Math.PI * 2); g.arc(x + S * 0.17, S * 0.85, S * 0.05, 0, Math.PI * 2); g.fill(); }
+    }
+    g.strokeStyle = 'rgba(90,80,60,0.5)'; g.lineWidth = 4; g.strokeRect(0, 2, S, S - 4);
+  });
+}
+
+/** A square shell (no caps) from half-width a at y0 to half-width b at y1, for curved shoulders and skirts. */
+function squareShell(a, b, y0, y1) {
+  const g = new T.CylinderGeometry(b * Math.SQRT2, a * Math.SQRT2, y1 - y0, 4, 1, true, Math.PI / 4);
+  g.translate(0, (y0 + y1) / 2, 0);
+  return g;
+}
+/** A flat square ring (outer half-width a, inner half-width b, or a circular hole of radius r) at y, thickness h. */
+function squareRing(a, b, y, h, round = false) {
+  const outer = [[-a, -a], [a, -a], [a, a], [-a, a]];
+  const hole = round ? Array.from({ length: 48 }, (_, i) => [Math.cos(-i / 48 * Math.PI * 2) * b, Math.sin(-i / 48 * Math.PI * 2) * b])
+    : [[-b, -b], [-b, b], [b, b], [b, -b]];
+  return prism(outer, h, y - h, [hole]);
+}
+
+function buildVTM({ interior = true, laagerR = 54, grounds = true } = {}) {
+  const M = materials(), V = VTM;
+  if (!M.chevron) {
+    const std = (o) => new T.MeshStandardMaterial({ roughness: 0.92, metalness: 0, side: T.DoubleSide, ...o });
+    Object.assign(M, { chevron: std({ map: chevronTex() }), frieze: std({ map: friezeTex(), roughness: 0.6 }),
+      marble: std({ color: '#ddd5c6', roughness: 0.5 }), redGranite: std({ color: '#7c3b2c', roughness: 0.45, metalness: 0.05 }),
+      lattice: std({ map: canvasTex('lattice', 128, (g, S) => { g.fillStyle = '#4a3a28'; g.fillRect(0, 0, S, S); g.strokeStyle = '#b9a587'; g.lineWidth = S / 10;
+        for (let i = -S; i <= 2 * S; i += S / 2) { g.beginPath(); g.moveTo(i, 0); g.lineTo(i + S, S); g.stroke(); g.beginPath(); g.moveTo(i, S); g.lineTo(i + S, 0); g.stroke(); } }) }),
+      beam: new T.MeshBasicMaterial({ color: '#ffe9a6', transparent: true, opacity: 0.55, depthWrite: false }),
+      glow: new T.MeshBasicMaterial({ color: '#fff2c0', transparent: true, opacity: 0.8, depthWrite: false }) });
+  }
+  const root = new T.Group(), building = new T.Group(), inside = new T.Group(), site = new T.Group(), beam = new T.Group();
+  root.add(site, building, inside, beam); beam.visible = false;
+  const add = (grp, geo, mat, x = 0, y = 0, z = 0, sc = 4) => { const m = mesh(geo, mat, x, y, z, sc); grp.add(m); return m; };
+  const W = (t) => V.shoulderTop + (V.half - V.shoulderTop) * (1 - Math.sqrt(Math.max(0, 1 - (1 - t) ** 2)));   // concave quarter-ellipse
+
+  // ---- podium: a concave skirt from 20.2 m to 18.6 m half-width (0–6.2 m), then three steps to the terrace at 8 m
+  const SK = 8;
+  for (let i = 0; i < SK; i++) {
+    const t0 = i / SK, t1 = (i + 1) / SK, f = (t) => 18.6 + (20.2 - 18.6) * (1 - Math.sqrt(1 - (1 - t) ** 2));
+    add(building, squareShell(f(t0), f(t1), t0 * 6.2, t1 * 6.2), M.granite);
+  }
+  for (const [a, y0, y1] of [[18.6, 6.2, 6.9], [18.0, 6.9, 7.5], [17.4, 7.5, 8.0]]) {
+    add(building, squareShell(a, a, y0, y1), M.granite);
+    add(building, squareRing(a, a - 0.6, y1, 0.05), M.granite);
+  }
+  add(building, squareRing(16.8, V.hallHalf, V.podiumTop, 0.5), M.paving);                 // the terrace round the building
+  add(building, squareRing(V.hallHalf, V.openingR, V.podiumTop, 0.5, true), M.marble);    // Hall of Heroes floor with its opening
+  // the north stair up the podium, with the black wildebeest reliefs on the walls either side
+  const N = 30, run = 13.4, z0 = -(17.4 + run);
+  for (let i = 0; i < N; i++) add(building, box(7, (i + 1) * V.podiumTop / N, run / N), M.granite, 0, (i + 1) * V.podiumTop / N / 2, z0 + (i + 0.5) * run / N, 2);
+  for (const s of [-1, 1]) {
+    add(building, box(1.2, V.podiumTop + 0.9, run), M.granite, s * 4.1, (V.podiumTop + 0.9) / 2, z0 + run / 2);
+    for (const k of [0, 1]) add(building, box(2.9, 1.9, 0.25), M.darkGlass, s * (4.5 + k * 3.1 + 1.45), 6.0, -18.75, 2);
+  }
+  // Anton van Wouw's Voortrekker mother and children, at the foot of the stair as Moerdijk drew it
+  add(building, box(3.2, 1.2, 2.6), M.granite, 0, 0.6, z0 - 2.2);
+  const mother = figure(M.bronze, 4.2); mother.position.set(0, 1.2, z0 - 2.2); building.add(mother);
+  for (const s of [-1, 1]) { const c = figure(M.bronze, 1.8); c.position.set(s * 0.9, 1.2, z0 - 2.6); building.add(c); }
+
+  // ---- the walls: four faces, each with its great arched window (yellow glass), and the door on the north face
+  for (let f = 0; f < 4; f++) {
+    const north = f === 2, full = f % 2 === 0, u = full ? V.half : V.hallHalf;
+    const shape = new T.Shape([new T.Vector2(-u, V.podiumTop), new T.Vector2(u, V.podiumTop), new T.Vector2(u, V.shoulder[0]), new T.Vector2(-u, V.shoulder[0])]);
+    const win = new T.Path(); win.moveTo(-V.winHalf, V.winSill); win.lineTo(V.winHalf, V.winSill); win.lineTo(V.winHalf, V.winSpring);
+    win.absarc(0, V.winSpring, V.winHalf, 0, Math.PI, false); win.lineTo(-V.winHalf, V.winSill); shape.holes.push(win);
+    if (north) { const d = new T.Path(); d.moveTo(-V.doorHalf, V.podiumTop); d.lineTo(V.doorHalf, V.podiumTop); d.lineTo(V.doorHalf, V.doorTop); d.lineTo(-V.doorHalf, V.doorTop); d.lineTo(-V.doorHalf, V.podiumTop); shape.holes.push(d); }
+    const face = new T.Group(); face.rotation.y = f * Math.PI / 2; building.add(face);
+    const geo = new T.ExtrudeGeometry(shape, { depth: V.wall, bevelEnabled: false, curveSegments: 32 }); geo.translate(0, 0, V.half - V.wall);
+    add(face, geo, M.granite);
+    // the stone arch round the window
+    const ring = new T.Shape(); ring.absarc(0, V.winSpring, V.archOuter, 0, Math.PI, false); ring.lineTo(-V.archInner, V.winSpring); ring.absarc(0, V.winSpring, V.archInner, Math.PI, 0, true); ring.lineTo(V.archOuter, V.winSpring);
+    const rg = new T.ExtrudeGeometry(ring, { depth: 0.18, bevelEnabled: false, curveSegments: 32 }); rg.translate(0, 0, V.half); add(face, rg, M.granite, 0, 0, 0, 2);
+    // glass, set back in the opening, with mullions and transoms
+    const glass = new T.Shape(); glass.moveTo(-V.winHalf, V.winSill); glass.lineTo(V.winHalf, V.winSill); glass.lineTo(V.winHalf, V.winSpring); glass.absarc(0, V.winSpring, V.winHalf, 0, Math.PI, false);
+    const gg = new T.ShapeGeometry(glass, 32); gg.translate(0, 0, V.half - 0.45); add(face, gg, M.amberGlass, 0, 0, 0, 2);
+    for (const x of [-3.6, -1.2, 1.2, 3.6]) { const top = V.winSpring + Math.sqrt(V.winHalf ** 2 - x * x); add(face, box(0.22, top - V.winSill, 0.3), M.granite, x, (top + V.winSill) / 2, V.half - 0.4, 2); }
+    for (let y = V.winSill + 1.55; y < V.winSpring + V.winHalf - 0.3; y += 1.55) {
+      const hw = y <= V.winSpring ? V.winHalf : Math.sqrt(Math.max(0, V.winHalf ** 2 - (y - V.winSpring) ** 2));
+      add(face, box(hw * 2, 0.14, 0.24), M.granite, 0, y, V.half - 0.4, 2);
+    }
+    // slit windows on the corner piers and the small arched niches near the top
+    for (const s of [-1, 1]) {
+      for (const y of [10.3, 14.2, 17.9, 21.6, 25.4]) add(face, box(0.4, 1.0, 0.06), M.darkGlass, s * 11.3, y, V.half + 0.02, 2);
+      add(face, box(1.3, 1.8, 0.06), M.darkGlass, s * 11.0, 28.9, V.half + 0.02, 2);
+      const nich = new T.Mesh(metric(new T.CircleGeometry(0.65, 12, 0, Math.PI), 2), M.darkGlass); nich.position.set(s * 11.0, 29.8, V.half + 0.03); face.add(nich);
+    }
+    if (north) {
+      add(face, box(V.doorHalf * 2, V.doorTop - V.podiumTop, 0.15), M.bronze, 0, (V.doorTop + V.podiumTop) / 2, V.half - 0.6, 2);
+      // the buffalo head above the entrance (illustrative shape)
+      add(face, box(1.4, 1.1, 0.5), M.bronze, 0, V.doorTop + 0.9, V.half + 0.25, 2);
+      const horns = new T.Mesh(metric(new T.TorusGeometry(0.9, 0.12, 6, 16, Math.PI), 2), M.bronze); horns.position.set(0, V.doorTop + 1.2, V.half + 0.3); face.add(horns);
+    }
+    // the inner face of the hall: marble lining with the frieze band (2.3 m high) all round
+    const lin = new T.ShapeGeometry(shape, 24); lin.translate(0, 0, V.hallHalf - 0.02); add(face, lin, M.marble, 0, 0, 0, 2);
+    if (interior) {
+      const fz = add(face, box(V.hallHalf * 2 - 1.6, 2.3, 0.12), M.frieze, 0, V.podiumTop + 0.9 + 1.15, -(V.hallHalf - 0.1), 2.3);
+      fz.userData.frieze = true;
+    }
+  }
+  // the band of chevrons round the building at 26–27 m
+  add(building, squareRing(V.half + 0.25, V.half - 0.2, V.bandY[1], V.bandY[1] - V.bandY[0]), M.chevron, 0, 0, 0, 1);
+  // the shoulders: each face curves back from 13.75 m to 10.2 m half-width (29.9–37.6 m), outer and inner skin
+  const SH = 14;
+  for (let i = 0; i < SH; i++) {
+    const t0 = i / SH, t1 = (i + 1) / SH, y0 = V.shoulder[0] + t0 * (V.shoulder[1] - V.shoulder[0]), y1 = V.shoulder[0] + t1 * (V.shoulder[1] - V.shoulder[0]);
+    add(building, squareShell(W(t0), W(t1), y0, y1), M.granite);
+    add(building, squareShell(W(t0) - V.wall, W(t1) - V.wall, y0, y1), M.granite);
+  }
+  // seven lattice windows on each face of the shoulders (29.7–35.2 m)
+  for (let f = 0; f < 4; f++) {
+    const face = new T.Group(); face.rotation.y = f * Math.PI / 2; building.add(face);
+    for (let k = -3; k <= 3; k++) for (let j = 0; j < 6; j++) {
+      const ya = 29.9 + j * 0.88, yb = ya + 0.88, ym = (ya + yb) / 2, tt2 = (ym - V.shoulder[0]) / (V.shoulder[1] - V.shoulder[0]);
+      const tA = (ya - V.shoulder[0]) / (V.shoulder[1] - V.shoulder[0]), tB = (yb - V.shoulder[0]) / (V.shoulder[1] - V.shoulder[0]);
+      const p = add(face, box(1.2, Math.hypot(0.88, W(tA) - W(tB)), 0.08), M.lattice, k * 2.55, ym, W(tt2) + 0.03, 0.6);
+      p.rotation.x = -Math.atan2(W(tA) - W(tB), 0.88);
+    }
+  }
+  // the roof: a flat ring at 37.6 m, the parapet round the top (to 40 m) and the shallow outer dome with its aperture
+  add(building, squareRing(V.shoulderTop, V.capHalf, V.shoulder[1] + 0.3, 0.3), M.granite);
+  add(building, squareRing(V.capHalf, V.capHalf - 0.6, V.top, V.top - V.shoulder[1]), M.granite);
+  add(building, squareShell(V.capHalf, V.capHalf, V.shoulder[1], V.top), M.granite);
+  { const R = (7.3 ** 2 + 1.6 ** 2) / (2 * 1.6), a0 = Math.asin(0.9 / R), a1 = Math.asin(7.3 / R);
+    const d = new T.Mesh(metric(new T.SphereGeometry(R, 48, 8, 0, Math.PI * 2, a0, a1 - a0), 4), M.granite); d.position.set(0, 39.6 - R, 0); building.add(d); }
+
+  // ---- inside: the dome over the Hall of Heroes, the gallery, the opening in the floor and the Cenotaph Hall below
+  if (interior) {
+    const c = 21.46, R = 13.64, th1 = Math.asin(V.domeOpenR / R), th2 = Math.asin(V.hallHalf / R);
+    const dome = new T.Mesh(metric(new T.SphereGeometry(R, 64, 18, 0, Math.PI * 2, th1, th2 - th1), 4), M.marble); dome.position.y = c; inside.add(dome);
+    add(inside, prism([[-V.hallHalf, -V.hallHalf], [V.hallHalf, -V.hallHalf], [V.hallHalf, V.hallHalf], [-V.hallHalf, V.hallHalf]], 0.3, V.domeSpring - 0.3,   // the pendentives, simplified to a flat ring
+     
+      [Array.from({ length: 64 }, (_, i) => [Math.cos(-i / 64 * Math.PI * 2) * V.hallHalf, Math.sin(-i / 64 * Math.PI * 2) * V.hallHalf])]), M.marble);
+    add(inside, new T.RingGeometry(V.domeOpenR, 7.2, 48).rotateX(-Math.PI / 2), M.paving, 0, V.domeOpenY, 0, 2);       // the dome gallery
+    add(inside, new T.CylinderGeometry(V.domeOpenR, V.domeOpenR, 1.1, 48, 1, true), M.iron, 0, V.domeOpenY + 0.55, 0, 1);
+    add(inside, new T.CylinderGeometry(V.openingR + 0.15, V.openingR + 0.15, 1.0, 48, 1, true), M.marble, 0, V.podiumTop + 0.5, 0, 1);   // balustrade
+    add(inside, box(32, 0.3, 32), M.paving, 0, V.lowerFloor - 0.15, 0);                                       // Cenotaph Hall floor
+    for (const [x, z] of [[-9, -9], [9, -9], [-9, 9], [9, 9], [0, -9], [0, 9], [-9, 0], [9, 0]]) add(inside, box(1.4, V.podiumTop - 0.5 - V.lowerFloor, 1.4), M.granite, x, (V.podiumTop - 0.5 + V.lowerFloor) / 2, z);
+    add(inside, box(4.4, 0.25, 2.6), M.granite, 0, V.lowerFloor + 0.125, 0, 2);
+    add(inside, box(3.9, 0.25, 2.1), M.granite, 0, V.lowerFloor + 0.375, 0, 2);
+    add(inside, box(3.2, 0.9, 1.4), M.redGranite, 0, V.lowerFloor + 0.95, 0, 2);                               // the Cenotaph
+    // the sunbeam of 16 December at noon, from the aperture to the Cenotaph (drawn straight down; the sun then
+    // stands about 2.5 degrees from the zenith at Pretoria)
+    const bh = 39.6 - (V.lowerFloor + 1.4);
+    beam.add(mesh(new T.CylinderGeometry(0.42, 0.42, bh, 24, 1, true), M.beam, 0, V.lowerFloor + 1.4 + bh / 2, 0, 1));
+    beam.add(mesh(new T.CircleGeometry(0.6, 24).rotateX(-Math.PI / 2), M.glow, 0, V.lowerFloor + 1.41, 0, 1));
+  }
+
+  // ---- the site: terrace and the laager of 64 granite wagons with its gate on the north side
+  if (grounds) {
+    add(site, new T.CylinderGeometry(laagerR + 2, laagerR + 3, 0.4, 96), M.paving, 0, -0.2, 0, 4);
+    const wheel = new T.CylinderGeometry(0.85, 0.85, 0.25, 14).rotateZ(Math.PI / 2);
+    const gate = 0.11;
+    for (let i = 0; i < 64; i++) {
+      const a = -Math.PI / 2 + gate / 2 + (i + 0.5) * (Math.PI * 2 - gate) / 64;
+      const wg = new T.Group(); wg.position.set(Math.cos(a) * laagerR, 0, Math.sin(a) * laagerR); wg.rotation.y = -a - Math.PI / 2;
+      const len = (Math.PI * 2 - gate) * laagerR / 64 * 0.96;
+      wg.add(mesh(box(len, 1.5, 1.3), M.granite, 0, 1.15, 0, 2));
+      const hood = new T.Mesh(metric(new T.CylinderGeometry(0.75, 0.75, len * 0.86, 10, 1, false, 0, Math.PI).rotateZ(Math.PI / 2), 2), M.granite);
+      hood.position.set(0, 1.9, 0); wg.add(hood);
+      for (const sx of [-1, 1]) for (const fz of [-1, 1]) { const w = new T.Mesh(metric(wheel.clone(), 2), M.granite); w.position.set(sx * len * 0.3, 0.85, fz * 0.72); w.rotation.y = Math.PI / 2; wg.add(w); }
+      site.add(wg);
+    }
+    for (let i = -6; i <= 6; i++) add(site, box(0.12, 2.6, 0.12), M.iron, i * 0.45, 1.3, -laagerR, 1);
+  }
+  // the four corner statues (Retief, Pretorius, Potgieter and the unknown leader), stand-in figures
+  for (const [sx, sz] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) {
+    add(building, box(2.2, 1.4, 2.2), M.granite, sx * 15.3, V.podiumTop + 0.7, sz * 15.3);
+    const fig = figure(M.granite, 4.6, { hat: true }); fig.position.set(sx * 15.3, V.podiumTop + 1.4, sz * 15.3); fig.rotation.y = Math.atan2(sx, sz); building.add(fig);
+  }
+  return { group: root, parts: { building, inside, site, beam } };
+}
+
+/** Load three.js and build a replica for the 3D viewer (Voortrekker Monument for now). */
+export async function buildViewerModel(id) {
+  if (!T) T = await import('../vendor/three/three.min.mjs');
+  if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
+  const m = MODELS.find(x => x.id === id);
+  if (id !== 'site-voortrekker-monument' || !m) return null;
+  return { T, ...buildVTM({ interior: true, laagerR: laagerRadius(m) }) };
 }
 
 // ------------------------------------------------------------------ Union Buildings

@@ -622,5 +622,22 @@
     "goto": "Go to the date this person first appears",
     "none": "No one matches.",
     "foot": "Ordered by each person's first event on the map, or by birth when none of their events is on the map yet. Choose a name to open the profile; choose the year to go to that moment."
+  },
+  "rv": {
+    "view3d": "Explore the 3D model",
+    "tag": "Interpretive reconstruction",
+    "front": "Front",
+    "aerial": "Aerial",
+    "section": "Cut away",
+    "sun": "Sunbeam, 16 Dec",
+    "grounds": "Grounds",
+    "labels": "Labels",
+    "reset": "Reset",
+    "full": "Full screen",
+    "close": "Close",
+    "loading": "Building the model…",
+    "help": "Drag to turn · scroll or pinch to zoom · Shift-drag or right-drag to move",
+    "how": "How this model is made",
+    "inside": "inside"
   }
 }

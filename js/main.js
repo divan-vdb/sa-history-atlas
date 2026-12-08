@@ -15,6 +15,7 @@ import { initCalendar, openCalendar } from './calendar.js';
 import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
+import { hasViewer, openViewer } from './replica-viewer.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
 let ctxRef = null; // the panel callbacks, also used by the storyline bar
 let replicaUi = null; // the 3D replica chip (relabelled on language change)
@@ -306,6 +307,8 @@ async function boot() {
     onBattle: (rec, act, n) => { if (act === 'play') { insight.hide(); battle.play(rec); return; } if (act === 'enter') { insight.hide(); battle.enter(rec); return; } else if (act === 'leave') battle.leave(); else if (act === 'phase') { if (!battle.currentPhase()) battle.enter(rec); battle.setPhase(n); } },
     sfx: (name) => sound.sfx(name),
     hasReplica: (id) => !!replicas.replicaFor(id),
+    hasModel3d: (id) => hasViewer(id),
+    onModel3d: (rec) => { insight.hide(); openViewer(rec.id, { lang: state.lang, tr: (k, fb) => { const v = t(k); return v === k ? fb : v; } }); },
     onReplica: (rec) => { insight.hide(); if (window.matchMedia('(max-width: 760px)').matches) closePanel(); replicas.viewReplica(rec.id); }, // on phones the sheet would hide it
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),

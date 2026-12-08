@@ -622,5 +622,22 @@
     "goto": "Gaan na die datum waarop dié persoon eerste verskyn",
     "none": "Niemand pas nie.",
     "foot": "Gerangskik volgens elke persoon se eerste gebeurtenis op die kaart, of volgens geboorte as nog geen gebeurtenis van hulle op die kaart is nie. Kies 'n naam om die profiel oop te maak; kies die jaar om na daardie oomblik te gaan."
+  },
+  "rv": {
+    "view3d": "Verken die 3D-model",
+    "tag": "Vertolkende rekonstruksie",
+    "front": "Voor",
+    "aerial": "Uit die lug",
+    "section": "Snit",
+    "sun": "Sonstraal, 16 Des.",
+    "grounds": "Terrein",
+    "labels": "Etikette",
+    "reset": "Herstel",
+    "full": "Volskerm",
+    "close": "Maak toe",
+    "loading": "Die model word gebou…",
+    "help": "Sleep om te draai · rol of knyp om te zoem · Shift-sleep of regs-sleep om te skuif",
+    "how": "Hoe hierdie model gemaak is",
+    "inside": "binne"
   }
 }
