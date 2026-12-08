@@ -8,3 +8,16 @@ times-history-v4.txt | https://archive.org/download/timeshistoryofwa04amer/times
 times-history-v7.txt | https://archive.org/download/timeshistoryofwa07amer/timeshistoryofwa07amer_djvu.txt
 wmbr-chronology.pdf | https://wmbr.org.za/wp-content/uploads/Chronology-of-the-Anglo-Boer-War.pdf
 grant-official-history-v4.txt | https://archive.org/download/historyofwarinso04mauruoft/historyofwarinso04mauruoft_djvu.txt
+# Gerard Moerdijk's architectural drawings of the Voortrekker Monument (University of Pretoria repository;
+# Moerdijk died in 1958, so the drawings are in the public domain in South Africa). For the 3D replica.
+moerdijk-aansig.jpg | https://repository.up.ac.za/server/api/core/bitstreams/251be523-f22c-45dc-9eba-9bec7811bad3/content
+moerdijk-algemeen.jpg | https://repository.up.ac.za/server/api/core/bitstreams/dea086ab-560a-4408-a669-2b9bd918ca95/content
+moerdijk-diagonale-deursny.jpg | https://repository.up.ac.za/server/api/core/bitstreams/0da578c4-afd9-48b0-b1a6-28a49d3ba2ba/content
+moerdijk-deursny-arkade.jpg | https://repository.up.ac.za/server/api/core/bitstreams/ccdcd0d0-5edc-428e-b53b-9b13be49d5af/content
+moerdijk-laermure-fondamente.jpg | https://repository.up.ac.za/server/api/core/bitstreams/47c05989-f71a-42eb-8993-383ded6fa069/content
+moerdijk-koepel.jpg | https://repository.up.ac.za/server/api/core/bitstreams/a92e447f-bb96-468e-ab73-c35359d386e2/content
+moerdijk-laeverdeling.jpg | https://repository.up.ac.za/server/api/core/bitstreams/f8257e03-07a8-4baa-b720-ae690268de16/content
+moerdijk-uitgrawing.jpg | https://repository.up.ac.za/server/api/core/bitstreams/04c9834f-8b24-435b-accb-0ef6dd104cd5/content
+moerdijk-trappe-deursnee.jpg | https://repository.up.ac.za/server/api/core/bitstreams/d0435ffc-39ad-4bac-bda7-ed9d92b8d493/content
+moerdijk-vloer-1ste-verdieping.jpg | https://repository.up.ac.za/server/api/core/bitstreams/db442ec6-f745-4da8-b91a-d97d8ce435ac/content
+moerdijk-kelder-sleutelplan.jpg | https://repository.up.ac.za/server/api/core/bitstreams/b2f679a1-a37d-41c6-a186-e3a906129246/content
