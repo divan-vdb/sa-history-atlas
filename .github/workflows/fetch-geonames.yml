@@ -1,0 +1,25 @@
+name: Fetch GeoNames places
+
+# Farms, stations, hills, drifts and towns from GeoNames (CC BY 4.0) for locating the Anglo-Boer War
+# skirmishes in the owner's timeline (scripts/fetch-geonames.py); branch geonames-raw.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-geonames.yml
+      - scripts/fetch-geonames.py
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-geonames.py
+      - name: Push geonames-raw
+        if: always()
+        run: bash -c 'cd raw && git init -q -b geonames-raw && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "GeoNames $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" geonames-raw'

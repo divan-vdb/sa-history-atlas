@@ -1,0 +1,197 @@
+# record id | Wikipedia title | expected birth year (from the atlas; blank if the atlas start is not a birth)
+per-francisco-de-almeida | Francisco de Almeida | 1450
+per-antonio-de-saldanha | António de Saldanha | 
+per-coree | Coree the Saldanian | 
+per-zacharias-wagenaer | Zacharias Wagenaer | 1614
+per-jan-van-riebeeck | Jan van Riebeeck | 1619
+per-autshumao | Autshumato | 
+per-simon-van-der-stel | Simon van der Stel | 1639
+per-krotoa | Krotoa | 1642
+per-doman | Doman (Khoikhoi) | 
+per-willem-adriaan-van-der-stel | Willem Adriaan van der Stel | 1664
+per-adam-tas | Adam Tas | 1668
+per-ryk-tulbagh | Ryk Tulbagh | 1699
+per-wolraad-woltemade | Wolraad Woltemade | 1708
+per-abraham-josias-sluysken | Abraham Josias Sluysken | 1736
+per-james-henry-craig | James Henry Craig | 1748
+per-david-baird | Sir David Baird, 1st Baronet | 1757
+per-jan-willem-janssens | Jan Willem Janssens | 1762
+per-benjamin-durban | Benjamin d'Urban | 1777
+per-hintsa | Hintsa kaKhawuta | 1780
+per-makhanda | Makhanda (prophet) | 
+per-piet-retief | Piet Retief | 1780
+per-louis-tregardt | Louis Tregardt | 1783
+per-moshoeshoe-i | Moshoeshoe I | 1786
+per-shaka | Shaka | 1787
+per-sir-harry-smith | Sir Harry Smith, 1st Baronet | 1787
+per-sarah-baartman | Sarah Baartman | 1789
+per-thomas-willshire | Thomas Willshire | 1789
+per-mzilikazi | Mzilikazi | 1790
+per-hendrik-potgieter | Hendrik Potgieter | 1792
+per-henry-somerset | Henry Somerset (British Army officer, born 1794) | 1794
+per-dingane | Dingane | 1795
+per-pieter-lafras-uys | Piet Uys | 1797
+per-gerrit-maritz | Gerrit Maritz | 1797
+per-maqoma | Maqoma | 1798
+per-mpande-kasenzangakhona | Mpande | 1798
+per-andries-pretorius | Andries Pretorius | 1798
+per-galant | Galant (rebel) | 
+per-sarel-cilliers | Sarel Cilliers | 1801
+per-louis-van-mauritius | Louis of Mauritius | 
+per-dick-king | Dick King | 1811
+per-sekhukhune-i | Sekhukhune | 1814
+per-ndlambe | Ndlambe kaRharhabe | 
+per-zwide-kalanga | Zwide | 
+per-sandile | Sandile kaNgqika | 1820
+per-piet-potgieter | Piet Potgieter | 1822
+per-johannes-henricus-brand | Johannes Brand | 1823
+per-nyabela | Nyabêla | 
+per-paul-kruger | Paul Kruger | 1825
+per-cetshwayo-kampande | Cetshwayo | 1826
+per-sikhunyana | Sikhunyana | 
+per-frans-joubert | Frans Joubert | 1827
+per-lord-chelmsford | Frederic Thesiger, 2nd Baron Chelmsford | 1827
+per-piet-joubert | Piet Joubert | 1831
+per-lord-roberts | Frederick Roberts, 1st Earl Roberts | 1832
+per-charles-pearson | Charles Knight Pearson | 1833
+per-garnet-wolseley | Garnet Wolseley, 1st Viscount Wolseley | 1833
+per-george-pomeroy-colley | George Pomeroy Colley | 1835
+per-george-white | George Stuart White | 1835
+per-sarhili | Sarhili | 
+per-piet-cronje | Piet Cronjé | 1836
+per-nicolaas-smit | Nicolaas Smit | 1837
+per-evelyn-wood | Evelyn Wood (British Army officer) | 1838
+per-henry-pulleine | Henry Pulleine | 1838
+per-martinus-prinsloo | Marthinus Prinsloo | 1838
+per-dabulamanzi-kampande | Dabulamanzi kaMpande | 
+per-redvers-buller | Redvers Buller | 1839
+per-charles-warren | Charles Warren | 1840
+per-nongqawuse | Nongqawuse | 1841
+per-philip-robert-anstruther | Philip Anstruther (British Army officer) | 1841
+per-zibhebhu-kamaphitha | Zibhebhu kaMaphitha | 1841
+per-ndongeni-kaxoki | Ndongeni kaXoki | 
+per-thomas-charlton-smith | Thomas Charlton Smith | 
+per-william-gatacre | William Forbes Gatacre | 1843
+per-william-penn-symons | William Penn Symons | 1843
+per-gonville-bromhead | Gonville Bromhead | 1845
+per-lord-methuen | Paul Methuen, 3rd Baron Methuen | 1845
+per-lucas-meyer | Lucas Johannes Meyer | 1846
+per-koos-de-la-rey | Koos de la Rey | 1847
+per-john-chard | John Chard | 1847
+per-francis-rhodes | Frank Rhodes (British Army officer) | 1850
+per-herbert-kitchener | Herbert Kitchener, 1st Earl Kitchener | 1850
+per-hermanus-matroos-ngxukumeshe | Hermanus Matroos | 
+per-alfred-beit | Alfred Beit | 1853
+per-ian-hamilton | Ian Hamilton (British Army officer) | 1853
+per-leander-starr-jameson | Leander Starr Jameson | 1853
+per-cecil-john-rhodes | Cecil Rhodes | 1853
+per-makopane | Mokopane | 
+per-christiaan-de-wet | Christiaan de Wet | 1854
+per-john-hays-hammond | John Hays Hammond | 1855
+per-lionel-phillips | Lionel Phillips | 1855
+per-ralph-clements | Ralph Clements | 1855
+per-robert-baden-powell | Robert Baden-Powell | 1857
+per-horace-smith-dorrien | Horace Smith-Dorrien | 1858
+per-william-anderson-soga | William Anderson Soga | 1858
+per-duncan-mckenzie | Duncan McKenzie (British Army officer) | 1859
+per-george-farrar | George Farrar | 1859
+per-john-christopher-willoughby | Sir John Willoughby, 5th Baronet | 1859
+per-henry-jenner-scobell | Henry Scobell | 1859
+per-bambatha-kamancinza | Bambatha | 1860
+per-george-benson | George Elliott Benson | 1861
+per-paul-roux | Paul Roux (general) | 1862
+per-sarel-oosthuizen | Sarel Oosthuizen | 1862
+per-louis-botha | Louis Botha | 1862
+per-james-stevenson-hamilton | James Stevenson-Hamilton | 1867
+per-dinuzulu-kacetshwayo | Dinuzulu | 1868
+per-enoch-mgijima | Enoch Mgijima | 1868
+per-christiaan-frederik-beyers | Christiaan Frederick Beyers | 1869
+per-ben-viljoen | Ben Viljoen | 1869
+per-jan-smuts | Jan Smuts | 1870
+per-john-dube | John Langalibalele Dube | 1871
+per-jan-kemp | Jan Kemp (general) | 1872
+per-jaap-van-deventer | Jacob van Deventer | 1874
+per-winston-churchill | Winston Churchill | 1874
+per-johannes-lotter | Johannes Lötter | 1875
+per-manie-maritz | Manie Maritz | 1876
+per-sol-plaatje | Sol Plaatje | 1876
+per-charles-griffith | Charles Duncan Griffith | 
+per-veldman-bikitsha | Veldman Bikitsha | 
+per-ntshingwayo-kamahole | Ntshingwayo kaMahole | 
+per-mampuru-ii | Mampuru II | 
+per-jg-strijdom | J. G. Strijdom | 1893
+per-mmaleboho | Malaboch | 
+per-mamphoku-makgoba | Makgoba | 
+per-mphephu | Mphephu Ramabulana | 
+per-a-p-cronje | Andries Petrus Cronjé | 
+per-colonel-lowe | Colonel Lowe | 
+per-freek-grobler | Frederik Grobler | 
+per-p-r-oosthuizen | P. R. Oosthuizen | 
+per-w-f-pohlman | W. F. Pohlman | 
+per-sikhobobo | Sikhobobo | 
+per-hermann-ritter | Hermann Ritter | 
+per-nelson-mandela | Nelson Mandela | 1918
+per-lucas-mangope | Lucas Mangope | 1923
+per-allan-cormack | Allan MacLeod Cormack | 1924
+per-joe-slovo | Joe Slovo | 1926
+per-hamilton-naki | Hamilton Naki | 1926
+per-breyten-breytenbach | Breyten Breytenbach | 1939
+per-chris-hani | Chris Hani | 1942
+per-trevor-noah | Trevor Noah | 1984
+new | Ben Viljoen |
+new | Hendrik Muller |
+new | Tobias Smuts |
+new | Chris Botha |
+new | Jan Kock |
+new | Daniel Erasmus |
+new | Schalk Burger |
+new | Marthinus Theunis Steyn |
+new | Kootjie Opperman |
+new | Arthur Paget (British Army officer) |
+new | Richard Pole-Carew |
+new | John Brabazon (British Army officer) |
+new | Ralph Clements |
+new | Horace Smith-Dorrien |
+new | Christiaan Muller (general) |
+new | Gideon Scheepers |
+new | Wynand Malan |
+new | Pieter Kritzinger |
+new | Jan Kemp (general) |
+new | Petrus Johannes Joubert |
+new | Hendrik Prinsloo |
+new | Danie Theron |
+new | Jacobus Herculaas de la Rey |
+new | Commandant Jopie Fourie |
+new | Jopie Fourie |
+new | Salmon van As |
+new | Piet de Wet |
+new | Andries Cronjé |
+new | Sarel du Toit |
+new | Gert Spruyt |
+new | Willem Mears |
+new | Adolf Schiel |
+new | Philip Botha |
+new | Frederik Wolmarans |
+new | Johannes Kock |
+new | Ignatius Ferreira |
+new | Jacobus Petrus Steyn |
+new | John French, 1st Earl of Ypres |
+new | Francis Clery |
+new | Neville Lyttelton |
+new | Charles Tucker |
+new | Hector MacDonald |
+new | Andrew Wauchope |
+new | Edward Woodgate |
+new | Fitzroy Hart |
+new | Henry Hildyard |
+new | Arthur Hart |
+new | Bindon Blood |
+new | Herbert Plumer |
+new | Robert Kekewich |
+new | Bryan Mahon |
+new | Michael Rimington |
+new | Alfred Milner, 1st Viscount Milner |
+new | Emily Hobhouse |
+new | Deneys Reitz |
+new | Siener van Rensburg |
+new | Petrus Jacobus Joubert |
