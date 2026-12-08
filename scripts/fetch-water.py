@@ -3,7 +3,7 @@
 lakes, pans and reservoirs, dam walls and rivers from OpenStreetMap (Geofabrik extracts, ODbL 1.0),
 drainage basins from HydroBASINS (HydroSHEDS, CC BY 4.0), dam facts from Wikidata (CC0) and the
 Department of Water and Sanitation's register of dams, where it can be downloaded.
-Runs on GitHub's runner (fetch-water.yml); output on branch water-raw, processed by scripts/build-water.py.
+Runs on GitHub's runner (fetch-water.yml); output on branch water-raw, processed by scripts/build-hydro.py.
 
   python3 scripts/fetch-water.py [osm] [basins] [wikidata] [dws]     (default: all)
 """
@@ -129,14 +129,17 @@ def basins():
     from shapely.geometry import shape, mapping, box
     os.makedirs(f"{OUT}/hydrobasins", exist_ok=True)
     clip = box(*BBOX)
-    for zipname, levels in (("hybas_af_lev01-06_v1c.zip", (4, 6)), ("hybas_af_lev07-12_v1c.zip", (8, 10))):
-        if not download([f"https://data.hydrosheds.org/file/HydroBASINS/standard/{zipname}"], "hb.zip"):
+    for zipnames, levels in ((["hybas_af_lev01-06_v1c.zip"], (4, 6)), (["hybas_af_lev08_v1c.zip", "hybas_af_lev07-12_v1c.zip"], (8,)),
+                             (["hybas_af_lev10_v1c.zip", "hybas_af_lev07-12_v1c.zip"], (10,))):
+        zipname = zipnames[0]
+        if not download([f"https://data.hydrosheds.org/file/HydroBASINS/standard/{z}" for z in zipnames], "hb.zip"):
             print("HydroBASINS download failed", zipname); continue
         z = zipfile.ZipFile("hb.zip")
         for lev in levels:
             stem = f"hybas_af_lev{lev:02d}_v1c"
+            names = {os.path.basename(n): n for n in z.namelist()}
             for ext in ("shp", "shx", "dbf"):
-                z.extract(f"{stem}.{ext}")
+                open(f"{stem}.{ext}", "wb").write(z.read(names[f"{stem}.{ext}"]))
             r = shapefile.Reader(f"{stem}.shp")
             names = [fl[0] for fl in r.fields[1:]]
             out = Chunked(f"{OUT}/hydrobasins/lev{lev:02d}")
