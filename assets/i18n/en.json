@@ -167,7 +167,8 @@
     "unknown_author": "unknown",
     "the_site": "The site",
     "connections": "Connections",
-    "did_you_know": "Did you know?"
+    "did_you_know": "Did you know?",
+    "active_from": "active {when}"
   },
   "precision": {
     "exact": "exact",
@@ -573,5 +574,28 @@
     "source": "source",
     "osm": "Outlines © OpenStreetMap contributors (ODbL)",
     "view": "View the 3D replica"
+  },
+  "dossier": {
+    "title": "Research dossier",
+    "english_only": "This dossier is in English for now; the Afrikaans translation will follow.",
+    "place": "Place",
+    "leaders": "Leaders",
+    "support": "Support",
+    "strength": "Strength",
+    "losses": "Losses",
+    "arms": "Arms",
+    "duration": "Duration",
+    "result": "Result",
+    "role": "Role",
+    "objective": "Aims",
+    "causes": "Causes",
+    "forces": "Forces",
+    "weapons": "Weapons and tactics",
+    "steps": "How it unfolded",
+    "aftermath": "Aftermath",
+    "heritage": "Heritage",
+    "career": "Life and career",
+    "confidence": "How sure is this?",
+    "status": "Evidence status in the database"
   }
 }

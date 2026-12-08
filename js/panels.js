@@ -164,6 +164,26 @@ function reportUrl(rec) {
   return `${REPO_URL}/issues/new?labels=correction&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
+/** The research dossier from the owner's Conflict Atlas V12: English for now, marked so in Afrikaans. */
+function dossierSection(d, cite) {
+  const L = (k) => t(`dossier.${k}`);
+  const row = (k, v) => v ? `<div class="dz-row"><dt>${esc(L(k))}</dt><dd>${esc(v)}</dd></div>` : '';
+  const list = (k, arr) => arr?.length ? `<h5>${esc(L(k))}</h5><ul class="dz-list">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  const steps = d.steps?.length ? `<h5>${esc(L('steps'))}</h5><ol class="dz-steps">${d.steps.map(st =>
+    `<li>${st.when ? `<span class="dz-when">${esc(st.when)}</span>` : ''}<b>${esc(st.title)}</b>${st.text ? `<br>${esc(st.text)}` : ''}</li>`).join('')}</ol>` : '';
+  const career = d.career?.length ? `<h5>${esc(L('career'))}</h5><ol class="dz-steps">${d.career.map(c => `<li>${c.year ? `<span class="dz-when">${esc(String(c.year))}</span>` : ''}${esc(c.text)}</li>`).join('')}</ol>` : '';
+  const facts = [row('place', d.place), row('leaders', d.leaders), row('support', d.support), row('strength', d.strength), row('losses', d.losses),
+    row('arms', d.arms), row('duration', d.duration), row('result', d.result), row('role', d.role), row('objective', d.objective)].join('');
+  const body = `${getLang() === 'af' ? `<p class="dz-lang">${esc(L('english_only'))}</p>` : ''}
+    ${d.story ? `<p>${esc(d.story)}</p>` : ''}
+    ${facts ? `<dl class="dz-facts">${facts}</dl>` : ''}
+    ${d.place_note ? `<p class="muted">${esc(d.place_note)}</p>` : ''}
+    ${list('causes', d.causes)}${list('forces', d.forces)}${list('weapons', d.weapons)}${steps}${list('aftermath', d.aftermath)}${list('heritage', d.heritage)}${career}
+    ${d.confidence ? `<p class="dz-conf"><strong>${esc(L('confidence'))}</strong> ${esc(d.confidence)}</p>` : ''}
+    <p class="dz-origin muted">${esc(d.origin)}${d.v12_status ? ` · ${esc(L('status'))}: ${esc(d.v12_status)}` : ''}${d.sources?.length ? cite(d.sources) : ''}</p>`;
+  return `<details class="sec dossier"><summary><h3>${svg(CAT_ICON.discoveries, 16)}${esc(L('title'))}</h3></summary>${body}</details>`;
+}
+
 const sec = (icon, title, body, cls = '') => `<section class="sec ${cls}"><h3>${icon ? svg(icon, 16) : ''}${esc(title)}</h3>${body}</section>`;
 const kf = (label, value, wide = false) => `<div class="kf${wide ? ' wide' : ''}"><dt>${esc(label)}</dt><dd>${value}</dd></div>`;
 
@@ -233,7 +253,8 @@ export function openRecord(rec) {
   const parts = [];
 
   // hero subtitle: when and where
-  const when = rec.kind === 'person' ? fmtRange(rec.born?.date ?? rec.start, rec.died?.date ?? rec.end, rec.date_precision)
+  const when = rec.kind === 'person' ? (rec.born && !rec.born.date ? t('panel.active_from', { when: fmtRange(rec.start, null, 'approx') }) + (rec.died?.date ? ` – ${fmtRange(rec.died.date, null, 'year')}` : '')
+      : fmtRange(rec.born?.date ?? rec.start, rec.died?.date ?? rec.end, rec.date_precision))
     : (rec.kind === 'site' || rec.kind === 'place') ? '' : fmtRange(rec.start, rec.end, rec.date_precision);
   const where = rec.kind === 'appearance' ? tr(rec, 'place_label') || '' : (tr(rec, 'loc_note') || '').split(/[;(]/)[0].replace(/\.$/, '');
   const sub = [when, where].filter(Boolean).map(esc).join(' · ');
@@ -283,6 +304,8 @@ export function openRecord(rec) {
     parts.push(sec(CAT_ICON.economy, t('panel.figures'), `<div class="stat-grid">${rec.figures.map(f =>
       `<div class="stat"><div class="stat-label">${esc(trx(f, 'label'))}</div><div class="stat-value">${estTag(f.status)}${esc(trx(f, 'value'))}${cite(f.src)}</div>${f.note ? `<div class="stat-note">${esc(trx(f, 'note'))}</div>` : ''}</div>`).join('')}</div>`));
   }
+
+  if (rec.dossier) parts.push(dossierSection(rec.dossier, cite));
 
   // person extras
   if (rec.roles?.length) {

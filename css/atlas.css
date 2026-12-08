@@ -731,3 +731,22 @@ body.battle-sim .hud-battle { border-color: #e0352b; box-shadow: 0 0 0 1px #000,
 .replica-cta { margin: 10px 0 4px; }
 .btn-replica { display: inline-flex; align-items: center; gap: 8px; }
 @media (max-width: 640px) { .replica-chip .rc-label { display: none; } .replica-chip { bottom: 8px; } }
+
+/* research dossier from the owner's Conflict Atlas V12 (8 Dec 2026) */
+details.dossier > summary { cursor: pointer; list-style: none; }
+details.dossier > summary::-webkit-details-marker { display: none; }
+details.dossier > summary h3::after { content: " ▸"; font-size: 0.8em; opacity: 0.6; }
+details.dossier[open] > summary h3::after { content: " ▾"; }
+.dossier h5 { margin: 14px 0 4px; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
+.dz-facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 10px 0; }
+.dz-row { display: contents; }
+.dz-row dt { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; padding-top: 2px; }
+.dz-row dd { margin: 0; }
+.dz-list { margin: 0; padding-left: 1.2em; }
+.dz-list li { margin: 2px 0; }
+.dz-steps { margin: 0; padding-left: 1.3em; }
+.dz-steps li { margin: 6px 0; }
+.dz-when { display: inline-block; min-width: 0; margin-right: 8px; font-size: 0.8rem; opacity: 0.75; }
+.dz-lang { font-style: italic; opacity: 0.8; }
+.dz-conf { margin-top: 12px; }
+.dz-origin { margin-top: 12px; font-size: 0.85rem; }

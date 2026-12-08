@@ -1015,6 +1015,194 @@
           "type": "string"
         }
       }
+    },
+    "dossier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lang",
+        "origin"
+      ],
+      "description": "Research dossier imported from the owner's South Africa Conflict Atlas V12 (8 Dec 2026). English only for now (lang 'en'); Afrikaans to follow. Shown on the card as its own section, with the V12 evidence status.",
+      "properties": {
+        "lang": {
+          "enum": [
+            "en"
+          ]
+        },
+        "origin": {
+          "$ref": "#/$defs/text"
+        },
+        "v12_id": {
+          "$ref": "#/$defs/text"
+        },
+        "v12_status": {
+          "$ref": "#/$defs/text"
+        },
+        "kind": {
+          "$ref": "#/$defs/text"
+        },
+        "scope": {
+          "$ref": "#/$defs/text"
+        },
+        "place": {
+          "$ref": "#/$defs/text"
+        },
+        "place_note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "story": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "leaders": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "support": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "arms": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "strength": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "losses": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "duration": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "causes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          }
+        },
+        "forces": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          }
+        },
+        "weapons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          }
+        },
+        "result": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "aftermath": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          }
+        },
+        "heritage": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1500
+          }
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title"
+            ],
+            "properties": {
+              "when": {
+                "$ref": "#/$defs/text"
+              },
+              "title": {
+                "$ref": "#/$defs/text"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1500
+              }
+            }
+          }
+        },
+        "confidence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "people": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "career": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text"
+            ],
+            "properties": {
+              "year": {
+                "type": "integer"
+              },
+              "text": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1500
+        },
+        "role": {
+          "$ref": "#/$defs/text"
+        },
+        "faction": {
+          "$ref": "#/$defs/text"
+        },
+        "life": {
+          "$ref": "#/$defs/text"
+        },
+        "sources": {
+          "$ref": "#/$defs/srcList"
+        }
+      }
     }
   },
   "dependentSchemas": {

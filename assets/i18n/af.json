@@ -167,7 +167,8 @@
     "unknown_author": "onbekend",
     "the_site": "Die terrein",
     "connections": "Verbande",
-    "did_you_know": "Het jy geweet?"
+    "did_you_know": "Het jy geweet?",
+    "active_from": "aktief {when}"
   },
   "precision": {
     "exact": "presies",
@@ -573,5 +574,28 @@
     "source": "bron",
     "osm": "Buitelyne © OpenStreetMap-bydraers (ODbL)",
     "view": "Bekyk die 3D-replika"
+  },
+  "dossier": {
+    "title": "Navorsingsdossier",
+    "english_only": "Hierdie dossier is vir eers in Engels; die Afrikaanse vertaling volg.",
+    "place": "Plek",
+    "leaders": "Leiers",
+    "support": "Steun",
+    "strength": "Sterkte",
+    "losses": "Verliese",
+    "arms": "Wapens",
+    "duration": "Duur",
+    "result": "Uitslag",
+    "role": "Rol",
+    "objective": "Doelwitte",
+    "causes": "Oorsake",
+    "forces": "Magte",
+    "weapons": "Wapens en taktiek",
+    "steps": "Hoe dit verloop het",
+    "aftermath": "Nasleep",
+    "heritage": "Erfenis",
+    "career": "Lewe en loopbaan",
+    "confidence": "Hoe seker is dit?",
+    "status": "Bewysstatus in die databasis"
   }
 }
