@@ -16,6 +16,7 @@ import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
 import { hasViewer, openViewer } from './replica-viewer.js';
+import { buildLinkIndex } from './autolink.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
 let ctxRef = null; // the panel callbacks, also used by the storyline bar
 let replicaUi = null; // the 3D replica chip (relabelled on language change)
@@ -181,9 +182,55 @@ function setTime(tv, opts = {}) {
   refresh();
 }
 
+// ---- reading history for the cards (Back / Forward at the top of the panel, like a browser)
+const nav = { stack: [], i: -1, moving: false };
+function navPush(key, title) {
+  if (nav.moving) return;
+  if (nav.stack[nav.i]?.key === key) return;
+  nav.stack = nav.stack.slice(0, nav.i + 1); nav.stack.push({ key, title });
+  if (nav.stack.length > 80) nav.stack.shift();
+  nav.i = nav.stack.length - 1;
+}
+function navState() {
+  return { back: nav.i > 0, fwd: nav.i < nav.stack.length - 1, backTitle: nav.stack[nav.i - 1]?.title, fwdTitle: nav.stack[nav.i + 1]?.title };
+}
+function navGo(d) {
+  const e = nav.stack[nav.i + d]; if (!e) return;
+  nav.i += d; nav.moving = true;
+  try { openKey(e.key, { fly: true }); } finally { nav.moving = false; }
+}
+/** Open whatever a link points at: a record, a storyline, a point of interest or a town. */
+function openKey(key, opts = {}) {
+  const [kind, ...rest] = key.split(':'); const id = rest.join(':');
+  if (kind === 'rec') { const r = db.byId.get(id) ?? db.mapRecords.find(x => x.id === id); selectRecord(id, { fly: !!(opts.fly && r?.loc) }); }
+  else if (kind === 'story') ctxRef.onStory(id);
+  else if (kind === 'poi') { const p = mapView.poiByQid(id); if (p) { openPoiCard(p); if (opts.fly) mapView.flyTo({ loc: { lng: p.lng, lat: p.lat, precision: 'town' } }); } }
+  else if (kind === 'town') { const p = mapView.townByQid(id); if (p) openTownCard(p); }
+}
+
+async function openTownCard(p) {
+  navPush(`town:${p.qid}`, state.lang === 'af' && p.name_af ? p.name_af : (p.name_en ?? p.label));
+      if (!db.townText) { try { db.townText = await getJSON('data/town-text.json'); } catch { db.townText = {}; } }
+      const tx = db.townText[p.qid] ?? {};
+      const key = tx.url?.includes('/wiki/') ? decodeURIComponent(tx.url.split('/wiki/')[1]) : null;
+      if (!db.sahoLinks) { try { db.sahoLinks = await getJSON('data/saho-links.json'); } catch { db.sahoLinks = {}; } }
+      const town = { qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) };
+      openPoi(town); insight.showPoi(town);
+      state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
+    }
+
+async function openPoiCard(p) {
+  if (!p) return;
+  navPush(`poi:${p.qid}`, state.lang === 'af' && p.name_af ? p.name_af : p.name);
+      if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }
+      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}) }); insight.showPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
+      state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
+    }
+
 function selectRecord(id, opts = {}) {
   const rec = db.byId.get(id) ?? db.mapRecords.find(r => r.id === id);
   if (!rec) return;
+  navPush(`rec:${rec.id}`, tr(rec, 'title'));
   state.selected = rec.kind === 'person' ? null : rec.id;
   openRecord(rec);
   mapView.setCallout(rec.kind === 'person' ? null : rec);
@@ -282,11 +329,15 @@ async function boot() {
     getSource: (id) => db.sources.get(id),
     backlinks: (id) => [...(db.backlinks.get(id) ?? [])],
     onOpen: (id) => selectRecord(id),
+    onLink: (key) => openKey(key, { fly: true }),
+    onNav: (d) => navGo(d),
+    navState,
     onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory(); insight.hide(); refresh(); },
     storiesFor: (id) => db.storiesByRec.get(id) ?? [],
     linksTo: (id) => db.linksIn.get(id) ?? [],
     onStory: (id) => {
       const st = db.stories.find(s => s.id === id); if (!st) return;
+      navPush(`story:${st.id}`, state.lang === 'af' && st.title_af ? st.title_af : st.title);
       state.selected = null; mapView.setCallout(null); battle.hideBattle();
       openStory(st); story.showStory(st); insight.hide(); sound.sfx('open'); refresh();
     },
@@ -384,24 +435,16 @@ async function boot() {
     animRecords: [...db.byId.values()].filter(r => r.anim),
     worldRecords: [...db.byId.values()].filter(r => r.voyage || r.water),
     placeRecords: db.records.filter(r => r.kind === 'place'),
-    onTown: async (p) => {
-      if (!db.townText) { try { db.townText = await getJSON('data/town-text.json'); } catch { db.townText = {}; } }
-      const tx = db.townText[p.qid] ?? {};
-      const key = tx.url?.includes('/wiki/') ? decodeURIComponent(tx.url.split('/wiki/')[1]) : null;
-      if (!db.sahoLinks) { try { db.sahoLinks = await getJSON('data/saho-links.json'); } catch { db.sahoLinks = {}; } }
-      const town = { qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) };
-      openPoi(town); insight.showPoi(town);
-      state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
-    },
-    onPoi: async (p) => {
-      if (!p) return;
-      if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }
-      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}) }); insight.showPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
-      state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
-    },
+    onTown: (p) => openTownCard(p),
+    onPoi: (p) => openPoiCard(p),
   });
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
+  // links inside card text (Wikipedia-style): every record, storyline, point of interest and town by name
+  { let aliases = {}; try { aliases = await getJSON('data/link-aliases.json'); } catch { /* none */ }
+    const ld = mapView.linkData(), recs = new Map();
+    for (const r of [...db.records, ...db.byId.values(), ...db.people.values()]) if (r?.id) recs.set(r.id, r);
+    buildLinkIndex({ records: [...recs.values()], stories: db.stories, pois: ld.pois, towns: ld.towns, aliases }); }
   replicaUi = replicas.initReplicas(mapView.getMap(), document.querySelector('.stage'), { t: (k, fb) => { const v = t(k); return v === k ? fb : v; }, getLang: () => state.lang });
   story.initStory(mapView.getMap(), document.querySelector('.stage'), (n) => {
     const a = story.activeStory(); if (!a) return;

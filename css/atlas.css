@@ -795,7 +795,8 @@ details.dossier[open] > summary h3::after { content: " ▾"; }
 figure.portrait { margin: 0 0 14px; display: grid; grid-template-columns: 132px 1fr; gap: 12px; align-items: start; }
 figure.portrait img { width: 132px; height: auto; max-height: 180px; object-fit: contain; background: #1b150d; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.35); }
 figure.portrait.is-ai { position: relative; }
-figure.portrait .ai-badge { position: absolute; left: 4px; top: 4px; width: 124px; box-sizing: border-box; padding: 2px 5px; font-size: 10px; line-height: 1.25; font-weight: 700; letter-spacing: .02em; color: #1b150d; background: rgba(240, 200, 110, 0.93); border-radius: 3px; text-align: center; pointer-events: none; }
+figure.portrait.is-ai { grid-template-columns: 132px; }
+.ai-tag { margin: -6px 0 10px; font-size: 10.5px; letter-spacing: .04em; color: var(--parch-dim); opacity: .75; }
 .in-photo-link { margin: 6px 0; font-size: 12.5px; }
 .photo-link { margin: 0 0 14px; font-size: 13px; line-height: 1.5; }
 figure.portrait figcaption { font-size: 12.5px; line-height: 1.45; color: var(--parch-dim); }
@@ -848,3 +849,13 @@ figure.portrait figcaption b { color: var(--parch-2); letter-spacing: 0.06em; }
   .rv-side { border-left: 0; border-top: 1px solid rgba(214,178,94,.25); }
   .rv-tools button { padding: 5px 7px; font-size: 11px; }
 }
+
+/* ---------- links inside card text and the reading history (autolink.js) ---------- */
+.card-nav { position: sticky; top: 0; z-index: 3; display: flex; justify-content: space-between; gap: 8px; padding: 5px 10px; background: rgba(20,16,11,.92); border-bottom: 1px solid var(--line); backdrop-filter: blur(4px); }
+.card-nav button { background: none; border: 1px solid rgba(214,178,94,.35); color: var(--parch-2, #efe6d2); border-radius: 3px; padding: 3px 10px; font: 600 12px 'Barlow Condensed', sans-serif; letter-spacing: .06em; text-transform: uppercase; cursor: pointer; max-width: 48%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card-nav button:hover:not(:disabled) { border-color: #f3d98f; color: #f3d98f; }
+.card-nav button:disabled { opacity: .3; cursor: default; }
+a.xlink { color: inherit; text-decoration: underline; text-decoration-color: rgba(243,217,143,.55); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a.xlink:hover, a.xlink:focus-visible { color: #f3d98f; text-decoration-color: #f3d98f; }
+a.xl-story { text-decoration-style: dashed; text-decoration-color: rgba(224,53,43,.75); }
+a.xl-poi, a.xl-town { text-decoration-style: dotted; }

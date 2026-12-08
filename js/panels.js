@@ -4,6 +4,10 @@ import { t, tr, trx, fmtDate, fmtRange, getLang } from './i18n.js';
 import { CAT_COLOR, REPO_URL } from './config.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 import { escapeHtml as esc } from './map.js';
+import { linkify, linkScope } from './autolink.js';
+
+let LS = null;   // the links already made on the card being drawn (each target is linked once)
+const lk = (text) => linkify(text, LS);
 
 let el, ctx, lastFocus;
 
@@ -16,6 +20,10 @@ export function initPanels(panelEl, context) {
   el.addEventListener('click', (e) => {
     const a = e.target.closest('[data-open]');
     if (a) { e.preventDefault(); ctx.onOpen(a.dataset.open); return; }
+    const x = e.target.closest('[data-link]');
+    if (x) { e.preventDefault(); ctx.onLink?.(x.dataset.link); return; }
+    const nv = e.target.closest('[data-nav]');
+    if (nv) { e.preventDefault(); ctx.onNav?.(Number(nv.dataset.nav)); return; }
     const btn = e.target.closest('[data-action]');
     const act = btn?.dataset.action;
     if (!act) return;
@@ -56,7 +64,9 @@ function show(html, id = '') {
   delete el.dataset.story;
   if (el.hidden) lastFocus = document.activeElement;
   el.dataset.id = id;
-  el.innerHTML = html;
+  const nav = ctx.navState?.() ?? { back: false, fwd: false };
+  const navBar = `<nav class="card-nav" aria-label="${esc(t('panel.nav'))}"><button type="button" data-nav="-1" ${nav.back ? '' : 'disabled'} title="${esc(nav.backTitle ?? '')}">← ${esc(t('panel.back'))}</button><button type="button" data-nav="1" ${nav.fwd ? '' : 'disabled'} title="${esc(nav.fwdTitle ?? '')}">${esc(t('panel.forward'))} →</button></nav>`;
+  el.innerHTML = navBar + html;
   el.hidden = false;
   el.scrollTop = 0;
   document.body.classList.add('panel-open');
@@ -168,15 +178,15 @@ function reportUrl(rec) {
 /** The research dossier from the owner's Conflict Atlas V12: English for now, marked so in Afrikaans. */
 function dossierSection(d, cite) {
   const L = (k) => t(`dossier.${k}`);
-  const row = (k, v) => v ? `<div class="dz-row"><dt>${esc(L(k))}</dt><dd>${esc(v)}</dd></div>` : '';
-  const list = (k, arr) => arr?.length ? `<h5>${esc(L(k))}</h5><ul class="dz-list">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
+  const row = (k, v) => v ? `<div class="dz-row"><dt>${esc(L(k))}</dt><dd>${lk(v)}</dd></div>` : '';
+  const list = (k, arr) => arr?.length ? `<h5>${esc(L(k))}</h5><ul class="dz-list">${arr.map(x => `<li>${lk(x)}</li>`).join('')}</ul>` : '';
   const steps = d.steps?.length ? `<h5>${esc(L('steps'))}</h5><ol class="dz-steps">${d.steps.map(st =>
-    `<li>${st.when ? `<span class="dz-when">${esc(st.when)}</span>` : ''}<b>${esc(st.title)}</b>${st.text ? `<br>${esc(st.text)}` : ''}</li>`).join('')}</ol>` : '';
+    `<li>${st.when ? `<span class="dz-when">${esc(st.when)}</span>` : ''}<b>${esc(st.title)}</b>${st.text ? `<br>${lk(st.text)}` : ''}</li>`).join('')}</ol>` : '';
   const career = d.career?.length ? `<h5>${esc(L('career'))}</h5><ol class="dz-steps">${d.career.map(c => `<li>${c.year ? `<span class="dz-when">${esc(String(c.year))}</span>` : ''}${esc(c.text)}</li>`).join('')}</ol>` : '';
   const facts = [row('place', d.place), row('leaders', d.leaders), row('support', d.support), row('strength', d.strength), row('losses', d.losses),
     row('arms', d.arms), row('duration', d.duration), row('result', d.result), row('role', d.role), row('objective', d.objective)].join('');
   const body = `${getLang() === 'af' ? `<p class="dz-lang">${esc(L('english_only'))}</p>` : ''}
-    ${d.story ? `<p>${esc(d.story)}</p>` : ''}
+    ${d.story ? `<p>${lk(d.story)}</p>` : ''}
     ${facts ? `<dl class="dz-facts">${facts}</dl>` : ''}
     ${d.place_note ? `<p class="muted">${esc(d.place_note)}</p>` : ''}
     ${list('causes', d.causes)}${list('forces', d.forces)}${list('weapons', d.weapons)}${steps}${list('aftermath', d.aftermath)}${list('heritage', d.heritage)}${career}
@@ -240,8 +250,8 @@ function battlePlan(rec, cite) {
       </div>
       <div style="margin-top:14px">${versus}</div>
       <dl class="keyfacts">${fact('time_of_day')}${fact('duration')}${fact('weather')}${fact('terrain')}</dl>`),
-    sec(CAT_ICON.claims, t('battle.why'), `<p class="detail" style="margin:0">${esc(trx(b.cause, 'text'))}${cite(b.cause.src)}</p>`),
-    sec(CAT_ICON['culture-faith'], t('battle.talks'), `<p class="detail" style="margin:0">${esc(trx(b.negotiations, 'text'))}${cite(b.negotiations.src)}</p>`),
+    sec(CAT_ICON.claims, t('battle.why'), `<p class="detail" style="margin:0">${lk(trx(b.cause, 'text'))}${cite(b.cause.src)}</p>`),
+    sec(CAT_ICON['culture-faith'], t('battle.talks'), `<p class="detail" style="margin:0">${lk(trx(b.negotiations, 'text'))}${cite(b.negotiations.src)}</p>`),
     sec(CAT_ICON.exploration, t('battle.unfolded'), `<ol class="battle-steps">${steps}</ol><p class="schematic-note">${esc(trx(b, 'note'))}</p>`),
   ].join('');
 }
@@ -249,6 +259,7 @@ function battlePlan(rec, cite) {
 // ---------------------------------------------------------------- record card
 export function openRecord(rec) {
   if (!rec) return;
+  LS = linkScope(`rec:${rec.id}`);
   const { cite, order } = makeCiter(rec);
   const lang = getLang();
   const parts = [];
@@ -287,19 +298,21 @@ export function openRecord(rec) {
     facts.push(kf(t('panel.place'), `${note ? `${esc(note)}<br>` : ''}<span class="muted">${esc(t('panel.precision_label', { p: t(`precision.${rec.loc.precision}`) }))}</span>`, true));
   }
   if (portrait?.thumb) {
+    const ai = portrait.kind === 'ai';
     const kindLabel = portrait.kind ? t(`portrait.${portrait.kind}`) : t('panel.image');
     const author = esc(portrait.author || t('panel.unknown_author'));
-    const aiBadge = portrait.kind === 'ai' ? `<span class="ai-badge">${esc(t('portrait.ai_badge'))}</span>` : '';
-    parts.push(`<figure class="portrait${portrait.kind === 'ai' ? ' is-ai' : ''}"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))} (${esc(kindLabel)})" loading="lazy">${aiBadge}
-      <figcaption><b>${esc(kindLabel)}</b> · ${portrait.page ? `<a href="${esc(portrait.page)}" target="_blank" rel="noopener">${author}</a>` : author}, ${esc(portrait.licence || '')}${portrait.note ? `<br><span class="muted">${esc(trx(portrait, 'note'))}</span>` : ''}</figcaption></figure>`);
+    // an AI-made portrait (the owner's) gets one short, small tag under the picture row, not on or beside the picture
+    parts.push(`<figure class="portrait${ai ? ' is-ai' : ''}"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))} (${esc(kindLabel)})" title="${esc(ai ? trx(portrait, 'note') : kindLabel)}" loading="lazy">
+      ${ai ? '' : `<figcaption><b>${esc(kindLabel)}</b> · ${portrait.page ? `<a href="${esc(portrait.page)}" target="_blank" rel="noopener">${author}</a>` : author}, ${esc(portrait.licence || '')}${portrait.note ? `<br><span class="muted">${esc(trx(portrait, 'note'))}</span>` : ''}</figcaption>`}</figure>`);
   }
   parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
+  if (portrait?.thumb && portrait.kind === 'ai') parts.push(`<p class="ai-tag">${esc(t('portrait.ai_badge'))}</p>`);
   parts.push(`<div class="chips">${catChips(rec)}</div>`);
 
   // narrative
-  parts.push(`<p class="summary">${esc(tr(rec, 'summary'))}</p>`);
+  parts.push(`<p class="summary">${lk(tr(rec, 'summary'))}</p>`);
   const detail = tr(rec, 'detail');
-  if (detail) parts.push(`<p class="detail">${esc(detail)}</p>`);
+  if (detail) parts.push(`<p class="detail">${lk(detail)}</p>`);
   if (rec.anim) parts.push(`<p class="anim-note"><strong>${esc(t('panel.animation'))}</strong> ${esc(trx(rec.anim, 'note'))}</p>`);
 
   if (rec.battle) parts.push(battlePlan(rec, cite));
@@ -342,7 +355,7 @@ export function openRecord(rec) {
         const who = [...(p.people ?? []).map(pp => (typeof pp === 'string' ? link(pp) : `${link(pp.id)}${pp.role ? ` <span class="muted">(${esc(trx(pp, 'role'))})</span>` : ''}`)),
           ...(p.attendees ?? []).map(a => `${esc(a.name)}${a.role ? ` <span class="muted">(${esc(trx(a, 'role'))})</span>` : ''}`)];
         return `<li><span class="phase-type phase-${p.type}">${esc(t(`phases.${p.type}`))}</span> <strong>${esc(fmtRange(p.date, p.date_to, p.precision ?? (p.date.length > 7 ? 'day' : p.date.length > 4 ? 'month' : 'year')))}</strong>
-          ${p.note ? `<br>${esc(trx(p, 'note'))}` : ''}${cite(p.sources)}${who.length ? `<br><span class="who">${esc(t('panel.who_was_there'))}: ${who.join(', ')}</span>` : ''}</li>`;
+          ${p.note ? `<br>${lk(trx(p, 'note'))}` : ''}${cite(p.sources)}${who.length ? `<br><span class="who">${esc(t('panel.who_was_there'))}: ${who.join(', ')}</span>` : ''}</li>`;
       }).join('')}</ol>`));
     }
     const rows = [];
@@ -360,11 +373,11 @@ export function openRecord(rec) {
 
   if (rec.perspectives?.length) {
     parts.push(sec(CAT_ICON['culture-faith'], t('panel.perspectives'), rec.perspectives.map(p =>
-      `<div class="perspective"><h4>${esc(trx(p, 'view'))}</h4><p>${esc(trx(p, 'text'))}${cite(p.src)}</p></div>`).join('')));
+      `<div class="perspective"><h4>${esc(trx(p, 'view'))}</h4><p>${lk(trx(p, 'text'))}${cite(p.src)}</p></div>`).join('')));
   }
   if (rec.field_notes?.length) {
     parts.push(sec(CAT_ICON.discoveries, t('panel.field_notes'), `<ul class="notes">${rec.field_notes.map(n =>
-      `<li>${estTag(n.status)}${esc(trx(n, 'text'))}${cite(n.src)}</li>`).join('')}</ul>`));
+      `<li>${estTag(n.status)}${lk(trx(n, 'text'))}${cite(n.src)}</li>`).join('')}</ul>`));
   }
   if (rec.people?.length) {
     parts.push(sec(KIND_ICON.person, t('panel.who_was_there'), `<ul class="people-list">${rec.people.map(p => {
@@ -425,16 +438,17 @@ function voyageSection(rec, cite) {
 /** A storyline (D29): the chain of events, the people, the motives in their own recorded words, the findings. */
 export function openStory(st) {
   if (!st) return;
+  LS = linkScope(`story:${st.id}`);
   const lang = getLang(), af = lang === 'af';
   const { cite, order } = makeCiter({ sources: st.sources });
   const L = (o, k) => (af && o[`${k}_af`]) ? o[`${k}_af`] : o[k];
   const steps = st.steps.map(sp => `<li class="story-step${sp.loc ? ' has-loc' : ''}" data-n="${sp.n}"><button type="button" data-action="story-step" data-n="${sp.n}">
       <span class="step-n">${sp.n}</span><span class="step-when">${esc(fmtDate(sp.date, sp.date.length > 7 ? 'day' : 'month'))}</span><b>${esc(L(sp, 'title'))}</b></button>
-      <p>${esc(L(sp, 'text'))}${cite(sp.src)}</p>
+      <p>${lk(L(sp, 'text'))}${cite(sp.src)}</p>
       ${sp.record ? `<a class="step-rec" href="#${esc(sp.record)}" data-open="${esc(sp.record)}">${esc(t('story.open_record'))} →</a>` : ''}
       ${sp.discrepancy ? `<p class="step-differ"><strong>${esc(t('panel.sources_differ'))}:</strong> ${esc(L(sp.discrepancy, 'text'))}${cite(sp.discrepancy.src)}</p>` : ''}</li>`).join('');
   const cast = (st.cast ?? []).map(c => `<li><span class="tok-face">${svg(KIND_ICON.person, 14)}</span><span><b>${c.record ? `<a href="#${esc(c.record)}" data-open="${esc(c.record)}">${esc(c.name)}</a>` : esc(c.name)}</b><br><span class="tok-role">${esc(L(c, 'role'))}</span>${cite(c.src ?? [])}</span></li>`).join('');
-  const block = (list, k1, k2) => (list ?? []).map(m => `<div class="perspective"><h4>${esc(L(m, k1))}</h4><p>${esc(L(m, k2))}${cite(m.src)}</p></div>`).join('');
+  const block = (list, k1, k2) => (list ?? []).map(m => `<div class="perspective"><h4>${esc(L(m, k1))}</h4><p>${lk(L(m, k2))}${cite(m.src)}</p></div>`).join('');
   const srcHtml = sourcesList(order);
   show(`<header class="dossier-hero story-hero" style="--c:#e0352b">
       <svg class="hero-pattern" viewBox="0 0 24 24" aria-hidden="true"><path d="${CAT_ICON.exploration}" fill="currentColor"/></svg>
@@ -443,7 +457,7 @@ export function openStory(st) {
       <h2 class="hero-title" tabindex="-1">${esc(L(st, 'title'))}</h2>${closeBtn()}
     </header>
     <div class="panel-body">
-      <p class="summary">${esc(L(st, 'summary'))}</p>
+      <p class="summary">${lk(L(st, 'summary'))}</p>
       <p class="anim-note">${esc(t('story.how'))}</p>
       ${sec(CAT_ICON.exploration, t('story.chain'), `<div class="story-nav"><button type="button" class="btn" data-action="story-nav" data-d="-1">◀ ${esc(t('story.back'))}</button><button type="button" class="btn story-fwd" data-action="story-nav" data-d="1">${esc(t('story.forward'))} ▶</button></div><ol class="story-steps">${steps}</ol>`)}
       ${cast ? sec(KIND_ICON.person, t('story.cast'), `<ul class="people-list story-cast">${cast}</ul>`) : ''}
@@ -458,12 +472,13 @@ export function openStory(st) {
 function factsBox(facts, getSource) {
   if (!facts?.length) return '';
   const af = getLang() === 'af';
-  return `<section class="facts-box"><h4 class="sub">${esc(t('panel.did_you_know'))}</h4><ul class="notes">${facts.map(f => `<li>${estTag(f.status === 'contested' ? 'contested' : null)}${esc(af ? f.text_af : f.text)}
+  return `<section class="facts-box"><h4 class="sub">${esc(t('panel.did_you_know'))}</h4><ul class="notes">${facts.map(f => `<li>${estTag(f.status === 'contested' ? 'contested' : null)}${lk(af ? f.text_af : f.text)}
     <span class="fact-src">${(f.src ?? []).map(id => { const s = getSource?.(id); return s ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)}</a>` : ''; }).filter(Boolean).join(' · ')}</span></li>`).join('')}</ul></section>`;
 }
 
 /** An index entry from the calendar (D35): a dated fact from SAHO or Wikidata, not yet researched. */
 export function openEntry(e, getSource) {
+  LS = linkScope(null);
   const af = getLang() === 'af';
   const title = (af && e.title_af) ? e.title_af : e.title;
   const typeLabel = t(`calendar.types.${e.type}`);
@@ -503,6 +518,7 @@ export function openChooser(recs) {
 /** A point of interest from Wikidata/Wikipedia (not yet verified for the atlas). */
 export function openPoi(p) {
   const lang = getLang();
+  LS = linkScope(`${p.kind === 'town' ? 'town' : 'poi'}:${p.qid}`);
   const color = '#5aa9e6';
   const extract = (lang === 'af' && p.extract_af) ? p.extract_af : p.extract;
   const wiki = (lang === 'af' && p.url_af) ? p.url_af : p.url;
@@ -522,7 +538,7 @@ export function openPoi(p) {
     </header>
     <div class="panel-body">
       ${p.src === 'saho' ? `<p class="poi-extract">${esc(t('poi.saho_intro'))}</p>
-      <p class="wiki-credit">${esc(t('poi.saho_credit'))} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : `${extract ? `<p class="poi-extract">${esc(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
+      <p class="wiki-credit">${esc(t('poi.saho_credit'))} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : `${extract ? `<p class="poi-extract">${lk(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
       <p class="wiki-credit">${esc(t('poi.text_credit'))}${wiki ? ` · <a href="${esc(wiki)}" target="_blank" rel="noopener">${esc(t('poi.read_more'))} ↗</a>` : ''}</p>`}
       ${p.saho_url ? `<p class="wiki-credit">${esc(t('poi.saho_town'))} <a href="${esc(p.saho_url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : ''}
       ${p.kind === 'town' ? `<p class="status-note">${esc(p.year ? t(`poi.year_${p.year_src ?? 'wikidata'}`) : t('poi.year_unknown'))}${p.year_evidence ? ` (“${esc(p.year_evidence)}”)` : ''}</p>` : ''}

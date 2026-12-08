@@ -169,7 +169,10 @@
     "connections": "Verbande",
     "did_you_know": "Het jy geweet?",
     "active_from": "aktief {when}",
-    "photo_elsewhere": "Sien 'n foto op {site}"
+    "photo_elsewhere": "Sien 'n foto op {site}",
+    "nav": "Leesgeskiedenis",
+    "back": "Terug",
+    "forward": "Vorentoe"
   },
   "precision": {
     "exact": "presies",
@@ -571,7 +574,7 @@
     "label": "Replika (illustrasie):",
     "how_short": "Hoe dit gemaak is",
     "how": "Hoe hierdie replikas gemaak is",
-    "note": "Illustrasies gebou volgens gepubliseerde afmetings en, waar beskikbaar, werklike buitelyne van OpenStreetMap. Besonderhede is vereenvoudig; standbeelde is plekhouerfigure, nie portrette nie.",
+    "note": "Illustrasies gebou volgens gepubliseerde afmetings en, waar beskikbaar, werklike buitelyne van OpenStreetMap. Besonderhede is vereenvoudig; standbeelde is plekhouerfigure, nie portrette nie. Wanneer die kaart uitgezoem is, word replikas groter as die werklikheid geteken (die faktor word gewys, bv. ×12) sodat hulle gesien kan word; van naby is hulle weer op ware skaal.",
     "source": "bron",
     "osm": "Buitelyne © OpenStreetMap-bydraers (ODbL)",
     "view": "Bekyk die 3D-replika"
@@ -607,7 +610,7 @@
     "caricature": "Karikatuur",
     "lithograph": "Litografie",
     "ai": "KI-gegenereerde beeld (nie 'n foto nie)",
-    "ai_badge": "KI-beeld · nie 'n foto nie"
+    "ai_badge": "KI-beeld"
   },
   "pplw": {
     "button": "Mense {n} van {m}",

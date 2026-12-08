@@ -439,6 +439,10 @@ export function flyTo(rec) {
 
 export function resize() { map?.resize(); }
 export function getMap() { return map; }
+/** Points of interest and towns, for the links inside card text (autolink.js). */
+export function linkData() { return { pois: poiFeatures, towns: placeFeatures.map(f => f.properties ?? f) }; }
+export function poiByQid(qid) { return poiById.get(qid) ?? null; }
+export function townByQid(qid) { const f = placeFeatures.find(x => (x.properties ?? x).qid === qid); return f ? (f.properties ?? f) : null; }
 
 // ---------------------------------------------------------------- interaction
 function idsAt(point, pad) {

@@ -9,7 +9,20 @@
 
 import * as maplibregl from '../vendor/maplibre-gl/maplibre-gl.mjs';
 
-const MIN_ZOOM = 12.2;
+const MIN_ZOOM = 9.4;
+// Replicas are enlarged when the map is zoomed out, so a monument can be seen without zooming right in (owner,
+// 8 Dec 2026: "they don't need to be according to scale, they must be visible"). Each keeps at least about
+// MIN_PX pixels across, up to MAX_SCALE times its real size, and returns to true scale close up. CORE is the size
+// of the building itself in metres (without its grounds).
+const MIN_PX = 48, MAX_SCALE = 60;
+const CORE = { 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
+  'site-vrouemonument': 30, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10 };
+const CAP = { 'site-big-hole-kimberley': 1.5 };
+function enlarge(model) {
+  if (!map) return 1;
+  const mPerPx = 78271.517 * Math.cos(model.lat * Math.PI / 180) / 2 ** map.getZoom();
+  return Math.min(CAP[model.id] ?? MAX_SCALE, Math.max(1, MIN_PX * mPerPx / (CORE[model.id] ?? 50)));
+}
 let T = null;                 // three.js, once loaded
 let map = null, layerAdded = false, loading = null, footprints = null;
 let chip = null, pop = null, lang = 'en', tt = (k, fb) => fb;
@@ -392,7 +405,7 @@ function buildVTM({ interior = true, laagerR = 54, grounds = true } = {}) {
       glow: new T.MeshBasicMaterial({ color: '#fff2c0', transparent: true, opacity: 0.8, depthWrite: false }) });
   }
   const root = new T.Group(), building = new T.Group(), inside = new T.Group(), site = new T.Group(), beam = new T.Group();
-  root.add(site, building, inside, beam); beam.visible = false;
+  root.add(site, building, inside, beam); beam.visible = false; root.userData.site = site;
   const add = (grp, geo, mat, x = 0, y = 0, z = 0, sc = 4) => { const m = mesh(geo, mat, x, y, z, sc); grp.add(m); return m; };
   const W = (t) => V.shoulderTop + (V.half - V.shoulderTop) * (1 - Math.sqrt(Math.max(0, 1 - (1 - t) ** 2)));   // concave quarter-ellipse
 
@@ -764,12 +777,14 @@ const layer = {
     for (const model of vis) {
       let b = built.get(model.id);
       if (!b) {
-        try { const group = model.build(model); const scene = new T.Scene(); scene.add(group); scene.add(this.lights.clone()); b = { scene, matrix: matrixFor(model) }; }
+        try { const group = model.build(model); const scene = new T.Scene(); scene.add(group); scene.add(this.lights.clone()); b = { scene, matrix: matrixFor(model), site: group.userData.site ?? null }; }
         catch (e) { console.warn('replica', model.id, e); b = { scene: null }; }
         built.set(model.id, b);
       }
       if (!b.scene) continue;
-      this.camera.projectionMatrix = mvp.clone().multiply(b.matrix);
+      const f = enlarge(model);
+      if (b.site) b.site.visible = f < 2.5;          // the grounds (laager, terraces) only near true scale
+      this.camera.projectionMatrix = mvp.clone().multiply(b.matrix).multiply(new T.Matrix4().makeScale(f, f, f));
       this.renderer.render(b.scene, this.camera);
     }
   },
@@ -780,7 +795,7 @@ function updateChip() {
   if (!chip) return;
   chip.hidden = !vis.length;
   if (!vis.length) { if (pop) pop.hidden = true; return; }
-  const names = vis.map(m => lang === 'af' ? m.title_af : m.title).join(' · ');
+  const names = vis.map(m => { const f = enlarge(m); return (lang === 'af' ? m.title_af : m.title) + (f > 1.3 ? ` (×${Math.round(f)})` : ''); }).join(' · ');
   chip.querySelector('.rc-names').textContent = names;
   if (pop && !pop.hidden) renderPop(vis);
 }

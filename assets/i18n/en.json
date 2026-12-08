@@ -169,7 +169,10 @@
     "connections": "Connections",
     "did_you_know": "Did you know?",
     "active_from": "active {when}",
-    "photo_elsewhere": "See a photograph on {site}"
+    "photo_elsewhere": "See a photograph on {site}",
+    "nav": "Reading history",
+    "back": "Back",
+    "forward": "Forward"
   },
   "precision": {
     "exact": "exact",
@@ -571,7 +574,7 @@
     "label": "Replica (illustration):",
     "how_short": "How it's made",
     "how": "How these replicas are made",
-    "note": "Illustrations built from published measurements and, where available, real outlines from OpenStreetMap. Details are simplified; statues are stand-in figures, not portraits.",
+    "note": "Illustrations built from published measurements and, where available, real outlines from OpenStreetMap. Details are simplified; statues are stand-in figures, not portraits. When the map is zoomed out, replicas are drawn larger than life (the factor is shown, e.g. ×12) so they can be seen; close up they return to true scale.",
     "source": "source",
     "osm": "Outlines © OpenStreetMap contributors (ODbL)",
     "view": "View the 3D replica"
@@ -607,7 +610,7 @@
     "caricature": "Caricature",
     "lithograph": "Lithograph",
     "ai": "AI-generated image (not a photograph)",
-    "ai_badge": "AI image · not a photograph"
+    "ai_badge": "AI image"
   },
   "pplw": {
     "button": "People {n} of {m}",
