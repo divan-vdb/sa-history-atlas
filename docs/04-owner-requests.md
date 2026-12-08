@@ -14,6 +14,16 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Missing places say "Place not recorded/no info" (not "…in the V12 database") | ✅ everywhere, EN and AF | seed builder |
+| A People widget under Categories (top left) listing every person in order of first appearance on the timeline | ✅ with search, "alive at this date", "met so far", a "you are here" line and jump-to-year | `js/peoplewidget.js` |
+| Accurate 3D replica of the Voortrekker Monument, opened by clicking it (owner's viewer files attached) | 🔎 measurements and 364 reference photos gathered; Gerard Moerdijk's own drawings (University of Pretoria) fetched; model and viewer next | `assets/replicas/` |
+| Rhenosterkop with the maps, advances, positions and photos of the MHJ article, in a visual way | ✅ battle plan with six phases, forces, losses, cause, terrain, weather; photos linked to the MHJ page (not copied) | `geo/battles/evt-1900-renosterkop.geojson` |
+| Helvetia: motives, reasons, maps; where the name "Lady Roberts" came from | ✅ battle plan with four phases; the gun was named for Nora, Lady Roberts ("The Lady Roberts" chiselled on it); who chose the name is not recorded; the gun's later story | `evt-1900-helvetia`, storyline `story-lady-roberts` |
+| Storylines and connections between battles, soldiers, generals and people | ✅ storyline "Viljoen in the eastern Transvaal" (9 steps) and "The Lady Roberts" (5); people linked to the events that name them. 📋 more storylines for each commando leader | `data/stories.json` |
+| Birth and death dates and places for Boer generals and figures ("why are some still missing?") | ✅ 77 people filled from Wikidata, 12 disagreements kept as discrepancies; 168 more people added as short cards. 📋 hand-written biographies for the major ones | `people_fill.py`, `people_new.py` |
+| The owner's Anglo-Boer War timeline (Oct 1899 – May 1902) | ✅ 380 events on the map; 53 existing battles linked to it | `data/events-06-anglo-boer-war.json` |
+| AI headshots for Ben Viljoen, Piet Retief, Louis Botha, Manie Maritz, Koos de la Rey and Paul Kruger | ✅ on their profiles, labelled as AI images (not photographs) | `assets/portraits/*-ai.jpg`, `data/media.json` |
+| afrikanergeskiedenis.co.za: missing info, heritage and monuments | 🔎 site read politely (1 page a second) for dates, names and places only, not its text (it is copyright); results being checked | branch `afrgesk-raw` |
 | Import the owner's Conflict Atlas V12 (battles, wars, incidents, skirmishes, figures, biographies, headshots), keeping the atlas's look | ✅ 160 events and 101 people added, 35 merged; dossiers in English (Afrikaans to follow); portraits: artworks only, photographs of real people not shown | `data/`, `js/panels.js` (S1h) |
 | Highlight the outline of the province or region of an incident when it is opened or scrolled past, and let it fade | ✅ strong for the open record, soft for incidents under way, fading as the timeline moves | `js/polities.js` |
 | Consistent historical regions with prominent headings and dates (Cape VOC/British, Griqualands, Free State, Transvaal, Swazi, Zulu, Tongaland, Tswana, Bechuanaland, Portuguese SE Africa, Natal, Basotho) | ✅ 112 outlines, each shown only while it existed, headings with dates; modern names hidden before their dates | `geo/polities.geojson`, `scripts/build-polities.py` |
@@ -77,6 +87,7 @@
 
 | Person | Status | Notes |
 |---|---|---|
+| Ben Viljoen, Chris Muller, Arthur Paget, Herbert Plumer, Neville Lyttelton, Stapleton Lynch Cotton, F. W. Reitz (Rhenosterkop and Helvetia) | ✅ | Viljoen's capture (25 Jan 1902) added; the others are new cards |
 | Sarah Baartman | ✅ | Person + taken from Cape Town (1810) + laid to rest at Hankey (9 Aug 2002) |
 | Shaka kaSenzangakhona | ✅ | Person + killed at KwaDukuza (1828); Dingane added too |
 | Sol Plaatje | ✅ | Person + SANNC founded (1912); John Dube added too |
@@ -106,6 +117,8 @@
 
 | Topic | Status | Notes |
 |---|---|---|
+| Fort Mistake (Fort One Tree Hill), Mkupe Pass | ✅ built March 1881; renamed by a mapmaker's move about 1910; Grade II; ruin on private land; photo credited and linked (Battlefields Route) | `site-fort-mistake` |
+| Battle of Helvetia; the Lady Roberts gun | ✅ see Features | `evt-1900-helvetia` |
 | VOC era and its key figures (owner: "underwhelming and lacking") | ✅ deepened: 21 records (free burghers, slave ships, both Khoikhoi–Dutch wars, Stellenbosch, Huguenots, Adam Tas's protest, Biebouw, Swellendam, Graaff-Reinet, the 1795 republics, Muizenberg) and 9 people (Van Riebeeck, Krotoa, Autshumao, Doman, Wagenaer, both Van der Stels, Tas, Tulbagh); storyline "The Company's Cape". 📋 Goske, Swellengrebel, Van Plettenberg, the Slave Lodge, Tuan Guru, the 1713 smallpox | `data/events-02-voc-cape.json`, `data/people.json` |
 | Boer era, the kommandos | ✅ the commando system; frontier wars; Slagtersnek; conventions recognising the Transvaal and Free State. 📋 the Boer republics' governments, presidents and wars of the 1850s–60s | `data/events-0[2-5]-*.json` |
 | Settlers | ✅ 1820 Settlers; Huguenots; free burghers. 📋 German settlers (1857–58), the 1820 Settlers Monument replica | |
@@ -186,3 +199,8 @@
 23. 8 Dec, 06:41 · The World History Encyclopedia map of the First Boer War as a reference for borders, regions and old names (used for names and dates only, not traced).
 24. 8 Dec, 06:53 · All water masses, dams and rivers accurately; Hartbeespoort from about August 1916 and other dams likewise; catchments at the time the dams were made; authentic dams when zooming in.
 25. 8 Dec, 07:45 · Historical states within their periods, with markers, names and dates (list from Mapungubwe to the Republic of South Africa, with the four homelands).
+26. 8 Dec, 11:41 · "Place not recorded/no info" wording; a People widget under Categories in order of first appearance; accurate 3D replicas of monuments, starting with the Voortrekker Monument (viewer files attached); Fort Mistake (One Tree Hill) with the Heritage Portal article and a credited Battlefields Route image.
+27. 8 Dec, 11:49 · Rhenosterkop has too little next to the MHJ article (maps, advances, positions, photos); storylines and connections between battles, soldiers, generals and people; Helvetia's motives, reasons and maps (bunkeratlas, SAHO, Wikipedia, Streams and Forests, DBNL); where the name "Lady Roberts" came from; why Boer generals' birth and death dates are missing; the owner's war timeline attached.
+28. 8 Dec, 11:54 · AI headshots of Ben Viljoen and Piet Retief for their profiles.
+29. 8 Dec, 12:12 · Scan afrikanergeskiedenis.co.za for missing info, heritage and monuments.
+30. 8 Dec, 12:13 and 20:56 · AI headshots of Louis Botha, Manie Maritz, Koos de la Rey and Paul Kruger.
