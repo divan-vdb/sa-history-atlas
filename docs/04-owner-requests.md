@@ -14,6 +14,12 @@
 
 | Request | Status | Where |
 |---|---|---|
+| Wikipedia-style links inside every card and point of interest (e.g. Tregardt's card → Great Trek) | ✅ every record, storyline, point of interest and town is linked by name, once per card; ambiguous names, common surnames and province names are left plain; topics without a record of their own go to a storyline or main record (`data/links/aliases.json`) | `js/autolink.js` |
+| Back and Forward to return to the main article or point | ✅ a Back / Forward bar at the top of every card keeps the reading history | `js/main.js`, `js/panels.js` |
+| AI labels smaller and shorter, not on or beside the photos | ✅ one small "AI image" line under the picture row | `js/panels.js` |
+| Monuments and the Union Buildings visible without zooming right in, not to scale | ✅ replicas show from zoom 9.4 and are drawn up to 60 times life size when zoomed out (at least about 48 px across); the factor is shown; true scale close up | `js/replicas.js` |
+| A proper, comprehensive introduction for every Boer figure (births, deaths, accidents, who left SA, fathers, sons, brothers, Kruger's exile) | ◐ family on 89 cards (251 relations, checked against the articles); full introductions for Kruger, Viljoen, De Wet, De la Rey, Cronjé, Joubert, Steyn, Burger, Deneys Reitz, Manie Maritz, Botha and Kritzinger; 322 full Wikipedia articles fetched as research notes. 📋 the same for the Great Trek leaders and the remaining generals | `seed_s18`, branch `people-raw` |
+| Story mode that shows a life in a magical way | ✅ "The life of …": every person with two or more places on the map gets a gold storyline from birth through every event that names them to death, moving the map and timeline step by step | `js/lifestory.js` |
 | Missing places say "Place not recorded/no info" (not "…in the V12 database") | ✅ everywhere, EN and AF | seed builder |
 | A People widget under Categories (top left) listing every person in order of first appearance on the timeline | ✅ with search, "alive at this date", "met so far", a "you are here" line and jump-to-year | `js/peoplewidget.js` |
 | Accurate 3D replica of the Voortrekker Monument, opened by clicking it (owner's viewer files attached) | ✅ model built from Gerard Moerdijk's 1938 elevation and section (University of Pretoria), scaled to 40 m; "Explore the 3D model" on the card opens a full-screen viewer: turn, zoom, pan, front and aerial views, cut-away of the Hall of Heroes, dome, gallery and Cenotaph Hall, the 16 December sunbeam, grounds and labels, reset, full screen, 14 numbered features (EN/AF) with sources. The map replica uses the same model. 📋 the same viewer for the Union Buildings, Castle, Women's Monument and the monuments still to be added | `js/replicas.js`, `js/replica-viewer.js` |
@@ -204,3 +210,5 @@
 28. 8 Dec, 11:54 · AI headshots of Ben Viljoen and Piet Retief for their profiles.
 29. 8 Dec, 12:12 · Scan afrikanergeskiedenis.co.za for missing info, heritage and monuments.
 30. 8 Dec, 12:13 and 20:56 · AI headshots of Louis Botha, Manie Maritz, Koos de la Rey and Paul Kruger.
+31. 8 Dec, 21:47 · Smaller, shorter AI labels away from the photos; Wikipedia-style links in every card and point of interest with Back and Forward; monuments and the Union Buildings visible from further out, not to scale.
+32. 8 Dec, 21:51 · Comprehensive introductions for all Boer, Great Trek and Anglo-Boer War figures from Wikipedia: births, deaths, accidents, who left SA (e.g. Ben Viljoen), fathers, sons and brothers, why Kruger was exiled; show it in story mode "in a magical way".
