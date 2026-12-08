@@ -1,0 +1,26 @@
+name: Check Commons portraits
+
+# Author, licence and thumbnail for each file in scripts/commons-files.txt, from the Wikimedia Commons API;
+# branch commons-raw. Portraits are shown only when their rights are clear (owner, 8 Dec 2026).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-commons.yml
+      - scripts/fetch-commons.py
+      - scripts/commons-files.txt
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-commons.py
+      - name: Push commons-raw
+        if: always()
+        run: bash -c 'cd raw && git init -q -b commons-raw && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "Commons file info $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" commons-raw'
