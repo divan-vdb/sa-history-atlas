@@ -1203,6 +1203,46 @@
           "$ref": "#/$defs/srcList"
         }
       }
+    },
+    "family": {
+      "type": "array",
+      "description": "Parents, brothers and sisters, children and spouses (from Wikidata unless cited otherwise); id when the relative has a card on the atlas.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rel",
+          "name",
+          "name_af",
+          "src"
+        ],
+        "properties": {
+          "rel": {
+            "enum": [
+              "father",
+              "mother",
+              "sibling",
+              "child",
+              "spouse"
+            ]
+          },
+          "name": {
+            "$ref": "#/$defs/text"
+          },
+          "name_af": {
+            "$ref": "#/$defs/text"
+          },
+          "id": {
+            "$ref": "#/$defs/recId"
+          },
+          "years": {
+            "type": "string"
+          },
+          "src": {
+            "$ref": "#/$defs/srcList"
+          }
+        }
+      }
     }
   },
   "dependentSchemas": {

@@ -643,5 +643,17 @@
     "help": "Drag to turn · scroll or pinch to zoom · Shift-drag or right-drag to move",
     "how": "How this model is made",
     "inside": "inside"
+  },
+  "family": {
+    "father": "Father",
+    "father_n": "Fathers",
+    "mother": "Mother",
+    "mother_n": "Mothers",
+    "sibling": "Brother or sister",
+    "sibling_n": "Brothers and sisters",
+    "child": "Child",
+    "child_n": "Children",
+    "spouse": "Spouse",
+    "spouse_n": "Spouses"
   }
 }

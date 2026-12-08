@@ -643,5 +643,17 @@
     "help": "Sleep om te draai · rol of knyp om te zoem · Shift-sleep of regs-sleep om te skuif",
     "how": "Hoe hierdie model gemaak is",
     "inside": "binne"
+  },
+  "family": {
+    "father": "Vader",
+    "father_n": "Vaders",
+    "mother": "Moeder",
+    "mother_n": "Moeders",
+    "sibling": "Broer of suster",
+    "sibling_n": "Broers en susters",
+    "child": "Kind",
+    "child_n": "Kinders",
+    "spouse": "Eggenoot",
+    "spouse_n": "Eggenote"
   }
 }

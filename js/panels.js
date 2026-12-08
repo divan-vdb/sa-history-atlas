@@ -305,6 +305,16 @@ export function openRecord(rec) {
     parts.push(`<figure class="portrait${ai ? ' is-ai' : ''}"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))} (${esc(kindLabel)})" title="${esc(ai ? trx(portrait, 'note') : kindLabel)}" loading="lazy">
       ${ai ? '' : `<figcaption><b>${esc(kindLabel)}</b> · ${portrait.page ? `<a href="${esc(portrait.page)}" target="_blank" rel="noopener">${author}</a>` : author}, ${esc(portrait.licence || '')}${portrait.note ? `<br><span class="muted">${esc(trx(portrait, 'note'))}</span>` : ''}</figcaption>`}</figure>`);
   }
+  if (rec.family?.length) {
+    // fathers, mothers, brothers and sisters, children and spouses, linked when they have a card
+    const groups = ['father', 'mother', 'sibling', 'child', 'spouse'].map(rel => {
+      const fs = rec.family.filter(f => f.rel === rel); if (!fs.length) return '';
+      const names = fs.map(f => { const nm = esc((lang === 'af' && f.name_af) || f.name) + (f.years ? ` <span class="muted">(${esc(f.years)})</span>` : '');
+        return f.id && ctx.getRecord(f.id) ? `<a href="#${esc(f.id)}" data-open="${esc(f.id)}">${nm}</a>` : nm; });
+      return kf(t(`family.${rel}${fs.length > 1 ? '_n' : ''}`), names.join(', ') + cite([...new Set(fs.flatMap(f => f.src))]), true);
+    }).join('');
+    facts.push(groups);
+  }
   parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
   if (portrait?.thumb && portrait.kind === 'ai') parts.push(`<p class="ai-tag">${esc(t('portrait.ai_badge'))}</p>`);
   parts.push(`<div class="chips">${catChips(rec)}</div>`);

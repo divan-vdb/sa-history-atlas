@@ -188,6 +188,7 @@ for (const r of records) {
   });
   (r.roles ?? []).forEach((ro, i) => { checkSrc(`${where} roles[${i}]`, ro.src); checkDate(where, ro.from); checkDate(where, ro.to); });
   for (const k of ['born', 'died', 'buried']) if (r[k]) checkDate(`${where} ${k}`, r[k].date);
+  (r.family ?? []).forEach((f, i) => { checkSrc(`${where} family[${i}]`, f.src); if (f.id) checkRef(`${where} family[${i}]`, f.id); });
   for (const k of ['builders_src']) if (r[k]) checkSrc(where, r[k]);
   for (const k of ['dimensions', 'status_today', 'heritage']) if (r[k]) checkSrc(`${where} ${k}`, r[k].src);
   (r.names_over_time ?? []).forEach(n => { checkDate(where, n.from); checkDate(where, n.to); });
