@@ -1,0 +1,11 @@
+{
+ "extracts": [
+  "https://download.geofabrik.de/africa/south-africa-latest.osm.pbf",
+  "https://download.geofabrik.de/africa/swaziland-latest.osm.pbf",
+  "https://download.geofabrik.de/africa/lesotho-latest.osm.pbf"
+ ],
+ "fetched": "2026-12-08",
+ "water": 8897,
+ "dams": 5956,
+ "rivers": 12160
+}
