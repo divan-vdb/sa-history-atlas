@@ -1,0 +1,26 @@
+name: Replica reference photos
+
+# Reference photographs for the 3D replicas, from Wikimedia Commons, with author and licence for each;
+# branch replica-refs. Looked at while modelling only (scripts/fetch-replica-refs.py).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fetch-replica-refs.yml
+      - scripts/fetch-replica-refs.py
+      - scripts/replica-refs.txt
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch-replica-refs.py
+      - name: Push replica-refs
+        if: always()
+        run: bash -c 'mkdir -p refs && cd refs && cd .. && mkdir -p out && mv refs out/ && cd out && git init -q -b replica-refs && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com" && git add -A && git commit -q -m "Replica reference photos $(date -u +%F)" && git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" replica-refs'

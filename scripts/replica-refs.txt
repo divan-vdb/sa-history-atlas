@@ -1,0 +1,7 @@
+# name | category or search | category title or search words | most files
+vtm-cat | category | Category:Voortrekker Monument | 400
+vtm-aerial | search | Voortrekker Monument aerial | 40
+vtm-interior | search | Voortrekker Monument cenotaph OR "Hall of Heroes" OR dome interior | 60
+vtm-plan | search | Voortrekker Monument plan OR section OR elevation OR Moerdijk drawing | 30
+fort-mistake | search | "Fort Mistake" | 20
+fort-mistake-mkupe | search | Mkupe OR "One Tree Hill" Biggarsberg fort | 20
