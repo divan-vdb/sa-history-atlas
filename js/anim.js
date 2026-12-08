@@ -7,6 +7,7 @@ import { dateStartT } from './time.js';
 import { CAT_COLOR, INK } from './config.js';
 
 const LEVELS = 12;
+const HYDRO_FILLS = true;
 const BURST_MS = 1300;
 const MAX_BURSTS = 6;
 const MAX_JUMP_YEARS = 25;   // a bigger jump (era chip, link) is a teleport, not a journey: no bursts
@@ -112,6 +113,7 @@ export function updateAnim(s, records) {
       const p = progress(a, s.t);
       if (p <= 0) continue;
       if (a.type === 'fill') {
+        if (HYDRO_FILLS) continue;   // the water layer (hydro.js) now fills every dam from OpenStreetMap shorelines, using these records' dates
         const lvl = Math.max(1, Math.ceil(p * LEVELS));
         levels.push(['all', ['==', ['get', 'geom'], a.geom], ['==', ['get', 'level'], lvl]]);
         if (p < 1) edges.push(['all', ['==', ['get', 'geom'], a.geom], ['==', ['get', 'level'], lvl]]);

@@ -6,6 +6,9 @@ import { t, tr, getLang, fmtRange } from './i18n.js';
 import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons, addBiomeTextures } from './board.js';
 import { initAnim, updateAnim } from './anim.js';
 import { initWorld, updateWorld, relabelWorld } from './world.js';
+import { initPolities, updatePolities, setPolitiesVisible } from './polities.js';
+import { initHydro, updateHydro, setCatchmentsVisible } from './hydro.js';
+import { dateStartT } from './time.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 
 const SA_BOUNDS = [[16.2, -35.2], [33.2, -21.9]];
@@ -329,11 +332,13 @@ function featureFor(rec, v) {
  */
 export function update(records, s) {
   if (!map?.getSource('records')) return;
+  lastT = s.t;
   const key = `${s.t}|${s.mode}|${[...s.cats].join(',')}|${s.showPeople}|${s.lang}`;
   if (key !== lastKey) {
     lastKey = key;
     const features = [];
     const counts = {};
+    activeRecs = [];
     for (const rec of records) {
       if (!rec.loc) continue;
       if (rec.kind === 'appearance' && !s.showPeople) continue;
@@ -341,6 +346,10 @@ export function update(records, s) {
       const v = visualState(rec, s.t, { mode: s.mode, lang: s.lang });
       if (!v) continue;
       features.push(featureFor(rec, v));
+      if (v.style === 'active' && rec.kind !== 'site' && rec.kind !== 'place' && rec.kind !== 'appearance') {
+        rec._y ??= rec.start ? dateStartT(rec.start) : null;
+        activeRecs.push(rec);
+      }
       counts.total = (counts.total ?? 0) + 1;
     }
     // draw order: faint first, active last
@@ -358,9 +367,31 @@ export function update(records, s) {
   updatePlaces(Math.floor(s.t), s.lang);
   updatePoi(Math.floor(s.t), s.lang);
   updateAnim(s, records);
-  updateWorld(s, s.selected ? ctx.getRecord?.(s.selected) : null);
+  const sel = s.selected ? ctx.getRecord?.(s.selected) : null;
+  if (sel && sel._y === undefined) sel._y = sel.start ? dateStartT(sel.start) : null;
+  updatePolities(s.t, activeRecs, sel?.loc && sel.kind !== 'place' ? sel : null, s.lang);
+  applyEraLayers(s.t);
+  updateHydro(s.t, s.lang);
+  updateWorld(s, sel);
 }
 
+// Modern provinces and country names only while they existed (owner, 8 Dec 2026: "only names valid then").
+const COUNTRY_FROM = { 'South Africa': 1994, Namibia: 1990 + 2.2 / 12, Botswana: 1966 + 8.97 / 12, Lesotho: 1966 + 9.1 / 12, Eswatini: 2018 + 3.6 / 12,
+  Mozambique: 1975 + 5.8 / 12, Zimbabwe: 1980 + 3.6 / 12 };
+let refState = { provinces: true, borders: true };
+let eraKey = '';
+function applyEraLayers(t) {
+  const modern = t >= 1994 + 3.9 / 12;   // the nine provinces from 27 April 1994
+  const names = Object.entries(COUNTRY_FROM).filter(([, y]) => t >= y).map(([n]) => n);
+  const key = `${modern}|${refState.provinces}|${names.join(',')}`;
+  if (key === eraKey || !map?.getLayer('provinces')) return;
+  eraKey = key;
+  for (const id of ['provinces', 'provinces-casing', 'province-labels']) map.setLayoutProperty(id, 'visibility', refState.provinces && modern ? 'visible' : 'none');
+  if (map.getLayer('country-labels')) map.setFilter('country-labels', ['in', ['get', 'name_en'], ['literal', names]]);
+}
+
+let activeRecs = [];
+let lastT = null;
 const PULSE_MS = 4200;
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let pulseUntil = 0;
@@ -387,12 +418,16 @@ export function setLanguage(lang) {
   poiKey = '';
 }
 
-export function setReference({ borders, provinces, physical, places = true }) {
+export function setReference({ borders, provinces, physical, places = true, regions = true, catchments = false }) {
   if (!map) return;
   const vis = (on) => (on ? 'visible' : 'none');
   for (const id of PLACE_MINZOOM.map((_, r) => `places-${r}`)) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', vis(places));
   map.setLayoutProperty('borders', 'visibility', vis(borders));
-  for (const id of ['provinces', 'provinces-casing', 'province-labels']) map.setLayoutProperty(id, 'visibility', vis(provinces));
+  refState = { provinces, borders };
+  setPolitiesVisible(regions);
+  setCatchmentsVisible(catchments);
+  eraKey = '';
+  applyEraLayers(lastT ?? 2023);
   for (const id of ['physical-labels', 'river-labels', 'water-labels']) map.setLayoutProperty(id, 'visibility', vis(physical));
 }
 
@@ -527,7 +562,7 @@ export async function initMap(container, geo, context) {
     map.addControl(homeControl, 'top-right');
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left');
     map.addControl(new maplibregl.AttributionControl({ compact: true,
-      customAttribution: 'Natural Earth · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · Landmark outlines © OpenStreetMap contributors (ODbL) · MapLibre · three.js' }), 'bottom-right');
+      customAttribution: 'Natural Earth · Water, dam walls and rivers © OpenStreetMap contributors (ODbL); dam dates: Wikipedia, Wikidata · HydroBASINS (HydroSHEDS, CC BY 4.0) · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · Landmark outlines © OpenStreetMap contributors (ODbL) · MapLibre · three.js' }), 'bottom-right');
     map.on('error', (e) => console.warn('map:', e?.error?.message ?? e));
     map.once('load', () => {
       addDecorIcons(map); addBiomeTextures(map);
@@ -541,6 +576,8 @@ export async function initMap(container, geo, context) {
       addRecordLayers();
       map.addImage('poi-diamond', poiIcon(), { pixelRatio: 2 });
       addPoiLayers();
+      initPolities(map, geo.polities, { lang: getLang() });
+      initHydro(map, { baseUrl: baseUrl(), lang: getLang() });
       HIT_LAYERS.push(...initAnim(map, geo.anim, context.animRecords ?? []));
       initWorld(map, geo, { records: context.worldRecords ?? [], onSelect: (ids) => ctx.onSelect(ids), baseUrl: baseUrl() });
       setupInteraction();

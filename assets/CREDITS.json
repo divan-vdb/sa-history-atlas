@@ -1,132 +1,164 @@
 {
-  "note": "Every non-original asset used by the atlas: author, licence and source. Add an entry for each file you add.",
-  "assets": [
-    {
-      "path": "geo/base.topo.json",
-      "title": "Land, lakes, rivers, modern borders and provinces, physical labels (clipped to southern Africa)",
-      "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
-      "licence": "Public domain",
-      "source_url": "https://github.com/nvkelso/natural-earth-vector",
-      "notes": "1:10m layers clipped to 8°E–43°E, 13°S–38°S and simplified with mapshaper (S1). Reservoirs removed, because dams appear in their own time. Afrikaans names added for labels. S1 (board look): country polygons for South Africa, Lesotho, Eswatini and neighbours, and the nine provinces with Afrikaans names, added from ne_10m_admin_0_countries and ne_10m_admin_1_states_provinces."
-    },
-    {
-      "path": "assets/glyphs/",
-      "title": "Open Sans glyph ranges (PBF)",
-      "author": "Steve Matteson (Open Sans); OpenMapTiles (glyph build)",
-      "licence": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/openmaptiles/fonts"
-    },
-    {
-      "path": "geo/terrain/",
-      "title": "Elevation tiles for relief shading (zoom 3–8, Terrarium encoding), flattened outside South Africa, Lesotho and Eswatini",
-      "author": "Terrain Tiles on AWS (Mapzen / Linux Foundation); underlying data from SRTM, GMTED2010, ETOPO1 and other sources",
-      "licence": "Open data; attribution required (see https://github.com/tilezen/joerd/blob/master/docs/attribution.md)",
-      "source_url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Downloaded by .github/workflows/fetch-terrain.yml onto the terrain-raw branch; processed with scripts/build-terrain.py."
-    },
-    {
-      "path": "geo/anim.geojson",
-      "title": "Reservoir outlines (Gariep and Vaal dams) and the traced course of the N1, for viewer-driven animations (D20)",
-      "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
-      "licence": "Public domain",
-      "source_url": "https://github.com/nvkelso/natural-earth-vector",
-      "notes": "Built by scripts/build-anim.py: each reservoir is cut into 12 growing stages spreading from the dam wall; the N1 is traced through 1:10m road segments between town waypoints (about 2,030 km against the official 1,936 km)."
-    },
-    {
-      "path": "geo/places.geojson",
-      "title": "Towns and cities (names in English and Afrikaans, population, founding year)",
-      "author": "Wikidata contributors; Natural Earth",
-      "licence": "CC0 1.0 (Wikidata); public domain (Natural Earth)",
-      "source_url": "https://www.wikidata.org/",
-      "notes": "Fetched by .github/workflows/fetch-places.yml, built by scripts/build-places.py. Founding years are Wikidata's inception dates, a starting map only (D7). Name changes after Wikipedia's 'List of renamed places in South Africa' (CC BY-SA 4.0)."
-    },
-    {
-      "path": "assets/fonts/",
-      "title": "Barlow and Barlow Condensed typefaces",
-      "author": "Jeremy Tribby (The Barlow Project Authors)",
-      "licence": "SIL Open Font License 1.1",
-      "source_url": "https://github.com/jpt/barlow",
-      "notes": "Self-hosted woff2 files from @fontsource (npm). Plan D27. Licence text: assets/fonts/OFL-Barlow.txt."
-    },
-    {
-      "path": "geo/biomes.geojson",
-      "title": "Biome boundaries for the board texture",
-      "author": "Dinerstein et al. 2017, RESOLVE Ecoregions 2017 (BioScience 67:534-545)",
-      "licence": "CC BY 4.0",
-      "source_url": "https://ecoregions.appspot.com/",
-      "notes": "Fetched by .github/workflows/fetch-ecoregions.yml, built by scripts/build-biomes.py: each ecoregion assigned to one of the board's ten biome colours, clipped to the board and simplified. Not SANBI's classification (D23)."
-    },
-    {
-      "path": "geo/battles/",
-      "title": "Battle layouts (schematic positions and movements)",
-      "author": "SA History Atlas, drawn from the written accounts cited in each battle record",
-      "licence": "CC BY 4.0",
-      "source_url": "https://github.com/divan-vdb/sa-history-atlas",
-      "notes": "Built by scripts/build-battles.py; schematic, not a survey."
-    },
-    {
-      "path": "geo/poi.geojson",
-      "title": "Points of interest across South Africa, Lesotho and Eswatini (1,535)",
-      "author": "Wikidata contributors; Wikipedia contributors",
-      "licence": "CC0 1.0 (Wikidata); text CC BY-SA 4.0 (Wikipedia)",
-      "source_url": "https://www.wikidata.org/",
-      "notes": "Fetched by .github/workflows/fetch-poi.yml, built by scripts/build-poi.py. Unverified starting map (D7); each card says so and credits Wikipedia."
-    },
-    {
-      "path": "data/poi-text.json",
-      "title": "Summaries and image credits for the points of interest",
-      "author": "Wikipedia contributors; image authors as credited per file on Wikimedia Commons",
-      "licence": "Text CC BY-SA 4.0; images under each file's own free licence (shown on the card)",
-      "source_url": "https://commons.wikimedia.org/",
-      "notes": "Images are linked from Wikimedia Commons, not copied; files that depict people are not used."
-    },
-    {
-      "path": "data/media.json",
-      "title": "Images for atlas records",
-      "author": "Image authors as credited per file on Wikimedia Commons",
-      "licence": "Each file's own free licence (shown in the dossier)",
-      "source_url": "https://commons.wikimedia.org/",
-      "notes": "Only for places and events, never for people; linked from Commons, not copied."
-    },
-    {
-      "path": "data/calendar/ (SAHO entries), geo/saho-places.geojson, data/saho-links.json",
-      "title": "Dated events (Timeline API), place names and positions, and page links from South African History Online",
-      "author": "South African History Online (SAHO), sahistory.org.za",
-      "licence": "CC BY-NC-SA 4.0 (SAHO's own content); archive items belong to their own rights holders and are only linked",
-      "source_url": "https://www.sahistory.org.za/",
-      "notes": "Fetched one request at a time by scripts/fetch-saho.py (GitHub Action). Every item is credited and links back to its SAHO page; shown as 'not yet verified'. SAHO was notified by the owner on 4 Dec 2026."
-    },
-    {
-      "path": "geo/footprints.geojson",
-      "title": "Outlines of landmarks for the 3D replicas (the Big Hole, the Voortrekker Monument and its laager wall, statues at the Union Buildings, and others)",
-      "author": "OpenStreetMap contributors",
-      "licence": "ODbL 1.0",
-      "source_url": "https://www.openstreetmap.org/copyright",
-      "notes": "Fetched with the Overpass API by .github/workflows/fetch-osm.yml (branch osm-raw) and built by scripts/build-footprints.py. Attribution is shown on the map and in the replica panel."
-    },
-    {
-      "path": "vendor/three/three.min.mjs",
-      "title": "three.js 0.187.0",
-      "author": "three.js authors",
-      "licence": "MIT",
-      "source_url": "https://github.com/mrdoob/three.js",
-      "notes": "Draws the 3D replicas; loaded only when one comes into view."
-    },
-    {
-      "path": "js/replicas.js",
-      "title": "3D replicas of landmarks (procedural models)",
-      "author": "SA History Atlas",
-      "licence": "Same as the atlas",
-      "source_url": "https://github.com/divan-vdb/sa-history-atlas",
-      "notes": "Illustrations built from published measurements, each cited in the replica panel; not surveys. Statues are stand-in figures, not portraits."
-    },
-    {
-      "path": "geo/biomes-hi.geojson",
-      "title": "Biome polygons cut to the board, for the sharp close-up textures",
-      "author": "Dinerstein et al. (RESOLVE Ecoregions 2017)",
-      "licence": "CC BY 4.0",
-      "source_url": "https://ecoregions.appspot.com/",
-      "notes": "Built by scripts/build-biomes-hi.py from geo/biomes.geojson; textures drawn in js/board.js."
-    }
-  ]
+ "note": "Every non-original asset used by the atlas: author, licence and source. Add an entry for each file you add.",
+ "assets": [
+  {
+   "path": "geo/base.topo.json",
+   "title": "Land, lakes, rivers, modern borders and provinces, physical labels (clipped to southern Africa)",
+   "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
+   "licence": "Public domain",
+   "source_url": "https://github.com/nvkelso/natural-earth-vector",
+   "notes": "1:10m layers clipped to 8°E–43°E, 13°S–38°S and simplified with mapshaper (S1). Reservoirs removed, because dams appear in their own time. Afrikaans names added for labels. S1 (board look): country polygons for South Africa, Lesotho, Eswatini and neighbours, and the nine provinces with Afrikaans names, added from ne_10m_admin_0_countries and ne_10m_admin_1_states_provinces."
+  },
+  {
+   "path": "assets/glyphs/",
+   "title": "Open Sans glyph ranges (PBF)",
+   "author": "Steve Matteson (Open Sans); OpenMapTiles (glyph build)",
+   "licence": "SIL Open Font License 1.1",
+   "source_url": "https://github.com/openmaptiles/fonts"
+  },
+  {
+   "path": "geo/terrain/",
+   "title": "Elevation tiles for relief shading (zoom 3–8, Terrarium encoding), flattened outside South Africa, Lesotho and Eswatini",
+   "author": "Terrain Tiles on AWS (Mapzen / Linux Foundation); underlying data from SRTM, GMTED2010, ETOPO1 and other sources",
+   "licence": "Open data; attribution required (see https://github.com/tilezen/joerd/blob/master/docs/attribution.md)",
+   "source_url": "https://registry.opendata.aws/terrain-tiles/",
+   "notes": "Downloaded by .github/workflows/fetch-terrain.yml onto the terrain-raw branch; processed with scripts/build-terrain.py."
+  },
+  {
+   "path": "geo/anim.geojson",
+   "title": "Reservoir outlines (Gariep and Vaal dams) and the traced course of the N1, for viewer-driven animations (D20)",
+   "author": "Natural Earth (naturalearthdata.com), via github.com/nvkelso/natural-earth-vector",
+   "licence": "Public domain",
+   "source_url": "https://github.com/nvkelso/natural-earth-vector",
+   "notes": "Built by scripts/build-anim.py: each reservoir is cut into 12 growing stages spreading from the dam wall; the N1 is traced through 1:10m road segments between town waypoints (about 2,030 km against the official 1,936 km)."
+  },
+  {
+   "path": "geo/places.geojson",
+   "title": "Towns and cities (names in English and Afrikaans, population, founding year)",
+   "author": "Wikidata contributors; Natural Earth",
+   "licence": "CC0 1.0 (Wikidata); public domain (Natural Earth)",
+   "source_url": "https://www.wikidata.org/",
+   "notes": "Fetched by .github/workflows/fetch-places.yml, built by scripts/build-places.py. Founding years are Wikidata's inception dates, a starting map only (D7). Name changes after Wikipedia's 'List of renamed places in South Africa' (CC BY-SA 4.0)."
+  },
+  {
+   "path": "assets/fonts/",
+   "title": "Barlow and Barlow Condensed typefaces",
+   "author": "Jeremy Tribby (The Barlow Project Authors)",
+   "licence": "SIL Open Font License 1.1",
+   "source_url": "https://github.com/jpt/barlow",
+   "notes": "Self-hosted woff2 files from @fontsource (npm). Plan D27. Licence text: assets/fonts/OFL-Barlow.txt."
+  },
+  {
+   "path": "geo/biomes.geojson",
+   "title": "Biome boundaries for the board texture",
+   "author": "Dinerstein et al. 2017, RESOLVE Ecoregions 2017 (BioScience 67:534-545)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://ecoregions.appspot.com/",
+   "notes": "Fetched by .github/workflows/fetch-ecoregions.yml, built by scripts/build-biomes.py: each ecoregion assigned to one of the board's ten biome colours, clipped to the board and simplified. Not SANBI's classification (D23)."
+  },
+  {
+   "path": "geo/battles/",
+   "title": "Battle layouts (schematic positions and movements)",
+   "author": "SA History Atlas, drawn from the written accounts cited in each battle record",
+   "licence": "CC BY 4.0",
+   "source_url": "https://github.com/divan-vdb/sa-history-atlas",
+   "notes": "Built by scripts/build-battles.py; schematic, not a survey."
+  },
+  {
+   "path": "geo/poi.geojson",
+   "title": "Points of interest across South Africa, Lesotho and Eswatini (1,535)",
+   "author": "Wikidata contributors; Wikipedia contributors",
+   "licence": "CC0 1.0 (Wikidata); text CC BY-SA 4.0 (Wikipedia)",
+   "source_url": "https://www.wikidata.org/",
+   "notes": "Fetched by .github/workflows/fetch-poi.yml, built by scripts/build-poi.py. Unverified starting map (D7); each card says so and credits Wikipedia."
+  },
+  {
+   "path": "data/poi-text.json",
+   "title": "Summaries and image credits for the points of interest",
+   "author": "Wikipedia contributors; image authors as credited per file on Wikimedia Commons",
+   "licence": "Text CC BY-SA 4.0; images under each file's own free licence (shown on the card)",
+   "source_url": "https://commons.wikimedia.org/",
+   "notes": "Images are linked from Wikimedia Commons, not copied; files that depict people are not used."
+  },
+  {
+   "path": "data/media.json",
+   "title": "Images for atlas records",
+   "author": "Image authors as credited per file on Wikimedia Commons",
+   "licence": "Each file's own free licence (shown in the dossier)",
+   "source_url": "https://commons.wikimedia.org/",
+   "notes": "Only for places and events, never for people; linked from Commons, not copied."
+  },
+  {
+   "path": "data/calendar/ (SAHO entries), geo/saho-places.geojson, data/saho-links.json",
+   "title": "Dated events (Timeline API), place names and positions, and page links from South African History Online",
+   "author": "South African History Online (SAHO), sahistory.org.za",
+   "licence": "CC BY-NC-SA 4.0 (SAHO's own content); archive items belong to their own rights holders and are only linked",
+   "source_url": "https://www.sahistory.org.za/",
+   "notes": "Fetched one request at a time by scripts/fetch-saho.py (GitHub Action). Every item is credited and links back to its SAHO page; shown as 'not yet verified'. SAHO was notified by the owner on 4 Dec 2026."
+  },
+  {
+   "path": "geo/footprints.geojson",
+   "title": "Outlines of landmarks for the 3D replicas (the Big Hole, the Voortrekker Monument and its laager wall, statues at the Union Buildings, and others)",
+   "author": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "source_url": "https://www.openstreetmap.org/copyright",
+   "notes": "Fetched with the Overpass API by .github/workflows/fetch-osm.yml (branch osm-raw) and built by scripts/build-footprints.py. Attribution is shown on the map and in the replica panel."
+  },
+  {
+   "path": "vendor/three/three.min.mjs",
+   "title": "three.js 0.187.0",
+   "author": "three.js authors",
+   "licence": "MIT",
+   "source_url": "https://github.com/mrdoob/three.js",
+   "notes": "Draws the 3D replicas; loaded only when one comes into view."
+  },
+  {
+   "path": "js/replicas.js",
+   "title": "3D replicas of landmarks (procedural models)",
+   "author": "SA History Atlas",
+   "licence": "Same as the atlas",
+   "source_url": "https://github.com/divan-vdb/sa-history-atlas",
+   "notes": "Illustrations built from published measurements, each cited in the replica panel; not surveys. Statues are stand-in figures, not portraits."
+  },
+  {
+   "path": "geo/biomes-hi.geojson",
+   "title": "Biome polygons cut to the board, for the sharp close-up textures",
+   "author": "Dinerstein et al. (RESOLVE Ecoregions 2017)",
+   "licence": "CC BY 4.0",
+   "source_url": "https://ecoregions.appspot.com/",
+   "notes": "Built by scripts/build-biomes-hi.py from geo/biomes.geojson; textures drawn in js/board.js."
+  },
+  {
+   "path": "geo/hydro/ (water, dam walls, rivers)",
+   "title": "Lakes, pans, lagoons, reservoirs, dam walls and rivers of South Africa, Lesotho and Eswatini",
+   "author": "© OpenStreetMap contributors, via Geofabrik extracts",
+   "licence": "ODbL 1.0",
+   "source_url": "https://www.openstreetmap.org/copyright",
+   "notes": "Fetched by .github/workflows/fetch-water.yml (branch water-raw), built by scripts/build-hydro.py (8 Dec 2026). Water bodies of 5 ha and more, and smaller named ones; shapes simplified to about 3 m."
+  },
+  {
+   "path": "geo/hydro/dams.json",
+   "title": "Dam building and completion dates",
+   "author": "Wikipedia (List of dams in South Africa and the dam articles), Wikidata, and the atlas's own dam records",
+   "licence": "Facts; Wikipedia text CC BY-SA 4.0 (only dates and figures used), Wikidata CC0",
+   "source_url": "https://en.wikipedia.org/wiki/List_of_dams_in_South_Africa",
+   "notes": "Each dam lists its sources and any disagreement between them. Reservoirs not yet dated appear only at the end of the timeline."
+  },
+  {
+   "path": "geo/hydro/catchments.geojson, geo/hydro/basins.geojson",
+   "title": "Dam catchments and major river basins",
+   "author": "HydroBASINS (Lehner & Grill 2013), HydroSHEDS",
+   "licence": "CC BY 4.0",
+   "source_url": "https://www.hydrosheds.org/products/hydrobasins",
+   "notes": "Each dam's catchment is the level-10 basin holding its wall plus every basin upstream of it."
+  },
+  {
+   "path": "geo/polities.geojson",
+   "title": "Historical regions: colonies, republics and kingdoms with their dates",
+   "author": "Built for the atlas from Natural Earth borders and rivers, with hand-drawn frontiers",
+   "licence": "Public domain (geometry); dates from the Wikipedia articles listed in each feature",
+   "source_url": "",
+   "notes": "scripts/build-polities.py (8 Dec 2026). Approximate outlines of claimed or ruled territory, not surveyed borders."
+  }
+ ]
 }

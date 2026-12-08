@@ -156,8 +156,31 @@ WP = "https://en.wikipedia.org/wiki/"
 F = []
 
 
+def D(y, m=1, d=1):   # a calendar date as a decimal year, the timeline's own unit (month resolution: (m-1)/12)
+    return round(y + (m - 1) / 12 + (d - 1) / 372, 4)
+
+
+# Exact dates where a change of rule has one (Wikipedia articles listed in each feature's src).
+START = {"cape-1795": D(1795, 9, 16), "cape-1803": D(1803, 2, 21), "cape-1806": D(1806, 1, 18), "cape-1910": D(1910, 5, 31),
+         "natal-1843": D(1843, 5, 4), "natal-1897": D(1897, 12, 30), "natal-1910": D(1910, 5, 31),
+         "ofs-1854": D(1854, 2, 23), "ofs-1902": D(1902, 5, 31), "ofs-1910": D(1910, 5, 31),
+         "zar-1877": D(1877, 4, 12), "zar-1881": D(1881, 8, 3), "zar-1888": D(1888, 7, 20), "zar-1902": D(1902, 5, 31), "zar-1910": D(1910, 5, 31),
+         "griquawest-1871": D(1871, 10, 27), "cape-1880": D(1880, 10, 15),
+         "basotho-1868": D(1868, 3, 12), "basotho-1871": D(1871, 11, 3), "basotho-1884": D(1884, 3, 18), "basotho-1966": D(1966, 10, 4),
+         "britbechuana-1885": D(1885, 9, 30), "bechuanaprot-1885": D(1885, 3, 31), "botswana-1966": D(1966, 9, 30), "cape-1895": D(1895, 11, 16),
+         "nieuwe-1884": D(1884, 8, 16), "zulu-1884": D(1884, 8, 16), "zulu-1887": D(1887, 5, 19),
+         "swazi-1968": D(1968, 9, 6), "swazi-2018": D(2018, 4, 19), "moz-1975": D(1975, 6, 25), "swa-1990": D(1990, 3, 21),
+         "zim-1965": D(1965, 11, 11), "zim-1980": D(1980, 4, 18), "sa-1910": D(1910, 5, 31), "sa-1961": D(1961, 5, 31)}
+END = {"griquawest-1871": D(1880, 10, 15), "britbechuana-1885": D(1895, 11, 16), "stellaland-1882": D(1885, 9, 30), "goshen-1882": D(1885, 9, 30),
+       "bechuana-1882": D(1885, 3, 31), "nieuwe-1884": D(1888, 7, 20), "tonga-1895": D(1897, 12, 30), "zulu-1887": D(1897, 12, 30),
+       "pedi-1820": D(1879, 12, 2), "sa-1961": D(1994, 4, 27)}
+for _pr in ("western-cape", "eastern-cape", "northern-cape", "free-state", "kwazulu-natal", "north-west", "gauteng", "mpumalanga", "limpopo"):
+    START["prov-" + _pr] = D(1994, 4, 27)
+
+
 def add(pid, name, name_af, start, end, geom, kind, sub, sub_af, src, note="", note_af="", group=None, z=0, label=None):
     if geom is None or geom.is_empty: return
+    start, end = START.get(pid, start), END.get(pid, end)
     geom = geom.buffer(0).simplify(0.01, preserve_topology=True)
     if geom.geom_type == "Polygon": parts = [geom]
     else: parts = [g for g in geom.geoms if g.geom_type == "Polygon"]
@@ -167,7 +190,7 @@ def add(pid, name, name_af, start, end, geom, kind, sub, sub_af, src, note="", n
     gj = mapping(geom)
     F.append({"type": "Feature", "properties": {
         "id": pid, "group": group or pid.split("-")[0], "name": name, "name_af": name_af, "start": start, "end": end,
-        "kind": kind, "color": C[kind], "sub": sub, "sub_af": sub_af, "note": note, "note_af": note_af, "src": src, "z": z,
+        "kind": kind, "color": C[kind], "ink": "#%02x%02x%02x" % tuple(int(int(C[kind][i:i + 2], 16) * 0.62) for i in (1, 3, 5)), "sub": sub, "sub_af": sub_af, "note": note, "note_af": note_af, "src": src, "z": z,
         "lx": round(lp.x, 4), "ly": round(lp.y, 4), "area": round(geom.area, 3), "approx": True},
         "geometry": {"type": gj["type"], "coordinates": rnd(gj["coordinates"])}})
 
@@ -237,7 +260,9 @@ add("natal-1897", "Natal", "Natal", 1897, 1903, U(NATAL_1843, ZULU_KINGDOM.diffe
 add("natal-1903", "Natal", "Natal", 1903, 1910, KZN.difference(GE), "british", "British colony 1843–1910 · Vryheid and Utrecht joined 1903", "Britse kolonie 1843–1910 · Vryheid en Utrecht in 1903 ingelyf", SRC_NATAL, "", "", "natal")
 add("natal-1910", "Natal", "Natal", 1910, 1994, KZN.difference(GE), "union", "Province 1910–1994", "Provinsie 1910–1994", [WP + "Natal_Province"], "", "", "natal")
 
-add("zulu-1816", "Zulu Kingdom", "Zoeloekoninkryk", 1816, 1879, ZULU_KINGDOM, "african", "Kingdom c. 1816–1879 · divided 1879 · annexed by Britain 1887", "Koninkryk c. 1816–1879 · 1879 verdeel · 1887 deur Brittanje geannekseer", [WP + "Zulu_Kingdom"], "Under Shaka, Dingane, Mpande and Cetshwayo; west of the Buffalo lay Natal and the disputed Utrecht district.", "Onder Shaka, Dingane, Mpande en Cetshwayo; wes van die Buffels het Natal en die betwiste Utrecht-distrik gelê.", "zulu")
+add("zulu-1816", "Zulu Kingdom", "Zoeloekoninkryk", 1816, 1854, ZULU_ALL.difference(TONGALAND), "african", "Kingdom c. 1816–1879 · divided 1879 · annexed by Britain 1887", "Koninkryk c. 1816–1879 · 1879 verdeel · 1887 deur Brittanje geannekseer", [WP + "Zulu_Kingdom"], "Under Shaka, Dingane and Mpande; the land south of the Tugela was claimed by the Voortrekkers from 1838 and became Natal.", "Onder Shaka, Dingane en Mpande; die land suid van die Tugela is vanaf 1838 deur die Voortrekkers opgeëis en het Natal geword.", "zulu")
+add("utrecht-1854", "Utrecht Republic", "Utrecht-republiek", 1854, 1860, UTRECHT, "boer", "Boer republic 1854–1858 · joined Lydenburg 1858 · ZAR 1860", "Boererepubliek 1854–1858 · by Lydenburg 1858 · ZAR 1860", [WP + "Utrecht,_KwaZulu-Natal"], "Land between the Buffalo and Blood rivers ceded by King Mpande.", "Grond tussen die Buffels- en Bloedrivier deur koning Mpande afgestaan.", "utrecht", z=2)
+add("zulu-1854", "Zulu Kingdom", "Zoeloekoninkryk", 1854, 1879, ZULU_KINGDOM, "african", "Kingdom c. 1816–1879 · divided 1879 · annexed by Britain 1887", "Koninkryk c. 1816–1879 · 1879 verdeel · 1887 deur Brittanje geannekseer", [WP + "Zulu_Kingdom"], "Under Shaka, Dingane, Mpande and Cetshwayo; west of the Buffalo lay Natal and the disputed Utrecht district.", "Onder Shaka, Dingane, Mpande en Cetshwayo; wes van die Buffels het Natal en die betwiste Utrecht-distrik gelê.", "zulu")
 add("zulu-1879", "Zululand", "Zoeloeland", 1879, 1884, ZULU_KINGDOM, "african", "Divided into 13 chiefdoms after the Anglo-Zulu War · civil war", "Ná die Anglo-Zoeloe-oorlog in 13 hoofskappe verdeel · burgeroorlog", [WP + "Zulu_Kingdom"], "", "", "zulu")
 add("zulu-1884", "Zululand", "Zoeloeland", 1884, 1887, ZULU_KINGDOM.difference(VRYHEID), "african", "Divided and contested · Nieuwe Republiek carved out 1884", "Verdeel en betwis · Nieuwe Republiek in 1884 uitgekerf", [WP + "Zulu_Kingdom"], "", "", "zulu")
 add("zulu-1887", "Zululand", "Zoeloeland", 1887, 1897, ZULU_KINGDOM.difference(VRYHEID), "british", "British colony 1887–1897 · joined Natal 1897", "Britse kolonie 1887–1897 · in 1897 by Natal ingelyf", [WP + "Colony_of_Zululand"], "", "", "zulu")
@@ -257,20 +282,42 @@ add("swazi-1903", "Swaziland", "Swaziland", 1903, 1968, SZ, "british", "British 
 add("swazi-1968", "Swaziland", "Swaziland", 1968, 2018, SZ, "modern", "Independent kingdom from 6 September 1968", "Onafhanklike koninkryk vanaf 6 September 1968", [WP + "Eswatini"], "", "", "swazi")
 add("swazi-2018", "Eswatini", "Eswatini", 2018, 2100, SZ, "modern", "Renamed Eswatini in 2018", "In 2018 tot Eswatini herdoop", [WP + "Eswatini"], "", "", "swazi")
 
+add("zim-1838", "Ndebele kingdom (Mthwakazi)", "Ndebele-koninkryk (Mthwakazi)", 1838, 1890, ZW, "african", "Kingdom of Mzilikazi and Lobengula 1838–1893", "Koninkryk van Mzilikazi en Lobengula 1838–1893", [WP + "Northern_Ndebele_people"], "Mashonaland in the north and east lay outside direct Ndebele rule.", "Mashonaland in die noorde en ooste het buite direkte Ndebele-bewind gelê.", "zim")
+add("zim-1890", "Rhodesia (Company rule)", "Rhodesië (Maatskappybewind)", 1890, 1923, ZW, "british", "British South Africa Company 1890–1923", "Britse Suid-Afrika-maatskappy 1890–1923", [WP + "Company_rule_in_Rhodesia"], "", "", "zim")
+add("zim-1923", "Southern Rhodesia", "Suid-Rhodesië", 1923, 1965, ZW, "british", "British self-governing colony 1923–1965", "Britse selfregerende kolonie 1923–1965", [WP + "Southern_Rhodesia"], "", "", "zim")
+add("zim-1965", "Rhodesia", "Rhodesië", 1965, 1979, ZW, "union", "Unilateral independence 11 Nov 1965 (unrecognised)", "Eensydige onafhanklikheid 11 Nov 1965 (nie erken nie)", [WP + "Rhodesia"], "", "", "zim")
+add("zim-1979", "Zimbabwe Rhodesia", "Zimbabwe-Rhodesië", 1979, 1980, ZW, "union", "June 1979 – 1980", "Junie 1979 – 1980", [WP + "Zimbabwe_Rhodesia"], "", "", "zim")
+add("zim-1980", "Zimbabwe", "Zimbabwe", 1980, 2100, ZW, "modern", "Independent from 18 April 1980", "Onafhanklik vanaf 18 April 1980", [WP + "Zimbabwe"], "", "", "zim")
 add("moz-1505", "Portuguese South East Africa", "Portugees-Suidoos-Afrika", 1505, 1975, MZ, "portuguese", "Portuguese forts and trading posts from c. 1505 · colony until 1975", "Portugese forte en handelsposte vanaf c. 1505 · kolonie tot 1975", [WP + "Portuguese_Mozambique"], "Portuguese control inland was limited until the 1890s.", "Portugese beheer in die binneland was tot die 1890's beperk.", "moz")
 add("moz-1975", "Mozambique", "Mosambiek", 1975, 2100, MZ, "modern", "Independent from 25 June 1975", "Onafhanklik vanaf 25 Junie 1975", [WP + "Mozambique"], "", "", "moz")
 add("swa-1884", "German South West Africa", "Duits-Suidwes-Afrika", 1884, 1915, NA, "german", "German protectorate 1884–1915", "Duitse protektoraat 1884–1915", [WP + "German_South_West_Africa"], "", "", "swa")
 add("swa-1915", "South West Africa", "Suidwes-Afrika", 1915, 1990, NA, "union", "Under South African rule 1915–1990", "Onder Suid-Afrikaanse bewind 1915–1990", [WP + "South_West_Africa"], "", "", "swa")
 add("swa-1990", "Namibia", "Namibië", 1990, 2100, NA, "modern", "Independent from 21 March 1990", "Onafhanklik vanaf 21 Maart 1990", [WP + "Namibia"], "", "", "swa")
 
+add("sa-1910", "Union of South Africa", "Unie van Suid-Afrika", 1910, 1961, SA, "union", "Union from 31 May 1910 · Cape, Natal, Transvaal and Orange Free State", "Unie vanaf 31 Mei 1910 · Kaap, Natal, Transvaal en Oranje-Vrystaat", [WP + "Union_of_South_Africa"], "", "", "sa", z=-1)
+add("sa-1961", "Republic of South Africa", "Republiek van Suid-Afrika", 1961, 1994, SA, "union", "Republic from 31 May 1961", "Republiek vanaf 31 Mei 1961", [WP + "South_Africa"], "", "", "sa", z=-1)
 for name, af in [("Western Cape", "Wes-Kaap"), ("Eastern Cape", "Oos-Kaap"), ("Northern Cape", "Noord-Kaap"), ("Free State", "Vrystaat"), ("KwaZulu-Natal", "KwaZulu-Natal"),
                  ("North West", "Noordwes"), ("Gauteng", "Gauteng"), ("Mpumalanga", "Mpumalanga"), ("Limpopo", "Limpopo")]:
     add("prov-" + name.lower().replace(" ", "-"), name, af, 1994, 2100, PROV[name], "modern", "Province of South Africa from 1994", "Provinsie van Suid-Afrika vanaf 1994", [WP + "Provinces_of_South_Africa"], "", "", "prov-" + name.lower().replace(" ", "-"))
 
-LABEL_AT = {"moz": (33.25, -23.7), "swa": (17.7, -24.2)}
+LABEL_AT = {"zim": (29.6, -20.7), "moz": (33.25, -23.7), "swa": (17.7, -24.2), "sa": (24.3, -30.25)}
+LABEL_AT_ID = {"cape-1895": (20.6, -31.9), "cape-1910": (20.6, -31.9), "cape-1824": (21.6, -32.3)}
 for f in F:
     g = f["properties"]["group"]
     if g in LABEL_AT: f["properties"]["lx"], f["properties"]["ly"] = LABEL_AT[g]
+    if f["properties"]["id"] in LABEL_AT_ID: f["properties"]["lx"], f["properties"]["ly"] = LABEL_AT_ID[f["properties"]["id"]]
+# consecutive stages of one region meet exactly: each ends when the next begins
+from collections import defaultdict
+_by = defaultdict(list)
+for f in F: _by[f["properties"]["group"]].append(f["properties"])
+for stages in _by.values():
+    stages.sort(key=lambda p: p["start"])
+    for a, b in zip(stages, stages[1:]):
+        if abs(a["end"] - b["start"]) < 1.01 and a["id"] not in END: a["end"] = b["start"]
+for f in F:   # the old Cape, Natal, Free State and Transvaal end when the Union begins, the Union's provinces when the nine provinces begin
+    p = f["properties"]
+    if p["end"] == 1910: p["end"] = D(1910, 5, 31)
+    if p["end"] == 1994: p["end"] = D(1994, 4, 27)
 F.sort(key=lambda f: (f["properties"]["z"], -f["properties"]["area"]))
 (ROOT / "geo/polities.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": F}, ensure_ascii=False, separators=(",", ":")))
 print(len(F), "polity outlines;", (ROOT / "geo/polities.geojson").stat().st_size // 1024, "KB")

@@ -27,7 +27,7 @@ const state = {
   mode: 'upto',
   cats: new Set(CATEGORIES.map(c => c.id)),
   showPeople: true,
-  ref: { borders: true, provinces: true, physical: true, places: true, poi: true },
+  ref: { regions: true, catchments: false, borders: true, provinces: true, physical: true, places: true, poi: true },
   sound: false,
   selected: null,
 };
@@ -159,6 +159,7 @@ async function loadGeo() {
   try { out.sea = await getJSON('geo/sea.geojson'); } catch { out.sea = null; }               // depth, currents, oceans (D30)
   try { out.mountains = await getJSON('geo/mountains.geojson'); } catch { out.mountains = null; } // ranges and peaks (D33)
   try { out.water = await getJSON('geo/water.geojson'); } catch { out.water = null; }         // flood outlines (D31)
+  try { out.polities = await getJSON('geo/polities.geojson'); } catch { out.polities = null; } // historical regions (owner, 8 Dec 2026)
   return out;
 }
 
