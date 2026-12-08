@@ -1,0 +1,7 @@
+# Public-domain books read as sources for battles (name | URL). Fetched by fetch-texts.yml into branch texts-raw.
+viljoen-reminiscences.txt | https://www.gutenberg.org/ebooks/25049.txt.utf-8
+doyle-great-boer-war.txt | https://www.gutenberg.org/ebooks/3069.txt.utf-8
+maurice-official-history-v3.txt | https://archive.org/download/historyofwarinso03mauruoft/historyofwarinso03mauruoft_djvu.txt
+grant-official-history-v4.txt | https://archive.org/download/dli.ernet.3206/3206_djvu.txt
+times-history-v5.txt | https://archive.org/download/timeshistoryofwa05amer/timeshistoryofwa05amer_djvu.txt
+times-history-v4.txt | https://archive.org/download/timeshistoryofwa04amer/timeshistoryofwa04amer_djvu.txt
