@@ -262,7 +262,7 @@ export function openRecord(rec) {
   const altList = [...new Set([...(rec.alt_titles ?? []), ...(lang === 'af' ? [rec.title] : [])])].filter(a => a !== title);
   const alts = altList.length ? `<div class="hero-alt">${esc(t('panel.alt_titles'))}: ${altList.map(esc).join(' · ')}</div>` : '';
   const media = rec.kind === 'person' || rec.kind === 'appearance' ? null : ctx.getMedia?.(rec.id);
-  // a person's portrait: shown framed, never cropped as a background, labelled as painting, engraving or photograph and credited
+  // a person's portrait: a painting, drawing, engraving or caricature (never a photograph of a real person), framed, labelled and credited
   const portrait = rec.kind === 'person' ? ctx.getMedia?.(rec.id) : null;
 
   // key facts
