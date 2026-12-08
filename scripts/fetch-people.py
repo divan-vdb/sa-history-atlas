@@ -203,7 +203,7 @@ entities(allq)
 refs = set()
 for q in allq:
     e = ENT.get(q, {})
-    for p in ("P19", "P20", "P27", "P106", "P410", "P607", "P39", "P241", "P69", "P140", "P1196", "P509", "P119", "P166"):
+    for p in ("P19", "P20", "P27", "P106", "P410", "P607", "P39", "P241", "P69", "P140", "P1196", "P509", "P119", "P166", "P22", "P25", "P3373", "P40", "P26", "P551", "P1344"):
         for c in claim_vals(e, p):
             if isinstance(c["v"], dict) and c["v"].get("id"): refs.add(c["v"]["id"])
 entities(list(refs), props="labels|claims")
@@ -233,8 +233,15 @@ def intro(lang, title):
     return (pages[0].get("extract") or "")[:2500] if pages else None
 
 
+def full(lang, title):
+    if not title: return None
+    r = wp(lang, action="query", prop="extracts", explaintext=1, titles=title, redirects=1)
+    pages = r.get("query", {}).get("pages", [])
+    return (pages[0].get("extract") or "")[:120000] if pages else None
+
+
 rid_of = {m["qid"]: rid for rid, m in matched.items() if m["qid"]}
-with open(f"{OUT}/people.jsonl", "w") as f:
+with open(f"{OUT}/people.jsonl", "w") as f, open(f"{OUT}/articles.jsonl", "w") as arts:
     for rid, m in matched.items():
         if not m["qid"]: f.write(json.dumps({"record": rid, "asked": m["asked"], "qid": None}, ensure_ascii=False) + "\n")
     for n, q in enumerate(dict.fromkeys(allq)):
@@ -253,7 +260,13 @@ with open(f"{OUT}/people.jsonl", "w") as f:
                "citizen": lab_list(e, "P27"), "occupation": lab_list(e, "P106"), "rank": lab_list(e, "P410"),
                "wars": lab_list(e, "P607"), "positions": lab_list(e, "P39"), "branch": lab_list(e, "P241"),
                "awards": lab_list(e, "P166"), "cause_of_death": lab_list(e, "P509"), "manner_of_death": lab_list(e, "P1196"),
+               "father": lab_list(e, "P22"), "mother": lab_list(e, "P25"), "siblings": lab_list(e, "P3373"), "children": lab_list(e, "P40"),
+               "spouses": lab_list(e, "P26"), "residence": [place(c["v"]["id"]) for c in claim_vals(e, "P551") if isinstance(c["v"], dict)],
+               "participant_in": lab_list(e, "P1344"),
                "intro_en": intro("en", en_t), "intro_af": intro("af", af_t)}
+        # the whole article as research notes (never shown on the atlas), for the people the atlas covers in depth
+        if row["record"] or any(k in v for v in row["via"] for k in ("Boer", "Voortrekker", "Volksraad", "President", "asked:", "Zulu", "Boeregeneraals", "First Boer War")):
+            arts.write(json.dumps({"qid": q, "en": en_t, "af": af_t, "text_en": full("en", en_t), "text_af": full("af", af_t)}, ensure_ascii=False) + "\n")
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
         if n % 100 == 0: log(n, "written")
 log("done:", len(matched), "atlas people,", sum(1 for m in matched.values() if m["qid"]), "matched;", len(found), "found by SPARQL")
