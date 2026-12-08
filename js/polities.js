@@ -3,8 +3,11 @@
 // scrolls the timeline across an incident, the region it happened in lights up; it fades again as the
 // viewer moves on. Outlines come from geo/polities.geojson (scripts/build-polities.py) and are approximate.
 
+import * as maplibregl from '../vendor/maplibre-gl/maplibre-gl.mjs';
+
 let map = null;
 let features = [];            // { id, group, start, end, z, area, bbox, rings, props }
+const byId = new Map();
 let lastKey = '';
 let lang = 'en';
 
@@ -25,6 +28,7 @@ export function initPolities(m, fc, opts = {}) {
     for (const poly of polys) for (const [x, y] of poly[0]) { if (x < minx) minx = x; if (x > maxx) maxx = x; if (y < miny) miny = y; if (y > maxy) maxy = y; }
     return { id: p.id, group: p.group, start: p.start, end: p.end, z: p.z ?? 0, area: p.area, bbox: [minx, miny, maxx, maxy], polys, props: p };
   });
+  for (const f of features) byId.set(f.id, f);
   // the outlines go under the towns, records and battle plans, above the board and its rivers
   const before = ['trees', 'places-5', 'rec-pulse'].find(id => map.getLayer(id));
   map.addSource('polities', { type: 'geojson', data: fc, tolerance: 0.6 });
@@ -48,21 +52,51 @@ export function initPolities(m, fc, opts = {}) {
   const labelBefore = ['rec-labels-2', 'rec-pulse'].find(id => map.getLayer(id));
   // Headings in the old atlas manner: big, letter-spaced, under the markers. The large regions are always
   // named (owner: "those indications and headlines and headings need to be prominent"); small ones make way.
+  // owner, 8 Dec 2026: every state with its name and DATES
+  const nameAndDates = ['format',
+    ['upcase', ['get', 'label']], { 'font-scale': 1, 'text-font': ['literal', ['Open Sans Semibold']] },
+    '\n', {},
+    ['get', 'dates'], { 'font-scale': 0.72, 'text-font': ['literal', ['Open Sans Semibold']] }];
   const textField = ['format',
     ['upcase', ['get', 'label']], { 'font-scale': 1, 'text-font': ['literal', ['Open Sans Semibold']] },
     '\n', {},
-    ['get', 'sub'], { 'font-scale': 0.6, 'text-font': ['literal', ['Open Sans Italic']] }];
+    ['get', 'dates'], { 'font-scale': 0.72, 'text-font': ['literal', ['Open Sans Semibold']] },
+    '\n', {},
+    ['get', 'sub'], { 'font-scale': 0.56, 'text-font': ['literal', ['Open Sans Italic']] }];
   const sizeExpr = ['interpolate', ['linear'], ['zoom'], 3.5, ['*', 12, ['get', 'scale']], 6, ['*', 18, ['get', 'scale']], 9, ['*', 22, ['get', 'scale']]];
   const paint = { 'text-color': ['get', 'ink'], 'text-halo-color': 'rgba(250,244,228,0.88)', 'text-halo-width': 2, 'text-halo-blur': 0.5,
     'text-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0.92, 5, 0.85, 6.5, 0.7, LABEL_MAX_ZOOM - 1, 0.6, LABEL_MAX_ZOOM, 0] };
   const layout = { 'text-field': textField, 'text-font': ['Open Sans Semibold'], 'text-size': sizeExpr, 'text-letter-spacing': 0.14,
     'text-max-width': 14, 'text-line-height': 1.25, 'text-pitch-alignment': 'viewport', 'symbol-sort-key': ['get', 'sort'] };
   map.addLayer({ id: 'polity-labels', type: 'symbol', source: 'polity-labels', maxzoom: LABEL_MAX_ZOOM, filter: ['==', ['get', 'major'], true],
-    layout: { ...layout, 'text-field': ['step', ['zoom'], ['format', ['upcase', ['get', 'label']], {}], 5, textField],
+    layout: { ...layout, 'text-field': ['step', ['zoom'], nameAndDates, 5, textField],
       'text-allow-overlap': false, 'text-ignore-placement': true, 'text-padding': 2 },
     paint: { ...paint, 'text-halo-width': 1.6 } });   // on top, so placed first: the big regions are always named
   map.addLayer({ id: 'polity-labels-minor', type: 'symbol', source: 'polity-labels', minzoom: 5.2, maxzoom: LABEL_MAX_ZOOM, filter: ['!=', ['get', 'major'], true],
-    layout: { ...layout, 'text-padding': 4 }, paint }, labelBefore);
+    layout: { ...layout, 'text-field': ['step', ['zoom'], nameAndDates, 6.5, textField], 'text-padding': 4 }, paint }, labelBefore);
+  // a marker at each state's capital: click for its name, dates and the source
+  map.addSource('polity-caps', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+  map.addLayer({ id: 'polity-caps', type: 'circle', source: 'polity-caps', minzoom: 4.2,
+    paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4.2, 3.2, 8, 5.5], 'circle-color': ['get', 'color'],
+      'circle-stroke-color': '#fbf3dc', 'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 4.2, 1.4, 8, 2.2], 'circle-pitch-alignment': 'map' } }, labelBefore);
+  map.addLayer({ id: 'polity-caps-ring', type: 'circle', source: 'polity-caps', minzoom: 4.2,
+    paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 4.2, 6, 8, 9.5], 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': ['get', 'ink'],
+      'circle-stroke-width': 1.2, 'circle-stroke-opacity': 0.8, 'circle-pitch-alignment': 'map' } }, labelBefore);
+  map.addLayer({ id: 'polity-caps-label', type: 'symbol', source: 'polity-caps', minzoom: 6.2,
+    layout: { 'text-field': ['get', 'cap'], 'text-font': ['Open Sans Italic'], 'text-size': 11, 'text-anchor': 'top', 'text-offset': [0, 0.9], 'text-optional': true, 'text-max-width': 12 },
+    paint: { 'text-color': ['get', 'ink'], 'text-halo-color': 'rgba(250,244,228,0.9)', 'text-halo-width': 1.4 } }, labelBefore);
+  map.on('click', 'polity-caps', (e) => {
+    const f = e.features?.[0]; if (!f) return;
+    const p = byId.get(f.properties.id)?.props; if (!p) return;
+    const af = lang === 'af';
+    const esc = (x) => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const note = af ? p.note_af : p.note;
+    new maplibregl.Popup({ closeButton: true, maxWidth: '300px', className: 'polity-pop' }).setLngLat(f.geometry.coordinates)
+      .setHTML(`<b>${esc(af ? p.name_af : p.name)}</b><div class="pp-dates">${esc(af ? p.dates_af : p.dates)}</div><div class="pp-sub">${esc(af ? p.sub_af : p.sub)}</div>${note ? `<p>${esc(note)}</p>` : ''}<div class="pp-cap">${af ? 'Hoofstad' : 'Capital'}: ${esc(af ? p.cap_af : p.cap)}</div>${(p.src ?? []).map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(decodeURIComponent(u.split('/wiki/')[1] ?? u).replace(/_/g, ' '))} ↗</a>`).join('<br>')}<div class="pp-approx">${af ? 'Grense by benadering.' : 'Borders approximate.'}</div>`)
+      .addTo(map);
+  });
+  map.on('mouseenter', 'polity-caps', () => { map.getCanvas().style.cursor = 'pointer'; });
+  map.on('mouseleave', 'polity-caps', () => { map.getCanvas().style.cursor = ''; });
 }
 
 const ink = (hex) => {   // the polity colour, darkened for text
@@ -133,16 +167,22 @@ export function updatePolities(y, active = [], sel = null, language = lang) {
     const p = f.props;
     const big = LABEL_ONLY(f) ? 1.3 : p.area > 8 ? 1.15 : p.area > 2 ? 1 : p.area > 0.6 ? 0.85 : 0.72;
     return { type: 'Feature', geometry: { type: 'Point', coordinates: [p.lx, p.ly] },
-      properties: { id: p.id, label: af ? p.name_af : p.name, sub: af ? p.sub_af : p.sub, ink: ink(p.color), scale: big * (hl.has(p.id) ? 1.12 : 1),
+      properties: { id: p.id, label: af ? p.name_af : p.name, dates: af ? p.dates_af : p.dates, sub: af ? p.sub_af : p.sub, ink: ink(p.color), scale: big * (hl.has(p.id) ? 1.12 : 1),
         major: (p.z ?? 0) <= 0 && (p.area >= 1.4 || LABEL_ONLY(f)),
         sort: LABEL_ONLY(f) ? -1000 : (hl.get(p.id) ? -100 * hl.get(p.id) : 0) - p.area } };
   });
   map.getSource('polity-labels').setData({ type: 'FeatureCollection', features: labels });
+  const seen = new Set();
+  const caps = live.filter(f => f.props.cx != null && !f.group.startsWith('prov-')).filter(f => {
+    const k = `${f.props.cx},${f.props.cy}`; if (seen.has(k)) return false; seen.add(k); return true; })
+    .map(f => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [f.props.cx, f.props.cy] },
+      properties: { id: f.id, cap: af ? f.props.cap_af : f.props.cap, color: f.props.color, ink: ink(f.props.color) } }));
+  map.getSource('polity-caps')?.setData({ type: 'FeatureCollection', features: caps });
 }
 
 export function setPolitiesVisible(on) {
   if (!map) return;
-  for (const id of ['polity-fill', 'polity-line', 'polity-labels', 'polity-labels-minor']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+  for (const id of ['polity-fill', 'polity-line', 'polity-labels', 'polity-labels-minor', 'polity-caps', 'polity-caps-ring', 'polity-caps-label']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
 }
 
 /** For the record card: the region a record's place belonged to at its date. */

@@ -756,3 +756,13 @@ figure.portrait { margin: 0 0 14px; display: grid; grid-template-columns: 132px 
 figure.portrait img { width: 132px; height: auto; max-height: 180px; object-fit: contain; background: #1b150d; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.35); }
 figure.portrait figcaption { font-size: 12.5px; line-height: 1.45; color: var(--parch-dim); }
 figure.portrait figcaption b { color: var(--parch-2); letter-spacing: 0.06em; }
+
+/* the popup of a state's capital marker (owner, 8 Dec 2026) */
+.polity-pop .maplibregl-popup-content { background: #f8f0db; color: #2b2112; font: 13px/1.4 var(--font-sans); border-radius: 3px; padding: 10px 14px 10px 12px; }
+.polity-pop b { font-size: 14.5px; letter-spacing: 0.04em; }
+.polity-pop .pp-dates { font-weight: 600; margin: 2px 0 4px; }
+.polity-pop .pp-sub { font-style: italic; color: #5a4a2e; }
+.polity-pop p { margin: 6px 0; }
+.polity-pop .pp-cap { margin: 6px 0 4px; }
+.polity-pop a { color: #7a3d14; }
+.polity-pop .pp-approx { margin-top: 6px; font-size: 11.5px; color: #7a6a4e; }
