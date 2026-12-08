@@ -441,7 +441,7 @@ async function boot() {
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
   // links inside card text (Wikipedia-style): every record, storyline, point of interest and town by name
-  { let aliases = {}; try { aliases = await getJSON('data/link-aliases.json'); } catch { /* none */ }
+  { let aliases = {}; try { aliases = await getJSON('data/links/aliases.json'); } catch { /* none */ }
     const ld = mapView.linkData(), recs = new Map();
     for (const r of [...db.records, ...db.byId.values(), ...db.people.values()]) if (r?.id) recs.set(r.id, r);
     buildLinkIndex({ records: [...recs.values()], stories: db.stories, pois: ld.pois, towns: ld.towns, aliases }); }

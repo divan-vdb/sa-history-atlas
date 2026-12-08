@@ -6,7 +6,7 @@
 // Names come from the data itself: titles, alternative titles and Afrikaans titles, both halves of titles such as
 // "Battle of Blood River / Ncome", a person's first and last name without the middle names, a surname or a battle's
 // place when only one record carries it, plus a short list of topics that have no record of their own but a
-// storyline or a main record (data/link-aliases.json, e.g. "Great Trek" → the Great Trek storyline).
+// storyline or a main record (data/links/aliases.json, e.g. "Great Trek" → the Great Trek storyline).
 
 let RX = null;                 // one regular expression over every name, longest first
 const TARGET = new Map();      // name → { t: 'rec' | 'story' | 'poi' | 'town', id }
