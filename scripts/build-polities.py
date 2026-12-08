@@ -1,0 +1,276 @@
+#!/usr/bin/env python3
+"""geo/polities.geojson: the historical regions of southern Africa, one outline per polity per period
+(owner, 8 Dec 2026: "the map must be consistent in terms of the regions and the dates").
+
+Outlines are built from real geography wherever a historical border followed it: the coast and today's
+international borders and provinces (geo/base.topo.json, Natural Earth) and the Orange, Vaal, Tugela, Kei and
+Pongola rivers. Frontiers that ran across country (the VOC's expanding eastern and northern limits, the
+Fish and Keiskamma rivers, the Buffalo, the Transvaal's western border, Griqualand East and West, Tongaland,
+Stellaland, Goshen, the Nieuwe Republiek) are drawn by hand from town positions and river courses, and every
+feature says so: these are approximate outlines of claimed or ruled territory, not surveyed borders.
+Inside lands claimed by the Boer republics, African kingdoms such as the Pedi and Venda kept their
+independence for decades; they are drawn on top.
+
+  python3 scripts/build-polities.py      → geo/polities.geojson
+"""
+import json
+from pathlib import Path
+from shapely.geometry import shape, mapping, Polygon, MultiPolygon, LineString, Point
+from shapely.ops import unary_union, linemerge
+from shapely.ops import polylabel
+
+ROOT = Path(__file__).resolve().parent.parent
+topo = json.load(open(ROOT / "geo/base.topo.json"))
+TR = topo.get("transform")
+ARCS = []
+for a in topo["arcs"]:
+    x = y = 0; pts = []
+    for p in a:
+        if TR: x += p[0]; y += p[1]; pts.append((x * TR["scale"][0] + TR["translate"][0], y * TR["scale"][1] + TR["translate"][1]))
+        else: pts.append(tuple(p))
+    ARCS.append(pts)
+
+
+def _line(ids):
+    out = []
+    for i in ids:
+        pts = ARCS[i] if i >= 0 else ARCS[~i][::-1]
+        out.extend(pts if not out else pts[1:])
+    return out
+
+
+def topo_geoms(name):
+    out = []
+    for g in topo["objects"][name]["geometries"]:
+        t = g["type"]; props = g.get("properties") or {}
+        if t == "Polygon": geom = Polygon(_line(g["arcs"][0]), [_line(r) for r in g["arcs"][1:]])
+        elif t == "MultiPolygon": geom = MultiPolygon([Polygon(_line(p[0]), [_line(r) for r in p[1:]]) for p in g["arcs"]])
+        elif t == "LineString": geom = LineString(_line(g["arcs"]))
+        elif t == "MultiLineString": geom = unary_union([LineString(_line(a)) for a in g["arcs"]])
+        else: continue
+        out.append((props, geom.buffer(0) if geom.geom_type.endswith("Polygon") else geom))
+    return out
+
+
+PROV = {p.get("name") or p.get("name_en"): g for p, g in topo_geoms("provinces")}
+CTRY = {p.get("name") or p.get("name_en"): g for p, g in topo_geoms("countries")}
+NEIGH = {p.get("name") or p.get("name_en"): g for p, g in topo_geoms("neighbours")}
+RIV = {}
+for p, g in topo_geoms("rivers"):
+    RIV.setdefault(p["name_en"], []).append(g)
+def _merge(v):
+    u = unary_union(v)
+    return linemerge(u) if u.geom_type == "MultiLineString" else u
+RIV = {k: _merge(v) for k, v in RIV.items()}
+
+U = lambda *gs: unary_union([g for g in gs if g is not None and not g.is_empty])
+P = lambda pts: Polygon(pts).buffer(0)
+
+SA = CTRY["South Africa"]; LS = CTRY["Lesotho"]; SZ = CTRY["Eswatini"]
+MZ, BW, NA, ZW = NEIGH["Mozambique"], NEIGH["Botswana"], NEIGH["Namibia"], NEIGH["Zimbabwe"]
+WC, EC, NC, FS = PROV["Western Cape"], PROV["Eastern Cape"], PROV["Northern Cape"], PROV["Free State"]
+KZN, GP, LP, MP, NW = PROV["KwaZulu-Natal"], PROV["Gauteng"], PROV["Limpopo"], PROV["Mpumalanga"], PROV["North West"]
+
+
+def longest(g):
+    return max(g.geoms, key=lambda x: x.length) if g.geom_type == "MultiLineString" else g
+
+
+def side_of(line_pts, far_pts):
+    """Polygon made of a boundary line and points beyond it (the side to cut away or keep)."""
+    return P(list(line_pts) + list(far_pts))
+
+
+# ---- the Orange: everything north of it (from the mouth to the Lesotho border)
+orange = longest(RIV["Orange River"])
+o = list(orange.coords)
+if o[0][0] > o[-1][0]: o = o[::-1]            # west (mouth) → east
+NORTH_OF_ORANGE = side_of(o, [(o[-1][0], -20.0), (10.0, -20.0), (10.0, o[0][1])])
+
+# ---- the Tugela, mouth → its confluence with the Buffalo (about 30.84 E, 28.73 S)
+tug = longest(RIV["Tugela River"])
+t = list(tug.coords)
+if t[0][0] < t[-1][0]: t = t[::-1]            # east (mouth) → west
+ci = min(range(len(t)), key=lambda i: (t[i][0] - 30.84) ** 2 + (t[i][1] + 28.73) ** 2)
+TUGELA_LOWER = t[:ci + 1]
+BUFFALO = [(30.84, -28.73), (30.53, -28.35), (30.42, -28.10), (30.25, -27.85), (30.05, -27.60), (29.95, -27.40)]
+ZULU_SIDE = side_of(TUGELA_LOWER + BUFFALO[1:], [(29.95, -26.6), (33.5, -26.6), (33.5, t[0][1] - 0.4), (t[0][0] + 0.4, t[0][1] - 0.4)])
+
+# ---- the Great Kei, mouth → upper course, then on to the Lesotho border near the Orange
+kei = longest(RIV["Great Kei River"])
+k = list(kei.coords)
+if k[0][0] < k[-1][0]: k = k[::-1]            # east (mouth) → west (upper course)
+KEI_LINE = k + [(27.05, -31.40), (27.00, -30.65)]
+EAST_OF_KEI = side_of(KEI_LINE, [(27.00, -29.0), (33.0, -29.0), (33.0, k[0][1] - 1.0), (k[0][0] + 0.5, k[0][1] - 1.0)])
+
+# hand-drawn frontier lines (lon, lat), from town positions and river courses
+FISH = [(27.13, -33.49), (26.75, -33.25), (26.35, -33.00), (26.00, -32.85), (25.81, -32.74), (25.70, -32.40), (25.62, -32.17), (25.55, -31.75), (25.50, -31.50)]
+KEISKAMMA_1847 = [(27.49, -33.28), (27.30, -32.95), (27.15, -32.68), (27.00, -32.40), (26.95, -31.90), (26.80, -31.20), (26.71, -30.69)]
+EAST_OF_FISH = side_of(FISH, [(25.50, -29.5), (33.0, -29.5), (33.0, -34.5), (27.13, -34.5)])
+EAST_OF_KEISKAMMA = side_of(KEISKAMMA_1847, [(26.71, -29.5), (33.0, -29.5), (33.0, -34.5), (27.49, -34.5)])
+MBASHE = [(28.90, -32.25), (28.60, -31.85), (28.30, -31.40), (28.10, -31.00), (27.85, -30.55)]
+EAST_OF_MBASHE = side_of(MBASHE, [(27.85, -29.0), (33.0, -29.0), (33.0, -33.5), (28.90, -33.5)])
+# the Transvaal's western border with Stellaland, Goshen, British Bechuanaland and Griqualand West
+ZAR_WEST = [(25.00, -27.95), (25.15, -27.20), (25.35, -26.70), (25.55, -26.30), (25.75, -25.85), (25.80, -25.40), (25.85, -24.60)]
+WEST_OF_ZAR = side_of(ZAR_WEST, [(25.85, -20.0), (15.0, -20.0), (15.0, -27.95)])
+
+CAPE_ALL = U(WC, EC, NC)
+CAPE_S_ORANGE = CAPE_ALL.difference(NORTH_OF_ORANGE)
+
+# VOC and early British stages, clipped to the land
+V1 = P([(18.30, -33.80), (18.62, -33.76), (18.74, -33.95), (18.66, -34.45), (18.20, -34.45), (18.20, -33.80)])
+V2 = P([(17.80, -32.70), (18.35, -32.75), (18.90, -32.85), (19.20, -33.15), (19.35, -33.45), (19.25, -33.75), (19.45, -34.10), (19.40, -34.70), (17.80, -34.70)])
+V3 = P([(17.60, -31.20), (18.30, -31.40), (19.30, -31.30), (19.90, -31.90), (20.80, -32.60), (22.20, -33.10), (23.50, -33.20), (24.30, -33.50), (24.60, -33.70), (25.00, -33.90), (25.10, -34.80), (17.60, -34.80)])
+V4 = P([(15.0, -29.68), (17.05, -29.68), (18.00, -29.80), (19.50, -30.80), (21.00, -31.40), (22.50, -31.60), (24.00, -31.40), (24.90, -30.80), (25.50, -31.50)] + FISH[::-1] + [(27.13, -35.0), (15.0, -35.0)])
+V5 = P([(15.0, -29.68), (17.05, -29.68), (18.50, -29.90), (20.00, -30.60), (21.50, -30.60), (23.00, -30.30), (24.20, -30.00), (25.20, -30.55), (26.00, -30.60), (26.50, -31.50), (26.30, -32.30), (26.60, -32.90), (27.13, -33.49), (27.13, -35.0), (15.0, -35.0)])
+GE = SA.intersection(P([(28.30, -30.20), (29.20, -29.85), (29.95, -30.00), (30.05, -30.50), (29.50, -30.95), (28.90, -31.10), (28.30, -30.80)]))
+PONDO = SA.intersection(P([(29.00, -31.75), (29.30, -31.20), (29.60, -30.95), (30.00, -30.95), (30.25, -31.10), (30.60, -31.20), (29.60, -32.40), (29.00, -32.10)])).difference(GE)
+GW = SA.intersection(NORTH_OF_ORANGE).intersection(P([(22.40, -27.95), (23.50, -27.85), (24.60, -27.80), (24.98, -27.95), (25.40, -28.40), (25.60, -29.70), (22.40, -29.90)])).difference(FS)
+BB = SA.intersection(P([(20.00, -24.60), (25.90, -24.60), (25.90, -28.00), (24.98, -27.95), (24.60, -27.80), (23.50, -27.85), (22.00, -27.95), (22.00, -26.50), (20.00, -26.50)])).intersection(WEST_OF_ZAR).difference(GW)
+GORDONIA = SA.intersection(NORTH_OF_ORANGE).difference(GW).difference(BB).difference(FS).intersection(WEST_OF_ZAR).intersection(P([(15, -20), (23.0, -20), (23.0, -30.5), (15, -30.5)]))
+TRANSKEI_ALL = EC.intersection(EAST_OF_KEI)
+KAFFRARIA = EC.intersection(EAST_OF_KEISKAMMA).difference(EAST_OF_KEI)
+XHOSA_PRE1847 = EC.intersection(EAST_OF_FISH).difference(EAST_OF_MBASHE).difference(P([(26.4, -29.0), (33.0, -29.0), (33.0, -31.3), (26.4, -31.3)]))
+TRANSKEI_W = TRANSKEI_ALL.difference(GE).difference(PONDO)
+
+UTRECHT = KZN.intersection(P([(29.90, -27.45), (30.60, -27.40), (30.75, -27.90), (30.50, -28.10), (30.10, -28.00), (29.95, -27.75)]))
+VRYHEID = KZN.intersection(P([(30.55, -27.30), (31.30, -27.20), (31.50, -27.70), (31.25, -28.40), (30.75, -28.45), (30.50, -28.05)])).difference(UTRECHT)
+TONGALAND = KZN.intersection(P([(31.95, -26.80), (33.20, -26.80), (33.20, -27.90), (32.40, -28.05), (32.00, -27.55), (31.95, -27.10)]))
+ZULU_ALL = KZN.intersection(ZULU_SIDE)
+ZULU_KINGDOM = ZULU_ALL.difference(UTRECHT).difference(TONGALAND)
+NATAL_1843 = KZN.difference(ZULU_SIDE).difference(GE)
+ZAR_CORE = U(GP, LP, MP, NW).difference(WEST_OF_ZAR)
+STELLALAND = SA.intersection(P([(24.20, -26.45), (25.20, -26.45), (25.25, -27.30), (24.60, -27.65), (24.10, -27.20)])).intersection(WEST_OF_ZAR)
+GOSHEN = SA.intersection(P([(25.35, -25.65), (25.85, -25.65), (25.85, -26.15), (25.30, -26.10)]))
+PEDI = SA.intersection(P([(29.60, -24.40), (30.30, -24.30), (30.40, -24.90), (29.90, -25.20), (29.50, -24.90)]))
+VENDA = SA.intersection(P([(29.80, -22.50), (31.00, -22.40), (31.20, -23.00), (30.50, -23.40), (29.80, -23.20)]))
+
+PHILIPPOLIS = FS.intersection(P([(24.75, -29.85), (25.75, -29.75), (26.05, -30.10), (25.70, -30.55), (24.85, -30.45)])).union(NC.intersection(P([(24.75, -29.85), (25.30, -29.85), (25.30, -30.45), (24.85, -30.45)])))
+THABANCHU = FS.intersection(P([(26.55, -29.05), (27.05, -29.00), (27.15, -29.35), (26.75, -29.45), (26.50, -29.30)]))
+NDEBELE = SA.intersection(P([(25.30, -24.90), (26.80, -24.90), (27.40, -25.60), (27.00, -26.40), (25.70, -26.40), (25.20, -25.80)]))
+C = {  # palette: British (rose), Boer republics (ochre), Griqua (mauve), African kingdoms (green), Portuguese (violet), German (grey)
+    "british": "#b5524a", "dutch": "#b0703c", "boer": "#c9922e", "griqua": "#9a5b86", "african": "#4f8a5b",
+    "portuguese": "#7c5fa8", "german": "#7a7a72", "union": "#8a6d4a", "modern": "#6b7f8c",
+}
+WP = "https://en.wikipedia.org/wiki/"
+F = []
+
+
+def add(pid, name, name_af, start, end, geom, kind, sub, sub_af, src, note="", note_af="", group=None, z=0, label=None):
+    if geom is None or geom.is_empty: return
+    geom = geom.buffer(0).simplify(0.01, preserve_topology=True)
+    if geom.geom_type == "Polygon": parts = [geom]
+    else: parts = [g for g in geom.geoms if g.geom_type == "Polygon"]
+    main = max(parts, key=lambda g: g.area)
+    lp = Point(label) if label else polylabel(main, tolerance=0.01)
+    rnd = lambda c: [rnd(x) for x in c] if isinstance(c[0], (list, tuple)) else [round(c[0], 4), round(c[1], 4)]
+    gj = mapping(geom)
+    F.append({"type": "Feature", "properties": {
+        "id": pid, "group": group or pid.split("-")[0], "name": name, "name_af": name_af, "start": start, "end": end,
+        "kind": kind, "color": C[kind], "sub": sub, "sub_af": sub_af, "note": note, "note_af": note_af, "src": src, "z": z,
+        "lx": round(lp.x, 4), "ly": round(lp.y, 4), "area": round(geom.area, 3), "approx": True},
+        "geometry": {"type": gj["type"], "coordinates": rnd(gj["coordinates"])}})
+
+
+SRC_CAPE = [WP + "Dutch_Cape_Colony", WP + "Cape_Colony"]
+add("cape-1652", "Cape Colony", "Kaapkolonie", 1652, 1679, CAPE_ALL.intersection(V1), "dutch", "Dutch (VOC) refreshment station from 1652", "Nederlandse (VOC-) verversingspos vanaf 1652", SRC_CAPE, "The fort, gardens and first free-burgher farms on the Cape Peninsula.", "Die fort, tuine en eerste vryburgerplase op die Kaapse Skiereiland.", "cape")
+add("cape-1679", "Cape Colony", "Kaapkolonie", 1679, 1745, CAPE_ALL.intersection(U(V1, V2)), "dutch", "Dutch (VOC) colony 1652–1795", "Nederlandse (VOC-) kolonie 1652–1795", SRC_CAPE, "Settlement spreads to Stellenbosch (1679), Drakenstein and the Land of Waveren (Tulbagh).", "Vestiging versprei na Stellenbosch (1679), Drakenstein en die Land van Waveren (Tulbagh).", "cape")
+add("cape-1745", "Cape Colony", "Kaapkolonie", 1745, 1778, CAPE_ALL.intersection(V3), "dutch", "Dutch (VOC) colony 1652–1795", "Nederlandse (VOC-) kolonie 1652–1795", SRC_CAPE, "Swellendam becomes the third district (1745); trekboers move beyond the Company's limits.", "Swellendam word die derde distrik (1745); trekboere trek verby die Kompanjie se grense.", "cape")
+add("cape-1778", "Cape Colony", "Kaapkolonie", 1778, 1795, CAPE_ALL.intersection(V4), "dutch", "Dutch (VOC) colony 1652–1795 · eastern border at the Fish River", "Nederlandse (VOC-) kolonie 1652–1795 · oosgrens by die Visrivier", SRC_CAPE, "Governor van Plettenberg fixes the frontier at the Great Fish River (1778–1780); Graaff-Reinet is founded in 1786.", "Goewerneur Van Plettenberg stel die grens by die Groot-Visrivier vas (1778–1780); Graaff-Reinet word in 1786 gestig.", "cape")
+add("cape-1795", "Cape Colony", "Kaapkolonie", 1795, 1803, CAPE_ALL.intersection(V4), "british", "First British occupation 1795–1803 · Dutch (VOC) 1652–1795", "Eerste Britse besetting 1795–1803 · Nederlands (VOC) 1652–1795", SRC_CAPE, "", "", "cape")
+add("cape-1803", "Cape Colony", "Kaapkolonie", 1803, 1806, CAPE_ALL.intersection(V4), "dutch", "Batavian Republic 1803–1806", "Bataafse Republiek 1803–1806", SRC_CAPE, "Returned to the Dutch under the Treaty of Amiens.", "Ingevolge die Vrede van Amiens aan die Nederlanders teruggegee.", "cape")
+add("cape-1806", "Cape Colony", "Kaapkolonie", 1806, 1824, CAPE_ALL.intersection(V4), "british", "British rule from 1806 · Dutch (VOC) 1652–1795", "Britse bewind vanaf 1806 · Nederlands (VOC) 1652–1795", SRC_CAPE, "Taken again by Britain after Blaauwberg (1806); ceded by the Netherlands in 1814.", "Ná Blaauwberg (1806) weer deur Brittanje ingeneem; in 1814 deur Nederland afgestaan.", "cape")
+add("cape-1824", "Cape Colony", "Kaapkolonie", 1824, 1847, CAPE_ALL.intersection(V5), "british", "British rule from 1806 · Dutch (VOC) 1652–1795", "Britse bewind vanaf 1806 · Nederlands (VOC) 1652–1795", SRC_CAPE, "The northern frontier is pushed towards the Orange River.", "Die noordgrens word na die Oranjerivier toe geskuif.", "cape")
+add("cape-1847", "Cape Colony", "Kaapkolonie", 1847, 1866, CAPE_S_ORANGE.difference(EAST_OF_KEISKAMMA), "british", "British colony · northern border at the Orange (1847)", "Britse kolonie · noordgrens by die Oranje (1847)", SRC_CAPE, "", "", "cape")
+add("cape-1866", "Cape Colony", "Kaapkolonie", 1866, 1879, CAPE_S_ORANGE.difference(EAST_OF_KEI), "british", "British colony · British Kaffraria joined 1866", "Britse kolonie · Brits-Kaffrarië in 1866 ingelyf", SRC_CAPE, "", "", "cape")
+add("cape-1879", "Cape Colony", "Kaapkolonie", 1879, 1880, U(CAPE_S_ORANGE.difference(EAST_OF_KEI), GE), "british", "British colony · Griqualand East joined 1879", "Britse kolonie · Griekwaland-Oos in 1879 ingelyf", SRC_CAPE, "", "", "cape")
+add("cape-1880", "Cape Colony", "Kaapkolonie", 1880, 1885, U(CAPE_S_ORANGE.difference(EAST_OF_KEI), GE, GW), "british", "British colony · Griqualand West joined 1880", "Britse kolonie · Griekwaland-Wes in 1880 ingelyf", SRC_CAPE, "", "", "cape")
+add("cape-1885", "Cape Colony", "Kaapkolonie", 1885, 1890, U(CAPE_S_ORANGE.difference(EAST_OF_KEI), GE, GW, TRANSKEI_W), "british", "British colony · Transkei territories joined 1879–1885", "Britse kolonie · Transkei-gebiede 1879–1885 ingelyf", SRC_CAPE, "", "", "cape")
+add("cape-1890", "Cape Colony", "Kaapkolonie", 1890, 1894, U(CAPE_S_ORANGE.difference(EAST_OF_KEI), GE, GW, TRANSKEI_W, GORDONIA), "british", "British colony · Gordonia joined 1889–1891", "Britse kolonie · Gordonia 1889–1891 ingelyf", SRC_CAPE, "", "", "cape")
+add("cape-1894", "Cape Colony", "Kaapkolonie", 1894, 1895, U(CAPE_S_ORANGE, GE, GW, GORDONIA, PONDO), "british", "British colony · Pondoland annexed 1894", "Britse kolonie · Pondoland in 1894 geannekseer", SRC_CAPE, "", "", "cape")
+add("cape-1895", "Cape Colony", "Kaapkolonie", 1895, 1910, U(CAPE_ALL, BB, GW, GE), "british", "British colony 1806–1910 · British Bechuanaland joined 1895", "Britse kolonie 1806–1910 · Brits-Betsjoeanaland in 1895 ingelyf", SRC_CAPE, "", "", "cape")
+add("cape-1910", "Cape Province", "Kaapprovinsie", 1910, 1994, U(CAPE_ALL, BB, GW, GE), "union", "Province of the Union, then the Republic, 1910–1994", "Provinsie van die Unie, daarna die Republiek, 1910–1994", [WP + "Cape_Province"], "", "", "cape")
+
+add("xhosa-1700", "Xhosa kingdoms", "Xhosa-koninkryke", 1700, 1847, XHOSA_PRE1847, "african", "Rharhabe and Gcaleka chiefdoms · frontier wars 1779–1879", "Rharhabe- en Gcaleka-hoofskappe · grensoorloë 1779–1879", [WP + "Xhosa_Wars"], "The Zuurveld west of the Fish was contested until 1812; Queen Adelaide Province was annexed and given up in 1835–1836.", "Die Zuurveld wes van die Vis was tot 1812 betwis; Queen Adelaide-provinsie is in 1835–1836 geannekseer en prysgegee.", "xhosa")
+add("kaffraria-1847", "British Kaffraria", "Brits-Kaffrarië", 1847, 1866, KAFFRARIA, "british", "British crown colony 1847–1866 · joined the Cape 1866", "Britse kroonkolonie 1847–1866 · in 1866 by die Kaap ingelyf", [WP + "British_Kaffraria"], "Between the Keiskamma and the Great Kei rivers.", "Tussen die Keiskamma- en die Groot-Keirivier.", "kaffraria")
+add("transkei-1847", "Transkei chiefdoms", "Transkei-hoofskappe", 1847, 1885, TRANSKEI_W.difference(GE), "african", "Gcaleka, Thembu, Mfengu, Bomvana and Mpondomise · annexed to the Cape 1879–1885", "Gcaleka, Thembu, Mfengu, Bomvana en Mpondomise · 1879–1885 by die Kaap ingelyf", [WP + "Transkei"], "", "", "transkei")
+add("pondo-1800", "Mpondo kingdom", "Mpondo-koninkryk", 1800, 1894, PONDO, "african", "Independent until annexed to the Cape in 1894", "Onafhanklik tot 1894 by die Kaap geannekseer", [WP + "Pondoland"], "", "", "pondo")
+
+add("griquawest-1800", "Griqualand West", "Griekwaland-Wes", 1813, 1871, GW, "griqua", "Griqua polity (Waterboer) · British from 1871 · Cape 1880", "Griekwastaat (Waterboer) · Brits vanaf 1871 · Kaap 1880", [WP + "Griqualand_West", WP + "Griquatown"], "The Griqua centred on Klaarwater (Griquatown), renamed in 1813.", "Die Griekwas het om Klaarwater (Griekwastad), in 1813 herdoop, gesentreer.", "griquawest")
+add("griquawest-1871", "Griqualand West", "Griekwaland-Wes", 1871, 1880, GW, "british", "British territory from 27 Oct 1871 · crown colony 1873 · Cape 1880", "Brits gebied vanaf 27 Okt 1871 · kroonkolonie 1873 · Kaap 1880", [WP + "Griqualand_West"], "Proclaimed British after the diamond discoveries; capital Kimberley.", "Ná die diamantvondse tot Brits gebied verklaar; hoofstad Kimberley.", "griquawest")
+add("griquaeast-1862", "Griqualand East", "Griekwaland-Oos", 1862, 1874, GE, "griqua", "Griqua polity (Adam Kok III) 1860s–1874 · annexed 1874–1879", "Griekwastaat (Adam Kok III) 1860's–1874 · 1874–1879 geannekseer", [WP + "Griqualand_East"], "Settled by Adam Kok III's people after their trek over the Drakensberg; capital Kokstad.", "Deur Adam Kok III se mense gevestig ná hul trek oor die Drakensberg; hoofstad Kokstad.", "griquaeast")
+add("griquaeast-1874", "Griqualand East", "Griekwaland-Oos", 1874, 1879, GE, "british", "British-ruled from 1874 · joined the Cape 1879", "Brits-beheer vanaf 1874 · in 1879 by die Kaap ingelyf", [WP + "Griqualand_East"], "", "", "griquaeast")
+
+add("bechuana-1800", "Tswana territories", "Tswana-gebiede", 1800, 1882, U(BB, BW), "african", "Rolong, Tlhaping, Ngwaketse, Kwena, Ngwato and other chiefdoms", "Rolong-, Tlhaping-, Ngwaketse-, Kwena-, Ngwato- en ander hoofskappe", [WP + "Bechuanaland_Protectorate", WP + "British_Bechuanaland"], "", "", "bechuana")
+add("bechuana-1882", "Tswana territories", "Tswana-gebiede", 1882, 1885, U(BB, BW).difference(STELLALAND).difference(GOSHEN), "african", "Tswana chiefdoms · Boer republics of Stellaland and Goshen 1882–1885", "Tswana-hoofskappe · Boererepublieke Stellaland en Goosen 1882–1885", [WP + "British_Bechuanaland"], "", "", "bechuana")
+add("stellaland-1882", "Stellaland", "Stellaland", 1882, 1885, STELLALAND, "boer", "Boer republic 1882–1885 · capital Vryburg", "Boererepubliek 1882–1885 · hoofstad Vryburg", [WP + "Stellaland"], "", "", "stellaland", z=2)
+add("goshen-1882", "Goshen", "Goosen", 1882, 1885, GOSHEN, "boer", "Boer republic 1882–1885 · Rooigrond", "Boererepubliek 1882–1885 · Rooigrond", [WP + "Land_Goshen"], "", "", "goshen", z=2)
+add("britbechuana-1885", "British Bechuanaland", "Brits-Betsjoeanaland", 1885, 1895, BB, "british", "British crown colony 30 Sep 1885 – 16 Nov 1895 · then Cape", "Britse kroonkolonie 30 Sep 1885 – 16 Nov 1895 · daarna Kaap", [WP + "British_Bechuanaland"], "South of the Molopo; Vryburg and Mafeking.", "Suid van die Molopo; Vryburg en Mafeking.", "britbechuana")
+add("bechuanaprot-1885", "Bechuanaland Protectorate", "Betsjoeanaland-protektoraat", 1885, 1966, BW, "british", "British protectorate 31 Mar 1885 – 1966", "Britse protektoraat 31 Mrt 1885 – 1966", [WP + "Bechuanaland_Protectorate"], "", "", "bechuanaprot")
+add("botswana-1966", "Botswana", "Botswana", 1966, 2100, BW, "modern", "Independent from 30 September 1966", "Onafhanklik vanaf 30 September 1966", [WP + "Botswana"], "", "", "botswana")
+
+add("transorangia-1836", "Transorangia", "Transoranje", 1836, 1848, FS.difference(PHILIPPOLIS).difference(THABANCHU), "boer", "Trekboer, Voortrekker, Griqua, Basotho and Rolong lands · Sovereignty 1848", "Trekboer-, Voortrekker-, Griekwa-, Basotho- en Rolong-gebiede · Soewereiniteit 1848", [WP + "Orange_River_Sovereignty"], "No single government: Winburg (1837) and other Voortrekker communities beside African and Griqua polities.", "Geen enkele regering nie: Winburg (1837) en ander Voortrekker-gemeenskappe langs Afrika- en Griekwastate.", "ofs")
+add("philippolis-1826", "Philippolis Griqua", "Philippolis-Griekwas", 1826, 1861, PHILIPPOLIS, "griqua", "Griqua captaincy of Adam Kok II and III 1826–1861 · trek to Griqualand East", "Griekwa-kapteinskap van Adam Kok II en III 1826–1861 · trek na Griekwaland-Oos", [WP + "Philippolis", WP + "Adam_Kok_III"], "", "", "philippolis", z=2)
+add("thabanchu-1833", "Barolong of Thaba Nchu", "Barolong van Thaba Nchu", 1833, 1884, THABANCHU, "african", "Seleka-Rolong under Moroka from 1833 · annexed by the Free State 1884", "Seleka-Rolong onder Moroka vanaf 1833 · 1884 deur die Vrystaat geannekseer", [WP + "Thaba_Nchu"], "", "", "thabanchu", z=2)
+add("ofs-1848", "Orange River Sovereignty", "Oranjeriviersoewereiniteit", 1848, 1854, FS, "british", "British 1848–1854 · Bloemfontein Convention 1854", "Brits 1848–1854 · Bloemfontein-konvensie 1854", [WP + "Orange_River_Sovereignty"], "Boundaries with the Basotho were disputed; the outline is today's Free State.", "Grense met die Basotho was betwis; die buitelyn is die huidige Vrystaat.", "ofs")
+add("ofs-1854", "Orange Free State", "Oranje-Vrystaat", 1854, 1902, FS, "boer", "Boer republic 1854–1902 · annexed by Britain (1900, confirmed 1902)", "Boererepubliek 1854–1902 · deur Brittanje geannekseer (1900, bevestig 1902)", [WP + "Orange_Free_State"], "The eastern border moved west of the Caledon after the Basotho wars (1858–1868); the outline is today's Free State.", "Die oosgrens het ná die Basotho-oorloë (1858–1868) wes van die Caledon geskuif; die buitelyn is die huidige Vrystaat.", "ofs")
+add("ofs-1902", "Orange River Colony", "Oranjerivierkolonie", 1902, 1910, FS, "british", "British colony 1902–1910", "Britse kolonie 1902–1910", [WP + "Orange_River_Colony"], "", "", "ofs")
+add("ofs-1910", "Orange Free State", "Oranje-Vrystaat", 1910, 1994, FS, "union", "Province 1910–1994", "Provinsie 1910–1994", [WP + "Orange_Free_State_Province"], "", "", "ofs")
+
+SRC_ZAR = [WP + "South_African_Republic"]
+add("transvaal-1838", "Transvaal Boer settlements", "Transvaalse Boere-nedersettings", 1838, 1852, ZAR_CORE, "boer", "Potchefstroom 1838 · Ohrigstad 1845 · Lydenburg, Zoutpansberg · recognised 1852", "Potchefstroom 1838 · Ohrigstad 1845 · Lydenburg, Zoutpansberg · erken 1852", SRC_ZAR + [WP + "Potchefstroom"], "Separate Voortrekker communities north of the Vaal; their claims overlapped African kingdoms.", "Afsonderlike Voortrekker-gemeenskappe noord van die Vaal; hul aansprake het met Afrika-koninkryke oorvleuel.", "zar")
+add("ndebele-1832", "Ndebele kingdom (Mzilikazi)", "Ndebele-koninkryk (Mzilikazi)", 1832, 1838, NDEBELE, "african", "Mzilikazi's kingdom on the Marico c. 1832–1837 · moved north 1838", "Mzilikazi se koninkryk aan die Marico c. 1832–1837 · 1838 noordwaarts", [WP + "Mzilikazi", WP + "Northern_Ndebele_people"], "Centred on Mosega and eGabeni until defeated by Voortrekkers and Griqua in 1837.", "Gesentreer op Mosega en eGabeni tot die nederlaag teen Voortrekkers en Griekwas in 1837.", "ndebele", z=3)
+add("zar-1852", "Transvaal", "Transvaal", 1852, 1860, ZAR_CORE, "boer", "Boer republic (South African Republic) from 1852 · Sand River Convention", "Boererepubliek (Zuid-Afrikaansche Republiek) vanaf 1852 · Sandrivier-konvensie", SRC_ZAR, "Claimed territory; Pedi, Venda and other kingdoms inside it stayed independent for decades.", "Opgeëiste gebied; Pedi-, Venda- en ander koninkryke daarbinne het dekades lank onafhanklik gebly.", "zar")
+add("zar-1860", "Transvaal", "Transvaal", 1860, 1877, U(ZAR_CORE, UTRECHT), "boer", "Boer republic 1852–1902 · Utrecht joined 1860", "Boererepubliek 1852–1902 · Utrecht in 1860 ingelyf", SRC_ZAR, "", "", "zar")
+add("zar-1877", "Transvaal", "Transvaal", 1877, 1881, U(ZAR_CORE, UTRECHT), "british", "British annexation 1877–1881 · First Boer War 1880–1881", "Britse annexasie 1877–1881 · Eerste Vryheidsoorlog 1880–1881", SRC_ZAR + [WP + "First_Boer_War"], "", "", "zar")
+add("zar-1881", "Transvaal", "Transvaal", 1881, 1888, U(ZAR_CORE, UTRECHT), "boer", "Boer republic restored 1881 · Pretoria Convention", "Boererepubliek herstel 1881 · Pretoria-konvensie", SRC_ZAR + [WP + "Pretoria_Convention"], "", "", "zar")
+add("zar-1888", "Transvaal", "Transvaal", 1888, 1902, U(ZAR_CORE, UTRECHT, VRYHEID), "boer", "Boer republic 1852–1902 · Nieuwe Republiek joined 1888 · annexed 1900/1902", "Boererepubliek 1852–1902 · Nieuwe Republiek in 1888 ingelyf · geannekseer 1900/1902", SRC_ZAR, "", "", "zar")
+add("zar-1902", "Transvaal Colony", "Transvaalkolonie", 1902, 1910, ZAR_CORE, "british", "British colony 1902–1910 · Utrecht and Vryheid to Natal 1903", "Britse kolonie 1902–1910 · Utrecht en Vryheid in 1903 na Natal", [WP + "Transvaal_Colony"], "", "", "zar")
+add("zar-1910", "Transvaal", "Transvaal", 1910, 1994, ZAR_CORE, "union", "Province 1910–1994", "Provinsie 1910–1994", [WP + "Transvaal_Province"], "", "", "zar")
+add("pedi-1820", "Pedi kingdom", "Pedi-koninkryk", 1820, 1879, PEDI, "african", "Maroteng Pedi under Sekwati and Sekhukhune · conquered 1879", "Maroteng-Pedi onder Sekwati en Sekhukhune · 1879 verower", [WP + "Sekhukhune_I", WP + "Pedi_people"], "", "", "pedi", z=3)
+add("venda-1800", "Venda", "Venda", 1800, 1898, VENDA, "african", "Venda chiefdoms of the Soutpansberg · conquered by the ZAR 1898", "Venda-hoofskappe van die Soutpansberg · 1898 deur die ZAR verower", [WP + "Venda"], "", "", "venda", z=3)
+
+SRC_NATAL = [WP + "Colony_of_Natal", WP + "Natalia_Republic"]
+add("natal-1839", "Natalia", "Natalia", 1839, 1843, NATAL_1843, "boer", "Boer republic 1839–1843 · British colony from 1843", "Boererepubliek 1839–1843 · Britse kolonie vanaf 1843", SRC_NATAL, "Between the Tugela and Mzimkhulu rivers.", "Tussen die Tugela- en Mzimkhulurivier.", "natal")
+add("natal-1843", "Natal", "Natal", 1843, 1897, NATAL_1843, "british", "British colony from 4 May 1843 · Boer republic 1839–1843", "Britse kolonie vanaf 4 Mei 1843 · Boererepubliek 1839–1843", SRC_NATAL, "Its border with the Zulu kingdom ran along the Tugela and Buffalo rivers.", "Sy grens met die Zoeloekoninkryk het langs die Tugela- en Buffelsrivier geloop.", "natal")
+add("natal-1897", "Natal", "Natal", 1897, 1903, U(NATAL_1843, ZULU_KINGDOM.difference(VRYHEID), TONGALAND), "british", "British colony 1843–1910 · Zululand joined 1897", "Britse kolonie 1843–1910 · Zoeloeland in 1897 ingelyf", SRC_NATAL, "", "", "natal")
+add("natal-1903", "Natal", "Natal", 1903, 1910, KZN.difference(GE), "british", "British colony 1843–1910 · Vryheid and Utrecht joined 1903", "Britse kolonie 1843–1910 · Vryheid en Utrecht in 1903 ingelyf", SRC_NATAL, "", "", "natal")
+add("natal-1910", "Natal", "Natal", 1910, 1994, KZN.difference(GE), "union", "Province 1910–1994", "Provinsie 1910–1994", [WP + "Natal_Province"], "", "", "natal")
+
+add("zulu-1816", "Zulu Kingdom", "Zoeloekoninkryk", 1816, 1879, ZULU_KINGDOM, "african", "Kingdom c. 1816–1879 · divided 1879 · annexed by Britain 1887", "Koninkryk c. 1816–1879 · 1879 verdeel · 1887 deur Brittanje geannekseer", [WP + "Zulu_Kingdom"], "Under Shaka, Dingane, Mpande and Cetshwayo; west of the Buffalo lay Natal and the disputed Utrecht district.", "Onder Shaka, Dingane, Mpande en Cetshwayo; wes van die Buffels het Natal en die betwiste Utrecht-distrik gelê.", "zulu")
+add("zulu-1879", "Zululand", "Zoeloeland", 1879, 1884, ZULU_KINGDOM, "african", "Divided into 13 chiefdoms after the Anglo-Zulu War · civil war", "Ná die Anglo-Zoeloe-oorlog in 13 hoofskappe verdeel · burgeroorlog", [WP + "Zulu_Kingdom"], "", "", "zulu")
+add("zulu-1884", "Zululand", "Zoeloeland", 1884, 1887, ZULU_KINGDOM.difference(VRYHEID), "african", "Divided and contested · Nieuwe Republiek carved out 1884", "Verdeel en betwis · Nieuwe Republiek in 1884 uitgekerf", [WP + "Zulu_Kingdom"], "", "", "zulu")
+add("zulu-1887", "Zululand", "Zoeloeland", 1887, 1897, ZULU_KINGDOM.difference(VRYHEID), "british", "British colony 1887–1897 · joined Natal 1897", "Britse kolonie 1887–1897 · in 1897 by Natal ingelyf", [WP + "Colony_of_Zululand"], "", "", "zulu")
+add("nieuwe-1884", "Nieuwe Republiek", "Nieuwe Republiek", 1884, 1888, VRYHEID, "boer", "Boer republic 1884–1888 · capital Vryheid · joined the Transvaal 1888", "Boererepubliek 1884–1888 · hoofstad Vryheid · in 1888 by die Transvaal ingelyf", [WP + "Nieuwe_Republiek"], "", "", "nieuwe", z=2)
+add("tonga-1800", "Tongaland", "Tongaland", 1800, 1895, TONGALAND, "african", "Thonga kingdom (Maputaland) · British 1895 · joined Zululand 1897", "Thonga-koninkryk (Maputaland) · Brits 1895 · in 1897 by Zoeloeland ingelyf", [WP + "Maputaland"], "", "", "tonga")
+add("tonga-1895", "Tongaland", "Tongaland", 1895, 1897, TONGALAND, "british", "British 1895–1897 · joined Zululand 1897", "Brits 1895–1897 · in 1897 by Zoeloeland ingelyf", [WP + "Maputaland"], "", "", "tonga")
+
+add("basotho-1824", "Basotho Kingdom", "Basotho-koninkryk", 1824, 1868, LS, "african", "Kingdom of Moshoeshoe from 1824 · British protectorate 1868", "Koninkryk van Moshoeshoe vanaf 1824 · Britse protektoraat 1868", [WP + "Basutoland"], "Before the Basotho wars the kingdom reached west of the Caledon; the outline is today's Lesotho.", "Voor die Basotho-oorloë het die koninkryk wes van die Caledon gestrek; die buitelyn is die huidige Lesotho.", "basotho")
+add("basotho-1868", "Basutoland", "Basoetoland", 1868, 1871, LS, "british", "British protectorate 12 Mar 1868 · Cape 1871", "Britse protektoraat 12 Mrt 1868 · Kaap 1871", [WP + "Basutoland"], "", "", "basotho")
+add("basotho-1871", "Basutoland", "Basoetoland", 1871, 1884, LS, "british", "Ruled by the Cape Colony 1871–1884", "Deur die Kaapkolonie bestuur 1871–1884", [WP + "Basutoland"], "", "", "basotho")
+add("basotho-1884", "Basutoland", "Basoetoland", 1884, 1966, LS, "british", "British crown colony 1884–1966", "Britse kroonkolonie 1884–1966", [WP + "Basutoland"], "", "", "basotho")
+add("basotho-1966", "Lesotho", "Lesotho", 1966, 2100, LS, "modern", "Independent kingdom from 4 October 1966", "Onafhanklike koninkryk vanaf 4 Oktober 1966", [WP + "Lesotho"], "", "", "basotho")
+
+add("swazi-1745", "Swazi Kingdom", "Swazi-koninkryk", 1745, 1894, SZ, "african", "Kingdom c. 1745–1894 · ZAR protectorate 1894 · British 1903", "Koninkryk c. 1745–1894 · ZAR-protektoraat 1894 · Brits 1903", [WP + "History_of_Eswatini"], "", "", "swazi")
+add("swazi-1894", "Swaziland", "Swaziland", 1894, 1903, SZ, "boer", "Protectorate of the South African Republic 1894–1902", "Protektoraat van die Zuid-Afrikaansche Republiek 1894–1902", [WP + "History_of_Eswatini"], "", "", "swazi")
+add("swazi-1903", "Swaziland", "Swaziland", 1903, 1968, SZ, "british", "British administration 1903–1968", "Britse administrasie 1903–1968", [WP + "History_of_Eswatini"], "", "", "swazi")
+add("swazi-1968", "Swaziland", "Swaziland", 1968, 2018, SZ, "modern", "Independent kingdom from 6 September 1968", "Onafhanklike koninkryk vanaf 6 September 1968", [WP + "Eswatini"], "", "", "swazi")
+add("swazi-2018", "Eswatini", "Eswatini", 2018, 2100, SZ, "modern", "Renamed Eswatini in 2018", "In 2018 tot Eswatini herdoop", [WP + "Eswatini"], "", "", "swazi")
+
+add("moz-1505", "Portuguese South East Africa", "Portugees-Suidoos-Afrika", 1505, 1975, MZ, "portuguese", "Portuguese forts and trading posts from c. 1505 · colony until 1975", "Portugese forte en handelsposte vanaf c. 1505 · kolonie tot 1975", [WP + "Portuguese_Mozambique"], "Portuguese control inland was limited until the 1890s.", "Portugese beheer in die binneland was tot die 1890's beperk.", "moz")
+add("moz-1975", "Mozambique", "Mosambiek", 1975, 2100, MZ, "modern", "Independent from 25 June 1975", "Onafhanklik vanaf 25 Junie 1975", [WP + "Mozambique"], "", "", "moz")
+add("swa-1884", "German South West Africa", "Duits-Suidwes-Afrika", 1884, 1915, NA, "german", "German protectorate 1884–1915", "Duitse protektoraat 1884–1915", [WP + "German_South_West_Africa"], "", "", "swa")
+add("swa-1915", "South West Africa", "Suidwes-Afrika", 1915, 1990, NA, "union", "Under South African rule 1915–1990", "Onder Suid-Afrikaanse bewind 1915–1990", [WP + "South_West_Africa"], "", "", "swa")
+add("swa-1990", "Namibia", "Namibië", 1990, 2100, NA, "modern", "Independent from 21 March 1990", "Onafhanklik vanaf 21 Maart 1990", [WP + "Namibia"], "", "", "swa")
+
+for name, af in [("Western Cape", "Wes-Kaap"), ("Eastern Cape", "Oos-Kaap"), ("Northern Cape", "Noord-Kaap"), ("Free State", "Vrystaat"), ("KwaZulu-Natal", "KwaZulu-Natal"),
+                 ("North West", "Noordwes"), ("Gauteng", "Gauteng"), ("Mpumalanga", "Mpumalanga"), ("Limpopo", "Limpopo")]:
+    add("prov-" + name.lower().replace(" ", "-"), name, af, 1994, 2100, PROV[name], "modern", "Province of South Africa from 1994", "Provinsie van Suid-Afrika vanaf 1994", [WP + "Provinces_of_South_Africa"], "", "", "prov-" + name.lower().replace(" ", "-"))
+
+LABEL_AT = {"moz": (33.25, -23.7), "swa": (17.7, -24.2)}
+for f in F:
+    g = f["properties"]["group"]
+    if g in LABEL_AT: f["properties"]["lx"], f["properties"]["ly"] = LABEL_AT[g]
+F.sort(key=lambda f: (f["properties"]["z"], -f["properties"]["area"]))
+(ROOT / "geo/polities.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": F}, ensure_ascii=False, separators=(",", ":")))
+print(len(F), "polity outlines;", (ROOT / "geo/polities.geojson").stat().st_size // 1024, "KB")

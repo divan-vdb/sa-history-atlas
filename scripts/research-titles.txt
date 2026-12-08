@@ -172,3 +172,69 @@ af:Oranje-Vrystaat
 af:Zuid-Afrikaansche Republiek
 af:Griekwaland-Oos
 af:Griekwaland-Wes
+# water: dams, reservoirs, lakes (owner, 8 Dec 2026)
+List of dams and reservoirs in South Africa
+List of reservoirs and dams in South Africa
+Hartbeespoort Dam
+Vaal Dam
+Gariep Dam
+Vanderkloof Dam
+Sterkfontein Dam
+Theewaterskloof Dam
+Pongolapoort Dam
+Kouga Dam
+Bloemhof Dam
+Woodstock Dam
+Albert Falls Dam
+Midmar Dam
+Spioenkop Dam
+Inanda Dam
+Loskop Dam
+Flag Boshielo Dam
+Lake Mentz
+Darlington Dam
+Clanwilliam Dam
+Berg River Dam
+Voëlvlei Dam
+Steenbras Dam
+Wemmershoek Dam
+Rietvlei Dam
+Roodeplaat Dam
+Bronkhorstspruit Dam
+Kalkfontein Dam
+Allemanskraal Dam
+Erfenis Dam
+Katse Dam
+Mohale Dam
+Lesotho Highlands Water Project
+Maguga Dam
+Driekoppies Dam
+Kwena Dam
+Ebenezer Dam
+Tzaneen Dam
+De Hoop Dam
+Nandoni Dam
+Grootdraai Dam
+Heyshope Dam
+Jericho Dam
+Zaaihoek Dam
+Lake Sibaya
+Lake St Lucia
+Lake Chrissie
+Lake Fundudzi
+Barberspan
+Verlorenvlei
+Zeekoevlei
+Groenvlei
+Swartvlei
+Orange River
+Vaal River
+Limpopo River
+Tugela River
+Great Fish River
+Sundays River
+Olifants River (Limpopo)
+Crocodile River (Limpopo)
+Orange–Fish River Tunnel
+Vaal-Harts Irrigation Scheme
+Department of Water and Sanitation
