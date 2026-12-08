@@ -105,6 +105,7 @@ def birth_year(e):
 
 # ------------------------------------------------------------------ 1. the atlas's own people
 rows = []
+found = {}
 for line in open("scripts/people-titles.txt", encoding="utf-8"):
     line = line.strip()
     if not line or line.startswith("#"): continue
@@ -113,8 +114,52 @@ for line in open("scripts/people-titles.txt", encoding="utf-8"):
     want = int(parts[2]) if len(parts) > 2 and parts[2] else None
     rows.append((rid, title, want))
 
+# categories of Boer and South African figures (owner: "all notable public figures ... do not overlook anyone")
+CATS = [("en", "Category:Boer generals"), ("en", "Category:Boer military personnel of the Second Boer War"),
+        ("en", "Category:South African Republic generals"), ("en", "Category:South African Republic military personnel"),
+        ("en", "Category:Orange Free State military personnel"), ("en", "Category:Members of the Volksraad of the South African Republic"),
+        ("en", "Category:Members of the Volksraad of the Orange Free State"), ("en", "Category:Presidents of the South African Republic"),
+        ("en", "Category:State Presidents of the Orange Free State"), ("en", "Category:Voortrekkers"), ("en", "Category:Boer prisoners of war"),
+        ("en", "Category:Bittereinders"), ("en", "Category:People of the First Boer War"), ("en", "Category:Afrikaner nationalists"),
+        ("en", "Category:South African military personnel of the Second Boer War"), ("en", "Category:Cape Colony military personnel"),
+        ("en", "Category:Colony of Natal military personnel"), ("en", "Category:Zulu royalty"), ("en", "Category:Zulu kings"),
+        ("en", "Category:Xhosa people"), ("en", "Category:Basotho royalty"),
+        ("af", "Kategorie:Boeregeneraals"), ("af", "Kategorie:Boere-offisiere"), ("af", "Kategorie:Voortrekkers"),
+        ("af", "Kategorie:Persone in die Tweede Vryheidsoorlog"), ("af", "Kategorie:Persone in die Eerste Vryheidsoorlog"),
+        ("af", "Kategorie:Bittereinders"), ("af", "Kategorie:Volksraadslede van die ZAR")]
+
+
+def cat_members(lang, cat, depth=1, seen=None):
+    seen = seen if seen is not None else set()
+    if cat in seen: return []
+    seen.add(cat)
+    out, cont = [], {}
+    while True:
+        r = wp(lang, action="query", list="categorymembers", cmtitle=cat, cmlimit=500, cmtype="page|subcat", **cont)
+        for m in r.get("query", {}).get("categorymembers", []):
+            if m["ns"] == 0: out.append(m["title"])
+            elif m["ns"] == 14 and depth > 0: out += cat_members(lang, m["title"], depth - 1, seen)
+        if "continue" not in r: break
+        cont = {"cmcontinue": r["continue"]["cmcontinue"]}
+    return out
+
+
 matched = {}
+for lang, cat in CATS:
+    titles = cat_members(lang, cat)
+    log("category", lang, cat, len(titles))
+    for i in range(0, len(titles), 50):
+        r = wp(lang, action="query", titles="|".join(titles[i:i + 50]), redirects=1, prop="pageprops", ppprop="wikibase_item")
+        for pg in r.get("query", {}).get("pages", []):
+            q = pg.get("pageprops", {}).get("wikibase_item")
+            if q: found.setdefault(q, set()).add(f"cat:{lang}:{cat}")
+
 for rid, title, want in rows:
+    if rid == "new":
+        q, t = qid_of("en", title)
+        if q: found.setdefault(q, set()).add("asked:" + title)
+        log("asked", title, "->", q, t)
+        continue
     q, t = qid_of("en", title)
     ok = False
     if q:
@@ -141,7 +186,6 @@ WARS = ["Second Boer War", "First Boer War", "Anglo-Zulu War", "Xhosa Wars", "Ba
 STATES = ["South African Republic", "Orange Free State", "Natalia Republic", "Nieuwe Republiek", "Stellaland", "Republic of Goshen"]
 vals_w = " ".join(f'"{w}"@en' for w in WARS)
 vals_s = " ".join(f'"{s}"@en' for s in STATES)
-found = {}
 for name, q in [("wars", f"""SELECT DISTINCT ?p ?w WHERE {{ VALUES ?wl {{ {vals_w} }} ?w rdfs:label ?wl . ?p wdt:P607 ?w ; wdt:P31 wd:Q5 .
                      {{ ?a schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> }} UNION {{ ?a schema:about ?p ; schema:isPartOf <https://af.wikipedia.org/> }} }}"""),
                 ("states", f"""SELECT DISTINCT ?p ?w WHERE {{ VALUES ?sl {{ {vals_s} }} ?w rdfs:label ?sl . ?p wdt:P27 ?w ; wdt:P31 wd:Q5 .
@@ -159,7 +203,7 @@ entities(allq)
 refs = set()
 for q in allq:
     e = ENT.get(q, {})
-    for p in ("P19", "P20", "P27", "P106", "P410", "P607", "P39", "P241", "P69", "P140", "P1196", "P509", "P119"):
+    for p in ("P19", "P20", "P27", "P106", "P410", "P607", "P39", "P241", "P69", "P140", "P1196", "P509", "P119", "P166"):
         for c in claim_vals(e, p):
             if isinstance(c["v"], dict) and c["v"].get("id"): refs.add(c["v"]["id"])
 entities(list(refs), props="labels|claims")
@@ -208,7 +252,7 @@ with open(f"{OUT}/people.jsonl", "w") as f:
                "buried": [place(c["v"]["id"]) for c in claim_vals(e, "P119") if isinstance(c["v"], dict)],
                "citizen": lab_list(e, "P27"), "occupation": lab_list(e, "P106"), "rank": lab_list(e, "P410"),
                "wars": lab_list(e, "P607"), "positions": lab_list(e, "P39"), "branch": lab_list(e, "P241"),
-               "cause_of_death": lab_list(e, "P509"), "manner_of_death": lab_list(e, "P1196"),
+               "awards": lab_list(e, "P166"), "cause_of_death": lab_list(e, "P509"), "manner_of_death": lab_list(e, "P1196"),
                "intro_en": intro("en", en_t), "intro_af": intro("af", af_t)}
         f.write(json.dumps(row, ensure_ascii=False) + "\n")
         if n % 100 == 0: log(n, "written")
