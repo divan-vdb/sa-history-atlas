@@ -262,6 +262,8 @@ export function openRecord(rec) {
   const altList = [...new Set([...(rec.alt_titles ?? []), ...(lang === 'af' ? [rec.title] : [])])].filter(a => a !== title);
   const alts = altList.length ? `<div class="hero-alt">${esc(t('panel.alt_titles'))}: ${altList.map(esc).join(' · ')}</div>` : '';
   const media = rec.kind === 'person' || rec.kind === 'appearance' ? null : ctx.getMedia?.(rec.id);
+  // a person's portrait: shown framed, never cropped as a background, labelled as painting, engraving or photograph and credited
+  const portrait = rec.kind === 'person' ? ctx.getMedia?.(rec.id) : null;
 
   // key facts
   const facts = [];
@@ -282,6 +284,12 @@ export function openRecord(rec) {
   if (rec.loc) {
     const note = tr(rec, 'loc_note');
     facts.push(kf(t('panel.place'), `${note ? `${esc(note)}<br>` : ''}<span class="muted">${esc(t('panel.precision_label', { p: t(`precision.${rec.loc.precision}`) }))}</span>`, true));
+  }
+  if (portrait?.thumb) {
+    const kindLabel = portrait.kind ? t(`portrait.${portrait.kind}`) : t('panel.image');
+    const author = esc(portrait.author || t('panel.unknown_author'));
+    parts.push(`<figure class="portrait"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))}" loading="lazy">
+      <figcaption><b>${esc(kindLabel)}</b> · ${portrait.page ? `<a href="${esc(portrait.page)}" target="_blank" rel="noopener">${author}</a>` : author}, ${esc(portrait.licence || '')}${portrait.note ? `<br><span class="muted">${esc(trx(portrait, 'note'))}</span>` : ''}</figcaption></figure>`);
   }
   parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
   parts.push(`<div class="chips">${catChips(rec)}</div>`);

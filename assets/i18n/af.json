@@ -597,5 +597,13 @@
     "career": "Lewe en loopbaan",
     "confidence": "Hoe seker is dit?",
     "status": "Bewysstatus in die databasis"
+  },
+  "portrait": {
+    "painting": "Skildery",
+    "engraving": "Gravure",
+    "photograph": "Foto",
+    "drawing": "Tekening",
+    "caricature": "Karikatuur",
+    "lithograph": "Litografie"
   }
 }

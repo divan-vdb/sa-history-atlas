@@ -159,6 +159,30 @@
    "licence": "Public domain (geometry); dates from the Wikipedia articles listed in each feature",
    "source_url": "",
    "notes": "scripts/build-polities.py (8 Dec 2026). Approximate outlines of claimed or ruled territory, not surveyed borders."
+  },
+  {
+   "path": "assets/portraits/makhanda-nxele-ions.jpg",
+   "title": "Nxele (Makhanda), painting by Frederick Timpson I'Ons",
+   "author": "Frederick Timpson I'Ons (1802–1887)",
+   "licence": "Public domain (artist died 1887)",
+   "source_url": "",
+   "notes": "Supplied by the owner with the Conflict Atlas V12 (pending_portrait_references). An artist's depiction made after Makhanda's death, not a likeness from life; a book caption below the picture was cropped off."
+  },
+  {
+   "path": "assets/portraits/philip-anstruther-engraving.jpg",
+   "title": "Philip Robert Anstruther, engraving",
+   "author": "Engraver not identified (monogram only)",
+   "licence": "Public domain (published in the 1880s)",
+   "source_url": "",
+   "notes": "Supplied by the owner with the Conflict Atlas V12 (pending_portrait_references)."
+  },
+  {
+   "path": "data/media.json (V12 portraits)",
+   "title": "Fifteen portraits of people in the Conflict Atlas V12",
+   "author": "Various; each entry names its artist or photographer",
+   "licence": "Public domain per Wikimedia Commons, checked by .github/workflows/fetch-commons.yml (8 Dec 2026)",
+   "source_url": "https://commons.wikimedia.org/",
+   "notes": "Shown hot-linked from Wikimedia Commons, labelled as painting, engraving, drawing, caricature or photograph."
   }
  ]
 }
