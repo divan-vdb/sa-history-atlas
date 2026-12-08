@@ -1,0 +1,16 @@
+{
+ "_note": "Corrections applied after the Wikidata build (owner, 8 Dec 2026: every town on the map at the right date). 'from' fixes a founding year; 'names' sets earlier names; 'add' places a town Wikidata lacks.",
+ "from": {
+  "Pilgrim's Rest": [1873, "Gold rush of 1873 (Pilgrim's Rest, Wikipedia)"],
+  "Volksrust": [1888, "Laid out in 1888, proclaimed 1889 (Volksrust, Wikipedia)"],
+  "Kuruman": [1821, "London Missionary Society mission founded by Robert Moffat in 1821 (Kuruman, Wikipedia)"],
+  "East London": [1847, "Fort Glamorgan and the port annexed in 1847; named East London in 1848"]
+ },
+ "names": {
+  "KwaDukuza": [["KwaDukuza", "KwaDukuza", 1873], ["Stanger", "Stanger", 2006]]
+ },
+ "add": [
+  {"name_en": "Marabastad", "name_af": "Marabastad", "lng": 29.42, "lat": -23.98, "rank": 5, "from": 1880,
+   "from_src": "British fort built in the village in 1880 (Siege of Marabastad, Wikipedia; SAHO 'British Fort, Marabastad, Polokwane'); position approximate, a few kilometres south of Polokwane"}
+ ]
+}

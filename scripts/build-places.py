@@ -229,9 +229,35 @@ def main():
             p = f["properties"]
             if p["from"] is None and p.get("qid") in years:
                 p["from"] = years[p["qid"]]["year"]; p["from_src"] = years[p["qid"]]["src"]
+    apply_fixes(feats)
+    Path(a.out).write_text(json.dumps({"type": "FeatureCollection", "features": feats}, ensure_ascii=False, separators=(",", ":")) + "\n")
     dated = sum(1 for f in feats if f["properties"]["from"])
     print(f"{len(feats)} places; by rank {dict(sorted(by_rank.items()))}; {dated} with a founding year; {sum(1 for f in feats if 'names' in f['properties'])} renamed")
 
 
+def apply_fixes(feats):
+    """scripts/data/place-fixes.json: founding years, earlier names and missing towns (idempotent)."""
+    fx = json.load(open(ROOT / "scripts/data/place-fixes.json"))
+    for f in feats:
+        p = f["properties"]
+        if p["name_en"] in fx["from"]:
+            p["from"], p["from_src"] = fx["from"][p["name_en"]]
+        if p["name_en"] in fx["names"]:
+            p["names"] = [{"en": e, "af": a, "until": y} for e, a, y in fx["names"][p["name_en"]]]
+    have = {(f["properties"]["name_en"], round(f["geometry"]["coordinates"][0], 1)) for f in feats}
+    for t in fx["add"]:
+        if (t["name_en"], round(t["lng"], 1)) in have: continue
+        feats.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [t["lng"], t["lat"]]},
+                      "properties": {"name_en": t["name_en"], "name_af": t["name_af"], "rank": t["rank"], "sort": t["rank"] * 100 + 98,
+                                     "capital": False, "from": t["from"], "from_src": t["from_src"], "qid": "", "pop": 0}})
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--patch-only" in sys.argv:   # apply the fixes to the existing geo/places.geojson without rebuilding from Wikidata
+        path = ROOT / "geo/places.geojson"
+        fc = json.load(open(path)); apply_fixes(fc["features"])
+        path.write_text(json.dumps(fc, ensure_ascii=False, separators=(",", ":")) + "\n")
+        print("patched", len(fc["features"]), "places")
+    else:
+        main()
