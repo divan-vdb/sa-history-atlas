@@ -84,7 +84,8 @@ export function showRecord(rec) {
       <button type="button" class="in-fold" data-in="fold" aria-label="${esc(t('insight.fold'))}" title="${esc(t('insight.fold'))}">–</button>
       <button type="button" class="in-x" data-in="close" aria-label="${esc(t('nav.close'))}">×</button></header>
     <div class="in-body">
-      ${media ? `<figure class="in-img"><img src="${esc(media.thumb)}" alt="" loading="lazy"><figcaption>${esc(t('panel.image'))}: <a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(media.author || t('panel.unknown_author'))}</a>, ${esc(media.licence ?? '')}</figcaption></figure>` : ''}
+      ${media?.link_only ? `<p class="in-photo-link"><a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a></p>` : ''}
+      ${media?.thumb ? `<figure class="in-img"><img src="${esc(media.thumb)}" alt="" loading="lazy"><figcaption>${esc(t('panel.image'))}: <a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(media.author || t('panel.unknown_author'))}</a>, ${esc(media.licence ?? '')}</figcaption></figure>` : ''}
       ${where ? `<p class="in-where">${svg(CAT_ICON.landmarks, 12)} ${esc(where)}</p>` : ''}
       ${rows.length ? `<dl class="in-grid">${rows.join('')}</dl>` : ''}
       ${ndiff ? `<p class="in-differ">${esc(t('insight.differ', { n: ndiff }))}</p>` : ''}

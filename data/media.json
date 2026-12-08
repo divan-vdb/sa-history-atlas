@@ -211,5 +211,45 @@
   "site": "Battlefields Route",
   "note": "Photograph of Fort Mistake on the Battlefields Route website. Linked, not copied, because the photographers' consent is needed to reproduce it.",
   "note_af": "Foto van Fort Mistake op die Battlefields Route-webwerf. Gekoppel, nie gekopieer nie, omdat die fotograwe se toestemming nodig is om dit te reproduseer."
+ },
+ "per-louis-botha": {
+  "thumb": "assets/portraits/louis-botha-ai.jpg",
+  "page": "",
+  "file": "louis-botha-ai.jpg",
+  "author": "Atlas owner (made with AI)",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "note": "Supplied by the atlas owner (8 December 2026) as an AI-made portrait. It is an imagined likeness styled as an old photograph, not a photograph of Louis Botha and not made from life.",
+  "note_af": "Deur die eienaar van die atlas verskaf (8 Desember 2026) as 'n portret wat met KI gemaak is. Dit is 'n verbeelde gelykenis in die styl van 'n ou foto, nie 'n foto van Louis Botha nie en nie na die lewe gemaak nie."
+ },
+ "per-manie-maritz": {
+  "thumb": "assets/portraits/manie-maritz-ai.jpg",
+  "page": "",
+  "file": "manie-maritz-ai.jpg",
+  "author": "Atlas owner (made with AI)",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "note": "Supplied by the atlas owner (8 December 2026) as an AI-made portrait. It is an imagined likeness styled as an old photograph, not a photograph of Manie Maritz and not made from life.",
+  "note_af": "Deur die eienaar van die atlas verskaf (8 Desember 2026) as 'n portret wat met KI gemaak is. Dit is 'n verbeelde gelykenis in die styl van 'n ou foto, nie 'n foto van Manie Maritz nie en nie na die lewe gemaak nie."
+ },
+ "per-koos-de-la-rey": {
+  "thumb": "assets/portraits/koos-de-la-rey-ai.jpg",
+  "page": "",
+  "file": "koos-de-la-rey-ai.jpg",
+  "author": "Atlas owner (made with AI)",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "note": "Supplied by the atlas owner (8 December 2026) as an AI-made portrait. It is an imagined likeness styled as an old photograph, not a photograph of Koos de la Rey and not made from life.",
+  "note_af": "Deur die eienaar van die atlas verskaf (8 Desember 2026) as 'n portret wat met KI gemaak is. Dit is 'n verbeelde gelykenis in die styl van 'n ou foto, nie 'n foto van Koos de la Rey nie en nie na die lewe gemaak nie."
+ },
+ "per-paul-kruger": {
+  "thumb": "assets/portraits/paul-kruger-ai.jpg",
+  "page": "",
+  "file": "paul-kruger-ai.jpg",
+  "author": "Atlas owner (made with AI)",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "note": "Supplied by the atlas owner (8 December 2026) as an AI-made portrait. It is an imagined likeness styled as an old photograph, not a photograph of Paul Kruger and not made from life.",
+  "note_af": "Deur die eienaar van die atlas verskaf (8 Desember 2026) as 'n portret wat met KI gemaak is. Dit is 'n verbeelde gelykenis in die styl van 'n ou foto, nie 'n foto van Paul Kruger nie en nie na die lewe gemaak nie."
  }
 }

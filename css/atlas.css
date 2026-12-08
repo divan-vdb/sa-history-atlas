@@ -796,6 +796,7 @@ figure.portrait { margin: 0 0 14px; display: grid; grid-template-columns: 132px 
 figure.portrait img { width: 132px; height: auto; max-height: 180px; object-fit: contain; background: #1b150d; border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(0,0,0,0.35); }
 figure.portrait.is-ai { position: relative; }
 figure.portrait .ai-badge { position: absolute; left: 4px; top: 4px; width: 124px; box-sizing: border-box; padding: 2px 5px; font-size: 10px; line-height: 1.25; font-weight: 700; letter-spacing: .02em; color: #1b150d; background: rgba(240, 200, 110, 0.93); border-radius: 3px; text-align: center; pointer-events: none; }
+.in-photo-link { margin: 6px 0; font-size: 12.5px; }
 .photo-link { margin: 0 0 14px; font-size: 13px; line-height: 1.5; }
 figure.portrait figcaption { font-size: 12.5px; line-height: 1.45; color: var(--parch-dim); }
 figure.portrait figcaption b { color: var(--parch-2); letter-spacing: 0.06em; }

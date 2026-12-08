@@ -169,7 +169,145 @@ def blaauwberg():
     return F
 
 
-BATTLES = {"evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg}
+# ---------------------------------------------------------------- Rhenosterkop, 29 November 1900
+# Positions after the map "British and Boer positions" in Robin Smith, "Rhenosterkop, 29 November 1900", Military
+# History Journal 17(2), 2016 (drawn on the 1:50 000 survey sheet), read at about 24 m to the millimetre-grid unit
+# used here, with the order of the Boer line and the British attacks from The Times History, vol. V (1907),
+# pp. 61-63, and Viljoen's own account (1902). Origin: today's Wolvenkop village on the R25 (not there in 1900).
+def rhenosterkop():
+    o = (28.993, -25.519)
+    F = []
+    add = lambda *a, **k: F.append(feat(o, *a, **k))
+    add("Polygon", [(-7600, -8600), (4800, -8600), (4800, 3000), (-7600, 3000)], role="canvas")
+    for gx in range(-7000, 4801, 1000): add("LineString", [(gx, -8600), (gx, 3000)], role="grid")
+    for gy in range(-8000, 3001, 1000): add("LineString", [(-7600, gy), (4800, gy)], role="grid")
+    # terrain
+    add("Polygon", [(-5500, -7300), (-4300, -7100), (-4000, -7900), (-4700, -8400), (-5500, -8100)], role="hill", name="Rhenosterkop", name_af="Rhenosterkop")
+    add("LineString", smooth([(-4400, -3250), (-3600, -3150), (-2600, -3250), (-1700, -2850), (-900, -2500), (200, -2050), (1300, -1500), (2000, -1000)]), role="ridge",
+        name="Row of boulder-strewn kopjes (the Boer line)", name_af="Ry klipbesaaide koppies (die Boerelinie)")
+    add("Polygon", [(-1850, -1650), (-1250, -1700), (-1150, -2350), (-1700, -2450), (-1950, -2050)], role="hill", name="Large rocks, rough ridge", name_af="Groot rotse, ruwe rant")
+    add("Polygon", [(-5700, -2450), (-4300, -2500), (-4250, -2850), (-5650, -2800)], role="hill", name="Rocky ridge", name_af="Klipperige rant")
+    add("Polygon", [(2100, -500), (2700, -350), (2900, -950), (2300, -1150)], role="hill", name="Strong kopjes on the Boer right", name_af="Sterk koppies op die Boere se regterflank")
+    add("Polygon", [(2600, 150), (3300, 300), (3400, -300), (2750, -400)], role="hill", name="Viljoen's headquarters and heliograph kop", name_af="Viljoen se hoofkwartier- en heliografkop")
+    add("LineString", smooth([(-4700, -3000), (-3250, -3250), (-1700, -3000), (0, -2750), (1450, -2500), (2050, -2750), (1900, -3350), (2300, -4300)]), role="water",
+        name="Stream and ravine behind the Boer line", name_af="Spruit en kloof agter die Boerelinie")
+    add("LineString", smooth([(-350, -2750), (700, -1450), (1550, -1100), (1900, -500), (2850, 250)]), role="water", name="Spruit", name_af="Spruit")
+    add("Point", (-2900, -150), role="label", name="Flat open plain: no cover", name_af="Plat, oop vlakte: geen dekking")
+    add("Point", (0, 300), role="label", name="Today's Wolvenkop (not there in 1900)", name_af="Huidige Wolvenkop (nie daar in 1900 nie)")
+    add("Point", (-6300, 1700), role="label", name="To Paget's camp at Hartebeestfontein", name_af="Na Paget se kamp op Hartebeestfontein")
+    add("Point", (3600, -7800), role="label", name="Wilge River gorges; Waterval Drift about 12 km east", name_af="Wilgerivier-klowe; Watervaldrif sowat 12 km oos")
+    add("Point", (1200, -8200), role="label", name="Thys Pretorius (200 Middelburgers) on Kranspoort, 12 km south-east", name_af="Thys Pretorius (200 Middelburgers) op Kranspoort, 12 km suidoos")
+    add("Point", (4000, 2500), role="label", name="Erasmus (400 Pretoria burghers) watches the road to Poortjiesnek", name_af="Erasmus (400 Pretoriase burgers) bewaak die pad na Poortjiesnek")
+    # phase 1: the approach (25-28 November) and the Boer positions
+    add("LineString", smooth([(-7500, 2900), (-7000, 1800), (-6400, 1100)]), role="move", side="a", phase=1,
+        name="Paget's march: De Wagensdrift, Sybrandskraal, Sustershoek", name_af="Paget se opmars: De Wagensdrift, Sybrandskraal, Sustershoek")
+    add("Polygon", [(-6800, 700), (-6000, 700), (-6000, 1200), (-6800, 1200)], role="force", side="a", phase=1, name="Paget's camp (28 Nov)", name_af="Paget se kamp (28 Nov)")
+    add("Polygon", [(-4100, -3750), (-3000, -3700), (-3000, -3330), (-4100, -3380)], role="force", side="b", phase=1,
+        name="Johannesburgers (Comdt W. Viljoen)", name_af="Johannesburgers (kmdt. W. Viljoen)")
+    add("Polygon", [(-2300, -3850), (-1650, -3800), (-1650, -3550), (-2300, -3600)], role="force", side="b", phase=1,
+        name="Johannesburg and Pretoria burghers (Theunissen)", name_af="Johannesburgse en Pretoriase burgers (Theunissen)")
+    add("Polygon", [(-1850, -3050), (-1400, -3050), (-1400, -2500), (-1850, -2500)], role="force", side="b", phase=1,
+        name="ZARP (Johannesburg Police), Lt D. Smith", name_af="ZARP (Johannesburgse Polisie), lt. D. Smith")
+    add("Polygon", [(1650, -1600), (2100, -1600), (2100, -950), (1650, -950)], role="force", side="b", phase=1,
+        name="Boksburgers and Pretorians (C. J. Muller)", name_af="Boksburgers en Pretorianers (C. J. Muller)")
+    add("Point", (3100, 300), role="gun", side="b", phase=1, name="General Ben Viljoen's HQ, heliograph", name_af="Genl. Ben Viljoen se HK, heliograaf")
+    add("Point", (2650, -1950), role="gun", side="b", phase=1, name="Krupp", name_af="Krupp")
+    add("Point", (-3500, -4550), role="gun", side="b", phase=1, name="Pom-pom", name_af="Pom-pom")
+    add("Point", (1800, 250), role="gun", side="b", phase=1, name="Pom-pom", name_af="Pom-pom")
+    # phase 2: dawn, the advance across the plain
+    add("Polygon", [(-4200, -2330), (-3350, -2330), (-3350, -2120), (-4200, -2120)], role="force", side="a", phase=2, name="Royal Munster Fusiliers (5 coys)", name_af="Royal Munster Fusiliers (5 kompanies)")
+    add("Polygon", [(-3250, -2450), (-2400, -2450), (-2400, -2240), (-3250, -2240)], role="force", side="a", phase=2, name="1st West Riding (7 coys)", name_af="1ste West Riding (7 kompanies)")
+    add("Polygon", [(-2450, -2300), (-1850, -2300), (-1850, -1800), (-2450, -1800)], role="force", side="a", phase=2, name="4th Queensland and 4th SA Imperial Bushmen (Hickman)", name_af="4de Queensland- en 4de SA Imperial Bushmen (Hickman)")
+    add("Polygon", [(0, -1450), (750, -1450), (750, -950), (0, -950)], role="force", side="a", phase=2, name="3rd New Zealand MR, 4th West Australian MI", name_af="3de Nieu-Seelandse BR, 4de Wes-Australiese BI")
+    add("Polygon", [(1080, -250), (1600, -250), (1600, 480), (1080, 480)], role="force", side="a", phase=2, name="3rd Queensland MR, 3rd Victorian Bushmen", name_af="3de Queensland BR, 3de Victoria-Bushmen")
+    for pts in ([(-6300, 900), (-5000, -300), (-4200, -1900)], [(-6200, 800), (-4200, -900), (-2900, -2100)], [(-6100, 1000), (-3400, -500), (-2150, -1750)],
+                [(-6000, 1100), (-2500, 900), (350, -900)], [(-6000, 1200), (-1500, 1700), (1300, 500)]):
+        add("LineString", smooth(pts), role="move", side="a", phase=2)
+    add("Point", (-5100, 1500), role="gun", side="a", phase=2, name="Two naval 12-pounders (about 7,500 yards out)", name_af="Twee vloot-12-ponders (sowat 7 500 tree weg)")
+    add("Point", (-4100, -250), role="gun", side="a", phase=2, name="15-pounders", name_af="15-ponders")
+    add("Point", (-1200, 1300), role="gun", side="a", phase=2, name="15-pounders", name_af="15-ponders")
+    add("LineString", [(2650, -1950), (0, -1200)], role="fire", side="b", phase=2, name="The Krupp opens the battle", name_af="Die Krupp open die geveg")
+    # phase 3: the infantry attacks stopped close to the boulders; Lloyd killed
+    add("LineString", smooth([(-2850, -2400), (-3100, -2800), (-3300, -3250)]), role="move", side="a", phase=3, name="West Ridings charge, stopped about 70 paces out", name_af="West Ridings storm, gestuit sowat 70 tree voor")
+    add("LineString", smooth([(-3800, -2300), (-4100, -2500), (-4450, -2650)]), role="move", side="a", phase=3, name="Munsters take a detached kopje", name_af="Munsters neem 'n alleenstaande koppie")
+    add("LineString", smooth([(-2150, -2250), (-1900, -2450), (-1700, -2550)]), role="move", side="a", phase=3, name="Bushmen pinned 300 yards from the ZARP", name_af="Bushmen 300 tree van die ZARP vasgepen")
+    add("LineString", [(-3500, -3350), (-2900, -2450)], role="fire", side="b", phase=3)
+    add("LineString", [(-1600, -2600), (-2050, -2200)], role="fire", side="b", phase=3)
+    add("Point", (-2600, -1750), role="gun", side="a", phase=3, name="38th Battery section, about 800 yards from the Boer line", name_af="Seksie van die 38ste Battery, sowat 800 tree van die Boerelinie")
+    add("Point", (-3150, -2950), role="label", side="a", phase=3, name="Lt-Col Lloyd killed", name_af="Lt.kol. Lloyd gesneuwel")
+    # phase 4: the mounted brigades try the Boer right; standstill from 07:30
+    add("LineString", smooth([(400, -1200), (1000, -1250), (1550, -1300)]), role="move", side="a", phase=4, name="New Zealanders work round to the left", name_af="Nieu-Seelanders werk links om")
+    add("LineString", smooth([(1350, 100), (1900, -100), (2350, -500)]), role="move", side="a", phase=4, name="Vialls tries to turn the Boer right", name_af="Vialls probeer die Boere se regterflank omtrek")
+    add("LineString", [(1900, -1250), (700, -1200)], role="fire", side="b", phase=4)
+    add("LineString", [(2300, -700), (1500, 0)], role="fire", side="b", phase=4)
+    add("Point", (-600, -1000), role="label", side="a", phase=4, name="The whole British line pinned down until dark", name_af="Die hele Britse linie tot donker vasgepen")
+    # phase 5: last effort at sunset; Muller's counter-attack at 19:00
+    add("LineString", smooth([(1900, -1300), (1300, -1350), (750, -1250)]), role="move", side="b", phase=5, name="Muller's counter-attack, about 19:00", name_af="Muller se teenaanval, omstreeks 19:00")
+    add("LineString", [(-3500, -3400), (-3000, -2500)], role="fire", side="b", phase=5)
+    add("LineString", [(-1600, -2700), (-2100, -2250)], role="fire", side="b", phase=5)
+    add("Point", (-2800, -1600), role="label", side="a", phase=5, name="British infantry dig in where they lie", name_af="Britse infanterie grawe in waar hulle lê")
+    # phase 6: the night withdrawal and the empty positions at dawn
+    add("LineString", smooth([(-3500, -3600), (-1000, -3700), (1800, -3000), (3600, -1500), (4400, 900), (4700, 2800)]), role="move", side="b", phase=6,
+        name="Commandos slip away north-east to Poortjiesnek and Langkloof", name_af="Kommando's glip noordoos weg na Poortjiesnek en Langkloof")
+    add("LineString", smooth([(-2800, -2400), (-3200, -3100), (-3400, -3500)]), role="move", side="a", phase=6, name="Dawn 30 Nov: the kopjes found empty", name_af="Dagbreek 30 Nov: die koppies leeg gevind")
+    add("LineString", smooth([(700, -1200), (1300, -1600), (1800, -1800)]), role="move", side="a", phase=6)
+    add("Point", (2600, -4600), role="label", side="b", phase=6, name="Muller's rearguard checks the pursuit at Engelbrecht's Drift", name_af="Muller se agterhoede stuit die agtervolging by Engelbrechtsdrif")
+    return F
+
+
+# ---------------------------------------------------------------- Helvetia, 29 December 1900
+# After the map "Helvetia (Captured Dec. 29 1900)" in The Times History of the War in South Africa, vol. V (1907),
+# facing p. 126 (public domain), measured against its scale of yards (about 6 m to the pixel of the archive.org scan),
+# and the accounts in the same volume (pp. 121-122), Conan Doyle (1902) and Viljoen (1902). Origin: the
+# headquarters camp. The post itself is placed about 10 km north of Machadodorp (approximate).
+def helvetia():
+    o = (30.270, -25.585)
+    F = []
+    add = lambda *a, **k: F.append(feat(o, *a, **k))
+    add("Polygon", [(-2600, -1900), (2700, -1900), (2700, 2500), (-2600, 2500)], role="canvas")
+    for gx in range(-2500, 2701, 500): add("LineString", [(gx, -1900), (gx, 2500)], role="grid")
+    for gy in range(-1500, 2501, 500): add("LineString", [(-2600, gy), (2700, gy)], role="grid")
+    hill = lambda cx, cy, rx, ry: [(cx + rx * math.cos(math.radians(a)), cy + ry * math.sin(math.radians(a))) for a in range(0, 360, 20)]
+    add("Polygon", hill(-1700, -300, 330, 260), role="hill", name="King's Kopje", name_af="King's Kopje")
+    add("Polygon", hill(-740, -190, 300, 240), role="hill", name="South Hill", name_af="South Hill")
+    add("Polygon", hill(170, -610, 330, 300), role="hill", name="Middle Hill", name_af="Middle Hill")
+    add("Polygon", hill(760, -1230, 520, 420), role="hill", name="Gun Hill (the key)", name_af="Gun Hill (die sleutel)")
+    add("LineString", smooth([(-2600, 1950), (-1300, 2150), (0, 1950), (900, 2250), (1900, 1950), (2700, 2050)]), role="water", name="Stream", name_af="Spruit")
+    add("LineString", smooth([(-2050, 1250), (-900, 580), (200, 50), (1500, -500), (2400, -1200), (2700, -1450)]), role="ridge",
+        name="Road from Dullstroom to Waterval Onder (8 miles)", name_af="Pad van Dullstroom na Waterval Onder (8 myl)")
+    add("LineString", smooth([(500, -150), (900, 700), (1200, 1500), (1350, 2500)]), role="ridge", name="Road to Zwart Kopjes (3 miles)", name_af="Pad na Zwart Kopjes (3 myl)")
+    add("Point", (-500, 1000), role="label", name="Helvetia farm and store (kraal fortified)", name_af="Helvetia-plaas en winkel (kraal versterk)")
+    add("LineString", [(-1000, 380), (-560, 230), (-80, 160), (300, 200)], role="ridge", name="Trenches and loopholed wall", name_af="Loopgrawe en skietgatmuur")
+    add("LineString", [(-650, 820), (-400, 900), (-100, 870), (250, 780)], role="ridge", name="Wire entanglements and deep trench", name_af="Doringdraadversperrings en diep loopgraaf")
+    add("Polygon", [(-20, -20), (130, -20), (130, 80), (-20, 80)], role="laager", side="a", name="Headquarters camp", name_af="Hoofkwartierkamp")
+    add("Point", (700, -1240), role="gun", side="a", name="4.7-inch naval gun 'The Lady Roberts'", name_af="4,7-duim-vlootkanon 'The Lady Roberts'")
+    # phase 1: the garrison and the night march
+    add("Polygon", [(560, -1150), (900, -1150), (900, -950), (560, -950)], role="force", side="a", phase=1, name="Gun Hill: about 100 Liverpools and gunners", name_af="Gun Hill: sowat 100 Liverpools en kanonniers")
+    add("Polygon", [(-1830, -380), (-1580, -380), (-1580, -200), (-1830, -200)], role="force", side="a", phase=1, name="King's Kopje: 47 men (Wilkinson)", name_af="King's Kopje: 47 man (Wilkinson)")
+    add("Polygon", [(-200, 380), (150, 380), (150, 560), (-200, 560)], role="force", side="a", phase=1, name="Half F and B Companies, Liverpools", name_af="Halwe F- en B-kompanie, Liverpools")
+    add("Polygon", [(-400, -560), (-150, -560), (-150, -420), (-400, -420)], role="force", side="a", phase=1, name="19th Hussars detachment", name_af="Afdeling van die 19de Hussars")
+    add("LineString", smooth([(-2600, 2400), (-2100, 1700), (-1500, 1250)]), role="move", side="b", phase=1, name="From Windhoek via Dullstroom, night of 28 Dec", name_af="Van Windhoek oor Dullstroom, nag van 28 Des")
+    add("LineString", smooth([(-1500, 1250), (-200, 2300), (1500, 2300), (2600, 800), (2400, -900)]), role="move", side="b", phase=1, name="Muller (150 men) circles to the east", name_af="Muller (150 man) swaai na die ooste")
+    add("Point", (-2300, 900), role="label", side="b", phase=1, name="Fog from 02:00; Myburgh and Cevonia lose their way to Zwart Kopjes", name_af="Mis vanaf 02:00; Myburgh en Cevonia verdwaal op pad na Zwart Kopjes")
+    # phase 2: 03:30, the storm
+    add("LineString", smooth([(1900, -1260), (1400, -1250), (950, -1180)]), role="move", side="b", phase=2, name="Muller storms Gun Hill from the east", name_af="Muller bestorm Gun Hill uit die ooste")
+    add("LineString", smooth([(-1490, 1300), (-1000, 900), (-400, 500)]), role="move", side="b", phase=2, name="W. Viljoen's Johannesburgers and Police attack the north trenches", name_af="W. Viljoen se Johannesburgers en Polisie val die noordelike loopgrawe aan")
+    add("LineString", [(-700, 700), (-100, 350)], role="fire", side="b", phase=2)
+    add("LineString", [(1300, -1000), (800, -1150)], role="fire", side="b", phase=2)
+    add("Point", (1400, -1650), role="label", side="b", phase=2, name="03:30: Gun Hill carried almost at once", name_af="03:30: Gun Hill byna dadelik ingeneem")
+    # phase 3: dawn, the surrender
+    add("LineString", smooth([(-400, 450), (-500, 150), (-700, -100)]), role="move", side="b", phase=3, name="Ring tightens on South and Middle Hills", name_af="Ring trek toe om South en Middle Hill")
+    add("Point", (170, -300), role="label", side="a", phase=3, name="Major Cotton wounded on Middle Hill; surrender", name_af="Majoor Cotton op Middle Hill gewond; oorgawe")
+    add("Point", (-1700, -650), role="label", side="a", phase=3, name="King's Kopje holds out", name_af="King's Kopje hou uit")
+    # phase 4: the gun is taken away
+    add("LineString", smooth([(700, -1100), (300, -300), (-400, 700), (-1500, 1300), (-2500, 2300)]), role="move", side="b", phase=4,
+        name="The 'Lady Roberts', 250 prisoners and wagons to Dullstroom", name_af="Die 'Lady Roberts', 250 krygsgevangenes en waens na Dullstroom")
+    add("LineString", [(1300, 2450), (600, 900)], role="fire", side="a", phase=4, name="Shellfire from Zwart Kopjes", name_af="Granaatvuur van Zwart Kopjes")
+    add("Point", (-1100, -1500), role="label", side="b", phase=4, name="Shell cart left stuck in a marsh; hailstorm", name_af="Granaatkar in 'n moeras vasgeval; haelstorm")
+    return F
+
+
+BATTLES = {"evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
 
 
 def main():

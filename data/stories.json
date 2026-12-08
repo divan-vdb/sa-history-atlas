@@ -1349,5 +1349,318 @@
     "record": "evt-1854-orange-river-convention"
    }
   ]
+ },
+ {
+  "id": "story-viljoen-eastern-transvaal",
+  "title": "Ben Viljoen's war in the eastern Transvaal, 1900–1902",
+  "title_af": "Ben Viljoen se oorlog in die oostelike Transvaal, 1900–1902",
+  "summary": "How a Johannesburg commandant became one of the last Boer generals in the field: the raids on the railway, the fifteen-hour stand at Rhenosterkop, the capture of the 'Lady Roberts' at Helvetia, the great night attack on Belfast, and his capture near Lydenburg in January 1902.",
+  "summary_af": "Hoe 'n Johannesburgse kommandant een van die laaste Boeregenerale in die veld geword het: die strooptogte op die spoorlyn, die vyftien uur lange weerstand by Rhenosterkop, die buit van die 'Lady Roberts' by Helvetia, die groot nagaanval op Belfast, en sy gevangeneming naby Lydenburg in Januarie 1902.",
+  "records": [
+   "evt-1900-diamond-hill-donkerhoek",
+   "evt-1900-bergendal-belfast",
+   "evt-1900-balmoral-wilge-river",
+   "evt-1900-renosterkop",
+   "evt-1900-helvetia",
+   "evt-1901-belfast-attack",
+   "evt-1902-viljoen-captured",
+   "per-ben-viljoen",
+   "per-chris-muller"
+  ],
+  "cast": [
+   {
+    "name": "Ben Viljoen",
+    "role": "Assistant commandant-general of the Transvaal forces; led the eastern commandos",
+    "role_af": "Assistent-kommandant-generaal van die Transvaalse magte; het die oostelike kommando's gelei",
+    "record": "per-ben-viljoen"
+   },
+   {
+    "name": "Chris Muller",
+    "role": "His fighting general; led the hardest attacks",
+    "role_af": "Sy veggeneraal; het die moeilikste aanvalle gelei",
+    "record": "per-chris-muller"
+   },
+   {
+    "name": "Wynand Viljoen",
+    "role": "His brother; commandant of the Johannesburgers",
+    "role_af": "Sy broer; kommandant van die Johannesburgers",
+    "src": [
+     "src-viljoen-reminiscences-1902",
+     "src-times-history-v5"
+    ]
+   },
+   {
+    "name": "Arthur Paget",
+    "role": "British major-general at Rhenosterkop",
+    "role_af": "Britse generaal-majoor by Rhenosterkop",
+    "record": "per-arthur-paget"
+   },
+   {
+    "name": "Horace Smith-Dorrien",
+    "role": "British commander at Belfast",
+    "role_af": "Britse bevelvoerder by Belfast",
+    "record": "per-horace-smith-dorrien"
+   },
+   {
+    "name": "Stapleton Cotton",
+    "role": "Commanded the garrison that surrendered at Helvetia",
+    "role_af": "Het die garnisoen gelei wat by Helvetia oorgegee het",
+    "record": "per-stapleton-cotton"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1900-06-12",
+    "title": "Promoted general",
+    "title_af": "Tot generaal bevorder",
+    "record": "evt-1900-diamond-hill-donkerhoek",
+    "text": "After Diamond Hill, Commandant Ben Viljoen was made a general, commanding the Krugersdorp, Germiston, Boksburg and Johannesburg commandos and the Johannesburg Police.",
+    "text_af": "Ná Donkerhoek is kommandant Ben Viljoen tot generaal bevorder, met bevel oor die Krugersdorpse, Germistonse, Boksburgse en Johannesburgse kommando's en die Johannesburgse Polisie.",
+    "src": [
+     "src-v12-samilitaryhistory-vol172rs"
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1900-08-27",
+    "title": "Bergendal",
+    "title_af": "Bergendal",
+    "record": "evt-1900-bergendal-belfast",
+    "text": "The Johannesburg Police held the rocks at Bergendal to the end; the survivors joined Viljoen's reorganised force.",
+    "text_af": "Die Johannesburgse Polisie het die rotse by Bergendal tot die einde gehou; die oorlewendes het by Viljoen se herorganiseerde mag aangesluit.",
+    "src": [
+     "src-v12-samilitaryhistory-vol172rs"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1900-10-28",
+    "title": "Sent north-east of Pretoria",
+    "title_af": "Noordoos van Pretoria gestuur",
+    "text": "A council of war at Nylstroom ordered Viljoen to reorganise the commandos north and east of Pretoria and keep order there.",
+    "text_af": "'n Krygsraad by Nylstroom het Viljoen beveel om die kommando's noord en oos van Pretoria te herorganiseer en orde te hou.",
+    "src": [
+     "src-v12-samilitaryhistory-vol172rs"
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1900-11-19",
+    "title": "Raids on the railway",
+    "title_af": "Strooptogte op die spoorlyn",
+    "record": "evt-1900-balmoral-wilge-river",
+    "text": "Simultaneous attacks on Balmoral and Wilge River stations failed, but alarmed the British.",
+    "text_af": "Gelyktydige aanvalle op Balmoral- en Wilgerivier-stasie het misluk, maar die Britte ontstel.",
+    "src": [
+     "src-viljoen-reminiscences-1902",
+     "src-v12-samilitaryhistory-vol172rs"
+    ]
+   },
+   {
+    "n": 5,
+    "date": "1900-11-29",
+    "title": "Rhenosterkop",
+    "title_af": "Rhenosterkop",
+    "record": "evt-1900-renosterkop",
+    "text": "Fifteen hours of failed British charges against boulder-strewn kopjes; the commandos slipped away in the night.",
+    "text_af": "Vyftien uur van mislukte Britse bestormings teen klipbesaaide koppies; die kommando's het snags weggeglip.",
+    "src": [
+     "src-times-history-v5",
+     "src-v12-samilitaryhistory-vol172rs",
+     "src-viljoen-reminiscences-1902"
+    ]
+   },
+   {
+    "n": 6,
+    "date": "1900-12-16",
+    "title": "Christmas at the Bothasberg",
+    "title_af": "Kersfees by die Bothasberg",
+    "text": "Undisturbed at the foot of the Bothasberg, the commandos kept Dingane's Day with a service and sports; Acting President Burger, at the Tautesberg nearby, praised the stand at Rhenosterkop.",
+    "text_af": "Ongestoord aan die voet van die Bothasberg het die kommando's Dingaansdag met 'n diens en sport gehou; waarnemende president Burger, naby by die Tautesberg, het die weerstand by Rhenosterkop geprys.",
+    "src": [
+     "src-viljoen-reminiscences-1902"
+    ]
+   },
+   {
+    "n": 7,
+    "date": "1900-12-29",
+    "title": "Helvetia and the 'Lady Roberts'",
+    "title_af": "Helvetia en die 'Lady Roberts'",
+    "record": "evt-1900-helvetia",
+    "text": "A night attack took the Helvetia post, about 250 prisoners and the 4.7-inch naval gun 'The Lady Roberts'.",
+    "text_af": "'n Nagaanval het die Helvetia-pos, sowat 250 krygsgevangenes en die 4,7-duim-vlootkanon 'The Lady Roberts' ingeneem.",
+    "src": [
+     "src-times-history-v5",
+     "src-viljoen-reminiscences-1902"
+    ]
+   },
+   {
+    "n": 8,
+    "date": "1901-01-07",
+    "title": "The night attack on Belfast",
+    "title_af": "Die nagaanval op Belfast",
+    "record": "evt-1901-belfast-attack",
+    "text": "Botha's combined attack on the railway garrisons: Monument Hill fell after a desperate fight, but Belfast held.",
+    "text_af": "Botha se gesamentlike aanval op die spoorweggarnisoene: Monument Hill het ná 'n wanhopige geveg geval, maar Belfast het gehou.",
+    "src": [
+     "src-times-history-v5"
+    ]
+   },
+   {
+    "n": 9,
+    "date": "1902-01-25",
+    "title": "Captured",
+    "title_af": "Gevang",
+    "record": "evt-1902-viljoen-captured",
+    "text": "Ambushed near Lydenburg on his way back from the government at Oshoek; sent to St Helena, where he wrote his memoir.",
+    "text_af": "Naby Lydenburg in 'n hinderlaag gelok op pad terug van die regering by Oshoek; na St. Helena gestuur, waar hy sy memoires geskryf het.",
+    "src": [
+     "src-viljoen-reminiscences-1902"
+    ]
+   }
+  ],
+  "motives": [
+   {
+    "who": "Ben Viljoen (his own account)",
+    "who_af": "Ben Viljoen (sy eie weergawe)",
+    "text": "With no reserves and little ammunition, his rule was to fight whenever he could and retire when he could no longer hold on, and to kill as many of the enemy as possible without exposing his own men.",
+    "text_af": "Sonder reserwes en met min ammunisie was sy reël om te veg wanneer hy kon en terug te trek wanneer hy nie meer kon uithou nie, en om soveel vyande moontlik uit te skakel sonder om sy eie manne bloot te stel.",
+    "src": [
+     "src-viljoen-reminiscences-1902"
+    ]
+   }
+  ],
+  "perspectives": [
+   {
+    "view": "The Times History (1907)",
+    "view_af": "The Times History (1907)",
+    "text": "Rhenosterkop was the last orthodox pitched battle; Paget won the ground but not the war, because the war for positions was over.",
+    "text_af": "Rhenosterkop was die laaste ortodokse opgestelde slag; Paget het die grond gewen maar nie die oorlog nie, want die oorlog om stellings was verby.",
+    "src": [
+     "src-times-history-v5"
+    ]
+   },
+   {
+    "view": "Conan Doyle (1902)",
+    "view_af": "Conan Doyle (1902)",
+    "text": "Helvetia was a small reverse that should make the British respect their enemy and be critical of themselves; Cotton's sentence was harsh.",
+    "text_af": "Helvetia was 'n klein terugslag wat die Britte hul vyand moes laat respekteer en krities teenoor hulself moes maak; Cotton se vonnis was hard.",
+    "src": [
+     "src-doyle-great-boer-war"
+    ]
+   }
+  ],
+  "sources": [
+   "src-viljoen-reminiscences-1902",
+   "src-times-history-v5",
+   "src-v12-samilitaryhistory-vol172rs",
+   "src-doyle-great-boer-war"
+  ]
+ },
+ {
+  "id": "story-lady-roberts",
+  "title": "The 'Lady Roberts': the gun the Boers took at Helvetia",
+  "title_af": "Die 'Lady Roberts': die kanon wat die Boere by Helvetia gebuit het",
+  "summary": "A British 4.7-inch naval gun, named in honour of the wife of the commander-in-chief, guarded the Lydenburg road at Helvetia until Viljoen's commandos took it in a night attack, joked about it with Smith-Dorrien, sang about it, and never managed to fire it.",
+  "summary_af": "'n Britse 4,7-duim-vlootkanon, ter ere van die vrou van die opperbevelhebber vernoem, het die Lydenburg-pad by Helvetia bewaak totdat Viljoen se kommando's dit in 'n nagaanval gebuit het, met Smith-Dorrien daaroor gegrap het, daaroor gesing het, en dit nooit kon afvuur nie.",
+  "records": [
+   "evt-1900-helvetia",
+   "per-lord-roberts",
+   "per-ben-viljoen",
+   "per-chris-muller",
+   "per-horace-smith-dorrien"
+  ],
+  "cast": [
+   {
+    "name": "Nora, Lady Roberts",
+    "role": "Wife of Lord Roberts; the gun bore her name",
+    "role_af": "Vrou van lord Roberts; die kanon het haar naam gedra",
+    "src": [
+     "src-wiki-battle-of-helvetia",
+     "src-bennett-lady-roberts"
+    ]
+   },
+   {
+    "name": "Chris Muller",
+    "role": "Took the gun on Gun Hill",
+    "role_af": "Het die kanon op Gun Hill gebuit",
+    "record": "per-chris-muller"
+   },
+   {
+    "name": "F. W. Reitz",
+    "role": "State Secretary; wrote the song",
+    "role_af": "Staatsekretaris; het die lied geskryf",
+    "record": "per-francis-william-reitz"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1900-10",
+    "title": "A big gun for Helvetia",
+    "title_af": "'n Groot kanon vir Helvetia",
+    "text": "When the eastern Transvaal was garrisoned in October 1900, one 4.7-inch gun was listed at Helvetia, one of the posts on the road from Machadodorp to Lydenburg.",
+    "text_af": "Toe die oostelike Transvaal in Oktober 1900 beset is, is een 4,7-duim-kanon by Helvetia gelys, een van die poste aan die pad van Machadodorp na Lydenburg.",
+    "src": [
+     "src-maurice-official-history-v3"
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1900-12-29",
+    "title": "Taken in the dark",
+    "title_af": "In die donker gebuit",
+    "record": "evt-1900-helvetia",
+    "text": "Muller's men stormed Gun Hill from the unguarded side at 3.30 a.m. and found the naval gun in the great fort.",
+    "text_af": "Muller se manne het Gun Hill om 03:30 van die onbewaakte kant bestorm en die vlootkanon in die groot fort gevind.",
+    "src": [
+     "src-viljoen-reminiscences-1902",
+     "src-times-history-v5"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1900-12-30",
+    "title": "'An undesirable inhabitant'",
+    "title_af": "'n 'Ongewenste inwoner'",
+    "text": "Viljoen wrote to Smith-Dorrien that he had expelled the lady as an undesirable; Smith-Dorrien advised flannel next to the skin, since she was not used to sleeping in the open.",
+    "text_af": "Viljoen het aan Smith-Dorrien geskryf dat hy die dame as 'n ongewenste uitgesit het; Smith-Dorrien het flennie op die vel aanbeveel, aangesien sy nie gewoond was om in die ope te slaap nie.",
+    "src": [
+     "src-viljoen-reminiscences-1902"
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1901-01",
+    "title": "A song and a failed shell",
+    "title_af": "'n Lied en 'n mislukte granaat",
+    "text": "F. W. Reitz's song about the capture was sung on commando. Without its shells, the gun was tried with a cut-down Long Tom shell, which burst at the muzzle; it was hidden near the Tautesberg.",
+    "text_af": "F. W. Reitz se lied oor die buit is op kommando gesing. Sonder sy granate is die kanon met 'n afgesnyde Long Tom-granaat probeer, wat by die loop gebars het; dit is naby die Tautesberg weggesteek.",
+    "src": [
+     "src-viljoen-reminiscences-1902",
+     "src-bennett-lady-roberts"
+    ]
+   },
+   {
+    "n": 5,
+    "date": "1901-04",
+    "title": "The remains found",
+    "title_af": "Die oorblyfsels gevind",
+    "text": "During Kitchener's drive north of the railway in April 1901, the British found the remains of the big naval gun taken at Helvetia.",
+    "text_af": "Tydens Kitchener se dryfjag noord van die spoorlyn in April 1901 het die Britte die oorblyfsels van die groot vlootkanon wat by Helvetia gebuit is, gevind.",
+    "src": [
+     "src-doyle-great-boer-war"
+    ]
+   }
+  ],
+  "sources": [
+   "src-viljoen-reminiscences-1902",
+   "src-times-history-v5",
+   "src-maurice-official-history-v3",
+   "src-doyle-great-boer-war",
+   "src-bennett-lady-roberts",
+   "src-wiki-battle-of-helvetia"
+  ]
  }
 ]
