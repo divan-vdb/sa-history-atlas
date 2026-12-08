@@ -17,6 +17,7 @@ import * as battle from './battle.js';
 import * as sound from './sound.js';
 import { hasViewer, openViewer } from './replica-viewer.js';
 import { buildLinkIndex } from './autolink.js';
+import { lifeStory } from './lifestory.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
 let ctxRef = null; // the panel callbacks, also used by the storyline bar
 let replicaUi = null; // the 3D replica chip (relabelled on language change)
@@ -333,7 +334,15 @@ async function boot() {
     onNav: (d) => navGo(d),
     navState,
     onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory(); insight.hide(); refresh(); },
-    storiesFor: (id) => db.storiesByRec.get(id) ?? [],
+    storiesFor: (id) => {
+      const list = db.storiesByRec.get(id) ?? [];
+      const r = db.byId.get(id);
+      if (r?.kind !== 'person') return list;
+      const ls = lifeStory(r, db.records);            // the person's life as a storyline, built on the fly
+      if (!ls) return list;
+      if (!db.stories.includes(ls)) db.stories.push(ls);
+      return [ls, ...list];
+    },
     linksTo: (id) => db.linksIn.get(id) ?? [],
     onStory: (id) => {
       const st = db.stories.find(s => s.id === id); if (!st) return;

@@ -482,7 +482,8 @@
     "forward": "Vorentoe",
     "begin": "Begin",
     "step_of": "stap {n} van {m}",
-    "leave": "Sluit die storielyn"
+    "leave": "Sluit die storielyn",
+    "life_kicker": "Lewensverhaal"
   },
   "ships": {
     "section": "Skepe",

@@ -859,3 +859,8 @@ a.xlink { color: inherit; text-decoration: underline; text-decoration-color: rgb
 a.xlink:hover, a.xlink:focus-visible { color: #f3d98f; text-decoration-color: #f3d98f; }
 a.xl-story { text-decoration-style: dashed; text-decoration-color: rgba(224,53,43,.75); }
 a.xl-poi, a.xl-town { text-decoration-style: dotted; }
+
+/* ---------- life stories (lifestory.js) ---------- */
+.life-hero { background: radial-gradient(120% 140% at 20% 0%, rgba(217,164,58,.35), transparent 60%), linear-gradient(160deg, #2a2013, #15100a); }
+.life-hero .hero-title { color: #f6dc95; text-shadow: 0 0 18px rgba(246,220,149,.35); }
+.story-cta:has(+ .story-cta) { margin-bottom: 6px; }

@@ -450,10 +450,10 @@ export function openStory(st) {
   const cast = (st.cast ?? []).map(c => `<li><span class="tok-face">${svg(KIND_ICON.person, 14)}</span><span><b>${c.record ? `<a href="#${esc(c.record)}" data-open="${esc(c.record)}">${esc(c.name)}</a>` : esc(c.name)}</b><br><span class="tok-role">${esc(L(c, 'role'))}</span>${cite(c.src ?? [])}</span></li>`).join('');
   const block = (list, k1, k2) => (list ?? []).map(m => `<div class="perspective"><h4>${esc(L(m, k1))}</h4><p>${lk(L(m, k2))}${cite(m.src)}</p></div>`).join('');
   const srcHtml = sourcesList(order);
-  show(`<header class="dossier-hero story-hero" style="--c:#e0352b">
+  show(`<header class="dossier-hero story-hero${st.life ? ' life-hero' : ''}" style="--c:${st.life ? '#d9a43a' : '#e0352b'}">
       <svg class="hero-pattern" viewBox="0 0 24 24" aria-hidden="true"><path d="${CAT_ICON.exploration}" fill="currentColor"/></svg>
       <div class="hero-emblem">${svg(CAT_ICON.exploration, 26)}</div>
-      <div class="hero-kicker">${esc(t('story.kicker'))} · ${esc(t('story.n_steps', { n: st.steps.length }))}</div>
+      <div class="hero-kicker">${esc(t(st.life ? 'story.life_kicker' : 'story.kicker'))} · ${esc(t('story.n_steps', { n: st.steps.length }))}</div>
       <h2 class="hero-title" tabindex="-1">${esc(L(st, 'title'))}</h2>${closeBtn()}
     </header>
     <div class="panel-body">

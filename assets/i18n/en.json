@@ -482,7 +482,8 @@
     "forward": "Forward",
     "begin": "Start",
     "step_of": "step {n} of {m}",
-    "leave": "Close the storyline"
+    "leave": "Close the storyline",
+    "life_kicker": "Life story"
   },
   "ships": {
     "section": "Ships",
