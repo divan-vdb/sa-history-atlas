@@ -338,8 +338,7 @@ body:has(#filters:not([hidden])) .cat-widget, body:has(#filters:not([hidden])) .
 .side-boer { --sc: var(--side-boer); --sc-text: #a9d0ff; --sc-bg: rgba(47, 140, 255, 0.14); }
 .side-british { --sc: var(--side-british); --sc-text: #ffb2b2; --sc-bg: rgba(225, 0, 0, 0.17); }
 .side-african { --sc: var(--side-african); --sc-text: #ffcf9c; --sc-bg: rgba(255, 138, 31, 0.15); }
-.mention { color: var(--sc-text); background: var(--sc-bg); box-shadow: inset 0 -1.5px 0 var(--sc); border-radius: 4px; padding: 0 2px; }
-a.side-link { color: var(--sc-text) !important; text-decoration-color: var(--sc) !important; }
+.people-list li a.side-link { color: var(--sc-text) !important; }
 .people-list li a.side-link { border-color: var(--sc) !important; background: var(--sc-bg); }
 .people-list li a.side-link .tok-face { background: var(--sc); color: #fff; }
 .pw-n.side-boer, .pw-n.side-british, .pw-n.side-african { color: var(--sc-text); }

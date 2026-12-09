@@ -40,45 +40,15 @@ export function sideOfText(s, heading = true) {
   return best;
 }
 
-const ALL = new RegExp(Object.values(WORDS).map(r => r.source).join('|'), 'g');
-const SKIP = new Set(['A', 'BUTTON', 'SUP', 'CITE', 'CODE', 'SCRIPT', 'STYLE', 'H1', 'H2', 'H3', 'H4', 'H5', 'SUMMARY', 'TEXTAREA', 'INPUT']);
 /**
- * Tint the mentions of each side in a card's running text, and colour links to people by their side.
- * Headings, buttons and links are left as they are (links get their person's colour instead).
+ * Colour the people tokens in a card by their side (owner, 9 Dec 2026, 15:54: colours go on boxes, frames and
+ * headings, never on the words inside a sentence, so running text is left plain).
  */
 export function tintMentions(root) {
   if (!root) return;
-  for (const a of root.querySelectorAll('a[data-open^="per-"], a[href^="#per-"]')) {
+  for (const a of root.querySelectorAll('.people-list a[data-open^="per-"], .people-list a[href^="#per-"]')) {
     const id = a.dataset.open ?? a.getAttribute('href').slice(1);
     const side = sideOfPerson(id);
     if (side) a.classList.add(`side-${side}`, 'side-link');
-  }
-  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-    acceptNode(n) {
-      for (let p = n.parentElement; p && p !== root; p = p.parentElement) {
-        if (SKIP.has(p.tagName) || p.classList.contains('mention') || p.classList.contains('no-tint')) return NodeFilter.FILTER_REJECT;
-      }
-      ALL.lastIndex = 0;
-      return ALL.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
-    },
-  });
-  const nodes = [];
-  while (walker.nextNode()) nodes.push(walker.currentNode);
-  for (const n of nodes) {
-    const text = n.nodeValue, frag = document.createDocumentFragment();
-    let last = 0;
-    ALL.lastIndex = 0;
-    for (let m; (m = ALL.exec(text));) {
-      const side = sideOfText(m[0], false);
-      if (!side) continue;
-      if (m.index > last) frag.append(text.slice(last, m.index));
-      const s = document.createElement('span');
-      s.className = `mention side-${side}`;
-      s.textContent = m[0];
-      frag.append(s);
-      last = m.index + m[0].length;
-    }
-    if (last < text.length) frag.append(text.slice(last));
-    n.replaceWith(frag);
   }
 }
