@@ -182,7 +182,7 @@ def D(y, m=1, d=1):   # a calendar date as a decimal year, the timeline's own un
 
 # Exact dates where a change of rule has one (Wikipedia articles listed in each feature's src).
 START = {"cape-1795": D(1795, 9, 16), "cape-1803": D(1803, 2, 21), "cape-1806": D(1806, 1, 18), "cape-1910": D(1910, 5, 31),
-         "natal-1843": D(1843, 5, 4), "natal-1897": D(1897, 12, 30), "natal-1910": D(1910, 5, 31),
+         "natal-1839": D(1839, 10, 12), "natal-1843": D(1843, 5, 12), "natal-1897": D(1897, 12, 30), "natal-1910": D(1910, 5, 31),
          "ofs-1854": D(1854, 2, 23), "ofs-1902": D(1902, 5, 31), "ofs-1910": D(1910, 5, 31),
          "zar-1877": D(1877, 4, 12), "zar-1881": D(1881, 8, 3), "zar-1888": D(1888, 7, 20), "zar-1902": D(1902, 5, 31), "zar-1910": D(1910, 5, 31),
          "griquawest-1871": D(1871, 10, 27), "cape-1880": D(1880, 10, 15),
@@ -278,8 +278,8 @@ add("pedi-1820", "Pedi kingdom", "Pedi-koninkryk", 1820, 1879, PEDI, "african", 
 add("venda-1800", "Venda", "Venda", 1800, 1898, VENDA, "african", "Venda chiefdoms of the Soutpansberg · conquered by the ZAR 1898", "Venda-hoofskappe van die Soutpansberg · 1898 deur die ZAR verower", [WP + "Venda"], "", "", "venda", z=3)
 
 SRC_NATAL = [WP + "Colony_of_Natal", WP + "Natalia_Republic"]
-add("natal-1839", "Natalia", "Natalia", 1839, 1843, NATAL_1843, "boer", "Boer republic 1839–1843 · British colony from 1843", "Boererepubliek 1839–1843 · Britse kolonie vanaf 1843", SRC_NATAL, "Between the Tugela and Mzimkhulu rivers.", "Tussen die Tugela- en Mzimkhulurivier.", "natal")
-add("natal-1843", "Natal", "Natal", 1843, 1897, NATAL_1843, "british", "British colony from 4 May 1843 · Boer republic 1839–1843", "Britse kolonie vanaf 4 Mei 1843 · Boererepubliek 1839–1843", SRC_NATAL, "Its border with the Zulu kingdom ran along the Tugela and Buffalo rivers.", "Sy grens met die Zoeloekoninkryk het langs die Tugela- en Buffelsrivier geloop.", "natal")
+add("natal-1839", "Natalia", "Natalia", 1839, D(1843, 5, 12), NATAL_1843, "boer", "Boer republic, 12 October 1839 – 12 May 1843 · capital Pietermaritzburg", "Boererepubliek, 12 Oktober 1839 – 12 Mei 1843 · hoofstad Pietermaritzburg", SRC_NATAL, "Between the Tugela and Mzimkhulu rivers.", "Tussen die Tugela- en Mzimkhulurivier.", "natal")
+add("natal-1843", "Natal", "Natal", 1843, 1897, NATAL_1843, "british", "British colony from 12 May 1843 (some sources: 4 May) · Boer republic 1839–1843", "Britse kolonie vanaf 12 Mei 1843 (sommige bronne: 4 Mei) · Boererepubliek 1839–1843", SRC_NATAL, "Its border with the Zulu kingdom ran along the Tugela and Buffalo rivers.", "Sy grens met die Zoeloekoninkryk het langs die Tugela- en Buffelsrivier geloop.", "natal")
 add("natal-1897", "Natal", "Natal", 1897, 1903, U(NATAL_1843, ZULU_KINGDOM.difference(VRYHEID), TONGALAND), "british", "British colony 1843–1910 · Zululand joined 1897", "Britse kolonie 1843–1910 · Zoeloeland in 1897 ingelyf", SRC_NATAL, "", "", "natal")
 add("natal-1903", "Natal", "Natal", 1903, 1910, KZN.difference(GE), "british", "British colony 1843–1910 · Vryheid and Utrecht joined 1903", "Britse kolonie 1843–1910 · Vryheid en Utrecht in 1903 ingelyf", SRC_NATAL, "", "", "natal")
 add("natal-1910", "Natal", "Natal", 1910, 1994, KZN.difference(GE), "union", "Province 1910–1994", "Provinsie 1910–1994", [WP + "Natal_Province"], "", "", "natal")

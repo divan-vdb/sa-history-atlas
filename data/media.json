@@ -251,5 +251,35 @@
   "kind": "ai",
   "note": "Supplied by the atlas owner (8 December 2026) as an AI-made portrait. It is an imagined likeness styled as an old photograph, not a photograph of Paul Kruger and not made from life.",
   "note_af": "Deur die eienaar van die atlas verskaf (8 Desember 2026) as 'n portret wat met KI gemaak is. Dit is 'n verbeelde gelykenis in die styl van 'n ou foto, nie 'n foto van Paul Kruger nie en nie na die lewe gemaak nie."
+ },
+ "per-andries-pretorius": {
+  "thumb": "assets/portraits/andries-pretorius-ai-sm.jpg",
+  "full": "assets/portraits/andries-pretorius-ai.jpg",
+  "page": "",
+  "file": "andries-pretorius-ai.jpg",
+  "author": "Atlas owner",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "caption": "Andries Wilhelmus Jacobus Pretorius (1798–1853), Commandant-General of the Voortrekkers at Blood River and later of the Transvaal.",
+  "caption_af": "Andries Wilhelmus Jacobus Pretorius (1798–1853), kommandant-generaal van die Voortrekkers by Bloedrivier en later van die Transvaal.",
+  "note": "Representation made with AI and supplied by the atlas owner (9 December 2026).",
+  "note_af": "Voorstelling met KI gemaak en deur die eienaar van die atlas verskaf (9 Desember 2026).",
+  "gallery": [
+   {
+    "thumb": "assets/portraits/andries-pretorius-sling-ai-sm.jpg",
+    "full": "assets/portraits/andries-pretorius-sling-ai.jpg",
+    "file": "andries-pretorius-sling-ai.jpg",
+    "author": "Atlas owner",
+    "licence": "Used with the owner's permission",
+    "kind": "ai",
+    "caption": "Andries Pretorius with his left arm in a sling and his rifle in his right hand. At Blood River on 16 December 1838 an assegai wounded him in the hand; he was one of only three men in the laager who were hurt, and none was killed. Artists have long shown him this way: the national heritage register lists a painting of him on horseback with one arm in a sling. The sources checked mention no other wound in his career. They do not describe exactly how the stab happened, so popular details such as a stumbling horse or a warrior hiding in the donga are left out here.",
+    "caption_af": "Andries Pretorius met sy linkerarm in 'n slinger en sy geweer in sy regterhand. By Bloedrivier op 16 Desember 1838 het 'n assegaai hom in die hand gewond; hy was een van net drie manne in die laer wat beseer is, en niemand het gesneuwel nie. Kunstenaars beeld hom lank reeds so uit: die nasionale erfenisregister lys 'n skildery van hom te perd met een arm in 'n slinger. Die bronne wat nagegaan is, noem geen ander wond in sy loopbaan nie. Hulle beskryf nie presies hoe die steek gebeur het nie, so gewilde besonderhede soos 'n struikelende perd of 'n krygsman wat in die sloot wegkruip, is hier weggelaat.",
+    "sources": [
+     "src-wiki-pretorius",
+     "src-saho-blood-river",
+     "src-sahris-pretorius-sling"
+    ]
+   }
+  ]
  }
 }

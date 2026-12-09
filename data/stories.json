@@ -1353,6 +1353,239 @@
   ]
  },
  {
+  "id": "story-pretorius-potgieter",
+  "title": "Rivals: Pretorius and Potgieter, 1838–1853",
+  "title_af": "Teenstanders: Pretorius en Potgieter, 1838–1853",
+  "summary": "The defining split of the Great Trek: Hendrik Potgieter, the early pioneer who believed freedom lay deep in the interior, against Andries Pretorius, the late-comer who won Blood River and wanted a republic with a port. From Italeni to the tent at Rustenburg, and the two deaths that followed.",
+  "summary_af": "Die bepalende skeuring van die Groot Trek: Hendrik Potgieter, die vroeë baanbreker wat geglo het vryheid lê diep in die binneland, teenoor Andries Pretorius, die laatkommer wat Bloedrivier gewen en 'n republiek met 'n hawe wou hê. Van Italeni tot die tent by Rustenburg, en die twee sterftes wat gevolg het.",
+  "sources": [
+   "src-wiki-pretorius",
+   "src-wiki-hendrik-potgieter",
+   "src-ransford-great-trek",
+   "src-saho-rustenburg-colonial",
+   "src-wiki-natalia"
+  ],
+  "records": [
+   "evt-1838-italeni",
+   "evt-1838-pretorius-takes-command",
+   "evt-1838-ncome",
+   "evt-1839-natalia-republic",
+   "evt-1843-natal-annexed",
+   "evt-1848-boomplaats",
+   "evt-1852-sand-river-convention",
+   "evt-1852-pretorius-potgieter-reconciliation",
+   "evt-1855-pretoria-founded"
+  ],
+  "cast": [
+   {
+    "name": "Andries Pretorius",
+    "role": "Commandant-General in Natal, then of Potchefstroom and Rustenburg",
+    "role_af": "Kommandant-generaal in Natal, daarna van Potchefstroom en Rustenburg",
+    "record": "per-andries-pretorius"
+   },
+   {
+    "name": "Hendrik Potgieter",
+    "role": "Early trek leader; founder of Potchefstroom, Ohrigstad and Schoemansdal",
+    "role_af": "Vroeë trekleier; stigter van Potchefstroom, Ohrigstad en Schoemansdal",
+    "record": "per-hendrik-potgieter"
+   },
+   {
+    "name": "Marthinus Wessel Pretorius",
+    "role": "Andries's son; founded Pretoria",
+    "role_af": "Andries se seun; het Pretoria gestig",
+    "record": "per-marthinus-wessel-pretorius"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1838-04-11",
+    "title": "Italeni",
+    "title_af": "Italeni",
+    "text": "Potgieter and Piet Uys lead a commando against Dingane; it is ambushed, Uys and his son Dirkie are killed, and many Natal trekkers blame Potgieter, who leaves Natal for the Highveld.",
+    "text_af": "Potgieter en Piet Uys lei 'n kommando teen Dingaan; dit word in 'n hinderlaag gelok, Uys en sy seun Dirkie sneuwel, en baie Natalse trekkers blameer Potgieter, wat Natal na die Hoëveld verlaat.",
+    "src": [
+     "src-wiki-hendrik-potgieter",
+     "src-wiki-italeni"
+    ],
+    "loc": [
+     30.8,
+     -28.68
+    ],
+    "record": "evt-1838-italeni"
+   },
+   {
+    "n": 2,
+    "date": "1838-11-25",
+    "title": "The late-comer takes command",
+    "title_af": "Die laatkommer neem bevel",
+    "text": "Andries Pretorius reaches the leaderless camps on 22 November and is Commandant-General three days later.",
+    "text_af": "Andries Pretorius bereik die leierlose laers op 22 November en is drie dae later kommandant-generaal.",
+    "src": [
+     "src-wiki-pretorius",
+     "src-saho-pretorius-command"
+    ],
+    "loc": [
+     29.9,
+     -29.0
+    ],
+    "record": "evt-1838-pretorius-takes-command"
+   },
+   {
+    "n": 3,
+    "date": "1838-12-16",
+    "title": "Blood River",
+    "title_af": "Bloedrivier",
+    "text": "Pretorius's victory at Ncome makes him the hero of Natal and eclipses the older pioneer.",
+    "text_af": "Pretorius se oorwinning by Ncome maak hom die held van Natal en oorskadu die ouer baanbreker.",
+    "src": [
+     "src-wiki-pretorius",
+     "src-ransford-great-trek"
+    ],
+    "loc": [
+     30.5417,
+     -28.1053
+    ],
+    "record": "evt-1838-ncome"
+   },
+   {
+    "n": 4,
+    "date": "1839-10-12",
+    "title": "A republic with a port",
+    "title_af": "'n Republiek met 'n hawe",
+    "text": "In Natal the trekkers found the Natalia Republic, looking to Port Natal and the sea; Potgieter's people on the Highveld want nothing to do with the coast.",
+    "text_af": "In Natal stig die trekkers die Republiek Natalia, met die oog op Port Natal en die see; Potgieter se mense op die Hoëveld wil niks met die kus te doen hê nie.",
+    "src": [
+     "src-wiki-natalia",
+     "src-ransford-great-trek"
+    ],
+    "loc": [
+     30.3794,
+     -29.6006
+    ],
+    "record": "evt-1839-natalia-republic"
+   },
+   {
+    "n": 5,
+    "date": "1843-05-12",
+    "title": "The coast is lost",
+    "title_af": "Die kus gaan verlore",
+    "text": "Britain annexes Natal. Pretorius's plan has failed, and the trekkers stream back inland, towards Potgieter's country.",
+    "text_af": "Brittanje annekseer Natal. Pretorius se plan het misluk, en die trekkers stroom terug binneland toe, na Potgieter se wêreld.",
+    "src": [
+     "src-wiki-natalia"
+    ],
+    "loc": [
+     30.3794,
+     -29.6006
+    ],
+    "record": "evt-1843-natal-annexed"
+   },
+   {
+    "n": 6,
+    "date": "1848-08-29",
+    "title": "Boomplaats and a price on his head",
+    "title_af": "Boomplaats en 'n prys op sy kop",
+    "text": "Pretorius leads the rising against British rule beyond the Orange, is beaten at Boomplaats, and flees north of the Vaal with £2,000 offered for his capture: straight into Potgieter's sphere.",
+    "text_af": "Pretorius lei die opstand teen Britse bewind oorkant die Oranje, word by Boomplaats verslaan, en vlug noord van die Vaal met £2 000 vir sy gevangeneming aangebied: reguit in Potgieter se invloedsfeer in.",
+    "src": [
+     "src-wiki-pretorius",
+     "src-wiki-boomplaats"
+    ],
+    "loc": [
+     25.98,
+     -29.88
+    ],
+    "record": "evt-1848-boomplaats"
+   },
+   {
+    "n": 7,
+    "date": "1852-01-17",
+    "title": "Sand River",
+    "title_af": "Sandrivier",
+    "text": "Acting without the Volksraad, Pretorius signs the Sand River Convention with British commissioners in a marquee by the river. Britain recognises the Transvaal; Potgieter is furious at being passed over.",
+    "text_af": "Sonder die Volksraad onderteken Pretorius die Sandrivierkonvensie met Britse kommissarisse in 'n markiestent by die rivier. Brittanje erken die Transvaal; Potgieter is woedend dat hy verbygegaan is.",
+    "src": [
+     "src-wiki-sand-river",
+     "src-wikisource-sand-river",
+     "src-ransford-great-trek"
+    ],
+    "loc": [
+     27.1,
+     -28.15
+    ],
+    "record": "evt-1852-sand-river-convention"
+   },
+   {
+    "n": 8,
+    "date": "1852-03-16",
+    "title": "The tent at Rustenburg",
+    "title_af": "Die tent by Rustenburg",
+    "text": "With armed followers of both men gathered for the Volksraad, go-betweens bring Potgieter into Pretorius's tent. The two old leaders are reconciled, psalms are sung, and the convention is approved.",
+    "text_af": "Met gewapende volgelinge van albei manne bymekaar vir die Volksraad, bring bemiddelaars Potgieter in Pretorius se tent. Die twee ou leiers word versoen, psalms word gesing, en die konvensie word goedgekeur.",
+    "src": [
+     "src-wiki-pretorius",
+     "src-saho-rustenburg-colonial",
+     "src-ransford-great-trek"
+    ],
+    "loc": [
+     27.2424,
+     -25.6672
+    ],
+    "record": "evt-1852-pretorius-potgieter-reconciliation"
+   },
+   {
+    "n": 9,
+    "date": "1852-12-16",
+    "title": "Potgieter dies",
+    "title_af": "Potgieter sterf",
+    "text": "Hendrik Potgieter dies at Zoutpansbergdorp, after a last campaign against Sekwati.",
+    "text_af": "Hendrik Potgieter sterf op Zoutpansbergdorp, ná 'n laaste veldtog teen Sekwati.",
+    "src": [
+     "src-wiki-hendrik-potgieter"
+    ],
+    "loc": [
+     29.77,
+     -23.0525
+    ],
+    "record": "per-hendrik-potgieter"
+   },
+   {
+    "n": 10,
+    "date": "1853-07-23",
+    "title": "Pretorius dies",
+    "title_af": "Pretorius sterf",
+    "text": "Andries Pretorius dies of dropsy at Grootplaats in the Magaliesberg.",
+    "text_af": "Andries Pretorius sterf aan borswater op Grootplaats in die Magaliesberg.",
+    "src": [
+     "src-wiki-pretorius"
+    ],
+    "loc": [
+     27.53389,
+     -25.85972
+    ],
+    "record": "per-andries-pretorius"
+   },
+   {
+    "n": 11,
+    "date": "1855-11-16",
+    "title": "The sons carry on",
+    "title_af": "Die seuns gaan voort",
+    "text": "Marthinus Wessel Pretorius founds Pretoria in his father's name; with Piet Potgieter and others he goes on to build the South African Republic.",
+    "text_af": "Marthinus Wessel Pretorius stig Pretoria in sy vader se naam; saam met Piet Potgieter en ander bou hy voort aan die Zuid-Afrikaansche Republiek.",
+    "src": [
+     "src-wiki-marthinus-wessel-pretorius",
+     "src-ransford-great-trek"
+    ],
+    "loc": [
+     28.1881,
+     -25.7461
+    ],
+    "record": "evt-1855-pretoria-founded"
+   }
+  ]
+ },
+ {
   "id": "story-viljoen-eastern-transvaal",
   "title": "Ben Viljoen's war in the eastern Transvaal, 1900–1902",
   "title_af": "Ben Viljoen se oorlog in die oostelike Transvaal, 1900–1902",

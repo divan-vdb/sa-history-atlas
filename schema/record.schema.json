@@ -485,6 +485,9 @@
             },
             "place_label": {
               "$ref": "#/$defs/text"
+            },
+            "place_words": {
+              "$ref": "#/$defs/text"
             }
           }
         }
@@ -1243,6 +1246,110 @@
           }
         }
       }
+    },
+    "interesting_facts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/factItem"
+      }
+    },
+    "debates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/debate"
+      }
+    },
+    "place_words": {
+      "$ref": "#/$defs/text"
+    },
+    "involved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "group",
+          "group_af",
+          "people"
+        ],
+        "properties": {
+          "group": {
+            "$ref": "#/$defs/text"
+          },
+          "group_af": {
+            "$ref": "#/$defs/text"
+          },
+          "people": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/involvedPerson"
+            }
+          }
+        }
+      }
+    },
+    "beacons": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "points",
+        "src"
+      ],
+      "properties": {
+        "points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label",
+              "label_af",
+              "lat",
+              "lng"
+            ],
+            "properties": {
+              "label": {
+                "$ref": "#/$defs/text"
+              },
+              "label_af": {
+                "$ref": "#/$defs/text"
+              },
+              "lat": {
+                "type": "number"
+              },
+              "lng": {
+                "type": "number"
+              },
+              "approx": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "directions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "text",
+              "text_af"
+            ],
+            "properties": {
+              "text": {
+                "$ref": "#/$defs/longText"
+              },
+              "text_af": {
+                "$ref": "#/$defs/longText"
+              }
+            }
+          }
+        },
+        "src": {
+          "$ref": "#/$defs/srcList"
+        }
+      }
     }
   },
   "dependentSchemas": {
@@ -1955,6 +2062,117 @@
         "accessed": {
           "type": "string",
           "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      }
+    },
+    "factItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "text",
+        "text_af",
+        "src"
+      ],
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/longText"
+        },
+        "text_af": {
+          "$ref": "#/$defs/longText"
+        },
+        "src": {
+          "$ref": "#/$defs/srcList"
+        },
+        "status": {
+          "enum": [
+            "claim",
+            "single-source",
+            "contested"
+          ]
+        }
+      }
+    },
+    "debate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "title_af",
+        "parts"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "title_af": {
+          "$ref": "#/$defs/text"
+        },
+        "intro": {
+          "$ref": "#/$defs/longText"
+        },
+        "intro_af": {
+          "$ref": "#/$defs/longText"
+        },
+        "intro_src": {
+          "$ref": "#/$defs/srcList"
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "heading",
+              "heading_af",
+              "points"
+            ],
+            "properties": {
+              "heading": {
+                "$ref": "#/$defs/text"
+              },
+              "heading_af": {
+                "$ref": "#/$defs/text"
+              },
+              "points": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/factItem"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "involvedPerson": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "role",
+        "role_af",
+        "src"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "name_af": {
+          "$ref": "#/$defs/text"
+        },
+        "role": {
+          "$ref": "#/$defs/longText"
+        },
+        "role_af": {
+          "$ref": "#/$defs/longText"
+        },
+        "src": {
+          "$ref": "#/$defs/srcList"
         }
       }
     }

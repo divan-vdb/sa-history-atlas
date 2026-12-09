@@ -566,7 +566,7 @@ export async function initMap(container, geo, context) {
     map.addControl(homeControl, 'top-right');
     map.addControl(new maplibregl.ScaleControl({ unit: 'metric' }), 'bottom-left');
     map.addControl(new maplibregl.AttributionControl({ compact: true,
-      customAttribution: 'Natural Earth · Water, dam walls and rivers © OpenStreetMap contributors (ODbL); dam dates: Wikipedia, Wikidata · HydroBASINS (HydroSHEDS, CC BY 4.0) · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · Landmark outlines © OpenStreetMap contributors (ODbL) · MapLibre · three.js' }), 'bottom-right');
+      customAttribution: 'Natural Earth · Water, dam walls and rivers © OpenStreetMap contributors (ODbL); dam dates: Wikipedia, Wikidata · HydroBASINS (HydroSHEDS, CC BY 4.0) · Terrain Tiles on AWS (Mapzen; SRTM, GMTED, ETOPO1) · Biomes: RESOLVE Ecoregions 2017 (CC BY 4.0) · Towns: Wikidata · Landmark outlines © OpenStreetMap contributors (ODbL) · MapLibre · three.js · Some portraits are representations made with AI from reference pictures and sources' }), 'bottom-right');
     map.on('error', (e) => console.warn('map:', e?.error?.message ?? e));
     map.once('load', () => {
       addDecorIcons(map); addBiomeTextures(map);

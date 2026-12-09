@@ -1,5 +1,6 @@
 // The dossier: a cinematic record card (hero, key facts, battle plan, people, sources kept small
 // at the foot), the multi-record chooser and the point-of-interest card.
+import { openLightbox } from './lightbox.js';
 import { t, tr, trx, fmtDate, fmtRange, getLang } from './i18n.js';
 import { CAT_COLOR, REPO_URL } from './config.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
@@ -7,6 +8,7 @@ import { escapeHtml as esc } from './map.js';
 import { linkify, linkScope } from './autolink.js';
 
 let LS = null;   // the links already made on the card being drawn (each target is linked once)
+let LB = [];   // the pictures of the open card, for the picture viewer
 const lk = (text) => linkify(text, LS);
 
 let el, ctx, lastFocus;
@@ -18,6 +20,10 @@ let el, ctx, lastFocus;
 export function initPanels(panelEl, context) {
   el = panelEl; ctx = context;
   el.addEventListener('click', (e) => {
+    const lb = e.target.closest('[data-lightbox]');
+    if (lb) { e.preventDefault(); openLightbox(LB, Number(lb.dataset.lightbox)); return; }
+    const tg = e.target.closest('[data-inv-toggle]');
+    if (tg) { tg.closest('.inv-card')?.classList.toggle('open'); return; }
     const a = e.target.closest('[data-open]');
     if (a) { e.preventDefault(); ctx.onOpen(a.dataset.open); return; }
     const x = e.target.closest('[data-link]');
@@ -203,7 +209,8 @@ function hero(rec, { sub = '', alts = '', media = null, extra = '' } = {}) {
   const color = CAT_COLOR[rec.cats?.[0]] ?? '#c9a24a';
   const kind = t(`kinds.${rec.kind}`);
   const cat = rec.cats?.[0] ? t(`cats.${rec.cats[0]}`) : '';
-  const img = media?.thumb ? `<div class="hero-img" style="background-image:url('${esc(media.thumb)}')" role="img" aria-label="${esc(media.alt ?? '')}"></div>` : '';
+  if (media?.thumb) LB = [{ src: media.full || media.thumb, alt: media.alt || '', caption: trx(media, 'caption') || trx(media, 'note') || '', credit: [media.author, media.licence].filter(Boolean).join(' · ') }];
+  const img = media?.thumb ? `<button type="button" class="hero-img" data-lightbox="0" style="background-image:url('${esc(media.thumb)}')" aria-label="${esc(t('lightbox.open'))}${media.alt ? `: ${esc(media.alt)}` : ''}"></button>` : '';
   const credit = media?.thumb ? `<div class="hero-credit">${esc(t('panel.image'))}: <a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(media.author || t('panel.unknown_author'))}</a>, ${esc(media.licence || '')}</div>` : '';
   return `<header class="dossier-hero" style="--c:${color}">${img}
     <svg class="hero-pattern" viewBox="0 0 24 24" aria-hidden="true"><path d="${iconFor(rec)}" fill="currentColor"/></svg>${credit}
@@ -223,6 +230,41 @@ function promptBar(rec, extra = '') {
     ${p('copy', '', t('panel.copy_link'))}
     <a class="prompt" href="${esc(reportUrl(rec))}" target="_blank" rel="noopener"><span class="lbl">${esc(t('panel.report_error'))} ↗</span></a>
   </div>`;
+}
+
+// ---------------------------------------------------------------- interesting facts, debates, beacons, people involved (owner, 9 Dec 2026)
+const statusTag = (st) => st ? `<span class="fact-tag tag-${esc(st)}">${esc(t(`facts.status_${st}`))}</span> ` : '';
+function interestingBox(list, cite) {
+  return `<details class="sec facts-box"><summary><span class="fb-k">${svg(CAT_ICON.discoveries, 16)}${esc(t('facts.title'))}</span><span class="fb-n">${list.length}</span></summary>
+    <ul class="facts-list">${list.map(f => `<li>${statusTag(f.status)}${lk(trx(f, 'text'))}${cite(f.src)}</li>`).join('')}</ul></details>`;
+}
+function debateBox(d, cite) {
+  return `<details class="sec debate-box"><summary><span class="fb-k">${svg(CAT_ICON['culture-faith'], 16)}${esc(t('facts.debate_kicker'))}</span><b>${esc(trx(d, 'title'))}</b></summary>
+    ${d.intro ? `<p class="db-intro">${lk(trx(d, 'intro'))}${d.intro_src ? cite(d.intro_src) : ''}</p>` : ''}
+    ${d.parts.map((p, i) => `<h4><span class="db-n">${i + 1}</span>${esc(trx(p, 'heading'))}</h4><ul class="facts-list">${p.points.map(f => `<li>${statusTag(f.status)}${lk(trx(f, 'text'))}${cite(f.src)}</li>`).join('')}</ul>`).join('')}
+    <p class="muted db-foot">${esc(t('facts.debate_foot'))}</p></details>`;
+}
+function dms(v, pos, neg) {
+  const a = Math.abs(v), d = Math.floor(a), mm = Math.floor((a - d) * 60), ss = Math.round(((a - d) * 60 - mm) * 60);
+  return `${d}°${String(mm).padStart(2, '0')}′${String(ss).padStart(2, '0')}″${v < 0 ? neg : pos}`;
+}
+function beaconsBox(b, cite) {
+  const pts = (b.points ?? []).map(p => `<li><b>${esc(trx(p, 'label'))}</b><br><span class="bc-dms">${dms(p.lat, 'N', 'S')}, ${dms(p.lng, 'E', 'W')}</span>
+    <span class="muted"> · ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}${p.approx ? ` · ${esc(t('facts.approx'))}` : ''}</span>
+    · <a class="ext" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=15/${p.lat}/${p.lng}" target="_blank" rel="noopener">${esc(t('facts.open_osm'))} ↗</a></li>`).join('');
+  const dirs = (b.directions ?? []).map(d => `<li>${lk(trx(d, 'text'))}</li>`).join('');
+  return sec(CAT_ICON.exploration, t('facts.beacons'), `${pts ? `<h5>${esc(t('facts.gps'))}</h5><ul class="beacons">${pts}</ul>` : ''}${dirs ? `<h5>${esc(t('facts.getting_there'))}</h5><ul class="beacons dirs">${dirs}</ul>` : ''}<p class="muted">${cite(b.src)}</p>`, 'beacons-box');
+}
+function involvedBox(groups, cite) {
+  const lang = getLang();
+  const card = (p) => {
+    const r = p.id ? ctx.getRecord(p.id) : null;
+    const name = esc((lang === 'af' && p.name_af) || p.name);
+    const role = `<span class="inv-role">${lk(trx(p, 'role'))}${cite(p.src)}</span>`;
+    return r ? `<div class="inv-card has-rec"><a href="#${esc(p.id)}" data-open="${esc(p.id)}" class="inv-name">${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">→</span></a>${role}</div>`
+      : `<div class="inv-card"><button type="button" class="inv-name" data-inv-toggle>${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">＋</span></button>${role}</div>`;
+  };
+  return sec(KIND_ICON.person, t('facts.involved'), groups.map(g => `<h5>${esc(trx(g, 'group'))}</h5><div class="inv-grid">${g.people.map(card).join('')}</div>`).join(''), 'involved-box');
 }
 
 // ---------------------------------------------------------------- battle plan
@@ -296,17 +338,23 @@ export function openRecord(rec) {
   if (rec.capital) facts.push(kf(t('panel.capital'), esc(lang === 'af' && rec.capital_af ? rec.capital_af : rec.capital)));
   if (rec.law_ref) facts.push(kf(t('panel.law_ref'), esc(rec.law_ref)));
   if (rec.loc) {
-    const note = tr(rec, 'loc_note');
-    facts.push(kf(t('panel.place'), `${note ? `${esc(note)}<br>` : ''}<span class="muted">${esc(t('panel.precision_label', { p: t(`precision.${rec.loc.precision}`) }))}</span>`, true));
+    // the place in words; how exact the pin is is said only when it is not exact (owner, 9 Dec 2026)
+    const words = tr(rec, 'place_words') || tr(rec, 'loc_note');
+    const prec = rec.loc.precision !== 'exact' ? `<span class="muted">${esc(t('panel.precision_label', { p: t(`precision.${rec.loc.precision}`) }))}</span>` : '';
+    if (words || prec) facts.push(kf(t('panel.place'), [words ? lk(words) : '', prec].filter(Boolean).join('<br>'), true));
   }
   if (portrait?.thumb) {
-    const ai = portrait.kind === 'ai';
-    const kindLabel = portrait.kind ? t(`portrait.${portrait.kind}`) : t('panel.image');
-    const author = esc(portrait.author || t('panel.unknown_author'));
-    // an AI-made portrait (the owner's) gets one short, small tag under the picture row, not on or beside the picture
-    parts.push(`<figure class="portrait${ai ? ' is-ai' : ''}"><img src="${esc(portrait.thumb)}" alt="${esc(tr(rec, 'title'))} (${esc(kindLabel)})" title="${esc(ai ? trx(portrait, 'note') : kindLabel)}" loading="lazy">
-      ${ai ? '' : `<figcaption><b>${esc(kindLabel)}</b> · ${portrait.page ? `<a href="${esc(portrait.page)}" target="_blank" rel="noopener">${author}</a>` : author}, ${esc(portrait.licence || '')}${portrait.note ? `<br><span class="muted">${esc(trx(portrait, 'note'))}</span>` : ''}</figcaption>`}</figure>`);
-  }
+    // a person's pictures: click any of them to see it larger with its caption (owner, 9 Dec 2026). AI-made pictures carry
+    // no label on or beside the picture; the site says once, in small print, that AI images are used.
+    const all = [portrait, ...(portrait.gallery ?? [])];
+    const label = (m) => m.kind && m.kind !== 'ai' ? t(`portrait.${m.kind}`) : '';
+    const credit = (m) => m.kind === 'ai' ? t('lightbox.ai_credit', { who: m.author || '' }) : [label(m), m.author, m.licence].filter(Boolean).join(' · ');
+    LB = all.map(m => ({ src: m.full || m.thumb, alt: tr(rec, 'title'), caption: trx(m, 'caption') || (m.kind !== 'ai' ? trx(m, 'note') : ''), credit: credit(m) }));
+    const main = all[0];
+    parts.push(`<figure class="portrait"><button type="button" class="pic" data-lightbox="0" aria-label="${esc(t('lightbox.open'))}"><img src="${esc(main.thumb)}" alt="${esc(tr(rec, 'title'))}" loading="lazy"></button>
+      ${all.length > 1 ? `<div class="pic-strip">${all.slice(1).map((m, k) => `<button type="button" class="pic sm" data-lightbox="${k + 1}" aria-label="${esc(t('lightbox.open'))}"><img src="${esc(m.thumb)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
+      ${main.kind !== 'ai' ? `<figcaption><b>${esc(label(main) || t('panel.image'))}</b> · ${main.page ? `<a href="${esc(main.page)}" target="_blank" rel="noopener">${esc(main.author || t('panel.unknown_author'))}</a>` : esc(main.author || t('panel.unknown_author'))}, ${esc(main.licence || '')}</figcaption>` : `<figcaption class="pic-hint">${esc(trx(main, 'caption') ? t('lightbox.hint_caption') : t('lightbox.hint'))}</figcaption>`}</figure>`);
+  } else LB = [];
   if (rec.family?.length) {
     // fathers, mothers, brothers and sisters, children and spouses, linked when they have a card
     const groups = ['father', 'mother', 'sibling', 'child', 'spouse'].map(rel => {
@@ -318,7 +366,6 @@ export function openRecord(rec) {
     facts.push(groups);
   }
   parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
-  if (portrait?.thumb && portrait.kind === 'ai') parts.push(`<p class="ai-tag">${esc(t('portrait.ai_badge'))}</p>`);
   parts.push(`<div class="chips">${catChips(rec)}</div>`);
 
   // narrative
@@ -326,7 +373,11 @@ export function openRecord(rec) {
   const detail = tr(rec, 'detail');
   if (detail) parts.push(`<p class="detail">${lk(detail)}</p>`);
   if (rec.anim) parts.push(`<p class="anim-note"><strong>${esc(t('panel.animation'))}</strong> ${esc(trx(rec.anim, 'note'))}</p>`);
+  if (rec.interesting_facts?.length) parts.push(interestingBox(rec.interesting_facts, cite));
+  (rec.debates ?? []).forEach(d => parts.push(debateBox(d, cite)));
+  if (rec.beacons) parts.push(beaconsBox(rec.beacons, cite));
 
+  if (rec.involved?.length) parts.push(involvedBox(rec.involved, cite));
   if (rec.battle) parts.push(battlePlan(rec, cite));
   if (rec.water) parts.push(floodSection(rec, cite));
   if (rec.voyage) parts.push(voyageSection(rec, cite));
@@ -421,6 +472,7 @@ export function openRecord(rec) {
   parts.push(`<details class="sources-foot"><summary>${esc(t('panel.sources_notes', { n: order.length }))}</summary>
     <h5>${esc(t('panel.sources'))}</h5><ol class="sources">${srcHtml}</ol>${differ}
     <p class="status-note">${esc(t('panel.status'))}: ${esc(t(`status.${rec.status}`))}. ${esc(t(`status_ui.note_${rec.status}`))}</p>
+    ${portrait?.thumb ? `<p class="status-note">${esc(t('lightbox.site_note'))}</p>` : ''}
     ${media?.thumb ? `<p class="status-note">${esc(t('panel.image'))}: <a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(media.file ?? '')}</a>, ${esc(media.author || t('panel.unknown_author'))}, ${esc(media.licence || '')} (Wikimedia Commons)</p>` : ''}
   </details>`);
 

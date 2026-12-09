@@ -169,6 +169,13 @@ def main():
         if usable(meta):
             meta = clean(meta)
             media[r["id"]] = {"thumb": meta["thumb"], "page": meta["page"], "author": meta.get("author") or "", "licence": meta.get("licence") or "", "file": meta["file"]}
+    # keep hand-added pictures (portraits of people with a "kind", the owner's images) that this build does not make
+    try:
+        old = json.load(open(ROOT / "data/media.json"))
+        for k, v in old.items():
+            if k not in media and (v.get("kind") or k.startswith("per-")): media[k] = v
+    except FileNotFoundError:
+        pass
     (ROOT / "data/media.json").write_text(json.dumps(media, ensure_ascii=False, indent=1) + "\n")
 
     by_kind = {}

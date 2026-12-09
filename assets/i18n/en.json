@@ -681,5 +681,29 @@
     "went": "Now at {when}.",
     "went_first": "Now at {when}, the first month of {y} with atlas events.",
     "went_year": "Now at {y}. The timeline moves in years before 1488."
+  },
+  "lightbox": {
+    "open": "Open the picture larger",
+    "prev": "Previous picture",
+    "next": "Next picture",
+    "close": "Close the picture",
+    "ai_credit": "Representation made with AI · {who}",
+    "hint": "Click the picture to see it larger",
+    "hint_caption": "Click the picture to see it larger, with the story behind it",
+    "site_note": "Some portraits in this atlas are representations made with AI, drawn as faithfully as possible from existing reference pictures and the written sources."
+  },
+  "facts": {
+    "title": "Interesting facts",
+    "status_claim": "Claim",
+    "status_single-source": "1 source",
+    "status_contested": "Sources differ",
+    "debate_kicker": "The controversy",
+    "debate_foot": "Historians and traditions disagree on these points; each claim carries its source. Know more, or see it differently? Use 'Report an error' below.",
+    "beacons": "Modern-day beacons & pinpoints",
+    "gps": "GPS coordinates",
+    "getting_there": "Getting there",
+    "approx": "approximate",
+    "open_osm": "Open on OpenStreetMap",
+    "involved": "Who was involved"
   }
 }

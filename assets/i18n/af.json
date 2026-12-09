@@ -681,5 +681,29 @@
     "went": "Nou by {when}.",
     "went_first": "Nou by {when}, die eerste maand van {y} met atlasgebeure.",
     "went_year": "Nou by {y}. Voor 1488 skuif die tydlyn in jare."
+  },
+  "lightbox": {
+    "open": "Maak die prent groter oop",
+    "prev": "Vorige prent",
+    "next": "Volgende prent",
+    "close": "Maak die prent toe",
+    "ai_credit": "Voorstelling met KI gemaak · {who}",
+    "hint": "Klik op die prent om dit groter te sien",
+    "hint_caption": "Klik op die prent om dit groter te sien, met die storie daaragter",
+    "site_note": "Sommige portrette in hierdie atlas is voorstellings wat met KI gemaak is, so getrou moontlik volgens bestaande verwysingsprente en die geskrewe bronne."
+  },
+  "facts": {
+    "title": "Interessante feite",
+    "status_claim": "Bewering",
+    "status_single-source": "1 bron",
+    "status_contested": "Bronne verskil",
+    "debate_kicker": "Die omstredenheid",
+    "debate_foot": "Historici en tradisies verskil oor hierdie punte; elke bewering dra sy bron. Weet jy meer, of sien jy dit anders? Gebruik 'Rapporteer 'n fout' hieronder.",
+    "beacons": "Hedendaagse bakens en liggings",
+    "gps": "GPS-koördinate",
+    "getting_there": "Hoe om daar te kom",
+    "approx": "by benadering",
+    "open_osm": "Maak oop op OpenStreetMap",
+    "involved": "Wie was betrokke"
   }
 }

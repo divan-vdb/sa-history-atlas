@@ -180,6 +180,13 @@ for (const r of records) {
   });
   (r.discrepancies ?? []).forEach((d, i) => d.values.forEach(v => checkSrc(`${where} discrepancies[${i}]`, v.src)));
   (r.perspectives ?? []).forEach((p, i) => checkSrc(`${where} perspectives[${i}]`, p.src));
+  // interesting facts, debates, people involved and modern-day beacons (owner, 9 Dec 2026)
+  (r.interesting_facts ?? []).forEach((f, i) => checkSrc(`${where} interesting_facts[${i}]`, f.src));
+  (r.debates ?? []).forEach((d, i) => { if (d.intro_src) checkSrc(`${where} debates[${i}]`, d.intro_src); if (!!d.intro !== !!d.intro_af) err(where, `debates[${i}] needs intro and intro_af together`);
+    d.parts.forEach((pt, j) => pt.points.forEach((f, k) => checkSrc(`${where} debates[${i}].parts[${j}].points[${k}]`, f.src))); });
+  (r.involved ?? []).forEach((g, i) => g.people.forEach((pp, j) => { checkSrc(`${where} involved[${i}].people[${j}]`, pp.src); if (pp.id) checkRef(`${where} involved[${i}].people[${j}]`, pp.id); }));
+  if (r.beacons) checkSrc(`${where} beacons`, r.beacons.src);
+  if (r.place_words && !r.i18n?.af?.place_words) err(where, 'place_words needs i18n.af.place_words');
   (r.field_notes ?? []).forEach((n, i) => checkSrc(`${where} field_notes[${i}]`, n.src));
   (r.phases ?? []).forEach((p, i) => {
     checkSrc(`${where} phases[${i}]`, p.sources); checkDate(`${where} phases[${i}]`, p.date); checkDate(`${where} phases[${i}]`, p.date_to);
