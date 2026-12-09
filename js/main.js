@@ -11,7 +11,8 @@ import * as mapView from './map.js';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
 import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js';
-import { initCalendar, openCalendar } from './calendar.js';
+import { initCalendar, openCalendar, indexDays } from './calendar.js';
+import { initMiniCal, render as renderMiniCal } from './minical.js';
 import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
@@ -173,7 +174,37 @@ function refresh() {
   renderCatWidget();
   renderPeopleWidget();
   timeline?.render();
+  renderMiniCal();
   writeHash();
+}
+
+// atlas records by month and day, for the mini calendar (built once; titles follow the language)
+let dayIdx = null;
+function monthDays(y, m) {
+  if (!dayIdx) {
+    dayIdx = new Map();
+    const add = (date, r, k) => {
+      if (!date || date.length < 10 || date.startsWith('-')) return;
+      const key = date.slice(0, 7);
+      if (!dayIdx.has(key)) dayIdx.set(key, []);
+      dayIdx.get(key).push({ d: +date.slice(8, 10), r, k });
+    };
+    for (const r of db.records) {
+      if (r.kind === 'appearance') continue;
+      if (r.kind === 'person') { add(r.born?.date, r, 'born'); add(r.died?.date, r, 'died'); } else add(r.start, r, '');
+    }
+  }
+  const out = new Map();
+  for (const e of dayIdx.get(`${y}-${String(m).padStart(2, '0')}`) ?? []) {
+    const title = e.k ? `${tr(e.r, 'title')} ${t(`calendar.${e.k}_tail`)}` : tr(e.r, 'title');
+    if (!out.has(e.d)) out.set(e.d, []);
+    out.get(e.d).push({ id: e.r.id, cat: e.r.cats?.[0], title });
+  }
+  return out;
+}
+function openFromCalendar(id) {
+  const r = db.byId.get(id); if (!r) return;
+  timeline.pause(); if (r.kind !== 'person') setTime(recordSpan(r).s); selectRecord(id, { fly: !!r.loc });
 }
 
 function setTime(tv, opts = {}) {
@@ -275,7 +306,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld(); story.relabelStory(); renderPeopleWidget(); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
+  relabelWorld(); story.relabelStory(); renderPeopleWidget(); renderMiniCal(true); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -428,13 +459,26 @@ async function boot() {
       }
       return out;
     },
-    onRecord: (id) => { const r = db.byId.get(id); if (!r) return; timeline.pause(); if (r.kind !== 'person') setTime(recordSpan(r).s); selectRecord(id, { fly: !!r.loc }); },
+    onRecord: (id) => openFromCalendar(id),
     onEntry: (e) => {
       timeline.pause(); setTime(dateStartT(e.date));
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory();
       const key = /wikipedia\.org\/wiki\//.test(e.ref ?? '') ? decodeURIComponent(e.ref.split('/wiki/')[1]) : null;
       openEntry({ ...e, facts: (key && db.facts[key]) || [] }, (id) => db.sources.get(id)); refresh();
     },
+  });
+  // the month of days in the map's corner, always showing (owner, 9 Dec 2026)
+  initMiniCal(document.querySelector('.stage'), {
+    getT: () => state.t,
+    setT: (tv) => setTime(tv),
+    pause: () => timeline.pause(),
+    monthDays,
+    indexDays,
+    catOn: (c) => !c || state.cats.has(c),
+    catsKey: () => [...state.cats].sort().join(','),
+    selectedId: () => state.selected,
+    onRecord: (id) => openFromCalendar(id),
+    onFull: (y, m, d) => openCalendar(y, m, 'month', d),
   });
   await mapView.initMap(document.getElementById('map'), geo, {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),

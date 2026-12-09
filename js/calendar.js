@@ -36,10 +36,17 @@ export function initCalendar(context) {
   });
 }
 
-export async function openCalendar(y, m, mode = 'month') {
-  view = { y, m, day: null, mode };
+export async function openCalendar(y, m, mode = 'month', day = null) {
+  view = { y, m, day, mode };
   if (!dlg.open) dlg.showModal();
   await render();
+}
+
+/** How many index entries (SAHO, Wikidata) fall on each day of month m of year y (for the mini calendar). */
+export async function indexDays(y, m) {
+  const pre = `${y}-${String(m).padStart(2, '0')}-`, out = new Map();
+  for (const e of await decade(y)) if (e[0].startsWith(pre) && e[0].length >= 10) { const d = +e[0].slice(8, 10); out.set(d, (out.get(d) ?? 0) + 1); }
+  return out;
 }
 
 function step(d) {

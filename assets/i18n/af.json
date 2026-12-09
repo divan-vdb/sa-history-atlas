@@ -656,5 +656,30 @@
     "child_n": "Kinders",
     "spouse": "Eggenoot",
     "spouse_n": "Eggenote"
+  },
+  "minical": {
+    "kicker": "Kalender",
+    "prev": "Vorige maand",
+    "next": "Volgende maand",
+    "prev_year": "Vorige jaar",
+    "next_year": "Volgende jaar",
+    "open_full": "Maak die volle kalender van dae vir hierdie maand oop",
+    "fold": "Vou die kalender weg",
+    "unfold": "Wys die kalender",
+    "deep": "Voor 1488 skuif die tydlyn in jare, eeue en millennia, so daar is geen dae om te wys nie. Tik hieronder 'n datum in om daarheen te spring.",
+    "n_events": "{n} atlasgebeure",
+    "none_day": "Geen atlasgebeure op hierdie dag met die huidige kategorieë nie.",
+    "n_index": "Nog {n} gedateerde inskrywings (SAHO, Wikidata) in die volle kalender",
+    "more_index": "Nog {n} gedateerde inskrywings vir hierdie dag in die volle kalender →",
+    "open_day": "Maak hierdie dag in die volle kalender oop →",
+    "go_label": "Gaan na hierdie datum",
+    "go": "Gaan",
+    "go_placeholder": "Gaan na 'n datum: 16 Des 1838",
+    "go_hint": "Tik 'n datum soos 16 Des 1838, 1838-12-16, Desember 1838, 1652, 1000 v.C. of 100 ka",
+    "bad_date": "Die datum kon nie gelees word nie. Probeer 16 Des 1838, 1838-12-16, Desember 1838 of 1652.",
+    "out_of_range": "Die atlas strek van sowat 3 miljoen jaar gelede tot Desember 2023.",
+    "went": "Nou by {when}.",
+    "went_first": "Nou by {when}, die eerste maand van {y} met atlasgebeure.",
+    "went_year": "Nou by {y}. Voor 1488 skuif die tydlyn in jare."
   }
 }

@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { tToFrac, fracToT, snap, T_MIN, T_MAX, fromYearMonth, recordSpan, tokenToT, tToToken, roundYearsAgo } from '../js/time.js';
 import { visualState, nameAt, eventTimes } from '../js/lifecycle.js';
+import { parseDate as readTypedDate } from '../js/minical.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const index = JSON.parse(readFileSync(join(ROOT, 'data/index.json'), 'utf8'));
@@ -114,6 +115,21 @@ test('event stepping list is sorted and includes site phases', () => {
   const times = eventTimes(records);
   for (let i = 1; i < times.length; i++) assert.ok(times[i] > times[i - 1]);
   assert.ok(times.includes(ym(1891, 12)), 'Paardekraal unveiling month is a step target');
+});
+
+test('the mini calendar reads typed dates in English and Afrikaans', () => {
+  assert.deepEqual(readTypedDate('16 Dec 1838'), { y: 1838, m: 12, d: 16 });
+  assert.deepEqual(readTypedDate('16 Desember 1838'), { y: 1838, m: 12, d: 16 });
+  assert.deepEqual(readTypedDate('1838-12-16'), { y: 1838, m: 12, d: 16 });
+  assert.deepEqual(readTypedDate('16/12/1838'), { y: 1838, m: 12, d: 16 });
+  assert.deepEqual(readTypedDate('Mei 1902'), { y: 1902, m: 5 });
+  assert.deepEqual(readTypedDate('1652'), { y: 1652 });
+  assert.deepEqual(readTypedDate('1000 BCE'), { y: -999 });
+  assert.deepEqual(readTypedDate('100 ka'), { y: -98000 });
+  assert.equal(readTypedDate('31 Feb 1900'), null);
+  assert.equal(readTypedDate('29 Feb 1900'), null);
+  assert.deepEqual(readTypedDate('29 Feb 2000'), { y: 2000, m: 2, d: 29 });
+  assert.equal(readTypedDate('hello'), null);
 });
 
 console.log(`\n${passed} test groups passed.`);

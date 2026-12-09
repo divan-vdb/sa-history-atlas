@@ -656,5 +656,30 @@
     "child_n": "Children",
     "spouse": "Spouse",
     "spouse_n": "Spouses"
+  },
+  "minical": {
+    "kicker": "Calendar",
+    "prev": "Previous month",
+    "next": "Next month",
+    "prev_year": "Previous year",
+    "next_year": "Next year",
+    "open_full": "Open the full calendar of days for this month",
+    "fold": "Fold the calendar away",
+    "unfold": "Show the calendar",
+    "deep": "Before 1488 the timeline moves in years, centuries and millennia, so there are no days to show. Type a date below to jump.",
+    "n_events": "{n} atlas events",
+    "none_day": "No atlas events on this day with the current categories.",
+    "n_index": "{n} more dated entries (SAHO, Wikidata) in the full calendar",
+    "more_index": "{n} more dated entries for this day in the full calendar →",
+    "open_day": "Open this day in the full calendar →",
+    "go_label": "Go to this date",
+    "go": "Go",
+    "go_placeholder": "Go to a date: 16 Dec 1838",
+    "go_hint": "Type a date such as 16 Dec 1838, 1838-12-16, December 1838, 1652, 1000 BCE or 100 ka",
+    "bad_date": "That date could not be read. Try 16 Dec 1838, 1838-12-16, December 1838 or 1652.",
+    "out_of_range": "The atlas runs from about 3 million years ago to December 2023.",
+    "went": "Now at {when}.",
+    "went_first": "Now at {when}, the first month of {y} with atlas events.",
+    "went_year": "Now at {y}. The timeline moves in years before 1488."
   }
 }

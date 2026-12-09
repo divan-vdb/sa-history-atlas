@@ -1152,13 +1152,15 @@
    {
     "n": 1,
     "date": "1816-03-09",
-    "title": "Old grievances",
-    "title_af": "Ou griewe",
-    "text": "The hanging of the Slagtersnek rebels, when the ropes broke, the freeing of the slaves in 1834–1838, Ordinance 50 and the frontier wars all feed the frontier Boers' anger at British rule.",
-    "text_af": "Die hang van die Slagtersnek-rebelle, toe die toue breek, die vrystelling van die slawe in 1834–1838, Ordonnansie 50 en die grensoorloë voed almal die grensboere se woede oor Britse bewind.",
+    "title": "Why they left",
+    "title_af": "Waarom hulle gegaan het",
+    "text": "Why go? Old bitterness over the Slagtersnek hangings of 1816, frontier insecurity and the Sixth Frontier War, the return of Queen Adelaide Province in 1836, Ordinance 50, the end of slavery with compensation paid only in London, English courts and officials, and land too short for big families: the frontier Boers decide to leave British rule.",
+    "text_af": "Waarom gaan? Ou bitterheid oor die Slagtersnek-hangings van 1816, onveiligheid op die grens en die Sesde Grensoorlog, die teruggee van Queen Adelaide-provinsie in 1836, Ordonnansie 50, die einde van slawerny met vergoeding net in Londen betaalbaar, Engelse howe en amptenare, en te min grond vir groot gesinne: die grensboere besluit om Britse bewind te verlaat.",
     "src": [
      "src-wiki-slachters-nek",
-     "src-saho-slavery-abolished"
+     "src-saho-slavery-abolished",
+     "src-wiki-great-trek",
+     "src-fourie-links-2026-trek"
     ],
     "loc": [
      25.81,
