@@ -5,6 +5,7 @@
 // the date button moves the timeline to the moment the person first appears.
 import { t, tr } from './i18n.js';
 import { escapeHtml as esc } from './map.js';
+import { sideOfPerson } from './sides.js';
 import { dateStartT, dateEndT } from './time.js';
 
 let root, btn, pop, list, people = [], ctx, query = '', filter = 'all';
@@ -107,7 +108,7 @@ function renderList(scroll) {
     const how = p.byBirth ? t('pplw.born') : tr(p.firstTitle, 'title').split(': ').slice(1).join(': ') || t('pplw.first_event');
     html += `<li class="pw-row pw-${state}">
       <button type="button" class="pw-year" data-pw-go="${p.id}" title="${esc(t('pplw.goto'))}">${esc(yearOf(p.firstStart))}</button>
-      <button type="button" class="pw-name" data-pw-open="${p.id}"><span class="pw-n">${esc(tr(p.rec, 'title'))}</span>
+      <button type="button" class="pw-name" data-pw-open="${p.id}"><span class="pw-n${sideOfPerson(p.id) ? ` side-${sideOfPerson(p.id)}` : ''}">${esc(tr(p.rec, 'title'))}</span>
         <span class="pw-sub">${esc(lifeLine(p))}${lifeLine(p) ? ' · ' : ''}${esc(how)}</span></button></li>`;
   }
   if (!marked && !query && filter === 'all') html += `<li class="pw-now" aria-hidden="true"><span>${esc(t('pplw.now'))}</span></li>`;

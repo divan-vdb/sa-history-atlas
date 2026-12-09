@@ -3,6 +3,7 @@
 // Geometry: geo/battles/<id>.geojson (scripts/build-battles.py). Everything here starts only when
 // the viewer opens a battle or presses a button (D19).
 import { t, trx, getLang } from './i18n.js';
+import { sideOfText, SIDE_COLOR } from './sides.js';
 
 let map, ctxCb, rec = null, phase = 0, geo = null, dashRaf = 0, hud;
 // simulation (owner, 4 Dec 2026): plays the phases in order only after the viewer presses Play (D19)
@@ -38,10 +39,11 @@ export function initBattle(m, stageEl, callbacks) {
   map.addImage('battle-ford', sdfIcon(32, 32, (g) => { g.lineWidth = 4; for (const y of [10, 16, 22]) { g.beginPath(); g.moveTo(4, y); g.bezierCurveTo(10, y - 5, 16, y + 5, 28, y); g.strokeStyle = '#000'; g.stroke(); } }), { sdf: true, pixelRatio: 2 });
   hud = document.createElement('div');
   hud.className = 'hud-battle'; hud.hidden = true;
-  hud.innerHTML = `<button type="button" class="icon-btn" data-b="prev" aria-label="">‹</button>
+  // Previous and Next spelled out, in gold (owner, 9 Dec 2026)
+  hud.innerHTML = `<button type="button" class="hb-step" data-b="prev" aria-label=""><span aria-hidden="true">‹</span> <span class="hb-step-l" data-l="prev"></span></button>
     <button type="button" class="hb-play" data-b="play" aria-pressed="false"><span class="hb-play-i" aria-hidden="true">▶</span><span class="hb-play-l"></span></button>
     <div style="min-width:0"><div class="hb-title"></div><div class="hb-phase"></div><div class="hb-time"></div><div class="hb-bar"><i></i></div></div>
-    <button type="button" class="icon-btn" data-b="next" aria-label="">›</button>
+    <button type="button" class="hb-step" data-b="next" aria-label=""><span class="hb-step-l" data-l="next"></span> <span aria-hidden="true">›</span></button>
     <button type="button" class="btn" data-b="leave"></button>`;
   hud.addEventListener('click', (e) => {
     const b = e.target.closest('[data-b]')?.dataset.b;
@@ -122,6 +124,8 @@ export function setPhase(n, opts = {}) {
     hud.querySelector('.hb-time').textContent = trx(ph, 'time');
     hud.querySelector('[data-b="prev"]').setAttribute('aria-label', t('battle.prev'));
     hud.querySelector('[data-b="next"]').setAttribute('aria-label', t('battle.next'));
+    hud.querySelector('[data-l="prev"]').textContent = t('battle.prev_short');
+    hud.querySelector('[data-l="next"]').textContent = t('battle.next_short');
     hud.querySelector('[data-b="leave"]').textContent = t('battle.leave');
     syncPlay();
   }
@@ -183,7 +187,9 @@ function addArrowheads(fc) {
 }
 
 function addLayers(r) {
-  const sideColour = ['match', ['get', 'side'], 'a', r.battle.sides[0].colour, 'b', r.battle.sides[1]?.colour ?? '#b5462f', '#6b5a40'];
+  // each side in its side colour: Boers blue, British #e10000, African peoples orange (owner, 9 Dec 2026)
+  const colourOf = (s, dflt) => { const sd = s && sideOfText(s.name); return sd ? SIDE_COLOR[sd] : (s?.colour ?? dflt); };
+  const sideColour = ['match', ['get', 'side'], 'a', colourOf(r.battle.sides[0], '#6b5a40'), 'b', colourOf(r.battle.sides[1], '#b5462f'), '#6b5a40'];
   const role = (...roles) => ['in', ['get', 'role'], ['literal', roles]];
   const before = map.getLayer('rec-pulse') ? 'rec-pulse' : undefined;
   const add = (l) => map.addLayer({ source: 'battle', ...l }, before);

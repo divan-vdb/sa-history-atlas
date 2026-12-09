@@ -6,6 +6,8 @@ import { t, tr, getLang, fmtDate, fmtRange } from './i18n.js';
 import { CAT_COLOR } from './config.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 import { escapeHtml as esc } from './map.js';
+import { sideOfText, SIDE_COLOR } from './sides.js';
+import { pitProfile } from './profile.js';
 
 let box, helpers = {};
 
@@ -37,7 +39,8 @@ function glance(rec) {
   const rows = [];
   if (rec.battle?.sides?.length) {
     for (const s of rec.battle.sides) {
-      rows.push(`<div class="in-side" style="--s:${esc(s.colour ?? '#c9a24a')}"><b>${esc(L(s, 'name'))}</b>
+      const sd = sideOfText(s.name);
+      rows.push(`<div class="in-side${sd ? ` side-${sd}` : ''}" style="--s:${esc(sd ? SIDE_COLOR[sd] : (s.colour ?? '#c9a24a'))}"><b>${esc(L(s, 'name'))}</b>
         ${s.commanders ? `<span>${esc(L(s, 'commanders'))}</span>` : ''}
         ${s.strength ? `<span><i>${esc(t('insight.strength'))}</i> ${esc(L(s, 'strength'))}</span>` : ''}
         ${s.losses ? `<span><i>${esc(t('insight.losses'))}</i> ${esc(L(s, 'losses'))}</span>` : ''}</div>`);
@@ -87,6 +90,7 @@ export function showRecord(rec) {
       ${media?.link_only ? `<p class="in-photo-link"><a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a></p>` : ''}
       ${media?.thumb ? `<figure class="in-img"><img src="${esc(media.thumb)}" alt="" loading="lazy"><figcaption>${esc(t('panel.image'))}: <a href="${esc(media.page)}" target="_blank" rel="noopener">${esc(media.author || t('panel.unknown_author'))}</a>, ${esc(media.licence ?? '')}</figcaption></figure>` : ''}
       ${where ? `<p class="in-where">${svg(CAT_ICON.landmarks, 12)} ${esc(where)}</p>` : ''}
+      ${pitProfile(rec)}
       ${rows.length ? `<dl class="in-grid">${rows.join('')}</dl>` : ''}
       ${ndiff ? `<p class="in-differ">${esc(t('insight.differ', { n: ndiff }))}</p>` : ''}
       ${stories.map(st => `<button type="button" class="in-story" data-in="story" data-id="${esc(st.id)}"><span>${esc(t('story.follow'))}</span><b>${esc(getLang() === 'af' ? st.title_af : st.title)}</b></button>`).join('')}

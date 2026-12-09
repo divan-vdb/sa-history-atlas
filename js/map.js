@@ -10,6 +10,7 @@ import { initPolities, updatePolities, setPolitiesVisible } from './polities.js'
 import { initHydro, updateHydro, setCatchmentsVisible } from './hydro.js';
 import { dateStartT } from './time.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
+import { sideOfPerson } from './sides.js';
 
 const SA_BOUNDS = [[16.2, -35.2], [33.2, -21.9]];
 const MK = 1.15;          // every map marker 15% bigger (owner, 9 Dec 2026)
@@ -162,7 +163,8 @@ function addRecordLayers() {
     layout: { 'icon-image': 'person', 'icon-size': ['interpolate', ['linear'], ['zoom'], 4, 0.8 * MK, 9, 1.1 * MK], 'icon-offset': [24, -22], 'icon-pitch-alignment': 'viewport',
       'icon-allow-overlap': true, 'icon-ignore-placement': true,
       'text-field': ['get', 'label'], 'text-font': ['Open Sans Semibold'], 'text-size': 13.5, 'text-anchor': 'left', 'text-offset': [3.6, -1.85], 'text-optional': true },
-    paint: { 'text-color': '#4d3209', 'text-halo-color': 'rgba(253,249,240,1)', 'text-halo-width': 2.2 } });
+    // a person's name in their side colour (Boers blue, British soldiers red, African leaders orange; owner, 9 Dec 2026)
+    paint: { 'text-color': ['match', ['get', 'side'], 'boer', '#2f8cff', 'british', '#e10000', 'african', '#d96a00', '#4d3209'], 'text-halo-color': 'rgba(253,249,240,1)', 'text-halo-width': 2.2 } });
   // Capitals and the biggest cities on top: MapLibre places the top layer first, so record labels make way for them.
   addPlaceLayers([0]);
 }
@@ -423,7 +425,8 @@ function featureFor(rec, v) {
   else if (rec.kind === 'place') mk = 'place';
   else if (rec.kind === 'appearance') mk = 'person';
   let label = v.label ?? tr(rec, 'title');
-  if (mk === 'person') { const p = peopleById.get(rec.person); label = p ? tr(p, 'title') : label; }
+  let side = '';
+  if (mk === 'person') { const p = peopleById.get(rec.person); label = p ? tr(p, 'title') : label; side = sideOfPerson(rec.person) ?? ''; }
   return {
     type: 'Feature',
     geometry: { type: 'Point', coordinates: [rec.loc.lng, rec.loc.lat] },
@@ -431,7 +434,7 @@ function featureFor(rec, v) {
       id: rec.id, mk, icon, style: v.style, op: v.opacity, pulse: !!v.pulse, labelTier: v.labelTier,
       prom: rec.prominence ?? 3, r: (RADIUS[rec.prominence] ?? 5) * (v.style === 'active' ? 1.15 : v.style === 'ghost' || v.style === 'fading' ? 0.8 : 1),
       sz: (SIZE[rec.prominence] ?? 0.8) * (v.style === 'active' || v.pulse ? 1.18 : v.style === 'ghost' || v.style === 'fading' ? 0.8 : 1),
-      color: CAT_COLOR[cat] ?? INK, cat: cat ?? '', label,
+      color: CAT_COLOR[cat] ?? INK, cat: cat ?? '', label, side,
       when: rec.kind === 'site' || rec.kind === 'place' ? '' : fmtRange(rec.start, rec.end, rec.date_precision),
     },
   };

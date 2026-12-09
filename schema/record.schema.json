@@ -1350,6 +1350,67 @@
           "$ref": "#/$defs/srcList"
         }
       }
+    },
+    "profile": {
+      "type": "object",
+      "description": "A side view of a pit or shaft for the insight box and the card (owner, 9 Dec 2026): depths in metres, things to compare it with, a note and sources.",
+      "required": [
+        "dug_m",
+        "src"
+      ],
+      "properties": {
+        "width_m": {
+          "type": "number"
+        },
+        "dug_m": {
+          "type": "number"
+        },
+        "now_m": {
+          "type": "number"
+        },
+        "water_m": {
+          "type": "number"
+        },
+        "underground_m": {
+          "type": "number"
+        },
+        "compare": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "label_af",
+              "m"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "label_af": {
+                "type": "string"
+              },
+              "m": {
+                "type": "number"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "note": {
+          "type": "string"
+        },
+        "note_af": {
+          "type": "string"
+        },
+        "src": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
     }
   },
   "dependentSchemas": {

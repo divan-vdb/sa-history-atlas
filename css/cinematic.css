@@ -331,3 +331,133 @@ body:has(#filters:not([hidden])) .cat-widget, body:has(#filters:not([hidden])) .
 @media (min-width: 761px) and (max-width: 1180px) {
   body.panel-open .hud-era, body.panel-open .mini-cal, body.panel-open .insight { display: none; }
 }
+
+/* ============================================================ owner, 9 Dec 2026 (13:56) */
+/* ------------------------------------------------------------ side colours: Boers blue, British soldiers red, African peoples orange */
+:root { --side-boer: #2f8cff; --side-british: #e10000; --side-african: #ff8a1f; --gold: #ba9b47; --gold-2: #d8bf74; }
+.side-boer { --sc: var(--side-boer); --sc-text: #a9d0ff; --sc-bg: rgba(47, 140, 255, 0.14); }
+.side-british { --sc: var(--side-british); --sc-text: #ffb2b2; --sc-bg: rgba(225, 0, 0, 0.17); }
+.side-african { --sc: var(--side-african); --sc-text: #ffcf9c; --sc-bg: rgba(255, 138, 31, 0.15); }
+.mention { color: var(--sc-text); background: var(--sc-bg); box-shadow: inset 0 -1.5px 0 var(--sc); border-radius: 4px; padding: 0 2px; }
+a.side-link { color: var(--sc-text) !important; text-decoration-color: var(--sc) !important; }
+.people-list li a.side-link { border-color: var(--sc) !important; background: var(--sc-bg); }
+.people-list li a.side-link .tok-face { background: var(--sc); color: #fff; }
+.pw-n.side-boer, .pw-n.side-british, .pw-n.side-african { color: var(--sc-text); }
+.pw-n.side-boer::before, .pw-n.side-british::before, .pw-n.side-african::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: var(--sc); vertical-align: 1px; }
+
+/* Who was involved: each group's heading, frame and boxes in its side's colour */
+.inv-group { margin: 0 0 12px; }
+.inv-group > h5 { margin: 0 0 8px; }
+.inv-group.side-boer, .inv-group.side-british, .inv-group.side-african { padding: 10px 10px 2px; border: 1px solid color-mix(in srgb, var(--sc) 55%, transparent); border-radius: var(--r-md); background: var(--sc-bg); }
+.inv-group[class*="side-"] > h5 { color: var(--sc-text); font: 700 13px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+.inv-group[class*="side-"] > h5::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--sc); box-shadow: 0 0 8px var(--sc); }
+.inv-card { border-radius: var(--r-sm); }
+.inv-card[class*="side-"] { border-color: color-mix(in srgb, var(--sc) 70%, transparent) !important; background: color-mix(in srgb, var(--sc) 10%, rgba(0, 0, 0, 0.2)); }
+.inv-card[class*="side-"] .inv-name { color: var(--sc-text); }
+.inv-card[class*="side-"] .inv-go { color: var(--sc); }
+
+/* a person's own card, tinted by side */
+#panel[data-side="boer"] { --sc: var(--side-boer); --sc-text: #a9d0ff; --hero-a: #0f3566; --hero-b: #081326; }
+#panel[data-side="british"] { --sc: var(--side-british); --sc-text: #ffb2b2; --hero-a: #6e0000; --hero-b: #220404; }
+#panel[data-side="african"] { --sc: var(--side-african); --sc-text: #ffcf9c; --hero-a: #7a3a06; --hero-b: #261004; }
+#panel[data-side]:not([data-side=""]) .dossier-hero { background: radial-gradient(ellipse at 78% 12%, color-mix(in srgb, var(--sc) 45%, transparent), transparent 62%), linear-gradient(150deg, var(--hero-a), var(--hero-b) 72%); border-color: color-mix(in srgb, var(--sc) 60%, transparent); }
+#panel[data-side]:not([data-side=""]) .hero-kicker { color: var(--sc-text); }
+#panel[data-side]:not([data-side=""]) .hero-emblem { background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--sc) 70%, #fff 30%), color-mix(in srgb, var(--sc) 80%, #000 20%)); box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.25), 0 0 26px color-mix(in srgb, var(--sc) 70%, transparent); }
+@media (min-width: 761px) { #panel[data-side]:not([data-side=""]) { border-color: color-mix(in srgb, var(--sc) 55%, transparent); } }
+
+/* battle plan: each side in its colour; headings 2 pt bigger and in capitals; the VS badge in gold */
+.force { border-radius: var(--r-md); }
+.force h4 { font-size: 16.5px; text-transform: uppercase; letter-spacing: 0.08em; }
+.force[class*="side-"] h4 { color: var(--sc-text); }
+.force[class*="side-"] dt { color: var(--sc); filter: brightness(1.25); }
+.vs { width: 44px; height: 44px; border-radius: 50%; transform: none; background: radial-gradient(circle at 35% 30%, #e6d08e, var(--gold) 60%, #8d7330); border: 2px solid #f1e2b0; box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.35), 0 0 18px rgba(186, 155, 71, 0.55); }
+.vs span { transform: none; color: #241a06; font-weight: 800; }
+.insight .in-side[class*="side-"] i { color: var(--sc); font-style: normal; font-weight: 700; }
+.insight .in-side[class*="side-"] b { color: var(--sc-text); }
+
+/* ------------------------------------------------------------ interesting facts in gold, divided by thin gold lines */
+details.facts-box, section.facts-box { border: 1px solid rgba(186, 155, 71, 0.6) !important; background: linear-gradient(180deg, rgba(186, 155, 71, 0.1), rgba(186, 155, 71, 0.04)) !important; border-radius: var(--r-md); overflow: hidden; }
+details.facts-box > summary .fb-k, details.facts-box > summary::after, section.facts-box h4 { color: var(--gold) !important; }
+details.facts-box .fb-n { background: var(--gold); color: #1b1203; }
+details.facts-box .facts-list, section.facts-box .notes { list-style: none; margin: 0; padding: 0 18px 6px; display: block; }
+details.facts-box .facts-list li, section.facts-box .notes li { color: var(--gold); padding: 16px 0; line-height: 1.55; }
+details.facts-box .facts-list li + li, section.facts-box .notes li + li { border-top: 1px solid rgba(186, 155, 71, 0.45); }
+details.facts-box .facts-list li a:not(.side-link), section.facts-box .notes li a:not(.side-link) { color: var(--gold-2); }
+details.facts-box .facts-list sup a, section.facts-box sup a { color: #a98d47; }
+
+/* status tags at the end of a paragraph, 15% smaller, as pills */
+.fact-tag { font-size: 8.5px; padding: 2px 6px 2px; border-radius: var(--pill); margin-left: 6px; vertical-align: 1.5px; white-space: nowrap; }
+
+/* ------------------------------------------------------------ every section box rounded alike */
+details.debate-box, details.fold-box { border: 1px solid var(--line-strong); border-radius: var(--r-md); overflow: hidden; background: rgba(237, 65, 53, 0.06); padding: 0; margin: 14px 0 0; }
+details.fold-box > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+details.fold-box > summary::-webkit-details-marker { display: none; }
+details.fold-box > summary::after { content: "▾"; margin-left: auto; color: var(--gilt); transition: transform .2s; }
+details[open].fold-box > summary::after { transform: rotate(180deg); }
+details.facts-box > summary, details.debate-box > summary { padding: 12px 14px; }
+.fold-body { padding: 0 16px 12px; }
+details.beacons-box { border-color: rgba(120, 200, 190, 0.45); background: rgba(80, 170, 160, 0.07); }
+details.beacons-box > summary .fb-k, details.beacons-box > summary::after { color: #8fd6cb; }
+details.beacons-box .fb-n { background: #8fd6cb; color: #0b2422; }
+.debate-box h4 { margin: 12px 14px 4px; }
+.db-intro { margin: 2px 14px 8px; } .db-foot { margin: 8px 14px 14px; }
+.debate-box .facts-list { padding: 4px 16px 12px 32px; }
+.db-n { border-radius: var(--pill); padding: 2px 8px; }
+.differ, .differ-item, .story-cta, .step-differ, .anim-note, .notes li, .dossier-grid > div, .sources-foot, .photo-link, .replica-cta, .battle-cta .btn, .keyfacts .kf { border-radius: var(--r-md); }
+.differ-item { padding: 8px 10px; }
+
+/* ------------------------------------------------------------ figures as pictures */
+.fig-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.fig { display: flex; gap: 10px; align-items: flex-start; padding: 12px 12px 12px 10px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card-flat); }
+.fig-ico { flex: 0 0 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: rgba(239, 74, 63, 0.15); color: #ff8a7e; }
+.fig-label { font: 600 10.5px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--parch-dim); }
+.fig-value { margin-top: 4px; line-height: 1.3; }
+.fig-big { display: block; font: 700 24px/1.1 var(--font-head); color: #fff; letter-spacing: 0.01em; }
+.fig-rest { font-size: 13.5px; color: var(--parch-2); }
+.fig-note { margin-top: 5px; font-size: 12px; color: var(--parch-dim); line-height: 1.4; }
+.forces-chart { margin-top: 14px; padding: 12px 14px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-md); background: rgba(0, 0, 0, 0.18); }
+.fc-head { font: 700 11px/1 var(--font-head); letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+.fc-row { margin: 0 0 12px; }
+.fc-label { font: 600 10.5px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--parch-dim); margin-bottom: 6px; }
+.fc-bar { display: grid; grid-template-columns: minmax(90px, 30%) 1fr auto; gap: 10px; align-items: center; margin: 5px 0; font-size: 13px; }
+.fc-name { color: color-mix(in srgb, var(--c) 45%, #fff); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fc-track { position: relative; height: 12px; border-radius: var(--pill); background: rgba(255, 255, 255, 0.06); overflow: hidden; }
+.fc-track i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: var(--pill); }
+.fc-hi { background: color-mix(in srgb, var(--c) 40%, transparent); }
+.fc-lo { background: var(--c); z-index: 1; box-shadow: 0 0 10px color-mix(in srgb, var(--c) 60%, transparent); }
+.fc-num { font: 700 14px/1 var(--font-head); color: #fff; white-space: nowrap; }
+.fc-bar.none .fc-num { font: italic 12.5px/1.2 var(--font-ui); color: var(--parch-dim); grid-column: 2 / 4; }
+.fc-foot { font-size: 11.5px; color: var(--parch-dim); }
+
+/* ------------------------------------------------------------ battle bar: Previous and Next spelled out, in gold */
+.hb-step { display: inline-flex; align-items: center; gap: 4px; min-height: 38px; padding: 6px 14px; border-radius: var(--pill); border: 1px solid #e4cf8c; cursor: pointer;
+  background: linear-gradient(180deg, #d2b665, var(--gold)); color: #1f1604; font: 700 12px/1 var(--font-head); letter-spacing: 0.12em; text-transform: uppercase; box-shadow: 0 4px 14px rgba(186, 155, 71, 0.35); white-space: nowrap; }
+.hb-step:hover { background: linear-gradient(180deg, #e2c877, #c7a853); }
+.hb-step:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 760px) { .hb-step { padding: 6px 10px; min-height: 34px; font-size: 10.5px; } }
+
+/* ------------------------------------------------------------ the main timeline black again, with the rounded pill buttons */
+.timeline { background: linear-gradient(180deg, #121110, #070707) !important; border-color: rgba(255, 255, 255, 0.08); }
+.timeline .tl-btn:not(.tl-play):not(.on), .timeline .tl-speed select, .timeline .chip:not([aria-pressed="true"]) { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.16); }
+.timeline .band-rect.band-0 { fill: rgba(255, 255, 255, 0.07); }
+.timeline .band-rect.band-1 { fill: rgba(255, 255, 255, 0.03); }
+.timeline .tl-speed select option { background: #111; }
+
+/* ------------------------------------------------------------ a pit seen from the side (the Big Hole) */
+.pit-profile { margin: 8px 0 10px; }
+.pit-profile svg { width: 100%; height: auto; display: block; border-radius: var(--r-sm); background: linear-gradient(180deg, #2b4a63 0, #3b5d78 12%, rgba(0, 0, 0, 0) 12.1%); }
+.pp-ground { fill: #6b4a2e; }
+.pp-surface { stroke: #b8935e; stroke-width: 2; }
+.pp-air { fill: #1a0b08; stroke: #c7a06a; stroke-width: 1.2; }
+.pp-fill { fill: #5a4a3c; }
+.pp-water { fill: #2f8f86; opacity: 0.9; }
+.pp-cmp rect { fill: rgba(255, 255, 255, 0.82); stroke: #fff; stroke-width: 0.6; }
+.pp-cmp text, .pp-tl, .pp-pl, .pp-ul, .pp-w, .pp-cap { font: 600 11.5px/1 var(--font-ui); fill: #f4e7e3; paint-order: stroke; stroke: rgba(20, 8, 6, 0.75); stroke-width: 3px; stroke-linejoin: round; }
+.pp-cap.dark { fill: #e8dccd; }
+.pp-tick { stroke: #f4e7e3; stroke-width: 1; }
+.pp-shaft { stroke: #c7a06a; stroke-width: 1.4; stroke-dasharray: 4 3; }
+.pp-person circle { fill: #ffd23f; } .pp-person path { stroke: #ffd23f; stroke-width: 1.6; fill: none; stroke-linecap: round; }
+.pp-lead { stroke: #ffd23f; stroke-width: 1; fill: none; }
+.pp-pl { fill: #ffd23f; }
+.pit-profile figcaption { margin-top: 6px; font-size: 11.5px; color: var(--parch-dim); line-height: 1.4; }
+.insight .pit-profile { margin: 4px 0 10px; }

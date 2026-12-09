@@ -336,7 +336,12 @@
     "play": "Play",
     "pause": "Pause",
     "play_full": "Play the battle",
-    "laager3d": "See the laager in 3D"
+    "laager3d": "See the laager in 3D",
+    "not_recorded": "not recorded",
+    "chart": "Forces at a glance",
+    "chart_note": "Bars use the first number the sources give; shaded ends show a range of estimates.",
+    "prev_short": "Previous",
+    "next_short": "Next"
   },
   "poi": {
     "kicker": "Point of interest",
@@ -735,5 +740,15 @@
     "kind_symbol": "Symbol",
     "kind_economy": "Economy",
     "kind_claim": "Claim"
+  },
+  "profile": {
+    "title": "Depth from the side",
+    "person_note": "— a speck at this scale",
+    "underground": "Underground workings to {m} m",
+    "water": "Water, about {m} m",
+    "infill": "Fallen rock and debris",
+    "across": "{m} m across",
+    "aria": "Side view of the pit: dug to {dug} m, now {now} m deep with about {water} m of water",
+    "not_to_scale": "(not to scale)"
   }
 }

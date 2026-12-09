@@ -6,6 +6,8 @@ import { CAT_COLOR, REPO_URL } from './config.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 import { escapeHtml as esc } from './map.js';
 import { linkify, linkScope } from './autolink.js';
+import { sideOfPerson, sideOfText, tintMentions, SIDE_COLOR } from './sides.js';
+import { pitProfile } from './profile.js';
 
 let LS = null;   // the links already made on the card being drawn (each target is linked once)
 let LB = [];   // the pictures of the open card, for the picture viewer
@@ -76,6 +78,9 @@ function show(html, id = '') {
   const nav = ctx.navState?.() ?? { back: false, fwd: false };
   const navBar = `<nav class="card-nav" aria-label="${esc(t('panel.nav'))}"><button type="button" data-nav="-1" ${nav.back ? '' : 'disabled'} title="${esc(nav.backTitle ?? '')}">← ${esc(t('panel.back'))}</button><button type="button" data-nav="1" ${nav.fwd ? '' : 'disabled'} title="${esc(nav.fwdTitle ?? '')}">${esc(t('panel.forward'))} →</button></nav>`;
   el.innerHTML = navBar + html;
+  // side colours (owner, 9 Dec 2026): a Boer, British or African person's card is tinted; mentions in the text too
+  el.dataset.side = (id.startsWith('per-') && sideOfPerson(id)) || '';
+  tintMentions(el);
   el.hidden = false;
   el.scrollTop = 0;
   document.body.classList.add('panel-open');
@@ -235,15 +240,15 @@ function promptBar(rec, extra = '') {
 }
 
 // ---------------------------------------------------------------- interesting facts, debates, beacons, people involved (owner, 9 Dec 2026)
-const statusTag = (st) => st ? `<span class="fact-tag tag-${esc(st)}">${esc(t(`facts.status_${st}`))}</span> ` : '';
+const statusTag = (st) => st ? ` <span class="fact-tag tag-${esc(st)}">${esc(t(`facts.status_${st}`))}</span>` : '';
 function interestingBox(list, cite) {
   return `<details class="sec facts-box"><summary><span class="fb-k">${svg(CAT_ICON.discoveries, 16)}${esc(t('facts.title'))}</span><span class="fb-n">${list.length}</span></summary>
-    <ul class="facts-list">${list.map(f => `<li>${statusTag(f.status)}${lk(trx(f, 'text'))}${cite(f.src)}</li>`).join('')}</ul></details>`;
+    <ul class="facts-list">${list.map(f => `<li>${lk(trx(f, 'text'))}${cite(f.src)}${statusTag(f.status)}</li>`).join('')}</ul></details>`;
 }
 function debateBox(d, cite) {
   return `<details class="sec debate-box"><summary><span class="fb-k">${svg(CAT_ICON['culture-faith'], 16)}${esc(t('facts.debate_kicker'))}</span><b>${esc(trx(d, 'title'))}</b></summary>
     ${d.intro ? `<p class="db-intro">${lk(trx(d, 'intro'))}${d.intro_src ? cite(d.intro_src) : ''}</p>` : ''}
-    ${d.parts.map((p, i) => `<h4><span class="db-n">${i + 1}</span>${esc(trx(p, 'heading'))}</h4><ul class="facts-list">${p.points.map(f => `<li>${statusTag(f.status)}${lk(trx(f, 'text'))}${cite(f.src)}</li>`).join('')}</ul>`).join('')}
+    ${d.parts.map((p, i) => `<h4><span class="db-n">${i + 1}</span>${esc(trx(p, 'heading'))}</h4><ul class="facts-list">${p.points.map(f => `<li>${lk(trx(f, 'text'))}${cite(f.src)}${statusTag(f.status)}</li>`).join('')}</ul>`).join('')}
     <p class="muted db-foot">${esc(t('facts.debate_foot'))}</p></details>`;
 }
 function dms(v, pos, neg) {
@@ -255,7 +260,9 @@ function beaconsBox(b, cite) {
     <span class="muted"> · ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}${p.approx ? ` · ${esc(t('facts.approx'))}` : ''}</span>
     · <a class="ext" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=15/${p.lat}/${p.lng}" target="_blank" rel="noopener">${esc(t('facts.open_osm'))} ↗</a></li>`).join('');
   const dirs = (b.directions ?? []).map(d => `<li>${lk(trx(d, 'text'))}</li>`).join('');
-  return sec(CAT_ICON.exploration, t('facts.beacons'), `${pts ? `<h5>${esc(t('facts.gps'))}</h5><ul class="beacons">${pts}</ul>` : ''}${dirs ? `<h5>${esc(t('facts.getting_there'))}</h5><ul class="beacons dirs">${dirs}</ul>` : ''}<p class="muted">${cite(b.src)}</p>`, 'beacons-box');
+  const n = (b.points ?? []).length;
+  return `<details class="sec fold-box beacons-box"><summary><span class="fb-k">${svg(CAT_ICON.exploration, 16)}${esc(t('facts.beacons'))}</span>${n ? `<span class="fb-n">${n}</span>` : ''}</summary>
+    <div class="fold-body">${pts ? `<h5>${esc(t('facts.gps'))}</h5><ul class="beacons">${pts}</ul>` : ''}${dirs ? `<h5>${esc(t('facts.getting_there'))}</h5><ul class="beacons dirs">${dirs}</ul>` : ''}<p class="muted">${cite(b.src)}</p></div></details>`;
 }
 function involvedBox(groups, cite) {
   const lang = getLang();
@@ -263,23 +270,77 @@ function involvedBox(groups, cite) {
     const r = p.id ? ctx.getRecord(p.id) : null;
     const name = esc((lang === 'af' && p.name_af) || p.name);
     const role = `<span class="inv-role">${lk(trx(p, 'role'))}${cite(p.src)}</span>`;
-    return r ? `<div class="inv-card has-rec"><a href="#${esc(p.id)}" data-open="${esc(p.id)}" class="inv-name">${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">→</span></a>${role}</div>`
-      : `<div class="inv-card"><button type="button" class="inv-name" data-inv-toggle>${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">＋</span></button>${role}</div>`;
+    const side = (p.id && sideOfPerson(p.id)) || groupSide;
+    const sc = side ? ` side-${side}` : '';
+    return r ? `<div class="inv-card has-rec${sc}"><a href="#${esc(p.id)}" data-open="${esc(p.id)}" class="inv-name">${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">→</span></a>${role}</div>`
+      : `<div class="inv-card${sc}"><button type="button" class="inv-name" data-inv-toggle>${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">＋</span></button>${role}</div>`;
   };
-  return sec(KIND_ICON.person, t('facts.involved'), groups.map(g => `<h5>${esc(trx(g, 'group'))}</h5><div class="inv-grid">${g.people.map(card).join('')}</div>`).join(''), 'involved-box');
+  let groupSide = null;
+  return sec(KIND_ICON.person, t('facts.involved'), groups.map(g => {
+    groupSide = sideOfText(g.group);
+    return `<div class="inv-group${groupSide ? ` side-${groupSide}` : ''}"><h5>${esc(trx(g, 'group'))}</h5><div class="inv-grid">${g.people.map(card).join('')}</div></div>`;
+  }).join(''), 'involved-box');
+}
+
+// ---------------------------------------------------------------- figures as pictures (owner, 9 Dec 2026)
+// The first number or range in a figure ("Est. 800–1,200 ...") is read out and drawn: bars to compare the two
+// sides of a battle, and tiles with a big number for other figures. Text without numbers stays as text.
+const NUM = /(\d{1,3}(?:[,  ]\d{3})+|\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d{1,3}(?:[,  ]\d{3})+|\d+(?:\.\d+)?))?/;
+const toN = (x) => x == null ? null : Number(String(x).replace(/[,  ]/g, ''));
+function firstNumber(str) {
+  const m = NUM.exec(str ?? '');
+  if (!m) return null;
+  const lo = toN(m[1]), hi = toN(m[2]) ?? lo;
+  return { lo, hi, text: m[0], before: str.slice(0, m.index), after: str.slice(m.index + m[0].length) };
+}
+const FIG_ICON = [
+  [/kill|dead|died|deaths|gesneuwel|dood|sterf|lost|verloor|losses|verliese|casualt|wounded|gewond/i, CAT_ICON.wars],
+  [/strength|men|troops|force|army|column|commando|garrison|people|population|crowd|sterkte|manne|troepe|mag|mense|kolonne|bevolking/i, KIND_ICON.person],
+  [/hour|day|week|month|year|duration|length|duur|uur|dae|jaar|lank/i, CAT_ICON.exploration],
+  [/cost|£|rand|price|money|koste|geld|value|waarde/i, CAT_ICON.economy],
+  [/depth|height|deep|high|wide|width|area|size|diepte|hoogte|wydte|grootte|oppervlakte|km|metre|meter/i, CAT_ICON.landmarks],
+];
+const figIcon = (label) => (FIG_ICON.find(([re]) => re.test(label))?.[1]) ?? CAT_ICON.economy;
+function figureTiles(figs, cite) {
+  return `<div class="fig-grid">${figs.map(f => {
+    const label = trx(f, 'label'), value = trx(f, 'value'), n = firstNumber(value);
+    const big = n ? `<span class="fig-big">${esc(n.text)}</span>` : '';
+    const rest = n ? `${esc(n.before.replace(/^(est\.|geskat|about|sowat|c\.)\s*$/i, ''))}${esc(n.after.replace(/^[\s,:;]+/, ''))}` : esc(value);
+    return `<div class="fig"><span class="fig-ico">${svg(figIcon(label), 18)}</span><div class="fig-body"><div class="fig-label">${esc(label)}</div>
+      <div class="fig-value">${big}${rest ? `<span class="fig-rest">${rest}</span>` : ''}${estTag(f.status)}${cite(f.src)}</div>
+      ${f.note ? `<div class="fig-note">${esc(trx(f, 'note'))}</div>` : ''}</div></div>`;
+  }).join('')}</div>`;
+}
+/** Two sides of a battle compared: strength and losses as bars, each side in its side colour; ranges shaded. */
+function forcesChart(b) {
+  if (b.sides.length !== 2) return '';
+  const rows = [['strength', t('battle.strength')], ['losses', t('battle.losses')]].map(([k, label]) => {
+    const vals = b.sides.map(s => firstNumber(trx(s, k)));
+    if (!vals.some(Boolean)) return '';
+    const max = Math.max(...vals.filter(Boolean).map(v => v.hi), 1);
+    return `<div class="fc-row"><div class="fc-label">${esc(label)}</div>${b.sides.map((s, i) => {
+      const v = vals[i], sd = sideOfText(s.name), col = sd ? SIDE_COLOR[sd] : s.colour;
+      if (!v) return `<div class="fc-bar none" style="--c:${col}"><span class="fc-name">${esc(trx(s, 'name'))}</span><span class="fc-num">${esc(t('battle.not_recorded'))}</span></div>`;
+      const lo = Math.max(2, (v.lo / max) * 100), hi = Math.max(lo, (v.hi / max) * 100);
+      return `<div class="fc-bar" style="--c:${col}"><span class="fc-name">${esc(trx(s, 'name'))}</span>
+        <span class="fc-track"><i class="fc-lo" style="width:${lo.toFixed(1)}%"></i><i class="fc-hi" style="width:${hi.toFixed(1)}%"></i></span>
+        <span class="fc-num">${esc(v.text)}</span></div>`;
+    }).join('')}</div>`;
+  }).join('');
+  return rows ? `<div class="forces-chart no-tint" role="img" aria-label="${esc(t('battle.chart'))}"><div class="fc-head">${esc(t('battle.chart'))}</div>${rows}<div class="fc-foot">${esc(t('battle.chart_note'))}</div></div>` : '';
 }
 
 // ---------------------------------------------------------------- battle plan
 function battlePlan(rec, cite) {
   const b = rec.battle;
-  const sides = b.sides.map(s => `<div class="force" style="--fc:${s.colour}">
+  const sides = b.sides.map(s => { const sd = sideOfText(s.name); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${sd ? SIDE_COLOR[sd] : s.colour}">
       <h4>${esc(trx(s, 'name'))}</h4>
       <dl>
         <dt>${esc(t('battle.commanders'))}</dt><dd>${esc(trx(s, 'commanders'))}</dd>
         <dt>${esc(t('battle.strength'))}</dt><dd class="big">${esc(trx(s, 'strength'))}</dd>
         <dt>${esc(t('battle.losses'))}</dt><dd class="big">${esc(trx(s, 'losses'))}</dd>
         <dt>${esc(t('battle.position'))}</dt><dd>${esc(trx(s, 'position'))}${cite(s.src)}</dd>
-      </dl></div>`);
+      </dl></div>`; });
   const versus = sides.length === 2 ? `<div class="versus">${sides[0]}<div class="vs"><span>${esc(t('battle.vs'))}</span></div>${sides[1]}</div>` : `<div class="stat-grid">${sides.join('')}</div>`;
   const fact = (k) => b[k] ? kf(t(`battle.${k}`), `${esc(trx(b[k], 'text'))}${cite(b[k].src)}`, k === 'terrain' || k === 'weather') : '';
   const steps = b.phases.map(ph => `<li data-n="${ph.n}"><span class="num"><b>${ph.n}</b></span>
@@ -295,6 +356,7 @@ function battlePlan(rec, cite) {
         <button type="button" class="btn" data-action="battle-leave" hidden>${esc(t('battle.leave'))}</button>
       </div>
       <div style="margin-top:14px">${versus}</div>
+      ${forcesChart(b)}
       <dl class="keyfacts">${fact('time_of_day')}${fact('duration')}${fact('weather')}${fact('terrain')}</dl>`),
     sec(CAT_ICON.claims, t('battle.why'), `<p class="detail" style="margin:0">${lk(trx(b.cause, 'text'))}${cite(b.cause.src)}</p>`),
     sec(CAT_ICON['culture-faith'], t('battle.talks'), `<p class="detail" style="margin:0">${lk(trx(b.negotiations, 'text'))}${cite(b.negotiations.src)}</p>`),
@@ -387,10 +449,10 @@ export function openRecord(rec) {
   if (stories.length) parts.push(sec(CAT_ICON.exploration, t('story.section'), stories.map(st =>
     `<button type="button" class="story-cta" data-action="story" data-story="${esc(st.id)}"><span class="hud-k">${esc(t('story.follow'))}</span><b>${esc(getLang() === 'af' ? st.title_af : st.title)}</b><span class="muted">${esc(t('story.n_steps', { n: st.steps.length }))}</span></button>`).join('')));
 
+  if (rec.profile) parts.push(sec(CAT_ICON.landmarks, t('profile.title'), `${pitProfile(rec)}<p class="muted">${cite(rec.profile.src)}</p>`));
   // figures as stat tiles: estimates are marked "est.", source differences live in the footer
   if (rec.figures?.length) {
-    parts.push(sec(CAT_ICON.economy, t('panel.figures'), `<div class="stat-grid">${rec.figures.map(f =>
-      `<div class="stat"><div class="stat-label">${esc(trx(f, 'label'))}</div><div class="stat-value">${estTag(f.status)}${esc(trx(f, 'value'))}${cite(f.src)}</div>${f.note ? `<div class="stat-note">${esc(trx(f, 'note'))}</div>` : ''}</div>`).join('')}</div>`));
+    parts.push(sec(CAT_ICON.economy, t('panel.figures'), figureTiles(rec.figures, cite)));
   }
 
   if (rec.dossier) parts.push(dossierSection(rec.dossier, cite));

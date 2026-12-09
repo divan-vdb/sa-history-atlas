@@ -3,6 +3,7 @@ import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { initSearch, relabelSearch } from './search.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { polityNameFor } from './polities.js';
+import { loadSides } from './sides.js';
 import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
 import { initPeopleWidget, render as renderPeopleWidget } from './peoplewidget.js';
@@ -389,7 +390,7 @@ async function boot() {
   applyStatic();
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
 
-  const [geo] = await Promise.all([loadGeo(), loadData()]);
+  const [geo] = await Promise.all([loadGeo(), loadData(), loadSides()]);
 
   initPanels(document.getElementById('panel'), ctxRef = {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),

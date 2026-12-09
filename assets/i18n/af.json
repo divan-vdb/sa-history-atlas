@@ -336,7 +336,12 @@
     "play": "Speel",
     "pause": "Wag",
     "play_full": "Speel die geveg af",
-    "laager3d": "Sien die laer in 3D"
+    "laager3d": "Sien die laer in 3D",
+    "not_recorded": "nie aangeteken nie",
+    "chart": "Magte in een oogopslag",
+    "chart_note": "Die stawe gebruik die eerste getal wat die bronne gee; die skadu wys die reeks skattings.",
+    "prev_short": "Vorige",
+    "next_short": "Volgende"
   },
   "poi": {
     "kicker": "Besienswaardigheid",
@@ -735,5 +740,15 @@
     "kind_symbol": "Simbool",
     "kind_economy": "Ekonomie",
     "kind_claim": "Bewering"
+  },
+  "profile": {
+    "title": "Diepte van die kant af",
+    "person_note": "— ’n stippeltjie op hierdie skaal",
+    "underground": "Ondergrondse werke tot {m} m",
+    "water": "Water, sowat {m} m",
+    "infill": "Afgevalle rots en puin",
+    "across": "{m} m breed",
+    "aria": "Syaansig van die gat: tot {dug} m gegrawe, nou {now} m diep met sowat {water} m water",
+    "not_to_scale": "(nie op skaal nie)"
   }
 }
