@@ -146,7 +146,7 @@
     "sources": "Bronne",
     "tier": "Vlak {t}",
     "report_error": "Stel 'n regstelling voor",
-    "go_to_date": "Gaan na hierdie datum",
+    "go_to_date": "Neem my na hierdie tydperk",
     "fly_to": "Wys op kaart",
     "copy_link": "Kopieer skakel",
     "link_copied": "Skakel gekopieer",
@@ -358,7 +358,13 @@
     "saho_credit": "Plek en ligging: South African History Online (sahistory.org.za), CC BY-NC-SA 4.0",
     "saho_read": "Lees op SAHO",
     "saho_town": "South African History Online het 'n blad oor hierdie dorp:",
-    "note_saho": "Punte soos hierdie word outomaties uit SAHO se lys plekke getrek, met die naam, ligging en 'n skakel. Hulle word volle atlasrekords sodra hulle teen 'n tweede, onafhanklike bron nagegaan is. Die ligging is SAHO s'n en kan benaderd of verkeerd wees; regstellings is welkom."
+    "note_saho": "Punte soos hierdie word outomaties uit SAHO se lys plekke getrek, met die naam, ligging en 'n skakel. Hulle word volle atlasrekords sodra hulle teen 'n tweede, onafhanklike bron nagegaan is. Die ligging is SAHO s'n en kan benaderd of verkeerd wees; regstellings is welkom.",
+    "take_me": "Neem my na hierdie tydperk",
+    "show_on_map": "Wys op kaart",
+    "where_region": "Destyds deel van: {n}",
+    "where_province": "Provinsie vandag: {n}",
+    "where_outline": "Beboude gebied omlyn ({y}-satellietdata)",
+    "where_outline_early": "Beboude gebied omlyn (1975, die vroegste satellietdata)"
   },
   "poi_kinds": {
     "battle": "Veldslag",

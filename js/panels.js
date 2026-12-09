@@ -34,7 +34,9 @@ export function initPanels(panelEl, context) {
     const act = btn?.dataset.action;
     if (!act) return;
     const rec = ctx.getRecord(el.dataset.id);
-    if (act === 'close') { close(); return; }
+    if (act === 'close') { close(); ctx.onDismiss?.(); return; }
+    if (act === 'poi-time') { ctx.onPoiTime?.(); return; }
+    if (act === 'poi-fly') { ctx.onPoiFly?.(); return; }
     if (!rec && !['story', 'story-step', 'story-nav', 'entry-fly'].includes(act)) return;
     if (act === 'close') close();
     else if (act === 'goto') ctx.goToDate(rec);
@@ -54,7 +56,7 @@ export function initPanels(panelEl, context) {
   });
   document.addEventListener('keydown', (e) => {
     if (el.hidden || e.target.closest?.('input, select, textarea')) return;
-    if (e.key === 'Escape') { close(); return; }
+    if (e.key === 'Escape') { close(); ctx.onDismiss?.(); return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const rec = ctx.getRecord(el.dataset.id);
     if (!rec) return;
@@ -580,6 +582,17 @@ export function openChooser(recs) {
 }
 
 /** A point of interest from Wikidata/Wikipedia (not yet verified for the atlas). */
+const CLOCK = 'M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm0 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm-1 3h2v5.2l3.6 2.1-1 1.7L11 13.4z';
+/** Blue chips under a place's title: the region it lay in at the viewer's date, the province today, the town outline. */
+function whereChips(w) {
+  if (!w) return '';
+  const chips = [];
+  if (w.region) chips.push(t('poi.where_region', { n: w.region }));
+  if (w.province) chips.push(t('poi.where_province', { n: w.province }));
+  if (w.outline) chips.push(w.outline_early ? t('poi.where_outline_early') : t('poi.where_outline', { y: w.outline }));
+  return chips.length ? `<div class="where-chips">${chips.map(c => `<span class="where-chip"><i></i>${esc(c)}</span>`).join('')}</div>` : '';
+}
+
 export function openPoi(p) {
   const lang = getLang();
   LS = linkScope(`${p.kind === 'town' ? 'town' : 'poi'}:${p.qid}`);
@@ -601,6 +614,8 @@ export function openPoi(p) {
       ${closeBtn()}
     </header>
     <div class="panel-body">
+      ${whereChips(p.where)}
+      <div class="poi-actions">${p.year != null ? `<button type="button" class="btn btn-primary" data-action="poi-time">${svg(CLOCK, 16)}<span>${esc(t('poi.take_me'))}</span></button>` : ''}<button type="button" class="btn" data-action="poi-fly"><span>${esc(t('poi.show_on_map'))}</span></button></div>
       ${p.src === 'saho' ? `<p class="poi-extract">${esc(t('poi.saho_intro'))}</p>
       <p class="wiki-credit">${esc(t('poi.saho_credit'))} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : `${extract ? `<p class="poi-extract">${lk(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
       <p class="wiki-credit">${esc(t('poi.text_credit'))}${wiki ? ` · <a href="${esc(wiki)}" target="_blank" rel="noopener">${esc(t('poi.read_more'))} ↗</a>` : ''}</p>`}

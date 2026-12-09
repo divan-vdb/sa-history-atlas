@@ -72,7 +72,7 @@ function addMountains(mtn) {
     paint: { 'text-color': '#5a3a16', 'text-halo-color': 'rgba(255,241,206,0.8)', 'text-halo-width': 1.4,
       'text-opacity': ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.1, 0.95] } }, before);
   map.addLayer({ id: 'peaks', type: 'symbol', source: 'mountains', filter: ['==', ['get', 'kind'], 'peak'], minzoom: 6.3,
-    layout: { 'icon-image': 'peak', 'icon-size': 0.9, 'icon-anchor': 'bottom', 'text-field': ['case', ['has', 'h'], ['concat', ['get', 'name_en'], '\n', ['to-string', ['get', 'h']], ' m'], ['get', 'name_en']],
+    layout: { 'icon-image': 'peak', 'icon-size': 1.04, 'icon-anchor': 'bottom', 'text-field': ['case', ['has', 'h'], ['concat', ['get', 'name_en'], '\n', ['to-string', ['get', 'h']], ' m'], ['get', 'name_en']],
       'text-font': ['Open Sans Semibold'], 'text-size': 11, 'text-anchor': 'top', 'text-offset': [0, 0.2], 'text-optional': true,
       'symbol-sort-key': ['-', 0, ['coalesce', ['get', 'h'], 0]] },
     paint: { 'text-color': '#4a2f12', 'text-halo-color': 'rgba(255,244,214,0.9)', 'text-halo-width': 1.3 } }, before);
@@ -112,7 +112,7 @@ function addShipsAndWater(water) {
   map.addLayer({ id: 'voyage-route', type: 'line', source: 'voyage-route',
     paint: { 'line-color': 'rgba(255,250,235,0.85)', 'line-width': 1.6, 'line-dasharray': ['literal', [2, 2]] } });
   map.addLayer({ id: 'ships', type: 'symbol', source: 'ships',
-    layout: { 'icon-image': 'ship-jacht', 'icon-size': ['interpolate', ['linear'], ['zoom'], 4, 0.7, 9, 1.1, 13, 1.5], 'icon-allow-overlap': true, 'icon-anchor': 'bottom',
+    layout: { 'icon-image': 'ship-jacht', 'icon-size': ['interpolate', ['linear'], ['zoom'], 4, 0.8, 9, 1.27, 13, 1.72], 'icon-allow-overlap': true, 'icon-anchor': 'bottom',
       'icon-offset': ['get', 'off'], 'text-offset': ['get', 'toff'], 'text-allow-overlap': true,
       'text-field': ['get', 'name'], 'text-font': ['Open Sans Italic'], 'text-size': 12, 'text-anchor': 'top' },
     paint: { 'text-color': '#fdf6e3', 'text-halo-color': 'rgba(15,45,65,0.85)', 'text-halo-width': 1.4 } });

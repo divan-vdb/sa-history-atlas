@@ -146,7 +146,7 @@
     "sources": "Sources",
     "tier": "Tier {t}",
     "report_error": "Suggest a correction",
-    "go_to_date": "Go to this date",
+    "go_to_date": "Take me to this time period",
     "fly_to": "Show on map",
     "copy_link": "Copy link",
     "link_copied": "Link copied",
@@ -358,7 +358,13 @@
     "saho_credit": "Place and position: South African History Online (sahistory.org.za), CC BY-NC-SA 4.0",
     "saho_read": "Read on SAHO",
     "saho_town": "South African History Online has a page on this town:",
-    "note_saho": "Points like this are drawn automatically from SAHO's list of places, with its name, position and a link. They become full atlas records once checked against a second, independent source. The position is SAHO's and can be approximate or wrong; corrections are welcome."
+    "note_saho": "Points like this are drawn automatically from SAHO's list of places, with its name, position and a link. They become full atlas records once checked against a second, independent source. The position is SAHO's and can be approximate or wrong; corrections are welcome.",
+    "take_me": "Take me to this time period",
+    "show_on_map": "Show on map",
+    "where_region": "Then part of: {n}",
+    "where_province": "Province today: {n}",
+    "where_outline": "Built-up area outlined ({y} satellite data)",
+    "where_outline_early": "Built-up area outlined (1975, the earliest satellite data)"
   },
   "poi_kinds": {
     "battle": "Battle",

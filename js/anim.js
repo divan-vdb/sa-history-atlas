@@ -85,7 +85,7 @@ export function initAnim(m, geo, records) {
   map.addLayer({ id: 'anim-route-centre', type: 'line', source: 'anim-route', minzoom: 6,
     paint: { 'line-color': '#f2c14e', 'line-width': 0.9, 'line-dasharray': [2, 2] } }, 'rec-pulse');
   map.addLayer({ id: 'anim-head', type: 'circle', source: 'anim-head',
-    paint: { 'circle-radius': 5, 'circle-color': '#f2c14e', 'circle-stroke-color': '#4a4a4a', 'circle-stroke-width': 1.6, 'circle-pitch-alignment': 'map' } }, 'rec-pulse');
+    paint: { 'circle-radius': 5.75, 'circle-color': '#f2c14e', 'circle-stroke-color': '#4a4a4a', 'circle-stroke-width': 1.6, 'circle-pitch-alignment': 'map' } }, 'rec-pulse');
   map.addLayer({ id: 'bursts', type: 'circle', source: 'bursts',
     paint: { 'circle-radius': ['get', 'r'], 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': ['get', 'color'],
       'circle-stroke-width': ['get', 'w'], 'circle-stroke-opacity': ['get', 'o'], 'circle-pitch-alignment': 'map' } });

@@ -2,6 +2,7 @@
 import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { initSearch, relabelSearch } from './search.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
+import { polityNameFor } from './polities.js';
 import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
 import { initPeopleWidget, render as renderPeopleWidget } from './peoplewidget.js';
@@ -239,7 +240,7 @@ function openSearchResult(key) {
   if (kind === 'town') {
     const p = mapView.townByQid(id), c = mapView.townPoint(id); if (!p) return;
     if (p.from && state.t < recordSpan({ start: String(p.from) }).s) { timeline.pause(); setTime(recordSpan({ start: String(p.from) }).s); }
-    openTownCard(p); if (c) mapView.flyTo({ loc: { lng: c[0], lat: c[1], precision: 'town' } });
+    openTownCard(p, { fit: true });
     return;
   }
   openKey(key, { fly: true });
@@ -254,13 +255,27 @@ function openKey(key, opts = {}) {
   else if (kind === 'town') { const p = mapView.townByQid(id); if (p) openTownCard(p); }
 }
 
-async function openTownCard(p) {
+/** Where a place is: the region it lay in at the viewer's date, the province today, and (towns) the outline's epoch. */
+function whereFor(lng, lat, town) {
+  const reg = polityNameFor({ loc: { lng, lat } }, state.t, state.lang);
+  const prov = mapView.provinceAt(lng, lat);
+  const ep = town ? mapView.outlineEpoch(state.t) : null;
+  return { region: reg?.name ?? null, province: prov ? (state.lang === 'af' ? prov.properties.name_af : prov.properties.name_en) : null,
+    outline: ep, outline_early: town && state.t < 1975 };
+}
+let openPlace = null;   // the point of interest or town whose card is open: { kind, p }
+
+async function openTownCard(p, opts = {}) {
   navPush(`town:${p.qid}`, state.lang === 'af' && p.name_af ? p.name_af : (p.name_en ?? p.label));
+  const c = mapView.townPoint(p.qid);
+  openPlace = { kind: 'town', p };
+  mapView.setFocus(c ? { lng: c[0], lat: c[1], qid: p.qid, town: true, fit: opts.fit !== false } : null);
       if (!db.townText) { try { db.townText = await getJSON('data/town-text.json'); } catch { db.townText = {}; } }
       const tx = db.townText[p.qid] ?? {};
       const key = tx.url?.includes('/wiki/') ? decodeURIComponent(tx.url.split('/wiki/')[1]) : null;
       if (!db.sahoLinks) { try { db.sahoLinks = await getJSON('data/saho-links.json'); } catch { db.sahoLinks = {}; } }
-      const town = { qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id) };
+      const town = { qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id),
+        where: c ? whereFor(c[0], c[1], true) : null };
       openPoi(town); insight.showPoi(town);
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     }
@@ -268,8 +283,10 @@ async function openTownCard(p) {
 async function openPoiCard(p) {
   if (!p) return;
   navPush(`poi:${p.qid}`, state.lang === 'af' && p.name_af ? p.name_af : p.name);
+  openPlace = { kind: 'poi', p };
+  mapView.setFocus({ lng: p.lng, lat: p.lat, qid: p.qid, town: false });
       if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }
-      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}) }); insight.showPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
+      openPoi({ ...p, ...(db.poiText[p.qid] ?? {}), where: whereFor(p.lng, p.lat, false) }); insight.showPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     }
 
@@ -277,6 +294,7 @@ function selectRecord(id, opts = {}) {
   const rec = db.byId.get(id) ?? db.mapRecords.find(r => r.id === id);
   if (!rec) return;
   navPush(`rec:${rec.id}`, tr(rec, 'title'));
+  openPlace = null; mapView.setFocus(null);
   state.selected = rec.kind === 'person' ? null : rec.id;
   openRecord(rec);
   mapView.setCallout(rec.kind === 'person' ? null : rec);
@@ -381,7 +399,20 @@ async function boot() {
     onLink: (key) => openKey(key, { fly: true }),
     onNav: (d) => navGo(d),
     navState,
-    onClose: () => { state.selected = null; mapView.setCallout(null); battle.hideBattle(); story.hideStory(); insight.hide(); refresh(); },
+    onClose: () => { state.selected = null; openPlace = null; mapView.setFocus(null); mapView.setCallout(null); battle.hideBattle(); story.hideStory(); insight.hide(); refresh(); },
+    // [X] or Esc: back to the default map, the whole country with nothing highlighted (owner, 9 Dec 2026)
+    onDismiss: () => mapView.fitBoard({ animate: true }),
+    // "Take me to this time period" on a point of interest or a town: the year it was founded, built or dated
+    onPoiTime: () => {
+      const o = openPlace; const y = o?.kind === 'town' ? o.p.from : o?.p.year; if (y == null) return;
+      timeline.pause(); setTime(recordSpan({ start: String(y) }).s);
+      if (o.kind === 'town') openTownCard(o.p, { fit: false }); else openPoiCard(o.p);
+    },
+    onPoiFly: () => {
+      const o = openPlace; if (!o) return;
+      if (o.kind === 'town') { mapView.setFocus(null); openTownCard(o.p, { fit: true }); }
+      else mapView.flyTo({ loc: { lng: o.p.lng, lat: o.p.lat, precision: 'exact' } });
+    },
     storiesFor: (id) => {
       const list = db.storiesByRec.get(id) ?? [];
       const r = db.byId.get(id);
