@@ -281,5 +281,55 @@
     ]
    }
   ]
+ },
+ "per-richard-winsloe": {
+  "thumb": "assets/portraits/richard-winsloe-ai-sm.jpg",
+  "full": "assets/portraits/richard-winsloe-ai.jpg",
+  "page": "",
+  "file": "richard-winsloe-ai.jpg",
+  "author": "Atlas owner",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "caption": "Richard William Charles Winsloe (1835–1917), in the full dress of a colonel and aide-de-camp, who commanded the British garrison in the siege of Potchefstroom, 1880–81.",
+  "caption_af": "Richard William Charles Winsloe (1835–1917), in die volle drag van 'n kolonel en adjudant, wat die Britse garnisoen in die beleg van Potchefstroom, 1880–81, gelei het.",
+  "note": "Representation made with AI and supplied by the atlas owner (9 December 2026).",
+  "note_af": "Voorstelling met KI gemaak en deur die eienaar van die atlas verskaf (9 Desember 2026)."
+ },
+ "per-simon-van-der-stel": {
+  "thumb": "assets/portraits/simon-van-der-stel-ai-sm.jpg",
+  "full": "assets/portraits/simon-van-der-stel-ai.jpg",
+  "page": "",
+  "file": "simon-van-der-stel-ai.jpg",
+  "author": "Atlas owner",
+  "licence": "Used with the owner's permission",
+  "kind": "ai",
+  "caption": "Simon van der Stel (1639–1712), commander of the Cape from 1679 and its first governor, after the well-known seventeenth-century portrait.",
+  "caption_af": "Simon van der Stel (1639–1712), kommandeur van die Kaap vanaf 1679 en sy eerste goewerneur, na die bekende sewentiende-eeuse portret.",
+  "note": "Representation made with AI and supplied by the atlas owner (9 December 2026).",
+  "note_af": "Voorstelling met KI gemaak en deur die eienaar van die atlas verskaf (9 Desember 2026)."
+ },
+ "evt-1839-natalia-republic": {
+  "thumb": "assets/flags/natalia-republic.svg",
+  "full": "assets/flags/natalia-republic.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Natalia_Republic.svg",
+  "file": "natalia-republic.svg",
+  "author": "Wikimedia Commons (file supplied by the atlas owner)",
+  "licence": "Public domain",
+  "kind": "flag",
+  "alt": "Flag of the Natalia Republic: red over blue with a white triangle from the fly",
+  "caption": "The flag of the Natalia Republic as usually drawn, after Ulrich Lauts's description of 1847: red over blue, with white running from the middle of the hoist to the full width at the fly. First raised at Port Natal on 24 December 1839.",
+  "caption_af": "Die vlag van die Republiek Natalia soos gewoonlik geteken, na Ulrich Lauts se beskrywing van 1847: rooi bo blou, met wit wat van die middel van die broeking tot die volle breedte by die vlugkant loop. Die eerste keer op 24 Desember 1839 by Port Natal gehys."
+ },
+ "evt-1835-great-trek-tregardt": {
+  "thumb": "assets/flags/voortrekker-kruisvlag.svg",
+  "full": "assets/flags/voortrekker-kruisvlag.svg",
+  "page": "https://crwflags.com/FOTW/flags/za_vt.html",
+  "file": "voortrekker-kruisvlag.svg",
+  "author": "Atlas drawing of a public-domain design",
+  "licence": "Public domain",
+  "kind": "flag",
+  "alt": "The Voortrekker flag: a red saltire on blue",
+  "caption": "The Voortrekker flag or Kruisvlag, a red saltire on blue, also called the Potgieter flag, used between about 1836 and 1840 according to Flags of the World. President Burgers revived it, edged in white, for the South African Republic in 1874–75.",
+  "caption_af": "Die Voortrekkervlag of Kruisvlag, 'n rooi skuinskruis op blou, ook die Potgietervlag genoem, volgens Flags of the World omstreeks 1836 tot 1840 gebruik. President Burgers het dit in 1874–75, met 'n wit rand, vir die Zuid-Afrikaansche Republiek laat herleef."
  }
 }

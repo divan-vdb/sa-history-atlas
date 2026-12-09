@@ -470,7 +470,87 @@ def spioenkop():
     return F
 
 
-BATTLES = {"evt-1836-vegkop": vegkop, "evt-1881-majuba": majuba, "evt-1900-spioenkop": spioenkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
+# ---------------------------------------------------------------- Potchefstroom, 16 December 1880 - 21 March 1881
+# The fort on its real site (artefacts.co.za: 26°43'02.80"S 27°05'09.34"E). Everything else after the sketch map in Julian
+# Orford's article (Military History Journal Vol 5 No 2, 1980), which marks distances in yards from the fort with north to
+# the right: Boer positions 300, 400, 500 and 700 yards out, the cemetery (loopholed wall) 365 yards, the gaol across the
+# water furrow 350 yards, the landdrost's office and courthouse 800 yards. Directions read off the sketch, so approximate;
+# the magazine 200 yards away (angloboerwar.com forum, after Orford). The sketch is not to scale and was not traced.
+def potchefstroom():
+    o = (27.085928, -26.717444)
+    F = []; add = lambda *a, **k: F.append(feat(o, *a, **k))
+    Y = 0.9144  # metres per yard
+    def at(yds, brg):
+        """x east, y north of the fort, from a distance in yards and a compass bearing."""
+        return (yds * Y * math.sin(math.radians(brg)), yds * Y * math.cos(math.radians(brg)))
+    add("Polygon", [(-900, -1000), (1100, -1000), (1100, 900), (-900, 900)], role="canvas")
+    for gx in range(-800, 1101, 200): add("LineString", [(gx, -1000), (gx, 900)], role="grid")
+    for gy in range(-1000, 901, 200): add("LineString", [(-900, gy), (1100, gy)], role="grid")
+    add("Polygon", smooth([(-160, -140), (120, -170), (190, 40), (90, 190), (-150, 160), (-210, 10)], 2), role="hill", name="Low rise west of the town", name_af="Lae bult wes van die dorp")
+    add("LineString", [(320, -700), (318, -250), (322, 150), (318, 650)], role="water", name="Water furrow", name_af="Watervoor")
+    add("Point", (820, -60), role="label", name="Potchefstroom town", name_af="Dorp Potchefstroom")
+    add("Point", (0, 620), role="label", name="Towards 'The Willows'", name_af="Na 'The Willows'")
+    # town buildings
+    gx, gy = 335, 15
+    add("Polygon", [(gx - 14, gy - 9), (gx + 14, gy - 9), (gx + 14, gy + 9), (gx - 14, gy + 9)], role="laager", side="b", phase=2, name="Gaol (350 yards)", name_af="Tronk (350 tree)")
+    add("Polygon", [(335 - 12, 240 - 8), (335 + 12, 240 - 8), (335 + 12, 240 + 8), (335 - 12, 240 + 8)], role="terrain", name="Pound", name_af="Skut")
+    lx, ly = at(800, 114)
+    add("Polygon", [(lx - 20, ly - 12), (lx + 20, ly - 12), (lx + 20, ly + 12), (lx - 20, ly + 12)], role="laager", side="b", phase=2, name="Landdrost's office and courthouse (800 yards)", name_af="Landdroskantoor en hofgebou (800 tree)")
+    add("Point", (lx + 60, ly - 60), role="label", phase=2, name="Market Square", name_af="Markplein")
+    cx, cy = at(365, 16.5)
+    add("Polygon", [(cx - 25, cy - 25), (cx + 25, cy - 25), (cx + 25, cy + 25), (cx - 25, cy + 25)], role="terrain", name="Cemetery, loopholed wall (365 yards)", name_af="Begraafplaas, skietgatmuur (365 tree)")
+    add("Polygon", [(185, 240), (209, 240), (209, 262), (185, 262)], role="terrain", name="Dr Poortman's house", name_af="Dr. Poortman se huis")
+    mx, my = at(200, 350)
+    add("Polygon", [(mx - 6, my - 6), (mx + 6, my - 6), (mx + 6, my + 6), (mx - 6, my + 6)], role="terrain", name="Powder magazine (about 200 yards)", name_af="Kruithuis (sowat 200 tree)")
+    # phase 1: the troops arrive and the fort is begun, about 30 yards square, guns at the north-east corner
+    add("LineString", smooth([(900, 880), (520, 520), (200, 200), (30, 30)]), role="move", side="b", phase=1, name="Troops from Pretoria (18 Nov)", name_af="Troepe uit Pretoria (18 Nov)")
+    h = 30 * Y / 2
+    add("Polygon", [(-h, -h), (h, -h), (h, h), (-h, h)], role="laager", side="b", phase=1, name="Earthwork begun, about 30 yards square (22 Nov)", name_af="Grondwal begin, sowat 30 tree in die vierkant (22 Nov)")
+    for x, y in ((h + 6, h + 2), (h + 2, h + 8)): add("Point", (x, y), role="gun", side="b", phase=1, name="")
+    # phase 2: Cronjé rides in to the printing press
+    add("LineString", smooth([(1050, 850), (1000, 400), (900, 0), (lx + 120, ly + 40)]), role="move", side="a", phase=2, name="Cronjé's commando rides in (15 Dec)", name_af="Cronjé se kommando ry in (15 Des)")
+    add("Point", (lx + 180, ly + 80), role="label", phase=2, name="Borrius's press", name_af="Borrius se drukpers")
+    # phase 3: the first shots, fire from three sides, Poortman's house
+    add("LineString", smooth([(-20, 5), (-180, 30), (-380, 40)]), role="move", side="b", phase=3, name="Mounted infantry patrol (Lindsell)", name_af="Berede infanterie-patrollie (Lindsell)")
+    add("Polygon", crescent(-430, 40, 20, 55, 120, 240), role="force", side="a", phase=3, name="Burghers west of the town; Robbertse wounded", name_af="Burgers wes van die dorp; Robbertse gewond")
+    add("Polygon", [(180, 230), (215, 230), (215, 270), (180, 270)], role="force", side="a", phase=3, name="Burghers in Dr Poortman's house", name_af="Burgers in dr. Poortman se huis")
+    add("LineString", [(197, 251), (12, 12)], role="fire", side="a", phase=3)
+    add("LineString", [(h + 6, h + 4), (190, 245)], role="fire", side="b", phase=3, name="Rundle's guns shell the house", name_af="Rundle se kanonne bestook die huis")
+    add("LineString", smooth([(lx + 150, ly + 120), (lx + 60, ly + 40), (lx + 20, ly + 10)]), role="move", side="a", phase=3, name="Rush round the market square, broken after 20 minutes", name_af="Stormloop om die markplein, ná 20 minute gebreek")
+    # phase 4: the town posts fall; the fort is cut down to 23 yards square
+    add("Point", (lx, ly - 45), role="label", phase=4, name="Thatch fired; Clarke surrenders (18 Dec)", name_af="Grasdak aan die brand; Clarke gee oor (18 Des)")
+    add("LineString", smooth([(gx - 15, gy), (200, 25), (60, 10), (12, 2)]), role="move", side="b", phase=4, name="Gaol garrison slips back at night", name_af="Tronkgarnisoen sluip snags terug")
+    k = 23 * Y / 2
+    add("Polygon", [(-k, -k), (k, -k), (k, k), (-k, k)], role="laager", side="b", phase=4, name="Fort cut down to about 23 yards square", name_af="Fort verklein tot sowat 23 tree in die vierkant")
+    # Boer positions round the fort, at the distances on the sketch
+    for yds, brg, nm, nm_af in ((300, 205, "Burghers (300 yards)", "Burgers (300 tree)"), (400, 152, "Burghers (400 yards)", "Burgers (400 tree)"),
+                                (500, 309, "Burghers (500 yards)", "Burgers (500 tree)"), (700, 271, "Burghers (700 yards)", "Burgers (700 tree)"),
+                                (420, 233, "Burghers (distance not marked)", "Burgers (afstand nie aangedui nie)")):
+        x, y = at(yds, brg)
+        r = yds * Y; ang = math.degrees(math.atan2(y, x)); span = math.degrees(70 / r)  # about 140 m of front
+        add("Polygon", crescent(0, 0, r - 16, r + 16, ang - span, ang + span), role="force", side="a", phase=4, name=nm, name_af=nm_af)
+    # phase 5: Ou Griet and the magazine raid
+    wx, wy = at(700, 271)
+    add("Point", (wx + 30, wy - 30), role="gun", side="a", phase=5, name="Ou Griet (exact position not recorded)", name_af="Ou Griet (presiese posisie nie aangeteken nie)")
+    add("LineString", [(wx + 30, wy - 30), (-10, 0)], role="fire", side="a", phase=5)
+    add("LineString", [(h + 4, h + 4), (wx + 40, wy - 20)], role="fire", side="b", phase=5, name="The 9-pounders silence it (1 Jan)", name_af="Die 9-ponders laat dit swyg (1 Jan)")
+    for yds, brg in ((500, 309), (300, 205)):
+        x, y = at(yds, brg)
+        add("LineString", smooth([(x, y), (x * 0.6, y * 0.6), (x * 0.25, y * 0.25)]), role="move", side="a", phase=5, name="")
+    add("LineString", smooth([(-4, h + 2), (mx + 6, my * 0.5), (mx, my - 8)]), role="move", side="b", phase=5, name="Rundle's raid on the magazine (3 Jan)", name_af="Rundle se strooptog op die kruithuis (3 Jan)")
+    add("LineString", [(-2, h), (mx * 0.5, my * 0.5), (mx, my - 6)], role="ridge", side="b", phase=5, name="Trench to the magazine", name_af="Loopgraaf na die kruithuis")
+    # phase 6: the long siege
+    for yds, brg in ((300, 205), (400, 152), (500, 309), (700, 271)):
+        x, y = at(yds, brg)
+        add("LineString", [(x * 0.95, y * 0.95), (x * 0.08, y * 0.08)], role="fire", side="a", phase=6)
+    add("Point", (-70, -60), role="label", phase=6, name="Wells, rain, fever: the sick isolated in the ditch", name_af="Putte, reën, koors: die siekes in die grag afgesonder")
+    # phase 7: the meeting in the tent and the march out
+    add("Point", (300, -130), role="label", phase=7, name="Tent: Winsloe meets Cronjé (19 Mar)", name_af="Tent: Winsloe ontmoet Cronjé (19 Mrt)")
+    add("LineString", smooth([(0, -14), (80, -300), (200, -650), (330, -980)]), role="move", side="b", phase=7, name="Garrison marches out with the honours of war", name_af="Garnisoen marsjeer met krygseer uit")
+    return F
+
+
+BATTLES = {"evt-1880-siege-of-potchefstroom": potchefstroom, "evt-1836-vegkop": vegkop,"evt-1881-majuba": majuba, "evt-1900-spioenkop": spioenkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
 
 
 def main():

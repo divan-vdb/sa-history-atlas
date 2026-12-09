@@ -1586,6 +1586,410 @@
   ]
  },
  {
+  "id": "story-siege-potchefstroom",
+  "title": "The Siege of Potchefstroom, 1880–1881",
+  "title_af": "Die beleg van Potchefstroom, 1880–1881",
+  "summary": "How a quarrel over a farmer's wagon became the first fight of the First Anglo-Boer War: a half-built earthwork, 95 days of rain, hunger and fever, an armistice that never reached the fort, and a surrender argued over in Parliament.",
+  "summary_af": "Hoe 'n twis oor 'n boer se wa die eerste geveg van die Eerste Vryheidsoorlog geword het: 'n halfgeboude grondwal, 95 dae van reën, honger en koors, 'n wapenstilstand wat nooit die fort bereik het nie, en 'n oorgawe waaroor in die parlement gestry is.",
+  "sources": [
+   "src-mhj-orford-potchefstroom",
+   "src-mhj-potchefstroom-capitulation",
+   "src-winsloe-siege-potchefstroom",
+   "src-haasbroek-potchefstroom-1980",
+   "src-grobler-historia-1880"
+  ],
+  "records": [
+   "evt-1877-transvaal-annexed",
+   "evt-1880-bezuidenhout-wagon",
+   "evt-1880-potchefstroom-fort-begun",
+   "evt-1880-paardekraal-gathering",
+   "evt-1880-potchefstroom-proclamation",
+   "evt-1880-siege-of-potchefstroom",
+   "evt-1880-potchefstroom-landdrost-office",
+   "evt-1880-potchefstroom-christmas-night",
+   "evt-1881-potchefstroom-new-year-attack",
+   "evt-1881-potchefstroom-magazine-raid",
+   "evt-1881-woite-executed",
+   "evt-1881-potchefstroom-trench-fight",
+   "evt-1881-majuba",
+   "evt-1881-emily-sketchley-dies",
+   "evt-1881-oneils-cottage-peace",
+   "evt-1881-armistice-withheld-potchefstroom",
+   "evt-1881-potchefstroom-truce-meeting",
+   "evt-1881-boer-leaders-apologise-potchefstroom",
+   "evt-1881-potchefstroom-provisions-arrive",
+   "evt-1881-potchefstroom-reoccupied",
+   "evt-1881-pretoria-convention",
+   "evt-1937-potchefstroom-fort-monument"
+  ],
+  "cast": [
+   {
+    "name": "R. W. C. Winsloe",
+    "role": "Commanded the fort",
+    "role_af": "Het die fort beveel",
+    "record": "per-richard-winsloe"
+   },
+   {
+    "name": "Piet Cronjé",
+    "role": "Commanded the besieging burghers",
+    "role_af": "Het die beleërende burgers beveel",
+    "record": "per-piet-cronje"
+   },
+   {
+    "name": "Marshal Clarke",
+    "role": "Special commissioner; surrendered the landdrost's office",
+    "role_af": "Spesiale kommissaris; het die landdroskantoor oorgegee",
+    "record": "per-marshal-clarke"
+   },
+   {
+    "name": "Leslie Rundle",
+    "role": "Gunner officer; the magazine raid and the flag",
+    "role_af": "Artillerie-offisier; die strooptog op die kruithuis en die vlag",
+    "record": "per-leslie-rundle"
+   },
+   {
+    "name": "Christian Woite",
+    "role": "Executed for treason by the burghers",
+    "role_af": "Deur die burgers weens hoogverraad tereggestel",
+    "record": "per-christian-woite"
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1877-04-12",
+    "title": "Annexation",
+    "title_af": "Anneksasie",
+    "text": "Shepstone proclaims the bankrupt Transvaal British. Old guns are buried; petitions go to London for three years.",
+    "text_af": "Shepstone verklaar die bankrot Transvaal Brits. Ou kanonne word begrawe; drie jaar lank gaan petisies na Londen.",
+    "src": [
+     "src-wiki-first-boer-war",
+     "src-haasbroek-potchefstroom-1980"
+    ],
+    "loc": [
+     28.1881,
+     -25.7461
+    ],
+    "record": "evt-1877-transvaal-annexed"
+   },
+   {
+    "n": 2,
+    "date": "1880-11-11",
+    "title": "A farmer's wagon",
+    "title_af": "'n Boer se wa",
+    "text": "Armed burghers break up the sale of Piet Bezuidenhout's seized wagon. Troops are sent to Potchefstroom.",
+    "text_af": "Gewapende burgers breek die verkoping van Piet Bezuidenhout se beslaggelegde wa op. Troepe word na Potchefstroom gestuur.",
+    "src": [
+     "src-wiki-first-boer-war",
+     "src-haasbroek-potchefstroom-1980"
+    ],
+    "loc": [
+     27.10333,
+     -26.715
+    ],
+    "record": "evt-1880-bezuidenhout-wagon"
+   },
+   {
+    "n": 3,
+    "date": "1880-11-22",
+    "title": "A fort is begun",
+    "title_af": "'n Fort word begin",
+    "text": "Thornhill's men start an earthwork on the rise west of the town.",
+    "text_af": "Thornhill se manne begin 'n grondwal op die bult wes van die dorp.",
+    "src": [
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.08593,
+     -26.71744
+    ],
+    "record": "evt-1880-potchefstroom-fort-begun"
+   },
+   {
+    "n": 4,
+    "date": "1880-12-13",
+    "title": "Paardekraal",
+    "title_af": "Paardekraal",
+    "text": "Thousands of burghers restore the republic under Kruger, Joubert and Pretorius.",
+    "text_af": "Duisende burgers herstel die republiek onder Kruger, Joubert en Pretorius.",
+    "src": [
+     "src-wiki-paardekraal"
+    ],
+    "loc": [
+     27.7789,
+     -26.0936
+    ],
+    "record": "evt-1880-paardekraal-gathering"
+   },
+   {
+    "n": 5,
+    "date": "1880-12-15",
+    "title": "The printing press",
+    "title_af": "Die drukpers",
+    "text": "Cronjé rides in to have the proclamation printed by J. P. Borrius.",
+    "text_af": "Cronjé ry in om die proklamasie deur J. P. Borrius te laat druk.",
+    "src": [
+     "src-grobler-historia-1880",
+     "src-haasbroek-potchefstroom-1980"
+    ],
+    "loc": [
+     27.10333,
+     -26.715
+    ],
+    "record": "evt-1880-potchefstroom-proclamation"
+   },
+   {
+    "n": 6,
+    "date": "1880-12-16",
+    "title": "The first shots",
+    "title_af": "Die eerste skote",
+    "text": "Shots west of the town begin the war and a siege of 95 days.",
+    "text_af": "Skote wes van die dorp begin die oorlog en 'n beleg van 95 dae.",
+    "src": [
+     "src-winsloe-siege-potchefstroom",
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.08593,
+     -26.71744
+    ],
+    "record": "evt-1880-siege-of-potchefstroom"
+   },
+   {
+    "n": 7,
+    "date": "1880-12-18",
+    "title": "The town posts fall",
+    "title_af": "Die poste in die dorp val",
+    "text": "Clarke surrenders the burning landdrost's office; the gaol is abandoned.",
+    "text_af": "Clarke gee die brandende landdroskantoor oor; die tronk word ontruim.",
+    "src": [
+     "src-mhj-orford-potchefstroom",
+     "src-winsloe-siege-potchefstroom"
+    ],
+    "loc": [
+     27.09266,
+     -26.72014
+    ],
+    "record": "evt-1880-potchefstroom-landdrost-office"
+   },
+   {
+    "n": 8,
+    "date": "1881-01-01",
+    "title": "Ou Griet",
+    "title_af": "Ou Griet",
+    "text": "The New Year attack, with an eighteenth-century ship's gun.",
+    "text_af": "Die Nuwejaarsaanval, met 'n agttiende-eeuse skeepskanon.",
+    "src": [
+     "src-winsloe-siege-potchefstroom",
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.08593,
+     -26.71744
+    ],
+    "record": "evt-1881-potchefstroom-new-year-attack"
+   },
+   {
+    "n": 9,
+    "date": "1881-01-03",
+    "title": "The magazine raid",
+    "title_af": "Die strooptog op die kruithuis",
+    "text": "Rundle's men carry off a ton of gunpowder from under the burghers' noses.",
+    "text_af": "Rundle se manne dra 'n ton buskruit onder die burgers se neuse weg.",
+    "src": [
+     "src-mhj-orford-potchefstroom",
+     "src-abw-forum-potchefstroom"
+    ],
+    "loc": [
+     27.08561,
+     -26.71582
+    ],
+    "record": "evt-1881-potchefstroom-magazine-raid"
+   },
+   {
+    "n": 10,
+    "date": "1881-01-06",
+    "title": "Woite is shot",
+    "title_af": "Woite word doodgeskiet",
+    "text": "A council of war condemns Christian Woite as a traitor.",
+    "text_af": "'n Krygsraad veroordeel Christian Woite as verraaier.",
+    "src": [
+     "src-heritageportal-woite"
+    ],
+    "loc": [
+     27.10333,
+     -26.715
+    ],
+    "record": "evt-1881-woite-executed"
+   },
+   {
+    "n": 11,
+    "date": "1881-02-27",
+    "title": "Majuba",
+    "title_af": "Majuba",
+    "text": "Far away in Natal, Colley is killed and London turns to peace.",
+    "text_af": "Ver weg in Natal word Colley gedood en Londen draai na vrede.",
+    "src": [
+     "src-wiki-first-boer-war"
+    ],
+    "loc": [
+     29.8505,
+     -27.4768
+    ],
+    "record": "evt-1881-majuba"
+   },
+   {
+    "n": 12,
+    "date": "1881-03-06",
+    "title": "Armistice",
+    "title_af": "Wapenstilstand",
+    "text": "Wood and Joubert agree a truce; each garrison is to get eight days' food first.",
+    "text_af": "Wood en Joubert sluit 'n wapenstilstand; elke garnisoen moet eers agt dae se kos kry.",
+    "src": [
+     "src-mhj-potchefstroom-capitulation"
+    ],
+    "loc": [
+     29.856473,
+     -27.500548
+    ],
+    "record": "evt-1881-oneils-cottage-peace"
+   },
+   {
+    "n": 13,
+    "date": "1881-03-12",
+    "title": "Kept from the fort",
+    "title_af": "Vir die fort geheim gehou",
+    "text": "Cronjé receives the terms and tells the fort nothing.",
+    "text_af": "Cronjé ontvang die voorwaardes en vertel die fort niks.",
+    "src": [
+     "src-mhj-potchefstroom-capitulation",
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.10333,
+     -26.715
+    ],
+    "record": "evt-1881-armistice-withheld-potchefstroom"
+   },
+   {
+    "n": 14,
+    "date": "1881-03-19",
+    "title": "The tent between the lines",
+    "title_af": "Die tent tussen die linies",
+    "text": "A smuggled newspaper; Winsloe confronts Cronjé, and treats.",
+    "text_af": "'n Ingesmokkelde koerant; Winsloe konfronteer Cronjé en onderhandel.",
+    "src": [
+     "src-mhj-potchefstroom-capitulation",
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.08895,
+     -26.71862
+    ],
+    "record": "evt-1881-potchefstroom-truce-meeting"
+   },
+   {
+    "n": 15,
+    "date": "1881-03-21",
+    "title": "Capitulation",
+    "title_af": "Oorgawe",
+    "text": "The garrison gives up with the honours of war, two days before the peace.",
+    "text_af": "Die garnisoen gee met krygseer oor, twee dae voor die vrede.",
+    "src": [
+     "src-mhj-orford-potchefstroom",
+     "src-winsloe-siege-potchefstroom"
+    ],
+    "loc": [
+     27.08593,
+     -26.71744
+    ],
+    "record": "evt-1880-siege-of-potchefstroom"
+   },
+   {
+    "n": 16,
+    "date": "1881-04-08",
+    "title": "An apology",
+    "title_af": "'n Verskoning",
+    "text": "The Boer leaders apologise to Wood and the surrender is cancelled.",
+    "text_af": "Die Boereleiers vra Wood om verskoning en die oorgawe word gekanselleer.",
+    "src": [
+     "src-mhj-potchefstroom-capitulation"
+    ],
+    "loc": [
+     28.3594,
+     -26.5047
+    ],
+    "record": "evt-1881-boer-leaders-apologise-potchefstroom"
+   },
+   {
+    "n": 17,
+    "date": "1881-04-09",
+    "title": "The food arrives",
+    "title_af": "Die kos kom aan",
+    "text": "The armistice wagons reach Potchefstroom, nineteen days late.",
+    "text_af": "Die wapenstilstandswaens bereik Potchefstroom, negentien dae te laat.",
+    "src": [
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.10333,
+     -26.715
+    ],
+    "record": "evt-1881-potchefstroom-provisions-arrive"
+   },
+   {
+    "n": 18,
+    "date": "1881-06-15",
+    "title": "Three nights in the fort",
+    "title_af": "Drie nagte in die fort",
+    "text": "A British force reoccupies the fort for three nights, for honour's sake.",
+    "text_af": "'n Britse mag beset die fort weer vir drie nagte, ter wille van die eer.",
+    "src": [
+     "src-mhj-potchefstroom-capitulation",
+     "src-mhj-orford-potchefstroom"
+    ],
+    "loc": [
+     27.08593,
+     -26.71744
+    ],
+    "record": "evt-1881-potchefstroom-reoccupied"
+   },
+   {
+    "n": 19,
+    "date": "1881-08-03",
+    "title": "Pretoria Convention",
+    "title_af": "Pretoria-konvensie",
+    "text": "Self-government is restored to the Transvaal under British suzerainty.",
+    "text_af": "Selfbestuur word aan die Transvaal teruggegee onder Britse susereiniteit.",
+    "src": [
+     "src-wiki-first-boer-war"
+    ],
+    "loc": [
+     28.1881,
+     -25.7461
+    ],
+    "record": "evt-1881-pretoria-convention"
+   },
+   {
+    "n": 20,
+    "date": "1937-07-09",
+    "title": "A monument",
+    "title_af": "'n Gedenkwaardigheid",
+    "text": "The fort and its cemetery are declared a national monument.",
+    "text_af": "Die fort en sy begraafplaas word tot nasionale gedenkwaardigheid verklaar.",
+    "src": [
+     "src-gouws-potchefstroom-fort",
+     "src-artefacts-potchefstroom-fort"
+    ],
+    "loc": [
+     27.08593,
+     -26.71744
+    ],
+    "record": "evt-1937-potchefstroom-fort-monument"
+   }
+  ]
+ },
+ {
   "id": "story-viljoen-eastern-transvaal",
   "title": "Ben Viljoen's war in the eastern Transvaal, 1900–1902",
   "title_af": "Ben Viljoen se oorlog in die oostelike Transvaal, 1900–1902",
