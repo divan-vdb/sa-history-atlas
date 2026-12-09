@@ -397,7 +397,80 @@ def vegkop():
     return F
 
 
-BATTLES = {"evt-1836-vegkop": vegkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
+# ---------------------------------------------------------------- Majuba, 27 February 1881
+# After the Wikipedia article and the SA Military History Society account: summit held by about 400 men, reserve in the
+# central hollow, Gordon's Knoll on the right; three Boer storming parties climbing through dead ground under covering
+# fire from 800-1,200 yards; Laing's Nek to the north-west.
+def majuba():
+    o = (29.8505, -27.4768)
+    F = []; add = lambda *a, **k: F.append(feat(o, *a, **k))
+    add("Polygon", [(-3200, -1800), (1800, -1800), (1800, 2400), (-3200, 2400)], role="canvas")
+    for gx in range(-3000, 1801, 500): add("LineString", [(gx, -1800), (gx, 2400)], role="grid")
+    for gy in range(-1500, 2401, 500): add("LineString", [(-3200, gy), (1800, gy)], role="grid")
+    add("Polygon", smooth([(-900, -700), (-200, -1000), (700, -650), (900, 100), (500, 800), (-300, 900), (-950, 300)], 2), role="hill", name="Majuba mountain", name_af="Majubaberg")
+    add("Polygon", smooth([(-180, -120), (60, -170), (200, -40), (170, 120), (-40, 170), (-190, 60)], 2), role="hill", name="Summit plateau", name_af="Kruinplato")
+    add("Polygon", smooth([(-60, -40), (40, -50), (60, 20), (0, 50), (-60, 20)], 2), role="laager", side="b", name="Central hollow (reserve)", name_af="Middelste holte (reserwe)")
+    add("Polygon", smooth([(150, 110), (215, 120), (225, 175), (165, 185)], 1), role="hill", name="Gordon's Knoll", name_af="Gordon's Knoll")
+    add("Polygon", [(-2700, 1500), (-2300, 1500), (-2300, 1850), (-2700, 1850)], role="laager", side="a", name="Boer laager at Laing's Nek", name_af="Boerelaer by Laingsnek")
+    add("Point", (-2500, 2150), role="label", name="Laing's Nek", name_af="Laingsnek")
+    # phase 1: the night climb from the south
+    add("LineString", smooth([(600, -1700), (400, -1100), (150, -600), (0, -180)]), role="move", side="b", phase=1, name="Night climb (about 400 men, no guns)", name_af="Nagtelike klim (sowat 400 man, geen kanonne)")
+    add("Polygon", [(300, -1050), (520, -1050), (520, -900), (300, -900)], role="force", side="b", phase=1, name="60th Rifles pickets", name_af="60ste Rifles-brandwagte")
+    # phase 2: thin line round the rim
+    add("Polygon", crescent(0, 0, 150, 190, 0, 360), role="force", side="b", phase=2, name="Gordons spread round the rim", name_af="Gordons rondom die rand versprei")
+    # phase 3: three storming parties climb through dead ground; marksmen below
+    for (x0, y0), nm, nm_af in (((-1500, 1200), "Roos's party", "Roos se groep"), ((-1800, 300), "Malan's party", "Malan se groep"), ((-600, 1500), "Ferreira's party", "Ferreira se groep")):
+        add("LineString", smooth([(x0, y0), (x0 * 0.55, y0 * 0.55), (x0 * 0.18, y0 * 0.18)]), role="move", side="a", phase=3, name=nm, name_af=nm_af)
+    add("Polygon", crescent(0, 0, 900, 1100, 95, 200), role="force", side="a", phase=3, name="Marksmen firing from 800–1,200 yards", name_af="Skerpskutters wat van 800–1 200 tree vuur")
+    for a in (110, 140, 170, 195):
+        add("LineString", [(1000 * math.cos(math.radians(a)), 1000 * math.sin(math.radians(a))), (200 * math.cos(math.radians(a)), 200 * math.sin(math.radians(a)))], role="fire", side="a", phase=3)
+    # phase 4: Gordon's Knoll falls at 12:45
+    add("LineString", smooth([(-200, 700), (60, 420), (180, 160)]), role="move", side="a", phase=4, name="Ferreira's men take the knoll (12:45)", name_af="Ferreira se manne neem die koppie (12:45)")
+    add("Polygon", crescent(0, 0, 160, 240, 60, 200), role="force", side="a", phase=4, name="Boers over the rim", name_af="Boere oor die rand")
+    # phase 5: the rout down the southern slopes
+    add("LineString", smooth([(0, -60), (120, -500), (380, -1100), (700, -1700)]), role="move", side="b", phase=5, name="Flight down the slopes", name_af="Vlug teen die hange af")
+    add("Point", (-40, -90), role="label", phase=5, name="Colley killed", name_af="Colley gesneuwel")
+    return F
+
+
+# ---------------------------------------------------------------- Spioenkop, 23-24 January 1900
+# After the Wikipedia article, Thorneycroft's report and Warren's despatch: the summit with its shallow trench on the
+# crest, Aloe Knoll and Conical Hill to the east, Twin Peaks further east, Green Hill to the north-west, Boer guns on
+# Tabanyama to the west, the Tugela to the south. Distances approximate.
+def spioenkop():
+    o = (29.5164, -28.65)
+    F = []; add = lambda *a, **k: F.append(feat(o, *a, **k))
+    add("Polygon", [(-5200, -4200), (4200, -4200), (4200, 2600), (-5200, 2600)], role="canvas")
+    for gx in range(-5000, 4201, 1000): add("LineString", [(gx, -4200), (gx, 2600)], role="grid")
+    for gy in range(-4000, 2601, 1000): add("LineString", [(-5200, gy), (4200, gy)], role="grid")
+    add("LineString", smooth([(-5200, -3300), (-3000, -2800), (-1000, -3400), (1200, -3000), (4200, -3500)]), role="water", name="Tugela River", name_af="Tugelarivier")
+    add("Point", (-4300, -3000), role="ford", name="Trichardt's Drift (approx.)", name_af="Trichardtsdrif (by benadering)")
+    add("Polygon", smooth([(-700, -900), (200, -1100), (800, -500), (600, 400), (-200, 600), (-800, 100)], 2), role="hill", name="Spioenkop", name_af="Spioenkop")
+    add("Polygon", smooth([(550, -150), (850, -200), (900, 100), (600, 150)], 1), role="hill", name="Aloe Knoll (approx.)", name_af="Aloe Knoll (by benadering)")
+    add("Polygon", smooth([(1100, 600), (1500, 550), (1550, 900), (1150, 950)], 1), role="hill", name="Conical Hill (approx.)", name_af="Conical Hill (by benadering)")
+    add("Polygon", smooth([(2300, -300), (3100, -350), (3150, 250), (2350, 300)], 1), role="hill", name="Twin Peaks (approx.)", name_af="Twin Peaks (by benadering)")
+    add("Polygon", smooth([(-1700, 1000), (-1100, 950), (-1050, 1500), (-1650, 1550)], 1), role="hill", name="Green Hill (approx.)", name_af="Green Hill (by benadering)")
+    add("Polygon", smooth([(-5000, -800), (-3600, -900), (-3500, 900), (-4900, 1000)], 1), role="hill", name="Tabanyama (Rangeworthy Heights)", name_af="Tabanyama (Rangeworthy-hoogtes)")
+    for x, y in ((-3900, 200), (-4200, -300)): add("Point", (x, y), role="gun", side="a", name="")
+    add("LineString", [(-150, 20), (-60, 60), (40, 50), (140, 10)], role="ridge", side="b", name="Shallow trench on the crest", name_af="Vlak loopgraaf op die kruin")
+    # phase 1: climb in the mist from the south-west
+    add("LineString", smooth([(-2600, -2800), (-1500, -2000), (-700, -1100), (-100, -100)]), role="move", side="b", phase=1, name="Night climb in the mist", name_af="Nagtelike klim in die mis")
+    # phase 2: on the summit
+    add("Polygon", [(-200, -60), (180, -60), (180, 60), (-200, 60)], role="force", side="b", phase=2, name="British on the summit", name_af="Britte op die kruin")
+    # phase 3: the counter-attack and the guns
+    add("LineString", smooth([(1300, 750), (900, 300), (700, 0)]), role="move", side="a", phase=3, name="Carolina commando takes Aloe Knoll and Conical Hill", name_af="Carolina-kommando neem Aloe Knoll en Conical Hill")
+    add("LineString", smooth([(-400, 1600), (-200, 900), (-60, 150)]), role="move", side="a", phase=3, name="Pretoria commando storms the crest (about 300)", name_af="Pretoria-kommando bestorm die kruin (sowat 300)")
+    add("LineString", [(700, 0), (150, 0)], role="fire", side="a", phase=3)
+    for x, y in ((-3900, 200), (-4200, -300)): add("LineString", [(x, y), (-150, 0)], role="fire", side="a", phase=3)
+    # phase 4: Twin Peaks
+    add("LineString", smooth([(2000, -2900), (2500, -1600), (2700, -300)]), role="move", side="b", phase=4, name="King's Royal Rifle Corps storms Twin Peaks (17:00)", name_af="King's Royal Rifle Corps bestorm Twin Peaks (17:00)")
+    # phase 5: withdrawals
+    add("LineString", smooth([(0, -60), (-700, -1200), (-1800, -2300), (-2600, -2900)]), role="move", side="b", phase=5, name="British withdraw from the summit", name_af="Britte onttrek van die kruin")
+    add("LineString", smooth([(2700, -300), (2500, -1600), (2000, -2900)]), role="move", side="b", phase=5, name="Riflemen recalled from Twin Peaks", name_af="Skutters van Twin Peaks teruggeroep")
+    return F
+
+
+BATTLES = {"evt-1836-vegkop": vegkop, "evt-1881-majuba": majuba, "evt-1900-spioenkop": spioenkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
 
 
 def main():
