@@ -64,6 +64,31 @@ const VIEWERS = {
   },
 };
 
+const LAAGER_NOTE = 'An illustration built from the battle\'s sources: the number of wagons, how the gaps were closed and what stood inside and outside come from them; the wagons follow typical trek wagons (about 4.5 m long), shortened where the ring was too small; the people and animals are stand-in figures, far fewer than there were.';
+const LAAGER_NOTE_AF = '\'n Illustrasie uit die geveg se bronne: die aantal waens, hoe die gapings gesluit is en wat binne en buite gestaan het, kom daaruit; die waens volg tipiese trekwaens (sowat 4,5 m lank), korter waar die kring te klein was; die mense en diere is plekhouerfigure, baie minder as wat daar was.';
+VIEWERS['laager-ncome'] = { title: 'The laager at Blood River / Ncome, 16 December 1838', title_af: 'Die laer by Bloedrivier / Ncome, 16 Desember 1838', laager: true,
+  note: LAAGER_NOTE, note_af: LAAGER_NOTE_AF,
+  sources: [['Battle of Blood River (Wikipedia)', 'https://en.wikipedia.org/wiki/Battle_of_Blood_River'], ['G. Chadwick, The Battle of Blood River (SA Military History Society)', 'https://samilitaryhistory.org/'], ['Blood River heritage site (Talana Museum account)', 'https://www.talana.co.za/']],
+  hotspots: [
+    { id: 'wagons', p: [0, 2.5, 33], t: '64 wagons, chained', t_af: '64 waens, vasgeketting', d: 'Sixty-four wagons were drawn into a ring, each one\'s draught pole run in under the wagon ahead.', d_af: 'Vier-en-sestig waens is in \'n kring getrek, elkeen se disselboom onder die wa voor hom ingeskuif.' },
+    { id: 'barriers', p: [-22, 1.2, 24], t: 'Barriers and ladders', t_af: 'Hekke en lere', d: 'Movable wooden barriers and ladders were fastened between the wagon wheels to keep attackers out; they could be opened quickly to let the horsemen out.', d_af: 'Beweegbare houthekke en lere is tussen die wawiele vasgemaak om aanvallers uit te hou; hulle kon vinnig oopgemaak word om die ruiters uit te laat.' },
+    { id: 'gate', p: [0, 2, -37], t: 'The gate and Ou Grietjie', t_af: 'Die hek en Ou Grietjie', d: 'A gap in the ring let mounted men sally out. Two small smoothbore guns stood at the corners; one was Grietjie, a 6-pounder carronade.', d_af: '\'n Opening in die kring het ruiters laat uitstorm. Twee klein gladloopkanonne het by die hoeke gestaan; een was Grietjie, \'n 6-ponder-karronade.' },
+    { id: 'animals', p: [6, 2, -4], t: 'Horses and oxen inside', t_af: 'Perde en osse binne', d: 'The horses and cattle were kept inside, looked after by servants and agterryers (about 200; one later count gives 59).', d_af: 'Die perde en beeste is binne gehou, deur bediendes en agterryers versorg (sowat 200; een latere telling gee 59).' },
+    { id: 'river', p: [52, 1, -26], t: 'The river and the hippo pool', t_af: 'Die rivier en die seekoeigat', d: 'The laager stood close to a steep drop into a deep hippo pool in the Ncome River, which guarded two sides; open ground in front gave attackers no cover.', d_af: 'Die laer het naby \'n steil wal na \'n diep seekoeigat in die Ncomerivier gestaan, wat twee kante beskerm het; oop grond voor het aanvallers geen skuiling gebied nie.' },
+    { id: 'donga', p: [-30, 1, 52], t: 'The donga', t_af: 'Die donga', d: 'A deep gully along one side of the laager, where many of the attackers sheltered and died.', d_af: '\'n Diep sloot langs een kant van die laer, waar baie van die aanvallers skuiling gesoek het en gesterf het.' },
+    { id: 'army', p: [-70, 2, -40], ground: true, t: 'The Zulu regiments', t_af: 'Die Zoeloe-regimente', d: 'Dingane\'s army, perhaps 10,000 to 15,000 men, attacked in waves at dawn; here a few hundred stand-in figures show where they came from.', d_af: 'Dingane se leër, miskien 10 000 tot 15 000 man, het in golwe teen dagbreek aangeval; hier wys \'n paar honderd plekhouerfigure waarvandaan hulle gekom het.' },
+  ] };
+VIEWERS['laager-vegkop'] = { title: 'The laager at Vegkop, 16 October 1836', title_af: 'Die laer by Vegkop, 16 Oktober 1836', laager: true,
+  note: LAAGER_NOTE, note_af: LAAGER_NOTE_AF,
+  sources: [['Battle of Vegkop (Wikipedia)', 'https://en.wikipedia.org/wiki/Battle_of_Vegkop']],
+  hotspots: [
+    { id: 'wagons', p: [0, 2.5, 27], t: '46 wagons in a circle', t_af: '46 waens in \'n kring', d: 'Hendrik Potgieter\'s people drew 46 wagons into a circle on the ridge after a warning two days before the attack.', d_af: 'Hendrik Potgieter se mense het 46 waens op die rant in \'n kring getrek ná \'n waarskuwing twee dae voor die aanval.' },
+    { id: 'thorn', p: [-19, 1.2, 19], t: 'Thorn branches', t_af: 'Doringtakke', d: 'Thorn branches were packed under and between the wagons so that attackers could not crawl through.', d_af: 'Doringtakke is onder en tussen die waens ingepak sodat aanvallers nie kon deurkruip nie.' },
+    { id: 'shelter', p: [0, 2.6, 0], t: 'The shelter in the middle', t_af: 'Die skuiling in die middel', d: 'Inside, four wagons formed a square, covered with hides and planks, to protect the women and children.', d_af: 'Binne het vier waens \'n vierkant gevorm, met velle en planke oorgetrek, om die vroue en kinders te beskerm.' },
+    { id: 'defenders', p: [24, 1.6, 0], t: 'About 33 men and 7 boys', t_af: 'Sowat 33 mans en 7 seuns', d: 'They held their fire until the warriors were 20 to 30 metres away; each muzzle-loader could fire about four shots a minute. The attack lasted about half an hour.', d_af: 'Hulle het hul vuur teruggehou tot die krygers 20 tot 30 meter weg was; elke voorlaaier kon sowat vier skote per minuut skiet. Die aanval het sowat \'n halfuur geduur.' },
+    { id: 'army', p: [-60, 2, -30], ground: true, t: 'Mzilikazi\'s regiments', t_af: 'Mzilikazi se regimente', d: 'Some 4,000 to 5,000 Ndebele surrounded the laager about 500 m out, then attacked from both sides, trying to drag the wagons apart and climb over them.', d_af: 'Sowat 4 000 tot 5 000 Ndebele het die laer op sowat 500 m omsingel en toe van albei kante aangeval, en probeer om die waens uitmekaar te trek en daaroor te klim.' },
+  ] };
+
 let cache = new Map();   // id → built model (kept between openings)
 let open = null;         // the open viewer
 
@@ -102,6 +127,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
         <ul>${cfg.sources.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul></details>
     </aside>`;
   document.body.append(el);
+  if (cfg.laager) for (const v of ['section', 'sun']) el.querySelector(`[data-v="${v}"]`)?.remove();
   const stage = el.querySelector('.rv-stage'), pins = el.querySelector('.rv-pins'), list = el.querySelector('.rv-list'), info = el.querySelector('.rv-info');
   const state = { section: false, sun: false, grounds: true, labels: true, sel: null };
   open = { el, dispose: () => {} };
@@ -148,7 +174,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
 
   // ---- camera and orbit (drag to turn, scroll or pinch to zoom, shift/right-drag or two fingers to move)
   const cam = new T.PerspectiveCamera(38, 1, 0.5, 2000);
-  const home = { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
+  const home = cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
   const o = { theta: home.theta, phi: home.phi, r: home.r, target: home.target.clone() };
   const place = () => {
     o.phi = Math.min(Math.max(o.phi, 0.08), 1.56); o.r = Math.min(Math.max(o.r, 8), 420);
@@ -221,7 +247,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
     else if (v === 'section') { state.section = !state.section; if (!state.section) state.sun = false; apply(); if (state.section) go(views.section); }
     else if (v === 'sun') { state.sun = !state.sun; if (state.sun) { state.section = true; go(views.section); } apply(); }
     else if (v === 'grounds' || v === 'labels') { state[v] = !state[v]; apply(); }
-    else if (v === 'reset') { Object.assign(state, { section: false, sun: false, grounds: true, labels: true, sel: null }); info.hidden = true; go({ ...home, target: [0, 17, 0] }); apply(); }
+    else if (v === 'reset') { Object.assign(state, { section: false, sun: false, grounds: true, labels: true, sel: null }); info.hidden = true; go({ ...home, target: home.target.toArray() }); apply(); }
     else if (v === 'full') { if (document.fullscreenElement) document.exitFullscreen?.(); else el.requestFullscreen?.().catch(() => {}); }
   });
 

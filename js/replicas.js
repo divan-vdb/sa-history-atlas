@@ -546,9 +546,153 @@ function buildVTM({ interior = true, laagerR = 54, grounds = true } = {}) {
   return { group: root, parts: { building, inside, site, beam } };
 }
 
+// ------------------------------------------------------------------ wagon laagers in 3D (battle cards)
+// The laagers of the Great Trek drawn wagon by wagon for the 3D viewer (owner, 9 Dec 2026: "I'd like the ox wagon
+// laagers to be a bit more detailed and visual"). Each wagon: bed with side boards, canvas tent on hoops, big rear and
+// small front wheels with spokes, and the draught pole (disselboom) run in under the wagon ahead; then what closed
+// the gaps (Ncome: movable wooden barriers and ladders fastened between the wheels; Vegkop: thorn branches under and
+// between the wagons), the guns, the animals inside and, outside, the attacking regiments. Sizes of the wagons follow
+// typical trek wagons (about 4.5 m long, 1.4 m wide); the ring, the number of wagons and what stood where follow the
+// battle's sources; the rest is illustration. x east, y up, z south.
+export const LAAGERS = {
+  'laager-ncome': { n: 64, r: (a) => (Math.sin(a) > 0.5 ? 30 : 34), gate: -Math.PI / 2, closers: 'barriers', cattle: 70,
+    guns: [[-24, -22], [33, 4], [0, -36]], river: true, donga: true, attackers: { n: 520, r0: 60, r1: 120, a0: -0.4, a1: 3.6 } },
+  'laager-vegkop': { n: 46, r: () => 27, gate: null, closers: 'thorn', cattle: 0, shelter: true,
+    attackers: { n: 600, r0: 40, r1: 95, a0: 0, a1: Math.PI * 2 }, hill: true },
+};
+
+const placeAt = (m, x, y, z) => { m.position.set(x, y, z); return m; };
+
+function buildLaager(cfg) {
+  const M = materials();
+  const std = (o) => new T.MeshStandardMaterial({ roughness: 0.85, metalness: 0, ...o });
+  const wood = std({ color: '#7a5230' }), darkWood = std({ color: '#4a3019' }), canvas = std({ color: '#efe5cc', side: T.DoubleSide, roughness: 0.95 }),
+    iron = std({ color: '#2d2d2d', metalness: 0.4, roughness: 0.6 }), thorn = std({ color: '#5b6230', roughness: 1 }), hide = std({ color: '#8a5a32', side: T.DoubleSide }),
+    grass = std({ color: '#9aa45e', roughness: 1 }), water = std({ color: '#4f86a8', roughness: 0.3, metalness: 0.1 }), earth = std({ color: '#6d5236', roughness: 1 }),
+    skin = std({ color: '#5a3b26' }), shield = std({ color: '#e9e2cf', side: T.DoubleSide }), shieldDark = std({ color: '#3b2a1c', side: T.DoubleSide }), coat = std({ color: '#3d4f6b' });
+  const root = new T.Group(), building = new T.Group(), inside = new T.Group(), site = new T.Group(), beam = new T.Group();
+  root.add(site, building, inside, beam); root.userData.site = site;
+  const L = 4.5, W = 1.4;
+  // positions round the ring, spaced evenly by length, leaving a gate where there is one
+  const pt = (a) => [Math.cos(a) * cfg.r(a), Math.sin(a) * cfg.r(a)];
+  const N = 1440, ring = Array.from({ length: N + 1 }, (_, i) => pt(i / N * Math.PI * 2));
+  const seg = ring.slice(0, -1).map((p, i) => Math.hypot(ring[i + 1][0] - p[0], ring[i + 1][1] - p[1])), per = seg.reduce((a, b) => a + b, 0);
+  const at = (d) => { d = ((d % per) + per) % per; let acc = 0; for (let i = 0; i < N; i++) { if (acc + seg[i] >= d) return (i + (d - acc) / seg[i]) / N * Math.PI * 2; acc += seg[i]; } return 0; };
+  const slots = cfg.n + (cfg.gate != null ? 1.4 : 0);
+  let gd = 0; if (cfg.gate != null) { const ga = ((cfg.gate % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2); for (let i = 0; i < Math.floor(ga / (Math.PI * 2) * N); i++) gd += seg[i]; }
+  const len = Math.min(L, per / slots * 1.04);
+  const wagons = [];
+  for (let k = 0; k < cfg.n; k++) {
+    const d = cfg.gate != null ? gd + (1.2 + k) * per / slots : (k + 0.5) * per / cfg.n;
+    const a = at(d), [x, z] = pt(a), [x2, z2] = pt(a + 0.002);
+    wagons.push({ x, z, yaw: Math.atan2(-(z2 - z), x2 - x) });
+  }
+  // instanced parts (hundreds of wheels and spokes stay light)
+  const inst = (geo, mat, count) => { const m = new T.InstancedMesh(geo, mat, count); m.castShadow = true; m.receiveShadow = true; building.add(m); return m; };
+  const bed = inst(new T.BoxGeometry(len, 0.5, W), wood, cfg.n), sideL = inst(new T.BoxGeometry(len, 0.35, 0.06), darkWood, cfg.n * 2);
+  const tentGeo = new T.CylinderGeometry(W * 0.56, W * 0.56, len * 0.66, 16, 1, true, -Math.PI / 2, Math.PI).rotateZ(Math.PI / 2);
+  const tent = inst(tentGeo, canvas, cfg.n);
+  const rimR = inst(new T.TorusGeometry(0.72, 0.05, 6, 20), darkWood, cfg.n * 2), rimF = inst(new T.TorusGeometry(0.5, 0.045, 6, 18), darkWood, cfg.n * 2);
+  const spR = inst(new T.BoxGeometry(1.4, 0.05, 0.05), darkWood, cfg.n * 6), spF = inst(new T.BoxGeometry(0.96, 0.045, 0.045), darkWood, cfg.n * 6);
+  const hub = inst(new T.CylinderGeometry(0.11, 0.11, 0.3, 8).rotateX(Math.PI / 2), iron, cfg.n * 4);
+  const pole = inst(new T.BoxGeometry(2.6, 0.09, 0.09), darkWood, cfg.n);
+  const m4 = new T.Matrix4(), q = new T.Quaternion(), e = new T.Euler(), v = new T.Vector3(), one = new T.Vector3(1, 1, 1);
+  const set = (im, i, x, y, z, rx, ry, rz) => { e.set(rx, ry, rz, 'YXZ'); q.setFromEuler(e); m4.compose(v.set(x, y, z), q, one); im.setMatrixAt(i, m4); };
+  wagons.forEach((w, i) => {
+    const c = Math.cos(w.yaw), s2 = Math.sin(w.yaw);
+    const P = (lx, lz) => [w.x + lx * c + lz * s2, w.z - lx * s2 + lz * c];    // wagon-local (x along, z across) to world
+    let [x, z] = P(0, 0); set(bed, i, x, 1.05, z, 0, w.yaw, 0);
+    [[x, z] = P(0, -W / 2)]; set(sideL, 2 * i, x, 1.45, z, 0, w.yaw, 0); [x, z] = P(0, W / 2); set(sideL, 2 * i + 1, x, 1.45, z, 0, w.yaw, 0);
+    [x, z] = P(-len * 0.12, 0); set(tent, i, x, 1.3, z, 0, w.yaw, 0);
+    let j = 0;
+    for (const sd of [-1, 1]) {
+      [x, z] = P(-len * 0.32, sd * (W / 2 + 0.12)); set(rimR, 2 * i + (sd > 0), x, 0.72, z, 0, w.yaw, 0); set(hub, 4 * i + j++, x, 0.72, z, 0, w.yaw, 0);
+      for (let k2 = 0; k2 < 3; k2++) set(spR, 6 * i + (sd > 0 ? 3 : 0) + k2, x, 0.72, z, 0, w.yaw, k2 * Math.PI / 3);
+      [x, z] = P(len * 0.32, sd * (W / 2 + 0.1)); set(rimF, 2 * i + (sd > 0), x, 0.5, z, 0, w.yaw, 0); set(hub, 4 * i + j++, x, 0.5, z, 0, w.yaw, 0);
+      for (let k2 = 0; k2 < 3; k2++) set(spF, 6 * i + (sd > 0 ? 3 : 0) + k2, x, 0.5, z, 0, w.yaw, k2 * Math.PI / 3);
+    }
+    [x, z] = P(len / 2 + 1.0, 0); set(pole, i, x, 0.62, z, 0, w.yaw, -0.12);
+  });
+  for (const im of [bed, sideL, tent, rimR, rimF, spR, spF, hub, pole]) im.instanceMatrix.needsUpdate = true;
+  // what closed the gaps
+  const outerAt = (w, off) => { const a = Math.atan2(w.z, w.x), r = Math.hypot(w.x, w.z) + off; return [Math.cos(a) * r, Math.sin(a) * r]; };
+  if (cfg.closers === 'barriers') {
+    const panel = inst(new T.BoxGeometry(len * 0.85, 0.85, 0.07), darkWood, cfg.n), lad = inst(new T.BoxGeometry(0.9, 1.6, 0.07), wood, cfg.n);
+    wagons.forEach((w, i) => {
+      const [x, z] = outerAt(w, W / 2 + 0.25); set(panel, i, x, 0.48, z, 0, w.yaw, 0);
+      const nx = wagons[(i + 1) % cfg.n]; if (cfg.gate != null && i === cfg.n - 1) { set(lad, i, 0, -9, 0, 0, 0, 0); return; }
+      set(lad, i, (w.x + nx.x) / 2 + Math.cos(w.yaw) * 0, 0.85, (w.z + nx.z) / 2, 0, w.yaw, 0.18);
+    });
+    panel.instanceMatrix.needsUpdate = true; lad.instanceMatrix.needsUpdate = true;
+  } else if (cfg.closers === 'thorn') {
+    const bush = inst(new T.IcosahedronGeometry(0.75, 0).scale(1.4, 0.75, 1), thorn, cfg.n * 3);
+    wagons.forEach((w, i) => {
+      const nx = wagons[(i + 1) % cfg.n];
+      set(bush, 3 * i, (w.x + nx.x) / 2, 0.55, (w.z + nx.z) / 2, 0, w.yaw + 0.5, 0);
+      const [x, z] = outerAt(w, 0.1); set(bush, 3 * i + 1, x, 0.42, z, 0, w.yaw, 0);
+      const [x2, z2] = outerAt(w, -0.2); set(bush, 3 * i + 2, x2 + Math.cos(w.yaw) * 1.2, 0.4, z2 - Math.sin(w.yaw) * 1.2, 0, w.yaw + 1, 0);
+    });
+    bush.instanceMatrix.needsUpdate = true;
+  }
+  // the four wagons drawn up as a square in the middle at Vegkop, covered with hides and planks for the women and children
+  if (cfg.shelter) {
+    for (let k = 0; k < 4; k++) {
+      const a = k * Math.PI / 2, g = new T.Group(); g.position.set(Math.cos(a) * 3.2, 0, Math.sin(a) * 3.2); g.rotation.y = -a + Math.PI / 2;
+      g.add(placeAt(new T.Mesh(new T.BoxGeometry(len, 0.5, W), wood), 0, 1.05, 0));
+      for (const sd of [-1, 1]) for (const lx of [-1.4, 1.4]) { const wh = new T.Mesh(new T.TorusGeometry(lx < 0 ? 0.72 : 0.5, 0.05, 6, 18), darkWood); wh.position.set(lx, lx < 0 ? 0.72 : 0.5, sd * (W / 2 + 0.1)); g.add(wh); }
+      building.add(g);
+    }
+    const roof = new T.Mesh(new T.PlaneGeometry(8, 8, 6, 6).rotateX(-Math.PI / 2), hide); roof.position.y = 2.1; roof.castShadow = true; building.add(roof);
+  }
+  // the guns
+  for (const [gx, gz] of cfg.guns ?? []) {
+    const g = new T.Group(); g.position.set(gx, 0, gz); g.rotation.y = -Math.atan2(gz, gx);
+    g.add(placeAt(new T.Mesh(new T.CylinderGeometry(0.13, 0.17, 1.7, 12).rotateZ(Math.PI / 2), iron), 0.35, 0.95, 0));
+    g.add(placeAt(new T.Mesh(new T.BoxGeometry(1.4, 0.3, 0.5), wood), -0.1, 0.62, 0));
+    for (const sd of [-1, 1]) g.add(placeAt(new T.Mesh(new T.TorusGeometry(0.42, 0.05, 6, 16), darkWood), 0, 0.45, sd * 0.36));
+    building.add(g);
+  }
+  // horses and oxen inside the ring
+  if (cfg.cattle) {
+    const body = inst(new T.BoxGeometry(1.7, 0.75, 0.6), skin, cfg.cattle), head = inst(new T.BoxGeometry(0.45, 0.4, 0.35), skin, cfg.cattle);
+    for (let i = 0; i < cfg.cattle; i++) {
+      const a = i * 2.39996, rr = Math.sqrt((i + 0.5) / cfg.cattle) * cfg.r(a) * 0.62, x = Math.cos(a) * rr, z = Math.sin(a) * rr, yaw = a * 3.1;
+      set(body, i, x, 1.0, z, 0, yaw, 0); set(head, i, x + Math.cos(yaw) * 1.0, 1.25, z - Math.sin(yaw) * 1.0, 0, yaw, 0);
+    }
+    body.instanceMatrix.needsUpdate = true; head.instanceMatrix.needsUpdate = true;
+  }
+  // the defenders at the wagons (a few, as stand-in figures)
+  { const n = Math.round(cfg.n * 0.8), bd = inst(new T.CylinderGeometry(0.2, 0.25, 1.2, 8), coat, n), hd = inst(new T.SphereGeometry(0.17, 8, 6), skin, n);
+    for (let i = 0; i < n; i++) { const w = wagons[Math.floor(i * cfg.n / n)]; const [x, z] = outerAt(w, -W / 2 - 0.7); set(bd, i, x, 0.6, z, 0, 0, 0); set(hd, i, x, 1.35, z, 0, 0, 0); }
+    bd.instanceMatrix.needsUpdate = true; hd.instanceMatrix.needsUpdate = true; }
+  // the attacking regiments outside, with shields (stand-in figures)
+  if (cfg.attackers) {
+    const A = cfg.attackers, bd = new T.InstancedMesh(new T.CylinderGeometry(0.2, 0.24, 1.25, 7), skin, A.n), hd = new T.InstancedMesh(new T.SphereGeometry(0.16, 7, 5), skin, A.n),
+      sh = new T.InstancedMesh(new T.CircleGeometry(0.55, 10).scale(0.55, 1, 1), shield, A.n), sh2 = new T.InstancedMesh(new T.CircleGeometry(0.56, 10).scale(0.56, 1, 1), shieldDark, A.n);
+    const rand = rng(91);
+    for (let i = 0; i < A.n; i++) {
+      const a = A.a0 + (A.a1 - A.a0) * rand(), r = A.r0 + (A.r1 - A.r0) * Math.pow(rand(), 0.7), x = Math.cos(a) * r, z = Math.sin(a) * r, face = Math.atan2(-z, x) + Math.PI;
+      set(bd, i, x, 0.62, z, 0, 0, 0); set(hd, i, x, 1.38, z, 0, 0, 0);
+      const fx = x - Math.cos(a) * 0.35, fz = z - Math.sin(a) * 0.35;
+      set(i % 2 ? sh : sh2, i, fx, 0.9, fz, 0, face + Math.PI / 2, 0); set(i % 2 ? sh2 : sh, i, 0, -20, 0, 0, 0, 0);
+    }
+    for (const im of [bd, hd, sh, sh2]) { im.instanceMatrix.needsUpdate = true; im.castShadow = true; site.add(im); }
+  }
+  // the ground round the laager
+  if (cfg.river) {
+    const riv = new T.Mesh(new T.PlaneGeometry(26, 500).rotateX(-Math.PI / 2), water); riv.position.set(58, -0.35, 0); site.add(riv);
+    const pool = new T.Mesh(new T.CircleGeometry(16, 32).rotateX(-Math.PI / 2), water); pool.position.set(48, -0.34, -26); site.add(pool);
+    const bank = new T.Mesh(new T.BoxGeometry(4, 8, 120), earth); bank.position.set(44, -3.6, -20); site.add(bank);
+  }
+  if (cfg.donga) { const dg = new T.Mesh(new T.BoxGeometry(180, 0.6, 9), earth); dg.position.set(-30, -0.25, 52); dg.rotation.y = 0.12; site.add(dg); }
+  if (cfg.hill) { const h = new T.Mesh(new T.SphereGeometry(140, 48, 12, 0, Math.PI * 2, 0, 0.32), grass); h.position.y = -140; site.add(h); }
+  return { group: root, parts: { building, inside, site, beam } };
+}
+
 /** Load three.js and build a replica for the 3D viewer (Voortrekker Monument for now). */
 export async function buildViewerModel(id) {
   if (!T) T = await import('../vendor/three/three.min.mjs');
+  if (LAAGERS[id]) return { T, ...buildLaager(LAAGERS[id]) };
   if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
   const m = MODELS.find(x => x.id === id);
   if (id !== 'site-voortrekker-monument' || !m) return null;

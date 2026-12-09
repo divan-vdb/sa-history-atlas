@@ -35,6 +35,7 @@ export function initPanels(panelEl, context) {
     else if (act === 'fly') ctx.flyTo(rec);
     else if (act === 'copy') copyLink(btn);
     else if (act === 'battle-enter') ctx.onBattle?.(rec, 'enter');
+    else if (act === 'laager3d') ctx.onModel3d?.({ id: `laager-${rec.id.replace(/^evt-\d+-/, '')}` });
     else if (act === 'battle-leave') ctx.onBattle?.(rec, 'leave');
     else if (act === 'battle-play') ctx.onBattle?.(rec, 'play');
     else if (act === 'replica') ctx.onReplica?.(rec);
@@ -245,6 +246,7 @@ function battlePlan(rec, cite) {
     sec(CAT_ICON.wars, t('battle.plan'), `
       <div class="battle-cta">
         <button type="button" class="btn btn-primary" data-action="battle-enter"><span class="keycap" style="border-color:#1a1209">B</span>${esc(t('battle.enter'))}</button>
+        ${ctx?.hasModel3d?.(`laager-${rec.id.replace(/^evt-\d+-/, '')}`) ? `<button type="button" class="btn btn-replica" data-action="laager3d"><span class="rc-badge">3D</span> ${esc(t('battle.laager3d'))}</button>` : ''}
         <button type="button" class="btn btn-play" data-action="battle-play">▶ ${esc(t('battle.play_full'))}</button>
         <button type="button" class="btn" data-action="battle-leave" hidden>${esc(t('battle.leave'))}</button>
       </div>

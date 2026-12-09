@@ -53,6 +53,57 @@ def feat(origin, kind, pts, **props):
     return {"type": "Feature", "geometry": geom, "properties": props}
 
 
+def laager(add, rfun, n, gate=None, side="a", cattle=0, gate_w=1.0, phase=0):
+    """An ox-wagon laager drawn wagon by wagon. rfun(angle in degrees) gives the ring's radius; n wagons stand
+    end to end round it, each turned along the ring with its draught pole (disselboom) run under the wagon ahead,
+    as the Voortrekkers chained them. Each wagon is a bed (brown, about 1.3 m high) and a canvas tent on top
+    (to about 2.8 m), drawn in 3D close up; thorn branches and hurdles (veghekke) close the gaps; a gate is left
+    at angle `gate` (degrees, 90 = north) gate_w wagons wide; cattle and horses stand inside. Wagon length and
+    width follow typical Voortrekker wagons (about 4.5 m by 1.4 m), shortened where the ring is too small for
+    them to stand end to end. Schematic: the number of wagons and the ring come from the sources, the rest not."""
+    def pt(a): r = rfun(a); return (r * math.cos(math.radians(a)), r * math.sin(math.radians(a)))
+    # the ring's length, to space the wagons evenly
+    steps = 720; ring = [pt(i * 360 / steps) for i in range(steps + 1)]
+    seg = [math.dist(ring[i], ring[i + 1]) for i in range(steps)]; per = sum(seg)
+    slots = n + (gate_w if gate is not None else 0)
+    L = min(4.6, per / slots * 1.06); Wd = 1.45
+    # angle where each wagon's centre falls (skipping the gate)
+    def angle_at(dist):
+        acc = 0
+        for i, d in enumerate(seg):
+            if acc + d >= dist: return (i + (dist - acc) / d) * 360 / steps
+            acc += d
+        return 360.0
+    # distance along the ring from angle 0 to the gate
+    gd = 0
+    if gate is not None:
+        gi = int(gate / 360 * steps); gd = sum(seg[:gi])
+    ends = []
+    for k in range(n):
+        d = (gd + (gate_w / 2 + 0.5 + k) * per / slots) % per if gate is not None else (k + 0.5) * per / n
+        a = angle_at(d); cx, cy = pt(a)
+        ax, ay = pt(a - 0.5); bx, by = pt(a + 0.5); tx, ty = bx - ax, by - ay; tl = math.hypot(tx, ty) or 1; tx, ty = tx / tl, ty / tl
+        nx, ny = -ty, tx
+        def rect(l, w, off=0.0):
+            return [(cx + tx * (off + sx * l / 2) + nx * sy * w / 2, cy + ty * (off + sx * l / 2) + ny * sy * w / 2) for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+        add("Polygon", rect(L, Wd), role="wagon-body", side=side, phase=phase, h=1.3, b=0.45)
+        add("Polygon", rect(L * 0.62, Wd * 0.92, -L * 0.12), role="wagon-hood", side=side, phase=phase, h=2.8, b=1.3)
+        # the disselboom runs forward under the next wagon
+        fx, fy = cx + tx * L / 2, cy + ty * L / 2
+        add("LineString", [(fx, fy), (fx + tx * 1.6, fy + ty * 1.6)], role="dissel", side=side, phase=phase)
+        ends.append(((cx - tx * L / 2, cy - ty * L / 2), (fx, fy)))
+    # thorn branches and hurdles between wagons that do not quite touch (not across the gate)
+    for k in range(n):
+        if gate is not None and k == n - 1: break
+        (b0, f0), (b1, f1) = ends[k], ends[(k + 1) % n]
+        if math.dist(f0, b1) > 0.4: add("LineString", [f0, b1], role="thorn", side=side, phase=phase)
+    # cattle and horses inside
+    for i in range(cattle):
+        a = (i * 137.5) % 360; rr = 0.25 + 0.45 * ((i * 0.618) % 1)
+        r0 = rfun(a) * rr
+        add("Point", (r0 * math.cos(math.radians(a)), r0 * math.sin(math.radians(a))), role="cattle", side=side, phase=phase, tone=i % 3)
+
+
 # ---------------------------------------------------------------- Blood River / Ncome, 16 December 1838
 # Distances and directions after G. Chadwick, "The Battle of Blood River", SA Military History Society
 # tour notes (1978), and the Talana Museum account: laager (about 65 m across) on the west bank; donga
@@ -87,6 +138,8 @@ def ncome():
     add("Polygon", lg, role="laager", side="a", name="Wagon laager (64 wagons)", name_af="Waenlaer (64 waens)")
     for i, a in enumerate(range(0, 360, 360 // 32)):
         add("Point", (33 * math.cos(math.radians(a)), (28 if math.sin(math.radians(a)) < -0.5 else 33) * math.sin(math.radians(a))), role="wagon", side="a")
+    # close up: the 64 wagons one by one, chained, with hurdles in the gaps, the gate on the north, horses and oxen inside
+    laager(add, lambda a: 28 if math.sin(math.radians(a)) < -0.5 else 33, 64, gate=90, side="a", cattle=40)
     add("Point", (-24, 24), role="gun", side="a", name="Cannon (north-west)", name_af="Kanon (noordwes)")
     add("Point", (34, 2), role="gun", side="a", name="Long-range gun (east)", name_af="Langafstandkanon (oos)")
     add("Point", (0, 34), role="gun", side="a", name="'Ou Grietjie' at the entrance", name_af="'Ou Grietjie' by die ingang")
@@ -307,7 +360,44 @@ def helvetia():
     return F
 
 
-BATTLES = {"evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
+# ---------------------------------------------------------------- Vegkop, 16 October 1836
+# After the Wikipedia article on the battle and the SA Military History Society account (Retief): 46 wagons in a circle
+# on the ridge, thorn branches in the gaps, four wagons as a shelter in the middle; the army surrounded the laager
+# about 500 m out and attacked from both sides; livestock driven off to the north.
+def vegkop():
+    origin = (27.85, -27.41)
+    F = []; add = lambda k, p, **pr: F.append(feat(origin, k, p, **pr))
+    add("Polygon", [(-1400, -1000), (1400, -1000), (1400, 1000), (-1400, 1000)], role="canvas")
+    for x in range(-1400, 1401, 200): add("LineString", [(x, -1000), (x, 1000)], role="grid")
+    for y in range(-1000, 1001, 200): add("LineString", [(-1400, y), (1400, y)], role="grid")
+    add("Polygon", smooth([(-420, -160), (-150, -260), (260, -230), (460, -60), (380, 160), (60, 250), (-320, 190), (-480, 20)], 2), role="hill", name="Vegkop ridge", name_af="Vegkop-rant")
+    add("Polygon", [(27 * math.cos(math.radians(a)), 27 * math.sin(math.radians(a))) for a in range(0, 360, 6)], role="laager", side="a", name="Laager (46 wagons)", name_af="Laer (46 waens)")
+    for a in range(0, 360, 360 // 23): add("Point", (27 * math.cos(math.radians(a)), 27 * math.sin(math.radians(a))), role="wagon", side="a")
+    laager(add, lambda a: 27, 46, gate=None, side="a", cattle=0)
+    add("Polygon", [(-4, -4), (4, -4), (4, 4), (-4, 4)], role="force", side="a", name="Shelter for women and children", name_af="Skuiling vir vroue en kinders")
+    add("Point", (900, 700), role="label", name="North: towards the Vaal and Mzilikazi's lands", name_af="Noord: na die Vaal en Mzilikazi se gebied")
+    # phase 2: the sortie
+    add("LineString", smooth([(0, 30), (60, 300), (120, 650)]), role="move", side="a", phase=2, name="About 15 horsemen ride out", name_af="Sowat 15 ruiters ry uit")
+    add("Polygon", [(-500, 750), (700, 750), (700, 950), (-500, 950)], role="force", side="b", phase=2, name="The army approaches (est. 4,000–5,000)", name_af="Die leër nader (geskat 4 000–5 000)")
+    add("LineString", smooth([(120, 650), (60, 300), (10, 40)]), role="move", side="a", phase=2, name="Back to the laager", name_af="Terug na die laer")
+    # phase 3: the ring closes about 500 m out; cattle rounded up
+    add("Polygon", crescent(0, 0, 440, 560, 20, 340), role="force", side="b", phase=3, name="Ring about 500 m out", name_af="Kring sowat 500 m uit")
+    add("Polygon", [(-900, -500), (-600, -500), (-600, -250), (-900, -250)], role="force", side="b", phase=3, name="Men rounding up the livestock", name_af="Manne wat die vee bymekaarmaak")
+    # phase 4: the attack from both sides; fire held to 20–30 m
+    for a0 in (150, 30, 210, 330):
+        r0, r1 = 450, 40
+        add("LineString", [((r0 + (r1 - r0) * t / 4) * math.cos(math.radians(a0 + 6 * t)), (r0 + (r1 - r0) * t / 4) * math.sin(math.radians(a0 + 6 * t))) for t in range(5)], role="move", side="b", phase=4,
+            name="Charge from both sides" if a0 == 150 else "", name_af="Storm van albei kante" if a0 == 150 else "")
+    for a in range(0, 360, 30):
+        add("LineString", [(30 * math.cos(math.radians(a)), 30 * math.sin(math.radians(a))), (55 * math.cos(math.radians(a)), 55 * math.sin(math.radians(a)))], role="fire", side="a", phase=4)
+    add("Point", (0, -60), role="label", phase=4, name="Fire held until 20–30 m", name_af="Vuur teruggehou tot 20–30 m")
+    # phase 5: the withdrawal north with the livestock
+    add("LineString", smooth([(-750, -380), (-600, 200), (-300, 700), (100, 980)]), role="move", side="b", phase=5, name="Withdrawal with about 5,000 cattle and 50,000 sheep and goats", name_af="Onttrekking met sowat 5 000 beeste en 50 000 skape en bokke")
+    add("Point", (300, -350), role="label", phase=5, name="184 bodies found outside the laager", name_af="184 lyke buite die laer gevind")
+    return F
+
+
+BATTLES = {"evt-1836-vegkop": vegkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
 
 
 def main():

@@ -335,7 +335,8 @@
     "next": "Next phase",
     "play": "Play",
     "pause": "Pause",
-    "play_full": "Play the battle"
+    "play_full": "Play the battle",
+    "laager3d": "See the laager in 3D"
   },
   "poi": {
     "kicker": "Point of interest",

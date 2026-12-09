@@ -9,7 +9,7 @@ let map, ctxCb, rec = null, phase = 0, geo = null, dashRaf = 0, hud;
 let playing = false, playTimer = 0, fadeRaf = 0, marchRaf = 0, fadeK = 1;
 const PHASE_MS = 7600, FADE_MS = 1100, MARCH_MS = 5200;
 const LAYERS = ['battle-canvas', 'battle-canvas-edge', 'battle-grid', 'battle-marsh', 'battle-reeds', 'battle-hill', 'battle-hill-edge', 'battle-water',
-  'battle-donga-casing', 'battle-donga', 'battle-ridge', 'battle-force', 'battle-force-edge', 'battle-laager', 'battle-laager-edge', 'battle-wagons',
+  'battle-donga-casing', 'battle-donga', 'battle-ridge', 'battle-force', 'battle-force-edge', 'battle-laager', 'battle-laager-edge', 'battle-wagons', 'battle-thorn', 'battle-dissel', 'battle-cattle', 'battle-wagon-body', 'battle-wagon-hood',
   'battle-fire', 'battle-move-casing', 'battle-move', 'battle-arrows', 'battle-troops', 'battle-guns', 'battle-fords', 'battle-labels', 'battle-line-labels', 'battle-march', 'battle-flash'];
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const DASHES = [[0, 4, 3], [0.5, 4, 2.5], [1, 4, 2], [1.5, 4, 1.5], [2, 4, 1], [2.5, 4, 0.5], [3, 4, 0], [0, 0.5, 3, 3.5], [0, 1, 3, 3], [0, 1.5, 3, 2.5], [0, 2, 3, 2], [0, 2.5, 3, 1.5], [0, 3, 3, 1], [0, 3.5, 3, 0.5]];
@@ -205,7 +205,13 @@ function addLayers(r) {
   add({ id: 'battle-force-edge', type: 'line', filter: role('force'), paint: { 'line-color': sideColour, 'line-width': 3, 'line-dasharray': [1, 1] } });
   add({ id: 'battle-laager', type: 'fill', filter: role('laager'), paint: { 'fill-color': sideColour, 'fill-opacity': 0.35 } });
   add({ id: 'battle-laager-edge', type: 'line', filter: role('laager'), paint: { 'line-color': '#1f3e6e', 'line-width': ['interpolate', ['linear'], ['zoom'], 13, 1.5, 16, 4] } });
-  add({ id: 'battle-wagons', type: 'circle', filter: role('wagon'), minzoom: 14.5, paint: { 'circle-color': '#5b3d1e', 'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 14.5, 1.5, 16, 4], 'circle-stroke-color': '#e9dcbd', 'circle-stroke-width': 0.8 } });
+  // ox-wagons in 3D close up: chained bed and canvas tent, thorn hurdles in the gaps, draught poles, animals inside
+  add({ id: 'battle-thorn', type: 'line', filter: role('thorn'), minzoom: 15, layout: { 'line-cap': 'round' }, paint: { 'line-color': '#4f5a2a', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 15, 1.5, 18, 6], 'line-dasharray': [0.5, 0.6] } });
+  add({ id: 'battle-dissel', type: 'line', filter: role('dissel'), minzoom: 15.5, paint: { 'line-color': '#3b2612', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 15.5, 0.6, 18, 2.5] } });
+  add({ id: 'battle-cattle', type: 'circle', filter: role('cattle'), minzoom: 15.3, paint: { 'circle-color': ['match', ['get', 'tone'], 0, '#3a2a1a', 1, '#7a5434', '#a8865a'], 'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 15.3, 1, 18, 4], 'circle-stroke-color': '#e9dcbd', 'circle-stroke-width': 0.4 } });
+  add({ id: 'battle-wagon-body', type: 'fill-extrusion', filter: role('wagon-body'), minzoom: 14.8, paint: { 'fill-extrusion-color': '#6b4423', 'fill-extrusion-height': ['get', 'h'], 'fill-extrusion-base': ['get', 'b'], 'fill-extrusion-opacity': 0.95 } });
+  add({ id: 'battle-wagon-hood', type: 'fill-extrusion', filter: role('wagon-hood'), minzoom: 14.8, paint: { 'fill-extrusion-color': '#efe3c6', 'fill-extrusion-height': ['get', 'h'], 'fill-extrusion-base': ['get', 'b'], 'fill-extrusion-opacity': 0.95 } });
+  add({ id: 'battle-wagons', type: 'circle', filter: role('wagon'), minzoom: 14.5, maxzoom: 15, paint: { 'circle-color': '#5b3d1e', 'circle-radius': ['interpolate', ['exponential', 2], ['zoom'], 14.5, 1.5, 16, 4], 'circle-stroke-color': '#e9dcbd', 'circle-stroke-width': 0.8 } });
   add({ id: 'battle-fire', type: 'line', filter: role('fire'), layout: { 'line-cap': 'round' }, paint: { 'line-color': '#ff6a1f', 'line-width': 2.5, 'line-dasharray': [0.6, 1.6] } });
   add({ id: 'battle-move-casing', type: 'line', filter: role('move'), layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { 'line-color': '#1a1209', 'line-opacity': 0.55, 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 4, 16, 11] } });
