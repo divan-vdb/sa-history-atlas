@@ -550,7 +550,55 @@ def potchefstroom():
     return F
 
 
-BATTLES = {"evt-1880-siege-of-potchefstroom": potchefstroom, "evt-1836-vegkop": vegkop,"evt-1881-majuba": majuba, "evt-1900-spioenkop": spioenkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
+def boomplaats():
+    """Boomplaats, 29 August 1848. Schematic, after Wikipedia's account and Langham-Carter (MHJ 1969): the track to
+    Bloemfontein runs north, low stony hills stand to the right (east) of it, the farmhouse lies by the track."""
+    o = (25.649039, -29.848186)
+    F = []; add = lambda *a, **k: F.append(feat(o, *a, **k))
+    add("Polygon", [(-1600, -2400), (2200, -2400), (2200, 2100), (-1600, 2100)], role="canvas")
+    for gx in range(-1400, 2201, 400): add("LineString", [(gx, -2400), (gx, 2100)], role="grid")
+    for gy in range(-2400, 2101, 400): add("LineString", [(-1600, gy), (2200, gy)], role="grid")
+    add("LineString", smooth([(-350, -2400), (-200, -1200), (-60, -200), (80, 800), (250, 2100)]), role="ridge", name="Track to Bloemfontein", name_af="Pad na Bloemfontein")
+    hills = [((650, -450), "First hill", "Eerste heuwel"), ((760, 250), "", ""), ((900, 950), "", "")]
+    for (hx, hy), nm, nm_af in hills:
+        add("Polygon", smooth([(hx - 260, hy - 120), (hx - 40, hy - 230), (hx + 230, hy - 140), (hx + 260, hy + 90), (hx + 40, hy + 210), (hx - 220, hy + 140)], 2), role="hill", name=nm, name_af=nm_af)
+    add("Polygon", smooth([(1300, 1300), (1900, 1150), (2150, 1700), (1700, 2050), (1250, 1850)], 2), role="hill", name="Higher ground behind", name_af="Hoër grond agter")
+    add("Polygon", [(280, 1180), (340, 1180), (340, 1230), (280, 1230)], role="terrain", name="Boomplaats farmhouse", name_af="Boomplaats-plaashuis")
+    add("Polygon", smooth([(360, 1120), (520, 1130), (540, 1300), (370, 1310)], 1), role="terrain", name="Orchard", name_af="Boord")
+    add("Point", (-250, -2250), role="label", name="From Touwfontein, about 12 miles south", name_af="Van Touwfontein, sowat 12 myl suid")
+    # phase 1: the column on the track; the burghers hidden on the hills
+    add("Polygon", [(-330, -2100), (-230, -2100), (-190, -1500), (-290, -1500)], role="force", side="b", phase=1, name="Smith's column with wagons", name_af="Smith se kolonne met waens")
+    for (hx, hy), _, _ in hills:
+        add("Polygon", crescent(hx + 700, hy, 640, 700, 160, 200), role="force", side="a", phase=1, name="")
+    add("Point", (1350, 250), role="label", phase=1, name="Burghers along the low hills", name_af="Burgers langs die lae heuwels")
+    # phase 2: the reconnoitring party; a shot too soon
+    add("LineString", smooth([(-230, -1450), (-150, -900), (-60, -350), (60, -200)]), role="move", side="b", phase=2, name="Reconnoitring party", name_af="Verkenningsgroep")
+    add("LineString", [(440, -380), (80, -210)], role="fire", side="a", phase=2, name="One burgher fires too soon", name_af="Een burger skiet te gou")
+    # phase 3: Smith deploys and the guns open
+    add("Polygon", [(-90, 380), (90, 380), (110, 520), (-70, 520)], role="force", side="b", phase=3, name="Cape Mounted Rifles (left)", name_af="Cape Mounted Rifles (links)")
+    add("Polygon", [(-20, -120), (160, -120), (170, 20), (-10, 20)], role="force", side="b", phase=3, name="45th (centre)", name_af="45ste (middel)")
+    add("Polygon", [(20, -700), (200, -700), (210, -560), (30, -560)], role="force", side="b", phase=3, name="Rifle Brigade (right)", name_af="Rifle Brigade (regs)")
+    add("Polygon", [(-330, -620), (-170, -620), (-160, -500), (-320, -500)], role="force", side="b", phase=3, name="91st (reserve)", name_af="91ste (reserwe)")
+    add("Polygon", [(-420, -1050), (-260, -1050), (-240, -850), (-400, -850)], role="laager", side="b", phase=3, name="Wagons", name_af="Waens")
+    for gx, gy in ((-120, -330), (-90, -300), (-60, -270)): add("Point", (gx, gy), role="gun", side="b", phase=3, name="")
+    add("Point", (-330, -300), role="label", phase=3, name="Three guns (Lt Dynely)", name_af="Drie kanonne (lt. Dynely)")
+    for (hx, hy), _, _ in hills: add("LineString", [(-90, -300), (hx - 80, hy)], role="fire", side="b", phase=3)
+    # phase 4: the 45th pinned down; Murray falls on the first hill; the flank ride on the wagons
+    add("LineString", smooth([(110, -630), (330, -560), (520, -480)]), role="move", side="b", phase=4, name="Rifle Brigade rush the first hill; Murray falls", name_af="Rifle Brigade bestorm die eerste heuwel; Murray val")
+    add("LineString", [(560, 240), (170, -50)], role="fire", side="a", phase=4, name="Heavy fire pins the 45th", name_af="Swaar vuur pen die 45ste vas")
+    add("LineString", smooth([(-250, -500), (-120, -250), (40, -100)]), role="move", side="b", phase=4, name="The 91st come up", name_af="Die 91ste kom by")
+    add("LineString", smooth([(700, 1150), (100, 1300), (-700, 900), (-900, 100), (-650, -800), (-450, -950)]), role="move", side="a", phase=4, name="Burghers ride round the British left for the wagons", name_af="Burgers ry om die Britse linkerflank na die waens")
+    add("LineString", smooth([(0, 450), (-350, 250), (-650, -150), (-760, -500)]), role="move", side="b", phase=4, name="Cape Mounted Rifles drive them off", name_af="Cape Mounted Rifles dryf hulle terug")
+    # phase 5: ridge by ridge towards Winburg; the farmhouse a field hospital
+    for (hx, hy), _, _ in hills:
+        add("LineString", smooth([(hx + 120, hy), (hx + 600, hy + 500), (1650, 1700)]), role="move", side="a", phase=5, name="")
+    add("Point", (1800, 1950), role="label", phase=5, name="Burghers fall back towards Winburg", name_af="Burgers val terug na Winburg")
+    add("LineString", smooth([(100, -50), (450, 120), (700, 250)]), role="move", side="b", phase=5, name="British take the hills", name_af="Britte neem die heuwels")
+    add("Point", (310, 1080), role="label", phase=5, name="Farmhouse becomes Dr Hall's field hospital", name_af="Plaashuis word dr. Hall se veldhospitaal")
+    return F
+
+
+BATTLES = {"evt-1848-boomplaats": boomplaats, "evt-1880-siege-of-potchefstroom": potchefstroom, "evt-1836-vegkop": vegkop,"evt-1881-majuba": majuba, "evt-1900-spioenkop": spioenkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
 
 
 def main():
