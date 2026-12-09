@@ -1,5 +1,6 @@
 // Boot, shared state and URL hash (#y1891-12/site-paardekraal-monument/af).
 import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
+import { initSearch, relabelSearch } from './search.js';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
@@ -55,7 +56,7 @@ function readPrefs() {
     if (Array.isArray(p.hiddenCats)) state.cats = new Set(CATEGORIES.map(c => c.id).filter(id => !p.hiddenCats.includes(id)));
     else if (Array.isArray(p.cats)) state.cats = new Set(CATEGORIES.map(c => c.id).filter(id => p.cats.includes(id) || !LEGACY_CATS.includes(id)));
     if (LANGS.includes(p.lang)) state.lang = p.lang;
-    else state.lang = (navigator.language || '').toLowerCase().startsWith('af') ? 'af' : 'en';
+    else state.lang = 'en';   // English by default (owner, 9 Dec 2026); Afrikaans when the viewer picks it
   } catch { /* storage can be unavailable; defaults stay */ }
 }
 function savePrefs() {
@@ -231,6 +232,19 @@ function navGo(d) {
   nav.i += d; nav.moving = true;
   try { openKey(e.key, { fly: true }); } finally { nav.moving = false; }
 }
+/** Open a search result (js/search.js): a record at its own date, a storyline, a town or a point of interest. */
+function openSearchResult(key) {
+  const [kind, ...rest] = key.split(':'); const id = rest.join(':');
+  if (kind === 'rec') { openFromCalendar(id); return; }
+  if (kind === 'town') {
+    const p = mapView.townByQid(id), c = mapView.townPoint(id); if (!p) return;
+    if (p.from && state.t < recordSpan({ start: String(p.from) }).s) { timeline.pause(); setTime(recordSpan({ start: String(p.from) }).s); }
+    openTownCard(p); if (c) mapView.flyTo({ loc: { lng: c[0], lat: c[1], precision: 'town' } });
+    return;
+  }
+  openKey(key, { fly: true });
+}
+
 /** Open whatever a link points at: a record, a storyline, a point of interest or a town. */
 function openKey(key, opts = {}) {
   const [kind, ...rest] = key.split(':'); const id = rest.join(':');
@@ -301,12 +315,13 @@ function onMapSelect(ids) {
 
 async function setLang(lang) {
   state.lang = lang;
+  const sl = document.getElementById('sel-lang'); if (sl) sl.value = lang;
   await loadLang(lang);
   applyStatic();
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld(); story.relabelStory(); renderPeopleWidget(); renderMiniCal(true); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
+  relabelWorld(); relabelSearch(); story.relabelStory(); renderPeopleWidget(); renderMiniCal(true); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -316,7 +331,9 @@ async function setLang(lang) {
 }
 
 function initChrome() {
-  document.getElementById('btn-lang').addEventListener('click', () => setLang(state.lang === 'en' ? 'af' : 'en'));
+  const selLang = document.getElementById('sel-lang');
+  selLang.value = state.lang;
+  selLang.addEventListener('change', () => { if (selLang.value !== state.lang) setLang(selLang.value); });
   document.getElementById('btn-filters').addEventListener('click', () => toggleFilters());
   const about = document.getElementById('about');
   document.getElementById('btn-about').addEventListener('click', () => about.showModal());
@@ -511,6 +528,10 @@ async function boot() {
   });
 
   initChrome();
+  initSearch(document.querySelector('.topbar .search'), {
+    data: () => { const ld = mapView.linkData(); return { records: db.records, stories: db.stories, towns: ld.towns, pois: ld.pois }; },
+    open: (key) => openSearchResult(key),
+  });
   applyStatic();
   setSound(false); // browsers allow sound only after a click; the viewer turns it on
   document.body.classList.remove('loading');

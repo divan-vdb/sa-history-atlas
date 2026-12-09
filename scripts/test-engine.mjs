@@ -8,6 +8,7 @@ import assert from 'node:assert/strict';
 import { tToFrac, fracToT, snap, T_MIN, T_MAX, fromYearMonth, recordSpan, tokenToT, tToToken, roundYearsAgo } from '../js/time.js';
 import { visualState, nameAt, eventTimes } from '../js/lifecycle.js';
 import { parseDate as readTypedDate } from '../js/minical.js';
+import { buildIndex, search, norm } from '../js/search.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const index = JSON.parse(readFileSync(join(ROOT, 'data/index.json'), 'utf8'));
@@ -130,6 +131,25 @@ test('the mini calendar reads typed dates in English and Afrikaans', () => {
   assert.equal(readTypedDate('29 Feb 1900'), null);
   assert.deepEqual(readTypedDate('29 Feb 2000'), { y: 2000, m: 2, d: 29 });
   assert.equal(readTypedDate('hello'), null);
+});
+
+test('search finds records by any word of the name, in both languages, as the viewer types', () => {
+  const recs = [
+    { id: 'evt-1880-siege-of-standerton', kind: 'event', title: 'Siege of Standerton', start: '1880-12-30', i18n: { af: { title: 'Beleg van Standerton' } } },
+    { id: 'evt-1838-ncome', kind: 'battle', title: 'Battle of Blood River / Ncome', start: '1838-12-16', i18n: { af: { title: 'Slag van Bloedrivier / Ncome' } } },
+    { id: 'per-nelson-mandela', kind: 'person', title: 'Nelson Mandela', start: '1918-07-18', summary: 'President of South Africa.' },
+    { id: 'evt-1962-mandela-arrested', kind: 'event', title: 'Mandela arrested near Howick', start: '1962-08-05' },
+  ];
+  const ix = buildIndex({ records: recs, stories: [], towns: [{ qid: 'Q1', name_en: 'Standerton' }], pois: [] });
+  const ids = (q) => search(ix, q).map(r => r.key);
+  assert.ok(ids('standerton').includes('rec:evt-1880-siege-of-standerton'));
+  assert.ok(ids('Siege of Standerton')[0] === 'rec:evt-1880-siege-of-standerton');
+  assert.ok(ids('stander').includes('rec:evt-1880-siege-of-standerton'), 'part of a word is enough');
+  assert.equal(ids('bloedrivier')[0], 'rec:evt-1838-ncome', 'Afrikaans names are searched');
+  assert.equal(ids('mandela')[0], 'rec:per-nelson-mandela', 'a person comes before events that mention them');
+  assert.ok(ids('president south').includes('rec:per-nelson-mandela'), 'summary words are searched at a lower rank');
+  assert.equal(norm("Cronjé's"), 'cronjes');
+  assert.deepEqual(ids('x'), []);
 });
 
 console.log(`\n${passed} test groups passed.`);

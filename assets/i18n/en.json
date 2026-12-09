@@ -705,5 +705,29 @@
     "approx": "approximate",
     "open_osm": "Open on OpenStreetMap",
     "involved": "Who was involved"
+  },
+  "search": {
+    "placeholder": "Search: a battle, person, place or word",
+    "label": "Search the atlas",
+    "none": "Nothing found. Try one word of the name, such as a town.",
+    "in_text": "named in the text",
+    "kind_event": "Event",
+    "kind_battle": "Battle",
+    "kind_person": "Person",
+    "kind_site": "Site",
+    "kind_law": "Law",
+    "kind_route": "Route",
+    "kind_place": "Place",
+    "kind_story": "Storyline",
+    "kind_town": "Town",
+    "kind_poi": "Place of interest",
+    "kind_polity": "State",
+    "kind_war": "War",
+    "kind_disaster": "Disaster",
+    "kind_ceremony": "Ceremony",
+    "kind_office-term": "Office",
+    "kind_symbol": "Symbol",
+    "kind_economy": "Economy",
+    "kind_claim": "Claim"
   }
 }

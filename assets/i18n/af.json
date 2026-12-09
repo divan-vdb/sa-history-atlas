@@ -705,5 +705,29 @@
     "approx": "by benadering",
     "open_osm": "Maak oop op OpenStreetMap",
     "involved": "Wie was betrokke"
+  },
+  "search": {
+    "placeholder": "Soek: 'n slag, persoon, plek of woord",
+    "label": "Deursoek die atlas",
+    "none": "Niks gevind nie. Probeer een woord van die naam, soos 'n dorp.",
+    "in_text": "in die teks genoem",
+    "kind_event": "Gebeurtenis",
+    "kind_battle": "Slag",
+    "kind_person": "Persoon",
+    "kind_site": "Terrein",
+    "kind_law": "Wet",
+    "kind_route": "Roete",
+    "kind_place": "Plek",
+    "kind_story": "Storielyn",
+    "kind_town": "Dorp",
+    "kind_poi": "Besienswaardigheid",
+    "kind_polity": "Staat",
+    "kind_war": "Oorlog",
+    "kind_disaster": "Ramp",
+    "kind_ceremony": "Seremonie",
+    "kind_office-term": "Amp",
+    "kind_symbol": "Simbool",
+    "kind_economy": "Ekonomie",
+    "kind_claim": "Bewering"
   }
 }
