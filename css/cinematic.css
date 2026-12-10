@@ -460,3 +460,39 @@ details.beacons-box .fb-n { background: #8fd6cb; color: #0b2422; }
 .pp-pl { fill: #ffd23f; }
 .pit-profile figcaption { margin-top: 6px; font-size: 11.5px; color: var(--parch-dim); line-height: 1.4; }
 .insight .pit-profile { margin: 4px 0 10px; }
+
+/* ============================================================ owner, 10 Dec 2026 (09:59): battle and incident cards */
+/* every "who was involved" heading in capitals, with or without a side colour */
+.inv-group > h5 { font: 700 13px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--parch); }
+.inv-group:not([class*="side-"]) { padding: 10px 10px 2px; border: 1px solid var(--line); border-radius: var(--r-md); background: rgba(255, 255, 255, 0.025); }
+.c-lead { margin-bottom: 10px; }
+.sec h5 { margin: 12px 0 6px; font: 700 11.5px/1.2 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt); }
+.ground-list { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.ground-note { margin: 8px 0 0; font-size: 12px; }
+.c-mapnote { margin: 4px 0 10px; font-size: 13px; }
+.force p { margin: 0; font-size: 14.5px; line-height: 1.45; }
+.c-versus .keyfacts { margin-top: 12px; }
+
+/* the pictures of the left pop-up appear in the card only where the pop-up is hidden while a card is open */
+.vis-small { display: none; }
+@media (max-width: 1180px) { .vis-small { display: block; } section.sec.vis-small { display: block; } }
+.c-numbers .vis-small { margin-top: 12px; }
+
+/* soldiers and people as figures */
+.pictogram { margin: 2px 0 12px; }
+.vis-h { margin: 0 0 8px; font: 700 11px/1.2 var(--font-head); letter-spacing: 0.16em; text-transform: uppercase; color: var(--gilt); }
+.pg-row { margin: 0 0 10px; padding: 8px 10px; border-left: 4px solid var(--s); border-radius: 0 10px 10px 0; background: color-mix(in srgb, var(--s) 10%, transparent); }
+.pg-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.pg-head b { font: 700 13px/1.2 var(--font-head); letter-spacing: 0.06em; text-transform: uppercase; color: #fff; flex: 1; min-width: 0; }
+.pg-head span { font: 700 15px/1 var(--font-head); color: var(--s); white-space: nowrap; }
+.pg-figs { display: block; max-width: 100%; height: auto; }
+.pg-loss { display: flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 12.5px; color: var(--parch-dim); }
+.pg-loss .pg-figs { width: 13px; }
+.vis-foot { margin: 4px 0 0; font-size: 11.5px; line-height: 1.4; color: var(--parch-dim); }
+
+/* a time ruler: how long it lasted, to scale */
+.time-ruler { margin: 2px 0 12px; }
+.rl-big { font: 700 22px/1.1 var(--font-head); color: #fff; margin: 0 0 2px; }
+.time-ruler svg { display: block; overflow: visible; }
+.rl-end { font: 600 11px/1 var(--font-ui); fill: var(--parch-dim); }
+.rl-mk { font: 600 10.5px/1 var(--font-ui); fill: #f4e7e3; paint-order: stroke; stroke: rgba(20, 8, 6, 0.8); stroke-width: 3px; stroke-linejoin: round; }

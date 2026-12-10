@@ -7,7 +7,8 @@ import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 import { escapeHtml as esc } from './map.js';
 import { linkify, linkScope } from './autolink.js';
 import { sideOfPerson, sideOfText, tintMentions, SIDE_COLOR } from './sides.js';
-import { pitProfile } from './profile.js';
+import { whereabouts } from './whereabouts.js';
+import { visuals } from './insight.js';
 
 let LS = null;   // the links already made on the card being drawn (each target is linked once)
 let LB = [];   // the pictures of the open card, for the picture viewer
@@ -258,6 +259,7 @@ function dms(v, pos, neg) {
 function beaconsBox(b, cite) {
   const pts = (b.points ?? []).map(p => `<li><b>${esc(trx(p, 'label'))}</b><br><span class="bc-dms">${dms(p.lat, 'N', 'S')}, ${dms(p.lng, 'E', 'W')}</span>
     <span class="muted"> · ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}${p.approx ? ` · ${esc(t('facts.approx'))}` : ''}</span>
+    <br><a class="ext" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}" target="_blank" rel="noopener">${esc(t('conflict.open_gmaps'))} ↗</a>
     · <a class="ext" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=15/${p.lat}/${p.lng}" target="_blank" rel="noopener">${esc(t('facts.open_osm'))} ↗</a></li>`).join('');
   const dirs = (b.directions ?? []).map(d => `<li>${lk(trx(d, 'text'))}</li>`).join('');
   const n = (b.points ?? []).length;
@@ -295,7 +297,7 @@ function firstNumber(str) {
 }
 const FIG_ICON = [
   [/kill|dead|died|deaths|gesneuwel|dood|sterf|lost|verloor|losses|verliese|casualt|wounded|gewond/i, CAT_ICON.wars],
-  [/strength|men|troops|force|army|column|commando|garrison|people|population|crowd|sterkte|manne|troepe|mag|mense|kolonne|bevolking/i, KIND_ICON.person],
+  [/strength|men|troops|force|army|column|commando|garrison|people|population|crowd|defender|attacker|warrior|soldier|verdediger|aanvaller|krygers|soldate|sterkte|manne|troepe|mag|mense|kolonne|bevolking/i, KIND_ICON.person],
   [/hour|day|week|month|year|duration|length|duur|uur|dae|jaar|lank/i, CAT_ICON.exploration],
   [/cost|£|rand|price|money|koste|geld|value|waarde/i, CAT_ICON.economy],
   [/depth|height|deep|high|wide|width|area|size|diepte|hoogte|wydte|grootte|oppervlakte|km|metre|meter/i, CAT_ICON.landmarks],
@@ -330,38 +332,229 @@ function forcesChart(b) {
   return rows ? `<div class="forces-chart no-tint" role="img" aria-label="${esc(t('battle.chart'))}"><div class="fc-head">${esc(t('battle.chart'))}</div>${rows}<div class="fc-foot">${esc(t('battle.chart_note'))}</div></div>` : '';
 }
 
-// ---------------------------------------------------------------- battle plan
-function battlePlan(rec, cite) {
-  const b = rec.battle;
-  const sides = b.sides.map(s => { const sd = sideOfText(s.name); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${sd ? SIDE_COLOR[sd] : s.colour}">
-      <h4>${esc(trx(s, 'name'))}</h4>
-      <dl>
+// ---------------------------------------------------------------- battles, sieges, wars, skirmishes and incidents (owner, 10 Dec 2026)
+// "The Right side bar must show the following information FOR EVERY BATTLE, SIEGE, WAR, SKIRMISH, INCIDENT - If not
+// viable data exists for one of the headings then leave it out otherwise DO IT IN THIS EXACT order": dates and time
+// of day; the place then and now; the ground; modern-day beacons; interesting facts; controversy; why it happened;
+// who was involved; battle plan; A versus B; connections; storyline; numbers and figures; sources and notes.
+const CONFLICT = new Set(['wars', 'resistance', 'crime-justice', 'disasters']);
+export const isConflict = (rec) => !!rec && (rec.kind === 'battle' || rec.kind === 'war' || !!rec.battle
+  || (rec.kind === 'event' && (rec.cats ?? []).some(c => CONFLICT.has(c))));
+const CAUSE_IN = new Set(['led_to', 'caused']), CAUSE_OUT = new Set(['responded_to']);
+const km = (v) => new Intl.NumberFormat(getLang() === 'af' ? 'af-ZA' : 'en-GB', { maximumFractionDigits: v < 10 ? 1 : 0 }).format(v < 10 ? Math.max(0.1, Math.round(v * 10) / 10) : Math.round(v));
+const enText = (html) => getLang() === 'af' ? `<span lang="en">${html}</span>` : html;   // V12 dossier text is English only
+
+// the V12 place note mixes how exact the pin is with a line about the place or the war; the second kind goes to the storyline
+const PRECISE = /coordinat|position|localit|reference|exact|precise|survey|\bpin\b|mapped|identification|battlefield|approximat|marker|centroid|\bOSM\b|perimeter|extent|not the |town reference|regional context|unpinned|location|derived point/i;
+const PLACEY = /\b(town|city|river|ridge|valley|camp|station|farm|near|renamed|known as|region|corridor|caves?|terrain|sites?|peninsula|lies|located|hill|kop|drift|mountain|coast|bay|lands?)\b/i;
+function placeNotes(dz) {
+  const parts = (dz?.place_note ?? '').split(/;\s*/).map(x => x.trim()).filter(Boolean);
+  const rest = parts.filter(x => !PRECISE.test(x));
+  return { exact: parts.filter(x => PRECISE.test(x)), place: rest.filter(x => PLACEY.test(x)), about: rest.filter(x => !PLACEY.test(x)) };
+}
+
+/** Modern-day beacons when the record has none written up: the map pin itself, with links to open it on today's maps. */
+function pinBox(rec, dz) {
+  const { lat, lng, precision } = rec.loc;
+  const pt = `<li><b>${esc(t('conflict.map_pin'))}</b><br><span class="bc-dms">${dms(lat, 'N', 'S')}, ${dms(lng, 'E', 'W')}</span>
+    <span class="muted"> · ${lat.toFixed(5)}, ${lng.toFixed(5)}${precision !== 'exact' ? ` · ${esc(t(`precision.${precision}`))}` : ''}</span><br>
+    <a class="ext" href="https://www.google.com/maps/search/?api=1&query=${lat},${lng}" target="_blank" rel="noopener">${esc(t('conflict.open_gmaps'))} ↗</a>
+    · <a class="ext" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=14/${lat}/${lng}" target="_blank" rel="noopener">${esc(t('facts.open_osm'))} ↗</a></li>`;
+  const notes = placeNotes(dz).exact;
+  const how = notes.length ? `<h5>${esc(t('conflict.how_exact'))}</h5><ul class="beacons dirs">${notes.map(n => `<li>${enText(esc(n))}</li>`).join('')}</ul>` : '';
+  const her = dz?.heritage?.length ? `<h5>${esc(t('dossier.heritage'))}</h5><ul class="beacons dirs">${dz.heritage.map(h => `<li>${enText(lk(h))}</li>`).join('')}</ul>` : '';
+  return `<details class="sec fold-box beacons-box"><summary><span class="fb-k">${svg(CAT_ICON.exploration, 16)}${esc(t('facts.beacons'))}</span><span class="fb-n">1</span></summary>
+    <div class="fold-body"><h5>${esc(t('facts.gps'))}</h5><ul class="beacons">${pt}</ul>${how}${her}</div></details>`;
+}
+
+/** People on a battle or incident card, grouped by side; every name links to a card (a placeholder where none was written). */
+function whoBox(rec, cite) {
+  const lang = getLang();
+  const refs = (rec.people ?? []).map(p => typeof p === 'string' ? { id: p } : p).filter(p => ctx.getRecord(p.id));
+  const card = (p, groupSide) => {
+    const r = p.id ? ctx.getRecord(p.id) : null;
+    const name = esc(p.name ? ((lang === 'af' && p.name_af) || p.name) : tr(r, 'title'));
+    const years = r && !p.role ? [r.born?.date ?? (r.born ? null : r.start), r.died?.date ?? r.end].map(d => d ? String(d).slice(0, 4).replace(/^-/, '') : '').filter(Boolean).join('–') : '';
+    const role = p.role ? `<span class="inv-role">${lk(trx(p, 'role'))}${p.src ? cite(p.src) : ''}</span>` : years ? `<span class="inv-role muted">${esc(years)}</span>` : '';
+    const side = (p.id && sideOfPerson(p.id)) || groupSide;
+    const sc = side ? ` side-${side}` : '';
+    const ph = r?.tags?.includes('placeholder') ? ` title="${esc(t('conflict.placeholder'))}"` : '';
+    return r ? `<div class="inv-card has-rec${sc}"><a href="#${esc(p.id)}" data-open="${esc(p.id)}" class="inv-name"${ph}>${svg(KIND_ICON.person, 14)}${name}<span class="inv-go">→</span></a>${role}</div>`
+      : `<div class="inv-card${sc}"><span class="inv-name">${svg(KIND_ICON.person, 14)}${name}</span>${role}</div>`;
+  };
+  const group = (title, people, side) => people.length ? `<div class="inv-group${side ? ` side-${side}` : ''}"><h5>${esc(title)}</h5><div class="inv-grid">${people.map(p => card(p, side)).join('')}</div></div>` : '';
+  const html = [];
+  const used = new Set();
+  if (rec.involved?.length) {
+    for (const g of rec.involved) { g.people.forEach(p => p.id && used.add(p.id)); html.push(group(trx(g, 'group'), g.people, sideOfText(g.group))); }
+  } else if (rec.battle?.sides?.length) {
+    for (const s of rec.battle.sides) {
+      const sd = sideOfText(s.name);
+      const mine = refs.filter(p => !used.has(p.id) && ((p.role && p.role.includes(s.name)) || (sd && sideOfPerson(p.id) === sd)));
+      mine.forEach(p => used.add(p.id));
+      html.push(group(trx(s, 'name'), mine, sd));
+    }
+  }
+  const rest = refs.filter(p => !used.has(p.id));
+  for (const sd of ['boer', 'british', 'african']) {
+    const mine = rest.filter(p => sideOfPerson(p.id) === sd);
+    mine.forEach(p => used.add(p.id));
+    html.push(group(t(`who.${sd}`), mine, sd));
+  }
+  html.push(group(t(html.some(Boolean) ? 'who.also' : 'who.named'), refs.filter(p => !used.has(p.id)), null));
+  const body = html.filter(Boolean).join('');
+  return body ? sec(KIND_ICON.person, t('facts.involved'), body, 'involved-box') : '';
+}
+
+/** A versus B for records without a battle plan: the V12 dossier's two forces side by side, then what else it records. */
+function dossierVersus(dz) {
+  const forces = dz.forces ?? [];
+  const box = (text) => { const sd = sideOfText(text); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${sd ? SIDE_COLOR[sd] : '#c9a24a'}">${sd ? `<h4>${esc(t(`who.${sd}`))}</h4>` : ''}<p>${enText(lk(text))}</p></div>`; };
+  const vs = forces.length === 2 ? `<div class="versus">${box(forces[0])}<div class="vs"><span>${esc(t('battle.vs'))}</span></div>${box(forces[1])}</div>`
+    : forces.length ? `<ul class="dz-list">${forces.map(f => `<li>${enText(lk(f))}</li>`).join('')}</ul>` : '';
+  const row = (k, v) => v ? kf(t(`dossier.${k}`), enText(lk(v)), true) : '';
+  const rows = [row('leaders', dz.leaders), row('strength', dz.strength), row('losses', dz.losses), row('support', dz.support), row('arms', dz.arms)].join('');
+  const weapons = dz.weapons?.length ? `<h5>${esc(t('dossier.weapons'))}</h5><ul class="dz-list">${dz.weapons.map(w => `<li>${enText(lk(w))}</li>`).join('')}</ul>` : '';
+  return vs || rows || weapons ? `${vs}${rows ? `<dl class="keyfacts">${rows}</dl>` : ''}${weapons}` : '';
+}
+
+function conflictBody(rec, cite, media) {
+  const b = rec.battle, dz = rec.dossier, af = getLang() === 'af';
+  const txt = (o) => o ? `${lk(trx(o, 'text'))}${cite(o.src)}` : '';
+  const out = [];
+
+  // 1. dates and time of day
+  const when = [kf(t(rec.end && rec.end !== rec.start ? 'panel.dates' : 'panel.date'), esc(fmtRange(rec.start, rec.end, rec.date_precision)))];
+  if (b?.time_of_day) when.push(kf(t('battle.time_of_day'), txt(b.time_of_day), true));
+  if (b?.duration) when.push(kf(t('battle.duration'), txt(b.duration), true));
+  else if (dz?.duration) when.push(kf(t('battle.duration'), enText(esc(dz.duration))));
+  if (b?.weather) when.push(kf(t('battle.weather'), txt(b.weather), true));
+  out.push(sec(CAT_ICON.claims, t('conflict.when'), `<dl class="keyfacts">${when.join('')}</dl>`, 'c-when'));
+
+  // 2. the place, then and now
+  const W = rec.loc ? whereabouts(rec.loc.lng, rec.loc.lat, Number(rec.start.slice(0, 4)) || null, af) : {};
+  const words = tr(rec, 'place_words') || tr(rec, 'loc_note');
+  const place = [];
+  if (words) place.push(kf(t('conflict.where'), lk(words), true));
+  if (dz?.place && !(words ?? '').includes(dz.place)) place.push(kf(t('conflict.v12_place'), enText(lk(dz.place)), true));
+  const pn = placeNotes(dz).place;
+  if (pn.length) place.push(kf(t('conflict.about_place'), enText(lk(pn.map(x => x.replace(/^[a-z]/, c => c.toUpperCase()).replace(/([^.])$/, '$1.')).join(' '))), true));
+  if (W.town) {
+    const year = Number(rec.start.slice(0, 4));
+    const then = W.town.then !== W.town.now ? ` <span class="muted">${esc(t('conflict.then_called', { name: W.town.then }))}</span>` : '';
+    const later = W.town.founded && year && W.town.founded > year ? ` <span class="muted">${esc(t('conflict.founded_later', { y: W.town.founded }))}</span>` : '';
+    place.push(kf(t('conflict.town_today'), `<b>${esc(W.town.now)}</b>${then}${later}`));
+  }
+  if (W.province) place.push(kf(t('conflict.province'), esc(W.province)));
+  if (place.length) out.push(sec(CAT_ICON['borders-symbols'], t('conflict.place'), `<dl class="keyfacts">${place.join('')}</dl>`, 'c-place'));
+
+  // 3. the ground
+  const ground = [];
+  if (W.town) ground.push(W.town.km < 1.5 ? t('conflict.at_town', { town: W.town.now }) : t('conflict.from_town', { km: km(W.town.km), dir: t(`dir.${W.town.dir}`), town: W.town.now }));
+  if (W.river) ground.push(t(W.river.km < 1 ? 'conflict.on_river' : 'conflict.near_river', { river: W.river.name, km: km(W.river.km) }));
+  if (W.peak) ground.push(t('conflict.near_peak', { name: W.peak.name, km: km(W.peak.km) }));
+  else if (W.range) ground.push(t(W.range.km < 3 ? 'conflict.in_range' : 'conflict.near_range', { name: W.range.name, km: km(W.range.km) }));
+  if (W.biome) ground.push(t('conflict.biome', { b: t(`biome.${W.biome}`) }));
+  if (b?.terrain || ground.length) out.push(sec(CAT_ICON.landmarks, t('conflict.ground'), `${b?.terrain ? `<p class="detail" style="margin:0 0 8px">${txt(b.terrain)}</p>` : ''}
+    ${ground.length ? `<ul class="ground-list">${ground.map(g => `<li>${esc(g)}</li>`).join('')}</ul><p class="muted ground-note">${esc(t('conflict.ground_note'))}</p>` : ''}`, 'c-ground'));
+
+  // 4. modern-day beacons and pinpoints
+  if (rec.beacons) out.push(beaconsBox(rec.beacons, cite));
+  else if (rec.loc) out.push(pinBox(rec, dz));
+
+  // 5. interesting facts
+  if (rec.interesting_facts?.length) out.push(interestingBox(rec.interesting_facts, cite));
+
+  // 6. controversy
+  (rec.debates ?? []).forEach(d => out.push(debateBox(d, cite)));
+  if (rec.perspectives?.length) out.push(`<details class="sec debate-box"><summary><span class="fb-k">${svg(CAT_ICON['culture-faith'], 16)}${esc(t('facts.debate_kicker'))}</span><b>${esc(t('panel.perspectives'))}</b></summary>
+    ${rec.perspectives.map(p => `<h4>${esc(trx(p, 'view'))}</h4><p class="db-intro">${lk(trx(p, 'text'))}${cite(p.src)}</p>`).join('')}</details>`);
+
+  // 7. why it happened
+  const outL = (rec.links ?? []).filter(l => ctx.getRecord(l.to));
+  const inL = (ctx.linksTo?.(rec.id) ?? []).filter(x => ctx.getRecord(x.from));
+  const li = (id, label, note, src) => `<li><span class="link-type">${esc(label)}</span> <a href="#${esc(id)}" data-open="${esc(id)}">${esc(tr(ctx.getRecord(id), 'title'))}</a>${note ? `<br><span class="muted">${esc(note)}</span>` : ''}${cite(src ?? [])}</li>`;
+  const causeLinks = [...inL.filter(x => CAUSE_IN.has(x.link.type)).map(x => li(x.from, t(`links_in.${x.link.type}`), trx(x.link, 'note'), x.link.src)),
+    ...outL.filter(l => CAUSE_OUT.has(l.type)).map(l => li(l.to, t(`links_out.${l.type}`), trx(l, 'note'), l.src))];
+  const why = [b?.cause ? `<p class="detail" style="margin:0 0 8px">${txt(b.cause)}</p>` : '',
+    dz?.causes?.length ? `<ul class="dz-list">${dz.causes.map(c => `<li>${enText(lk(c))}</li>`).join('')}</ul>` : '',
+    b?.negotiations ? `<h5>${esc(t('battle.talks'))}</h5><p class="detail" style="margin:0">${txt(b.negotiations)}</p>` : '',
+    causeLinks.length ? `<ul class="link-list">${causeLinks.join('')}</ul>` : ''].filter(Boolean).join('');
+  if (why) out.push(sec(CAT_ICON.claims, t('battle.why'), why, 'c-why'));
+
+  // 8. who was involved
+  out.push(whoBox(rec, cite));
+
+  // 9. battle plan
+  if (b) out.push(sec(CAT_ICON.wars, t('battle.plan'), `<div class="battle-cta">
+      <button type="button" class="btn btn-primary" data-action="battle-enter"><span class="keycap" style="border-color:#1a1209">B</span>${esc(t('battle.enter'))}</button>
+      ${ctx?.hasModel3d?.(`laager-${rec.id.replace(/^evt-\d+-/, '')}`) ? `<button type="button" class="btn btn-replica" data-action="laager3d"><span class="rc-badge">3D</span> ${esc(t('battle.laager3d'))}</button>` : ''}
+      <button type="button" class="btn btn-play" data-action="battle-play">▶ ${esc(t('battle.play_full'))}</button>
+      <button type="button" class="btn" data-action="battle-leave" hidden>${esc(t('battle.leave'))}</button></div>
+    <p class="schematic-note">${esc(trx(b, 'note'))}</p>`, 'c-plan'));
+
+  // 10. A versus B
+  if (b) {
+    const sides = b.sides.map(s => { const sd = sideOfText(s.name); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${sd ? SIDE_COLOR[sd] : s.colour}">
+      <h4>${esc(trx(s, 'name'))}</h4><dl>
         <dt>${esc(t('battle.commanders'))}</dt><dd>${esc(trx(s, 'commanders'))}</dd>
         <dt>${esc(t('battle.strength'))}</dt><dd class="big">${esc(trx(s, 'strength'))}</dd>
         <dt>${esc(t('battle.losses'))}</dt><dd class="big">${esc(trx(s, 'losses'))}</dd>
-        <dt>${esc(t('battle.position'))}</dt><dd>${esc(trx(s, 'position'))}${cite(s.src)}</dd>
-      </dl></div>`; });
-  const versus = sides.length === 2 ? `<div class="versus">${sides[0]}<div class="vs"><span>${esc(t('battle.vs'))}</span></div>${sides[1]}</div>` : `<div class="stat-grid">${sides.join('')}</div>`;
-  const fact = (k) => b[k] ? kf(t(`battle.${k}`), `${esc(trx(b[k], 'text'))}${cite(b[k].src)}`, k === 'terrain' || k === 'weather') : '';
-  const steps = b.phases.map(ph => `<li data-n="${ph.n}"><span class="num"><b>${ph.n}</b></span>
+        <dt>${esc(t('battle.position'))}</dt><dd>${esc(trx(s, 'position'))}${cite(s.src)}</dd></dl></div>`; });
+    const versus = sides.length === 2 ? `<div class="versus">${sides[0]}<div class="vs"><span>${esc(t('battle.vs'))}</span></div>${sides[1]}</div>` : `<div class="stat-grid">${sides.join('')}</div>`;
+    out.push(sec(CAT_ICON.battle ?? CAT_ICON.wars, t('conflict.versus'), `${versus}${forcesChart(b)}`, 'c-versus'));
+  } else if (dz) {
+    const v = dossierVersus(dz);
+    if (v) out.push(sec(CAT_ICON.wars, t('conflict.versus'), v, 'c-versus'));
+  }
+
+  // 11. connections
+  // people already listed under "Who was involved" are not listed again here
+  const shown = new Set([...(rec.people ?? []).map(p => typeof p === 'string' ? p : p.id), ...(rec.involved ?? []).flatMap(g => g.people.map(p => p.id)).filter(Boolean)]);
+  const otherIn = inL.filter(x => !CAUSE_IN.has(x.link.type) && !shown.has(x.from)), otherOut = outL.filter(l => !CAUSE_OUT.has(l.type) && !shown.has(l.to));
+  const linked = new Set([...outL.map(l => l.to), ...inL.map(x => x.from)]);
+  const rel = [...new Set([...(rec.related ?? []), ...(ctx.backlinks?.(rec.id) ?? [])])].filter(id => id !== rec.id && !linked.has(id) && !shown.has(id) && ctx.getRecord(id));
+  const conn = [otherIn.length || otherOut.length ? `<ul class="link-list">${[...otherIn.map(x => li(x.from, t(`links_in.${x.link.type}`), trx(x.link, 'note'), x.link.src)),
+    ...otherOut.map(l => li(l.to, t(`links_out.${l.type}`), trx(l, 'note'), l.src))].join('')}</ul>` : '',
+    rel.length ? `<ul class="rel-list">${rel.map(relItem).join('')}</ul>` : ''].join('');
+  if (conn) out.push(sec(CAT_ICON.exploration, t('panel.connections'), conn, 'c-links'));
+
+  // 12. storyline: how it transpired, with numbered markers on the map for battles
+  const detail = tr(rec, 'detail');
+  const about = placeNotes(dz).about;
+  const story = [about.length ? `<p class="detail">${enText(lk(about.join(' ')))}</p>` : '', detail ? `<p class="detail">${lk(detail)}</p>` : '', dz?.story ? `<p class="detail">${enText(lk(dz.story))}</p>` : ''];
+  if (b?.phases?.length) {
+    story.push(`<p class="muted c-mapnote">${esc(t('conflict.markers_note'))}</p><ol class="battle-steps">${b.phases.map(ph => `<li data-n="${ph.n}"><span class="num"><b>${ph.n}</b></span>
       <button type="button" class="step-btn" data-action="battle-phase" data-n="${ph.n}" aria-label="${esc(t('battle.show_phase', { n: ph.n }))}">
         <div class="when">${esc(trx(ph, 'time'))}</div><div class="what">${esc(trx(ph, 'title'))}</div>
-        <div class="story">${esc(trx(ph, 'text'))}${cite(ph.src)}</div></button></li>`).join('');
-  return [
-    sec(CAT_ICON.wars, t('battle.plan'), `
-      <div class="battle-cta">
-        <button type="button" class="btn btn-primary" data-action="battle-enter"><span class="keycap" style="border-color:#1a1209">B</span>${esc(t('battle.enter'))}</button>
-        ${ctx?.hasModel3d?.(`laager-${rec.id.replace(/^evt-\d+-/, '')}`) ? `<button type="button" class="btn btn-replica" data-action="laager3d"><span class="rc-badge">3D</span> ${esc(t('battle.laager3d'))}</button>` : ''}
-        <button type="button" class="btn btn-play" data-action="battle-play">▶ ${esc(t('battle.play_full'))}</button>
-        <button type="button" class="btn" data-action="battle-leave" hidden>${esc(t('battle.leave'))}</button>
-      </div>
-      <div style="margin-top:14px">${versus}</div>
-      ${forcesChart(b)}
-      <dl class="keyfacts">${fact('time_of_day')}${fact('duration')}${fact('weather')}${fact('terrain')}</dl>`),
-    sec(CAT_ICON.claims, t('battle.why'), `<p class="detail" style="margin:0">${lk(trx(b.cause, 'text'))}${cite(b.cause.src)}</p>`),
-    sec(CAT_ICON['culture-faith'], t('battle.talks'), `<p class="detail" style="margin:0">${lk(trx(b.negotiations, 'text'))}${cite(b.negotiations.src)}</p>`),
-    sec(CAT_ICON.exploration, t('battle.unfolded'), `<ol class="battle-steps">${steps}</ol><p class="schematic-note">${esc(trx(b, 'note'))}</p>`),
-  ].join('');
+        <div class="story">${esc(trx(ph, 'text'))}${cite(ph.src)}</div></button></li>`).join('')}</ol>`);
+  } else if (dz?.steps?.length) {
+    story.push(`<ol class="dz-steps">${dz.steps.map(st => `<li>${st.when ? `<span class="dz-when">${enText(esc(st.when))}</span>` : ''}<b>${enText(esc(st.title))}</b>${st.text ? `<br>${enText(lk(st.text))}` : ''}</li>`).join('')}</ol>`);
+  }
+  if (dz?.result) story.push(`<dl class="keyfacts">${kf(t('dossier.result'), enText(lk(dz.result)), true)}</dl>`);
+  if (dz?.aftermath?.length) story.push(`<h5>${esc(t('dossier.aftermath'))}</h5><ul class="dz-list">${dz.aftermath.map(a => `<li>${enText(lk(a))}</li>`).join('')}</ul>`);
+  if (rec.anim) story.push(`<p class="anim-note"><strong>${esc(t('panel.animation'))}</strong> ${esc(trx(rec.anim, 'note'))}</p>`);
+  const stories = ctx.storiesFor?.(rec.id) ?? [];
+  story.push(stories.map(st => `<button type="button" class="story-cta" data-action="story" data-story="${esc(st.id)}"><span class="hud-k">${esc(t('story.follow'))}</span><b>${esc(af ? st.title_af : st.title)}</b><span class="muted">${esc(t('story.n_steps', { n: st.steps.length }))}</span></button>`).join(''));
+  const storyHtml = story.filter(Boolean).join('');
+  if (storyHtml) out.push(sec(CAT_ICON.exploration, t('conflict.storyline'), storyHtml, 'c-story'));
+
+  // 13. numbers and figures
+  const pics = visuals(rec);
+  const nums = [rec.figures?.length ? figureTiles(rec.figures, cite) : '', pics ? `<div class="vis-small">${pics}</div>` : ''].filter(Boolean).join('');
+  if (nums) out.push(sec(CAT_ICON.economy, t('conflict.numbers'), nums, 'c-numbers'));
+  if (rec.water) out.push(floodSection(rec, cite));
+  if (rec.voyage) out.push(voyageSection(rec, cite));
+
+  // 14. notes and annotations (the sources follow at the foot)
+  const notes = [];
+  (rec.field_notes ?? []).forEach(n => notes.push(`<li>${estTag(n.status)}${lk(trx(n, 'text'))}${cite(n.src)}</li>`));
+  if (dz?.confidence) notes.push(`<li><strong>${esc(t('dossier.confidence'))}</strong> ${enText(esc(dz.confidence))}</li>`);
+  if (dz) notes.push(`<li class="muted">${esc(dz.origin)}${dz.kind ? ` · ${enText(esc(dz.kind))}` : ''}${dz.v12_status ? ` · ${esc(t('dossier.status'))}: ${enText(esc(dz.v12_status))}` : ''}${dz.sources?.length ? cite(dz.sources) : ''}</li>`);
+  if (dz && af) notes.push(`<li class="muted">${esc(t('dossier.english_only'))}</li>`);
+  if (media?.link_only && media.page) notes.push(`<li><a class="ext" href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a><br><span class="muted">${esc(trx(media, 'note'))} © ${esc(media.author || '')}</span></li>`);
+  if (notes.length) out.push(sec(CAT_ICON.discoveries, t('conflict.notes'), `<ul class="notes">${notes.join('')}</ul>`, 'c-notes'));
+  return out.filter(Boolean);
 }
 
 // ---------------------------------------------------------------- record card
@@ -385,149 +578,157 @@ export function openRecord(rec) {
   // a person's portrait: a painting, drawing, engraving or caricature (never a photograph of a real person), framed, labelled and credited
   const portrait = rec.kind === 'person' ? ctx.getMedia?.(rec.id) : null;
 
-  // key facts
-  const facts = [];
-  if (rec.kind === 'person') {
-    for (const k of ['born', 'died', 'buried']) if (rec[k]) facts.push(kf(t(`panel.${k}`), `${rec[k].date ? esc(fmtDate(rec[k].date, 'day')) + '<br>' : ''}<span class="muted">${esc(trx(rec[k], 'place'))}</span>`));
-  } else if (rec.kind !== 'site' && rec.kind !== 'place') {
-    facts.push(kf(t(rec.end && rec.end !== rec.start ? 'panel.dates' : 'panel.date'), esc(fmtRange(rec.start, rec.end, rec.date_precision))));
-  }
-  if (rec.kind === 'appearance') {
-    const person = ctx.getRecord(rec.person);
-    facts.unshift(kf(t('kinds.person'), person ? link(person.id) : esc(rec.person)));
-    facts.push(kf(t('panel.activity'), esc(tr(rec, 'activity'))));
-    if (rec.role) facts.push(kf(t('panel.role'), esc(tr(rec, 'role'))));
-    if (rec.event) facts.push(kf(t('panel.at_event'), link(rec.event)));
-  }
-  if (rec.capital) facts.push(kf(t('panel.capital'), esc(lang === 'af' && rec.capital_af ? rec.capital_af : rec.capital)));
-  if (rec.law_ref) facts.push(kf(t('panel.law_ref'), esc(rec.law_ref)));
-  if (rec.loc) {
-    // the place in words; how exact the pin is is said only when it is not exact (owner, 9 Dec 2026)
-    const words = tr(rec, 'place_words') || tr(rec, 'loc_note');
-    const prec = rec.loc.precision !== 'exact' ? `<span class="muted">${esc(t('panel.precision_label', { p: t(`precision.${rec.loc.precision}`) }))}</span>` : '';
-    if (words || prec) facts.push(kf(t('panel.place'), [words ? lk(words) : '', prec].filter(Boolean).join('<br>'), true));
-  }
-  if (portrait?.thumb) {
-    // a person's pictures: click any of them to see it larger with its caption (owner, 9 Dec 2026). AI-made pictures carry
-    // no label on or beside the picture; the site says once, in small print, that AI images are used.
-    const all = [portrait, ...(portrait.gallery ?? [])];
-    const label = (m) => m.kind && m.kind !== 'ai' ? t(`portrait.${m.kind}`) : '';
-    const credit = (m) => m.kind === 'ai' ? t('lightbox.ai_credit', { who: m.author || '' }) : [label(m), m.author, m.licence].filter(Boolean).join(' · ');
-    LB = all.map(m => ({ src: m.full || m.thumb, alt: tr(rec, 'title'), caption: trx(m, 'caption') || (m.kind !== 'ai' ? trx(m, 'note') : ''), credit: credit(m) }));
-    const main = all[0];
-    parts.push(`<figure class="portrait"><button type="button" class="pic" data-lightbox="0" aria-label="${esc(t('lightbox.open'))}"><img src="${esc(main.thumb)}" alt="${esc(tr(rec, 'title'))}" loading="lazy"></button>
-      ${all.length > 1 ? `<div class="pic-strip">${all.slice(1).map((m, k) => `<button type="button" class="pic sm" data-lightbox="${k + 1}" aria-label="${esc(t('lightbox.open'))}"><img src="${esc(m.thumb)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
-      ${main.kind !== 'ai' ? `<figcaption><b>${esc(label(main) || t('panel.image'))}</b> · ${main.page ? `<a href="${esc(main.page)}" target="_blank" rel="noopener">${esc(main.author || t('panel.unknown_author'))}</a>` : esc(main.author || t('panel.unknown_author'))}, ${esc(main.licence || '')}</figcaption>` : `<figcaption class="pic-hint">${esc(trx(main, 'caption') ? t('lightbox.hint_caption') : t('lightbox.hint'))}</figcaption>`}</figure>`);
-  } else LB = [];
-  if (rec.family?.length) {
-    // fathers, mothers, brothers and sisters, children and spouses, linked when they have a card
-    const groups = ['father', 'mother', 'sibling', 'child', 'spouse'].map(rel => {
-      const fs = rec.family.filter(f => f.rel === rel); if (!fs.length) return '';
-      const names = fs.map(f => { const nm = esc((lang === 'af' && f.name_af) || f.name) + (f.years ? ` <span class="muted">(${esc(f.years)})</span>` : '');
-        return f.id && ctx.getRecord(f.id) ? `<a href="#${esc(f.id)}" data-open="${esc(f.id)}">${nm}</a>` : nm; });
-      return kf(t(`family.${rel}${fs.length > 1 ? '_n' : ''}`), names.join(', ') + cite([...new Set(fs.flatMap(f => f.src))]), true);
-    }).join('');
-    facts.push(groups);
-  }
-  parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
-  parts.push(`<div class="chips">${catChips(rec)}</div>`);
-
-  // narrative
-  parts.push(`<p class="summary">${lk(tr(rec, 'summary'))}</p>`);
-  const detail = tr(rec, 'detail');
-  if (detail) parts.push(`<p class="detail">${lk(detail)}</p>`);
-  if (rec.anim) parts.push(`<p class="anim-note"><strong>${esc(t('panel.animation'))}</strong> ${esc(trx(rec.anim, 'note'))}</p>`);
-  if (rec.interesting_facts?.length) parts.push(interestingBox(rec.interesting_facts, cite));
-  (rec.debates ?? []).forEach(d => parts.push(debateBox(d, cite)));
-  if (rec.beacons) parts.push(beaconsBox(rec.beacons, cite));
-
-  if (rec.involved?.length) parts.push(involvedBox(rec.involved, cite));
-  if (rec.battle) parts.push(battlePlan(rec, cite));
-  if (rec.water) parts.push(floodSection(rec, cite));
-  if (rec.voyage) parts.push(voyageSection(rec, cite));
-  const stories = ctx.storiesFor?.(rec.id) ?? [];
-  if (stories.length) parts.push(sec(CAT_ICON.exploration, t('story.section'), stories.map(st =>
-    `<button type="button" class="story-cta" data-action="story" data-story="${esc(st.id)}"><span class="hud-k">${esc(t('story.follow'))}</span><b>${esc(getLang() === 'af' ? st.title_af : st.title)}</b><span class="muted">${esc(t('story.n_steps', { n: st.steps.length }))}</span></button>`).join('')));
-
-  if (rec.profile) parts.push(sec(CAT_ICON.landmarks, t('profile.title'), `${pitProfile(rec)}<p class="muted">${cite(rec.profile.src)}</p>`));
-  // figures as stat tiles: estimates are marked "est.", source differences live in the footer
-  if (rec.figures?.length) {
-    parts.push(sec(CAT_ICON.economy, t('panel.figures'), figureTiles(rec.figures, cite)));
-  }
-
-  if (rec.dossier) parts.push(dossierSection(rec.dossier, cite));
-
-  // person extras
-  if (rec.roles?.length) {
-    parts.push(sec(CAT_ICON.leaders, t('panel.offices'), `<ul class="plain">${rec.roles.map(r =>
-      `<li><strong>${esc(trx(r, 'office'))}</strong>, ${esc(fmtRange(r.from, r.to, 'day'))}${r.note ? `<br><span class="muted">${esc(trx(r, 'note'))}</span>` : ''}${cite(r.src)}</li>`).join('')}</ul>`));
-  }
-  if (media?.link_only && media.page) {
-    parts.push(`<p class="photo-link"><a class="ext" href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a><br><span class="muted">${esc(trx(media, 'note'))} © ${esc(media.author || '')}</span></p>`);
-  }
-  if (rec.portrait_link) {
-    const href = lang === 'af' && rec.portrait_link_af ? rec.portrait_link_af : rec.portrait_link;
-    parts.push(`<p style="margin-top:14px"><a class="ext" href="${esc(href)}" target="_blank" rel="noopener">${esc(t('panel.portrait_link'))} ↗</a></p>`);
-  }
-  if (rec.names_over_time?.length) {
-    parts.push(sec(CAT_ICON['borders-symbols'], t('panel.names'), `<ol class="names">${rec.names_over_time.map(n =>
-      `<li><strong>${esc(trx(n, 'name'))}</strong> <span class="muted">${esc(fmtRange(n.from, n.to, n.from.length > 4 ? 'day' : 'year'))}${n.to ? '' : ` – ${esc(t('panel.to_present'))}`}</span></li>`).join('')}</ol>`));
-  }
-
-  // site extras
-  if (rec.kind === 'site') {
-    if (ctx?.hasReplica?.(rec.id)) parts.push(`<div class="replica-cta">${ctx?.hasModel3d?.(rec.id) ? `<button type="button" class="btn btn-replica" data-action="model3d"><span class="rc-badge">3D</span> ${esc(t('rv.view3d'))}</button> ` : ''}<button type="button" class="btn btn-replica" data-action="replica"><span class="rc-badge">3D</span> ${esc(t('replica.view'))}</button></div>`);
-    if (rec.phases?.length) {
-      parts.push(sec(CAT_ICON.landmarks, t('panel.life_story'), `<ol class="phases">${rec.phases.map(p => {
-        const who = [...(p.people ?? []).map(pp => (typeof pp === 'string' ? link(pp) : `${link(pp.id)}${pp.role ? ` <span class="muted">(${esc(trx(pp, 'role'))})</span>` : ''}`)),
-          ...(p.attendees ?? []).map(a => `${esc(a.name)}${a.role ? ` <span class="muted">(${esc(trx(a, 'role'))})</span>` : ''}`)];
-        return `<li><span class="phase-type phase-${p.type}">${esc(t(`phases.${p.type}`))}</span> <strong>${esc(fmtRange(p.date, p.date_to, p.precision ?? (p.date.length > 7 ? 'day' : p.date.length > 4 ? 'month' : 'year')))}</strong>
-          ${p.note ? `<br>${lk(trx(p, 'note'))}` : ''}${cite(p.sources)}${who.length ? `<br><span class="who">${esc(t('panel.who_was_there'))}: ${who.join(', ')}</span>` : ''}</li>`;
-      }).join('')}</ol>`));
+  if (isConflict(rec)) {
+    // battles, sieges, wars, skirmishes and incidents: the summary stays as the lead, then the owner's fourteen headings in order
+    LB = [];
+    parts.push(`<p class="summary c-lead">${lk(tr(rec, 'summary'))}</p>`, `<div class="chips">${catChips(rec)}</div>`, ...conflictBody(rec, cite, media));
+  } else {
+    // key facts
+    const facts = [];
+    if (rec.kind === 'person') {
+      for (const k of ['born', 'died', 'buried']) if (rec[k]) facts.push(kf(t(`panel.${k}`), `${rec[k].date ? esc(fmtDate(rec[k].date, 'day')) + '<br>' : ''}<span class="muted">${esc(trx(rec[k], 'place'))}</span>`));
+    } else if (rec.kind !== 'site' && rec.kind !== 'place') {
+      facts.push(kf(t(rec.end && rec.end !== rec.start ? 'panel.dates' : 'panel.date'), esc(fmtRange(rec.start, rec.end, rec.date_precision))));
     }
-    const rows = [];
-    if (rec.builders?.length) rows.push(kf(t('panel.builders'), `${rec.builders.map(b => `${esc(b.name)} <span class="muted">(${esc(trx(b, 'role'))})</span>`).join('<br>')}${cite(rec.builders_src)}`, true));
-    if (rec.status_today) rows.push(kf(t('panel.status_today'), `${esc(t(`site_states.${rec.status_today.state}`))}${rec.status_today.note ? ` · ${esc(trx(rec.status_today, 'note'))}` : ''}${cite(rec.status_today.src)}`));
-    if (rec.heritage) rows.push(kf(t('panel.heritage'), `${[rec.heritage.grade && rec.heritage.grade.replace(/^Grade (\w+)$/, (_, g) => t('panel.grade', { g })), rec.heritage.body, rec.heritage.sahris_id && `SAHRIS ${rec.heritage.sahris_id}`].filter(Boolean).map(esc).join(' · ')}${rec.heritage.note ? `<br>${esc(trx(rec.heritage, 'note'))}` : ''}${cite(rec.heritage.src)}`));
-    if (rec.dimensions) {
-      const d = rec.dimensions;
-      const num = new Intl.NumberFormat(lang === 'af' ? 'af' : 'en-GB');
-      rows.push(kf(t('panel.dimensions'), `${estTag(d.status)}${d.height_m ? `${esc(t('panel.height'))}: ${num.format(d.height_m)} m` : ''}${d.material ? ` · ${esc(trx(d, 'material'))}` : ''}${cite(d.src)}`));
+    if (rec.kind === 'appearance') {
+      const person = ctx.getRecord(rec.person);
+      facts.unshift(kf(t('kinds.person'), person ? link(person.id) : esc(rec.person)));
+      facts.push(kf(t('panel.activity'), esc(tr(rec, 'activity'))));
+      if (rec.role) facts.push(kf(t('panel.role'), esc(tr(rec, 'role'))));
+      if (rec.event) facts.push(kf(t('panel.at_event'), link(rec.event)));
     }
-    if (rec.commemorates?.length) rows.push(kf(t('panel.commemorates'), rec.commemorates.map(link).join('<br>')));
-    if (rows.length) parts.push(sec(CAT_ICON.infrastructure, t('panel.the_site'), `<dl class="keyfacts">${rows.join('')}</dl>`));
-  }
+    if (rec.capital) facts.push(kf(t('panel.capital'), esc(lang === 'af' && rec.capital_af ? rec.capital_af : rec.capital)));
+    if (rec.law_ref) facts.push(kf(t('panel.law_ref'), esc(rec.law_ref)));
+    if (rec.loc) {
+      // the place in words; how exact the pin is is said only when it is not exact (owner, 9 Dec 2026)
+      const words = tr(rec, 'place_words') || tr(rec, 'loc_note');
+      const prec = rec.loc.precision !== 'exact' ? `<span class="muted">${esc(t('panel.precision_label', { p: t(`precision.${rec.loc.precision}`) }))}</span>` : '';
+      if (words || prec) facts.push(kf(t('panel.place'), [words ? lk(words) : '', prec].filter(Boolean).join('<br>'), true));
+    }
+    if (portrait?.thumb) {
+      // a person's pictures: click any of them to see it larger with its caption (owner, 9 Dec 2026). AI-made pictures carry
+      // no label on or beside the picture; the site says once, in small print, that AI images are used.
+      const all = [portrait, ...(portrait.gallery ?? [])];
+      const label = (m) => m.kind && m.kind !== 'ai' ? t(`portrait.${m.kind}`) : '';
+      const credit = (m) => m.kind === 'ai' ? t('lightbox.ai_credit', { who: m.author || '' }) : [label(m), m.author, m.licence].filter(Boolean).join(' · ');
+      LB = all.map(m => ({ src: m.full || m.thumb, alt: tr(rec, 'title'), caption: trx(m, 'caption') || (m.kind !== 'ai' ? trx(m, 'note') : ''), credit: credit(m) }));
+      const main = all[0];
+      parts.push(`<figure class="portrait"><button type="button" class="pic" data-lightbox="0" aria-label="${esc(t('lightbox.open'))}"><img src="${esc(main.thumb)}" alt="${esc(tr(rec, 'title'))}" loading="lazy"></button>
+        ${all.length > 1 ? `<div class="pic-strip">${all.slice(1).map((m, k) => `<button type="button" class="pic sm" data-lightbox="${k + 1}" aria-label="${esc(t('lightbox.open'))}"><img src="${esc(m.thumb)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
+        ${main.kind !== 'ai' ? `<figcaption><b>${esc(label(main) || t('panel.image'))}</b> · ${main.page ? `<a href="${esc(main.page)}" target="_blank" rel="noopener">${esc(main.author || t('panel.unknown_author'))}</a>` : esc(main.author || t('panel.unknown_author'))}, ${esc(main.licence || '')}</figcaption>` : `<figcaption class="pic-hint">${esc(trx(main, 'caption') ? t('lightbox.hint_caption') : t('lightbox.hint'))}</figcaption>`}</figure>`);
+    } else LB = [];
+    if (rec.family?.length) {
+      // fathers, mothers, brothers and sisters, children and spouses, linked when they have a card
+      const groups = ['father', 'mother', 'sibling', 'child', 'spouse'].map(rel => {
+        const fs = rec.family.filter(f => f.rel === rel); if (!fs.length) return '';
+        const names = fs.map(f => { const nm = esc((lang === 'af' && f.name_af) || f.name) + (f.years ? ` <span class="muted">(${esc(f.years)})</span>` : '');
+          return f.id && ctx.getRecord(f.id) ? `<a href="#${esc(f.id)}" data-open="${esc(f.id)}">${nm}</a>` : nm; });
+        return kf(t(`family.${rel}${fs.length > 1 ? '_n' : ''}`), names.join(', ') + cite([...new Set(fs.flatMap(f => f.src))]), true);
+      }).join('');
+      facts.push(groups);
+    }
+    parts.push(`<dl class="keyfacts">${facts.join('')}</dl>`);
+    parts.push(`<div class="chips">${catChips(rec)}</div>`);
 
-  if (rec.perspectives?.length) {
-    parts.push(sec(CAT_ICON['culture-faith'], t('panel.perspectives'), rec.perspectives.map(p =>
-      `<div class="perspective"><h4>${esc(trx(p, 'view'))}</h4><p>${lk(trx(p, 'text'))}${cite(p.src)}</p></div>`).join('')));
+    // narrative
+    parts.push(`<p class="summary">${lk(tr(rec, 'summary'))}</p>`);
+    const detail = tr(rec, 'detail');
+    if (detail) parts.push(`<p class="detail">${lk(detail)}</p>`);
+    if (rec.anim) parts.push(`<p class="anim-note"><strong>${esc(t('panel.animation'))}</strong> ${esc(trx(rec.anim, 'note'))}</p>`);
+    if (rec.interesting_facts?.length) parts.push(interestingBox(rec.interesting_facts, cite));
+    (rec.debates ?? []).forEach(d => parts.push(debateBox(d, cite)));
+    if (rec.beacons) parts.push(beaconsBox(rec.beacons, cite));
+
+    if (rec.involved?.length) parts.push(involvedBox(rec.involved, cite));
+    if (rec.water) parts.push(floodSection(rec, cite));
+    if (rec.voyage) parts.push(voyageSection(rec, cite));
+    const stories = ctx.storiesFor?.(rec.id) ?? [];
+    if (stories.length) parts.push(sec(CAT_ICON.exploration, t('story.section'), stories.map(st =>
+      `<button type="button" class="story-cta" data-action="story" data-story="${esc(st.id)}"><span class="hud-k">${esc(t('story.follow'))}</span><b>${esc(getLang() === 'af' ? st.title_af : st.title)}</b><span class="muted">${esc(t('story.n_steps', { n: st.steps.length }))}</span></button>`).join('')));
+
+    // the pictures of the left pop-up, here only on screens where the pop-up is hidden while a card is open
+    const pics = visuals(rec);
+    if (pics) parts.push(`<section class="sec vis-small">${pics}${rec.profile ? `<p class="muted">${cite(rec.profile.src)}</p>` : ''}</section>`);
+    // figures as stat tiles: estimates are marked "est.", source differences live in the footer
+    if (rec.figures?.length) {
+      parts.push(sec(CAT_ICON.economy, t('panel.figures'), figureTiles(rec.figures, cite)));
+    }
+
+    if (rec.dossier) parts.push(dossierSection(rec.dossier, cite));
+
+    // person extras
+    if (rec.roles?.length) {
+      parts.push(sec(CAT_ICON.leaders, t('panel.offices'), `<ul class="plain">${rec.roles.map(r =>
+        `<li><strong>${esc(trx(r, 'office'))}</strong>, ${esc(fmtRange(r.from, r.to, 'day'))}${r.note ? `<br><span class="muted">${esc(trx(r, 'note'))}</span>` : ''}${cite(r.src)}</li>`).join('')}</ul>`));
+    }
+    if (media?.link_only && media.page) {
+      parts.push(`<p class="photo-link"><a class="ext" href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a><br><span class="muted">${esc(trx(media, 'note'))} © ${esc(media.author || '')}</span></p>`);
+    }
+    if (rec.portrait_link) {
+      const href = lang === 'af' && rec.portrait_link_af ? rec.portrait_link_af : rec.portrait_link;
+      parts.push(`<p style="margin-top:14px"><a class="ext" href="${esc(href)}" target="_blank" rel="noopener">${esc(t('panel.portrait_link'))} ↗</a></p>`);
+    }
+    if (rec.names_over_time?.length) {
+      parts.push(sec(CAT_ICON['borders-symbols'], t('panel.names'), `<ol class="names">${rec.names_over_time.map(n =>
+        `<li><strong>${esc(trx(n, 'name'))}</strong> <span class="muted">${esc(fmtRange(n.from, n.to, n.from.length > 4 ? 'day' : 'year'))}${n.to ? '' : ` – ${esc(t('panel.to_present'))}`}</span></li>`).join('')}</ol>`));
+    }
+
+    // site extras
+    if (rec.kind === 'site') {
+      if (ctx?.hasReplica?.(rec.id)) parts.push(`<div class="replica-cta">${ctx?.hasModel3d?.(rec.id) ? `<button type="button" class="btn btn-replica" data-action="model3d"><span class="rc-badge">3D</span> ${esc(t('rv.view3d'))}</button> ` : ''}<button type="button" class="btn btn-replica" data-action="replica"><span class="rc-badge">3D</span> ${esc(t('replica.view'))}</button></div>`);
+      if (rec.phases?.length) {
+        parts.push(sec(CAT_ICON.landmarks, t('panel.life_story'), `<ol class="phases">${rec.phases.map(p => {
+          const who = [...(p.people ?? []).map(pp => (typeof pp === 'string' ? link(pp) : `${link(pp.id)}${pp.role ? ` <span class="muted">(${esc(trx(pp, 'role'))})</span>` : ''}`)),
+            ...(p.attendees ?? []).map(a => `${esc(a.name)}${a.role ? ` <span class="muted">(${esc(trx(a, 'role'))})</span>` : ''}`)];
+          return `<li><span class="phase-type phase-${p.type}">${esc(t(`phases.${p.type}`))}</span> <strong>${esc(fmtRange(p.date, p.date_to, p.precision ?? (p.date.length > 7 ? 'day' : p.date.length > 4 ? 'month' : 'year')))}</strong>
+            ${p.note ? `<br>${lk(trx(p, 'note'))}` : ''}${cite(p.sources)}${who.length ? `<br><span class="who">${esc(t('panel.who_was_there'))}: ${who.join(', ')}</span>` : ''}</li>`;
+        }).join('')}</ol>`));
+      }
+      const rows = [];
+      if (rec.builders?.length) rows.push(kf(t('panel.builders'), `${rec.builders.map(b => `${esc(b.name)} <span class="muted">(${esc(trx(b, 'role'))})</span>`).join('<br>')}${cite(rec.builders_src)}`, true));
+      if (rec.status_today) rows.push(kf(t('panel.status_today'), `${esc(t(`site_states.${rec.status_today.state}`))}${rec.status_today.note ? ` · ${esc(trx(rec.status_today, 'note'))}` : ''}${cite(rec.status_today.src)}`));
+      if (rec.heritage) rows.push(kf(t('panel.heritage'), `${[rec.heritage.grade && rec.heritage.grade.replace(/^Grade (\w+)$/, (_, g) => t('panel.grade', { g })), rec.heritage.body, rec.heritage.sahris_id && `SAHRIS ${rec.heritage.sahris_id}`].filter(Boolean).map(esc).join(' · ')}${rec.heritage.note ? `<br>${esc(trx(rec.heritage, 'note'))}` : ''}${cite(rec.heritage.src)}`));
+      if (rec.dimensions) {
+        const d = rec.dimensions;
+        const num = new Intl.NumberFormat(lang === 'af' ? 'af' : 'en-GB');
+        rows.push(kf(t('panel.dimensions'), `${estTag(d.status)}${d.height_m ? `${esc(t('panel.height'))}: ${num.format(d.height_m)} m` : ''}${d.material ? ` · ${esc(trx(d, 'material'))}` : ''}${cite(d.src)}`));
+      }
+      if (rec.commemorates?.length) rows.push(kf(t('panel.commemorates'), rec.commemorates.map(link).join('<br>')));
+      if (rows.length) parts.push(sec(CAT_ICON.infrastructure, t('panel.the_site'), `<dl class="keyfacts">${rows.join('')}</dl>`));
+    }
+
+    if (rec.perspectives?.length) {
+      parts.push(sec(CAT_ICON['culture-faith'], t('panel.perspectives'), rec.perspectives.map(p =>
+        `<div class="perspective"><h4>${esc(trx(p, 'view'))}</h4><p>${lk(trx(p, 'text'))}${cite(p.src)}</p></div>`).join('')));
+    }
+    if (rec.field_notes?.length) {
+      parts.push(sec(CAT_ICON.discoveries, t('panel.field_notes'), `<ul class="notes">${rec.field_notes.map(n =>
+        `<li>${estTag(n.status)}${lk(trx(n, 'text'))}${cite(n.src)}</li>`).join('')}</ul>`));
+    }
+    if (rec.people?.length) {
+      parts.push(sec(KIND_ICON.person, t('panel.who_was_there'), `<ul class="people-list">${rec.people.map(p => {
+        const id = typeof p === 'string' ? p : p.id;
+        const r = ctx.getRecord(id);
+        const role = typeof p === 'object' && p.role ? `<span class="tok-role">${esc(trx(p, 'role'))}</span>` : '';
+        const face = `<span class="tok-face">${svg(KIND_ICON.person, 14)}</span>`;
+        return r ? `<li><a href="#${esc(id)}" data-open="${esc(id)}">${face}<span><b style="font-weight:600">${esc(tr(r, 'title'))}</b><br>${role}</span></a></li>`
+          : `<li><span class="tok">${face}${esc(id)}</span></li>`;
+      }).join('')}</ul>`));
+    }
+    // connections (D29): typed links from this record and to it
+    const outL = (rec.links ?? []).filter(l => ctx.getRecord(l.to));
+    const inL = (ctx.linksTo?.(rec.id) ?? []).filter(x => ctx.getRecord(x.from));
+    if (outL.length || inL.length) {
+      const li = (id, label, note, src) => { const r = ctx.getRecord(id); return `<li><span class="link-type">${esc(label)}</span> <a href="#${esc(id)}" data-open="${esc(id)}">${esc(tr(r, 'title'))}</a>${note ? `<br><span class="muted">${esc(note)}</span>` : ''}${cite(src ?? [])}</li>`; };
+      parts.push(sec(CAT_ICON.exploration, t('panel.connections'), `<ul class="link-list">${[
+        ...inL.map(x => li(x.from, t(`links_in.${x.link.type}`), trx(x.link, 'note'), x.link.src)),
+        ...outL.map(l => li(l.to, t(`links_out.${l.type}`), trx(l, 'note'), l.src))].join('')}</ul>`));
+    }
+    const linked = new Set([...outL.map(l => l.to), ...inL.map(x => x.from)]);
+    const rel = [...new Set([...(rec.related ?? []), ...(ctx.backlinks?.(rec.id) ?? [])])].filter(id => id !== rec.id && !linked.has(id));
+    if (rel.length) parts.push(sec(CAT_ICON.exploration, t('panel.related'), `<ul class="rel-list">${rel.map(relItem).join('')}</ul>`));
+
   }
-  if (rec.field_notes?.length) {
-    parts.push(sec(CAT_ICON.discoveries, t('panel.field_notes'), `<ul class="notes">${rec.field_notes.map(n =>
-      `<li>${estTag(n.status)}${lk(trx(n, 'text'))}${cite(n.src)}</li>`).join('')}</ul>`));
-  }
-  if (rec.people?.length) {
-    parts.push(sec(KIND_ICON.person, t('panel.who_was_there'), `<ul class="people-list">${rec.people.map(p => {
-      const id = typeof p === 'string' ? p : p.id;
-      const r = ctx.getRecord(id);
-      const role = typeof p === 'object' && p.role ? `<span class="tok-role">${esc(trx(p, 'role'))}</span>` : '';
-      const face = `<span class="tok-face">${svg(KIND_ICON.person, 14)}</span>`;
-      return r ? `<li><a href="#${esc(id)}" data-open="${esc(id)}">${face}<span><b style="font-weight:600">${esc(tr(r, 'title'))}</b><br>${role}</span></a></li>`
-        : `<li><span class="tok">${face}${esc(id)}</span></li>`;
-    }).join('')}</ul>`));
-  }
-  // connections (D29): typed links from this record and to it
-  const outL = (rec.links ?? []).filter(l => ctx.getRecord(l.to));
-  const inL = (ctx.linksTo?.(rec.id) ?? []).filter(x => ctx.getRecord(x.from));
-  if (outL.length || inL.length) {
-    const li = (id, label, note, src) => { const r = ctx.getRecord(id); return `<li><span class="link-type">${esc(label)}</span> <a href="#${esc(id)}" data-open="${esc(id)}">${esc(tr(r, 'title'))}</a>${note ? `<br><span class="muted">${esc(note)}</span>` : ''}${cite(src ?? [])}</li>`; };
-    parts.push(sec(CAT_ICON.exploration, t('panel.connections'), `<ul class="link-list">${[
-      ...inL.map(x => li(x.from, t(`links_in.${x.link.type}`), trx(x.link, 'note'), x.link.src)),
-      ...outL.map(l => li(l.to, t(`links_out.${l.type}`), trx(l, 'note'), l.src))].join('')}</ul>`));
-  }
-  const linked = new Set([...outL.map(l => l.to), ...inL.map(x => x.from)]);
-  const rel = [...new Set([...(rec.related ?? []), ...(ctx.backlinks?.(rec.id) ?? [])])].filter(id => id !== rec.id && !linked.has(id));
-  if (rel.length) parts.push(sec(CAT_ICON.exploration, t('panel.related'), `<ul class="rel-list">${rel.map(relItem).join('')}</ul>`));
 
   // sources, differences and status: small, at the foot
   const differ = rec.discrepancies?.length ? `<h5>${esc(t('panel.sources_differ'))}</h5><div class="differ">${rec.discrepancies.map(d =>

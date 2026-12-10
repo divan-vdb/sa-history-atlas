@@ -62,9 +62,12 @@ export function buildLinkIndex({ records = [], stories = [], pois = [], towns = 
       let sn = tk[tk.length - 1];
       if (tk.length >= 3 && /^(de|van|du|le|la|von|der|den)$/i.test(tk[tk.length - 2])) sn = tk.slice(/^(der|den)$/i.test(tk[tk.length - 2]) && tk.length >= 4 ? -3 : -2).join(' ');
       // (only for people written up by hand: a surname alone is too risky for the short cards from Wikidata)
+      // placeholder people (10 Dec 2026): a surname of at least six letters that is no town's name ("Cradock" stays the town)
+      const ph = (r.tags ?? []).includes('placeholder');
+      const phOk = !ph || (sn.length >= 6 && !townNames.has(sn) && !STOP.has(sn));
       if (tk.length >= 2 && sn.replace(/^\w+ /, '').length >= 5 && !COMMON.has(sn)) {
         if (!surnames.has(sn)) surnames.set(sn, new Set());
-        surnames.get(sn).add((r.tags ?? []).includes('wikidata-card') ? `card:${key}` : key);   // counted, but a card's surname is never linked
+        surnames.get(sn).add((r.tags ?? []).includes('wikidata-card') || !phOk ? `card:${key}` : key);   // counted, but a card's surname is never linked
       }
     } else {
       const m = norm(r.title).replace(/ \/ .*/, '').match(/^(?:The )?(?:Battle of|Siege of|Slag van|Beleg van) (?:the )?(.+)$/);

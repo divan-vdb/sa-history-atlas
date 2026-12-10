@@ -8,6 +8,7 @@ import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
 import { initPeopleWidget, render as renderPeopleWidget } from './peoplewidget.js';
 import * as insight from './insight.js';
+import { initWhereabouts } from './whereabouts.js';
 import * as replicas from './replicas.js';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js';
@@ -398,6 +399,7 @@ async function boot() {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
 
   const [geo] = await Promise.all([loadGeo(), loadData(), loadSides()]);
+  initWhereabouts(geo);   // nearest town, river, mountains and province for the battle and incident cards
 
   initPanels(document.getElementById('panel'), ctxRef = {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),

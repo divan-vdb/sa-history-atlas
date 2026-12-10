@@ -1537,6 +1537,13 @@
         "properties": {
           "kind": {
             "const": "person"
+          },
+          "tags": {
+            "not": {
+              "contains": {
+                "const": "placeholder"
+              }
+            }
           }
         }
       },
@@ -1545,7 +1552,8 @@
           "born",
           "portrait_link"
         ]
-      }
+      },
+      "description": "Placeholder people (tag 'placeholder', owner 10 Dec 2026) need no portrait link yet."
     },
     {
       "if": {

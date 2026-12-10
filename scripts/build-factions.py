@@ -143,6 +143,8 @@ def guess(p):
     summ = p.get('summary', '')
     head = first_sentences(summ, 2)
     born = int(str(p.get('born', {}).get('date', p.get('start', '0')) or '0')[:4].lstrip('-') or 0) if isinstance(p.get('born'), dict) else 0
+    for _s in ('boer', 'british', 'african'):
+        if f'side-{_s}' in tags: return _s   # placeholder people carry their side from the record that names them
     if tags & {'boer-generals', 'voortrekkers', 'great-trek', 'zar', 'orange-free-state', 'free-burghers', 'afrikaans-language'}:
         if not BRIT.search(head) or BOER.search(head):
             return 'boer'
