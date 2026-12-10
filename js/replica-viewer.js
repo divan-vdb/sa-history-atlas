@@ -6,6 +6,18 @@
 import { buildViewerModel } from './replicas.js';
 
 const VIEWERS = {
+  'site-danie-theron-gedenksuil': {
+    title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil', exteriorOnly: true,
+    note: 'Interpretive exterior reconstruction. The 24.84 m height, rectangular pillar and fifty segments follow the published description; the base, orientation and copper flame outline are approximate.',
+    note_af: 'Vertolkende buitekantrekonstruksie. Die hoogte van 24,84 m, reghoekige suil en vyftig segmente volg die gepubliseerde beskrywing; die basis, oriëntasie en kopervlam se buitelyn is benaderd.',
+    sources: [['Architectural description', 'https://afrikanergeskiedenis.co.za/danie-theron-monument-gatsrand/'], ['Heritage Foundation', 'https://es.org.za/danie-theron-gedenksuil/'], ['Artefacts', 'https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=11447']],
+    hotspots: [
+      { id: 'pillar', p: [0.5,10,0.7], t: 'Rectangular concrete pillar', t_af: 'Reghoekige betonsuil', d: '19.96 m tall, 1.37 × 0.76 m in plan.', d_af: '19,96 m hoog, 1,37 × 0,76 m in plan.' },
+      { id: 'segments', p: [-0.5,9,-1], t: 'Fifty segments', t_af: 'Vyftig segmente', d: 'One for each year from 1900 to 1950; each is approximately 360 mm high.', d_af: 'Een vir elke jaar van 1900 tot 1950; elk is sowat 360 mm hoog.' },
+      { id: 'flame', p: [0.4,22.6,0.1], t: 'Copper flame', t_af: 'Kopervlam', d: 'Extends 4.88 m above the main pillar, bringing the total to 24.84 m.', d_af: 'Styg 4,88 m bo die hoofsuil uit, wat die totaal op 24,84 m bring.' },
+      { id: 'base', p: [0,0.3,-2.1], ground: true, t: 'Commemorative setting', t_af: 'Herdenkingsomgewing', d: 'The monument was unveiled on 9 September 1950. The base details are simplified.', d_af: 'Die monument is op 9 September 1950 onthul. Die basisbesonderhede is vereenvoudig.' }
+    ],
+  },
   'site-voortrekker-monument': {
     title: 'Voortrekker Monument', title_af: 'Voortrekkermonument',
     note: 'An interpretive reconstruction, not a survey. Proportions are measured from Gerard Moerdijk\'s elevation and section of 1938 and scaled to the published 40 m height on a 40 m × 40 m base; the laager\'s radius comes from OpenStreetMap. Statues and reliefs are stand-in shapes, the frieze is shown as a pattern, and the interior is simplified.',
@@ -127,7 +139,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
         <ul>${cfg.sources.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul></details>
     </aside>`;
   document.body.append(el);
-  if (cfg.laager) for (const v of ['section', 'sun']) el.querySelector(`[data-v="${v}"]`)?.remove();
+  if (cfg.laager || cfg.exteriorOnly) for (const v of ['section', 'sun']) el.querySelector(`[data-v="${v}"]`)?.remove();
   const stage = el.querySelector('.rv-stage'), pins = el.querySelector('.rv-pins'), list = el.querySelector('.rv-list'), info = el.querySelector('.rv-info');
   const state = { section: false, sun: false, grounds: true, labels: true, sel: null };
   open = { el, dispose: () => {} };
@@ -174,7 +186,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
 
   // ---- camera and orbit (drag to turn, scroll or pinch to zoom, shift/right-drag or two fingers to move)
   const cam = new T.PerspectiveCamera(38, 1, 0.5, 2000);
-  const home = cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
+  const home = cfg.exteriorOnly ? { theta: Math.PI + 0.62, phi: 1.35, r: 48, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
   const o = { theta: home.theta, phi: home.phi, r: home.r, target: home.target.clone() };
   const place = () => {
     o.phi = Math.min(Math.max(o.phi, 0.08), 1.56); o.r = Math.min(Math.max(o.r, 8), 420);

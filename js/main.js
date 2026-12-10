@@ -182,6 +182,7 @@ async function loadGeo() {
 // ---------------------------------------------------------------- actions
 function refresh() {
   mapView.update(db.mapRecords, state);
+  replicaUi?.refresh();
   renderCatWidget();
   renderPeopleWidget();
   timeline?.render();
@@ -556,7 +557,7 @@ async function boot() {
     const ld = mapView.linkData(), recs = new Map();
     for (const r of [...db.records, ...db.byId.values(), ...db.people.values()]) if (r?.id) recs.set(r.id, r);
     buildLinkIndex({ records: [...recs.values()], stories: db.stories, pois: ld.pois, towns: ld.towns, aliases }); }
-  replicaUi = replicas.initReplicas(mapView.getMap(), document.querySelector('.stage'), { t: (k, fb) => { const v = t(k); return v === k ? fb : v; }, getLang: () => state.lang });
+  replicaUi = replicas.initReplicas(mapView.getMap(), document.querySelector('.stage'), { t: (k, fb) => { const v = t(k); return v === k ? fb : v; }, getLang: () => state.lang, getT: () => state.t });
   story.initStory(mapView.getMap(), document.querySelector('.stage'), (n) => {
     const a = story.activeStory(); if (!a) return;
     if (n < 0) { story.hideStory(); closePanel(); refresh(); return; }

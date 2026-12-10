@@ -16,7 +16,7 @@ const MIN_ZOOM = 9.4;
 // of the building itself in metres (without its grounds).
 const MIN_PX = 48, MAX_SCALE = 60;
 const CORE = { 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
-  'site-vrouemonument': 30, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10 };
+  'site-vrouemonument': 30, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10, 'site-danie-theron-gedenksuil': 24.84 };
 const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
   if (!map) return 1;
@@ -25,12 +25,20 @@ function enlarge(model) {
 }
 let T = null;                 // three.js, once loaded
 let map = null, layerAdded = false, loading = null, footprints = null;
-let chip = null, pop = null, lang = 'en', tt = (k, fb) => fb;
+let chip = null, pop = null, lang = 'en', tt = (k, fb) => fb, getTime = () => Infinity;
 const built = new Map();      // id → { group, matrix }
 
 // ------------------------------------------------------------------ the landmarks
 // facts: what the replica is built from, with the source the viewer can open.
 export const MODELS = [
+  { id: 'site-danie-theron-gedenksuil', lng: 27.437186, lat: -26.451703, radius: 40, from: 1950 + 8/12, build: buildTheronMemorial,
+    title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil',
+    facts: [
+      ['A 19.96 m rectangular pillar (1.37 × 0.76 m), a separate column of 50 concrete segments, and a copper flame rising 4.88 m above the pillar; total 24.84 m. Base, orientation and flame profile are interpretive.',
+       'n Reghoekige suil van 19,96 m (1,37 × 0,76 m), n afsonderlike kolom van 50 betonsegmente, en n kopervlam wat 4,88 m bo die suil uitstyg; totaal 24,84 m. Basis, oriëntasie en vlamprofiel is vertolkend.',
+       'https://afrikanergeskiedenis.co.za/danie-theron-monument-gatsrand/'],
+      ['Unveiled 9 September 1950, about 50 m from the reported place of Theron’s death.', 'Op 9 September 1950 onthul, sowat 50 m van Theron se gerapporteerde sterfplek.', 'https://es.org.za/danie-theron-gedenksuil/']
+    ] },
   { id: 'site-big-hole-kimberley', lng: 24.758263, lat: -28.738769, radius: 300, build: buildBigHole,
     title: 'The Big Hole', title_af: 'Die Groot Gat',
     facts: [
@@ -695,6 +703,7 @@ export async function buildViewerModel(id) {
   if (LAAGERS[id]) return { T, ...buildLaager(LAAGERS[id]) };
   if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
   const m = MODELS.find(x => x.id === id);
+  if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
   if (id !== 'site-voortrekker-monument' || !m) return null;
   return { T, ...buildVTM({ interior: true, laagerR: laagerRadius(m) }) };
 }
@@ -873,6 +882,44 @@ function buildPaardekraal() {
   return g;
 }
 
+// ------------------------------------------------------------------ Danie Theron Gedenksuil
+// Published dimensions; approximate base, orientation and sculptural outline.
+// The attached clover-section column has fifty separate concrete segments.
+function buildTheronMemorial({ viewer = false } = {}) {
+  const root = new T.Group(), building = new T.Group(), inside = new T.Group(), site = new T.Group(), beam = new T.Group();
+  root.add(building, inside, site, beam);
+  const concrete = new T.MeshStandardMaterial({ color: '#b6a28b', roughness: 0.93 });
+  const dark = new T.MeshStandardMaterial({ color: '#91816c', roughness: 0.95 });
+  const copper = new T.MeshStandardMaterial({ color: '#557d70', metalness: 0.7, roughness: 0.42, side: T.DoubleSide });
+  building.add(mesh(box(3.6, 0.22, 3.2), dark, 0, 0.11, 0));
+  building.add(mesh(box(1.37, 19.96, 0.76), concrete, 0, 9.98, 0.35));
+  // Four-lobed adjoining column, roughly 18 m high; each visible joint represents a year.
+  const clover = new T.Shape();
+  for (let i = 0; i <= 96; i++) {
+    const a = i * Math.PI * 2 / 96, r = 0.51 + 0.105 * Math.cos(4*a);
+    if (!i) clover.moveTo(r*Math.cos(a), r*Math.sin(a)); else clover.lineTo(r*Math.cos(a), r*Math.sin(a));
+  }
+  const segment = new T.ExtrudeGeometry(clover, { depth: 0.352, bevelEnabled: false, curveSegments: 12 });
+  segment.rotateX(-Math.PI/2);
+  for (let i = 0; i < 50; i++) {
+    const m = new T.Mesh(segment, concrete); m.position.set(-0.15, i*0.36, -0.48); building.add(m);
+  }
+  // Bent copper ribbon, extending from the shorter column to 24.84 m.
+  const outline = new T.Shape();
+  outline.moveTo(-0.65,18); outline.bezierCurveTo(-1.15,18.7,0.75,19.1,0.43,20.05);
+  outline.bezierCurveTo(0.05,21.05,-0.65,21.25,-0.22,22.35);
+  outline.bezierCurveTo(0.04,23.10,0.46,23.9,0.30,24.84);
+  outline.lineTo(0.55,24.50); outline.bezierCurveTo(0.95,23.4,0.45,22.55,0.30,21.9);
+  outline.bezierCurveTo(0.05,21.15,1.02,20.35,0.85,19.7);
+  outline.bezierCurveTo(0.66,18.75,-0.05,18.42,-0.65,18);
+  const flameGeo = new T.ExtrudeGeometry(outline, { depth: 0.13, bevelEnabled: false, curveSegments: 32 });
+  building.add(new T.Mesh(flameGeo, copper));
+  // Low commemorative plinth; its exact dimensions and lettering are not surveyed.
+  site.add(mesh(box(1.05, 0.35, 0.65), dark, 0, 0.175, -2.1));
+  inside.visible = false; beam.visible = false;
+  return viewer ? { group: root, parts: { building, inside, site, beam } } : root;
+}
+
 // ------------------------------------------------------------------ Fort Harlech blockhouse
 function buildBlockhouse() {
   const M = materials();
@@ -898,7 +945,7 @@ function visibleModels() {
   if (!map || map.getZoom() < MIN_ZOOM) return [];
   const b = map.getBounds();
   const pad = 0.02;
-  return MODELS.filter(m => m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
+  return MODELS.filter(m => (m.from == null || getTime() >= m.from) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
 }
 
 const layer = {
@@ -965,7 +1012,8 @@ async function ensure() {
 }
 
 /** Start watching the view; replicas load the first time one is in view at close zoom. */
-export function initReplicas(m, stage, { t, getLang } = {}) {
+export function initReplicas(m, stage, { t, getLang, getT } = {}) {
+  if (getT) getTime = getT;
   map = m; if (t) tt = t; lang = getLang?.() ?? 'en';
   chip = document.createElement('div');
   chip.className = 'replica-chip'; chip.hidden = true;
@@ -978,7 +1026,7 @@ export function initReplicas(m, stage, { t, getLang } = {}) {
   const tick = () => { ensure(); updateChip(); };
   map.on('moveend', tick); map.on('zoomend', tick);
   tick();
-  return { relabel: (l) => { lang = l; relabel(); updateChip(); } };
+  return { relabel: (l) => { lang = l; relabel(); updateChip(); }, refresh: () => { tick(); map.triggerRepaint(); } };
 }
 
 /** The replica (if any) for a site record, so the record's card can offer "View in 3D". */
