@@ -34,8 +34,8 @@ export const MODELS = [
   { id: 'site-danie-theron-gedenksuil', lng: 27.437186, lat: -26.451703, radius: 40, from: 1950 + 8/12, build: buildTheronMemorial,
     title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil',
     facts: [
-      ['A 19.96 m rectangular pillar (1.37 × 0.76 m), a separate column of 50 concrete segments, and a copper flame rising 4.88 m above the pillar; total 24.84 m. Base, orientation and flame profile are interpretive.',
-       'n Reghoekige suil van 19,96 m (1,37 × 0,76 m), n afsonderlike kolom van 50 betonsegmente, en n kopervlam wat 4,88 m bo die suil uitstyg; totaal 24,84 m. Basis, oriëntasie en vlamprofiel is vertolkend.',
+      ['A 19.96 m rectangular pillar (1.37 × 0.76 m), a separate column of 50 concrete segments, and a copper flame rising 4.88 m above the pillar; total 24.84 m. The folded ribbon and raised lettering follow three supplied photographs; base, orientation and exact metal dimensions remain approximate.',
+       '\'n Reghoekige suil van 19,96 m (1,37 × 0,76 m), n afsonderlike kolom van 50 betonsegmente, en n kopervlam wat 4,88 m bo die suil uitstyg; totaal 24,84 m. Die gevoude lint en verhewe letters volg drie verskafte foto\'s; basis, oriëntasie en presiese metaalafmetings bly benaderd.',
        'https://afrikanergeskiedenis.co.za/danie-theron-monument-gatsrand/'],
       ['Unveiled 9 September 1950, about 50 m from the reported place of Theron’s death.', 'Op 9 September 1950 onthul, sowat 50 m van Theron se gerapporteerde sterfplek.', 'https://es.org.za/danie-theron-gedenksuil/']
     ] },
@@ -883,41 +883,102 @@ function buildPaardekraal() {
 }
 
 // ------------------------------------------------------------------ Danie Theron Gedenksuil
-// Published dimensions; approximate base, orientation and sculptural outline.
-// The attached clover-section column has fifty separate concrete segments.
+// Revised from three owner-supplied photographs of the actual monument (10 Dec 2026).
+// Heights from the published architectural description; other profiles and orientation are visual estimates.
 function buildTheronMemorial({ viewer = false } = {}) {
   const root = new T.Group(), building = new T.Group(), inside = new T.Group(), site = new T.Group(), beam = new T.Group();
   root.add(building, inside, site, beam);
-  const concrete = new T.MeshStandardMaterial({ color: '#b6a28b', roughness: 0.93 });
-  const dark = new T.MeshStandardMaterial({ color: '#91816c', roughness: 0.95 });
-  const copper = new T.MeshStandardMaterial({ color: '#557d70', metalness: 0.7, roughness: 0.42, side: T.DoubleSide });
-  building.add(mesh(box(3.6, 0.22, 3.2), dark, 0, 0.11, 0));
-  building.add(mesh(box(1.37, 19.96, 0.76), concrete, 0, 9.98, 0.35));
-  // Four-lobed adjoining column, roughly 18 m high; each visible joint represents a year.
-  const clover = new T.Shape();
-  for (let i = 0; i <= 96; i++) {
-    const a = i * Math.PI * 2 / 96, r = 0.51 + 0.105 * Math.cos(4*a);
-    if (!i) clover.moveTo(r*Math.cos(a), r*Math.sin(a)); else clover.lineTo(r*Math.cos(a), r*Math.sin(a));
+  const tex = canvasTex('theron-weathered-concrete', 512, (g, S) => {
+    speckle(g,S,'#ad9275',['#bda286','#a0866b','#c4ab8d','#927b62'],20000,0.4,2.0,54);
+    const rand = rng(77);
+    for (let i=0;i<80;i++) {
+      const x=rand()*S,w=2+rand()*13;
+      const shade=g.createLinearGradient(x,0,x+w,0);
+      shade.addColorStop(0,'rgba(65,49,32,0)'); shade.addColorStop(0.5,'rgba(65,49,32,0.08)'); shade.addColorStop(1,'rgba(65,49,32,0)');
+      g.fillStyle=shade;g.fillRect(x,0,w,S);
+    }
+  });
+  const concrete = new T.MeshStandardMaterial({ map:tex, roughness:0.96 });
+  const joint = new T.MeshStandardMaterial({ color:'#99816b', roughness:0.97 });
+  const copper = new T.MeshStandardMaterial({ color:'#899f98', metalness:0.48, roughness:0.57, side:T.DoubleSide });
+  const lettering = new T.MeshStandardMaterial({ color:'#b2bdb4', metalness:0.48, roughness:0.55 });
+  // Main tall rectangular shaft: exact published 1.37 x 0.76 x 19.96 m.
+  // Front is +z for the standalone viewer; actual compass bearing is not surveyed.
+  building.add(mesh(box(3.0,0.20,2.8),joint,0,0.10,0));
+  building.add(mesh(box(1.37,19.96,0.76),concrete,0,9.98,-0.38));
+  // Lower adjoining shaft: subtly rounded front shoulders, not a detached circular pillar.
+  // Fifty cast horizontal segments at 360 mm pitch. Thin recessed seams, continuous concrete core.
+  const w=0.685, back=-0.035, front=0.98, r=0.17;
+  const profile=new T.Shape();
+  profile.moveTo(-w, -back); profile.lineTo(w,-back);
+  profile.lineTo(w,-front+r); profile.quadraticCurveTo(w,-front,w-r,-front);
+  profile.lineTo(-w+r,-front); profile.quadraticCurveTo(-w,-front,-w,-front+r);
+  profile.lineTo(-w,-back);
+  const segment = new T.ExtrudeGeometry(profile,{depth:0.354,bevelEnabled:false,curveSegments:8}).rotateX(-Math.PI/2);
+  building.add(mesh(box(1.18,18,0.80),joint,0,9,0.43));
+  for(let i=0;i<50;i++){
+    const m=mesh(segment.clone(),concrete,0,i*0.36,0,1.5);
+    building.add(m);
   }
-  const segment = new T.ExtrudeGeometry(clover, { depth: 0.352, bevelEnabled: false, curveSegments: 12 });
-  segment.rotateX(-Math.PI/2);
-  for (let i = 0; i < 50; i++) {
-    const m = new T.Mesh(segment, concrete); m.position.set(-0.15, i*0.36, -0.48); building.add(m);
+  // Copper is a genuine broad rectangular ribbon bent in space, not a flame-shaped solid.
+  // Photo-derived side profile: projecting lower lip, return bend, vertical facing,
+  // open C curl, short fold, then long subtly bent upright with a flat cut-off tip.
+  const curves=[];
+  const V=(y,z)=>new T.Vector3(0,y,z);
+  const C=(a,b,c,d)=>curves.push(new T.CubicBezierCurve3(V(...a),V(...b),V(...c),V(...d)));
+  C([18.63,1.77],[18.63,1.43],[18.51,1.10],[18.20,0.99]);
+  C([18.20,0.99],[17.96,0.87],[18.05,0.62],[18.67,0.59]);
+  C([18.67,0.59],[19.20,0.56],[19.72,0.54],[20.20,0.53]);
+  C([20.20,0.53],[20.48,0.52],[19.70,0.37],[19.99,0.05]);
+  C([19.99,0.05],[20.20,-0.33],[20.82,-0.27],[20.97,0.10]);
+  C([20.97,0.10],[21.00,0.22],[20.98,0.34],[21.04,0.38]);
+  C([21.04,0.38],[21.22,0.21],[21.45,-0.37],[21.77,-0.32]);
+  C([21.77,-0.32],[22.66,-0.23],[23.36,0.06],[24.17,-0.03]);
+  C([24.17,-0.03],[24.44,-0.06],[24.64,-0.13],[24.84,-0.13]);
+  const points=[];
+  curves.forEach((c,i)=>{const a=c.getPoints(20);points.push(...(i?a.slice(1):a));});
+  // Sweep a wide, thin rectangular cross section along the centreline.
+  const width=0.76, thickness=0.045, pos=[], indices=[];
+  for(let i=0;i<points.length;i++){
+    const q=points[i], a=points[Math.max(i-1,0)], b=points[Math.min(i+1,points.length-1)];
+    const dy=b.y-a.y,dz=b.z-a.z,len=Math.hypot(dy,dz)||1,ny=-dz/len,nz=dy/len;
+    const yOffset=i===points.length-1?0:ny*thickness/2;
+    for(const [x,s] of [[-width/2,-1],[width/2,-1],[width/2,1],[-width/2,1]])pos.push(x,q.y+yOffset*s,q.z+nz*thickness*s/2);
+    if(i>0) for(let j=0;j<4;j++){
+      const k=(i-1)*4+j,l=(i-1)*4+(j+1)%4,m=i*4+j,n=i*4+(j+1)%4;
+      indices.push(k,l,m,l,n,m);
+    }
   }
-  // Bent copper ribbon, extending from the shorter column to 24.84 m.
-  const outline = new T.Shape();
-  outline.moveTo(-0.65,18); outline.bezierCurveTo(-1.15,18.7,0.75,19.1,0.43,20.05);
-  outline.bezierCurveTo(0.05,21.05,-0.65,21.25,-0.22,22.35);
-  outline.bezierCurveTo(0.04,23.10,0.46,23.9,0.30,24.84);
-  outline.lineTo(0.55,24.50); outline.bezierCurveTo(0.95,23.4,0.45,22.55,0.30,21.9);
-  outline.bezierCurveTo(0.05,21.15,1.02,20.35,0.85,19.7);
-  outline.bezierCurveTo(0.66,18.75,-0.05,18.42,-0.65,18);
-  const flameGeo = new T.ExtrudeGeometry(outline, { depth: 0.13, bevelEnabled: false, curveSegments: 32 });
-  building.add(new T.Mesh(flameGeo, copper));
-  // Low commemorative plinth; its exact dimensions and lettering are not surveyed.
-  site.add(mesh(box(1.05, 0.35, 0.65), dark, 0, 0.175, -2.1));
-  inside.visible = false; beam.visible = false;
-  return viewer ? { group: root, parts: { building, inside, site, beam } } : root;
+  const last=(points.length-1)*4;indices.push(0,2,1,0,3,2,last,last+1,last+2,last,last+2,last+3);
+  const ribbon=new T.BufferGeometry();ribbon.setAttribute('position',new T.Float32BufferAttribute(pos,3));ribbon.setIndex(indices);ribbon.computeVertexNormals();
+  building.add(new T.Mesh(ribbon,copper));
+  // Real extruded lettering: bold angular capitals, two centred rows, no billboard.
+  // Shapes are interpretive approximations of the original metal letterforms.
+  const glyphs={
+    A:{o:[[0,0],[.34,1],[.66,1],[1,0],[.76,0],[.68,.26],[.32,.26],[.24,0]],h:[[[.39,.46],[.5,.80],[.61,.46]]]},
+    D:{o:[[0,0],[0,1],[.65,1],[1,.78],[1,.22],[.65,0]],h:[[[.24,.20],[.56,.20],[.76,.34],[.76,.66],[.56,.80],[.24,.80]]]},
+    E:{o:[[0,0],[0,1],[1,1],[1,.8],[.25,.8],[.25,.60],[.83,.60],[.83,.40],[.25,.40],[.25,.20],[1,.20],[1,0]]},
+    H:{o:[[0,0],[0,1],[.25,1],[.25,.61],[.75,.61],[.75,1],[1,1],[1,0],[.75,0],[.75,.39],[.25,.39],[.25,0]]},
+    I:{o:[[.32,0],[.32,1],[.68,1],[.68,0]]},
+    N:{o:[[0,0],[0,1],[.24,1],[.76,.39],[.76,1],[1,1],[1,0],[.76,0],[.24,.61],[.24,0]]},
+    O:{o:[[.22,0],[0,.22],[0,.78],[.22,1],[.78,1],[1,.78],[1,.22],[.78,0]],h:[[[.24,.28],[.34,.20],[.66,.20],[.76,.28],[.76,.72],[.66,.80],[.34,.80],[.24,.72]]]},
+    R:{o:[[0,0],[0,1],[.76,1],[1,.78],[1,.54],[.77,.35],[1,0],[.72,0],[.44,.35],[.25,.35],[.25,0]],h:[[[.25,.55],[.66,.55],[.76,.64],[.76,.73],[.66,.80],[.25,.80]]]},
+    T:{o:[[0,1],[1,1],[1,.78],[.625,.78],[.625,0],[.375,0],[.375,.78],[0,.78]]}
+  };
+  const trace=(shape,pts,ww,hh)=>{pts.forEach(([x,y],i)=>i?shape.lineTo(x*ww,y*hh):shape.moveTo(x*ww,y*hh));shape.closePath();};
+  for(const [word,y,ww,hh] of [['DANIE',17.43,.196,.31],['THERON',16.88,.175,.31]]){
+    const gap=.034, total=word.length*ww+(word.length-1)*gap;
+    [...word].forEach((ch,i)=>{
+      const def=glyphs[ch],shape=new T.Shape();trace(shape,def.o,ww,hh);
+      for(const hole of def.h??[]){const path=new T.Path();trace(path,hole,ww,hh);shape.holes.push(path);}
+      const letter=new T.Mesh(new T.ExtrudeGeometry(shape,{depth:.045,bevelEnabled:false}),lettering);
+      letter.position.set(-total/2+i*(ww+gap),y,0.991);building.add(letter);
+    });
+  }
+  // Approximate low commemorative stone; no fabricated inscription.
+  site.add(mesh(box(1.05,.35,.65),joint,0,.175,2.1));
+  inside.visible=false;beam.visible=false;
+  return viewer?{group:root,parts:{building,inside,site,beam}}:root;
 }
 
 // ------------------------------------------------------------------ Fort Harlech blockhouse
