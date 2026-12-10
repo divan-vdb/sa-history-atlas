@@ -90,7 +90,14 @@ export function permalink(id) { return `${location.origin}${location.pathname}${
 
 // ---------------------------------------------------------------- data
 async function getJSON(url) {
-  const res = await fetch(url);
+  // Revalidate historical content on every load. A release token also
+  // bypasses older GitHub Pages/CDN cached responses after a deployment.
+  const isData = url.startsWith('data/');
+  const revision = new URL(location.href).searchParams.get('v') ||
+    new URL(import.meta.url).searchParams.get('v');
+  const target = isData && revision ? new URL(url, document.baseURI) : url;
+  if (isData && revision) target.searchParams.set('v', revision);
+  const res = await fetch(target, isData ? { cache: 'no-cache' } : undefined);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.json();
 }
