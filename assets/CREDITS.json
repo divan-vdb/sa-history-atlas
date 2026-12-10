@@ -183,6 +183,22 @@
    "licence": "Public domain per Wikimedia Commons, checked by .github/workflows/fetch-commons.yml (8 Dec 2026)",
    "source_url": "https://commons.wikimedia.org/",
    "notes": "Shown hot-linked from Wikimedia Commons, labelled by kind. Photographs of real people are not shown on the site."
+  },
+  {
+   "path": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Sarel_Francois_Oosthuizen_%281862-1900%29%2C_Boer_War_Boer_general.jpg",
+   "title": "Sarel Oosthuizen — historical photograph",
+   "author": "Unknown photographer; Commons via Geni",
+   "licence": "Public domain (Wikimedia Commons)",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sarel_Francois_Oosthuizen_(1862-1900),_Boer_War_Boer_general.jpg",
+   "notes": "Historical photograph attributed to Oosthuizen, dated before 1901; photographer unknown."
+  },
+  {
+   "path": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jan_Kemp.jpg",
+   "title": "Jan Kemp — historical photograph",
+   "author": "Unknown photographer; National Archives of South Africa",
+   "licence": "Public domain (Wikimedia Commons)",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jan_Kemp.jpg",
+   "notes": "Photograph circa 1924, from the National Archives of South Africa; low-resolution original."
   }
  ]
 }
