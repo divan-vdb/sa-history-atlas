@@ -73,7 +73,7 @@ Download these free Quaternius packs (glTF versions) and attach them in chat, or
 ### S1k · 2026-12-10, from 09:59 · Battle and incident cards in the owner's order; pictures-only pop-up; placeholder people
 **Owner (09:59):** see request 42 in `04-owner-requests.md` (D41).
 
-**Built**
+**Built** (commit `6b5f015`)
 - **Card order** (`conflictBody` in `js/panels.js`): the fourteen headings in the owner's order for all 642 battle, siege, war, skirmish and incident records; a heading with no data is left out. New pieces:
   - **The place, then and now:** the place in words, the V12 place, a line about the place from the V12 place notes, the nearest town today, with its name at the time when it has been renamed since, or "founded later" when the town is younger than the event (Vegkop: "Heilbron (founded later, in 1872)"), and the province today.
   - **The ground:** the battle's terrain text, then distance and direction from the nearest town, the nearest river, peak or mountain range, and the kind of country (biome), worked out from the atlas's own map layers (`js/whereabouts.js`; towns, the 48 named rivers, 24 ranges and 31 peaks, the biome map and today's provinces) and labelled as such.
