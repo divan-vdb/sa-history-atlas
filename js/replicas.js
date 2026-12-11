@@ -90,11 +90,11 @@ export const MODELS = [
         '\'n Sandsteennaald sowat 35 m hoog met lae halfsirkelmure aan twee kante en Anton van Wouw se bronsgroep voor (sommige bronne noem 36,5 m).',
         'https://en.wikipedia.org/wiki/National_Women%27s_Monument'],
     ] },
-  { id: 'site-paardekraal-monument', lng: 27.778764, lat: -26.093598, radius: 40, build: buildPaardekraal,
+  { id: 'site-paardekraal-monument', lng: 27.778764, lat: -26.093598, radius: 40, from: 1891 + 11/12, build: buildPaardekraal,
     title: 'Paardekraal Monument', title_af: 'Paardekraalmonument',
     facts: [
-      ['Built in white local stone in 1890–1891 over the 1880 cairn, about 60 ft (18 m) high; opened by Paul Kruger on 16 December 1891. The shape is simplified.',
-        'In 1890–1891 in wit plaaslike klip oor die klipstapel van 1880 gebou, sowat 60 voet (18 m) hoog; op 16 Desember 1891 deur Paul Kruger ingewy. Die vorm is vereenvoudig.',
+      ['18.29 m tall; photo-derived tapered shaft, gated lancet arches, stone corbels and white ornamental railing. Other dimensions and orientation are approximate.',
+        '18,29 m hoog; foto-gebaseerde taps toelopende suil, tralieboë, klipstutte en wit siertraliewerk. Ander afmetings en oriëntasie is benaderd.',
         'https://en.wikipedia.org/wiki/Paardekraal_Monument'],
     ] },
   { id: 'site-fort-harlech', lng: 27.78871, lat: -26.09693, radius: 20, build: buildBlockhouse,
@@ -704,6 +704,7 @@ export async function buildViewerModel(id) {
   if (LAAGERS[id]) return { T, ...buildLaager(LAAGERS[id]) };
   if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
   const m = MODELS.find(x => x.id === id);
+  if (id === 'site-paardekraal-monument' && m) return { T, ...buildPaardekraal({viewer:true}) };
   if (id === 'site-fort-amiel' && m) return { T, ...buildFortAmiel({ viewer: true }) };
   if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
   if (id !== 'site-voortrekker-monument' || !m) return null;
@@ -869,19 +870,133 @@ function buildVrouemonument() {
 }
 
 // ------------------------------------------------------------------ Paardekraal Monument
-function buildPaardekraal() {
-  const M = materials();
-  const g = new T.Group();
-  g.add(mesh(box(12, 1, 12), M.whiteStone, 0, 0.5, 0));
-  g.add(mesh(box(8, 5, 8), M.whiteStone, 0, 3.5, 0));
-  for (let f = 0; f < 4; f++) {   // the gated chamber over the cairn
-    const r = new T.Group(); r.rotation.y = f * Math.PI / 2; g.add(r);
-    const arch = new T.Mesh(metric(new T.BoxGeometry(2.4, 3.2, 0.3), 1), M.iron); arch.position.set(0, 2.6, 4.05); r.add(arch);
+function buildPaardekraal({viewer=false}={}) {
+  // Published total height 18.29 m; other dimensions estimated from owner photographs.
+  const root=new T.Group(), building=new T.Group(), site=new T.Group(), inside=new T.Group(), beam=new T.Group();
+  root.add(building,site,inside,beam);root.userData.site=site;
+  const rand=rng(1891), mat=(color,extra={})=>new T.MeshStandardMaterial({color,roughness:.91,...extra});
+  const tex=canvasTex('paardekraal-ashlar',512,(g,S)=>{
+    speckle(g,S,'#c4a078',['#aa845e','#d5b48b','#b69772','#ddc09b','#93795e'],32000,.6,2.1,91);
+    const rr=rng(1890);blocks(g,S,8,4,'rgba(75,53,34,.33)',.03,rr,v=>v<.5?'rgba(80,52,28,.06)':'rgba(255,238,201,.08)');
+  });
+  const stone=mat('#e4d1b5',{map:tex,side:T.DoubleSide}), trim=mat('#cba77b'), pale=mat('#f3eee0'), iron=mat('#292a28',{metalness:.3}), white=mat('#f3f1e8',{metalness:.18,roughness:.58});
+  const rockMats=['#8a6b4d','#b58b5d','#c5a17a','#78654f','#a78055'].map(c=>mat(c));
+  function B(g,ma,w,h,d,x,y,z){let o=mesh(box(w,h,d),ma,x,y,z,2);g.add(o);return o;}
+  function rod(g,ma,a,b,r=.025){let A=new T.Vector3(...a),C=new T.Vector3(...b),d=C.clone().sub(A);let o=new T.Mesh(new T.CylinderGeometry(r,r,d.length(),8),ma);o.position.copy(A).add(C).multiplyScalar(.5);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());g.add(o);return o;}
+  function taper(w0,w1,y0,y1,ma){const p=[],idx=[];for(const [w,y] of [[w0,y0],[w1,y1]])for(const [x,z] of [[-1,-1],[1,-1],[1,1],[-1,1]])p.push(x*w/2,y,z*w/2);for(let i=0;i<4;i++){let j=(i+1)%4;idx.push(i,i+4,j,j,i+4,j+4);}idx.push(4,7,5,5,7,6,0,1,3,1,2,3);const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setIndex(idx);return mesh(g,ma,0,0,0,2);}
+  const baseW=6.15,topW=4.45,baseH=3.85,archW=1.92,archH=3.12;
+  // True hollow chamber: opposite pointed arches in battered masonry walls.
+  const edgeAt=y=>baseW/2-(baseW-topW)*y/(2*baseH);
+  const halfAt=y=>archW*Math.sqrt(Math.max(0,1-y/archH));
+  const archY=x=>archH*(1-(x/archW)**2);
+  // Pointed lancet approximated with two curved sides meeting at an apex.
+  const lancetX=y=>archW*(1-(y/archH)**2)*Math.sqrt(Math.max(0,1-y/archH))**.22;
+  const lancetY=x=>{let a=0,b=archH;for(let i=0;i<20;i++){let m=(a+b)/2;if(lancetX(m)>Math.abs(x))a=m;else b=m;}return (a+b)/2;};
+  for(let f=0;f<4;f++){
+    const wall=new T.Group();wall.rotation.y=f*Math.PI/2;building.add(wall);
+    const open=f%2===0, rows=38, pos=[],ix=[];
+    function strip(y0,y1,l0,r0,l1,r1,offset){
+      const n=pos.length/3;
+      pos.push(l0,y0,edgeAt(y0)-offset,r0,y0,edgeAt(y0)-offset,l1,y1,edgeAt(y1)-offset,r1,y1,edgeAt(y1)-offset);
+      ix.push(n,n+1,n+2,n+1,n+3,n+2);
+    }
+    for(let j=0;j<rows;j++){
+      let y0=j*baseH/rows,y1=(j+1)*baseH/rows, a0=open&&y0<archH?lancetX(y0):0,a1=open&&y1<archH?lancetX(y1):0;
+      for(const offset of [0,.55]){
+        let e0=edgeAt(y0)-offset,e1=edgeAt(y1)-offset;
+        if(open&&a0>0){strip(y0,y1,-e0,-a0,-e1,-a1,offset);strip(y0,y1,a0,e0,a1,e1,offset);}
+        else strip(y0,y1,-e0,e0,-e1,e1,offset);
+      }
+      if(open&&a0>0)for(const s of [-1,1]){
+        const n=pos.length/3;pos.push(s*a0,y0,edgeAt(y0),s*a0,y0,edgeAt(y0)-.55,s*a1,y1,edgeAt(y1),s*a1,y1,edgeAt(y1)-.55);ix.push(n,n+1,n+2,n+1,n+3,n+2);
+      }
+    }
+    let g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setIndex(ix);wall.add(mesh(g,stone,0,0,0,2));
+    if(open){
+      // Voussoir border and straight black gate bars, set back from the opening.
+      for(let j=0;j<22;j++){let y0=j*archH/22,y1=(j+1)*archH/22;for(const s of [-1,1]){
+        const x0=s*lancetX(y0),x1=s*lancetX(y1),z0=edgeAt(y0)+.025,z1=edgeAt(y1)+.025;
+        rod(wall,trim,[x0,y0,z0],[x1,y1,z1],.085);
+      }}
+      const z=baseW/2-.65;
+      for(let x=-1.83;x<=1.84;x+=.16){let y=lancetY(x)-.08;if(y>.12)rod(wall,iron,[x,.08,z],[x,y,z],.023);}
+      for(const y of [.27,1.35,2.46]){let w=lancetX(y)-.08;rod(wall,iron,[-w,y,z],[w,y,z],.032);}
+      for(const x of [-.48,.48])rod(wall,iron,[x,.13,z+.025],[x,1.50,z+.025],.035);
+      rod(wall,iron,[-.48,1.50,z+.025],[.48,1.50,z+.025],.035);
+    }
   }
-  g.add(mesh(box(8.6, 0.8, 8.6), M.whiteStone, 0, 6.4, 0));
-  g.add(mesh(frustum(4, 4, 2.2, 2.2, 6.8, 16.6), M.whiteStone));
-  g.add(mesh(frustum(2.2, 2.2, 0.1, 0.1, 16.6, 18.3), M.whiteStone, 0, 0, 0, 2));
-  return g;
+  const rockGeo=new T.DodecahedronGeometry(1,0);
+  function rock(g,x,y,z,s){let o=new T.Mesh(rockGeo,rockMats[Math.floor(rand()*rockMats.length)]);o.position.set(x,y,z);o.scale.set(s*(1+rand()*.65),s*(.5+rand()*.3),s*(.8+rand()*.4));o.rotation.set(rand()*3,rand()*6,rand()*2);g.add(o);}
+  // Visible cairn behind the bars; no claim that the geometry represents individual original stones.
+  for(let i=0;i<65;i++){let a=rand()*Math.PI*2,r=Math.sqrt(rand())*1.55,s=.10+rand()*.35;rock(building,Math.cos(a)*r,.12+(1-r/1.65)*rand()*.6,Math.sin(a)*r,s);}
+  B(building,stone,4.5,.22,4.5,0,3.76,0);
+  // Projecting square balcony and curved stone corbels on four sides.
+  const deckY=4.15,deckW=7.05;
+  B(building,trim,deckW,.24,deckW,0,deckY,0);
+  for(let f=0;f<4;f++){
+    const side=new T.Group();side.rotation.y=f*Math.PI/2;building.add(side);
+    for(let i=0;i<7;i++){
+      const sh=new T.Shape();sh.moveTo(2.15,3.28);sh.lineTo(2.15,4.03);sh.lineTo(3.48,4.03);sh.quadraticCurveTo(3.32,3.91,3.14,3.63);sh.quadraticCurveTo(2.9,3.32,2.50,3.28);sh.closePath();
+      let g=new T.ExtrudeGeometry(sh,{depth:.23,bevelEnabled:false,curveSegments:9});g.rotateY(-Math.PI/2);g.translate(-2.8+i*.93,0,0);side.add(mesh(g,trim,0,0,0,2));
+    }
+  }
+  // Square inscribed pedestal with dressed corner blocks and cream cornice.
+  B(building,stone,3.45,2.15,3.45,0,5.34,0);
+  B(building,trim,3.65,.18,3.65,0,6.41,0);B(building,pale,3.95,.14,3.95,0,6.57,0);
+  for(let f=0;f<4;f++){
+    let q=new T.Group();q.rotation.y=f*Math.PI/2;building.add(q);
+    B(q,pale,2.86,1.43,.035,0,5.52,1.746);
+    // Actual inscription text is not legible in all photographs: subtle engraved line pattern only.
+    for(let i=0;i<8;i++)B(q,mat('#8d8270'),(1.8+rand()*.65),.012,.008,0,5.98-i*.105,1.769);
+    for(const s of [-1,1])for(let j=0;j<4;j++)B(q,trim,.30,.48,.055,s*1.56,4.57+j*.5,1.75);
+  }
+  building.add(taper(2.76,.86,6.64,18.14,stone));B(building,trim,.90,.15,.90,0,18.215,0);
+  rod(building,iron,[0,18.29,0],[0,18.76,0],.018);
+  // White ornamental railing: five panels per side, wheels, wreaths and winged hourglass.
+  const y0=4.28,y1=5.14,span=6.75,z=3.43;
+  function ring(g,x,y,r,t=.025){let o=new T.Mesh(new T.TorusGeometry(r,t,8,32),white);o.position.set(x,y,z);g.add(o);}
+  function plate(g,points){let sh=new T.Shape(points.map(p=>new T.Vector2(...p)));let o=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:.025,bevelEnabled:false}),white);o.position.z=z-.012;g.add(o);}
+  for(let f=0;f<4;f++){
+    let q=new T.Group();q.rotation.y=f*Math.PI/2;building.add(q);
+    B(q,white,span,.095,.12,0,y1,z);B(q,white,span,.065,.09,0,y0,z);
+    for(let i=0;i<=5;i++){
+      let x=-span/2+i*span/5;rod(q,white,[x,y0,z],[x,y1,z],.042);
+      for(const y of [y0+.10,(y0+y1)/2,y1-.10]){let o=new T.Mesh(new T.SphereGeometry(.065,8,6),white);o.position.set(x,y,z);q.add(o);}
+    }
+    for(let i=0;i<5;i++){
+      let x=-span/2+(i+.5)*span/5,y=(y0+y1)/2;
+      if(i===1||i===3){
+        ring(q,x,y,.30,.035);
+        for(let k=0;k<24;k++){let a=k*Math.PI/12;let o=new T.Mesh(new T.SphereGeometry(.052,7,5),white);o.scale.set(.65,1.5,.45);o.rotation.z=a-.4;o.position.set(x+Math.cos(a)*.30,y+Math.sin(a)*.30,z+.01);q.add(o);}
+      }else if(i===2){
+        plate(q,[[x-.17,y+.31],[x+.17,y+.31],[x+.12,y+.13],[x+.03,y],[x+.12,y-.14],[x+.17,y-.31],[x-.17,y-.31],[x-.12,y-.14],[x-.03,y],[x-.12,y+.13]]);
+        for(const s of [-1,1])plate(q,[[x+s*.21,y+.31],[x+s*.40,y+.28],[x+s*.50,y+.04],[x+s*.53,y-.29],[x+s*.36,y-.19],[x+s*.24,y+.04]]);
+      }else{
+        ring(q,x,y-.10,.235,.028);
+        for(let k=0;k<10;k++){let a=k*Math.PI/5;rod(q,white,[x,y-.10,z],[x+.22*Math.cos(a),y-.10+.22*Math.sin(a),z],.016);}
+        // Decorative cannon silhouette as seen in the historic balustrade.
+        const s=i===0?1:-1;rod(q,white,[x-s*.23,y+.15,z],[x+s*.42,y+.08,z],.055);
+        rod(q,white,[x,y-.10,z],[x-s*.35,y-.34,z],.035);
+      }
+    }
+  }
+  // Immediate rocky setting and later memorial walls, toggled as grounds.
+  const grass=mat('#a59c6e',{map:canvasTex('paardekraal-veld',256,(g,S)=>speckle(g,S,'#b4a678',['#8c8259','#c6b68a','#a39769'],14000,.7,2.2,93))});
+  B(site,grass,35,.11,30,0,-.055,0);
+  for(let i=0;i<95;i++){let a=rand()*Math.PI*2,r=3.4+rand()*5;rock(site,Math.cos(a)*r,-.02,Math.sin(a)*r,.16+rand()*.48);}
+  for(const s of [-1,1]){
+    const wall=new T.Group();site.add(wall);
+    for(let i=0;i<12;i++){
+      const x=s*(4.7+i*.83),z=-4.3-.025*(i*.83)**2;
+      let o=B(wall,stone,.86,2.25,.48,x,1.125,z);o.rotation.y=s*Math.atan(.05*i*.83);
+      let cap=B(wall,trim,.87,.13,.58,x,2.31,z);cap.rotation.y=o.rotation.y;
+      for(let j=0;j<3;j++){let p=B(wall,iron,.68,.48,.045,x,.75+j*.52,z-.26);p.rotation.y=o.rotation.y;}
+    }
+    rod(site,mat('#b9bdba',{metalness:.65}),[s*13,0,-5],[s*13,9,-5],.045);
+  }
+  for(let i=0;i<6;i++)B(site,trim,1.25,.18*(i+1),.38,-3.65,.09*(i+1),-1.6-i*.38);
+  inside.visible=false;beam.visible=false;
+  return viewer?{group:root,parts:{building,inside,site,beam}}:root;
 }
 
 // ------------------------------------------------------------------ Danie Theron Gedenksuil
