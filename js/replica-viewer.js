@@ -3,9 +3,10 @@
 // grounds on or off, a cut-away section of the interior, the sunbeam of 16 December, and numbered features with
 // their sources. Nothing moves by itself (D19): the camera only moves when the viewer drags, scrolls or presses.
 
-import { buildViewerModel } from './replicas.js?v=20261211-fort-amiel-3d';
+import { buildViewerModel } from './replicas.js?v=20261211-paardekraal-3d';
 
 const VIEWERS = {
+  'site-paardekraal-monument': {title:'Paardekraal Monument',title_af:'Paardekraal-monument',exteriorOnly:true,cleanModel:true,note:'Photo-based reconstruction scaled to 18.29 m. The cairn, inscriptions, grounds and other dimensions are interpretive.',note_af:'Foto-gebaseerde rekonstruksie op 18,29 m. Die klipstapel, inskripsies, terrein en ander afmetings is vertolk.',sources:[['Paardekraal Monument','https://www.sahistory.org.za/place/paardekraal-monument-market-street-krugersdorp']],hotspots:[]},
   'site-fort-amiel': { title: 'Fort Amiel', title_af: 'Fort Amiel', exteriorOnly: true, cleanModel: true, note: 'Photo-based exterior reconstruction of the whitewashed guard building and rooftop lookout, corrugated roof, ladder and adjoining dry-stone walls. Dimensions and orientation are approximate; unseen rear details are interpreted.', note_af: 'Foto-gebaseerde buitekantrekonstruksie van die witgekalkte waggebou en uitkykplatform, sinkdak, leer en aangrensende droëklipmure. Afmetings en oriëntasie is benaderd; onsigbare agterkantbesonderhede is vertolk.', sources: [['Fort Amiel Museum', 'https://newcastle.gov.za/venues/museum/']], hotspots: [] },
   'site-danie-theron-gedenksuil': {
     title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil', exteriorOnly: true,
@@ -190,7 +191,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
 
   // ---- camera and orbit (drag to turn, scroll or pinch to zoom, shift/right-drag or two fingers to move)
   const cam = new T.PerspectiveCamera(38, 1, 0.5, 2000);
-  const home = cfg.cleanModel ? { theta: -0.58, phi: 1.23, r: 31, target: new T.Vector3(0,3.0,0) } : cfg.exteriorOnly ? { theta: 0.72, phi: 1.47, r: 42, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
+  const home = id === 'site-paardekraal-monument' ? {theta:.55,phi:1.34,r:36,target:new T.Vector3(0,9.0,0)} : cfg.cleanModel ? { theta: -0.58, phi: 1.23, r: 31, target: new T.Vector3(0,3.0,0) } : cfg.exteriorOnly ? { theta: 0.72, phi: 1.47, r: 42, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
   const o = { theta: home.theta, phi: home.phi, r: home.r, target: home.target.clone() };
   const place = () => {
     o.phi = Math.min(Math.max(o.phi, 0.08), 1.56); o.r = Math.min(Math.max(o.r, 8), 420);
@@ -198,8 +199,8 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
     cam.lookAt(o.target); need();
   };
   const views = {
-    front: cfg.cleanModel ? { theta: 0, phi: 1.42, r: 24, target: [0,3.0,0] } : cfg.exteriorOnly ? { theta: 0, phi: 1.48, r: 42, target: [0,12.4,0] } : { theta: Math.PI, phi: 1.42, r: 100, target: [0, 17, 0] },
-    aerial: cfg.cleanModel ? { theta: -0.65, phi: 0.62, r: 38, target: [0,2.4,0] } : cfg.exteriorOnly ? { theta: 0.72, phi: 0.72, r: 48, target: [0,12.4,0] } : { theta: Math.PI + 0.7, phi: 0.55, r: 190, target: [0, 6, 0] },
+    front: id === 'site-paardekraal-monument' ? {theta:0,phi:1.43,r:35,target:[0,9,0]} : cfg.cleanModel ? { theta: 0, phi: 1.42, r: 24, target: [0,3.0,0] } : cfg.exteriorOnly ? { theta: 0, phi: 1.48, r: 42, target: [0,12.4,0] } : { theta: Math.PI, phi: 1.42, r: 100, target: [0, 17, 0] },
+    aerial: id === 'site-paardekraal-monument' ? {theta:.65,phi:.65,r:47,target:[0,7,0]} : cfg.cleanModel ? { theta: -0.65, phi: 0.62, r: 38, target: [0,2.4,0] } : cfg.exteriorOnly ? { theta: 0.72, phi: 0.72, r: 48, target: [0,12.4,0] } : { theta: Math.PI + 0.7, phi: 0.55, r: 190, target: [0, 6, 0] },
     section: { theta: Math.PI / 2 - 0.35, phi: 1.32, r: 82, target: [0, 18, 0] },
   };
   const go = (v) => { o.theta = v.theta; o.phi = v.phi; o.r = v.r; o.target.set(...v.target); place(); };
