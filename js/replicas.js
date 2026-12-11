@@ -15,7 +15,7 @@ const MIN_ZOOM = 9.4;
 // MIN_PX pixels across, up to MAX_SCALE times its real size, and returns to true scale close up. CORE is the size
 // of the building itself in metres (without its grounds).
 const MIN_PX = 48, MAX_SCALE = 60;
-const CORE = { 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
+const CORE = { 'site-fort-amiel': 9.1, 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
   'site-vrouemonument': 30, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10, 'site-danie-theron-gedenksuil': 24.84 };
 const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
@@ -31,6 +31,7 @@ const built = new Map();      // id → { group, matrix }
 // ------------------------------------------------------------------ the landmarks
 // facts: what the replica is built from, with the source the viewer can open.
 export const MODELS = [
+  { id: 'site-fort-amiel', lng: 29.9215, lat: -27.7466, radius: 18, from: 1876, build: buildFortAmiel, title: 'Fort Amiel', title_af: 'Fort Amiel', facts: [['Photo-based exterior reconstruction: dimensions and compass orientation are approximate.', 'Foto-gebaseerde buitekantrekonstruksie: afmetings en kompasoriëntasie is benaderd.', 'https://newcastle.gov.za/venues/museum/']] },
   { id: 'site-danie-theron-gedenksuil', lng: 27.437186, lat: -26.451703, radius: 40, from: 1950 + 8/12, build: buildTheronMemorial,
     title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil',
     facts: [
@@ -703,6 +704,7 @@ export async function buildViewerModel(id) {
   if (LAAGERS[id]) return { T, ...buildLaager(LAAGERS[id]) };
   if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
   const m = MODELS.find(x => x.id === id);
+  if (id === 'site-fort-amiel' && m) return { T, ...buildFortAmiel({ viewer: true }) };
   if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
   if (id !== 'site-voortrekker-monument' || !m) return null;
   return { T, ...buildVTM({ interior: true, laagerR: laagerRadius(m) }) };
@@ -979,6 +981,109 @@ function buildTheronMemorial({ viewer = false } = {}) {
   site.add(mesh(box(1.05,.35,.65),joint,0,.175,2.1));
   inside.visible=false;beam.visible=false;
   return viewer?{group:root,parts:{building,inside,site,beam}}:root;
+}
+
+
+// Fort Amiel: exterior interpretation from the owner's photographs, not a measured survey.
+// Front faces +z. Roof ridge runs along x; walls join the two gable ends.
+function buildFortAmiel({ viewer = false } = {}) {
+  const root = new T.Group(), building = new T.Group(), site = new T.Group(), inside = new T.Group(), beam = new T.Group();
+  root.add(building, site, inside, beam); root.userData.site = site;
+  const random = rng(1876);
+  const mat = (color, extra={}) => new T.MeshStandardMaterial({color, roughness:.91, ...extra});
+  const white = mat('#e9e8df', {map: canvasTex('amiel-limewash',512,(g,S)=>{
+    speckle(g,S,'#f4f3ed',['#dcdcd3','#eeeeea','#ffffff','#e4e3da'],24000,.6,2.4,1876);
+    const rand=rng(78); for(let y=0;y<S;y+=22){g.fillStyle='rgba(110,105,91,.07)';g.fillRect(0,y,S,1);for(let x=(y%44?20:0);x<S;x+=48){g.fillRect(x,y,1,22);}}
+    for(let i=0;i<95;i++){g.fillStyle='rgba(105,104,88,.045)';g.fillRect(rand()*S,rand()*S,2+rand()*16,2+rand()*9);}
+  })});
+  const edge=mat('#e5e4dc'), dark=mat('#20221f'), timber=mat('#242522'), roof=mat('#888d90',{metalness:.28,roughness:.72});
+  const roofRib=mat('#a3a8aa',{metalness:.3,roughness:.76}), reveal=mat('#a6a49a'), interior=mat('#181a18'), sill=mat('#8b8170');
+  const W=9.1,D=5.4,H=3.65,R=2.15,Z=D/2;
+  function cube(g,ma,w,h,d,x,y,z){const o=mesh(box(w,h,d),ma,x,y,z,2);g.add(o);return o;}
+  function bar(g,ma,a,b,w=.10,d=w){const A=new T.Vector3(...a), B=new T.Vector3(...b), delta=B.clone().sub(A);const o=mesh(box(w,delta.length(),d),ma);o.position.copy(A).add(B).multiplyScalar(.5);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),delta.normalize());g.add(o);return o;}
+  // Wall geometry is genuinely interrupted by apertures, not opaque boxes covering the door.
+  function facade(z, holes) {
+    const xs=[-W/2,W/2], ys=[0,H];
+    for(const q of holes){xs.push(q.x-q.w/2,q.x+q.w/2);ys.push(q.y,q.y+q.h);}
+    xs.sort((a,b)=>a-b);ys.sort((a,b)=>a-b);
+    for(let i=0;i<xs.length-1;i++)for(let j=0;j<ys.length-1;j++){
+      const x=(xs[i]+xs[i+1])/2,y=(ys[j]+ys[j+1])/2;
+      if(xs[i+1]-xs[i]<.0001||ys[j+1]-ys[j]<.0001||holes.some(q=>Math.abs(x-q.x)<q.w/2&&y>q.y&&y<q.y+q.h))continue;
+      cube(building,white,xs[i+1]-xs[i],ys[j+1]-ys[j],.34,x,y,z);
+    }
+    for(const q of holes)cube(building,interior,q.w,q.h,.04,q.x,q.y+q.h/2,z-Math.sign(z)*.20);
+  }
+  const frontHoles=[{x:-2.36,y:0,w:1.15,h:2.9},{x:1.25,y:.91,w:1.02,h:1.25},...[-3.72,-.84,.18,2.65,3.77].map(x=>({x,y:1.53,w:.085,h:.28}))];
+  facade(Z-.17,frontHoles);
+  facade(-Z+.17,[-3.6,-2.1,-.6,.9,2.4,3.7].map(x=>({x,y:1.53,w:.085,h:.28})));
+  // Gable ends, with circular vents and recessed narrow openings.
+  for(const side of [-1,1]){
+    const x=side*(W/2-.17);
+    const shape=new T.Shape([new T.Vector2(-Z,0),new T.Vector2(Z,0),new T.Vector2(Z,H),new T.Vector2(0,H+R+.12),new T.Vector2(-Z,H)]);
+    const vent=new T.Path();vent.absarc(0,H+R*.59,.135,0,Math.PI*2,true);shape.holes.push(vent);
+    for(const z of [-1.72,-.55,.55,1.72]){const p=new T.Path();p.moveTo(z-.045,1.52);p.lineTo(z+.045,1.52);p.lineTo(z+.045,1.81);p.lineTo(z-.045,1.81);p.closePath();shape.holes.push(p);}
+    const geo=new T.ExtrudeGeometry(shape,{depth:.34,bevelEnabled:false});geo.rotateY(Math.PI/2);geo.translate(x-.17,0,0);building.add(mesh(geo,white));
+    for(const z of [-1.72,-.55,.55,1.72])cube(building,interior,.04,.29,.09,x-side*.19,1.665,z);
+    const disk=new T.Mesh(new T.CircleGeometry(.14,24),interior);disk.rotation.y=side*Math.PI/2;disk.position.set(x-side*.19,H+R*.59,0);building.add(disk);
+    for(const s of [-1,1])bar(building,edge,[side*(W/2-.08),H+.07,s*(Z+.02)],[side*(W/2-.08),H+R+.19,0],.18,.20);
+  }
+  // Front doorway and barred transom; black window frame and stone sill.
+  const f=Z+.025, dx=-2.36, wx=1.25;
+  for(const x of [dx-.57,dx+.57])cube(building,timber,.095,2.9,.12,x,1.45,f);
+  cube(building,timber,1.15,.11,.12,dx,2.13,f);cube(building,timber,1.15,.11,.12,dx,2.88,f);
+  for(let i=0;i<8;i++)cube(building,dark,.055,.70,.10,dx-.48+i*.137,2.50,f+.018);
+  for(const x of [wx-.51,wx+.51])cube(building,dark,.075,1.25,.09,x,1.535,f);
+  for(const y of [.91,1.52,2.16])cube(building,dark,1.02,.07,.09,wx,y,f);
+  for(let i=0;i<5;i++)cube(building,dark,.045,1.2,.10,wx-.40+i*.20,1.535,f+.014);
+  cube(building,sill,1.14,.10,.31,wx,.85,Z+.09);
+  cube(building,sill,1.26,.10,1.25,dx,.05,Z+.55);
+  // Galvanised corrugated sheets: ridge-to-eave ribs run down each slope.
+  const pitch=Math.atan2(R,Z), slope=Math.hypot(Z+.16,R+.12);
+  for(const s of [-1,1]){
+    const panel=cube(building,roof,W-.30,.065,slope,0,H+R/2,s*Z/2);panel.rotation.x=s*pitch;
+    for(let x=-W/2+.23;x<W/2-.20;x+=.115)bar(building,roofRib,[x,H+R+.045,0],[x,H-.08,s*(Z+.15)],.026,.026);
+  }
+  bar(building,roofRib,[-W/2+.13,H+R+.07,0],[W/2-.13,H+R+.07,0],.10,.10);
+  // Black timber lookout: open square railings, exposed joists and diagonal braces.
+  const px=.20, deckY=H+R+.78, ax=1.38, az=1.10;
+  for(let i=0;i<13;i++)cube(building,timber,.21,.10,2.34,px-1.26+i*.21,deckY,0);
+  for(const x of [px-1.02,px+1.02])for(const z of [-.82,.82]){
+    const base=H+R*(1-Math.abs(z)/Z)-.10;
+    bar(building,timber,[x,base,z],[x,deckY+.04,z],.19,.19);
+    bar(building,timber,[x,base+.15,z],[x+(x<px?-.42:.42),deckY-.10,z],.12,.12);
+    bar(building,timber,[x,base+.20,z],[x,deckY-.09,z+Math.sign(z)*.48],.12,.12);
+  }
+  for(let i=0;i<6;i++){const x=px-1.35+i*.54;bar(building,timber,[x,deckY-.13,-1.53],[x,deckY-.13,1.53],.13,.15);}
+  for(const z of [-az,az])bar(building,timber,[px-1.68,deckY-.24,z],[px+1.68,deckY-.24,z],.16,.17);
+  const top=deckY+1.10,mid=deckY+.48;
+  for(const z of [-az,az]){
+    for(const x of [px-ax,px,px+ax])bar(building,timber,[x,deckY,z],[x,top,z],.085);
+    bar(building,timber,[px-ax,top,z],[px+ax,top,z],.085);
+    bar(building,timber,[px-ax,mid,z],[px+ax,mid,z],.065);
+    for(const s of [-1,1])bar(building,timber,[px+s*ax,deckY+.09,z],[px,mid,z],.065);
+  }
+  for(const x of [px-ax,px+ax]){
+    bar(building,timber,[x,top,-az],[x,top,az],.085);
+    bar(building,timber,[x,mid,-az],[x,mid,az],.065);
+    bar(building,timber,[x,deckY,0],[x,top,0],.075);
+    for(const s of [-1,1])bar(building,timber,[x,deckY+.04,s*az],[x,mid,0],.065);
+  }
+  // External ladder follows the photographed front roof slope to the deck.
+  const lx=px+.73, a=[lx,H+.16,Z-.04], b=[lx,deckY+.34,az-.03];
+  for(const s of [-1,1])bar(building,timber,[a[0]+s*.23,a[1],a[2]],[b[0]+s*.23,b[1],b[2]],.09,.10);
+  for(let i=0;i<10;i++){const t=.045+i*.095,y=a[1]+(b[1]-a[1])*t,z=a[2]+(b[2]-a[2])*t;bar(building,timber,[lx-.25,y,z],[lx+.25,y,z],.07,.08);}
+  // Individually shaped, irregular dry-stone masonry, adjoining the gable ends.
+  const stoneMats=['#6b5140','#8b6c50','#a0876b','#665b4d','#4e4539','#907d65','#78634b'].map(c=>mat(c));
+  const stoneGeos=Array.from({length:7},(_,k)=>{const g=new T.IcosahedronGeometry(1,1);const p=g.attributes.position;const rand=rng(500+k);for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i);const f=.87+.13*Math.sin(x*11+y*7+z*13+k);p.setXYZ(i,x*f,y*f,z*f);}g.computeVertexNormals();return g;});
+  function wall(x0,z0,x1,z1,height=1.20){
+    const len=Math.hypot(x1-x0,z1-z0),angle=Math.atan2(z1-z0,x1-x0),rows=4;
+    for(let row=0;row<rows;row++){let along=-.15*(row%2);while(along<len){const w=.36+random()*.30,at=Math.min(len-.12,Math.max(.12,along+w/2));const rock=new T.Mesh(stoneGeos[Math.floor(random()*7)],stoneMats[Math.floor(random()*7)]);rock.scale.set(w*.68,height/rows*.70,.29+random()*.08);rock.position.set(x0+Math.cos(angle)*at,(row+.5)*height/rows+(random()-.5)*.05,z0+Math.sin(angle)*at);rock.rotation.set((random()-.5)*.28,-angle+(random()-.5)*.45,(random()-.5)*.22);site.add(rock);along+=w*.88;}}
+  }
+  wall(-W/2,0,-14,0);wall(W/2,0,13,0);
+  const grass=mat('#777b4f',{map:canvasTex('amiel-grass',256,(g,S)=>speckle(g,S,'#b7b28a',['#8f925f','#a3a06b','#c4bb91','#777c50'],10000,.6,2,71))});
+  cube(site,grass,31,.10,15,0,-.045,0);
+  inside.visible=false;beam.visible=false;
+  return viewer ? {group:root,parts:{building,inside,site,beam}} : root;
 }
 
 // ------------------------------------------------------------------ Fort Harlech blockhouse

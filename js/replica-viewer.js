@@ -3,9 +3,10 @@
 // grounds on or off, a cut-away section of the interior, the sunbeam of 16 December, and numbered features with
 // their sources. Nothing moves by itself (D19): the camera only moves when the viewer drags, scrolls or presses.
 
-import { buildViewerModel } from './replicas.js?v=20261210-theron-ribbon-2';
+import { buildViewerModel } from './replicas.js?v=20261211-fort-amiel-3d';
 
 const VIEWERS = {
+  'site-fort-amiel': { title: 'Fort Amiel', title_af: 'Fort Amiel', exteriorOnly: true, cleanModel: true, note: 'Photo-based exterior reconstruction of the whitewashed guard building and rooftop lookout, corrugated roof, ladder and adjoining dry-stone walls. Dimensions and orientation are approximate; unseen rear details are interpreted.', note_af: 'Foto-gebaseerde buitekantrekonstruksie van die witgekalkte waggebou en uitkykplatform, sinkdak, leer en aangrensende droëklipmure. Afmetings en oriëntasie is benaderd; onsigbare agterkantbesonderhede is vertolk.', sources: [['Fort Amiel Museum', 'https://newcastle.gov.za/venues/museum/']], hotspots: [] },
   'site-danie-theron-gedenksuil': {
     title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil', exteriorOnly: true,
     note: 'Interpretive exterior reconstruction. Published dimensions with the folded copper ribbon, offset columns and raised lettering reconstructed from three supplied photographs. Exact metal dimensions, compass orientation and base remain approximate.',
@@ -142,6 +143,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
     </aside>`;
   document.body.append(el);
   if (cfg.laager || cfg.exteriorOnly) for (const v of ['section', 'sun']) el.querySelector(`[data-v="${v}"]`)?.remove();
+  if (cfg.cleanModel) { el.querySelector('[data-v="labels"]')?.remove(); el.querySelector('.rv-list')?.setAttribute('hidden',''); el.querySelector('.rv-side')?.setAttribute('hidden',''); el.style.gridTemplateColumns = 'minmax(0, 1fr)'; }
   const stage = el.querySelector('.rv-stage'), pins = el.querySelector('.rv-pins'), list = el.querySelector('.rv-list'), info = el.querySelector('.rv-info');
   const state = { section: false, sun: false, grounds: true, labels: true, sel: null };
   open = { el, dispose: () => {} };
@@ -188,7 +190,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
 
   // ---- camera and orbit (drag to turn, scroll or pinch to zoom, shift/right-drag or two fingers to move)
   const cam = new T.PerspectiveCamera(38, 1, 0.5, 2000);
-  const home = cfg.exteriorOnly ? { theta: 0.72, phi: 1.47, r: 42, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
+  const home = cfg.cleanModel ? { theta: -0.58, phi: 1.23, r: 31, target: new T.Vector3(0,3.0,0) } : cfg.exteriorOnly ? { theta: 0.72, phi: 1.47, r: 42, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
   const o = { theta: home.theta, phi: home.phi, r: home.r, target: home.target.clone() };
   const place = () => {
     o.phi = Math.min(Math.max(o.phi, 0.08), 1.56); o.r = Math.min(Math.max(o.r, 8), 420);
@@ -196,8 +198,8 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
     cam.lookAt(o.target); need();
   };
   const views = {
-    front: cfg.exteriorOnly ? { theta: 0, phi: 1.48, r: 42, target: [0,12.4,0] } : { theta: Math.PI, phi: 1.42, r: 100, target: [0, 17, 0] },
-    aerial: cfg.exteriorOnly ? { theta: 0.72, phi: 0.72, r: 48, target: [0,12.4,0] } : { theta: Math.PI + 0.7, phi: 0.55, r: 190, target: [0, 6, 0] },
+    front: cfg.cleanModel ? { theta: 0, phi: 1.42, r: 24, target: [0,3.0,0] } : cfg.exteriorOnly ? { theta: 0, phi: 1.48, r: 42, target: [0,12.4,0] } : { theta: Math.PI, phi: 1.42, r: 100, target: [0, 17, 0] },
+    aerial: cfg.cleanModel ? { theta: -0.65, phi: 0.62, r: 38, target: [0,2.4,0] } : cfg.exteriorOnly ? { theta: 0.72, phi: 0.72, r: 48, target: [0,12.4,0] } : { theta: Math.PI + 0.7, phi: 0.55, r: 190, target: [0, 6, 0] },
     section: { theta: Math.PI / 2 - 0.35, phi: 1.32, r: 82, target: [0, 18, 0] },
   };
   const go = (v) => { o.theta = v.theta; o.phi = v.phi; o.r = v.r; o.target.set(...v.target); place(); };
