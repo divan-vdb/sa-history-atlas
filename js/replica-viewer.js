@@ -4,7 +4,7 @@ import { infoClose } from './info-close.js';
 // grounds on or off, a cut-away section of the interior, the sunbeam of 16 December, and numbered features with
 // their sources. Nothing moves by itself (D19): the camera only moves when the viewer drags, scrolls or presses.
 
-import { buildViewerModel } from './replicas.js?v=sn-plaque2';
+import { buildViewerModel } from './replicas.js?v=sn-silver57';
 
 const VIEWERS = {
  'site-slagtersnek-monument':{title:'Slagtersnek Monument',title_af:'Slagtersnek-monument',exteriorOnly:true,cleanModel:true,note:'Photo-based reconstruction; estimated dimensions and fence layout.',note_af:'Foto-gebaseerde rekonstruksie; benaderde afmetings en heininguitleg.',sources:[['Karoo Heartland','https://www.karooheartland.com/listings/slagtersnek-monument/']],hotspots:[]},
