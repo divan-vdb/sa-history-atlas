@@ -21,6 +21,10 @@ const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
   if (!map) return 1;
   const mPerPx = 78271.517 * Math.cos(model.lat * Math.PI / 180) / 2 ** map.getZoom();
+  if (model.id === lighthouseId) {
+    const height = Math.min(174, 52 * 2 ** ((map.getZoom()-5)/7));
+    return Math.max(1, height * mPerPx / 33);
+  }
   return Math.min(CAP[model.id] ?? MAX_SCALE, Math.max(1, MIN_PX * mPerPx / (CORE[model.id] ?? 50)));
 }
 let T = null;                 // three.js, once loaded
@@ -30,7 +34,15 @@ const built = new Map();      // id → { group, matrix }
 
 // ------------------------------------------------------------------ the landmarks
 // facts: what the replica is built from, with the source the viewer can open.
+import { mapTower } from './slangkop.js';
+const lighthouseId = 'Q7538646';
+let riseStart = null;
 export const MODELS = [
+  {id:lighthouseId,lng:18.31926,lat:-34.14849,radius:6,from:1919,build:()=>mapTower(T),
+   title:'Slangkop Lighthouse',title_af:'Slangkop-vuurtoring',
+   facts:[['33 m tower, commissioned on 4 March 1919. Tilted for legibility on flat maps.',
+   'Toring van 33 m, op 4 Maart 1919 in gebruik geneem. Skuins vertoon op plat kaarte.',
+   'https://lighthousessouthafrica.com/uploads/1/3/7/1/137110215/slangkop_point_lighthouse.pdf']]},
   {id:'site-slagtersnek-monument',lng:25.81,lat:-32.74,radius:9,from:1916+68/366,build:buildSlagtersnek,title:'Slagtersnek Monument',title_af:'Slagtersnek-monument',facts:[['Photo-based reconstruction; dimensions and position approximate.','Foto-gebaseerde rekonstruksie; afmetings en ligging benaderd.','https://www.karooheartland.com/listings/slagtersnek-monument/']]},
   { id: 'site-fort-amiel', lng: 29.9215, lat: -27.7466, radius: 18, from: 1876, build: buildFortAmiel, title: 'Fort Amiel', title_af: 'Fort Amiel', facts: [['Photo-based exterior reconstruction: dimensions and compass orientation are approximate.', 'Foto-gebaseerde buitekantrekonstruksie: afmetings en kompasoriëntasie is benaderd.', 'https://newcastle.gov.za/venues/museum/']] },
   { id: 'site-danie-theron-gedenksuil', lng: 27.437186, lat: -26.451703, radius: 40, from: 1950 + 8/12, build: buildTheronMemorial,
@@ -1225,10 +1237,10 @@ function matrixFor(model) {
 }
 
 function visibleModels() {
-  if (!map || map.getZoom() < MIN_ZOOM) return [];
+  if (!map) return [];
   const b = map.getBounds();
   const pad = 0.02;
-  return MODELS.filter(m => (m.from == null || getTime() >= m.from) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
+  return MODELS.filter(m => (m.id === lighthouseId || map.getZoom() >= MIN_ZOOM) && (m.from == null || getTime() >= m.from) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
 }
 
 const layer = {
@@ -1256,9 +1268,25 @@ const layer = {
         built.set(model.id, b);
       }
       if (!b.scene) continue;
-      const f = enlarge(model);
+      let f = enlarge(model);
+      let placement = b.matrix;
+      if (model.id === lighthouseId) {
+        const now = performance.now();
+        riseStart ??= now;
+        const u = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : Math.min(1,(now-riseStart)/760);
+        if (u < 1) {
+          f *= Math.max(.001,1 + 2.4*(u-1)**3 + 1.4*(u-1)**2);
+          map.triggerRepaint();
+        }
+        // Rotate about the footing. Return to vertical at an oblique camera pitch.
+        const tilt = Math.max(0,65-map.getPitch())*Math.PI/180;
+        const bearing = map.getBearing()*Math.PI/180;
+        placement = b.matrix.clone().multiply(new T.Matrix4().makeRotationY(bearing))
+          .multiply(new T.Matrix4().makeRotationX(-tilt))
+          .multiply(new T.Matrix4().makeRotationY(-bearing+.25));
+      }
       if (b.site) b.site.visible = f < 2.5;          // the grounds (laager, terraces) only near true scale
-      this.camera.projectionMatrix = mvp.clone().multiply(b.matrix).multiply(new T.Matrix4().makeScale(f, f, f));
+      this.camera.projectionMatrix = mvp.clone().multiply(placement).multiply(new T.Matrix4().makeScale(f, f, f));
       this.renderer.render(b.scene, this.camera);
     }
   },
@@ -1306,7 +1334,7 @@ export function initReplicas(m, stage, { t, getLang, getT } = {}) {
   const relabel = () => { chip.querySelector('.rc-label').textContent = tt('replica.label', 'Replica (illustration):'); chip.querySelector('.rc-how').textContent = tt('replica.how_short', 'How it\'s made'); };
   relabel();
   chip.querySelector('.rc-how').addEventListener('click', () => { pop.hidden = !pop.hidden; chip.querySelector('.rc-how').setAttribute('aria-expanded', String(!pop.hidden)); if (!pop.hidden) renderPop(); });
-  const tick = () => { ensure(); updateChip(); };
+  const tick = () => { if (getTime() < 1919) riseStart = null; ensure(); updateChip(); };
   map.on('moveend', tick); map.on('zoomend', tick);
   tick();
   return { relabel: (l) => { lang = l; relabel(); updateChip(); }, refresh: () => { tick(); map.triggerRepaint(); } };
