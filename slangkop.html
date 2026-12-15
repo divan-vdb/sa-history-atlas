@@ -1,0 +1,60 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Slangkop · Kommetjie</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf7ee;color:#173744;font:16px/1.58 system-ui;display:grid;grid-template-columns:55% 45%}main{height:100dvh;position:sticky;top:0;background:radial-gradient(ellipse at 45% 42%,#527a89,#112d40 84%)}canvas{width:100%;height:100%;touch-action:none;cursor:grab}aside{padding:6vw 5vw}nav,footer{position:absolute;left:0;width:100%;text-align:center;bottom:2%;color:#d8e6ea;font-size:12px}footer{top:2%;bottom:auto;letter-spacing:.12em}button{font:inherit;border:1px solid #ffffff60;border-radius:24px;background:#133042;color:white;padding:7px 13px;cursor:pointer}button:hover,button.active{background:#f1d6a2;color:#133042}aside button{float:right;font-size:12px}h1,h2{font:normal clamp(42px,5vw,84px)/1 Georgia;margin:24px 0}h2{font-size:29px}b,small,a{color:#256460}small{font-weight:bold;letter-spacing:.14em;font-size:11px}section{border-block:1px solid #c1c9be;padding:15px 0;margin:25px 0;color:#865321;font-weight:600}a{display:block}p{margin:12px 0} @media(max-width:760px){body{display:block}main{height:68dvh;position:relative}aside{padding:28px}nav button{padding:6px 9px}}
+</style>
+<main><canvas></canvas><footer></footer><nav></nav></main><aside></aside>
+<script type=module>
+import * as T from './vendor/three/three.min.mjs'
+import {build} from './js/slangkop.js'
+const q=s=>document.querySelector(s),canvas=q('canvas')
+let af=location.hash==='#af',mode=0,night=false
+function labels(){
+ document.documentElement.lang=af?'af':'en'
+ q('footer').textContent=af?'SLEEP OM TE DRAAI  ·  ROL OM TE ZOEM':'DRAG TO ORBIT  ·  SCROLL TO ZOOM'
+ q('nav').innerHTML=(af?['Toring','Lantaarn','Ingang',night?'Dag':'Nag']:['Tower','Lantern','Entrance',night?'Day':'Night']).map((v,i)=>'<button class="'+(i===mode?'active':'')+'">'+v+'</button>').join(' ')
+ q('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{if(i===3){night=!night;start=performance.now()}else{mode=i;reset()}labels();draw()})
+ q('aside').innerHTML='<button>'+(af?'EN':'AF')+'</button><small>KOMMETJIE &nbsp; / &nbsp; '+(af?'WES-KAAP':'WESTERN CAPE')+'</small>'+(af?
+ `<h1>Slangkop-<br>vuurtoring</h1>Die jaartal bokant die deur is 1914. Waarom het die vuurtoring eers vyf jaar later amptelik in werking getree?
+ <section>33 m &nbsp; · &nbsp; 272 gietysterplate &nbsp; · &nbsp; 139 trappe</section>
+ <h2>Van Birmingham tot by die see</h2>
+ <p>Ná skeepsrampe langs die Kaapse Skiereiland het ’n kommissie wat die Kaapse goewerneur, sir Walter Francis Hely-Hutchinson, in 1906 aangestel het, die plan vir ’n lig by Slangkoppunt goedgekeur.</p>
+ <p><b>1913–1914</b> &nbsp; Chance Brothers van Birmingham het die kontrak gekry en die toring, lens en toerusting vervaardig. Werkers het die plate, elk sowat 500 kg, op die terrein aan mekaar vasgebout.</p>
+ <p><b>19 Julie 1917</b> &nbsp; Die Eerste Wêreldoorlog het die opening vertraag. Die bemanning van HMS <i>Himalaya</i> het die vuurtoring reeds in die skeepsjoernaal aangeteken.</p>
+ <p><b>4 Maart 1919</b> &nbsp; Suid-Afrika se hoogste gietystervuurtoring is amptelik in gebruik geneem.</p>
+ <p><b>1936–1979</b> &nbsp; ’n Elektriese lamp van 4 kW het die oliebranders in 1936 vervang. Die ligtoestel is in 1974 vervang en in 1979 ten volle geoutomatiseer.</p>
+ <h2>Waar kom die naam vandaan?</h2>Die toring is vernoem na Slangkop, die heuwel agter die vuurtoring. Die naam kan letterlik na ’n slang se kop verwys. Die bronne noem geen individuele naamgewer nie.
+ <h2>Vier wit flitse</h2>Die wentelende eersteordelens lewer vier wit flitse elke 30 sekondes. Kies Nag om die ritme te sien. Die lig is sowat 40–41 m bo die see. Die gepubliseerde ligsterkte is vyf miljoen candela en die nominale reikafstand 30 seemyl (55,6 km).
+ <p>Transnet National Ports Authority se eenheid vir vuurtorings en navigasiestelsels bestuur die stasie. Die wenteltrap het vyf rusplekke. Die model toon die buitekant. Afmetings buiten die hoogte is uit foto’s beraam.</p><h2>Bronne</h2>`:
+ `<h1>Slangkop<br>Lighthouse</h1>The date above the door reads 1914. Why did the lighthouse officially enter service five years later?
+ <section>33 m &nbsp; · &nbsp; 272 iron plates &nbsp; · &nbsp; 139 steps</section>
+ <h2>From Birmingham to the Cape</h2>
+ <p>After a series of wrecks along the Cape Peninsula, a commission appointed in 1906 by Cape governor Sir Walter Francis Hely-Hutchinson approved a light at Slangkop Point.</p>
+ <p><b>1913–1914</b> &nbsp; Chance Brothers of Birmingham won the contract and manufactured the tower, lens and equipment. On the shore at Kommetjie, workers bolted together iron sections weighing roughly half a tonne each.</p>
+ <p><b>19 July 1917</b> &nbsp; The First World War delayed the opening. The crew of HMS <i>Himalaya</i> recorded a sighting of the lighthouse in the ship’s log well before its formal commissioning.</p>
+ <p><b>4 March 1919</b> &nbsp; South Africa’s tallest cast-iron lighthouse officially entered service.</p>
+ <p><b>1936–1979</b> &nbsp; A 4 kW electric lamp replaced the oil burners in 1936. The lighting equipment was replaced in 1974 and fully automated in 1979.</p>
+ <h2>Who named Slangkop?</h2>The lighthouse took its name from the hill behind it. In Afrikaans, <i>slang</i> means snake and <i>kop</i> can mean head or hill. The sources give no individual credit for naming the hill.
+ <h2>Four white flashes</h2>The revolving first-order optic produces four white flashes every 30 seconds. Select Night to see the rhythm. The light sits about 40–41 m above the sea. Published figures give an intensity of five million candela and a nominal range of 30 nautical miles (55.6 km).
+ <p>Transnet National Ports Authority oversees the station through its Lighthouse and Navigational Systems unit. The spiral stair has five landings. This exterior model uses photographic estimates for dimensions other than tower height.</p><h2>Sources</h2>`)+
+ '<a href="https://www.kommetjie.org/slankop-lighthouse">Kommetjie · KRRA ↗</a><a href="https://publishedetenders.blob.core.windows.net/publishedetenderscontainer/81539/RFP%20Advert%20%20Lighthouses.pdf">Transnet · LNS ↗</a><a href="https://chanceht.org/lighthouse/slangkoppunt-slangkop-point/">Chance Heritage Trust ↗</a><a href="https://lighthousessouthafrica.com/uploads/1/3/7/1/137110215/slangkop_point_lighthouse.pdf">Lighthouses South Africa · Slangkop Point ↗</a>'
+ q('aside button').onclick=()=>{af=!af;labels()}
+}
+labels()
+const scene=new T.Scene(),cam=new T.OrthographicCamera(),renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true}),tower=build(T),sun=new T.DirectionalLight(0xfff1d8,2.3),sky=new T.HemisphereLight(0xeaf5ff,0xa9adaf,1.7),lamp=new T.PointLight(0xffefd0,0,7)
+sun.position.set(5,6,4);lamp.position.y=28.9;scene.add(tower,sun,sky,lamp)
+let angle,tilt,y,span,start=0,flash=false
+function reset(){angle=[-.32,-.48,.27][mode];tilt=[.08,.12,.18][mode];y=[16.5,28.3,2.42][mode];span=[38.8,11.2,7.2][mode]}
+function draw(){
+ let w=canvas.clientWidth,h=canvas.clientHeight,v=Math.max(span,[9,6,9][mode]*h/w*span/[38.8,11.2,7.2][mode])/2
+ Object.assign(cam,{left:-v*w/h,right:v*w/h,top:v,bottom:-v,near:.1,far:200});cam.updateProjectionMatrix()
+ cam.position.set(Math.sin(angle)*Math.cos(tilt)*60,y+60*Math.sin(tilt),60*Math.cos(angle)*Math.cos(tilt));cam.lookAt(0,y,0)
+ sky.intensity=night?.44:1.68;sun.intensity=night?.38:2.21;lamp.intensity=night&&flash?19:0
+ tower.children.forEach(m=>{if(m.material.color.getHex()===0x83bac3)m.material.emissive.setHex(lamp.intensity?0xfff4d2:0)})
+ canvas.style.background=night?'radial-gradient(#18334d,#030d1e)':'none';renderer.render(scene,cam)
+}
+setInterval(()=>{if(night){let t=(performance.now()-start)%30000,f=t<14000&&t%4500<600;if(f!==flash){flash=f;draw()}}},40)
+canvas.onpointerdown=e=>canvas.setPointerCapture(e.pointerId)
+canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId)){angle-=e.movementX*.009;tilt=T.MathUtils.clamp(tilt+e.movementY*.007,-1.45,1.45);draw()}}
+canvas.onwheel=e=>{e.preventDefault();span=T.MathUtils.clamp(span*Math.exp(.001*e.deltaY),2,55);draw()}
+reset();window.onresize=()=>{renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);draw()};onresize()
+</script></html>
