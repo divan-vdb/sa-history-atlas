@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-15",
   "sources": "sources.json",
   "files": [
     "events-00-deep-past.json",
@@ -22,6 +22,7 @@
     "offices.json",
     "symbols.json",
     "claims.json",
-    "routes.json"
+    "routes.json",
+    "korana.json"
   ]
 }
