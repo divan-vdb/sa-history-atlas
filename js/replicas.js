@@ -1393,7 +1393,7 @@ function buildSlagtersnek({viewer=false}={}) {
    y+=h;
  }
  for(const [w,h] of [[1.30,.30],[1.12,.30]]){B(building,pale,w,h,w,0,y+h/2,0);y+=h;}
- const plinthY=y;B(building,black,.94,.30,.94,0,y+.15,0);y+=.30;
+ const plinthY=y;B(building,black,.94,.49,.94,0,y+.245,0);y+=.49;
  const shaftY=y;B(building,black,.72,1.12,.72,0,y+.56,0);y+=1.12;
  frustum(building,pale,.74,.91,.075,y);y+=.075;
  B(building,grey,.91,.12,.91,0,y+.06,0);y+=.12;
@@ -1409,14 +1409,62 @@ function buildSlagtersnek({viewer=false}={}) {
    const o=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshStandardMaterial({map:t,transparent:true,depthWrite:false,roughness:.65}));o.position.set(0,cy,z);building.add(o);
  }
  inscription('sn-shaft',['TER GEDAGTENIS','AAN','FREDERICK BEZUIDENHOUT','GESNEUWEL TE','BAVIAANSRIVIER 10.10.1815','JAN BEZUIDENHOUT','GESNEUWEL 29.11.1815','EN','HENDRIK PRINSLOO 32 JAAR','STEPHANUS BOTHMA 42','ABRAHAM C. BOTHMA 28','CORNELIS FABER 59','THEUNIS DE KLERK 29'],.68,1.06,.362,shaftY+.56);
- inscription('sn-base',['ALHIER GERIG OP 9 MAART 1816','IN VERBAND MET DIE','SLAGTERSNEK — GESKIEDENIS'],.89,.26,.472,plinthY+.15);
+ // Lettered stone and fence sign require one full image, independent of world-scale stone UVs.
+ function plaque(parent,key,w,h,x,y,z,lines,serif){
+   const texture=canvasTex(key,1536,(g,S)=>{
+     const H=Math.round(S*h/w);
+     g.canvas.height=H;
+     const noise=rng(1816);
+     g.fillStyle=serif?'#191a20':'#161215';g.fillRect(0,0,S,H);
+     for(let i=0;i<85000;i++){
+       g.fillStyle=noise()<.5?'rgba(224,223,219,.11)':'rgba(0,0,0,.28)';
+       g.fillRect(noise()*S,noise()*H,1+noise()*3,1+noise()*3);
+     }
+     g.font=serif?'bold 160px Georgia, "Times New Roman", serif':'120px "Arial Narrow", Arial, "DejaVu Sans", sans-serif';
+     g.textAlign='left';g.textBaseline='alphabetic';
+     for(const [line,centre,width,height] of lines){
+       const glyphs=Array.from(line),gap=serif?7:4;
+       const advance=glyphs.map(ch=>g.measureText(ch).width);
+       const total=advance.reduce((a,b)=>a+b,0)+gap*(glyphs.length-1);
+       const cap=g.measureText('H').actualBoundingBoxAscent || (serif?110:84);
+       g.save();g.translate(S*(1-width)/2,H*(centre+height/2));
+       g.scale(S*width/total,H*height/cap);
+       for(let i=0;i<glyphs.length;i++){
+         g.fillStyle='#060609';g.fillText(glyphs[i],2,3);
+         g.fillStyle=serif?'#e2e4e6':'#d8d2cd';g.fillText(glyphs[i],0,0);
+         g.translate(advance[i]+gap,0);
+       }
+       g.restore();
+     }
+   });
+   texture.wrapS=texture.wrapT=T.ClampToEdgeWrapping;
+   const face=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:texture,toneMapped:false}));
+   face.name=key;face.position.set(x,y,z);parent.add(face);
+ }
+ plaque(building,'sn-base',.938,.488,0,plinthY+.245,.471,[
+   ['ALHIER GERIG OP 9 MAART 1816.',.20,.94,.122],
+   ['IN VERBAND MET DIE',.47,.59,.109],
+   ['SLAGTERSNEK — GESKIEDENIS',.735,.92,.115]
+ ],false);
  const earth=mat('#b7aa7c',{map:grain('sn-veld','#b3a578',['#877c53','#d0bd87','#9b9b68'])});
  B(site,earth,12,.08,10,0,-.04,0);
  function fence(a,b){const dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),N=Math.ceil(len/.22);for(let i=0;i<=N;i++){let t=i/N,x=a[0]+dx*t,z=a[1]+dz*t;rod(site,i%5===0?rust:iron,[x,.04,z],[x,1.02,z],i%5===0?.022:.010);}for(const y of [.22,.79])rod(site,iron,[a[0],y,a[1]],[b[0],y,b[1]],.012);}
  fence([-5,-4],[5,-4]);fence([-5,-4],[-5,4]);fence([5,-4],[5,4]);fence([-5,4],[-2,4]);fence([-.95,4],[5,4]);fence([-2,4],[-2.65,3.18]);
  for(const x of [-2,-.95])rod(site,rust,[x,0,4],[x,1.17,4],.03);
- const sign=canvasTex('sn-sign',512,(g,S)=>{g.fillStyle='#252629';g.fillRect(0,0,S,S);g.strokeStyle='#aaa9a0';g.lineWidth=18;g.strokeRect(12,12,S-24,S-24);g.fillStyle='#e3e0d4';g.textAlign='center';g.font='54px serif';g.fillText('SLAGTERSNEK',S/2,210,465);g.fillText('MONUMENT',S/2,330,465);});
- B(site,mat('#ffffff',{map:sign}),1.43,.66,.055,1.2,.69,4.035);
+ const silver=mat('#c5c9cc',{metalness:.23,roughness:.42});
+ const sx=1.2,sy=.60;
+ rod(site,iron,[.37,1.015,4],[2.10,1.015,4],.012);
+ B(site,silver,1.43,.74,.048,sx,sy,4.05);
+ for(const side of [-1,1]){
+   B(site,silver,1.43,.085,.025,sx,sy+side*.3275,4.082);
+   B(site,silver,.09,.57,.025,sx+side*.67,sy,4.082);
+   B(site,silver,.075,.09,.018,sx+side*.414,.999,4.048);
+   B(site,silver,.075,.016,.105,sx+side*.414,1.04,4.012);
+   B(site,silver,.075,.085,.016,sx+side*.414,1.003,3.969);
+ }
+ plaque(site,'sn-sign',1.25,.57,sx,sy,4.076,[
+   ['SLAGTERSNEK',.26,.865,.201],['MONUMENT',.734,.735,.20]
+ ],true);
  // Sparse grass tufts, instanced to keep the map lightweight.
  if(viewer){const geo=new T.ConeGeometry(.023,.26,3);const grass=new T.InstancedMesh(geo,mat('#a39b66'),380),o=new T.Object3D();for(let i=0;i<380;i++){let x=(rand()-.5)*11.5,z=(rand()-.5)*9.5;if(Math.abs(x)<1.3&&Math.abs(z)<1.3)x+=2.8;o.position.set(x,.09,z);o.rotation.set((rand()-.5)*.4,rand()*6,(rand()-.5)*.5);o.scale.set(.5+rand(),.45+rand(),.5+rand());o.updateMatrix();grass.setMatrixAt(i,o.matrix);}site.add(grass);}
  inside.visible=false;beam.visible=false;
