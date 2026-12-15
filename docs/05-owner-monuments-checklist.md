@@ -5,9 +5,9 @@ Audit date: 2026-12-15. Item numbers refer to the owner's supplied numbered list
 | Status | Count | Checklist numbers |
 |---|---:|---|
 | Existing map matches (some generic only) | 42 | 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 30, 31, 33, 35, 36, 42, 46, 47, 48, 52, 66, 67, 70, 71, 72, 78, 83, 97, 99, 117 |
-| New structured bilingual site records | 16 | 3, 5, 13, 29, 32, 37, 43, 44, 49, 50, 60, 62, 63, 79, 88, 106 |
+| New structured bilingual site records | 27 | 3, 5, 13, 25, 27, 29, 32, 34, 37, 38, 43, 44, 49, 50, 51, 53, 56, 57, 59, 60, 62, 63, 75, 76, 79, 88, 106 |
 | Partial match; distinct elements to verify | 2 | 87, 118 |
-| Pending independent source or precise location/identity verification | 60 | 23, 25, 27, 34, 38, 39, 40, 41, 45, 51, 53, 54, 55, 56, 57, 58, 59, 61, 64, 65, 68, 69, 73, 74, 75, 76, 77, 80, 81, 82, 84, 85, 86, 89, 90, 91, 92, 93, 94, 95, 96, 98, 100, 101, 102, 103, 104, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 119, 120 |
+| Pending independent source or precise location/identity verification | 49 | 23, 39, 40, 41, 45, 54, 55, 58, 61, 64, 65, 68, 69, 73, 74, 77, 80, 81, 82, 84, 85, 86, 89, 90, 91, 92, 93, 94, 95, 96, 98, 100, 101, 102, 103, 104, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 119, 120 |
 
 ## Chronology and identity notes
 - 3: Bathurst Toposcope 1968 (Bailey's Beacon 1859); not 1882.
@@ -28,3 +28,14 @@ Audit date: 2026-12-15. Item numbers refer to the owner's supplied numbered list
 
 ## Matching cautions
 Existing generic SAHO records can carry approximate or erroneous coordinates. Do not assume matched POIs are full historical dossiers or that their current locations/dates have been verified. Avoid name-only proximity matches between different objects at the same complex. Future promotion to structured sites must redirect/suppress the corresponding generic POI rather than add a second marker.
+
+## Continuation — 2026-12-15
+- 25: caravel replica displayed in the Maritime Museum in 1988; separate from the Post Office Tree; museum-level coordinates.
+- 27: unveiled 21 March 2005, not 2000; provincial heritage declaration 28 May 2021.
+- 34: unveiled 12 September 1997, not 2007 (Artefacts).
+- 38: installed March 2006; moved after 2019 consultation. Pin currently uses the documented original location, marked approximate; exact current position needs confirmation.
+- 53: erected 1934, relocated early 1960s, removed 9 April 2015; last public location mapped, not current storage.
+- 57: 1964 Company's Garden Smuts statue is distinct from the 1974 Slave Lodge statue.
+- 59: Hertzog statue relocated in 2013; current location mapped.
+- 75: inscription dates memorial to 1 December 1938.
+- 76: memorial opened in 2008; Artefacts lists an inconsistent 2001 date. SAHO reports the discovery of remains in 2003.
