@@ -140,7 +140,7 @@ function drawFocus(tv = lastT, pulse = false) {
     const color = COLORS[x.series];
     const st = x.story ? stories.get(x.story) : null;
     if (st) {
-      const located = st.steps.filter(s => s.loc);
+      const located = st.steps.filter(s => s.loc && (x.story !== 'story-great-trek' || dateStartT(s.date)>=x.t));
       const reached = located.filter(s => dateStartT(s.date) <= tv);
       const at = reached;
       if (at.length > 1) feats.push({ type: 'Feature', properties: { color }, geometry: { type: 'LineString', coordinates: at.map(s => s.loc) } });
