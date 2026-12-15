@@ -3764,5 +3764,118 @@
       "src-langeberg-ufs-olifantshoek",
       "src-langeberg-ditsong"
     ]
+  },
+  {
+    "id": "story-slagtersnek",
+    "title": "Slagtersnek, 1815–1916",
+    "title_af": "Slagtersnek, 1815–1916",
+    "summary": "A regional historical chronology based on the supplied Slagtersnek map. Approximate pins mark documented localities, not reconstructed tracks.",
+    "summary_af": "'n Streekhistoriese kronologie gegrond op die verskafte Slagtersnek-kaart. Benaderde merkers toon gedokumenteerde plekke, nie gerekonstrueerde roetes nie.",
+    "sources": [
+      "src-wiki-slachters-nek",
+      "src-slagtersnek-map",
+      "src-karooheartland-slagtersnek",
+      "src-esat-slagtersnek"
+    ],
+    "records": [
+      "evt-1815-slagtersnek",
+      "evt-1815-slagtersnek-standoff",
+      "site-slagtersnek-monument",
+      "evt-1916-slagtersnek-monument",
+      "per-hans-bezuidenhout"
+    ],
+    "cast": [
+      {
+        "name": "Hans Jan Bezuidenhout",
+        "role": "Rebellion leader",
+        "role_af": "Opstandleier",
+        "record": "per-hans-bezuidenhout"
+      },
+      {
+        "name": "Frederik Bezuidenhout",
+        "role": "His brother",
+        "role_af": "Sy broer",
+        "record": "per-frederik-bezuidenhout"
+      }
+    ],
+    "steps": [
+      {
+        "n": 1,
+        "date": "1815-10-10",
+        "title": "Baviaans River",
+        "title_af": "Baviaansrivier",
+        "text": "Frederik Bezuidenhout dies resisting arrest after a labour dispute and court summons. The historical regional map marks this locality near Glen Lynden; exact coordinates are uncertain.",
+        "text_af": "Frederik Bezuidenhout sterf tydens verset teen arrestasie ná 'n arbeidsgeskil en hofdagvaarding. Die historiese streekkaart toon dié plek naby Glen Lynden; presiese koördinate is onseker.",
+        "src": [
+          "src-wiki-slachters-nek",
+          "src-slagtersnek-map"
+        ]
+      },
+      {
+        "n": 2,
+        "date": "1815-11-18",
+        "title": "Slagtersnek",
+        "title_af": "Slagtersnek",
+        "text": "The rebellion collapses at the pass. The map distinguishes the pass from the subsequent execution site.",
+        "text_af": "Die opstand stort by die nek in duie. Die kaart onderskei die nek van die latere teregstellingsplek.",
+        "src": [
+          "src-wiki-slachters-nek",
+          "src-slagtersnek-map"
+        ],
+        "loc": [
+          25.828413,
+          -32.698262
+        ],
+        "record": "evt-1815-slagtersnek-standoff"
+      },
+      {
+        "n": 3,
+        "date": "1815-11-29",
+        "title": "Madoersdrif region",
+        "title_af": "Madoersdrif-streek",
+        "text": "Hans Jan Bezuidenhout dies resisting capture. The supplied historical map places the encounter in the Tarka region; exact coordinates remain uncertain.",
+        "text_af": "Hans Jan Bezuidenhout sterf tydens verset teen inhegtenisneming. Die verskafte historiese kaart plaas die voorval in die Tarka-streek; presiese koördinate bly onseker.",
+        "src": [
+          "src-wiki-slachters-nek",
+          "src-slagtersnek-map"
+        ],
+        "record": "per-hans-bezuidenhout"
+      },
+      {
+        "n": 4,
+        "date": "1816-03-09",
+        "title": "Van Aardtspos",
+        "title_af": "Van Aardtspos",
+        "text": "Five convicted rebels are executed at Van Aardtspos, south of today's Cookhouse.",
+        "text_af": "Vyf veroordeelde rebelle word by Van Aardtspos, suid van die huidige Cookhouse, tereggestel.",
+        "src": [
+          "src-wiki-slachters-nek",
+          "src-karooheartland-slagtersnek",
+          "src-slagtersnek-map"
+        ],
+        "loc": [
+          25.81,
+          -32.74
+        ],
+        "record": "evt-1815-slagtersnek"
+      },
+      {
+        "n": 5,
+        "date": "1916-03-09",
+        "title": "Centenary monument",
+        "title_af": "Eeufeesmonument",
+        "text": "Slagtersnek Monument is unveiled at the execution site a century later.",
+        "text_af": "Die Slagtersnek-monument word 'n eeu later op die teregstellingsplek onthul.",
+        "src": [
+          "src-karooheartland-slagtersnek",
+          "src-esat-slagtersnek"
+        ],
+        "loc": [
+          25.81,
+          -32.74
+        ],
+        "record": "site-slagtersnek-monument"
+      }
+    ]
   }
 ]
