@@ -1000,3 +1000,25 @@ details.debate-box > summary b { font: 700 15px/1.25 var(--font-head); color: #f
 .inv-go { margin-left: auto; color: var(--gilt); }
 .inv-role { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; font-size: 12.5px; line-height: 1.4; color: var(--parch-dim); }
 .inv-card.open .inv-role, .inv-card.has-rec:hover .inv-role { -webkit-line-clamp: unset; }
+
+/* Local close controls, including the shared replica notes and map tips. */
+button.atlas-info-close {
+  position:absolute; top:3px; right:3px; z-index:2; pointer-events:auto;
+  display:grid; place-items:center; width:32px; height:32px; margin:0; padding:0;
+  border:1px solid transparent; border-radius:50%; background:transparent;
+  color:inherit; font:normal 23px/1 system-ui,sans-serif; cursor:pointer;
+}
+button.atlas-info-close:hover { background:rgba(164,64,55,.17); border-color:currentColor; }
+button.atlas-info-close:focus-visible { outline:2px solid currentColor; outline-offset:-3px; }
+.replica-pop .rc-heading {
+  position:sticky; top:-14px; z-index:1; background:#f8f3f2;
+  margin:-14px -16px 6px; padding:13px 44px 9px 16px; min-height:40px;
+}
+.replica-pop .rc-heading h4 { margin:0; }
+.atlas-tip .maplibregl-popup-content, .callout .callout-plate,
+.rv-info, .rv-help, .rv-how[open] { padding-right:41px; min-height:39px; }
+.atlas-tip .maplibregl-popup-content { pointer-events:auto; }
+.rv-info, .rv-how { position:relative; }
+.rv-help { max-width:calc(100% - 20px); padding-block:10px; }
+.rv-how[open] summary { min-height:34px; }
+.rv-how .atlas-info-close { top:0; }
