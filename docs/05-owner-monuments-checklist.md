@@ -4,10 +4,10 @@ Audit date: 2026-12-15. Item numbers refer to the owner's supplied numbered list
 
 | Status | Count | Checklist numbers |
 |---|---:|---|
-| Existing map matches (some generic only) | 42 | 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 30, 31, 33, 35, 36, 42, 46, 47, 48, 52, 66, 67, 70, 71, 72, 78, 83, 97, 99, 117 |
-| New structured bilingual site records | 27 | 3, 5, 13, 25, 27, 29, 32, 34, 37, 38, 43, 44, 49, 50, 51, 53, 56, 57, 59, 60, 62, 63, 75, 76, 79, 88, 106 |
-| Partial match; distinct elements to verify | 2 | 87, 118 |
-| Pending independent source or precise location/identity verification | 49 | 23, 39, 40, 41, 45, 54, 55, 58, 61, 64, 65, 68, 69, 73, 74, 77, 80, 81, 82, 84, 85, 86, 89, 90, 91, 92, 93, 94, 95, 96, 98, 100, 101, 102, 103, 104, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 119, 120 |
+| Existing map matches (some generic only) | 43 | 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 30, 31, 33, 35, 36, 42, 46, 47, 48, 52, 66, 67, 70, 71, 72, 78, 83, 87, 97, 99, 117 |
+| New structured bilingual site records | 37 | 3, 5, 13, 23, 25, 27, 29, 32, 34, 37, 38, 39, 40, 43, 44, 45, 49, 50, 51, 53, 54, 55, 56, 57, 59, 60, 62, 63, 74, 75, 76, 79, 81, 84, 85, 88, 106 |
+| Partial match; distinct elements to verify | 1 | 118 |
+| Pending independent source or precise location/identity verification | 39 | 41, 58, 61, 64, 65, 68, 69, 73, 77, 80, 82, 86, 89, 90, 91, 92, 93, 94, 95, 96, 98, 100, 101, 102, 103, 104, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 119, 120 |
 
 ## Chronology and identity notes
 - 3: Bathurst Toposcope 1968 (Bailey's Beacon 1859); not 1882.
@@ -39,3 +39,15 @@ Existing generic SAHO records can carry approximate or erroneous coordinates. Do
 - 59: Hertzog statue relocated in 2013; current location mapped.
 - 75: inscription dates memorial to 1 December 1938.
 - 76: memorial opened in 2008; Artefacts lists an inconsistent 2001 date. SAHO reports the discovery of remains in 2003.
+
+## Further continuation — 2026-12-15
+- 87: existing Church of the Vow record includes 16 December 1912 museum reopening; Artefacts record 11917 confirms this is restoration of the same building. No additional POI.
+- 23: marker unveiled 23 August 1986; not 1984.
+- 39: Century City exhibition opened 15 November 2019; earlier Gauteng installation is distinct in time. One ensemble, not separate pins for each artwork.
+- 40: indoor 2017 OR Tambo statue distinguished from airport and later outdoor statue; pin at airport precinct only.
+- 45: 1938 cairn and commemorative stone at Retiefklip; rock position approximate for cairn. UP catalogue text consulted; page image unavailable.
+- 54–55: separate Kruger statues at Krugersdorp and Rustenburg; coordinates approximate.
+- 74: original 1997 memorial, enlarged 2012; precinct-level coordinates.
+- 81: Andries equestrian monument on Pretorius Square; not the Graaff-Reinet monument or VTM sculpture.
+- 84–85: Retief 6 April 1962 and Maritz 16 December 1970, distinct sculptures at same precinct. Exact individual sculpture positions remain to be established; shared coordinates are provisional.
+- 82: conflicting published coordinates for M.W. Pretorius statue; verify exact point before adding. The statue is separate from Andries's monument.
