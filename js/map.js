@@ -264,7 +264,7 @@ export function setCallout(rec) {
 // Built-up areas come from geo/urban.geojson (one outline per five-year epoch, 1975 to 2020).
 const EMPTY = { type: 'FeatureCollection', features: [] };
 const NONE = ['==', ['get', 'code'], '__none__'];
-const MODERN = 1994 + 3.9 / 12;            // the nine provinces from 27 April 1994
+const MODERN = 1994 + 3 / 12;            // the nine provinces from 27 April 1994
 const EPOCHS = [1975, 1980, 1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020];
 let focus = null;                           // { lng, lat, qid, town: bool, fit: bool }
 let provinceFeatures = [];
@@ -480,7 +480,7 @@ export function update(records, s) {
   }
   map.setFilter('rec-selected', ['==', ['get', 'id'], s.selected ?? '']);
   map.setFilter('rec-selected-glow', ['==', ['get', 'id'], s.selected ?? '']);
-  updatePlaces(Math.floor(s.t), s.lang);
+  updatePlaces(s.t, s.lang);
   updatePoi(Math.floor(s.t), s.lang);
   updateAnim(s, records);
   const sel = s.selected ? ctx.getRecord?.(s.selected) : null;
@@ -498,12 +498,14 @@ const COUNTRY_FROM = { 'South Africa': 1994, Namibia: 1990 + 2.2 / 12, Botswana:
 let refState = { provinces: true, borders: true };
 let eraKey = '';
 function applyEraLayers(t) {
-  const modern = t >= 1994 + 3.9 / 12;   // the nine provinces from 27 April 1994
+  const modern = t >= 1994 + 3 / 12;   // the nine provinces from 27 April 1994
   const names = Object.entries(COUNTRY_FROM).filter(([, y]) => t >= y).map(([n]) => n);
   const key = `${modern}|${refState.provinces}|${names.join(',')}`;
   if (key === eraKey || !map?.getLayer('provinces')) return;
   eraKey = key;
-  for (const id of ['provinces', 'provinces-casing', 'province-labels']) map.setLayoutProperty(id, 'visibility', refState.provinces && modern ? 'visible' : 'none');
+  for (const id of ['provinces', 'provinces-casing']) map.setLayoutProperty(id, 'visibility', refState.provinces && modern ? 'visible' : 'none');
+  // The dated polity labels are the single authoritative province-name layer.
+  map.setLayoutProperty('province-labels', 'visibility', 'none');
   if (map.getLayer('country-labels')) map.setFilter('country-labels', ['in', ['get', 'name_en'], ['literal', names]]);
 }
 
