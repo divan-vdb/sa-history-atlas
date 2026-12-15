@@ -16,7 +16,7 @@ const STAY = 15;                 // years a British milestone stays when no newe
 const MAJOR_STAY = 1;            // years a major happening stays
 const MAX_ROWS = 6;              // headings shown at once (the newest in full, the rest as rows)
 const MAJOR_KINDS = new Set(['event', 'battle', 'war', 'disaster', 'law', 'ceremony', 'economy']);
-const COLORS = { british: '#e10000', trek: '#2f8cff', major: '#ba9b47' };
+const COLORS = { british: '#e10000', trek: '#9364cb', major: '#ba9b47' };
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 let map = null, el = null, items = [], h = null;
@@ -71,9 +71,10 @@ function addFocusLayers() {
       paint: { 'circle-radius': 13, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': ['get', 'color'], 'circle-stroke-width': 3, 'circle-stroke-opacity': 0.95 } });
     map.addLayer({ id: 'ocean-focus-wagon', type: 'circle', source: 'ocean-focus', filter: ['==', ['get', 'kind'], 'wagon'],
       paint: { 'circle-radius': 7, 'circle-color': ['get', 'color'], 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2.4 } });
+    map.on('click', 'ocean-focus-wagon', e => { const id=e.features?.[0]?.properties?.story; if(id) h.openStory?.(id); });
     map.addLayer({ id: 'ocean-focus-label', type: 'symbol', source: 'ocean-focus', filter: ['==', ['get', 'kind'], 'wagon'],
       layout: { 'text-field': ['get', 'label'], 'text-font': ['Open Sans Semibold'], 'text-size': 12, 'text-offset': [0, 1.3], 'text-anchor': 'top', 'text-optional': true },
-      paint: { 'text-color': '#0b3d91', 'text-halo-color': 'rgba(252,247,236,0.97)', 'text-halo-width': 2 } });
+      paint: { 'text-color': '#69409b', 'text-halo-color': 'rgba(252,247,236,0.97)', 'text-halo-width': 2 } });
 }
 
 /** The headings in force at decimal year tv, newest first. */
@@ -133,16 +134,18 @@ function render(boom) {
 function drawFocus(tv = lastT, pulse = false) {
   const src = map?.getSource('ocean-focus'); if (!src || tv == null) return;
   const feats = [];
-  for (const x of shown) {
+  // The headline list is capped, but the map must show every active trek.
+  const focus = [...shown.filter(x=>x.series!=='trek'), ...items.filter(x=>x.series==='trek' && x.t<=tv && tv<x.end)];
+  for (const x of focus) {
     const color = COLORS[x.series];
     const st = x.story ? stories.get(x.story) : null;
     if (st) {
       const located = st.steps.filter(s => s.loc);
       const reached = located.filter(s => dateStartT(s.date) <= tv);
-      const at = reached.length ? reached : located.slice(0, 1);
+      const at = reached;
       if (at.length > 1) feats.push({ type: 'Feature', properties: { color }, geometry: { type: 'LineString', coordinates: at.map(s => s.loc) } });
       const last = at[at.length - 1];
-      if (last) feats.push({ type: 'Feature', properties: { kind: 'wagon', color, label: shortName(x) }, geometry: { type: 'Point', coordinates: last.loc } });
+      if (last) feats.push({ type: 'Feature', properties: { kind: 'wagon', color, label: shortName(x), story: x.story }, geometry: { type: 'Point', coordinates: last.loc } });
       continue;
     }
     const r = x.record ? recs.get(x.record) : null;

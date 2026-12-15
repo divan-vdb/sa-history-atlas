@@ -785,8 +785,21 @@ export function openStory(st) {
   const lang = getLang(), af = lang === 'af';
   const { cite, order } = makeCiter({ sources: st.sources });
   const L = (o, k) => (af && o[`${k}_af`]) ? o[`${k}_af`] : o[k];
-  const steps = st.steps.map(sp => `<li class="story-step${sp.loc ? ' has-loc' : ''}" data-n="${sp.n}"><button type="button" data-action="story-step" data-n="${sp.n}">
-      <span class="step-n">${sp.n}</span><span class="step-when">${esc(fmtDate(sp.date, sp.date.length > 7 ? 'day' : 'month'))}</span><b>${esc(L(sp, 'title'))}</b></button>
+  // Exact day-to-day intervals; partial dates only support approximate calendar-month intervals.
+  const elapsed = (a,b) => {
+    if (!a || !b || !/^\d{4}(?:-\d{2}){0,2}$/.test(a) || !/^\d{4}(?:-\d{2}){0,2}$/.test(b)) return '';
+    const [ay,am=1,ad=1]=a.split('-').map(Number), [by,bm=1,bd=1]=b.split('-').map(Number);
+    if (a.length===10 && b.length===10) {
+      const days=Math.round((Date.UTC(by,bm-1,bd)-Date.UTC(ay,am-1,ad))/86400000);
+      if(days<0)return ''; return days===0?(af?'Dieselfde dag':'Same day'):days+' '+(af?(days===1?'dag':'dae'):(days===1?'day':'days'));
+    }
+    if(a.length===4||b.length===4){const y=by-ay;return y<0?'':y===0?(af?'Dieselfde jaar; presiese tyd onbekend':'Same year; exact interval unknown'):(af?'Ongeveer ':'About ')+y+' '+(af?'jaar':y===1?'year':'years');}
+    const months=(by-ay)*12+bm-am;if(months<0)return '';
+    return months===0?(af?'Dieselfde maand; presiese tyd onbekend':'Same month; exact interval unknown'):(af?'Ongeveer ':'About ')+months+' '+(af?(months===1?'maand':'maande'):(months===1?'month':'months'));
+  };
+  const steps = st.steps.map((sp,i) => `<li class="story-step${sp.loc ? ' has-loc' : ''}" data-n="${sp.n}"><button type="button" data-action="story-step" data-n="${sp.n}">
+      <span class="step-n">${sp.n}</span><span class="step-when">${esc(fmtDate(sp.date, sp.date.length === 10 ? 'day' : sp.date.length === 7 ? 'month' : 'year'))}</span><b>${esc(L(sp, 'title'))}</b></button>
+      ${i && elapsed(st.steps[i-1].date,sp.date) ? `<p class="step-elapsed" style="font-size:.78em;opacity:.8;margin:.3em 0"><span aria-hidden="true">↳ </span>${esc(af?'Sedert vorige stap: ':'Since previous step: ')}${esc(elapsed(st.steps[i-1].date,sp.date))}</p>` : ''}
       <p>${lk(L(sp, 'text'))}${cite(sp.src)}</p>
       ${sp.record ? `<a class="step-rec" href="#${esc(sp.record)}" data-open="${esc(sp.record)}">${esc(t('story.open_record'))} →</a>` : ''}
       ${sp.discrepancy ? `<p class="step-differ"><strong>${esc(t('panel.sources_differ'))}:</strong> ${esc(L(sp.discrepancy, 'text'))}${cite(sp.discrepancy.src)}</p>` : ''}</li>`).join('');
