@@ -21,5 +21,10 @@
   "Blood River": "rec:evt-1838-ncome",
   "Bloedrivier": "rec:evt-1838-ncome",
   "Ncome": "rec:evt-1838-ncome",
-  "Lady Roberts": "story:story-lady-roberts"
+  "Lady Roberts": "story:story-lady-roberts",
+  "Slagtersnek hangings": "rec:evt-1815-slagtersnek",
+  "Slagtersnek-hangings": "rec:evt-1815-slagtersnek",
+  "Slagtersnek-teregstellings": "rec:evt-1815-slagtersnek",
+  "Slagtersnek teregstellings": "rec:evt-1815-slagtersnek",
+  "Slagtersnek hangings of 1816": "rec:evt-1815-slagtersnek"
 }

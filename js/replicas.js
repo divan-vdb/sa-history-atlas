@@ -15,7 +15,7 @@ const MIN_ZOOM = 9.4;
 // MIN_PX pixels across, up to MAX_SCALE times its real size, and returns to true scale close up. CORE is the size
 // of the building itself in metres (without its grounds).
 const MIN_PX = 48, MAX_SCALE = 60;
-const CORE = { 'site-fort-amiel': 9.1, 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
+const CORE = { 'site-slagtersnek-monument': 4.9, 'site-fort-amiel': 9.1, 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
   'site-vrouemonument': 30, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10, 'site-danie-theron-gedenksuil': 24.84 };
 const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
@@ -31,6 +31,7 @@ const built = new Map();      // id → { group, matrix }
 // ------------------------------------------------------------------ the landmarks
 // facts: what the replica is built from, with the source the viewer can open.
 export const MODELS = [
+  {id:'site-slagtersnek-monument',lng:25.81,lat:-32.74,radius:9,from:1916+68/366,build:buildSlagtersnek,title:'Slagtersnek Monument',title_af:'Slagtersnek-monument',facts:[['Photo-based reconstruction; dimensions and position approximate.','Foto-gebaseerde rekonstruksie; afmetings en ligging benaderd.','https://www.karooheartland.com/listings/slagtersnek-monument/']]},
   { id: 'site-fort-amiel', lng: 29.9215, lat: -27.7466, radius: 18, from: 1876, build: buildFortAmiel, title: 'Fort Amiel', title_af: 'Fort Amiel', facts: [['Photo-based exterior reconstruction: dimensions and compass orientation are approximate.', 'Foto-gebaseerde buitekantrekonstruksie: afmetings en kompasoriëntasie is benaderd.', 'https://newcastle.gov.za/venues/museum/']] },
   { id: 'site-danie-theron-gedenksuil', lng: 27.437186, lat: -26.451703, radius: 40, from: 1950 + 8/12, build: buildTheronMemorial,
     title: 'Danie Theron Gedenksuil', title_af: 'Danie Theron-gedenksuil',
@@ -704,6 +705,7 @@ export async function buildViewerModel(id) {
   if (LAAGERS[id]) return { T, ...buildLaager(LAAGERS[id]) };
   if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
   const m = MODELS.find(x => x.id === id);
+  if (id === 'site-slagtersnek-monument' && m) return {T,...buildSlagtersnek({viewer:true})};
   if (id === 'site-paardekraal-monument' && m) return { T, ...buildPaardekraal({viewer:true}) };
   if (id === 'site-fort-amiel' && m) return { T, ...buildFortAmiel({ viewer: true }) };
   if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
@@ -1318,4 +1320,57 @@ export function viewReplica(id) {
   const m = replicaFor(id); if (!m || !map) return;
   const zoom = m.radius > 250 ? 15.6 : m.radius > 150 ? 16.4 : m.radius > 80 ? 17 : 17.8;
   map.flyTo({ center: [m.lng, m.lat], zoom, pitch: 58, bearing: -20, duration: 2200, essential: true });
+}
+
+
+function buildSlagtersnek({viewer=false}={}) {
+ const root=new T.Group(),building=new T.Group(),site=new T.Group(),inside=new T.Group(),beam=new T.Group();
+ root.add(building,site,inside,beam);root.userData.site=site;
+ const rand=rng(1916), mat=(color,extra={})=>new T.MeshStandardMaterial({color,roughness:.9,...extra});
+ const grain=(key,base,colors)=>canvasTex(key,512,(g,S)=>speckle(g,S,base,colors,42000,.5,2.4,1916));
+ const rough=mat('#e2d4b6',{map:grain('sn-rough','#bdb09a',['#9c907c','#d6cbb4','#b4a68c'])});
+ const pale=mat('#eeeae0',{map:grain('sn-pale','#c5c0b5',['#8a887e','#e9e3d9','#a9a59c'])});
+ const grey=mat('#c5c8cd',{map:grain('sn-grey','#93979c',['#555a60','#d5d9da','#777a80']),roughness:.55});
+ const black=mat('#777c84',{map:grain('sn-black','#252a30',['#555960','#11161b','#777b80']),roughness:.38});
+ const iron=mat('#8d8b80',{metalness:.45}),rust=mat('#59493b',{metalness:.25});
+ function B(g,ma,w,h,d,x,y,z){const o=mesh(box(w,h,d),ma,x,y,z,2);g.add(o);return o;}
+ function rod(g,ma,a,b,r=.016){const A=new T.Vector3(...a),C=new T.Vector3(...b),d=C.clone().sub(A);const o=new T.Mesh(new T.CylinderGeometry(r,r,d.length(),8),ma);o.position.copy(A).add(C).multiplyScalar(.5);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),d.normalize());g.add(o);}
+ function frustum(g,ma,b,t,h,y){const geo=new T.CylinderGeometry(t/Math.SQRT2,b/Math.SQRT2,h,4,1);geo.rotateY(Math.PI/4);g.add(mesh(geo,ma,0,y+h/2,0,2));}
+ // Ratios from supplied photographs; absolute scale is an estimate.
+ let y=0;
+ for(const [w,h] of [[2.30,.27],[1.98,.32],[1.61,.30]]){
+   B(building,rough,w,h,w,0,y+h/2,0);
+   // Shallow irregular rock-face facets, without disturbing dressed edges.
+   for(let side=0;side<4;side++){const q=new T.Group();q.rotation.y=side*Math.PI/2;building.add(q);for(let i=0;i<22;i++){const o=new T.Mesh(new T.IcosahedronGeometry(1,0),rough);o.scale.set(.055+rand()*.10,.035+rand()*.045,.012+rand()*.025);o.position.set((rand()-.5)*(w-.12),y+.06+rand()*(h-.12),w/2-.005);o.rotation.z=rand()*3;q.add(o);}}
+   y+=h;
+ }
+ for(const [w,h] of [[1.30,.30],[1.12,.30]]){B(building,pale,w,h,w,0,y+h/2,0);y+=h;}
+ const plinthY=y;B(building,black,.94,.30,.94,0,y+.15,0);y+=.30;
+ const shaftY=y;B(building,black,.72,1.12,.72,0,y+.56,0);y+=1.12;
+ frustum(building,pale,.74,.91,.075,y);y+=.075;
+ B(building,grey,.91,.12,.91,0,y+.06,0);y+=.12;
+ frustum(building,grey,.91,.61,.14,y);y+=.14;
+ B(building,pale,.61,.045,.61,0,y+.0225,0);y+=.045;
+ frustum(building,grey,.48,.29,1.73,y);y+=1.73;frustum(building,grey,.29,0,.14,y);
+ // Inscription transcribed from the supplied close-up, on the front only.
+ function inscription(key,lines,w,h,z,cy){
+   const c=document.createElement('canvas');c.width=1024;c.height=1024;const ctx=c.getContext('2d');ctx.clearRect(0,0,1024,1024);ctx.fillStyle='#d5d4cc';ctx.textAlign='center';ctx.textBaseline='middle';
+   const gap=880/lines.length;
+   lines.forEach((line,i)=>{ctx.font=''+Math.min(66,gap*.80)+'px serif';ctx.fillText(line,512,72+gap*(i+.5),950);});
+   const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;
+   const o=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshStandardMaterial({map:t,transparent:true,depthWrite:false,roughness:.65}));o.position.set(0,cy,z);building.add(o);
+ }
+ inscription('sn-shaft',['TER GEDAGTENIS','AAN','FREDERICK BEZUIDENHOUT','GESNEUWEL TE','BAVIAANSRIVIER 10.10.1815','JAN BEZUIDENHOUT','GESNEUWEL 29.11.1815','EN','HENDRIK PRINSLOO 32 JAAR','STEPHANUS BOTHMA 42','ABRAHAM C. BOTHMA 28','CORNELIS FABER 59','THEUNIS DE KLERK 29'],.68,1.06,.362,shaftY+.56);
+ inscription('sn-base',['ALHIER GERIG OP 9 MAART 1816','IN VERBAND MET DIE','SLAGTERSNEK — GESKIEDENIS'],.89,.26,.472,plinthY+.15);
+ const earth=mat('#b7aa7c',{map:grain('sn-veld','#b3a578',['#877c53','#d0bd87','#9b9b68'])});
+ B(site,earth,12,.08,10,0,-.04,0);
+ function fence(a,b){const dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),N=Math.ceil(len/.22);for(let i=0;i<=N;i++){let t=i/N,x=a[0]+dx*t,z=a[1]+dz*t;rod(site,i%5===0?rust:iron,[x,.04,z],[x,1.02,z],i%5===0?.022:.010);}for(const y of [.22,.79])rod(site,iron,[a[0],y,a[1]],[b[0],y,b[1]],.012);}
+ fence([-5,-4],[5,-4]);fence([-5,-4],[-5,4]);fence([5,-4],[5,4]);fence([-5,4],[-2,4]);fence([-.95,4],[5,4]);fence([-2,4],[-2.65,3.18]);
+ for(const x of [-2,-.95])rod(site,rust,[x,0,4],[x,1.17,4],.03);
+ const sign=canvasTex('sn-sign',512,(g,S)=>{g.fillStyle='#252629';g.fillRect(0,0,S,S);g.strokeStyle='#aaa9a0';g.lineWidth=18;g.strokeRect(12,12,S-24,S-24);g.fillStyle='#e3e0d4';g.textAlign='center';g.font='54px serif';g.fillText('SLAGTERSNEK',S/2,210,465);g.fillText('MONUMENT',S/2,330,465);});
+ B(site,mat('#ffffff',{map:sign}),1.43,.66,.055,1.2,.69,4.035);
+ // Sparse grass tufts, instanced to keep the map lightweight.
+ if(viewer){const geo=new T.ConeGeometry(.023,.26,3);const grass=new T.InstancedMesh(geo,mat('#a39b66'),380),o=new T.Object3D();for(let i=0;i<380;i++){let x=(rand()-.5)*11.5,z=(rand()-.5)*9.5;if(Math.abs(x)<1.3&&Math.abs(z)<1.3)x+=2.8;o.position.set(x,.09,z);o.rotation.set((rand()-.5)*.4,rand()*6,(rand()-.5)*.5);o.scale.set(.5+rand(),.45+rand(),.5+rand());o.updateMatrix();grass.setMatrixAt(i,o.matrix);}site.add(grass);}
+ inside.visible=false;beam.visible=false;
+ return viewer?{group:root,parts:{building,site,inside,beam}}:root;
 }
