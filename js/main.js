@@ -1,6 +1,7 @@
+import { addLights } from './coastal-lights.js';
 // Boot, shared state and URL hash (#y1891-12/site-paardekraal-monument/af).
 import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
-import { initSearch, relabelSearch } from './search.js';
+import { initSearch, relabelSearch } from './search.js?v=coast53';
 import { snap, tokenToT, tToToken, recordSpan, dateStartT } from './time.js';
 import { polityNameFor } from './polities.js';
 import { loadSides } from './sides.js';
@@ -13,10 +14,10 @@ import * as ocean from './ocean.js';
 import { initWhereabouts } from './whereabouts.js';
 import * as replicas from './replicas.js?v=slangkop1919';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
-import * as mapView from './map.js?v=20261215-historical-names';
+import * as mapView from './map.js?v=coast53';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
-import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=slangkop1919';
+import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=coast53';
 import { initCalendar, openCalendar, indexDays } from './calendar.js';
 import { initMiniCal, render as renderMiniCal } from './minical.js';
 import * as story from './story.js';
@@ -277,13 +278,13 @@ function openSearchResult(key) {
 // Confirmed duplicate generic POIs: keep canonical dated records and redirect legacy links.
 const canonicalPoi = new Map([['saho:P-0066081', 'site-voortrekker-monument']]);
 // Explicit identity matches; imported SAHO positions for these two monuments are erroneous.
-const genericPoiAliases = new Map([['saho:P-0066118', 'Q5905499'], ['saho:P-0066247', 'Q2507848']]);
+const genericPoiAliases = new Map([["saho:P-0150449","Q3642870"],["saho:P-0124682","light-jesser-point"],["saho:P-0066116","Q3642870"],['saho:P-0066118', 'Q5905499'], ['saho:P-0066247', 'Q2507848']]);
 
 function openKey(key, opts = {}) {
   const [kind, ...rest] = key.split(':'); const id = rest.join(':');
   if (kind === 'rec') { const r = db.byId.get(id) ?? db.mapRecords.find(x => x.id === id); selectRecord(id, { fly: !!(opts.fly && r?.loc) }); }
   else if (kind === 'story') ctxRef.onStory(id);
-  else if (kind === 'poi') { const canonical = canonicalPoi.get(id); if (canonical && db.byId.has(canonical)) { selectRecord(canonical, { fly: !!opts.fly }); return; } const p = mapView.poiByQid(genericPoiAliases.get(id) ?? id) ?? mapView.poiByQid(id); if (p) { openPoiCard(p); if (opts.fly) mapView.flyTo({ loc: { lng: p.lng, lat: p.lat, precision: 'town' } }); } }
+  else if (kind === 'poi') { const canonical = canonicalPoi.get(id); if (canonical && db.byId.has(canonical)) { selectRecord(canonical, { fly: !!opts.fly }); return; } const p = mapView.poiByQid(genericPoiAliases.get(id) ?? id) ?? mapView.poiByQid(id); if (p) { if (p.coast && state.t < p.year) { timeline.pause(); setTime(recordSpan({start:String(p.year)}).s); } openPoiCard(p); if (opts.fly) mapView.flyTo({ loc: { lng: p.lng, lat: p.lat, precision: 'town' } }); } }
   else if (kind === 'town') { const p = mapView.townByQid(id); if (p) openTownCard(p); }
 }
 
@@ -423,6 +424,7 @@ async function boot() {
 
   const [geo] = await Promise.all([loadGeo(), loadData(), loadSides()]);
   if (geo.poi) {
+    addLights(geo.poi);
     const poiIds = new Set(geo.poi.features.map(f => f.properties.qid));
     geo.poi.features = geo.poi.features.filter(f => !db.byId.has(canonicalPoi.get(f.properties.qid)) && !poiIds.has(genericPoiAliases.get(f.properties.qid)));
   }
