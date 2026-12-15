@@ -51,7 +51,7 @@ export function buildIndex(src) {
   const seenPoi = new Set();
   for (const p of src.pois ?? []) {
     if (!p.qid || seenPoi.has(p.qid)) continue; seenPoi.add(p.qid);
-    const e = entry(`poi:${p.qid}`, 'poi', [p.name, p.name_af], '', p.year ? String(p.year) : '', 1, p.name, p.name_af);
+    const e = entry(`poi:${p.qid}`, 'poi', [p.name, p.name_af, p.place], '', p.year ? String(p.year) : '', 1, p.name, p.name_af);
     if (e) out.push(e);
   }
   return out;
