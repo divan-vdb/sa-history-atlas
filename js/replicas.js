@@ -1410,6 +1410,7 @@ function buildSlagtersnek({viewer=false}={}) {
  }
  inscription('sn-shaft',['TER GEDAGTENIS','AAN','FREDERICK BEZUIDENHOUT','GESNEUWEL TE','BAVIAANSRIVIER 10.10.1815','JAN BEZUIDENHOUT','GESNEUWEL 29.11.1815','EN','HENDRIK PRINSLOO 32 JAAR','STEPHANUS BOTHMA 42','ABRAHAM C. BOTHMA 28','CORNELIS FABER 59','THEUNIS DE KLERK 29'],.68,1.06,.362,shaftY+.56);
  // Lettered stone and fence sign require one full image, independent of world-scale stone UVs.
+ const silver=mat('#c5c9cc',{metalness:.23,roughness:.42});
  function plaque(parent,key,w,h,x,y,z,lines,serif){
    const texture=canvasTex(key,1536,(g,S)=>{
      const H=Math.round(S*h/w);
@@ -1431,14 +1432,16 @@ function buildSlagtersnek({viewer=false}={}) {
        g.scale(S*width/total,H*height/cap);
        for(let i=0;i<glyphs.length;i++){
          g.fillStyle='#060609';g.fillText(glyphs[i],2,3);
-         g.fillStyle=serif?'#e2e4e6':'#d8d2cd';g.fillText(glyphs[i],0,0);
+         // Neutral glyph mask inherits the frame’s silver colour and lighting.
+         g.fillStyle='rgb(255,255,255)';g.fillText(glyphs[i],0,0);
          g.translate(advance[i]+gap,0);
        }
        g.restore();
      }
    });
    texture.wrapS=texture.wrapT=T.ClampToEdgeWrapping;
-   const face=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:texture,toneMapped:false}));
+   const finish=silver.clone(); finish.map=texture;
+   const face=new T.Mesh(new T.PlaneGeometry(w,h),finish);
    face.name=key;face.position.set(x,y,z);parent.add(face);
  }
  plaque(building,'sn-base',.938,.488,0,plinthY+.245,.471,[
@@ -1451,18 +1454,23 @@ function buildSlagtersnek({viewer=false}={}) {
  function fence(a,b){const dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),N=Math.ceil(len/.22);for(let i=0;i<=N;i++){let t=i/N,x=a[0]+dx*t,z=a[1]+dz*t;rod(site,i%5===0?rust:iron,[x,.04,z],[x,1.02,z],i%5===0?.022:.010);}for(const y of [.22,.79])rod(site,iron,[a[0],y,a[1]],[b[0],y,b[1]],.012);}
  fence([-5,-4],[5,-4]);fence([-5,-4],[-5,4]);fence([5,-4],[5,4]);fence([-5,4],[-2,4]);fence([-.95,4],[5,4]);fence([-2,4],[-2.65,3.18]);
  for(const x of [-2,-.95])rod(site,rust,[x,0,4],[x,1.17,4],.03);
- const silver=mat('#c5c9cc',{metalness:.23,roughness:.42});
- const sx=1.2,sy=.60;
- rod(site,iron,[.37,1.015,4],[2.10,1.015,4],.012);
- B(site,silver,1.43,.74,.048,sx,sy,4.05);
+
+ // Scale the complete assembly about the hooks on the existing upper fence rail.
+ const signGroup=new T.Group();
+ signGroup.name='sn-fence-sign';
+ signGroup.scale.setScalar(.57);
+ signGroup.position.set(1.2,.79,4);
+ site.add(signGroup);
+ const sx=0,sy=-.415;
+ B(signGroup,silver,1.43,.74,.048,sx,sy,.05);
  for(const side of [-1,1]){
-   B(site,silver,1.43,.085,.025,sx,sy+side*.3275,4.082);
-   B(site,silver,.09,.57,.025,sx+side*.67,sy,4.082);
-   B(site,silver,.075,.09,.018,sx+side*.414,.999,4.048);
-   B(site,silver,.075,.016,.105,sx+side*.414,1.04,4.012);
-   B(site,silver,.075,.085,.016,sx+side*.414,1.003,3.969);
+   B(signGroup,silver,1.43,.085,.025,sx,sy+side*.3275,.082);
+   B(signGroup,silver,.09,.57,.025,sx+side*.67,sy,.082);
+   B(signGroup,silver,.075,.09,.018,sx+side*.414,-.016,.048);
+   B(signGroup,silver,.075,.016,.105,sx+side*.414,.031,.012);
+   B(signGroup,silver,.075,.085,.016,sx+side*.414,-.012,-.031);
  }
- plaque(site,'sn-sign',1.25,.57,sx,sy,4.076,[
+ plaque(signGroup,'sn-sign',1.25,.57,sx,sy,.076,[
    ['SLAGTERSNEK',.26,.865,.201],['MONUMENT',.734,.735,.20]
  ],true);
  // Sparse grass tufts, instanced to keep the map lightweight.
