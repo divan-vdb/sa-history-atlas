@@ -1,3 +1,4 @@
+import {lightHistory} from './coastal-lights.js';
 // The dossier: a cinematic record card (hero, key facts, battle plan, people, sources kept small
 // at the foot), the multi-record chooser and the point-of-interest card.
 import { openLightbox } from './lightbox.js';
@@ -895,7 +896,10 @@ export function openPoi(p) {
       ${p.qid === 'Q7538646' ? `<p class="poi-extract">${lang === 'af' ? 'Die jaartal 1914 bo die deur verwys na die vervaardiging van die toring. Die Eerste Wêreldoorlog het die amptelike opening tot 4 Maart 1919 vertraag.' : 'The date 1914 above the entrance marks the manufacture of the tower. The First World War delayed official commissioning until 4 March 1919.'}</p>
       <div class="replica-cta"><a class="btn btn-replica" href="./slangkop.html#${lang}" target="_blank" rel="noopener"><span class="rc-badge">3D</span> ${lang === 'af' ? 'Verken die model en geskiedenis' : 'Explore the 3D model and history'} ↗</a></div>` : ''}
       <div class="poi-actions">${p.year != null ? `<button type="button" class="btn btn-primary" data-action="poi-time">${svg(CLOCK, 16)}<span>${esc(t('poi.take_me'))}</span></button>` : ''}<button type="button" class="btn" data-action="poi-fly"><span>${esc(t('poi.show_on_map'))}</span></button></div>
-      ${p.src === 'saho' ? `<p class="poi-extract">${esc(t('poi.saho_intro'))}</p>
+      ${p.coast ? `<p class="poi-extract">${lightHistory(p,lang==='af').map(esc).join('<br>')}</p>
+        <p class="wiki-credit"><a href="https://en.wikipedia.org/wiki/List_of_lighthouses_in_South_Africa" target="_blank" rel="noopener">${lang==='af'?'Kusregister':'Coastal directory'} ↗</a>
+        ${p.reference ? ` · <a href="${esc(p.reference)}" target="_blank" rel="noopener">${lang==='af'?'Plaaslike bron':'Site reference'} ↗</a>` : ''}</p>` : ''}
+      ${p.coast && !extract ? '' : p.src === 'saho' ? `<p class="poi-extract">${esc(t('poi.saho_intro'))}</p>
       <p class="wiki-credit">${esc(t('poi.saho_credit'))} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : `${extract ? `<p class="poi-extract">${lk(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
       <p class="wiki-credit">${esc(t('poi.text_credit'))}${wiki ? ` · <a href="${esc(wiki)}" target="_blank" rel="noopener">${esc(t('poi.read_more'))} ↗</a>` : ''}</p>`}
       ${p.saho_url ? `<p class="wiki-credit">${esc(t('poi.saho_town'))} <a href="${esc(p.saho_url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : ''}
