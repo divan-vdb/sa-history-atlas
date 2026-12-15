@@ -892,6 +892,8 @@ export function openPoi(p) {
     </header>
     <div class="panel-body">
       ${whereChips(p.where)}
+      ${p.qid === 'Q7538646' ? `<p class="poi-extract">${lang === 'af' ? 'Die jaartal 1914 bo die deur verwys na die vervaardiging van die toring. Die Eerste Wêreldoorlog het die amptelike opening tot 4 Maart 1919 vertraag.' : 'The date 1914 above the entrance marks the manufacture of the tower. The First World War delayed official commissioning until 4 March 1919.'}</p>
+      <div class="replica-cta"><a class="btn btn-replica" href="./slangkop.html#${lang}" target="_blank" rel="noopener"><span class="rc-badge">3D</span> ${lang === 'af' ? 'Verken die model en geskiedenis' : 'Explore the 3D model and history'} ↗</a></div>` : ''}
       <div class="poi-actions">${p.year != null ? `<button type="button" class="btn btn-primary" data-action="poi-time">${svg(CLOCK, 16)}<span>${esc(t('poi.take_me'))}</span></button>` : ''}<button type="button" class="btn" data-action="poi-fly"><span>${esc(t('poi.show_on_map'))}</span></button></div>
       ${p.src === 'saho' ? `<p class="poi-extract">${esc(t('poi.saho_intro'))}</p>
       <p class="wiki-credit">${esc(t('poi.saho_credit'))} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(t('poi.saho_read'))} ↗</a></p>` : `${extract ? `<p class="poi-extract">${lk(extract)}</p>` : `<p class="poi-extract muted">${esc(t('poi.no_summary'))}</p>`}${factsBox(p.facts, p.getSource)}
