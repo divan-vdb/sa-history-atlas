@@ -1,3 +1,4 @@
+import { infoClose } from './info-close.js';
 // MapLibre setup: base geography from geo/base.topo.json, record markers from data/.
 import * as maplibregl from '../vendor/maplibre-gl/maplibre-gl.mjs';
 import { visualState } from './lifecycle.js';
@@ -261,7 +262,12 @@ export function setCallout(rec) {
   const title = rec.kind === 'appearance' ? `${tr(peopleById.get(rec.person) ?? rec, 'title')}` : tr(rec, 'title');
   const when = rec.kind === 'site' || rec.kind === 'place' ? t(`kinds.${rec.kind}`) : fmtRange(rec.start, rec.end, rec.date_precision);
   el.innerHTML = `<div class="callout-inner"><svg class="callout-line" width="40" height="40" viewBox="0 -40 40 40"><path d="M0 0 L22 -26 L34 -26"/></svg>
-    <div class="callout-plate"><b>${escapeHtml(title)}</b><span>${escapeHtml(when)}</span></div></div>`;
+    <div class="callout-plate">${infoClose(getLang())}<b>${escapeHtml(title)}</b><span>${escapeHtml(when)}</span></div></div>`;
+  el.querySelector('.atlas-info-close').addEventListener('click', e => {
+    e.stopPropagation();
+    callout?.remove();
+    callout = null;
+  });
   callout = new maplibregl.Marker({ element: el, anchor: 'bottom-left' }).setLngLat([rec.loc.lng, rec.loc.lat]).addTo(map);
 }
 
@@ -628,7 +634,45 @@ function setupInteraction() {
     // after MapLibre has finished handling the double-click, or it cancels the move straight away
     setTimeout(() => map.easeTo({ center, zoom, duration: reduceMotion.matches ? 0 : 600 }), 0);
   });
-  hoverPopup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12, className: 'atlas-tip', maxWidth: '260px' });
+  hoverPopup = new maplibregl.Popup({ closeButton: false, focusAfterOpen: false, closeOnClick: false, offset: 12, className: 'atlas-tip', maxWidth: '260px' });
+  // Keep the tip still and bridge the gap between the marker and the close control.
+  let activeTip = '', dismissedTip = '', leaveTimer;
+  function clearTip() {
+    clearTimeout(leaveTimer);
+    leaveTimer = null;
+    activeTip = dismissedTip = '';
+    hoverPopup.remove();
+  }
+  function leaveTip() {
+    if (leaveTimer || (!activeTip && !dismissedTip)) return;
+    leaveTimer = setTimeout(() => {
+      leaveTimer = null;
+      const el = hoverPopup.getElement();
+      if (activeTip && (el?.matches(':hover') || el?.contains(document.activeElement))) return;
+      clearTip();
+    }, 400);
+  }
+  function showTip(key, position, html) {
+    clearTimeout(leaveTimer);
+    leaveTimer = null;
+    if (activeTip === key || dismissedTip === key) return;
+    dismissedTip = '';
+    activeTip = key;
+    const box = document.createElement('div');
+    box.innerHTML = infoClose(getLang()) + html;
+    box.addEventListener('pointerenter', () => { clearTimeout(leaveTimer); leaveTimer = null; });
+    box.addEventListener('pointerleave', leaveTip);
+    box.addEventListener('focusout', leaveTip);
+    box.querySelector('button').addEventListener('click', e => {
+      e.stopPropagation();
+      clearTip();
+      dismissedTip = key;
+    });
+    hoverPopup.setLngLat(position).setDOMContent(box).addTo(map);
+    hoverPopup.getElement().onpointerleave = leaveTip;
+  }
+  map.on('movestart', clearTip);
+  map.on('click', clearTip);
   map.on('mousemove', (e) => {
     const ids = idsAt(e.point, 6);
     if (!ids.length && map.getLayer('poi-dots')) {
@@ -636,21 +680,21 @@ function setupInteraction() {
       if (poi) {
         const p = poiById.get(poi.properties.qid);
         map.getCanvas().style.cursor = 'pointer';
-        hoverPopup.setLngLat(e.lngLat).setHTML(`<div class="tip-row" style="--c:#5aa9e6">${svg(CAT_ICON[p.cat] ?? CAT_ICON.discoveries, 16)}<div><strong>${escapeHtml(getLang() === 'af' && p.name_af ? p.name_af : p.name)}</strong><span>${escapeHtml(t(`poi_kinds.${p.kind}`))}${p.year ? ` · ${p.year}` : ''}</span></div></div>`).addTo(map);
+        showTip("poi:" + p.qid, e.lngLat, `<div class="tip-row" style="--c:#5aa9e6">${svg(CAT_ICON[p.cat] ?? CAT_ICON.discoveries, 16)}<div><strong>${escapeHtml(getLang() === 'af' && p.name_af ? p.name_af : p.name)}</strong><span>${escapeHtml(t(`poi_kinds.${p.kind}`))}${p.year ? ` · ${p.year}` : ''}</span></div></div>`);
         return;
       }
     }
     map.getCanvas().style.cursor = ids.length ? 'pointer' : '';
-    if (!ids.length) { hoverPopup.remove(); return; }
+    if (!ids.length) { leaveTip(); return; }
     const recs = ids.map(ctx.getRecord).filter(Boolean);
     const html = recs.slice(0, 4).map(r => {
       const title = r.kind === 'appearance' ? `${tr(peopleById.get(r.person) ?? r, 'title')}: ${tr(r, 'activity')}` : tr(r, 'title');
       const icon = r.kind === 'appearance' ? KIND_ICON.person : (CAT_ICON[r.cats?.[0]] ?? KIND_ICON.site);
       return `<div class="tip-row" style="--c:${CAT_COLOR[r.cats?.[0]] ?? '#c9a24a'}">${svg(icon, 16)}<div><strong>${escapeHtml(title)}</strong><span>${escapeHtml(r.kind === 'site' ? t('kinds.site') : fmtRange(r.start, r.end, r.date_precision))}</span></div></div>`;
     }).join('') + (recs.length > 4 ? `<div class="tip-more">+${recs.length - 4}</div>` : '');
-    hoverPopup.setLngLat(e.lngLat).setHTML(html).addTo(map);
+    showTip('records:' + ids.join(','), e.lngLat, html);
   });
-  map.on('mouseout', () => hoverPopup.remove());
+  map.on('mouseout', leaveTip);
 }
 
 function beaconIcon(retired) {
