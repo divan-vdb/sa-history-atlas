@@ -868,6 +868,12 @@
   },
   "ocean": {
     "kicker": "Britse teenwoordigheid 1795–1957",
-    "open": "Maak die gebeurtenis oop"
+    "open": "Maak die gebeurtenis oop",
+    "follow": "Volg die reis",
+    "series": {
+      "british": "Britse teenwoordigheid 1795–1957",
+      "trek": "Die treks 1834–1839",
+      "major": "Belangrike gebeurtenis"
+    }
   }
 }

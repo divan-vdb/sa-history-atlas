@@ -868,6 +868,12 @@
   },
   "ocean": {
     "kicker": "British presence 1795–1957",
-    "open": "Open the event"
+    "open": "Open the event",
+    "follow": "Follow the journey",
+    "series": {
+      "british": "British presence 1795–1957",
+      "trek": "The treks 1834–1839",
+      "major": "Major happening"
+    }
   }
 }

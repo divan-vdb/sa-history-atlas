@@ -46,7 +46,7 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json', 'headlines.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
@@ -285,6 +285,25 @@ if (existsSync(join(DATA, 'british-presence.json'))) {
     if (!m.src?.length) err(w, 'needs a source'); else { checkSrc(w, m.src); m.src.forEach(id => usedSources.add(id)); }
     if (m.status && !['verified', 'single-source', 'contested', 'claim'].includes(m.status)) err(w, `unknown status ${m.status}`);
     if ((m.status ?? 'verified') === 'verified' && (m.src?.length < 2 || !hasTierA(m.src))) err(w, 'a verified milestone needs two sources incl. one Tier A (else give a status)');
+  }
+}
+// white headings over the ocean for the treks and other major happenings (owner, 15 Dec 2026, request 45)
+if (existsSync(join(DATA, 'headlines.json'))) {
+  const items = readLines('headlines.json'); const seen = new Set();
+  const storyIds = new Set(stories.map(st => st.id));
+  for (const m of items) {
+    const w = `headlines/${m.id}`;
+    if (seen.has(m.id)) err(w, 'duplicate id'); seen.add(m.id);
+    if (!['trek', 'major'].includes(m.series)) err(w, `unknown series ${m.series}`);
+    for (const k of ['date', 'until']) if (m[k] != null && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(m[k])) err(w, `${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
+    if (!m.date) err(w, 'needs a date');
+    if (m.until && m.until < m.date) err(w, 'until is before date');
+    checkPair(w, m, 'title', 90); checkPair(w, m, 'line', 260); checkPair(w, m, 'date_label', 60);
+    if (m.record && !byId.has(m.record)) err(w, `record ${m.record} not found`);
+    if (m.story && !storyIds.has(m.story)) err(w, `storyline ${m.story} not found`);
+    if (!m.src?.length) err(w, 'needs a source'); else { checkSrc(w, m.src); m.src.forEach(id => usedSources.add(id)); }
+    if (m.status && !['verified', 'single-source', 'contested', 'claim'].includes(m.status)) err(w, `unknown status ${m.status}`);
+    if ((m.status ?? 'verified') === 'verified' && (m.src?.length < 2 || !hasTierA(m.src))) err(w, 'a verified heading needs two sources incl. one Tier A (else give a status)');
   }
 }
 for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');

@@ -2303,6 +2303,1077 @@
   ]
  },
  {
+  "id": "story-trek-kommissie",
+  "title": "Follow the Kommissietrek, 1834–1835",
+  "title_af": "Volg die Kommissietrek, 1834–1835",
+  "summary": "Before anyone trekked for good, frontier Boers sent scouts to look for a new home. Piet Uys's commission rode from Grahamstown to Port Natal and back; two other commissions went north and north-west the same year.",
+  "summary_af": "Voordat iemand vir goed getrek het, het grensboere verkenners uitgestuur om 'n nuwe tuiste te soek. Piet Uys se kommissie het van Grahamstad na Port Natal en terug gery; twee ander kommissies het dieselfde jaar noord en noordwes gegaan.",
+  "sources": [
+   "src-wiki-great-trek",
+   "src-wiki-piet-uys",
+   "src-samhs-uys-family",
+   "src-v12-samilitaryhistory-vol166jr"
+  ],
+  "records": [
+   "evt-1834-kommissietrek"
+  ],
+  "cast": [
+   {
+    "record": "per-pieter-lafras-uys",
+    "role": "Leader of the commission",
+    "role_af": "Leier van die kommissie",
+    "src": [
+     "src-wiki-great-trek"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1834-06",
+    "title": "A scouting trek is planned",
+    "title_af": "'n Verkenningstrek word beplan",
+    "text": "At meetings in Uitenhage and Grahamstown in June 1834, frontier leaders agree to send a commission to Natal and choose Piet Uys to lead it.",
+    "text_af": "By vergaderings in Uitenhage en Grahamstad in Junie 1834 besluit grensleiers om 'n kommissie na Natal te stuur en kies Piet Uys as leier.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-wiki-piet-uys"
+    ],
+    "loc": [
+     25.397,
+     -33.757
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1834-09-08",
+    "title": "Out of Grahamstown",
+    "title_af": "Uit Grahamstad",
+    "text": "On 8 September 1834 the commission leaves Grahamstown with 14 wagons and servants: 40 men and one woman in one account, 21 people in another.",
+    "text_af": "Op 8 September 1834 vertrek die kommissie uit Grahamstad met 14 waens en bediendes: 40 mans en een vrou volgens een berig, 21 mense volgens 'n ander.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-samhs-uys-family"
+    ],
+    "loc": [
+     26.5225,
+     -33.3106
+    ],
+    "record": "evt-1834-kommissietrek"
+   },
+   {
+    "n": 3,
+    "date": "1835-02",
+    "title": "Port Natal",
+    "title_af": "Port Natal",
+    "text": "In February 1835 the party reaches the small trading settlement at Port Natal. Seeing the country, Uys reportedly says that only heaven could be more beautiful.",
+    "text_af": "In Februarie 1835 bereik die geselskap die klein handelsnedersetting by Port Natal. Toe Uys die land sien, sê hy glo dat net die hemel mooier kan wees.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-samhs-uys-family"
+    ],
+    "loc": [
+     31.03,
+     -29.87
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1835-10",
+    "title": "Home with good news",
+    "title_af": "Huis toe met goeie nuus",
+    "text": "The commission leaves Port Natal in early June 1835 and is back in Grahamstown by October, full of praise for Natal's grass and water. (Another account has the party back in Uitenhage as early as February 1835.)",
+    "text_af": "Die kommissie verlaat Port Natal begin Junie 1835 en is teen Oktober terug in Grahamstad, vol lof vir Natal se gras en water. ('n Ander berig laat die geselskap al in Februarie 1835 in Uitenhage terugkeer.)",
+    "src": [
+     "src-wiki-great-trek",
+     "src-wiki-piet-uys"
+    ],
+    "loc": [
+     26.5225,
+     -33.3106
+    ]
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-tregardt",
+  "title": "Follow Louis Tregardt's trek, 1834–1839",
+  "title_af": "Volg Louis Tregardt se trek, 1834–1839",
+  "summary": "The first trekkers to leave for good: Louis Tregardt's families went further than anyone, from beyond the Kei to the Soutpansberg and over the Drakensberg to Delagoa Bay, where malaria killed most of them.",
+  "summary_af": "Die eerste trekkers wat vir goed vertrek het: Louis Tregardt se gesinne het verder as enigiemand gegaan, van anderkant die Kei na die Soutpansberg en oor die Drakensberg na Delagoabaai, waar malaria die meeste van hulle weggeraap het.",
+  "sources": [
+   "src-wiki-louis-tregardt",
+   "src-wiki-great-trek",
+   "src-historia-trichardt-departure",
+   "src-up-tregardt-diary"
+  ],
+  "records": [
+   "evt-1835-great-trek-tregardt",
+   "evt-1838-tregardt-delagoa-bay",
+   "evt-1836-van-rensburg-massacre"
+  ],
+  "cast": [
+   {
+    "record": "per-louis-tregardt",
+    "role": "Trek leader",
+    "role_af": "Trekleier",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ]
+   },
+   {
+    "record": "per-carolus-tregardt",
+    "role": "His son",
+    "role_af": "Sy seun",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ]
+   },
+   {
+    "record": "per-lang-hans-van-rensburg",
+    "role": "Travelled with him until April 1836",
+    "role_af": "Het tot April 1836 saam getrek",
+    "src": [
+     "src-wiki-great-trek"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1834",
+    "title": "Beyond the frontier",
+    "title_af": "Anderkant die grens",
+    "text": "Former field cornet Louis Tregardt leaves the colony and rents grazing from the Xhosa king Hintsa near the Kei (sources name the White or the Black Kei). In the 1834–35 war Colonel Harry Smith wants him arrested as an agitator. Place approximate.",
+    "text_af": "Oudveldkornet Louis Tregardt verlaat die kolonie en huur weiding by die Xhosa-koning Hintsa naby die Kei (bronne noem die Wit- of die Swart-Kei). In die oorlog van 1834–35 wil kolonel Harry Smith hom as opstoker laat arresteer. Plek by benadering.",
+    "src": [
+     "src-wiki-louis-tregardt",
+     "src-historia-trichardt-departure"
+    ],
+    "loc": [
+     27.82,
+     -32.04
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1835",
+    "title": "Between the Caledon and the Orange",
+    "title_af": "Tussen die Caledon en die Oranje",
+    "text": "In 1835 his families graze their herds between the Caledon and Orange rivers, just outside the colony; Lang Hans van Rensburg's party joins them. Place approximate.",
+    "text_af": "In 1835 laat sy gesinne hul vee tussen die Caledon- en Oranjerivier wei, net buite die kolonie; Lang Hans van Rensburg se geselskap sluit by hulle aan. Plek by benadering.",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ],
+    "loc": [
+     26.45,
+     -30.45
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1835-09",
+    "title": "North together",
+    "title_af": "Saam noord",
+    "text": "Tregardt, with eight families besides his own, and Van Rensburg's party set off north: in September 1835 by one account, early in 1836 by another. They cross the Vaal at Robert's Drift in January 1836.",
+    "text_af": "Tregardt, met agt gesinne buiten sy eie, en Van Rensburg se geselskap vertrek noord: in September 1835 volgens een berig, vroeg in 1836 volgens 'n ander. Hulle steek die Vaal in Januarie 1836 by Robertsdrif oor.",
+    "src": [
+     "src-wiki-louis-tregardt",
+     "src-wiki-great-trek"
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1836-04",
+    "title": "The quarrel at the Strydpoortberg",
+    "title_af": "Die twis by die Strydpoortberg",
+    "text": "About 110 km short of the Soutpansberg the leaders part ways: Tregardt objects that Van Rensburg is wasting scarce powder and lead on elephants for ivory. Van Rensburg goes on ahead. Place approximate.",
+    "text_af": "Sowat 110 km voor die Soutpansberg gaan die leiers uitmekaar: Tregardt maak beswaar dat Van Rensburg skaars kruit en lood op olifante vir ivoor mors. Van Rensburg gaan vooruit. Plek by benadering.",
+    "src": [
+     "src-wiki-louis-tregardt",
+     "src-wiki-great-trek"
+    ],
+    "loc": [
+     29.55,
+     -24.13
+    ]
+   },
+   {
+    "n": 5,
+    "date": "1836-05",
+    "title": "Camp at the salt pan",
+    "title_af": "Kamp by die soutpan",
+    "text": "From May to August 1836 Tregardt camps at the salt pan on the western end of the Soutpansberg. In July he rides east to the Limpopo looking for Van Rensburg, and on 31 July he starts his diary. Place approximate.",
+    "text_af": "Van Mei tot Augustus 1836 kamp Tregardt by die soutpan aan die westelike punt van die Soutpansberg. In Julie ry hy oos tot by die Limpopo om Van Rensburg te soek, en op 31 Julie begin hy sy dagboek. Plek by benadering.",
+    "src": [
+     "src-wiki-louis-tregardt",
+     "src-nwu-trichardt-dagboek"
+    ],
+    "loc": [
+     29.15,
+     -23.0
+    ]
+   },
+   {
+    "n": 6,
+    "date": "1836-11",
+    "title": "Below the Soutpansberg",
+    "title_af": "Onder die Soutpansberg",
+    "text": "In November 1836 the camp moves to the Dzanani area, near the later Schoemansdal and today's Louis Trichardt (Makhado), and stays until mid-1837, waiting in vain for Potgieter's people to follow.",
+    "text_af": "In November 1836 skuif die kamp na die Dzanani-omgewing, naby die latere Schoemansdal en die huidige Louis Trichardt (Makhado), en bly tot middel 1837, tevergeefs wagtend dat Potgieter se mense volg.",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ],
+    "loc": [
+     29.9,
+     -23.05
+    ],
+    "record": "evt-1835-great-trek-tregardt"
+   },
+   {
+    "n": 7,
+    "date": "1837-10-02",
+    "title": "Chuniespoort and the Olifants",
+    "title_af": "Chuniespoort en die Olifants",
+    "text": "Having left the Soutpansberg in August 1837 for the Portuguese at Delagoa Bay, the trek reaches the Olifants River by way of Chuniespoort on 2 October and consults the Pedi chief Sekwati. Place approximate.",
+    "text_af": "Nadat die trek in Augustus 1837 die Soutpansberg na die Portugese by Delagoabaai verlaat het, bereik dit op 2 Oktober die Olifantsrivier oor Chuniespoort en raadpleeg die Pedi-hoof Sekwati. Plek by benadering.",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ],
+    "loc": [
+     29.47,
+     -24.17
+    ]
+   },
+   {
+    "n": 8,
+    "date": "1837-12",
+    "title": "Over the Drakensberg",
+    "title_af": "Oor die Drakensberg",
+    "text": "The wagons are partly taken apart and hauled over the crest of the escarpment, a struggle of about two and a half months, before the long descent to the coastal plain.",
+    "text_af": "Die waens word gedeeltelik uitmekaar gehaal en oor die kruin van die platorand getrek, 'n stryd van sowat twee en 'n half maande, voor die lang afdraand na die kusvlakte.",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ]
+   },
+   {
+    "n": 9,
+    "date": "1838-04-13",
+    "title": "Delagoa Bay",
+    "title_af": "Delagoabaai",
+    "text": "After a final stage that began on 5 February, the trek reaches the Portuguese fort at Delagoa Bay on 13 April 1838. Malaria is already among them.",
+    "text_af": "Ná 'n laaste skof wat op 5 Februarie begin het, bereik die trek op 13 April 1838 die Portugese fort by Delagoabaai. Malaria is reeds onder hulle.",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ],
+    "loc": [
+     32.5732,
+     -25.9692
+    ],
+    "record": "evt-1838-tregardt-delagoa-bay"
+   },
+   {
+    "n": 10,
+    "date": "1838-10-25",
+    "title": "Deaths at the fort",
+    "title_af": "Sterftes by die fort",
+    "text": "Martha Tregardt dies on 1 May 1838, the day the diary ends; Louis dies of malaria on 25 October 1838 and is buried in what is now Maputo.",
+    "text_af": "Martha Tregardt sterf op 1 Mei 1838, die dag waarop die dagboek eindig; Louis sterf op 25 Oktober 1838 aan malaria en word begrawe in wat nou Maputo is.",
+    "src": [
+     "src-wiki-louis-tregardt",
+     "src-up-tregardt-diary"
+    ],
+    "loc": [
+     32.570972,
+     -25.96833
+    ]
+   },
+   {
+    "n": 11,
+    "date": "1839-07",
+    "title": "Rescued by sea",
+    "title_af": "Per see gered",
+    "text": "In the winter of 1839 the schooner Mazeppa carries the 26 survivors to Port Natal.",
+    "text_af": "In die winter van 1839 neem die skoener Mazeppa die 26 oorlewendes na Port Natal.",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ],
+    "loc": [
+     31.03,
+     -29.87
+    ]
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-van-rensburg",
+  "title": "Follow Lang Hans van Rensburg's trek, 1835–1836",
+  "title_af": "Volg Lang Hans van Rensburg se trek, 1835–1836",
+  "summary": "An elephant hunter's small party went north with Tregardt, broke away after a quarrel over gunpowder and ivory, and was wiped out in southern Mozambique in mid-1836.",
+  "summary_af": "'n Olifantjagter se klein geselskap het saam met Tregardt noord getrek, ná 'n twis oor kruit en ivoor weggebreek en is middel 1836 in die suide van Mosambiek uitgewis.",
+  "sources": [
+   "src-wiki-lang-hans-van-rensburg",
+   "src-wiki-great-trek",
+   "src-wiki-louis-tregardt"
+  ],
+  "records": [
+   "evt-1835-great-trek-tregardt",
+   "evt-1836-van-rensburg-massacre"
+  ],
+  "cast": [
+   {
+    "record": "per-lang-hans-van-rensburg",
+    "role": "Trek leader",
+    "role_af": "Trekleier",
+    "src": [
+     "src-wiki-lang-hans-van-rensburg"
+    ]
+   },
+   {
+    "record": "per-louis-tregardt",
+    "role": "Travelling companion until April 1836",
+    "role_af": "Reisgenoot tot April 1836",
+    "src": [
+     "src-wiki-louis-tregardt"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1835",
+    "title": "Joining Tregardt",
+    "title_af": "Saam met Tregardt",
+    "text": "Lang Hans van Rensburg, a frontier farmer and hunter born at the Sundays River in 1779, joins Tregardt's families between the Caledon and the Orange. With him is the Slagtersnek rebel Nicolaas Balthasar Prinsloo and his family. Place approximate.",
+    "text_af": "Lang Hans van Rensburg, 'n grensboer en jagter wat in 1779 by die Sondagsrivier gebore is, sluit tussen die Caledon en die Oranje by Tregardt se gesinne aan. Saam met hom is die Slagtersnek-rebel Nicolaas Balthasar Prinsloo en sy gesin. Plek by benadering.",
+    "src": [
+     "src-wiki-lang-hans-van-rensburg",
+     "src-wiki-louis-tregardt"
+    ],
+    "loc": [
+     26.45,
+     -30.45
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1836-01",
+    "title": "Over the Vaal",
+    "title_af": "Oor die Vaal",
+    "text": "The two parties cross the Vaal at Robert's Drift in January 1836 and head for the far north.",
+    "text_af": "Die twee geselskappe steek in Januarie 1836 die Vaal by Robertsdrif oor en mik na die verre noorde.",
+    "src": [
+     "src-wiki-great-trek"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1836-04",
+    "title": "The split",
+    "title_af": "Die skeiding",
+    "text": "At the Strydpoortberg the leaders quarrel over the powder and lead Van Rensburg spends on elephants. Van Rensburg's party, about 49 people, pushes on alone towards the coast to sell ivory. Place approximate.",
+    "text_af": "By die Strydpoortberg twis die leiers oor die kruit en lood wat Van Rensburg op olifante bestee. Van Rensburg se geselskap, sowat 49 mense, druk alleen voort na die kus om ivoor te verkoop. Plek by benadering.",
+    "src": [
+     "src-wiki-louis-tregardt",
+     "src-wiki-great-trek"
+    ],
+    "loc": [
+     29.55,
+     -24.13
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1836-07",
+    "title": "Killed near the Limpopo",
+    "title_af": "Gedood naby die Limpopo",
+    "text": "In mid-1836 the party is attacked and killed by warriors of the Gaza ruler Manukosi (Soshangane); only two children are spared. Accounts place it at Djinjispruit near Inhambane in July, or at a Limpopo ford in June. Place approximate.",
+    "text_af": "Middel 1836 word die geselskap deur krygers van die Gaza-heerser Manukosi (Soshangane) aangeval en gedood; net twee kinders word gespaar. Berigte plaas dit by Djinjispruit naby Inhambane in Julie, of by 'n Limpopodrif in Junie. Plek by benadering.",
+    "src": [
+     "src-wiki-lang-hans-van-rensburg",
+     "src-wiki-louis-tregardt",
+     "src-wiki-great-trek"
+    ],
+    "loc": [
+     33.3,
+     -23.9
+    ],
+    "record": "evt-1836-van-rensburg-massacre"
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-potgieter",
+  "title": "Follow Hendrik Potgieter's trek, 1835–1852",
+  "title_af": "Volg Hendrik Potgieter se trek, 1835–1852",
+  "summary": "The trek that stayed on the Highveld: from the Tarka across the Orange and the Vaal, through Vegkop and Mosega, to Potchefstroom, Ohrigstad and the Soutpansberg.",
+  "summary_af": "Die trek wat op die Hoëveld gebly het: van die Tarka oor die Oranje en die Vaal, deur Vegkop en Mosega, na Potchefstroom, Ohrigstad en die Soutpansberg.",
+  "sources": [
+   "src-wiki-hendrik-potgieter",
+   "src-wiki-great-trek",
+   "src-v12-samilitaryhistory-vol166jr",
+   "src-samhs-ndebele-part3"
+  ],
+  "records": [
+   "evt-1836-vegkop",
+   "evt-1836-thaba-nchu-council",
+   "evt-1837-mosega",
+   "evt-1838-italeni",
+   "evt-1838-potchefstroom-founded"
+  ],
+  "cast": [
+   {
+    "record": "per-hendrik-potgieter",
+    "role": "Trek leader",
+    "role_af": "Trekleier",
+    "src": [
+     "src-wiki-hendrik-potgieter"
+    ]
+   },
+   {
+    "record": "per-sarel-cilliers",
+    "role": "Joined with his family",
+    "role_af": "Het met sy gesin aangesluit",
+    "src": [
+     "src-wiki-great-trek"
+    ]
+   },
+   {
+    "record": "per-paul-kruger",
+    "role": "Trekked as a boy with his father's family",
+    "role_af": "Het as seun met sy vader se gesin getrek",
+    "src": [
+     "src-wiki-great-trek",
+     "src-wiki-paul-kruger"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1835-12",
+    "title": "Out of the Tarka",
+    "title_af": "Uit die Tarka",
+    "text": "Potgieter's party leaves the Tarka district in late 1835 or early 1836 (sources differ). Joined by the Cilliers and Kruger families, among them the boy Paul Kruger, it grows to more than 200 people.",
+    "text_af": "Potgieter se geselskap verlaat die Tarka-distrik laat in 1835 of vroeg in 1836 (bronne verskil). Saam met die Cilliers- en Kruger-gesinne, onder wie die seun Paul Kruger, groei dit tot meer as 200 mense.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-wiki-hendrik-potgieter"
+    ],
+    "loc": [
+     26.262,
+     -32.006
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1836-08",
+    "title": "Attack on the Vaal",
+    "title_af": "Aanval by die Vaal",
+    "text": "By August 1836 two groups with 40 wagons have crossed the Vaal near today's Parys; Ndebele warriors attack the Liebenberg family and other trekkers there. Place approximate.",
+    "text_af": "Teen Augustus 1836 het twee groepe met 40 waens die Vaal naby die huidige Parys oorgesteek; Ndebele-krygers val die Liebenberg-gesin en ander trekkers daar aan. Plek by benadering.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-v12-samilitaryhistory-vol166jr"
+    ],
+    "loc": [
+     27.45,
+     -26.9
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1836-10-16",
+    "title": "Vegkop",
+    "title_af": "Vegkop",
+    "text": "Potgieter's laager of 46 wagons on the Vegkop ridge beats off Mzilikazi's army, but the trekkers lose nearly all their livestock.",
+    "text_af": "Potgieter se laer van 46 waens op die Vegkop-rant slaan Mzilikazi se leër af, maar die trekkers verloor byna al hul vee.",
+    "src": [
+     "src-samhs-vegkop-retief",
+     "src-wiki-vegkop"
+    ],
+    "loc": [
+     27.91389,
+     -27.4775
+    ],
+    "record": "evt-1836-vegkop"
+   },
+   {
+    "n": 4,
+    "date": "1836-12-02",
+    "title": "A council at Thaba Nchu",
+    "title_af": "'n Raad by Thaba Nchu",
+    "text": "At Blesberg (Thaba Nchu) the trekkers elect their first council: Maritz its president, Potgieter the commandant.",
+    "text_af": "By Blesberg (Thaba Nchu) kies die trekkers hul eerste raad: Maritz die president, Potgieter die kommandant.",
+    "src": [
+     "src-samhs-ndebele-part3"
+    ],
+    "loc": [
+     26.82,
+     -29.21
+    ],
+    "record": "evt-1836-thaba-nchu-council"
+   },
+   {
+    "n": 5,
+    "date": "1837-01-17",
+    "title": "Mosega, then Kapain",
+    "title_af": "Mosega, toe Kapain",
+    "text": "A commando under Potgieter and Maritz attacks Mosega on 17 January 1837; a second commando with Uys in November 1837 drives Mzilikazi north across the Limpopo.",
+    "text_af": "'n Kommando onder Potgieter en Maritz val op 17 Januarie 1837 Mosega aan; 'n tweede kommando saam met Uys dryf Mzilikazi in November 1837 noord oor die Limpopo.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-wiki-hendrik-potgieter"
+    ],
+    "loc": [
+     26.08,
+     -25.62
+    ],
+    "record": "evt-1837-mosega"
+   },
+   {
+    "n": 6,
+    "date": "1838-04-11",
+    "title": "Italeni",
+    "title_af": "Italeni",
+    "text": "Riding into Natal to help after Retief's death, Potgieter and Uys are defeated at Italeni; Uys is killed and Potgieter, blamed for the defeat, goes back to the Highveld.",
+    "text_af": "Potgieter en Uys ry ná Retief se dood Natal in om te help en word by Italeni verslaan; Uys sneuwel en Potgieter, wat die skuld kry, gaan terug na die Hoëveld.",
+    "src": [
+     "src-wiki-italeni",
+     "src-wiki-hendrik-potgieter"
+    ],
+    "loc": [
+     31.2504,
+     -28.4605
+    ],
+    "record": "evt-1838-italeni"
+   },
+   {
+    "n": 7,
+    "date": "1838-12-22",
+    "title": "Potchefstroom",
+    "title_af": "Potchefstroom",
+    "text": "Potgieter founds Potchefstroom on the Mooi River, the first town north of the Vaal (official date 22 December 1838; research argues for 1839).",
+    "text_af": "Potgieter stig Potchefstroom aan die Mooirivier, die eerste dorp noord van die Vaal (amptelike datum 22 Desember 1838; navorsing pleit vir 1839).",
+    "src": [
+     "src-saho-potchefstroom-1838",
+     "src-nwu-potchefstroom-1838-1839"
+    ],
+    "loc": [
+     27.097,
+     -26.716
+    ],
+    "record": "evt-1838-potchefstroom-founded"
+   },
+   {
+    "n": 8,
+    "date": "1845",
+    "title": "Ohrigstad",
+    "title_af": "Ohrigstad",
+    "text": "Wary of British reach, Potgieter moves north-east and founds Ohrigstad in 1845, closer to the Portuguese harbours; malaria later forces it to be abandoned.",
+    "text_af": "Bedag op Britse invloed trek Potgieter noordoos en stig Ohrigstad in 1845, nader aan die Portugese hawens; malaria dwing later dat dit verlaat word.",
+    "src": [
+     "src-wiki-hendrik-potgieter"
+    ],
+    "loc": [
+     30.5603,
+     -24.7444
+    ]
+   },
+   {
+    "n": 9,
+    "date": "1852-12-16",
+    "title": "The Soutpansberg",
+    "title_af": "Die Soutpansberg",
+    "text": "From 1848 Potgieter's people settle at the Soutpansberg (Zoutpansbergdorp, later Schoemansdal), where he dies on 16 December 1852.",
+    "text_af": "Vanaf 1848 vestig Potgieter se mense hulle by die Soutpansberg (Zoutpansbergdorp, later Schoemansdal), waar hy op 16 Desember 1852 sterf.",
+    "src": [
+     "src-wiki-hendrik-potgieter"
+    ],
+    "loc": [
+     29.7706,
+     -23.0528
+    ]
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-maritz",
+  "title": "Follow Gerrit Maritz's trek, 1836–1838",
+  "title_af": "Volg Gerrit Maritz se trek, 1836–1838",
+  "summary": "The largest of the early treks: more than 700 people from Graaff-Reinet under a wealthy wagon maker who gave the trekkers their first council and led them in Natal until he died in 1838.",
+  "summary_af": "Die grootste van die vroeë treks: meer as 700 mense uit Graaff-Reinet onder 'n welgestelde wamaker wat die trekkers hul eerste raad gegee en hulle in Natal gelei het totdat hy in 1838 gesterf het.",
+  "sources": [
+   "src-wiki-maritz",
+   "src-wiki-great-trek",
+   "src-samhs-ndebele-part3",
+   "src-sahris-sooilaer"
+  ],
+  "records": [
+   "evt-1836-thaba-nchu-council",
+   "evt-1837-retief-governor",
+   "evt-1838-maritz-dies"
+  ],
+  "cast": [
+   {
+    "record": "per-gerrit-maritz",
+    "role": "Trek leader",
+    "role_af": "Trekleier",
+    "src": [
+     "src-wiki-maritz"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1836-09",
+    "title": "From Graaff-Reinet",
+    "title_af": "Uit Graaff-Reinet",
+    "text": "In September 1836 Gerrit Maritz, a wagon maker of Graaff-Reinet, leads more than 700 people north, about 100 of them white men.",
+    "text_af": "In September 1836 lei Gerrit Maritz, 'n wamaker van Graaff-Reinet, meer as 700 mense noord, sowat 100 van hulle wit mans.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-wiki-maritz"
+    ],
+    "loc": [
+     24.53,
+     -32.25
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1836-11-19",
+    "title": "At Blesberg",
+    "title_af": "By Blesberg",
+    "text": "The Maritz trek reaches Blesberg (Thaba Nchu) on 19 November 1836, days after Potgieter's people return from Vegkop.",
+    "text_af": "Die Maritz-trek bereik Blesberg (Thaba Nchu) op 19 November 1836, dae nadat Potgieter se mense van Vegkop af terugkeer.",
+    "src": [
+     "src-samhs-ndebele-part3"
+    ],
+    "loc": [
+     26.82,
+     -29.21
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1836-12-02",
+    "title": "The first council",
+    "title_af": "Die eerste raad",
+    "text": "A Burgerraad of seven is elected by secret ballot: Maritz its president and magistrate, Potgieter the commandant.",
+    "text_af": "'n Burgerraad van sewe word by geheime stemming gekies: Maritz die president en landdros, Potgieter die kommandant.",
+    "src": [
+     "src-samhs-ndebele-part3"
+    ],
+    "loc": [
+     26.82,
+     -29.21
+    ],
+    "record": "evt-1836-thaba-nchu-council"
+   },
+   {
+    "n": 4,
+    "date": "1837-04-17",
+    "title": "Retief takes the lead",
+    "title_af": "Retief neem die leiding",
+    "text": "In Maritz's laager the assembly elects Piet Retief governor; Maritz stays magistrate and president of the council.",
+    "text_af": "In Maritz se laer kies die vergadering Piet Retief tot goewerneur; Maritz bly landdros en president van die raad.",
+    "src": [
+     "src-hts-17-april-1837",
+     "src-litnet-nine-articles"
+    ],
+    "loc": [
+     27.01,
+     -28.52
+    ],
+    "record": "evt-1837-retief-governor"
+   },
+   {
+    "n": 5,
+    "date": "1838-09-23",
+    "title": "Sooilaer",
+    "title_af": "Sooilaer",
+    "text": "After following Retief into Natal and holding the trekkers together through 1838, Maritz dies of illness at Sooilaer on the Little Tugela on 23 September 1838. Place approximate.",
+    "text_af": "Nadat hy Retief Natal in gevolg en die trekkers deur 1838 bymekaargehou het, sterf Maritz op 23 September 1838 aan siekte by Sooilaer aan die Klein-Tugela. Plek by benadering.",
+    "src": [
+     "src-sahris-sooilaer",
+     "src-saho-maritz-death"
+    ],
+    "loc": [
+     29.78,
+     -29.03
+    ],
+    "record": "evt-1838-maritz-dies"
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-retief",
+  "title": "Follow Piet Retief's trek, 1837–1838",
+  "title_af": "Volg Piet Retief se trek, 1837–1838",
+  "summary": "Retief left the Winterberg with a manifesto, became governor of the united laagers and led them over the Drakensberg into Natal, where he and his men were killed at uMgungundlovu.",
+  "summary_af": "Retief het die Winterberg met 'n manifes verlaat, goewerneur van die verenigde laers geword en hulle oor die Drakensberg Natal in gelei, waar hy en sy manne by uMgungundlovu gedood is.",
+  "sources": [
+   "src-wiki-piet-retief",
+   "src-wiki-great-trek",
+   "src-litnet-nine-articles",
+   "src-memory-to-marble"
+  ],
+  "records": [
+   "evt-1837-retief-manifesto",
+   "evt-1837-retief-governor",
+   "evt-1838-retief-dingane-treaty",
+   "evt-1838-retief-killed",
+   "evt-1838-weenen-massacre"
+  ],
+  "cast": [
+   {
+    "record": "per-piet-retief",
+    "role": "Trek leader and governor",
+    "role_af": "Trekleier en goewerneur",
+    "src": [
+     "src-wiki-piet-retief"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1837-02",
+    "title": "From the Winterberg",
+    "title_af": "Uit die Winterberg",
+    "text": "Early in February 1837 Retief's household leaves his farm in the Winterberg district in two wagons and joins a party of 30 more; they cross the Orange into independent territory. Place approximate.",
+    "text_af": "Vroeg in Februarie 1837 verlaat Retief se huishouding sy plaas in die Winterberg-distrik met twee waens en sluit by 'n geselskap van nog 30 aan; hulle steek die Oranje oor na onafhanklike gebied. Plek by benadering.",
+    "src": [
+     "src-wiki-piet-retief"
+    ],
+    "loc": [
+     26.4,
+     -32.35
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1837-02-02",
+    "title": "The manifesto",
+    "title_af": "Die manifes",
+    "text": "Retief's manifesto, explaining why the trekkers are leaving the colony, appears in the Graham's Town Journal.",
+    "text_af": "Retief se manifes, wat verduidelik waarom die trekkers die kolonie verlaat, verskyn in die Graham's Town Journal.",
+    "src": [
+     "src-wiki-1837-in-sa",
+     "src-wiki-piet-retief"
+    ],
+    "loc": [
+     26.5225,
+     -33.3106
+    ],
+    "record": "evt-1837-retief-manifesto"
+   },
+   {
+    "n": 3,
+    "date": "1837-04-17",
+    "title": "Governor of the united laagers",
+    "title_af": "Goewerneur van die verenigde laers",
+    "text": "Soon after he reaches the laagers, the assembly elects Retief governor and chief commandant.",
+    "text_af": "Kort nadat hy die laers bereik, kies die vergadering Retief tot goewerneur en hoofkommandant.",
+    "src": [
+     "src-hts-17-april-1837",
+     "src-litnet-nine-articles"
+    ],
+    "loc": [
+     27.01,
+     -28.52
+    ],
+    "record": "evt-1837-retief-governor"
+   },
+   {
+    "n": 4,
+    "date": "1837-06-06",
+    "title": "The Nine Articles",
+    "title_af": "Die Nege Artikels",
+    "text": "About 140 men at the Little Vet River adopt the Nine Articles; Retief is installed on 6 and 11 June.",
+    "text_af": "Sowat 140 mans by die Klein-Vetrivier aanvaar die Nege Artikels; Retief word op 6 en 11 Junie ingehuldig.",
+    "src": [
+     "src-litnet-nine-articles",
+     "src-memory-to-marble"
+    ],
+    "loc": [
+     27.01,
+     -28.52
+    ]
+   },
+   {
+    "n": 5,
+    "date": "1837-11",
+    "title": "Over the Drakensberg",
+    "title_af": "Oor die Drakensberg",
+    "text": "Retief rides ahead into Natal to Port Natal and to King Dingane, while his followers bring the wagons down the Drakensberg passes in October and November 1837.",
+    "text_af": "Retief ry vooruit Natal in na Port Natal en na koning Dingane, terwyl sy volgelinge in Oktober en November 1837 die waens by die Drakensbergpasse afbring.",
+    "src": [
+     "src-wiki-great-trek",
+     "src-memory-to-marble"
+    ]
+   },
+   {
+    "n": 6,
+    "date": "1838-02-04",
+    "title": "The treaty",
+    "title_af": "Die verdrag",
+    "text": "At uMgungundlovu Dingane is said to sign a deed ceding land to the trekkers; the document and its meaning are disputed.",
+    "text_af": "By uMgungundlovu teken Dingane glo 'n akte wat grond aan die trekkers afstaan; die dokument en sy betekenis word betwis.",
+    "src": [
+     "src-wiki-piet-retief"
+    ],
+    "loc": [
+     31.27,
+     -28.4269
+    ],
+    "record": "evt-1838-retief-dingane-treaty"
+   },
+   {
+    "n": 7,
+    "date": "1838-02-06",
+    "title": "uMgungundlovu",
+    "title_af": "uMgungundlovu",
+    "text": "Retief and his party, about 100 men, are killed at Dingane's royal homestead.",
+    "text_af": "Retief en sy geselskap, sowat 100 mans, word by Dingane se koningskraal gedood.",
+    "src": [
+     "src-wiki-retief-massacre"
+    ],
+    "loc": [
+     31.27,
+     -28.4269
+    ],
+    "record": "evt-1838-retief-killed"
+   },
+   {
+    "n": 8,
+    "date": "1838-02-17",
+    "title": "Bloukrans",
+    "title_af": "Bloukrans",
+    "text": "Zulu regiments fall on the trekker camps along the Bloukrans and Bushmans rivers around today's Weenen.",
+    "text_af": "Zoeloeregimente val die trekkerkampe langs die Bloukrans- en Boesmansrivier rondom die huidige Weenen aan.",
+    "src": [
+     "src-wiki-weenen-massacre"
+    ],
+    "loc": [
+     29.8431,
+     -28.8506
+    ],
+    "record": "evt-1838-weenen-massacre"
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-uys",
+  "title": "Follow the Uys family trek, 1836–1838",
+  "title_af": "Volg die Uys-familietrek, 1836–1838",
+  "summary": "More than a hundred members of one family left the Uitenhage district for Natal in 1837 behind the old patriarch Jacobus Uys; Piet Uys and his son Dirkie fell at Italeni a year later.",
+  "summary_af": "Meer as honderd lede van een familie het in 1837 agter die ou patriarg Jacobus Uys uit die Uitenhage-distrik na Natal vertrek; Piet Uys en sy seun Dirkie het 'n jaar later by Italeni gesneuwel.",
+  "sources": [
+   "src-wiki-piet-uys",
+   "src-wiki-great-trek",
+   "src-samhs-uys-family",
+   "src-memory-to-marble"
+  ],
+  "records": [
+   "evt-1838-italeni"
+  ],
+  "cast": [
+   {
+    "record": "per-pieter-lafras-uys",
+    "role": "Trek leader",
+    "role_af": "Trekleier",
+    "src": [
+     "src-wiki-piet-uys"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1836-12",
+    "title": "Selling up",
+    "title_af": "Uitverkoop",
+    "text": "Piet Uys, who had led the 1834 commission, sells his farm in the Humansdorp–Uitenhage district in December 1836. Place approximate.",
+    "text_af": "Piet Uys, wat die kommissie van 1834 gelei het, verkoop sy plaas in die Humansdorp–Uitenhage-distrik in Desember 1836. Plek by benadering.",
+    "src": [
+     "src-wiki-piet-uys"
+    ],
+    "loc": [
+     25.397,
+     -33.757
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1837-04",
+    "title": "The Uys family trek",
+    "title_af": "Die Uys-familietrek",
+    "text": "In April 1837 more than 100 members of the Uys family set out, with the 65-year-old Jacobus Uys as the trek's nominal head; that month the old man is presented with a Bible.",
+    "text_af": "In April 1837 vertrek meer as 100 lede van die Uys-familie, met die 65-jarige Jacobus Uys as die trek se nominale hoof; daardie maand word 'n Bybel aan die ou man oorhandig.",
+    "src": [
+     "src-wiki-piet-uys",
+     "src-wiki-great-trek",
+     "src-samhs-uys-family",
+     "src-memory-to-marble"
+    ],
+    "loc": [
+     25.397,
+     -33.757
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1837-06",
+    "title": "Among the laagers",
+    "title_af": "Tussen die laers",
+    "text": "The Uys party joins the trekkers on the Highveld near the Vet rivers. Place approximate.",
+    "text_af": "Die Uys-geselskap sluit by die trekkers op die Hoëveld naby die Vetriviere aan. Plek by benadering.",
+    "src": [
+     "src-wiki-piet-uys"
+    ],
+    "loc": [
+     27.01,
+     -28.52
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1838-04-11",
+    "title": "Italeni",
+    "title_af": "Italeni",
+    "text": "Riding against Dingane with Potgieter after the killings of February 1838, Piet Uys is killed at Italeni, and his son Dirkie dies beside him.",
+    "text_af": "Terwyl hy ná die moorde van Februarie 1838 saam met Potgieter teen Dingane ry, sneuwel Piet Uys by Italeni, en sy seun Dirkie sterf langs hom.",
+    "src": [
+     "src-wiki-italeni",
+     "src-wiki-piet-uys"
+    ],
+    "loc": [
+     31.2504,
+     -28.4605
+    ],
+    "record": "evt-1838-italeni"
+   }
+  ],
+  "trek": true
+ },
+ {
+  "id": "story-trek-pretorius",
+  "title": "Follow Andries Pretorius to Natal, 1837–1838",
+  "title_af": "Volg Andries Pretorius na Natal, 1837–1838",
+  "summary": "A Graaff-Reinet farmer who scouted the trek country in 1837 was called to lead the leaderless Natal trekkers in 1838; within a month came the Vow and the Battle of Blood River (Ncome).",
+  "summary_af": "'n Graaff-Reinetse boer wat die trekland in 1837 verken het, is in 1838 geroep om die leierlose Natalse trekkers te lei; binne 'n maand het die Gelofte en die Slag van Bloedrivier (Ncome) gevolg.",
+  "sources": [
+   "src-wiki-andries-pretorius",
+   "src-wiki-great-trek",
+   "src-saho-pretorius-bio",
+   "src-historia-pretorius-graaff-reinet"
+  ],
+  "records": [
+   "evt-1838-pretorius-takes-command",
+   "evt-1838-the-vow",
+   "evt-1838-ncome"
+  ],
+  "cast": [
+   {
+    "record": "per-andries-pretorius",
+    "role": "Commandant-General",
+    "role_af": "Kommandant-generaal",
+    "src": [
+     "src-wiki-andries-pretorius"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "n": 1,
+    "date": "1837-10",
+    "title": "A scouting ride",
+    "title_af": "'n Verkenningsrit",
+    "text": "From October 1837 to January 1838 Pretorius rides from Graaff-Reinet to visit the trekkers and Port Natal, then returns to sell his property.",
+    "text_af": "Van Oktober 1837 tot Januarie 1838 ry Pretorius van Graaff-Reinet af om die trekkers en Port Natal te besoek, en keer dan terug om sy eiendom te verkoop.",
+    "src": [
+     "src-historia-pretorius-graaff-reinet",
+     "src-wiki-andries-pretorius"
+    ],
+    "loc": [
+     24.53,
+     -32.25
+    ]
+   },
+   {
+    "n": 2,
+    "date": "1838-10",
+    "title": "Called to Natal",
+    "title_af": "Na Natal geroep",
+    "text": "When the leaderless Natal trekkers send for him, he leaves the trek he had begun towards the Modder River and hurries to the Little Tugela.",
+    "text_af": "Toe die leierlose Natalse trekkers hom laat roep, los hy die trek wat hy na die Modderrivier begin het en haas hom na die Klein-Tugela.",
+    "src": [
+     "src-wiki-andries-pretorius"
+    ]
+   },
+   {
+    "n": 3,
+    "date": "1838-11-22",
+    "title": "At the laagers",
+    "title_af": "By die laers",
+    "text": "Pretorius reaches the main laager on the Little Tugela on 22 November 1838. Place approximate.",
+    "text_af": "Pretorius bereik die hooflaer aan die Klein-Tugela op 22 November 1838. Plek by benadering.",
+    "src": [
+     "src-saho-pretorius-bio",
+     "src-memory-to-marble"
+    ],
+    "loc": [
+     29.78,
+     -29.03
+    ]
+   },
+   {
+    "n": 4,
+    "date": "1838-11-25",
+    "title": "Commandant-General",
+    "title_af": "Kommandant-generaal",
+    "text": "He takes command of the Natal trekkers and prepares a commando against Dingane.",
+    "text_af": "Hy neem bevel oor die Natalse trekkers en berei 'n kommando teen Dingane voor.",
+    "src": [
+     "src-saho-pretorius-bio",
+     "src-wiki-andries-pretorius"
+    ],
+    "loc": [
+     29.78,
+     -29.03
+    ],
+    "record": "evt-1838-pretorius-takes-command"
+   },
+   {
+    "n": 5,
+    "date": "1838-12-16",
+    "title": "The Vow and Blood River",
+    "title_af": "Die Gelofte en Bloedrivier",
+    "text": "After the Vow of 9 December, the commando's laager on the Ncome beats off Dingane's army on 16 December 1838.",
+    "text_af": "Ná die Gelofte van 9 Desember slaan die kommando se laer aan die Ncome op 16 Desember 1838 Dingane se leër af.",
+    "src": [
+     "src-wiki-blood-river",
+     "src-wiki-andries-pretorius"
+    ],
+    "loc": [
+     30.5417,
+     -28.1053
+    ],
+    "record": "evt-1838-ncome"
+   }
+  ],
+  "trek": true
+ },
+ {
   "id": "story-bethlehem-to-brandwater",
   "title": "From Bloemfontein to Bethlehem and the Brandwater Basin",
   "title_af": "Van Bloemfontein na Bethlehem en die Brandwaterkom",

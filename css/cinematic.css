@@ -640,10 +640,24 @@ body.region-open .cat-widget, body.region-open .ppl-widget { visibility: hidden;
 .ocean-mark button.om-card { cursor: pointer; }
 .ocean-mark button.om-card:hover { background: linear-gradient(180deg, rgba(8, 34, 62, 0.8), rgba(8, 34, 62, 0.6)); }
 .ocean-mark .om-k { font: 600 10px/1.2 var(--font-head); letter-spacing: 0.22em; text-transform: uppercase; color: #cfe6ff; }
+.ocean-mark .om-card .om-k { color: color-mix(in srgb, var(--sc, #cfe6ff) 45%, #ffffff); }
 .ocean-mark .om-title { font: 800 21px/1.08 var(--font-head); letter-spacing: 0.06em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6), 0 0 14px rgba(120, 190, 255, 0.55); }
 .ocean-mark .om-date { font: 700 13px/1.2 var(--font-head); letter-spacing: 0.1em; color: #fff; }
 .ocean-mark .om-line { font-size: 12.5px; line-height: 1.34; color: rgba(255, 255, 255, 0.95); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); }
-.ocean-mark .om-go { font: 600 11px/1 var(--font-head); letter-spacing: 0.16em; text-transform: uppercase; color: #cfe6ff; margin-top: 2px; }
+/* the kicker in the colour of its series: British red, trek blue, other happenings gold (#45) */
+.ocean-mark .om-card { border-top: 3px solid var(--sc, #fff); }
+.ocean-mark .om-acts { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.ocean-mark .om-acts:empty { display: none; }
+.ocean-mark .om-go { font: 700 11px/1 var(--font-head); letter-spacing: 0.14em; text-transform: uppercase; color: #fff; cursor: pointer;
+  padding: 6px 10px; border-radius: var(--pill); border: 1px solid rgba(255, 255, 255, 0.75); background: rgba(47, 140, 255, 0.45); }
+.ocean-mark .om-go.ghost { background: none; border-color: rgba(255, 255, 255, 0.45); }
+.ocean-mark .om-go:hover { background: rgba(47, 140, 255, 0.8); }
+.ocean-mark .om-rows { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 3px; pointer-events: auto; }
+.ocean-mark .om-rows button { width: 100%; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; text-align: left; cursor: pointer;
+  padding: 5px 10px; border: 0; border-left: 3px solid var(--sc, #fff); border-radius: 6px; background: rgba(8, 34, 62, 0.55); color: #fff; font-family: var(--font-ui); }
+.ocean-mark .om-rows button:hover { background: rgba(8, 34, 62, 0.85); }
+.ocean-mark .om-rows b { font: 700 12.5px/1.2 var(--font-head); letter-spacing: 0.04em; text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ocean-mark .om-rows span { flex: none; font-size: 11.5px; color: #dbeaff; }
 .ocean-mark.boom .om-card { animation: om-boom 1.5s cubic-bezier(.2, .9, .25, 1); }
 .ocean-mark.boom::before { content: ""; position: absolute; left: 50%; top: 50%; width: 140px; height: 140px; margin: -70px 0 0 -70px; border-radius: 50%; pointer-events: none;
   border: 3px solid #fff; box-shadow: 0 0 26px #9fd0ff; animation: rb-ring 1.3s ease-out forwards; }
@@ -656,5 +670,6 @@ body.region-open .cat-widget, body.region-open .ppl-widget { visibility: hidden;
 }
 @media (prefers-reduced-motion: reduce) { .ocean-mark.boom .om-card, .ocean-mark.boom::before { animation: none; } }
 .ocean-mark.compact { width: auto; max-width: min(300px, 60vw); }
-.ocean-mark.compact .om-line, .ocean-mark.compact .om-k { display: none; }
+.ocean-mark.compact .om-line, .ocean-mark.compact .om-k, .ocean-mark.compact .om-rows li:nth-child(n+3) { display: none; }
 .ocean-mark.compact .om-title { font-size: 16px; }
+@media (max-width: 760px) { .ocean-mark.compact .om-rows li:nth-child(n+2), .ocean-mark.compact .om-rows span { display: none; } .ocean-mark .om-go { padding: 5px 8px; font-size: 10px; } }

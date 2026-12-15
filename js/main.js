@@ -131,6 +131,8 @@ async function loadData() {
   db.regions = new Map(); try { for (const x of await getJSON('data/regions.json')) db.regions.set(x.id, x); } catch { /* none yet */ }
   // milestones of the British presence, over the ocean (owner, 15 Dec 2026)
   try { db.british = await getJSON('data/british-presence.json'); } catch { db.british = []; }
+  // the treks and other major happenings over the ocean (owner, 15 Dec 2026, request 45)
+  try { db.headlines = await getJSON('data/headlines.json'); } catch { db.headlines = []; }
   db.storiesByRec = new Map();
   for (const st of db.stories) for (const id of new Set([...(st.records ?? []), ...st.steps.map(s => s.record).filter(Boolean)])) {
     if (!db.storiesByRec.has(id)) db.storiesByRec.set(id, []);
@@ -221,6 +223,14 @@ function monthDays(y, m) {
   }
   return out;
 }
+/** Open a storyline: its card on the right and its numbered markers and path on the map. */
+function showStoryById(id) {
+  const st = db.stories.find(s => s.id === id); if (!st) return;
+  navPush(`story:${st.id}`, state.lang === 'af' && st.title_af ? st.title_af : st.title);
+  state.selected = null; mapView.setCallout(null); battle.hideBattle();
+  openStory(st); story.showStory(st); insight.hide(); sound.sfx('open'); refresh();
+}
+
 function openFromCalendar(id) {
   const r = db.byId.get(id); if (!r) return;
   timeline.pause(); if (r.kind !== 'person') setTime(recordSpan(r).s); selectRecord(id, { fly: !!r.loc });
@@ -445,12 +455,7 @@ async function boot() {
       return [ls, ...list];
     },
     linksTo: (id) => db.linksIn.get(id) ?? [],
-    onStory: (id) => {
-      const st = db.stories.find(s => s.id === id); if (!st) return;
-      navPush(`story:${st.id}`, state.lang === 'af' && st.title_af ? st.title_af : st.title);
-      state.selected = null; mapView.setCallout(null); battle.hideBattle();
-      openStory(st); story.showStory(st); insight.hide(); sound.sfx('open'); refresh();
-    },
+    onStory: (id) => showStoryById(id),
     onStoryStep: (id, n) => {
       const st = db.stories.find(s => s.id === id); const sp = st?.steps.find(s => s.n === n); if (!sp) return;
       timeline.pause(); setTime(dateStartT(sp.date));
@@ -570,7 +575,8 @@ async function boot() {
     regionText: (id, group) => db.regions.get(id) ?? db.regions.get(group) ?? null,
     getSource: (id) => db.sources.get(id),
   });
-  ocean.initOcean(mapView.getMap(), db.british, { openRecord: (id) => openFromCalendar(id) });
+  ocean.initOcean(mapView.getMap(), { british: db.british, headlines: db.headlines, records: db.mapRecords, stories: db.stories },
+    { openRecord: (id) => openFromCalendar(id), openStory: (id) => showStoryById(id) });
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
   // links inside card text (Wikipedia-style): every record, storyline, point of interest and town by name
