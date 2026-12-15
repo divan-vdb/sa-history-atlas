@@ -1,3 +1,4 @@
+import { infoClose } from './info-close.js';
 // A full-screen 3D model viewer for replicas (owner, 8 Dec 2026: "Monuments need accurate 3D replicas installed
 // when clicking on the Voortrekker monument"). Orbit, zoom, pan, reset, front and aerial views, full screen, the
 // grounds on or off, a cut-away section of the interior, the sunbeam of 16 December, and numbered features with
@@ -136,11 +137,11 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
       </div>
     </div>
     <div class="rv-stage"><div class="rv-loading">${esc(tr('rv.loading', 'Building the model…'))}</div><div class="rv-pins"></div>
-      <div class="rv-help">${esc(tr('rv.help', 'Drag to turn · scroll or pinch to zoom · Shift-drag or right-drag to move'))}</div></div>
+      <div class="rv-help">${infoClose(lang)}${esc(tr('rv.help', 'Drag to turn · scroll or pinch to zoom · Shift-drag or right-drag to move'))}</div></div>
     <aside class="rv-side">
       <ol class="rv-list"></ol>
       <div class="rv-info" hidden></div>
-      <details class="rv-how"><summary>${esc(tr('rv.how', 'How this model is made'))}</summary><p>${esc(L(cfg, 'note'))}</p>
+      <details class="rv-how"><summary>${esc(tr('rv.how', 'How this model is made'))}</summary>${infoClose(lang)}<p>${esc(L(cfg, 'note'))}</p>
         <ul>${cfg.sources.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul></details>
     </aside>`;
   document.body.append(el);
@@ -250,13 +251,22 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
     if (sid === 'sunbeam' && !state.sun) { state.sun = true; apply(); }
     state.sel = sid;
     info.hidden = false;
-    info.innerHTML = `<h3><span class="rv-n">${spots.indexOf(s) + 1}</span> ${esc(L(s, 't'))}</h3><p>${esc(L(s, 'd'))}</p>`;
+    info.innerHTML = `${infoClose(lang)}<h3><span class="rv-n">${spots.indexOf(s) + 1}</span> ${esc(L(s, 't'))}</h3><p>${esc(L(s, 'd'))}</p>`;
     // turn towards the feature without changing the zoom much
     o.target.set(s.p[0] * 0.5, Math.max(4, s.p[1]), s.p[2] * 0.5);
     if (Math.hypot(s.p[0], s.p[2]) > 3) o.theta = Math.atan2(s.p[0], s.p[2]) + (s.sec ? 0 : 0.25);
     renderList(); place();
   }
   el.addEventListener('click', (e) => {
+    const dismiss = e.target.closest('.atlas-info-close');
+    if (dismiss) {
+      e.stopPropagation();
+      const box = dismiss.parentElement;
+      if (box.matches('details')) { box.open = false; box.querySelector('summary').focus(); }
+      else if (box === info) { state.sel = null; info.hidden = true; renderList(); place(); }
+      else box.hidden = true;
+      return;
+    }
     const sp = e.target.closest('[data-spot]'); if (sp) { select(sp.dataset.spot); return; }
     const b = e.target.closest('[data-v]'); if (!b) return;
     const v = b.dataset.v;
