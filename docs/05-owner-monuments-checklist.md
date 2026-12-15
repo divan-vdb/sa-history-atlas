@@ -4,10 +4,10 @@ Audit date: 2026-12-15. Item numbers refer to the owner's supplied numbered list
 
 | Status | Count | Checklist numbers |
 |---|---:|---|
-| Existing map matches (some generic only) | 43 | 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 30, 31, 33, 35, 36, 42, 46, 47, 48, 52, 66, 67, 70, 71, 72, 78, 83, 87, 97, 99, 117 |
-| New structured bilingual site records | 37 | 3, 5, 13, 23, 25, 27, 29, 32, 34, 37, 38, 39, 40, 43, 44, 45, 49, 50, 51, 53, 54, 55, 56, 57, 59, 60, 62, 63, 74, 75, 76, 79, 81, 84, 85, 88, 106 |
-| Partial match; distinct elements to verify | 1 | 118 |
-| Pending independent source or precise location/identity verification | 39 | 41, 58, 61, 64, 65, 68, 69, 73, 77, 80, 82, 86, 89, 90, 91, 92, 93, 94, 95, 96, 98, 100, 101, 102, 103, 104, 105, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 119, 120 |
+| Existing map matches (some generic only) | 44 | 1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 30, 31, 33, 35, 36, 42, 46, 47, 48, 52, 66, 67, 70, 71, 72, 78, 83, 86, 87, 97, 99, 117 |
+| New structured bilingual site records | 47 | 3, 5, 13, 23, 25, 27, 29, 32, 34, 37, 38, 39, 40, 43, 44, 45, 49, 50, 51, 53, 54, 55, 56, 57, 59, 60, 62, 63, 64, 68, 73, 74, 75, 76, 77, 79, 81, 82, 84, 85, 88, 100, 101, 103, 106, 108, 118 |
+| Partial match; date or identity still to verify | 2 | 61, 120 |
+| Pending independent source or precise location/identity verification | 27 | 41, 58, 65, 69, 80, 89, 90, 91, 92, 93, 94, 95, 96, 98, 102, 104, 105, 107, 109, 110, 111, 112, 113, 114, 115, 116, 119 |
 
 ## Chronology and identity notes
 - 3: Bathurst Toposcope 1968 (Bailey's Beacon 1859); not 1882.
@@ -51,3 +51,24 @@ Existing generic SAHO records can carry approximate or erroneous coordinates. Do
 - 81: Andries equestrian monument on Pretorius Square; not the Graaff-Reinet monument or VTM sculpture.
 - 84–85: Retief 6 April 1962 and Maritz 16 December 1970, distinct sculptures at same precinct. Exact individual sculpture positions remain to be established; shared coordinates are provisional.
 - 82: conflicting published coordinates for M.W. Pretorius statue; verify exact point before adding. The statue is separate from Andries's monument.
+
+## Remaining forty — further research, 2026-12-15
+- 64: 1956 Woltemade statue, historical Pinelands location through atlas endpoint; relocated to Milnerton in 2026.
+- 68: Luthuli statue, 2004, KwaDukuza town-hall precinct.
+- 73: 1986 memorial tombstone; approximate pin at KwaNobuhle cemetery, not the separate Heroes Monument.
+- 77: centre construction began August 2014, incomplete at 2023 endpoint. Separate 2002 grave record added; not a second checklist item.
+- 82: separate standing M.W. Pretorius statue; contemporary report gives 21 October 1955. City Hall precinct coordinate only, conflicting published pin rejected.
+- 86: integral sculpture already covered by VTM record, expanded with casting history; no separate pin.
+- 100: Steyn statue unveiled 28 September 1929, relocated in 2020; current museum precinct approximate, not surveyed; year-end phase is a display approximation.
+- 101: Brand statue unveiled 5 July 1893; 1915 relocation within government grounds. UFS catalogue text consulted, page image not independently checked.
+- 103: De la Rey equestrian statue 1965; photo-based approximate coordinate.
+- 108: Platrand burgher memorial dedicated 10 October 1979.
+- 118: distinct 1969 Burgher Monument added alongside existing 1908 Scandinavian memorial.
+- 61: Heavy Artillery Memorial added using documented 26 April 1970 rededication, original erection date not established. Partial match only.
+- 120: documented Doornbult concentration camp cemetery near Hopetown added (1901); no evidence for supplied Lichtenburg location or 1938 monument date. Partial match only.
+- 69: 2012 land handover does not establish completion of the Sobukwe memorial.
+- 90: Utrecht monument may refer to Petrus Lafras Uys rather than Piet and Dirkie Uys; distinct identity unverified.
+- 98: documented relocation of a full Danie Theron statue from Kimberley to Fort Schanskop circa 2001–02; claimed separate 1968 bust remains unverified.
+- 116: Artefacts catalogues Senekal's memorial with coordinates; erection date remains unverified.
+
+13 additional site records and one existing dossier enrichment; 91/120 checklist items accounted for, 2 partial and 27 pending. Coordinates marked approximate are not surveyed positions.
