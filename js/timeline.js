@@ -1,8 +1,8 @@
 // Timeline scrubber (plan §6, D5, D12): non-linear D3 track, month snapping from 1488,
-// play / reverse / speeds, ±month, ±year, ±event, era chips and an event-density strip.
+// ±month, ±year, ±event (also the , and . keys), era chips and an event-density strip; no playback.
 import { tToFrac, fracToT, snap, T_MIN, T_MAX, SEGMENTS, yearMonth, fromYearMonth, unitAt } from './time.js';
 import { t as tx, fmtSlider } from './i18n.js';
-import { ERAS, SPEEDS } from './config.js';
+import { ERAS } from './config.js';
 
 const d3 = window.d3;
 const chev = (d) => `<path d="${d}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -10,9 +10,6 @@ const ICON = {
   prevEvent: '<path d="M5 5h2.4v14H5z"/><path d="M19 5v14L8.5 12z"/>',
   backYear: chev('M12 6l-6 6 6 6M19 6l-6 6 6 6'),
   backMonth: chev('M15 6l-6 6 6 6'),
-  reverse: '<path d="M17 5v14L6 12z"/>',
-  play: '<path d="M7 5v14l11-7z"/>',
-  pause: '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>',
   fwdMonth: chev('M9 6l6 6-6 6'),
   fwdYear: chev('M5 6l6 6-6 6M12 6l6 6-6 6'),
   nextEvent: '<path d="M16.6 5H19v14h-2.4z"/><path d="M5 5v14l10.5-7z"/>',
@@ -21,11 +18,8 @@ const svgIcon = (p) => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="f
 
 export function initTimeline(root, opts) {
   const { getT, setT, eventTimes, recordStarts, onRender, onCalendar } = opts;
-  let playing = 0;          // -1 reverse, 0 paused, 1 forward
-  let speed = localStorage.getItem('atlas.speed') || '1y';
-  let tCont = getT();
-  let raf = 0;
-  let last = 0;
+  // No playback (owner, 15 Dec 2026): "no play, pause or rewind functions, users can just jump between events
+  // with , . and drag and stop wherever they want". The viewer drags, scrubs, steps and jumps; nothing moves by itself.
 
   root.innerHTML = `
     <div class="tl-top">
@@ -37,14 +31,9 @@ export function initTimeline(root, opts) {
         <button type="button" class="tl-btn" data-act="prevEvent">${svgIcon(ICON.prevEvent)}</button>
         <button type="button" class="tl-btn tl-wide" data-act="backYear">${svgIcon(ICON.backYear)}</button>
         <button type="button" class="tl-btn" data-act="backMonth">${svgIcon(ICON.backMonth)}</button>
-        <button type="button" class="tl-btn" data-act="reverse">${svgIcon(ICON.reverse)}</button>
-        <button type="button" class="tl-btn tl-play" data-act="play">${svgIcon(ICON.play)}</button>
         <button type="button" class="tl-btn" data-act="fwdMonth">${svgIcon(ICON.fwdMonth)}</button>
         <button type="button" class="tl-btn tl-wide" data-act="fwdYear">${svgIcon(ICON.fwdYear)}</button>
         <button type="button" class="tl-btn" data-act="nextEvent">${svgIcon(ICON.nextEvent)}</button>
-        <label class="tl-speed"><span class="sr-only" data-i18n="timeline.speed"></span>
-          <select id="tl-speed">${SPEEDS.map(s => `<option value="${s.id}">${s.id}</option>`).join('')}</select>
-        </label>
       </div>
     </div>
     <div class="tl-track" id="tl-track" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="1000"></div>
@@ -58,11 +47,7 @@ export function initTimeline(root, opts) {
     onCalendar?.(y, m, b.dataset.cal);
   });
   const track = root.querySelector('#tl-track');
-  const speedSel = root.querySelector('#tl-speed');
   const erasEl = root.querySelector('#tl-eras');
-  const playBtn = root.querySelector('[data-act="play"]');
-  const revBtn = root.querySelector('[data-act="reverse"]');
-  speedSel.value = speed;
 
   // ------------------------------------------------------------ drawing
   const svg = d3.select(track).append('svg').attr('class', 'tl-svg');
@@ -179,46 +164,8 @@ export function initTimeline(root, opts) {
     }
   }
 
-  function setPlaying(dir) {
-    playing = dir;
-    playBtn.innerHTML = svgIcon(playing === 1 ? ICON.pause : ICON.play);
-    playBtn.setAttribute('aria-label', tx(playing === 1 ? 'timeline.pause' : 'timeline.play'));
-    playBtn.setAttribute('aria-pressed', String(playing === 1));
-    revBtn.setAttribute('aria-pressed', String(playing === -1));
-    revBtn.classList.toggle('on', playing === -1);
-    root.classList.toggle('is-playing', playing !== 0);
-    opts.onPlayState?.(playing);
-  }
-  function play(dir = 1) {
-    if (playing === dir) { pause(); return; }
-    tCont = getT();
-    if (dir > 0 && tCont >= T_MAX) tCont = T_MIN;
-    if (dir < 0 && tCont <= T_MIN) tCont = T_MAX;
-    setPlaying(dir);
-    last = performance.now();
-    cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(tick);
-  }
-  function pause() { if (playing) { setPlaying(0); cancelAnimationFrame(raf); opts.onPlayStop?.(); } }
-
-  function tick(now) {
-    const dt = Math.min(0.1, (now - last) / 1000);
-    last = now;
-    const sp = SPEEDS.find(s => s.id === speed) ?? SPEEDS[2];
-    const yearsPerSec = sp.monthsPerSec / 12;
-    if (tCont >= 1488 && !(playing < 0 && tCont <= 1488)) {
-      tCont += playing * yearsPerSec * dt;
-    } else {
-      // Deep past: move at the same on-screen speed, but never slower than 0.4% of the track per second.
-      const fracPerSec = Math.max(yearsPerSec * (0.8 / 536), 0.004);
-      tCont = fracToT(tToFrac(tCont) + playing * fracPerSec * dt);
-    }
-    if (tCont >= T_MAX) { tCont = T_MAX; setT(T_MAX); pause(); return; }
-    if (tCont <= T_MIN) { tCont = T_MIN; setT(T_MIN); pause(); return; }
-    const s = snap(tCont);
-    if (s !== getT()) setT(s, { playing: true });
-    raf = requestAnimationFrame(tick);
-  }
+  // kept so that other modules can still ask the timeline to stop; there is nothing to stop any more
+  function pause() {}
 
   root.querySelector('.tl-controls').addEventListener('click', (e) => {
     const b = e.target.closest('button[data-act]');
@@ -226,10 +173,7 @@ export function initTimeline(root, opts) {
     const act = b.dataset.act;
     const map = { prevEvent: ['event', -1], nextEvent: ['event', 1], backYear: ['year', -1], fwdYear: ['year', 1], backMonth: ['month', -1], fwdMonth: ['month', 1] };
     if (map[act]) step(...map[act]);
-    else if (act === 'play') play(1);
-    else if (act === 'reverse') play(-1);
   });
-  speedSel.addEventListener('change', () => { speed = speedSel.value; localStorage.setItem('atlas.speed', speed); });
   erasEl.addEventListener('click', (e) => {
     const b = e.target.closest('button[data-era]');
     if (!b) return;
@@ -237,7 +181,7 @@ export function initTimeline(root, opts) {
     setT(ERAS.find(er => er.id === b.dataset.era).start);
   });
 
-  // Keyboard shortcuts (plan §6): ← → months, Shift years, Alt events, Space plays.
+  // Keyboard shortcuts: ← → months, Shift years, Alt or , and . events.
   document.addEventListener('keydown', (e) => {
     const tag = (e.target.tagName || '').toLowerCase();
     if (['input', 'select', 'textarea'].includes(tag) || e.target.isContentEditable) return;
@@ -245,21 +189,19 @@ export function initTimeline(root, opts) {
       const dir = e.key === 'ArrowRight' ? 1 : -1;
       step(e.altKey ? 'event' : e.shiftKey ? 'year' : 'month', dir);
       e.preventDefault();
-    } else if (e.key === ' ' && tag !== 'button' && tag !== 'a') {
-      play(1); e.preventDefault();
+    } else if ((e.key === ',' || e.key === '.' || e.key === '<' || e.key === '>') && !e.ctrlKey && !e.metaKey) {
+      step('event', e.key === '.' || e.key === '>' ? 1 : -1); e.preventDefault();
     } else if (e.key === 'Home' && e.target === track) { setT(T_MIN); e.preventDefault(); }
     else if (e.key === 'End' && e.target === track) { setT(T_MAX); e.preventDefault(); }
   });
 
   function applyLang() {
-    const titles = { prevEvent: 'timeline.prev_event', backYear: 'timeline.back_year', backMonth: 'timeline.back_month', reverse: 'timeline.reverse',
-      play: playing === 1 ? 'timeline.pause' : 'timeline.play', fwdMonth: 'timeline.fwd_month', fwdYear: 'timeline.fwd_year', nextEvent: 'timeline.next_event' };
+    const titles = { prevEvent: 'timeline.prev_event', backYear: 'timeline.back_year', backMonth: 'timeline.back_month',
+      fwdMonth: 'timeline.fwd_month', fwdYear: 'timeline.fwd_year', nextEvent: 'timeline.next_event' };
     for (const [act, key] of Object.entries(titles)) {
       const b = root.querySelector(`[data-act="${act}"]`);
       b.setAttribute('aria-label', tx(key)); b.title = tx(key);
     }
-    speedSel.querySelectorAll('option').forEach(o => { o.textContent = tx(`timeline.speed_${o.value}`); });
-    speedSel.title = tx('timeline.speed');
     track.setAttribute('aria-label', tx('timeline.slider'));
     erasEl.setAttribute('aria-label', tx('timeline.eras'));
     buildEras();
@@ -268,7 +210,6 @@ export function initTimeline(root, opts) {
 
   new ResizeObserver(() => draw()).observe(track);
   applyLang();
-  setPlaying(0);
 
-  return { render, applyLang, play, pause, step, isPlaying: () => playing !== 0 };
+  return { render, applyLang, pause, step, isPlaying: () => false };
 }

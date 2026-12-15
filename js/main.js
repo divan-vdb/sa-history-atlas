@@ -8,6 +8,8 @@ import { eventTimes, visualState } from './lifecycle.js';
 import { initCatWidget, render as renderCatWidget } from './catwidget.js';
 import { initPeopleWidget, render as renderPeopleWidget } from './peoplewidget.js';
 import * as insight from './insight.js';
+import * as regionPanel from './regionpanel.js';
+import * as ocean from './ocean.js';
 import { initWhereabouts } from './whereabouts.js';
 import * as replicas from './replicas.js?v=20261211-paardekraal-3d';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
@@ -125,6 +127,10 @@ async function loadData() {
   // storylines (D29)
   try { db.stories = await getJSON('data/stories.json'); } catch { db.stories = []; }
   try { db.facts = await getJSON('data/facts.json'); } catch { db.facts = {}; }   // "did you know" (D37), by Wikipedia title
+  // checked summaries and facts for the region panel (owner, 15 Dec 2026), by region id or group
+  db.regions = new Map(); try { for (const x of await getJSON('data/regions.json')) db.regions.set(x.id, x); } catch { /* none yet */ }
+  // milestones of the British presence, over the ocean (owner, 15 Dec 2026)
+  try { db.british = await getJSON('data/british-presence.json'); } catch { db.british = []; }
   db.storiesByRec = new Map();
   for (const st of db.stories) for (const id of new Set([...(st.records ?? []), ...st.steps.map(s => s.record).filter(Boolean)])) {
     if (!db.storiesByRec.has(id)) db.storiesByRec.set(id, []);
@@ -182,6 +188,7 @@ async function loadGeo() {
 // ---------------------------------------------------------------- actions
 function refresh() {
   mapView.update(db.mapRecords, state);
+  ocean.updateOcean(state.t, state.lang);
   replicaUi?.refresh();
   renderCatWidget();
   renderPeopleWidget();
@@ -349,7 +356,7 @@ async function setLang(lang) {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
   mapView.setLanguage(lang);
   battle.relabel();
-  relabelWorld(); relabelSearch(); story.relabelStory(); renderPeopleWidget(); renderMiniCal(true); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
+  relabelWorld(); relabelSearch(); regionPanel.relabelRegion(); ocean.relabelOcean(); story.relabelStory(); renderPeopleWidget(); renderMiniCal(true); replicaUi?.relabel(lang); if (state.selected) insight.showRecord(db.byId.get(state.selected) ?? db.mapRecords.find(r => r.id === state.selected));
   timeline.applyLang();
   renderFilters();
   const open = currentId();
@@ -400,7 +407,11 @@ async function boot() {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
 
   const [geo] = await Promise.all([loadGeo(), loadData(), loadSides()]);
-  initWhereabouts(geo);   // nearest town, river, mountains and province for the battle and incident cards
+  initWhereabouts(geo);
+  // the card runs from just under the top bar to the bottom of the window (owner, 15 Dec 2026)
+  const topbar = document.querySelector('.topbar');
+  const setTopH = () => document.documentElement.style.setProperty('--top-h', `${Math.round(topbar.getBoundingClientRect().bottom + 10)}px`);
+  new ResizeObserver(setTopH).observe(topbar); addEventListener('resize', setTopH); setTopH();   // nearest town, river, mountains and province for the battle and incident cards
 
   initPanels(document.getElementById('panel'), ctxRef = {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
@@ -549,7 +560,17 @@ async function boot() {
     placeRecords: db.records.filter(r => r.kind === 'place'),
     onTown: (p) => openTownCard(p),
     onPoi: (p) => openPoiCard(p),
+    onRegion: (id) => regionPanel.showRegion(id),
   });
+  regionPanel.initRegionPanel(document.querySelector('.stage'), {
+    records: () => db.records,
+    openRecord: (id) => openFromCalendar(id),
+    setYear: (y) => { timeline.pause(); setTime(y, { force: true }); },
+    fitBounds: (b) => mapView.fitRegion(b),
+    regionText: (id, group) => db.regions.get(id) ?? db.regions.get(group) ?? null,
+    getSource: (id) => db.sources.get(id),
+  });
+  ocean.initOcean(mapView.getMap(), db.british, { openRecord: (id) => openFromCalendar(id) });
   mapView.setReference(state.ref);
   mapView.setPoiVisible(state.ref.poi);
   // links inside card text (Wikipedia-style): every record, storyline, point of interest and town by name

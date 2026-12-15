@@ -77,7 +77,8 @@ function show(html, id = '') {
   if (el.hidden) lastFocus = document.activeElement;
   el.dataset.id = id;
   const nav = ctx.navState?.() ?? { back: false, fwd: false };
-  const navBar = `<nav class="card-nav" aria-label="${esc(t('panel.nav'))}"><button type="button" data-nav="-1" ${nav.back ? '' : 'disabled'} title="${esc(nav.backTitle ?? '')}">← ${esc(t('panel.back'))}</button><button type="button" data-nav="1" ${nav.fwd ? '' : 'disabled'} title="${esc(nav.fwdTitle ?? '')}">${esc(t('panel.forward'))} →</button></nav>`;
+  // the top bar stays in view while the card scrolls: Back, Forward and the close button (owner, 15 Dec 2026)
+  const navBar = `<nav class="card-nav" aria-label="${esc(t('panel.nav'))}"><span class="cn-steps"><button type="button" data-nav="-1" ${nav.back ? '' : 'disabled'} title="${esc(nav.backTitle ?? '')}">← ${esc(t('panel.back'))}</button><button type="button" data-nav="1" ${nav.fwd ? '' : 'disabled'} title="${esc(nav.fwdTitle ?? '')}">${esc(t('panel.forward'))} →</button></span>${closeBtn()}</nav>`;
   el.innerHTML = navBar + html;
   // side colours (owner, 9 Dec 2026): a Boer, British or African person's card is tinted; mentions in the text too
   el.dataset.side = (id.startsWith('per-') && sideOfPerson(id)) || '';
@@ -120,7 +121,7 @@ export function markPhase(n) {
 }
 
 // ---------------------------------------------------------------- helpers
-const closeBtn = () => `<button type="button" class="icon-btn panel-close" data-action="close" aria-label="${esc(t('nav.close'))}" title="${esc(t('nav.close'))} (Esc)">×</button>`;
+const closeBtn = () => `<button type="button" class="icon-btn panel-close cn-close" data-action="close" aria-label="${esc(t('nav.close'))}" title="${esc(t('nav.close'))} (Esc)">×</button>`;
 const iconFor = (rec) => (rec.kind === 'person' || rec.kind === 'appearance') ? KIND_ICON.person : (CAT_ICON[rec.cats?.[0]] ?? KIND_ICON.site);
 
 /** Plain-language status for the header: no "contested" label; estimates are marked as estimates. */
@@ -226,7 +227,6 @@ function hero(rec, { sub = '', alts = '', media = null, extra = '' } = {}) {
     <div class="hero-kicker">${esc(kind)}${cat && rec.kind !== 'person' ? ` · ${esc(cat)}` : ''}</div>
     <h2 class="hero-title" id="panel-title" tabindex="-1">${esc(tr(rec, 'title'))}</h2>
     ${sub ? `<div class="hero-sub">${sub}</div>` : ''}${alts}${extra}
-    ${closeBtn()}
   </header>`;
 }
 
@@ -353,6 +353,17 @@ function placeNotes(dz) {
   return { exact: parts.filter(x => PRECISE.test(x)), place: rest.filter(x => PLACEY.test(x)), about: rest.filter(x => !PLACEY.test(x)) };
 }
 
+/** Monuments and commemorations of an event: sites whose `commemorates` names it, or that it links to as commemorated_by. */
+function memorialsBox(rec) {
+  const ids = [...new Set([...(ctx.backlinks?.(rec.id) ?? []).filter(id => ctx.getRecord(id)?.commemorates?.includes(rec.id)),
+    ...(rec.links ?? []).filter(l => l.type === 'commemorated_by').map(l => l.to)])].map(id => ctx.getRecord(id)).filter(Boolean);
+  if (!ids.length) return '';
+  ids.sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  const li = ids.map(r => `<li><a href="#${esc(r.id)}" data-open="${esc(r.id)}" class="mem-link">${svg(KIND_ICON[r.kind] ?? CAT_ICON.landmarks, 16)}<span><b>${esc(tr(r, 'title'))}</b><span class="muted"> · ${esc(fmtDate(r.start, r.date_precision))}${r.loc ? ` · ${esc(t('conflict.own_pin'))}` : ''}</span></span><span class="inv-go">→</span></a></li>`).join('');
+  return `<details class="sec fold-box beacons-box mem-box" open><summary><span class="fb-k">${svg(CAT_ICON.landmarks, 16)}${esc(t('conflict.memorials'))}</span><span class="fb-n">${ids.length}</span></summary>
+    <div class="fold-body"><ul class="beacons mem-list">${li}</ul></div></details>`;
+}
+
 /** Modern-day beacons when the record has none written up: the map pin itself, with links to open it on today's maps. */
 function pinBox(rec, dz) {
   const { lat, lng, precision } = rec.loc;
@@ -461,6 +472,9 @@ function conflictBody(rec, cite, media) {
   // 4. modern-day beacons and pinpoints
   if (rec.beacons) out.push(beaconsBox(rec.beacons, cite));
   else if (rec.loc) out.push(pinBox(rec, dz));
+  // … and the monuments, memorials and Vow sites that remember it, each with its own pin (owner, 15 Dec 2026)
+  const mem = memorialsBox(rec);
+  if (mem) out.push(mem);
 
   // 5. interesting facts
   if (rec.interesting_facts?.length) out.push(interestingBox(rec.interesting_facts, cite));
@@ -783,7 +797,7 @@ export function openStory(st) {
       <svg class="hero-pattern" viewBox="0 0 24 24" aria-hidden="true"><path d="${CAT_ICON.exploration}" fill="currentColor"/></svg>
       <div class="hero-emblem">${svg(CAT_ICON.exploration, 26)}</div>
       <div class="hero-kicker">${esc(t(st.life ? 'story.life_kicker' : 'story.kicker'))} · ${esc(t('story.n_steps', { n: st.steps.length }))}</div>
-      <h2 class="hero-title" tabindex="-1">${esc(L(st, 'title'))}</h2>${closeBtn()}
+      <h2 class="hero-title" tabindex="-1">${esc(L(st, 'title'))}</h2>
     </header>
     <div class="panel-body">
       <p class="summary">${lk(L(st, 'summary'))}</p>
@@ -820,7 +834,7 @@ export function openEntry(e, getSource) {
       <div class="hero-kicker">${esc(t('calendar.entry_kicker'))} · ${esc(typeLabel)}</div>
       <h2 class="hero-title" tabindex="-1">${e.type === 'b' ? esc(t('calendar.born_lead')) + ' ' : e.type === 'd' ? esc(t('calendar.died_lead')) + ' ' : ''}${esc(title)}</h2>
       <div class="hero-sub">${esc(fmtDate(e.date, 'day'))}</div>
-      <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>${closeBtn()}
+      <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>
     </header>
     <div class="panel-body">
       ${e.note ? `<p class="summary">${esc(e.note)}</p>` : ''}${factsBox(e.facts, getSource)}
@@ -840,7 +854,7 @@ export function openChooser(recs) {
     return `<li><a href="#${esc(r.id)}" data-open="${esc(r.id)}" style="--c:${color}">${svg(iconFor(r), 18)}<span>${esc(name)}</span><span class="when">${esc(r.kind === 'site' ? t('kinds.site') : fmtRange(r.start, r.end, r.date_precision))}</span></a></li>`;
   }).join('');
   show(`<header class="panel-head"><div class="panel-kicker">${esc(t('panel.records_here', { n: recs.length }))}</div>
-    <h2 tabindex="-1">${esc(t('panel.choose_record'))}</h2>${closeBtn()}</header>
+    <h2 tabindex="-1">${esc(t('panel.choose_record'))}</h2></header>
     <div class="panel-body"><ul class="chooser">${items}</ul></div>`);
 }
 
@@ -874,7 +888,7 @@ export function openPoi(p) {
       <h2 class="hero-title" tabindex="-1">${esc(title)}</h2>
       ${p.year ? `<div class="hero-sub">${p.kind === 'town' ? esc(t('poi.founded', { y: p.year })) : esc(p.year < 0 ? fmtRange(String(p.year), null, 'year') : String(p.year))}</div>` : ''}
       <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>
-      ${closeBtn()}
+      
     </header>
     <div class="panel-body">
       ${whereChips(p.where)}

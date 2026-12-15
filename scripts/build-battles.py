@@ -365,7 +365,7 @@ def helvetia():
 # on the ridge, thorn branches in the gaps, four wagons as a shelter in the middle; the army surrounded the laager
 # about 500 m out and attacked from both sides; livestock driven off to the north.
 def vegkop():
-    origin = (27.85, -27.41)
+    origin = (27.91389, -27.4775)   # SAHRIS and Wikipedia position of the battlefield (15 Dec 2026; was 9 km north-west)
     F = []; add = lambda k, p, **pr: F.append(feat(origin, k, p, **pr))
     add("Polygon", [(-1400, -1000), (1400, -1000), (1400, 1000), (-1400, 1000)], role="canvas")
     for x in range(-1400, 1401, 200): add("LineString", [(x, -1000), (x, 1000)], role="grid")

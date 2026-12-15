@@ -405,12 +405,30 @@ CAP = {"mapungubwe": (29.2389, -22.1925, "Mapungubwe Hill", "Mapungubwe-heuwel")
        "kaffraria": (27.40, -32.88, "King William's Town", "King William's Town"), "britbechuana": (24.73, -26.96, "Vryburg", "Vryburg"),
        "moz": (32.57, -25.97, "Lourenço Marques", "Lourenço Marques"), "moz-1975": (32.57, -25.97, "Maputo", "Maputo"),
        "swa": (17.08, -22.57, "Windhoek", "Windhoek"), "zim": (31.05, -17.83, "Salisbury", "Salisbury"), "zim-1980": (31.05, -17.83, "Harare", "Harare"),
-       "botswana": (25.91, -24.65, "Gaborone", "Gaborone")}
+       "botswana": (25.91, -24.65, "Gaborone", "Gaborone"),
+       # the nine provinces from 1994 (seats of the provincial governments)
+       "prov-western-cape": (18.4241, -33.9249, "Cape Town", "Kaapstad"), "prov-eastern-cape": (27.44, -32.8472, "Bhisho", "Bhisho"),
+       "prov-northern-cape": (24.7631, -28.7282, "Kimberley", "Kimberley"), "prov-free-state": (26.2041, -29.0852, "Bloemfontein", "Bloemfontein"),
+       "prov-kwazulu-natal": (30.3794, -29.6006, "Pietermaritzburg", "Pietermaritzburg"), "prov-north-west": (25.6441, -25.8652, "Mahikeng (Mmabatho)", "Mahikeng (Mmabatho)"),
+       "prov-gauteng": (28.0473, -26.2041, "Johannesburg", "Johannesburg"), "prov-mpumalanga": (30.9694, -25.4753, "Mbombela (Nelspruit)", "Mbombela (Nelspruit)"),
+       "prov-limpopo": (29.4486, -23.9045, "Polokwane (Pietersburg)", "Polokwane (Pietersburg)")}
 for f in F:
     p = f["properties"]
     c = CAP.get(p["id"], CAP.get(p["group"])) if p["id"] in CAP or p["group"] in CAP else None
     if c:
         p["cx"], p["cy"], p["cap"], p["cap_af"] = c
+# a region with no capital still gets its own marker (owner, 15 Dec 2026: "a dedicated map marker"), inside the
+# region but clear of its heading
+for f in F:
+    p = f["properties"]
+    if p.get("cx") is not None: continue
+    g = shape(f["geometry"]).buffer(0)
+    main = max(g.geoms, key=lambda x: x.area) if g.geom_type == "MultiPolygon" else g
+    away = main.difference(Point(p["lx"], p["ly"]).buffer(0.32 * main.area ** 0.5))
+    if away.is_empty: away = main
+    part = max(away.geoms, key=lambda x: x.area) if away.geom_type == "MultiPolygon" else away
+    pt = polylabel(part, tolerance=0.01) if part.geom_type == "Polygon" else part.representative_point()
+    p["mx"], p["my"] = round(pt.x, 4), round(pt.y, 4)
 F.sort(key=lambda f: (f["properties"]["z"], -f["properties"]["area"]))
 (ROOT / "geo/polities.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": F}, ensure_ascii=False, separators=(",", ":")))
 print(len(F), "polity outlines;", (ROOT / "geo/polities.geojson").stat().st_size // 1024, "KB")

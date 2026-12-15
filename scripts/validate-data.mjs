@@ -46,7 +46,7 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
@@ -247,6 +247,46 @@ try {
     checkSrc(`facts/${key}[${i}]`, f.src); (f.src ?? []).forEach(id => usedSources.add(id));
   });
 } catch (e) { if (existsSync(join(DATA, 'facts.json'))) err('data/facts.json', e.message); }
+// region panel texts (owner, 15 Dec 2026): keyed by a region id or group in geo/polities.geojson, both languages, sourced
+const polityKeys = new Set();
+try { for (const f of JSON.parse(readFileSync(join(ROOT, 'geo/polities.geojson'), 'utf8')).features) { polityKeys.add(f.properties.id); polityKeys.add(f.properties.group); } }
+catch (e) { err('geo/polities.geojson', e.message); }
+const NOTE_MAX = 400;
+const checkPair = (where, o, k, max) => {
+  if (!o?.[k] || !o?.[`${k}_af`]) err(where, `needs ${k} and ${k}_af`);
+  else if (max && (o[k].length > max || o[`${k}_af`].length > max)) err(where, `${k} longer than ${max} characters in one language`);
+};
+if (existsSync(join(DATA, 'regions.json'))) {
+  const regions = readLines('regions.json'); const seen = new Set();
+  for (const r of regions) {
+    const w = `regions/${r.id}`;
+    if (!polityKeys.has(r.id)) err(w, 'not a region id or group in geo/polities.geojson');
+    if (seen.has(r.id)) err(w, 'duplicate id'); seen.add(r.id);
+    if (r.summary || r.summary_af) checkPair(w, r, 'summary', 900);
+    (r.facts ?? []).forEach((f, i) => {
+      checkPair(`${w}/facts[${i}]`, f, 'title', 120); checkPair(`${w}/facts[${i}]`, f, 'text', NOTE_MAX);
+      if (f.status && !['verified', 'single-source', 'contested', 'claim'].includes(f.status)) err(`${w}/facts[${i}]`, `unknown status ${f.status}`);
+      if (!f.src?.length) err(`${w}/facts[${i}]`, 'needs a source'); else { checkSrc(`${w}/facts[${i}]`, f.src); f.src.forEach(id => usedSources.add(id)); }
+      if ((f.status ?? 'verified') === 'verified' && (f.src?.length < 2 || !hasTierA(f.src))) err(`${w}/facts[${i}]`, 'a verified fact needs two sources incl. one Tier A (else give a status)');
+    });
+    (r.discrepancies ?? []).forEach((d, i) => { checkPair(`${w}/discrepancies[${i}]`, d, 'text', NOTE_MAX); checkSrc(`${w}/discrepancies[${i}]`, d.src); (d.src ?? []).forEach(id => usedSources.add(id)); });
+    checkSrc(w, r.src ?? []); (r.src ?? []).forEach(id => usedSources.add(id));
+  }
+}
+// milestones of the British presence shown over the ocean (owner, 15 Dec 2026)
+if (existsSync(join(DATA, 'british-presence.json'))) {
+  const items = readLines('british-presence.json'); let prev = '';
+  for (const m of items) {
+    const w = `british-presence/${m.id}`;
+    if (!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(m.date ?? '')) err(w, 'date must be YYYY, YYYY-MM or YYYY-MM-DD');
+    if (m.date < prev) err(w, 'milestones must be in date order'); prev = m.date;
+    checkPair(w, m, 'title', 90); checkPair(w, m, 'line', 260); checkPair(w, m, 'date_label', 60);
+    if (m.record && !byId.has(m.record)) err(w, `record ${m.record} not found`);
+    if (!m.src?.length) err(w, 'needs a source'); else { checkSrc(w, m.src); m.src.forEach(id => usedSources.add(id)); }
+    if (m.status && !['verified', 'single-source', 'contested', 'claim'].includes(m.status)) err(w, `unknown status ${m.status}`);
+    if ((m.status ?? 'verified') === 'verified' && (m.src?.length < 2 || !hasTierA(m.src))) err(w, 'a verified milestone needs two sources incl. one Tier A (else give a status)');
+  }
+}
 for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');
 
 // ---------------------------------------------------------------- interface strings

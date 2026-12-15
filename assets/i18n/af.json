@@ -283,7 +283,7 @@
     "arrows": "← → : een maand terug of vorentoe",
     "shift": "Shift + ← → : een jaar",
     "alt": "Alt + ← → : vorige of volgende gebeurtenis",
-    "space": "Spasie : speel of wag",
+    "space": ", of . : vorige of volgende gebeurtenis (sleep die tydlyn om enige plek heen te gaan; dit speel nooit vanself nie)",
     "esc": "Esc : maak panele toe",
     "map_title": "Op die kaart",
     "zoom": "Rol, knyp of dubbelklik om in te zoem waar jy wys; provinsies, dan stede, dan dorpe verskyn hoe nader jy kom.",
@@ -798,7 +798,9 @@
     "storyline": "Storielyn: hoe dit verloop het",
     "numbers": "Getalle en syfers",
     "notes": "Notas en aantekeninge",
-    "about_place": "Oor die plek"
+    "about_place": "Oor die plek",
+    "memorials": "Monumente & herdenkings",
+    "own_pin": "eie speld op die kaart"
   },
   "who": {
     "boer": "Boere en burgers",
@@ -827,5 +829,45 @@
     "savanna": "Savanne (bosveld)",
     "savanna-arid": "Droë savanne",
     "succulent-karoo": "Sukkulente Karoo"
+  },
+  "region": {
+    "region": "Streek",
+    "close": "Sluit die streekpaneel",
+    "fold": "Vou die paneel weg",
+    "reopen": "Maak die paneel vir {name} weer oop",
+    "before": "Voorheen",
+    "after": "Daarna",
+    "existed": "Het bestaan",
+    "go_start": "Neem my na {year}",
+    "fit": "Wys die hele streek",
+    "facts": "Interessante feite",
+    "events_h": "Belangrike gebeure hier, in volgorde",
+    "no_events": "Geen geplaasde gebeure in die atlas val nog binne hierdie streek in sy tyd nie.",
+    "show_all": "Wys al {n} gebeure",
+    "only_major": "Wys net die belangrike gebeure",
+    "approx": "Grense is by benadering: dit wys geëiste of beheerde gebied, nie opgemete lyne nie.",
+    "status": {
+      "single-source": "nog geen A-bron nie",
+      "contested": "betwis",
+      "claim": "bewering",
+      "verified": "bevestig"
+    },
+    "kinds": {
+      "british": "Brits",
+      "boer": "Boererepubliek",
+      "african": "Afrika-koninkryk",
+      "griqua": "Griekwa-kapteinskap",
+      "dutch": "Nederlands",
+      "union": "Unie van Suid-Afrika",
+      "homeland": "Apartheidstuisland",
+      "modern": "Vandag",
+      "german": "Duits",
+      "portuguese": "Portugees",
+      "other": "Streek"
+    }
+  },
+  "ocean": {
+    "kicker": "Britse teenwoordigheid 1795–1957",
+    "open": "Maak die gebeurtenis oop"
   }
 }

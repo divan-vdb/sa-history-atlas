@@ -283,7 +283,7 @@
     "arrows": "← → : one month back or forward",
     "shift": "Shift + ← → : one year",
     "alt": "Alt + ← → : previous or next event",
-    "space": "Space : play or pause",
+    "space": ", or . : previous or next event (drag the timeline to go anywhere; it never plays by itself)",
     "esc": "Esc : close panels",
     "map_title": "On the map",
     "zoom": "Scroll, pinch or double-click to zoom in where you point; provinces, then cities, then towns appear as you go closer.",
@@ -798,7 +798,9 @@
     "storyline": "Storyline: how it unfolded",
     "numbers": "Numbers & figures",
     "notes": "Notes & annotations",
-    "about_place": "About the place"
+    "about_place": "About the place",
+    "memorials": "Monuments & commemorations",
+    "own_pin": "own pin on the map"
   },
   "who": {
     "boer": "Boers & burghers",
@@ -827,5 +829,45 @@
     "savanna": "Savanna (bushveld)",
     "savanna-arid": "Dry savanna",
     "succulent-karoo": "Succulent Karoo"
+  },
+  "region": {
+    "region": "Region",
+    "close": "Close the region panel",
+    "fold": "Fold the panel away",
+    "reopen": "Open the panel for {name} again",
+    "before": "Before",
+    "after": "After",
+    "existed": "Existed",
+    "go_start": "Take me to {year}",
+    "fit": "Show the whole region",
+    "facts": "Interesting facts",
+    "events_h": "Major events here, in order",
+    "no_events": "No located events in the atlas fall inside this region in its time yet.",
+    "show_all": "Show all {n} events",
+    "only_major": "Show only the major events",
+    "approx": "Borders are approximate: they show claimed or ruled territory, not surveyed lines.",
+    "status": {
+      "single-source": "no Tier-A source yet",
+      "contested": "contested",
+      "claim": "claim",
+      "verified": "verified"
+    },
+    "kinds": {
+      "british": "British",
+      "boer": "Boer republic",
+      "african": "African kingdom",
+      "griqua": "Griqua captaincy",
+      "dutch": "Dutch",
+      "union": "Union of South Africa",
+      "homeland": "Apartheid homeland",
+      "modern": "Today",
+      "german": "German",
+      "portuguese": "Portuguese",
+      "other": "Region"
+    }
+  },
+  "ocean": {
+    "kicker": "British presence 1795–1957",
+    "open": "Open the event"
   }
 }

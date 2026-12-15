@@ -6,7 +6,7 @@ import { t, tr, getLang, fmtRange } from './i18n.js';
 import { makeBoardTexture, scatterTrees, addDecorIcons, addPinIcons, addPlaceIcons, addBiomeTextures } from './board.js';
 import { initAnim, updateAnim } from './anim.js';
 import { initWorld, updateWorld, relabelWorld } from './world.js';
-import { initPolities, updatePolities, setPolitiesVisible } from './polities.js';
+import { initPolities, updatePolities, setPolitiesVisible, regionMarkAt, regionAreaAt } from './polities.js';
 import { initHydro, updateHydro, setCatchmentsVisible } from './hydro.js';
 import { dateStartT } from './time.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
@@ -115,12 +115,12 @@ function baseStyle(geo, texture) {
       { id: 'country-labels', type: 'symbol', source: 'country_labels',
         layout: { 'text-field': nameField, 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 11, 8, 15],
           'text-transform': 'uppercase', 'text-letter-spacing': 0.2 },
-        paint: { 'text-color': '#6f6553', 'text-halo-color': 'rgba(248,243,232,0.97)', 'text-halo-width': 1.8 } },
+        paint: { 'text-color': '#000000', 'text-halo-color': 'rgba(248,243,232,0.97)', 'text-halo-width': 1.8 } },   // owner, 15 Dec 2026: main names 100% black
       { id: 'province-labels', type: 'symbol', source: 'province_labels', minzoom: 4, maxzoom: 9,
         layout: { 'text-field': nameField, 'text-font': ['Open Sans Semibold'], 'text-size': ['interpolate', ['linear'], ['zoom'], 4, 10, 6, 13, 8, 16],
           'text-transform': 'uppercase', 'text-letter-spacing': 0.18, 'text-max-width': 7, 'text-padding': 4 },
-        paint: { 'text-color': 'rgba(58,42,18,0.92)', ...halo,
-          'text-opacity': ['interpolate', ['linear'], ['zoom'], 4, 0, 4.6, 0.85, 7.6, 0.85, 8.8, 0] } },
+        paint: { 'text-color': '#000000', ...halo,
+          'text-opacity': ['interpolate', ['linear'], ['zoom'], 4, 0, 4.5, 1, 7.8, 1, 8.8, 0] } },
       { id: 'physical-labels', type: 'symbol', source: 'labels', minzoom: 5,
         layout: { 'text-field': nameField, 'text-font': ['Open Sans Italic'],
           'text-size': ['match', ['get', 'kind'], 'water', 15, 'region', 12, 11],
@@ -560,6 +560,21 @@ export function flyTo(rec) {
 }
 
 export function resize() { map?.resize(); }
+/** Fit a region's bounds, clear of the region panel on the left and the card on the right. */
+export function fitRegion(bounds) {
+  if (!map) return;
+  const el = map.getContainer(), m = el.getBoundingClientRect();
+  const pad = { top: 40, bottom: 40, left: 40, right: 40 };
+  const rp = document.querySelector('.region-panel:not([hidden])'), panel = document.getElementById('panel');
+  if (narrowView) {
+    for (const x of [rp, panel]) if (x && !x.hidden) pad.bottom = Math.max(pad.bottom, m.bottom - x.getBoundingClientRect().top + 20);
+  } else {
+    if (rp) pad.left += Math.max(0, rp.getBoundingClientRect().right - m.left);
+    if (panel && !panel.hidden) pad.right += Math.max(0, m.right - panel.getBoundingClientRect().left);
+  }
+  if (pad.left + pad.right > el.clientWidth - 80 || pad.top + pad.bottom > el.clientHeight - 80) { pad.left = pad.right = pad.top = 20; pad.bottom = Math.min(pad.bottom, el.clientHeight / 2); }
+  map.fitBounds(bounds, { padding: pad, maxZoom: 8, duration: reduceMotion.matches ? 0 : 900 });
+}
 export function getMap() { return map; }
 /** Points of interest and towns, for the links inside card text (autolink.js). */
 export function linkData() { return { pois: poiFeatures, towns: placeFeatures.map(f => f.properties ?? f) }; }
@@ -579,15 +594,20 @@ function setupInteraction() {
   map.on('click', (e) => {
     const ids = idsAt(e.point, coarse ? 14 : 7);
     if (ids.length) { ctx.onSelect(ids); return; }
-    if (!map.getLayer('poi-dots')) return;
     const pad = coarse ? 14 : 7;
-    const poi = map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['poi-dots'] })[0];
+    const poi = map.getLayer('poi-dots') ? map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['poi-dots'] })[0] : null;
     if (poi) { ctx.onPoi?.(poiById.get(poi.properties.qid)); return; }
+    // a region's heading or marker opens its panel (owner, 15 Dec 2026)
+    const mark = regionMarkAt(e.point);
+    if (mark) { ctx.onRegion?.(mark.id); return; }
     // towns and cities: a card with the opening of their Wikipedia article and where the founding year came from
     const placeLayers = [0, 1, 2, 3, 4, 5].map(r => `places-${r}`).filter(id => map.getLayer(id));
     const tp = pad + 6; // town names are small targets
     const town = map.queryRenderedFeatures([[e.point.x - tp, e.point.y - tp], [e.point.x + tp, e.point.y + tp]], { layers: placeLayers })[0];
-    if (town) ctx.onTown?.(town.properties);
+    if (town) { ctx.onTown?.(town.properties); return; }
+    // anywhere else: the region of the time (owner, 15 Dec 2026: "click on any general area within the map")
+    const region = regionAreaAt(e.lngLat);
+    if (region) ctx.onRegion?.(region.id);
   });
   // Double-click (or double-tap) a marker to zoom in on it; elsewhere the map zooms in at the pointer.
   map.on('dblclick', (e) => {
@@ -703,7 +723,7 @@ export async function initMap(container, geo, context) {
       addRecordLayers();
       map.addImage('poi-diamond', poiIcon(), { pixelRatio: 2 });
       addPoiLayers();
-      initPolities(map, geo.polities, { lang: getLang() });
+      initPolities(map, geo.polities, { lang: getLang(), onRegion: (id) => ctx.onRegion?.(id) });
       addFocusLayers(geo);
       initHydro(map, { baseUrl: baseUrl(), lang: getLang() });
       HIT_LAYERS.push(...initAnim(map, geo.anim, context.animRecords ?? []));
