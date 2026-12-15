@@ -13,7 +13,7 @@ import * as ocean from './ocean.js';
 import { initWhereabouts } from './whereabouts.js';
 import * as replicas from './replicas.js?v=20261215-slagtersnek';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
-import * as mapView from './map.js';
+import * as mapView from './map.js?v=20261215-historical-names';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
 import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js';
