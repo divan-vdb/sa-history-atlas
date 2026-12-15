@@ -1,3 +1,4 @@
+import { infoClose } from './info-close.js';
 // 3D replicas of landmarks, drawn on the map when the viewer zooms in close (owner, 4 Dec 2026).
 //
 // These are illustrations, not surveys. Each is built from published measurements (cited below and
@@ -1296,16 +1297,18 @@ function updateChip() {
   const vis = visibleModels();
   if (!chip) return;
   chip.hidden = !vis.length;
-  if (!vis.length) { if (pop) pop.hidden = true; return; }
+  if (!vis.length) { if (pop) pop.hidden = true; chip.querySelector('.rc-how').setAttribute('aria-expanded','false'); return; }
   const names = vis.map(m => { const f = enlarge(m); return (lang === 'af' ? m.title_af : m.title) + (f > 1.3 ? ` (×${Math.round(f)})` : ''); }).join(' · ');
   chip.querySelector('.rc-names').textContent = names;
   if (pop && !pop.hidden) renderPop(vis);
 }
 function renderPop(vis = visibleModels()) {
   const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  pop.innerHTML = `<h4>${esc(tt('replica.how', 'How these replicas are made'))}</h4><p class="rc-note">${esc(tt('replica.note', 'Illustrations built from published measurements and, where available, real outlines from OpenStreetMap. Details are simplified; statues are stand-in figures, not portraits.'))}</p>` +
+  const restoreCloseFocus = pop.contains(document.activeElement);
+  pop.innerHTML = `<div class="rc-heading">${infoClose(lang)}<h4>${esc(tt('replica.how', 'How these replicas are made'))}</h4></div><p class="rc-note">${esc(tt('replica.note', 'Illustrations built from published measurements and, where available, real outlines from OpenStreetMap. Details are simplified; statues are stand-in figures, not portraits.'))}</p>` +
     vis.map(m => `<div class="rc-model"><b>${esc(lang === 'af' ? m.title_af : m.title)}</b><ul>${m.facts.map(f => `<li>${esc(lang === 'af' ? f[1] : f[0])} <a href="${esc(f[2])}" target="_blank" rel="noopener">${esc(tt('replica.source', 'source'))}</a></li>`).join('')}</ul></div>`).join('') +
     `<p class="rc-osm">${esc(tt('replica.osm', 'Outlines © OpenStreetMap contributors (ODbL)'))}</p>`;
+  if (restoreCloseFocus) pop.querySelector('.atlas-info-close').focus({preventScroll:true});
 }
 
 async function ensure() {
@@ -1331,9 +1334,26 @@ export function initReplicas(m, stage, { t, getLang, getT } = {}) {
   chip.innerHTML = `<span class="rc-badge">3D</span> <span class="rc-label"></span> <span class="rc-names"></span> <button type="button" class="rc-how" aria-expanded="false"></button>`;
   pop = document.createElement('div'); pop.className = 'replica-pop'; pop.hidden = true;
   stage.append(chip, pop);
+  const how = chip.querySelector('.rc-how');
+  const dismiss = () => {
+    pop.hidden = true;
+    how.setAttribute('aria-expanded', 'false');
+    how.focus({ preventScroll: true });
+  };
+  pop.addEventListener('click', e => {
+    if (!e.target.closest('.atlas-info-close')) return;
+    e.stopPropagation();
+    dismiss();
+  });
+  stage.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !pop.hidden && (pop.contains(e.target) || e.target === how)) {
+      e.stopPropagation();
+      dismiss();
+    }
+  });
   const relabel = () => { chip.querySelector('.rc-label').textContent = tt('replica.label', 'Replica (illustration):'); chip.querySelector('.rc-how').textContent = tt('replica.how_short', 'How it\'s made'); };
   relabel();
-  chip.querySelector('.rc-how').addEventListener('click', () => { pop.hidden = !pop.hidden; chip.querySelector('.rc-how').setAttribute('aria-expanded', String(!pop.hidden)); if (!pop.hidden) renderPop(); });
+  chip.querySelector('.rc-how').addEventListener('click', () => { pop.hidden = !pop.hidden; chip.querySelector('.rc-how').setAttribute('aria-expanded', String(!pop.hidden)); if (!pop.hidden) { renderPop(); pop.scrollTop = 0; pop.querySelector(".atlas-info-close").focus({preventScroll:true}); } });
   const tick = () => { if (getTime() < 1919) riseStart = null; ensure(); updateChip(); };
   map.on('moveend', tick); map.on('zoomend', tick);
   tick();
