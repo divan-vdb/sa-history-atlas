@@ -2221,5 +2221,6 @@
   {"id":"src-wiki-kwazulu-heritage-sites","title":"List of heritage sites in KwaZulu-Natal","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/List_of_heritage_sites_in_KwaZulu-Natal","type":"reference","tier":"B","accessed":"2026-12-15"},
   {"id":"src-samh-magersfontein-burgher","title":"Count de Villebois-Mareuil and Magersfontein Burgher Monument information board","publisher":"South African Military History Society","url":"https://samilitaryhistory.org/memorial/mareuil.html","type":"reference","tier":"B","accessed":"2026-12-15"},
   {"id":"src-eggsa-vtm-woman-children","title":"The Italians and the Voortrekker Monument","publisher":"eGGSA","url":"https://eggsa.org/index.php/en/contents/articles/general-articles/the-italians-and-the-voortrekker-monument","type":"reference","tier":"B","accessed":"2026-12-15"},
-  {"id":"src-saho-vtm-sculpture","title":"Voortrekker Monument","publisher":"SA History Online","url":"https://sahistory.org.za/place/voortrekker-monument","type":"reference","tier":"B","accessed":"2026-12-15"}
+  {"id":"src-saho-vtm-sculpture","title":"Voortrekker Monument","publisher":"SA History Online","url":"https://sahistory.org.za/place/voortrekker-monument","type":"reference","tier":"B","accessed":"2026-12-15"},
+  {"id":"src-osm-kwanobuhle-cemetery","title":"KwaNobuhle Cemetery location","publisher":"Mapcarta / OpenStreetMap","url":"https://mapcarta.com/W162030085","type":"reference","tier":"B","accessed":"2026-12-15"}
 ]
