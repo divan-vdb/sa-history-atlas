@@ -276,12 +276,14 @@ function openSearchResult(key) {
 /** Open whatever a link points at: a record, a storyline, a point of interest or a town. */
 // Confirmed duplicate generic POIs: keep canonical dated records and redirect legacy links.
 const canonicalPoi = new Map([['saho:P-0066081', 'site-voortrekker-monument']]);
+// Explicit identity matches; imported SAHO positions for these two monuments are erroneous.
+const genericPoiAliases = new Map([['saho:P-0066118', 'Q5905499'], ['saho:P-0066247', 'Q2507848']]);
 
 function openKey(key, opts = {}) {
   const [kind, ...rest] = key.split(':'); const id = rest.join(':');
   if (kind === 'rec') { const r = db.byId.get(id) ?? db.mapRecords.find(x => x.id === id); selectRecord(id, { fly: !!(opts.fly && r?.loc) }); }
   else if (kind === 'story') ctxRef.onStory(id);
-  else if (kind === 'poi') { const canonical = canonicalPoi.get(id); if (canonical && db.byId.has(canonical)) { selectRecord(canonical, { fly: !!opts.fly }); return; } const p = mapView.poiByQid(id); if (p) { openPoiCard(p); if (opts.fly) mapView.flyTo({ loc: { lng: p.lng, lat: p.lat, precision: 'town' } }); } }
+  else if (kind === 'poi') { const canonical = canonicalPoi.get(id); if (canonical && db.byId.has(canonical)) { selectRecord(canonical, { fly: !!opts.fly }); return; } const p = mapView.poiByQid(genericPoiAliases.get(id) ?? id) ?? mapView.poiByQid(id); if (p) { openPoiCard(p); if (opts.fly) mapView.flyTo({ loc: { lng: p.lng, lat: p.lat, precision: 'town' } }); } }
   else if (kind === 'town') { const p = mapView.townByQid(id); if (p) openTownCard(p); }
 }
 
@@ -420,7 +422,10 @@ async function boot() {
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
 
   const [geo] = await Promise.all([loadGeo(), loadData(), loadSides()]);
-  if (geo.poi) geo.poi.features = geo.poi.features.filter(f => !db.byId.has(canonicalPoi.get(f.properties.qid)));
+  if (geo.poi) {
+    const poiIds = new Set(geo.poi.features.map(f => f.properties.qid));
+    geo.poi.features = geo.poi.features.filter(f => !db.byId.has(canonicalPoi.get(f.properties.qid)) && !poiIds.has(genericPoiAliases.get(f.properties.qid)));
+  }
   initWhereabouts(geo);
   // the card runs from just under the top bar to the bottom of the window (owner, 15 Dec 2026)
   const topbar = document.querySelector('.topbar');
