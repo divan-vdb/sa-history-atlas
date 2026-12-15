@@ -223,7 +223,14 @@ let poiKey = '';
 const POI_ALWAYS = new Set(['nature', 'cave', 'archaeology', 'mountain']); // natural and ancient places: shown at every date
 function addPoiLayers() {
   map.addSource('poi', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
-  map.addLayer({ id: 'poi-dots', type: 'symbol', source: 'poi', minzoom: 6.3,
+  map.addLayer({id:'coast-lights',type:'symbol',source:'poi',filter:['==',['get','coast'],true],
+    layout:{'icon-image':['case',['==',['get','retired'],true],'beacon-old','beacon-on'],
+    'icon-size':['interpolate',['linear'],['zoom'],3,.44,6,.68,11,1.14,16,1.5],
+    'icon-allow-overlap':true,'icon-ignore-placement':true,
+    'text-field':['step',['zoom'],'',8,['get','label']],'text-font':['Open Sans Semibold'],
+    'text-size':12,'text-anchor':'top','text-offset':[0,1.2],'text-optional':true},
+    paint:{'text-color':'#14334b','text-halo-color':'#fff','text-halo-width':2}},'rec-pulse');
+  map.addLayer({ id: 'poi-dots', filter:['!=',['get','coast'],true], type: 'symbol', source: 'poi', minzoom: 6.3,
     layout: { 'icon-image': 'poi-diamond', 'icon-size': ['interpolate', ['linear'], ['zoom'], 6.3, 0.7 * MK, 10, 1.15 * MK], 'icon-allow-overlap': true,
       'symbol-sort-key': ['get', 'sort'],
       'text-field': ['step', ['zoom'], '', 8.6, ['get', 'label']], 'text-font': ['Open Sans Semibold'], 'text-size': 12.5, 'text-offset': [0, 1.05], 'text-anchor': 'top', 'text-optional': true, 'text-max-width': 9 },
@@ -238,11 +245,11 @@ function updatePoi(year, lang) {
   for (const p of poiFeatures) {
     const from = POI_ALWAYS.has(p.kind) ? -Infinity : (p.year ?? UNDATED_FROM);
     if (year < from) continue;
-    feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [p.lng, p.lat] }, properties: { qid: p.qid, sort: p.sort, label: af && p.name_af ? p.name_af : p.name } });
+    feats.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [p.lng, p.lat] }, properties: { qid: p.qid, coast:!!p.coast, retired:!!p.end && year>=p.end, sort: p.sort, label: af && p.name_af ? p.name_af : p.name } });
   }
   map.getSource('poi').setData({ type: 'FeatureCollection', features: feats });
 }
-export function setPoiVisible(on) { if (map?.getLayer('poi-dots')) map.setLayoutProperty('poi-dots', 'visibility', on ? 'visible' : 'none'); }
+export function setPoiVisible(on) { for(const id of ['poi-dots','coast-lights']) if (map?.getLayer(id)) map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'); }
 
 // ---------------------------------------------------------------- callout for the selected record
 let callout = null;
@@ -597,7 +604,7 @@ function setupInteraction() {
     const ids = idsAt(e.point, coarse ? 14 : 7);
     if (ids.length) { ctx.onSelect(ids); return; }
     const pad = coarse ? 14 : 7;
-    const poi = map.getLayer('poi-dots') ? map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['poi-dots'] })[0] : null;
+    const poi = map.getLayer('poi-dots') ? map.queryRenderedFeatures([[e.point.x - pad, e.point.y - pad], [e.point.x + pad, e.point.y + pad]], { layers: ['coast-lights','poi-dots'] })[0] : null;
     if (poi) { ctx.onPoi?.(poiById.get(poi.properties.qid)); return; }
     // a region's heading or marker opens its panel (owner, 15 Dec 2026)
     const mark = regionMarkAt(e.point);
@@ -625,7 +632,7 @@ function setupInteraction() {
   map.on('mousemove', (e) => {
     const ids = idsAt(e.point, 6);
     if (!ids.length && map.getLayer('poi-dots')) {
-      const poi = map.queryRenderedFeatures([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], { layers: ['poi-dots'] })[0];
+      const poi = map.queryRenderedFeatures([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], { layers: ['coast-lights','poi-dots'] })[0];
       if (poi) {
         const p = poiById.get(poi.properties.qid);
         map.getCanvas().style.cursor = 'pointer';
@@ -646,6 +653,18 @@ function setupInteraction() {
   map.on('mouseout', () => hoverPopup.remove());
 }
 
+function beaconIcon(retired) {
+ const c=document.createElement('canvas');c.width=40;c.height=48;
+ const g=c.getContext('2d');
+ const draw=(colour,width)=>{g.strokeStyle=colour;g.lineWidth=width;g.stroke()};
+ g.lineJoin='round';g.beginPath();g.moveTo(10,42);g.lineTo(15,20);g.lineTo(12,20);
+ g.lineTo(12,12);g.lineTo(20,5);g.lineTo(28,12);g.lineTo(28,20);g.lineTo(25,20);g.lineTo(30,42);g.closePath();
+ draw('#fff',7);draw('#102d41',4);g.fillStyle=retired?'#adb2b4':'#fff9eb';g.fill();
+ g.fillStyle=retired?'#54636b':'#bd4529';g.fillRect(14,26,12,6);
+ g.fillStyle='#15334a';g.fillRect(9,18,22,4);g.fillRect(16,10,8,8);
+ g.fillStyle=retired?'#84959b':'#ffcb3a';g.fillRect(17,11,6,6);
+ return g.getImageData(0,0,40,48);
+}
 function poiIcon() {
   const c = document.createElement('canvas'); c.width = 22; c.height = 22;
   const g = c.getContext('2d');
@@ -723,6 +742,8 @@ export async function initMap(container, geo, context) {
       addPlaceIcons(map);
       addPlaceLayers([5, 4, 3, 2], 'river-labels');
       addRecordLayers();
+      map.addImage('beacon-on',beaconIcon(false),{pixelRatio:2});
+      map.addImage('beacon-old',beaconIcon(true),{pixelRatio:2});
       map.addImage('poi-diamond', poiIcon(), { pixelRatio: 2 });
       addPoiLayers();
       initPolities(map, geo.polities, { lang: getLang(), onRegion: (id) => ctx.onRegion?.(id) });
