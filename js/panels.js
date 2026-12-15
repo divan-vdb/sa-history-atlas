@@ -420,6 +420,7 @@ function whoBox(rec, cite) {
 
 /** A versus B for records without a battle plan: the V12 dossier's two forces side by side, then what else it records. */
 function dossierVersus(dz) {
+  const enText = html => getLang() === 'af' && dz.lang !== 'af' ? `<span lang="en">${html}</span>` : html;
   const forces = dz.forces ?? [];
   const box = (text) => { const sd = sideOfText(text); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${sd ? SIDE_COLOR[sd] : '#c9a24a'}">${sd ? `<h4>${esc(t(`who.${sd}`))}</h4>` : ''}<p>${enText(lk(text))}</p></div>`; };
   const vs = forces.length === 2 ? `<div class="versus">${box(forces[0])}<div class="vs"><span>${esc(t('battle.vs'))}</span></div>${box(forces[1])}</div>`
@@ -431,7 +432,9 @@ function dossierVersus(dz) {
 }
 
 function conflictBody(rec, cite, media) {
-  const b = rec.battle, dz = rec.dossier, af = getLang() === 'af';
+  const b = rec.battle, af = getLang() === 'af';
+  const dz = af && rec.i18n?.af?.dossier || rec.dossier;
+  const enText = html => af && dz?.lang !== 'af' ? `<span lang="en">${html}</span>` : html;
   const txt = (o) => o ? `${lk(trx(o, 'text'))}${cite(o.src)}` : '';
   const out = [];
 
@@ -554,6 +557,10 @@ function conflictBody(rec, cite, media) {
   const storyHtml = story.filter(Boolean).join('');
   if (storyHtml) out.push(sec(CAT_ICON.exploration, t('conflict.storyline'), storyHtml, 'c-story'));
 
+  if (rec.sources?.includes('src-gariep-diagram')) {
+    const caption = af ? 'Diagram B uit Adamantia (1873) toon die Kaapkolonie, die Oranje-Vrystaat en Adam Kok se gebied verder oos langs die Gariep. Die veldtogte het wes van hierdie kaartgebied plaasgevind.' : 'Diagram B from Adamantia (1873) shows the Cape Colony, the Orange Free State and Adam Kok’s territory farther east along the Gariep. The campaigns took place west of this map.';
+    out.push(`<figure class="sec" style="margin-inline:0"><a href="assets/gariep-1873.svg" target="_blank" rel="noopener"><img loading="lazy" style="display:block;width:100%;height:auto" src="assets/gariep-1873.svg" alt="${esc(caption)}"></a><figcaption>${esc(caption)} ${cite(['src-gariep-diagram'])}</figcaption></figure>`);
+  }
   // 13. numbers and figures
   const pics = visuals(rec);
   const nums = [rec.figures?.length ? figureTiles(rec.figures, cite) : '', pics ? `<div class="vis-small">${pics}</div>` : ''].filter(Boolean).join('');
@@ -566,7 +573,7 @@ function conflictBody(rec, cite, media) {
   (rec.field_notes ?? []).forEach(n => notes.push(`<li>${estTag(n.status)}${lk(trx(n, 'text'))}${cite(n.src)}</li>`));
   if (dz?.confidence) notes.push(`<li><strong>${esc(t('dossier.confidence'))}</strong> ${enText(esc(dz.confidence))}</li>`);
   if (dz) notes.push(`<li class="muted">${esc(dz.origin)}${dz.kind ? ` · ${enText(esc(dz.kind))}` : ''}${dz.v12_status ? ` · ${esc(t('dossier.status'))}: ${enText(esc(dz.v12_status))}` : ''}${dz.sources?.length ? cite(dz.sources) : ''}</li>`);
-  if (dz && af) notes.push(`<li class="muted">${esc(t('dossier.english_only'))}</li>`);
+  if (dz && af && dz.lang !== 'af') notes.push(`<li class="muted">${esc(t('dossier.english_only'))}</li>`);
   if (media?.link_only && media.page) notes.push(`<li><a class="ext" href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a><br><span class="muted">${esc(trx(media, 'note'))} © ${esc(media.author || '')}</span></li>`);
   if (notes.length) out.push(sec(CAT_ICON.discoveries, t('conflict.notes'), `<ul class="notes">${notes.join('')}</ul>`, 'c-notes'));
   return out.filter(Boolean);
@@ -581,7 +588,7 @@ export function openRecord(rec) {
   const parts = [];
 
   // hero subtitle: when and where
-  const when = rec.kind === 'person' ? (rec.born && !rec.born.date ? t('panel.active_from', { when: fmtRange(rec.start, null, 'approx') }) + (rec.died?.date ? ` – ${fmtRange(rec.died.date, null, 'year')}` : '')
+  const when = rec.kind === 'person' ? ((rec.born && !rec.born.date || rec.tags?.includes('gariep-profile')) ? t('panel.active_from', { when: fmtRange(rec.start, null, 'approx') }) + (rec.died?.date ? ` – ${fmtRange(rec.died.date, null, 'year')}` : '')
       : fmtRange(rec.born?.date ?? rec.start, rec.died?.date ?? rec.end, rec.date_precision))
     : (rec.kind === 'site' || rec.kind === 'place') ? '' : fmtRange(rec.start, rec.end, rec.date_precision);
   const where = rec.kind === 'appearance' ? tr(rec, 'place_label') || '' : (tr(rec, 'loc_note') || '').split(/[;(]/)[0].replace(/\.$/, '');
