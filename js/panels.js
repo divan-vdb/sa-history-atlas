@@ -558,7 +558,9 @@ function conflictBody(rec, cite, media) {
   if (storyHtml) out.push(sec(CAT_ICON.exploration, t('conflict.storyline'), storyHtml, 'c-story'));
 
   if (rec.sources?.includes('src-gariep-diagram')) {
-    const caption = af ? 'Diagram B uit Adamantia (1873) toon die Kaapkolonie, die Oranje-Vrystaat en Adam Kok se gebied verder oos langs die Gariep. Die veldtogte het wes van hierdie kaartgebied plaasgevind.' : 'Diagram B from Adamantia (1873) shows the Cape Colony, the Orange Free State and Adam Kok’s territory farther east along the Gariep. The campaigns took place west of this map.';
+    const caption = rec.id === 'evt-1825-adam-koks-land' || rec.id === 'evt-1846-kok-treaty'
+      ? (af ? 'Diagram B uit Adamantia (1873) kyk terug op die grens van 19 Februarie 1846. Die kaart toon die destydse onvervreembare gebied, nie die grense van 1873 nie.' : 'Diagram B in Adamantia (1873) looks back at the boundary of 19 February 1846. It shows the former protected territory as a historical reference.')
+      : af ? 'Diagram B uit Adamantia (1873) toon die Kaapkolonie, die Oranje-Vrystaat en Adam Kok se gebied verder oos langs die Gariep. Die veldtogte het wes van hierdie kaartgebied plaasgevind.' : 'Diagram B from Adamantia (1873) shows the Cape Colony, the Orange Free State and Adam Kok’s territory farther east along the Gariep. The campaigns took place west of this map.';
     out.push(`<figure class="sec" style="margin-inline:0"><a href="assets/gariep-1873.svg" target="_blank" rel="noopener"><img loading="lazy" style="display:block;width:100%;height:auto" src="assets/gariep-1873.svg" alt="${esc(caption)}"></a><figcaption>${esc(caption)} ${cite(['src-gariep-diagram'])}</figcaption></figure>`);
   }
   // 13. numbers and figures
@@ -588,7 +590,7 @@ export function openRecord(rec) {
   const parts = [];
 
   // hero subtitle: when and where
-  const when = rec.kind === 'person' ? ((rec.born && !rec.born.date || rec.tags?.includes('gariep-profile')) ? t('panel.active_from', { when: fmtRange(rec.start, null, 'approx') }) + (rec.died?.date ? ` – ${fmtRange(rec.died.date, null, 'year')}` : '')
+  const when = rec.kind === 'person' ? ((rec.born && !rec.born.date || rec.tags?.includes('gariep-profile') || rec.tags?.includes('griqua-profile')) ? t('panel.active_from', { when: fmtRange(rec.start, null, 'approx') }) + (rec.died?.date ? ` – ${fmtRange(rec.died.date, null, 'year')}` : '')
       : fmtRange(rec.born?.date ?? rec.start, rec.died?.date ?? rec.end, rec.date_precision))
     : (rec.kind === 'site' || rec.kind === 'place') ? '' : fmtRange(rec.start, rec.end, rec.date_precision);
   const where = rec.kind === 'appearance' ? tr(rec, 'place_label') || '' : (tr(rec, 'loc_note') || '').split(/[;(]/)[0].replace(/\.$/, '');
@@ -685,6 +687,12 @@ export function openRecord(rec) {
     }
     if (media?.link_only && media.page) {
       parts.push(`<p class="photo-link"><a class="ext" href="${esc(media.page)}" target="_blank" rel="noopener">${esc(t('panel.photo_elsewhere', { site: media.site || '' }))} ↗</a><br><span class="muted">${esc(trx(media, 'note'))} © ${esc(media.author || '')}</span></p>`);
+    }
+    if (['per-john-philip', 'per-adam-kok-ii', 'per-adam-kok', 'per-abraham-kok'].includes(rec.id)) {
+      parts.push('<p><a href="#town:Q2678218" data-link="town:Q2678218">Philippolis</a></p>');
+    }
+    if (['per-adam-kok', 'per-william-dower'].includes(rec.id)) {
+      parts.push('<p><a href="#town:Q1671256" data-link="town:Q1671256">Kokstad</a></p>');
     }
     if (rec.portrait_link) {
       const href = lang === 'af' && rec.portrait_link_af ? rec.portrait_link_af : rec.portrait_link;
@@ -900,6 +908,8 @@ export function openPoi(p) {
     </header>
     <div class="panel-body">
       ${whereChips(p.where)}
+      ${p.qid === 'Q2678218' ? `<p class="poi-extract">${lang === 'af' ? 'Die sendingstasie is vernoem na' : 'The mission was named after'} ${link('per-john-philip')}. ${lang === 'af' ? 'Philippolis het die setel geword van' : 'Philippolis became the seat of'} ${link('evt-1825-adam-koks-land')}.</p>` : ''}
+      ${p.qid === 'Q1671256' ? `<p class="poi-extract">${lang === 'af' ? 'Kokstad is vernoem na' : 'Kokstad was named after'} ${link('per-adam-kok')}. ${link('evt-1861-griqua-trek')} · ${link('evt-1869-kokstad-mission')}</p>` : ''}
       ${p.qid === 'Q7538646' ? `<p class="poi-extract">${lang === 'af' ? 'Die jaartal 1914 bo die deur verwys na die vervaardiging van die toring. Die Eerste Wêreldoorlog het die amptelike opening tot 4 Maart 1919 vertraag.' : 'The date 1914 above the entrance marks the manufacture of the tower. The First World War delayed official commissioning until 4 March 1919.'}</p>
       <div class="replica-cta"><a class="btn btn-replica" href="./slangkop.html#${lang}" target="_blank" rel="noopener"><span class="rc-badge">3D</span> ${lang === 'af' ? 'Verken die model en geskiedenis' : 'Explore the 3D model and history'} ↗</a></div>` : ''}
       <div class="poi-actions">${p.year != null ? `<button type="button" class="btn btn-primary" data-action="poi-time">${svg(CLOCK, 16)}<span>${esc(t('poi.take_me'))}</span></button>` : ''}<button type="button" class="btn" data-action="poi-fly"><span>${esc(t('poi.show_on_map'))}</span></button></div>
