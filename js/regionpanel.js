@@ -169,6 +169,9 @@ function render() {
       </div>
       ${prev || next ? `<div class="rp-stages">${stageBtn(prev, -1)}${stageBtn(next, 1)}</div>` : ''}
       ${facts ? `<h3 class="rp-h">${esc(t('region.facts'))}</h3><ul class="rp-facts">${facts}</ul>${differ}` : ''}
+      ${txt?.related?.length ? `<h3 class="rp-h">${af() ? 'Mense en verwante geskiedenis' : 'People and related history'}</h3>
+      <ul class="rp-events">${txt.related.map(id => h.records().find(r => r.id === id)).filter(Boolean).map(r =>
+        `<li><button type="button" class="rp-ev" style="display:block" data-rp="rec" data-id="${esc(r.id)}"><span class="rp-t">${esc(tr(r, 'title'))}</span></button></li>`).join('')}</ul>` : ''}
       <h3 class="rp-h">${esc(t('region.events_h'))} <span class="rp-n">${list.length}${shortMode ? ` / ${all.length}` : ''}</span></h3>
       ${list.length ? `<ol class="rp-events">${evRows}</ol>` : `<p class="rp-none">${esc(t('region.no_events'))}</p>`}
       ${all.length > SHORT_LIST && major.length >= 5 ? `<button type="button" class="rp-btn ghost rp-all" data-rp="all">${esc(showAll ? t('region.only_major') : t('region.show_all', { n: all.length }))}</button>` : ''}
