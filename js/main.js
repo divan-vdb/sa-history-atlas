@@ -12,9 +12,9 @@ import * as insight from './insight.js';
 import * as regionPanel from './regionpanel.js?v=philippolis1861';
 import * as ocean from './ocean.js';
 import { initWhereabouts } from './whereabouts.js';
-import * as replicas from './replicas.js?v=sn-silver57';
+import * as replicas from './replicas.js?v=vegkop1984';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
-import * as mapView from './map.js?v=sn-silver57';
+import * as mapView from './map.js?v=vegkop1984';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
 import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=durban1497';
@@ -23,7 +23,7 @@ import { initMiniCal, render as renderMiniCal } from './minical.js';
 import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
-import { hasViewer, openViewer } from './replica-viewer.js?v=sn-silver57';
+import { hasViewer, openViewer } from './replica-viewer.js?v=vegkop1984';
 import { buildLinkIndex } from './autolink.js';
 import { lifeStory } from './lifestory.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';
@@ -486,7 +486,11 @@ async function boot() {
     hasReplica: (id) => !!replicas.replicaFor(id),
     hasModel3d: (id) => hasViewer(id),
     onModel3d: (rec) => { insight.hide(); openViewer(rec.id, { lang: state.lang, tr: (k, fb) => { const v = t(k); return v === k ? fb : v; } }); },
-    onReplica: (rec) => { insight.hide(); if (window.matchMedia('(max-width: 760px)').matches) closePanel(); replicas.viewReplica(rec.id); }, // on phones the sheet would hide it
+    onReplica: (rec) => {
+      if (rec.id === 'site-vegkop-monument' && state.t < replicas.replicaFor(rec.id).from) {
+        timeline.pause(); setTime(recordSpan({start:'1984-10-10'}).s);
+      }
+      insight.hide(); if (window.matchMedia('(max-width: 760px)').matches) closePanel(); replicas.viewReplica(rec.id); }, // on phones the sheet would hide it
     goToDate: (rec) => { timeline.pause(); setTime(recordSpan(rec).s); },
     flyTo: (rec) => mapView.flyTo(rec),
     permalink,
@@ -569,6 +573,12 @@ async function boot() {
   await mapView.initMap(document.getElementById('map'), geo, {
     getRecord: (id) => db.byId.get(id) ?? db.mapRecords.find(r => r.id === id),
     onSelect: onMapSelect,
+    onReplicaHit: point => {
+      const id=replicas.vegkopAt(point);
+      if (!id || !ctxRef) return false;
+      ctxRef.onModel3d(db.byId.get(id));
+      return true;
+    },
     onCount: setCount,
     people: db.people,
     animRecords: [...db.byId.values()].filter(r => r.anim),
