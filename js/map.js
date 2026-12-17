@@ -607,6 +607,7 @@ function idsAt(point, pad) {
 function setupInteraction() {
   const coarse = matchMedia('(pointer: coarse)').matches;
   map.on('click', (e) => {
+    if (ctx.onReplicaHit?.(e.point)) return;
     const ids = idsAt(e.point, coarse ? 14 : 7);
     if (ids.length) { ctx.onSelect(ids); return; }
     const pad = coarse ? 14 : 7;
