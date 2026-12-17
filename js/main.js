@@ -17,7 +17,7 @@ import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js?v=sn-silver57';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
-import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=smith-durban1835';
+import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=durban1497';
 import { initCalendar, openCalendar, indexDays } from './calendar.js';
 import { initMiniCal, render as renderMiniCal } from './minical.js';
 import * as story from './story.js';
