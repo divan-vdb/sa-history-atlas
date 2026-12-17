@@ -1,3 +1,4 @@
+import { isDurban, durbanHistory } from './durban.js?v=durban1497';
 import {lightHistory} from './coastal-lights.js';
 // The dossier: a cinematic record card (hero, key facts, battle plan, people, sources kept small
 // at the foot), the multi-record chooser and the point-of-interest card.
@@ -940,12 +941,13 @@ export function openPoi(p) {
       <div class="hero-emblem">${svg(CAT_ICON[p.cat] ?? CAT_ICON.discoveries, 26)}</div>
       <div class="hero-kicker">${esc(t('poi.kicker'))} · ${esc(kindLabel)}</div>
       <h2 class="hero-title" tabindex="-1">${esc(title)}</h2>
-      ${p.year ? `<div class="hero-sub">${p.kind === 'town' ? esc(t('poi.founded', { y: p.year })) : esc(p.year < 0 ? fmtRange(String(p.year), null, 'year') : String(p.year))}</div>` : ''}
+      ${p.year ? `<div class="hero-sub">${p.qid === 'Q5468' ? (lang === 'af' ? 'Durban genoem in 1835 · Stadstatus in 1935' : 'Named Durban in 1835 · City status in 1935') : p.kind === 'town' ? esc(t('poi.founded', { y: p.year })) : esc(p.year < 0 ? fmtRange(String(p.year), null, 'year') : String(p.year))}</div>` : ''}
       <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>
       
     </header>
     <div class="panel-body">
       ${whereChips(p.where)}
+      ${isDurban(p) ? durbanHistory(lang === 'af', esc, link) : ''}
       ${namingHistory(p)}
       ${p.qid === 'Q2678218' ? `<p class="poi-extract">${lang === 'af' ? 'Die sendingstasie is vernoem na' : 'The mission was named after'} ${link('per-john-philip')}. ${lang === 'af' ? 'Philippolis het die setel geword van' : 'Philippolis became the seat of'} ${link('evt-1825-adam-koks-land')}.</p>` : ''}
       ${p.qid === 'Q1671256' ? `<p class="poi-extract">${lang === 'af' ? 'Kokstad is vernoem na' : 'Kokstad was named after'} ${link('per-adam-kok')}. ${link('evt-1861-griqua-trek')} · ${link('evt-1869-kokstad-mission')}</p>` : ''}
