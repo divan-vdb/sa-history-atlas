@@ -2448,12 +2448,15 @@
       "src-wiki-louis-tregardt",
       "src-wiki-great-trek",
       "src-historia-trichardt-departure",
-      "src-up-tregardt-diary"
+      "src-up-tregardt-diary",
+      "src-cape-orders"
     ],
     "records": [
       "evt-1835-great-trek-tregardt",
       "evt-1838-tregardt-delagoa-bay",
-      "evt-1836-van-rensburg-massacre"
+      "evt-1836-van-rensburg-massacre",
+      "per-sir-harry-smith",
+      "per-benjamin-durban"
     ],
     "cast": [
       {
@@ -2479,6 +2482,24 @@
         "src": [
           "src-wiki-great-trek"
         ]
+      },
+      {
+        "record": "per-sir-harry-smith",
+        "name": "Colonel Harry Smith",
+        "role": "Sought Tregardt’s arrest during the Sixth Frontier War",
+        "role_af": "Wou Tregardt tydens die Sesde Grensoorlog laat arresteer",
+        "src": [
+          "src-historia-trichardt-departure"
+        ]
+      },
+      {
+        "record": "per-benjamin-durban",
+        "name": "Sir Benjamin D’Urban",
+        "role": "Cape governor who sent Smith to the eastern frontier",
+        "role_af": "Kaapse goewerneur wat Smith na die oosgrens gestuur het",
+        "src": [
+          "src-cape-orders"
+        ]
       }
     ],
     "steps": [
@@ -2487,11 +2508,12 @@
         "date": "1834",
         "title": "Beyond the frontier",
         "title_af": "Anderkant die grens",
-        "text": "Former field cornet Louis Tregardt leaves the colony and rents grazing from the Xhosa king Hintsa near the Kei (sources name the White or the Black Kei). In the 1834–35 war Colonel Harry Smith wants him arrested as an agitator. Place approximate.",
-        "text_af": "Oudveldkornet Louis Tregardt verlaat die kolonie en huur weiding by die Xhosa-koning Hintsa naby die Kei (bronne noem die Wit- of die Swart-Kei). In die oorlog van 1834–35 wil kolonel Harry Smith hom as opstoker laat arresteer. Plek by benadering.",
+        "text": "Former field cornet Louis Tregardt leaves the colony and rents grazing from the Xhosa king Hintsa near the Kei (sources name the White or the Black Kei). During the Sixth Frontier War, Colonel Harry Smith wants Tregardt arrested as an agitator. Cape governor Sir Benjamin D’Urban has sent Smith to take command on the eastern frontier. Place approximate.",
+        "text_af": "Oudveldkornet Louis Tregardt verlaat die kolonie en huur weiding by die Xhosa-koning Hintsa naby die Kei (bronne noem die Wit- of die Swart-Kei). Kolonel Harry Smith wil Tregardt tydens die Sesde Grensoorlog as opstoker laat arresteer. Die Kaapse goewerneur Sir Benjamin D’Urban het Smith gestuur om die bevel aan die oosgrens oor te neem. Plek by benadering.",
         "src": [
           "src-wiki-louis-tregardt",
-          "src-historia-trichardt-departure"
+          "src-historia-trichardt-departure",
+          "src-cape-orders"
         ],
         "loc": [
           27.82,
