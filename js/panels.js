@@ -694,6 +694,8 @@ export function openRecord(rec) {
     if (['per-adam-kok', 'per-william-dower'].includes(rec.id)) {
       parts.push('<p><a href="#town:Q1671256" data-link="town:Q1671256">Kokstad</a></p>');
     }
+    const names = nameGroups.find(g => g.person === rec.id);
+    if (names) parts.push(`<p><b>${lang === 'af' ? 'Verwante plekname' : 'Related place names'}</b><br>${nameLinks(names)}</p>`);
     if (rec.portrait_link) {
       const href = lang === 'af' && rec.portrait_link_af ? rec.portrait_link_af : rec.portrait_link;
       parts.push(`<p style="margin-top:14px"><a class="ext" href="${esc(href)}" target="_blank" rel="noopener">${esc(t('panel.portrait_link'))} ↗</a></p>`);
@@ -886,6 +888,42 @@ function whereChips(w) {
   return chips.length ? `<div class="where-chips">${chips.map(c => `<span class="where-chip"><i></i>${esc(c)}</span>`).join('')}</div>` : '';
 }
 
+// Reuse the cited profile facts on both town and heritage POI cards.
+const nameGroups = [
+  { person: 'per-benjamin-durban', places: [
+    ['town:Q5468', 'Durban'], ['poi:saho:P-0065915', 'Durbanville']
+  ], also: ['saho:P-0150230', 'Q3041548'], sources: ['port', 'village', 'post', 'rail'] },
+  { person: 'per-sir-harry-smith', places: [
+    ['town:Q1586262', 'Harrismith'], ['town:Q820535', 'Smithfield'],
+    ['town:Q1027839', 'Whittlesea'], ['town:Q2143142', 'Aliwal North / Maletswai', 'Aliwal-Noord / Maletswai'],
+    ['town:Q995615', 'Mossel Bay', 'Mosselbaai'], ['town:Q874262', 'Ladysmith'], ['town:Q1800028', 'Ladismith']
+  ], sources: ['names', 'aliwal', 'lady'] }
+];
+function nameLinks(group, active) {
+  return group.places.map(([key, en, af]) => {
+    const label = esc(getLang() === 'af' && af ? af : en);
+    return key.endsWith(':' + active) ? label : `<a href="#" data-link="${esc(key)}">${label}</a>`;
+  }).join(' · ');
+}
+function namingHistory(p) {
+  const group = nameGroups.find(g => g.also?.includes(p.qid) || g.places.some(([key, en]) =>
+    key.endsWith(':' + p.qid) || en === p.name));
+  if (!group) return '';
+  const facts = ctx.getRecord(group.person)?.interesting_facts?.filter(f =>
+    group.sources.some(k => f.src.includes('src-cape-' + k)));
+  if (!facts?.length) return '';
+  const af = getLang() === 'af';
+  const items = facts.map(f => {
+    const refs = f.src.map(id => ctx.getSource(id)).filter(Boolean).map(s =>
+      `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher)}</a>`).join(' · ');
+    return `<li>${esc(af ? f.text_af : f.text)} <span class="fact-src">${refs}</span></li>`;
+  }).join('');
+  return `<details class="sec facts-box" open><summary><span class="fb-k">${esc(t('facts.title'))}</span><span class="fb-n">${facts.length}</span></summary>
+    <p>${link(group.person)} · ${link(nameGroups.find(g => g !== group).person)}</p>
+    <ul class="facts-list">${items}</ul><p>${nameLinks(group, p.qid)}</p>
+    <a href="#" data-link="story:story-trek-tregardt">${af ? 'Volg Louis Tregardt se trek' : 'Follow Louis Tregardt’s trek'} (1834–1839)</a></details>`;
+}
+
 export function openPoi(p) {
   const lang = getLang();
   LS = linkScope(`${p.kind === 'town' ? 'town' : 'poi'}:${p.qid}`);
@@ -908,6 +946,7 @@ export function openPoi(p) {
     </header>
     <div class="panel-body">
       ${whereChips(p.where)}
+      ${namingHistory(p)}
       ${p.qid === 'Q2678218' ? `<p class="poi-extract">${lang === 'af' ? 'Die sendingstasie is vernoem na' : 'The mission was named after'} ${link('per-john-philip')}. ${lang === 'af' ? 'Philippolis het die setel geword van' : 'Philippolis became the seat of'} ${link('evt-1825-adam-koks-land')}.</p>` : ''}
       ${p.qid === 'Q1671256' ? `<p class="poi-extract">${lang === 'af' ? 'Kokstad is vernoem na' : 'Kokstad was named after'} ${link('per-adam-kok')}. ${link('evt-1861-griqua-trek')} · ${link('evt-1869-kokstad-mission')}</p>` : ''}
       ${p.qid === 'Q7538646' ? `<p class="poi-extract">${lang === 'af' ? 'Die jaartal 1914 bo die deur verwys na die vervaardiging van die toring. Die Eerste Wêreldoorlog het die amptelike opening tot 4 Maart 1919 vertraag.' : 'The date 1914 above the entrance marks the manufacture of the tower. The First World War delayed official commissioning until 4 March 1919.'}</p>
