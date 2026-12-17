@@ -1,3 +1,4 @@
+import { vegkop } from './vegkop.js?v=vegkop1984';
 import { infoClose } from './info-close.js';
 // 3D replicas of landmarks, drawn on the map when the viewer zooms in close (owner, 4 Dec 2026).
 //
@@ -10,6 +11,7 @@ import { infoClose } from './info-close.js';
 
 import * as maplibregl from '../vendor/maplibre-gl/maplibre-gl.mjs';
 
+const vegId = 'site-vegkop-monument';
 const MIN_ZOOM = 9.4;
 // Replicas are enlarged when the map is zoomed out, so a monument can be seen without zooming right in (owner,
 // 8 Dec 2026: "they don't need to be according to scale, they must be visible"). Each keeps at least about
@@ -22,6 +24,10 @@ const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
   if (!map) return 1;
   const mPerPx = 78271.517 * Math.cos(model.lat * Math.PI / 180) / 2 ** map.getZoom();
+  if (model.id === vegId) {
+    const px = Math.min(124,44 * 2 ** ((map.getZoom()-5)/6));
+    return Math.max(1,px * mPerPx / 30.7);
+  }
   if (model.id === lighthouseId) {
     const height = Math.min(174, 52 * 2 ** ((map.getZoom()-5)/7));
     return Math.max(1, height * mPerPx / 33);
@@ -39,6 +45,9 @@ import { mapTower } from './slangkop.js';
 const lighthouseId = 'Q7538646';
 let riseStart = null;
 export const MODELS = [
+  {id:vegId, lng:27.91405556, lat:-27.47766667, radius:16, from:1984+9/12,
+    build:()=>vegkop(T), title:'Vegkop Monument',title_af:'Vegkop-monument',
+    facts:[['Steynberg monument, 10 October 1984. The dimensions and patina are estimated from photographs.','Steynberg-monument, 10 Oktober 1984. Afmetings en patina is uit foto’s beraam.','https://epub.ub.uni-muenchen.de/75609/1/10.1515_9783110668797.pdf#page=111']]},
   {id:lighthouseId,lng:18.31926,lat:-34.14849,radius:6,from:1919,build:()=>mapTower(T),
    title:'Slangkop Lighthouse',title_af:'Slangkop-vuurtoring',
    facts:[['33 m tower, commissioned on 4 March 1919. Tilted for legibility on flat maps.',
@@ -715,6 +724,7 @@ function buildLaager(cfg) {
 /** Load three.js and build a replica for the 3D viewer (Voortrekker Monument for now). */
 export async function buildViewerModel(id) {
   if (!T) T = await import('../vendor/three/three.min.mjs');
+  if (id === vegId) return {T,...vegkop(T,true)};
   if (LAAGERS[id]) return { T, ...buildLaager(LAAGERS[id]) };
   if (!footprints) { try { footprints = await (await fetch(new URL('../geo/footprints.geojson', import.meta.url))).json(); } catch { footprints = null; } }
   const m = MODELS.find(x => x.id === id);
@@ -1241,7 +1251,7 @@ function visibleModels() {
   if (!map) return [];
   const b = map.getBounds();
   const pad = 0.02;
-  return MODELS.filter(m => (m.id === lighthouseId || map.getZoom() >= MIN_ZOOM) && (m.from == null || getTime() >= m.from) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
+  return MODELS.filter(m => (m.id === vegId || m.id === lighthouseId || map.getZoom() >= MIN_ZOOM) && (m.from == null || getTime() >= m.from) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
 }
 
 const layer = {
@@ -1286,8 +1296,15 @@ const layer = {
           .multiply(new T.Matrix4().makeRotationX(-tilt))
           .multiply(new T.Matrix4().makeRotationY(-bearing+.25));
       }
+      if (model.id === vegId) {
+        // Oblique projection on a flat atlas. Keep the footprint on the ground.
+        const tilt = Math.max(0,1-map.getPitch()/48)*Math.min(1, Math.max(0,(f-1)/2));
+        const bearing = map.getBearing()*Math.PI/180;
+        placement=b.matrix.clone().multiply(new T.Matrix4().makeShear(0,0,.78*tilt*Math.sin(bearing),-.78*tilt*Math.cos(bearing),0,0));
+      }
       if (b.site) b.site.visible = f < 2.5;          // the grounds (laager, terraces) only near true scale
       this.camera.projectionMatrix = mvp.clone().multiply(placement).multiply(new T.Matrix4().makeScale(f, f, f));
+      if (model.id === vegId) b.inverse = this.camera.projectionMatrix.clone().invert();
       this.renderer.render(b.scene, this.camera);
     }
   },
@@ -1361,6 +1378,15 @@ export function initReplicas(m, stage, { t, getLang, getT } = {}) {
 }
 
 /** The replica (if any) for a site record, so the record's card can offer "View in 3D". */
+// Ray in model metres, using the same projection as the rendered frame.
+export function vegkopAt(point) {
+  const b=built.get(vegId);
+  if (!b?.inverse || !visibleModels().some(m=>m.id===vegId)) return null;
+  const canvas=map.getCanvas();
+  const project=z=>new T.Vector3(2*point.x/canvas.clientWidth-1,1-2*point.y/canvas.clientHeight,z).applyMatrix4(b.inverse);
+  const origin=project(-1),dir=project(0).sub(origin).normalize();
+  return new T.Raycaster(origin,dir).intersectObject(b.scene,true).length ? vegId : null;
+}
 export function replicaFor(id) { return MODELS.find(m => m.id === id) ?? null; }
 
 /** Fly to a replica with a good oblique view. */
