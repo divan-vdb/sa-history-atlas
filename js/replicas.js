@@ -19,7 +19,7 @@ const MIN_ZOOM = 9.4;
 // of the building itself in metres (without its grounds).
 const MIN_PX = 48, MAX_SCALE = 60;
 const CORE = { 'site-slagtersnek-monument': 4.9, 'site-fort-amiel': 9.1, 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
-  'site-vrouemonument': 30, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10, 'site-danie-theron-gedenksuil': 24.84 };
+  'site-vrouemonument': 40, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10, 'site-danie-theron-gedenksuil': 24.84 };
 const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
   if (!map) return 1;
@@ -105,12 +105,15 @@ export const MODELS = [
         'Bastions, wes en dan kloksgewys: Leerdam, Buuren, Katzenellenbogen, Nassau, Oranje (benoem 26 April 1679). Buitelyn van OpenStreetMap.',
         'https://www.castleofgoodhope.co.za/'],
     ] },
-  { id: 'site-vrouemonument', lng: 26.208357, lat: -29.141603, radius: 60, build: buildVrouemonument,
+  { id: 'site-vrouemonument', lng: 26.208357, lat: -29.141603, radius: 60, from: 1913 + 349/365, build: buildVrouemonument,
     title: 'National Women\'s Monument', title_af: 'Nasionale Vrouemonument',
     facts: [
-      ['A sandstone obelisk about 35 m high with low semicircular walls on two sides and Anton van Wouw\'s bronze group in front (some sources give 36.5 m).',
-        '\'n Sandsteennaald sowat 35 m hoog met lae halfsirkelmure aan twee kante en Anton van Wouw se bronsgroep voor (sommige bronne noem 36,5 m).',
+      ['A 36.5 m needle of Kroonstad sandstone over Anton van Wouw\'s bronze group, between inscribed wing walls with two bronze reliefs, on a round raised courtyard. Other dimensions are measured from photographs; the north-facing stair is approximate.',
+        '\'n Naald van 36,5 m in Kroonstadse sandsteen bo Anton van Wouw se bronsgroep, tussen ingegraveerde vleuelmure met twee bronsreliëfs, op \'n ronde verhoogde binneplein. Ander afmetings is uit foto\'s gemeet; die noordwaartse trap is benaderd.',
         'https://en.wikipedia.org/wiki/National_Women%27s_Monument'],
+      ['Inscribed "Aan onze heldinnen en lieve kinderen – Uw wil geschiede", in memory of the 26 370 women and children who died in the concentration camps. Unveiled on 16 December 1913.',
+        'Met die opskrif "Aan onze heldinnen en lieve kinderen – Uw wil geschiede", ter nagedagtenis aan die 26 370 vroue en kinders wat in die konsentrasiekampe gesterf het. Op 16 Desember 1913 onthul.',
+        'https://vrouemonument.co.za/index.php/en/history'],
     ] },
   { id: 'site-paardekraal-monument', lng: 27.778764, lat: -26.093598, radius: 40, from: 1891 + 11/12, build: buildPaardekraal,
     title: 'Paardekraal Monument', title_af: 'Paardekraalmonument',
@@ -729,6 +732,7 @@ export async function buildViewerModel(id) {
   const m = MODELS.find(x => x.id === id);
   if (id === 'site-slagtersnek-monument' && m) return {T,...buildSlagtersnek({viewer:true})};
   if (id === 'site-paardekraal-monument' && m) return { T, ...buildPaardekraal({viewer:true}) };
+  if (id === 'site-vrouemonument' && m) return { T, ...buildVrouemonument({ viewer: true }) };
   if (id === lighthouseId) return { T, ...buildSlangkop({ viewer: true }) };
   if (id === 'site-fort-amiel' && m) return { T, ...buildFortAmiel({ viewer: true }) };
   if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
@@ -871,27 +875,419 @@ function buildCastle(model) {
   return g;
 }
 
-// ------------------------------------------------------------------ National Women's Monument
-function buildVrouemonument() {
-  const M = materials();
-  const g = new T.Group();
-  g.add(mesh(box(14, 1, 14), M.sandstone, 0, 0.5, 0));
-  g.add(mesh(box(8, 2.5, 8), M.sandstone, 0, 2.25, 0));
-  g.add(mesh(frustum(4.2, 4.2, 2.3, 2.3, 3.5, 33), M.sandstone));
-  g.add(mesh(frustum(2.3, 2.3, 0.05, 0.05, 33, 35.2), M.sandstone, 0, 0, 0, 2));
-  // low semicircular walls on two sides
-  for (const s of [-1, 1]) {
-    const th = s > 0 ? Math.PI * 0.27 : Math.PI * 1.27, len = Math.PI * 0.46;   // east and west of the obelisk
-    const w = new T.Mesh(metric(new T.CylinderGeometry(13, 13, 3, 24, 1, true, th, len), 2), M.sandstone);
-    w.position.y = 1.5; g.add(w);
-    const cap = new T.Mesh(metric(new T.RingGeometry(12.4, 13.6, 24, 1, th - Math.PI / 2, len).rotateX(-Math.PI / 2), 2), M.sandstone);
-    cap.position.y = 3.02; g.add(cap);
+// ------------------------------------------------------------------ National Women's Monument, Bloemfontein
+// Owner, 18 Dec 2026: "a very detailed version of the monument similar to the Paardekraal monument", built from 15
+// supplied photographs. Published: the 36.5 m needle of Kroonstad sandstone, unveiled 16 December 1913, and the
+// inscriptions, which are copied as cut in the stone. Everything else is measured off the photographs against that
+// height (a near-frontal telephoto view, a frontal close view and an aerial view): needle 3.9 m square at the foot,
+// pedestal 2.4 m wide, wing walls 3.6 × 3.0 m, courtyard about 33 m across with 13 steps up. The stair faces north,
+// towards the museum (approximate). Local axes: x east, y up, z south. Geometry is merged per material.
+function paint(key, w, h, draw, srgb = true) {
+  if (texCache[key]) return texCache[key];
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new T.CanvasTexture(c); if (srgb) t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8;
+  return (texCache[key] = t);
+}
+/** Cream Kroonstad sandstone with coursed joints. courses: [top, bottom, [vertical joints]] as fractions. */
+function ashlarFace(g, W, H, courses, seed) {
+  const r = rng(seed), tones = ['#d2ba92', '#e6d3b0', '#cbb088', '#eddcbd', '#c4a67c'];
+  g.fillStyle = '#dcc6a0'; g.fillRect(0, 0, W, H);
+  for (let i = 0; i < W * H / 8; i++) { g.fillStyle = tones[Math.floor(r() * 5)]; const d = .6 + r() * 1.1; g.fillRect(r() * W, r() * H, d, d); }
+  for (const [t, b, joints] of courses) {
+    const xs = [0, ...joints, 1];
+    for (let i = 0; i < xs.length - 1; i++) {
+      const v = r();
+      g.fillStyle = v < .35 ? `rgba(255,250,236,${.08 + v * .2})` : v < .7 ? `rgba(190,130,72,${.03 + v * .06})` : `rgba(110,85,55,${.02 + v * .04})`;
+      g.fillRect(xs[i] * W, t * H, (xs[i + 1] - xs[i]) * W, (b - t) * H);
+      // the soft cross-bedding of the stone
+      for (let k = 0; k < 3; k++) { g.fillStyle = `rgba(150,110,70,${.03 + r() * .04})`; g.fillRect(xs[i] * W, (t + (b - t) * r()) * H, (xs[i + 1] - xs[i]) * W, 1 + r() * 3); }
+    }
+    g.fillStyle = 'rgba(112,88,58,.55)'; g.fillRect(0, t * H, W, 2);
+    for (const j of joints) g.fillRect(j * W - 1, t * H, 2, (b - t) * H);
   }
-  // the bronze group of two women and a dying child, on its plinth in front
-  g.add(mesh(box(3, 2.4, 2.2), M.sandstone, 0, 1.2, -6.5));
-  const w1 = figure(M.bronze, 2.3); w1.position.set(-0.5, 2.4, -6.5); g.add(w1);
-  const w2 = figure(M.bronze, 2.1); w2.position.set(0.6, 2.4, -6.6); g.add(w2);
-  return g;
+}
+function incise(g, txt, x, y, px, gap, maxW, color = '#2a231b') {
+  g.font = `600 ${px}px "DejaVu Sans", "Liberation Sans", Arial, sans-serif`;
+  try { g.letterSpacing = gap + 'px'; } catch {}
+  g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillStyle = 'rgba(255,247,228,.8)'; g.fillText(txt, x + 1, y + 1.5, maxW);
+  g.fillStyle = color; g.fillText(txt, x, y, maxW);
+}
+/** A bronze relief: a patinated colour map lit from the upper left, and a matching bump map. */
+function reliefTex(key, draw) {
+  const W = 1024, H = 560, shapes = [];
+  draw((path, lvl = 1, line = false) => shapes.push({ path, lvl, line }), W, H);
+  const map = paint(key + '-c', W, H, (g) => {
+    g.fillStyle = '#4b5a50'; g.fillRect(0, 0, W, H);
+    const r = rng(key.length * 977);
+    for (let i = 0; i < 7000; i++) { g.fillStyle = r() < .5 ? 'rgba(120,160,135,.10)' : 'rgba(20,28,24,.12)'; g.fillRect(r() * W, r() * H, 2 + r() * 5, 2 + r() * 5); }
+    for (const s of shapes) {
+      if (s.line) { g.strokeStyle = 'rgba(20,28,22,.55)'; g.lineWidth = 2; g.stroke(s.path); continue; }
+      g.save(); g.translate(5, 6); g.fillStyle = 'rgba(14,20,16,.55)'; g.fill(s.path); g.restore();
+      g.save(); g.translate(-2, -2); g.fillStyle = 'rgba(170,200,178,.55)'; g.fill(s.path); g.restore();
+      const v = Math.min(1, .35 + .28 * s.lvl);
+      g.fillStyle = `rgb(${78 + 46 * v},${94 + 50 * v},${84 + 44 * v})`; g.fill(s.path);
+    }
+    // verdigris washes running down from the top edge and the raised parts
+    for (let i = 0; i < 160; i++) { const x = r() * W, y = r() * H; const gr = g.createLinearGradient(x, y, x, y + 40 + r() * 120);
+      gr.addColorStop(0, 'rgba(130,175,150,.22)'); gr.addColorStop(1, 'rgba(130,175,150,0)'); g.fillStyle = gr; g.fillRect(x, y, 3 + r() * 10, 160); }
+    g.strokeStyle = '#26302a'; g.lineWidth = 10; g.strokeRect(5, 5, W - 10, H - 10);
+  });
+  const bump = paint(key + '-b', W, H, (g) => {
+    g.fillStyle = '#303030'; g.fillRect(0, 0, W, H);
+    g.filter = 'blur(3px)';
+    for (const s of shapes) {
+      if (s.line) { g.strokeStyle = 'rgba(0,0,0,.6)'; g.lineWidth = 3; g.stroke(s.path); continue; }
+      const v = Math.min(255, 70 + 120 * s.lvl); g.fillStyle = `rgb(${v},${v},${v})`; g.fill(s.path);
+    }
+    g.filter = 'none';
+  }, false);
+  return { map, bump };
+}
+/** Relief figures: a woman in a kappie and long dress, or a child. Heights in pixels; x is the centre, b the feet. */
+function reliefWoman(add, x, b, h, o = {}) {
+  const u = h / 100, P = () => new Path2D(), f = o.face ?? 0;
+  const dress = P(); dress.moveTo(x - 10 * u, b - 60 * u); dress.lineTo(x + 10 * u, b - 60 * u); dress.quadraticCurveTo(x + 17 * u, b - 20 * u, x + 19 * u, b);
+  dress.lineTo(x - 19 * u, b); dress.quadraticCurveTo(x - 17 * u, b - 20 * u, x - 10 * u, b - 60 * u); add(dress, 1);
+  for (let i = -2; i <= 2; i++) { const l = P(); l.moveTo(x + i * 5 * u, b - 52 * u); l.lineTo(x + i * 7.5 * u, b - 2 * u); add(l, 0, true); }
+  const body = P(); body.ellipse(x, b - 70 * u, 10 * u, 14 * u, 0, 0, 7); add(body, 1.1);
+  if (o.apron) { const a = P(); a.moveTo(x - 8 * u, b - 58 * u); a.lineTo(x + 8 * u, b - 58 * u); a.lineTo(x + 10 * u, b - 18 * u); a.lineTo(x - 10 * u, b - 18 * u); add(a, 1.18); }
+  if (o.baby) { const a = P(); a.ellipse(x + o.baby * 6 * u, b - 70 * u, 7.5 * u, 11 * u, o.baby * .5, 0, 7); add(a, 1.5);
+    const hd = P(); hd.arc(x + o.baby * 9 * u, b - 80 * u, 4 * u, 0, 7); add(hd, 1.65); }
+  else if (o.bundle) { const a = P(); a.ellipse(x + 4 * u, b - 58 * u, 10 * u, 8 * u, 0, 0, 7); add(a, 1.5); }
+  else { const a = P(); a.ellipse(x - 11 * u, b - 58 * u, 3.6 * u, 15 * u, .12, 0, 7); a.ellipse(x + 11 * u, b - 58 * u, 3.6 * u, 15 * u, -.12, 0, 7); add(a, 1.25); }
+  if (o.staff) { const s = P(); s.rect(x + 13 * u, b - 92 * u, 2.2 * u, 92 * u); add(s, 1.3); }
+  if (o.load) { const l = P(); l.ellipse(x, b - 103 * u, 12 * u, 6 * u, 0, 0, 7); add(l, 1.4); }
+  const k = P(); k.ellipse(x + f * 2 * u, b - 89 * u, 9.5 * u, 11 * u, 0, 0, 7); k.moveTo(x - 9 * u, b - 88 * u);
+  k.lineTo(x + 9 * u, b - 88 * u); k.lineTo(x + 11 * u, b - 76 * u); k.lineTo(x - 11 * u, b - 76 * u); k.closePath(); add(k, 1.3);
+  const face = P(); face.ellipse(x + f * 3.5 * u, b - 87 * u, 4.6 * u, 6 * u, 0, 0, 7); add(face, 1.55);
+}
+function reliefChild(add, x, b, h, o = {}) {
+  const u = h / 100, P = () => new Path2D();
+  const d = P(); d.moveTo(x - 12 * u, b - 62 * u); d.lineTo(x + 12 * u, b - 62 * u); d.lineTo(x + 18 * u, b - 22 * u); d.lineTo(x - 18 * u, b - 22 * u); d.closePath(); add(d, 1.1);
+  const legs = P(); legs.rect(x - 8 * u, b - 24 * u, 5 * u, 24 * u); legs.rect(x + 3 * u, b - 24 * u, 5 * u, 24 * u); add(legs, 1);
+  const body = P(); body.ellipse(x, b - 66 * u, 12 * u, 13 * u, 0, 0, 7); add(body, 1.15);
+  const hd = P(); hd.arc(x, b - 86 * u, 10 * u, 0, 7); add(hd, 1.45);
+  if (o.hat) { const ht = P(); ht.ellipse(x, b - 93 * u, 15 * u, 6 * u, 0, 0, 7); add(ht, 1.5); }
+}
+
+function buildVrouemonument({ viewer = false } = {}) {
+  const root = new T.Group(), building = new T.Group(), site = new T.Group(), inside = new T.Group(), beam = new T.Group();
+  root.add(building, site, inside, beam); root.userData.site = site;
+  const rand = rng(1913), V = (...p) => new T.Vector3(...p);
+  const std = (o) => new T.MeshStandardMaterial({ roughness: .9, metalness: 0, side: T.DoubleSide, ...o });
+  // ---- merged geometry, one draw call per material
+  const bins = new Map();
+  function put(mat, geo, p = [0, 0, 0], r = [0, 0, 0], s = [1, 1, 1], uv = 5.6) {
+    geo.applyMatrix4(new T.Matrix4().compose(V(...p), new T.Quaternion().setFromEuler(new T.Euler(...r, 'YXZ')), V(...s)));
+    const g = uv ? metric(geo, uv) : (geo.index ? geo.toNonIndexed() : geo);
+    if (!bins.has(mat)) bins.set(mat, []);
+    bins.get(mat).push(g);
+  }
+  function flush(parent) {
+    for (const [mat, list] of bins) {
+      const out = new T.BufferGeometry();
+      for (const name of ['position', 'normal', 'uv', 'color']) {
+        if (!list.every(g => g.attributes[name])) continue;
+        const arr = new Float32Array(list.reduce((n, g) => n + g.attributes[name].count * g.attributes[name].itemSize, 0));
+        let o = 0; for (const g of list) { const a = g.attributes[name]; for (let i = 0; i < a.count * a.itemSize; i++) arr[o++] = a.array[i]; }
+        out.setAttribute(name, new T.BufferAttribute(arr, list[0].attributes[name].itemSize));
+      }
+      out.computeBoundingSphere();
+      parent.add(new T.Mesh(out, mat));
+    }
+    bins.clear();
+  }
+  const B = (mat, w, h, d, x, y, z, ry = 0, uv) => put(mat, box(w, h, d), [x, y, z], [0, ry, 0], [1, 1, 1], uv);
+  // ---- materials
+  const ashlar = canvasTex('vroue-ashlar', 512, (g, S) => {
+    speckle(g, S, '#dcc6a0', ['#d2ba92', '#e6d3b0', '#cbb088', '#eddcbd', '#c4a67c'], 30000, .6, 1.7, 1913);
+    const r = rng(1899); blocks(g, S, 8, 3, 'rgba(112,88,58,.5)', .02, r, v => v < .35 ? `rgba(255,250,236,${.08 + v * .2})` : v < .7 ? `rgba(190,130,72,${.03 + v * .06})` : `rgba(110,85,55,${.02 + v * .04})`);
+  });
+  const stone = std({ map: ashlar }), trim = std({ map: ashlar, color: '#fff9ee' }), shade = std({ map: ashlar, color: '#efe4d0' });
+  const flags = std({ map: canvasTex('vroue-flags', 512, (g, S) => {
+    speckle(g, S, '#d3c6ab', ['#c8baa0', '#ddd1b9', '#bfb096', '#e3d8c2'], 20000, .6, 1.5, 61);
+    const r = rng(62); for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { g.fillStyle = `rgba(${r() < .5 ? '255,250,240' : '120,100,70'},${r() * .08})`; g.fillRect(i * S / 4, j * S / 4, S / 4, S / 4); }
+    g.fillStyle = 'rgba(95,82,62,.45)'; for (let k = 0; k < 4; k++) { g.fillRect(0, k * S / 4, S, 2); g.fillRect(k * S / 4, 0, 2, S); }
+  }) });
+  const brick = std({ map: canvasTex('vroue-brick', 512, (g, S) => {
+    g.fillStyle = '#6a4334'; g.fillRect(0, 0, S, S); const r = rng(71), cols = ['#8e5640', '#9b6249', '#83503b', '#a36a50', '#7d4a37', '#94604a'];
+    for (let j = 0; j < 20; j++) for (let i = -1; i < 10; i++) { g.fillStyle = cols[Math.floor(r() * cols.length)]; g.fillRect(i * 51.2 + (j % 2) * 25.6 + 2, j * 25.6 + 2, 47, 21.6); }
+    speckle(g, S, 'rgba(0,0,0,0)', ['rgba(40,20,10,.25)', 'rgba(220,170,140,.18)'], 9000, .6, 1.4, 72);
+  }) });
+  const lawn = std({ map: canvasTex('vroue-lawn', 256, (g, S) => speckle(g, S, '#7c9346', ['#6b8239', '#8ea456', '#5d7432', '#9ab560'], 11000, .8, 2.2, 81)), roughness: 1 });
+  const veld = std({ map: canvasTex('vroue-veld', 256, (g, S) => speckle(g, S, '#a29257', ['#8d8150', '#b9a66b', '#9a8c55', '#7c7a4a', '#6f7a42'], 13000, .8, 2.4, 83)), roughness: 1 });
+  const bronzeV = std({ vertexColors: true, metalness: .42, roughness: .52 });
+  const plaqueM = std({ color: '#3d4f45', metalness: .45, roughness: .5 }), darkPlate = std({ color: '#4a3c38', metalness: .2, roughness: .55 });
+  const rockM = std({ color: '#8b7a63' }), trunk = std({ color: '#5a4836' }), leafA = std({ color: '#55703a' }), leafB = std({ color: '#6c8546' }), leafC = std({ color: '#7d8c5a' });
+
+  // ---- levels (metres): outer plaza 0, courtyard 2.2 (13 risers), stylobate 2.83, needle to 36.5 above the courtyard
+  const yc = 2.2, ys = yc + .63, top = yc + 36.5, cz = -16.85, Ri = 15.9, Ro = 16.5, wallTop = 3.5;
+  // ---- the needle: a plinth section 3.9 m square, a small weathering, the tapered shaft and the pyramidion
+  B(stone, 3.9, 3.25, 3.9, 0, ys + 1.625, 0);
+  put(trim, frustum(3.9, 3.9, 3.62, 3.62, ys + 3.25, ys + 3.42), undefined, undefined, undefined, 5.6);
+  put(stone, frustum(3.6, 3.6, 2.26, 2.26, ys + 3.42, yc + 32.9), undefined, undefined, undefined, 5.6);
+  put(stone, frustum(2.26, 2.26, .32, .32, yc + 32.9, top - .42), undefined, undefined, undefined, 2.5);
+  put(plaqueM, frustum(.34, .34, .01, .01, top - .44, top), undefined, undefined, undefined, 1);
+
+  // ---- the pedestal in front of the needle, with the inscription as cut in the stone
+  const pedTex = paint('vroue-pedestal', 512, 960, (g, W, H) => {
+    ashlarFace(g, W, H, [[0, .112, [.327, .673]], [.112, .251, [.513]], [.251, .426, [.327, .673]], [.426, .605, [.513]], [.605, .78, [.327, .673]], [.78, 1, [.513]]], 77);
+    const L = (t, y, px, gap = 3) => incise(g, t, W / 2, y * H, px, gap, W * .92);
+    const bar = (y, half = .17) => { g.fillStyle = '#2a231b'; g.fillRect(W * (.5 - half), y * H, W * (half - .012), 3); g.fillRect(W * .512, y * H, W * (half - .012), 3); };
+    L('AAN ONZE', .049, 34, 5); L('HELDINNEN', .089, 34, 4); L('EN LIEVE KINDEREN', .134, 33, 3);
+    bar(.163); L('\u201CUW WIL GESCHIEDE\u201D', .194, 31, 3); bar(.226);
+    for (const [t, y] of [['DIT NATIONAAL MONUMENT', .322], ['IS OPGERICHT', .36], ['TER NAGEDACHTENIS AAN DE', .396], ['26370 VROUWEN EN KINDEREN', .447],
+      ['DIE IN DE CONCENTRATIEKAMPEN', .481], ['ZYN OMGEKOMEN', .514], ['EN AAN DE ANDERE', .548], ['VROUWEN EN KINDEREN', .582],
+      ['DIE ELDERS TENGEVOLGE', .618], ['VAN DEN OORLOG 1899-1902', .653], ['ZYN BEZWEKEN', .688]]) L(t, y, 20, 3);
+    bar(.712, .2); L('ONTHULD 16 DECEMBER 1913', .735, 21, 3); bar(.756, .2);
+    // Emily Hobhouse's bronze plaque, and the names of sculptor and architect
+    const x0 = W * .363, y0 = H * .766, pw = W * .283, ph = H * .1;
+    g.fillStyle = '#26332d'; g.fillRect(x0 - 3, y0 - 3, pw + 6, ph + 6); g.fillStyle = '#4c6658'; g.fillRect(x0, y0, pw, ph);
+    g.strokeStyle = '#86a896'; g.lineWidth = 2; g.strokeRect(x0 + 6, y0 + 6, pw - 12, ph - 12);
+    for (const [t, f, px] of [['HIER RUS', .27, 12], ['EMILY HOBHOUSE', .5, 14], ['27 OKT 1926', .78, 11]]) incise(g, t, W / 2, y0 + ph * f, px, 1, pw - 16, '#c3dacb');
+    incise(g, 'A. VAN WOUW', W * .14, H * .875, 11, 1, W * .25); incise(g, 'BEELDHOUWER', W * .14, H * .889, 8, 1, W * .25);
+    incise(g, 'FRANS SOFF', W * .86, H * .875, 11, 1, W * .25); incise(g, 'ARCHITECT', W * .86, H * .889, 8, 1, W * .25);
+  });
+  const pedFace = std({ map: pedTex });
+  const pz0 = -1.95, pz1 = -3.55, pzc = (pz0 + pz1) / 2, ph = 4.5;
+  B(trim, 2.56, .26, 1.78, 0, ys + .13, pzc - .08);
+  B(stone, 2.4, ph - .26, 1.6, 0, ys + .26 + (ph - .26) / 2, pzc);
+  put(pedFace, new T.PlaneGeometry(2.4, ph - .26 - .34), [0, ys + .26 + (ph - .6) / 2, pz1 - .006], [0, Math.PI, 0], [1, 1, 1], 0);
+  B(trim, 2.62, .16, 1.76, 0, ys + ph - .26, pzc - .08);       // cornice: a fillet, a projecting cap and the bronze plate
+  B(trim, 2.78, .2, 1.86, 0, ys + ph - .08, pzc - .13);
+  B(trim, 1.5, .3, .4, 0, yc + .63, pz1 - .25);                 // the low ledge for wreaths
+
+  // ---- the wing walls with their inscriptions and bronze reliefs (east wall to the viewer's left)
+  const wingFace = (key, quote, px) => paint(key, 1024, 840, (g, W, H) => {
+    ashlarFace(g, W, H, [[0, .15, [.34, .66]], [.15, .68, [.065, .935]], [.68, .92, [.33, .67]], [.92, 1, [.5]]], key.length * 31);
+    g.fillStyle = 'rgba(40,30,20,.65)'; g.fillRect(W * .108, H * .152, W * .784, H * .53);
+    incise(g, quote, W / 2, H * .085, px, 4, W * .92);
+  });
+  const reliefs = {
+    east: reliefTex('vroue-relief-camp', (add, W, H) => {
+      // a camp of bell tents behind, a draped tent flap, a child lying on the ground, women standing by
+      for (const [x, w, h] of [[.2, .16, .5], [.33, .15, .46], [.52, .2, .5], [.7, .14, .44]]) { const t = new Path2D(); t.moveTo(W * (x - w / 2), H * .68); t.lineTo(W * x, H * (.68 - h)); t.lineTo(W * (x + w / 2), H * .68); t.closePath(); add(t, .45); }
+      const flap = new Path2D(); flap.moveTo(W * .43, H * .5); flap.quadraticCurveTo(W * .55, H * .36, W * .645, H * .16); flap.lineTo(W * .66, H * .52); flap.quadraticCurveTo(W * .57, H * .62, W * .45, H * .58); flap.closePath(); add(flap, .8);
+      for (let i = 0; i < 6; i++) { const l = new Path2D(); l.moveTo(W * (.45 + i * .03), H * .56); l.lineTo(W * (.6 + i * .01), H * .22); add(l, 0, true); }
+      const child = new Path2D(); child.ellipse(W * .56, H * .74, W * .07, H * .035, -.08, 0, 7); child.arc(W * .495, H * .735, H * .035, 0, 7); add(child, 1.3);
+      const kneel = new Path2D(); kneel.ellipse(W * .6, H * .66, W * .03, H * .1, -.4, 0, 7); kneel.arc(W * .585, H * .55, H * .04, 0, 7); add(kneel, 1.2);
+      reliefWoman(add, W * .1, H * .93, H * .82, { face: 1 });
+      const crate = new Path2D(); crate.rect(W * .07, H * .75, W * .06, H * .18); add(crate, .9);
+      reliefWoman(add, W * .225, H * .66, H * .48, {}); reliefWoman(add, W * .27, H * .66, H * .5, { face: 1 });
+      reliefWoman(add, W * .35, H * .62, H * .45, { baby: 1 }); reliefChild(add, W * .32, H * .64, H * .32);
+      reliefWoman(add, W * .4, H * .88, H * .66, { face: 1 }); reliefChild(add, W * .445, H * .88, H * .4);
+      reliefWoman(add, W * .7, H * .8, H * .62, { face: -1, apron: true });
+      reliefWoman(add, W * .82, H * .92, H * .86, { face: -1, baby: -1 }); reliefChild(add, W * .9, H * .94, H * .52);
+    }),
+    west: reliefTex('vroue-relief-trek', (add, W, H) => {
+      // women and children walking, some with babies and bundles
+      const row = [['w', .06, .86, { baby: 1 }], ['c', .135, .58, {}], ['w', .19, .82, { face: 1 }], ['c', .235, .66, { hat: true }],
+        ['w', .31, .8, { load: true, bundle: true }], ['w', .44, .86, { apron: true }], ['c', .5, .46, { hat: true }], ['w', .56, .84, { baby: 1 }],
+        ['c', .615, .5, {}], ['w', .655, .86, { face: -1 }], ['w', .74, .84, { apron: true }], ['w', .815, .86, { baby: -1 }], ['w', .905, .88, { staff: true, face: -1 }]];
+      for (const [k, x, h, o] of row) (k === 'w' ? reliefWoman : reliefChild)(add, W * x, H * .95, H * h, o);
+    }),
+  };
+  for (const s of [1, -1]) {
+    const x = s * 3.75, side = s > 0 ? 'east' : 'west';
+    B(stone, 3.6, 2.95, 1.0, x, ys + 1.475, -1.45);
+    const face = s > 0 ? wingFace('vroue-wing-e', '\u201CIK ZAL U NIET BEGEVEN IK ZAL U NIET VERLATEN\u201D', 27) : wingFace('vroue-wing-w', '\u201CVOOR VRYHEID VOLK EN VADERLAND\u201D', 31);
+    put(std({ map: face }), new T.PlaneGeometry(3.6, 2.95), [x, ys + 1.475, -1.956], [0, Math.PI, 0], [1, 1, 1], 0);
+    put(std({ map: reliefs[side].map, bumpMap: reliefs[side].bump, bumpScale: 4, metalness: .35, roughness: .55 }), new T.PlaneGeometry(2.77, 1.52), [x, ys + 1.72, -1.966], [0, Math.PI, 0], [1, 1, 1], 0);
+  }
+  // ---- the stylobate: a platform under wings and pedestal, three steps at each end, a two-tier podium in front
+  B(stone, 11.1, .63, 2.0, 0, yc + .315, -1.95);
+  B(stone, 2.8, .63, .7, 0, yc + .315, -3.25);
+  for (let i = 0; i < 3; i++) for (const s of [1, -1]) B(trim, .32, .21 * (3 - i), 2.0, s * (5.71 + i * .32), yc + .105 * (3 - i), -1.95);
+  B(trim, 3.9, .48, .95, 0, yc + .24, -4.07);
+  B(trim, 5.0, .25, .6, 0, yc + .125, -4.85);
+
+  // ---- the raised round courtyard: retaining wall, coping, inner seat, flagged floor, 13 steps and two cheek blocks
+  const thB = .357, thF = .428;
+  const sector = (r0, r1, a0, a1, n = 48) => {
+    const ring = [];
+    for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n; ring.push([r1 * Math.sin(a), -(cz + r1 * Math.cos(a))]); }
+    for (let i = n; i >= 0; i--) { const a = a0 + (a1 - a0) * i / n; ring.push([r0 * Math.sin(a), -(cz + r0 * Math.cos(a))]); }
+    return ring;
+  };
+  for (const [a0, a1] of [[thB, Math.PI - thF], [Math.PI + thF, 2 * Math.PI - thB]]) {
+    put(stone, prism(sector(Ri, Ro, a0, a1), wallTop - .16, 0), undefined, undefined, undefined, 5.6);
+    put(trim, prism(sector(Ri - .06, Ro + .07, a0, a1), .16, wallTop - .16), undefined, undefined, undefined, 5.6);
+    put(shade, prism(sector(Ri - .5, Ri, a0, a1), .45, yc), undefined, undefined, undefined, 5.6);
+    put(trim, prism(sector(Ri - .55, Ri - .4, a0, a1), .07, yc + .45), undefined, undefined, undefined, 5.6);
+  }
+  put(flags, new T.CircleGeometry(Ri, 96).rotateX(-Math.PI / 2), [0, yc, cz], [0, 0, 0], [1, 1, 1], 4.8);
+  put(shade, new T.CylinderGeometry(Ri - .02, Ri - .02, yc - .02, 96, 1, true), [0, yc / 2, cz], [0, 0, 0], [1, 1, 1], 5.6);
+  const stairW = 10.3, run = .34, rise = yc / 13, zTop = cz - Ro + .1;
+  B(stone, stairW + 3.4, yc - .02, 1.4, 0, (yc - .02) / 2, zTop + .7);
+  B(flags, stairW + 3.4, .02, 1.4, 0, yc - .01, zTop + .7, 0, 4.8);
+  for (let i = 0; i < 12; i++) {
+    const z0 = zTop - (12 - i) * run, h = (i + 1) * rise;
+    B(stone, stairW, h, zTop + .2 - z0, 0, h / 2, (z0 + zTop + .2) / 2, 0, 2);
+    B(trim, stairW, .03, .05, 0, h + .012, z0 + .02, 0, 2);
+  }
+  for (const s of [1, -1]) {
+    const x = s * (stairW / 2 + .85), z0 = zTop - 12 * run - .15, z1 = cz - Ro + 1.3;
+    B(stone, 1.7, wallTop - .16, z1 - z0, x, (wallTop - .16) / 2, (z0 + z1) / 2);
+    B(trim, 1.84, .16, z1 - z0 + .14, x, wallTop - .08, (z0 + z1) / 2 - .07);
+    if (s > 0) put(plaqueM, new T.CylinderGeometry(.26, .26, .04, 32).rotateZ(Math.PI / 2), [x - .87, 1.75, zTop - 2.4], [0, 0, 0], [1, 1, 1], 0);
+    else for (const dz of [0, .8]) B(darkPlate, .04, .7, .55, x + .87, 1.8, zTop - 2.0 - dz, 0, 1);
+  }
+  // ---- graves at the foot of the needle (as seen from the air; names are not placed on individual slabs)
+  for (const [x, z] of [[0, -7.0], [-9.3, cz + .3], [9.3, cz + .6]]) {
+    B(trim, 2.3, .28, 1.15, x, yc + .14, z, 0, 2);
+    B(plaqueM, 1.5, .04, .6, x, yc + .3, z, 0, 1);
+  }
+
+  // ---- the bronze group: a seated woman with a dying child across her lap, and a hooded woman standing behind,
+  // looking up and east. Built life-size, then scaled to the 3.3 m group on the pedestal. Patina in vertex colours.
+  const K = 1.85, GM = new T.Matrix4().compose(V(0, ys + ph + .34, pzc + .05), new T.Quaternion(), V(K, K, K));
+  const dark = new T.Color('#222c27'), mid = new T.Color('#3a4b41'), green = new T.Color('#7c9a89'), seg = viewer ? 24 : 12;
+  function cast(geo, p = [0, 0, 0], s = [1, 1, 1], r = [0, 0, 0], M = null) {
+    if (!geo.attributes.normal) geo.computeVertexNormals();
+    geo.applyMatrix4(new T.Matrix4().compose(V(...p), new T.Quaternion().setFromEuler(new T.Euler(...r, 'YXZ')), V(...s)));
+    if (M) geo.applyMatrix4(M);
+    geo.applyMatrix4(GM);
+    const g = geo.index ? geo.toNonIndexed() : geo; g.deleteAttribute('uv');
+    const P = g.attributes.position, N = g.attributes.normal, col = new Float32Array(P.count * 3), c = new T.Color();
+    for (let i = 0; i < P.count; i++) {
+      const x = P.getX(i), y = P.getY(i), z = P.getZ(i), ny = N.getY(i);
+      // verdigris settles on upward faces and runs down in streaks; recesses stay dark
+      let t = .34 + .4 * ny + .12 * Math.sin(x * 23 + y * 9) + .1 * Math.sin(z * 37 - y * 19) + .07 * Math.sin(x * 91 + z * 67);
+      if (ny < .3) t += .14 * Math.max(0, Math.sin(x * 47 + z * 31)) * Math.sin(y * 5 + x * 3);
+      t = Math.min(1, Math.max(0, t));
+      if (t < .5) c.copy(dark).lerp(mid, t * 2); else c.copy(mid).lerp(green, (t - .5) * 2);
+      col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b;
+    }
+    g.setAttribute('color', new T.BufferAttribute(col, 3));
+    if (!bins.has(bronzeV)) bins.set(bronzeV, []);
+    bins.get(bronzeV).push(g);
+  }
+  const ball = (p, s, r, M) => cast(new T.SphereGeometry(1, seg, Math.ceil(seg * .7)), p, s, r, M);
+  /** Turn faces outward so the patina reads normals the right way round. */
+  function outward(g, inside) {
+    g.computeVertexNormals();
+    const P = g.attributes.position, N = g.attributes.normal, k = Math.floor(P.count / 3);
+    const d = (P.getX(k) - inside.x) * N.getX(k) + (P.getY(k) - inside.y) * N.getY(k) + (P.getZ(k) - inside.z) * N.getZ(k);
+    if (d < 0) { const ix = g.index.array; for (let i = 0; i < ix.length; i += 3) [ix[i + 1], ix[i + 2]] = [ix[i + 2], ix[i + 1]]; g.index.needsUpdate = true; g.computeVertexNormals(); }
+    return g;
+  }
+  /** A tube swept along a path of [x, y, z, half-width, half-depth] nodes: limbs, sleeves, torsos, laps and drapes. */
+  function sweep(nodes, fold = .02, cap = true) {
+    const n = seg + 4, p = [], idx = [], m = nodes.length, up0 = V(0, 1, 0);
+    for (let j = 0; j < m; j++) {
+      const a = nodes[Math.max(0, j - 1)], b = nodes[Math.min(m - 1, j + 1)];
+      const t = V(b[0] - a[0], b[1] - a[1], b[2] - a[2]).normalize();
+      let side = V().crossVectors(t, up0); if (side.lengthSq() < 1e-4) side = V(1, 0, 0); side.normalize();
+      const up = V().crossVectors(side, t).normalize(), [x, y, z, rx, ry] = nodes[j];
+      for (let i = 0; i < n; i++) {
+        const q = 2 * Math.PI * i / n, f = 1 + fold * (Math.sin(q * 7 + j * 1.3) + .5 * Math.cos(q * 11 - j * .7));
+        p.push(x + (side.x * Math.cos(q) * rx + up.x * Math.sin(q) * ry) * f, y + (side.y * Math.cos(q) * rx + up.y * Math.sin(q) * ry) * f, z + (side.z * Math.cos(q) * rx + up.z * Math.sin(q) * ry) * f);
+        if (j) { const k = j * n + i, l = j * n + (i + 1) % n; idx.push(k - n, l - n, k, l - n, l, k); }
+      }
+    }
+    if (cap) { const c0 = p.length / 3; p.push(...nodes[0].slice(0, 3), ...nodes[m - 1].slice(0, 3));
+      for (let i = 0; i < n; i++) { const l = (i + 1) % n; idx.push(c0, l, i, c0 + 1, (m - 1) * n + i, (m - 1) * n + l); } }
+    const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(p, 3)); g.setIndex(idx);
+    const mid = nodes[Math.floor(m / 2)]; cast(outward(g, V(mid[0], mid[1], mid[2])));
+  }
+  /** Vertical drapery lofted through horizontal ellipses [y, x, z, half-width, half-depth], bottom to top. */
+  const form = (rows, fold = .04) => sweep(rows.map(([y, x, z, w, d]) => [x, y, z, w, d]), fold);
+  function head(c, pitch, yaw, o = {}) {
+    const M = new T.Matrix4().compose(V(...c), new T.Quaternion().setFromEuler(new T.Euler(pitch, yaw, 0, 'YXZ')), V(1, 1, 1));
+    ball([0, 0, 0], [.078, .105, .094], [0, 0, 0], M);
+    ball([0, -.008, -.088], [.011, .027, .019], [0, 0, 0], M);           // nose
+    ball([0, -.072, -.064], [.03, .026, .028], [0, 0, 0], M);           // chin
+    ball([0, -.047, -.08], [.02, .006, .008], [0, 0, 0], M);            // lips
+    for (const s of [-1, 1]) ball([s * .032, .018, -.07], [.022, .009, .012], [0, 0, -s * .15], M);   // brow ridges over the eyes
+    if (o.hair) { ball([0, .028, .02], [.085, .09, .092], [0, 0, 0], M); ball([0, .0, .1], [.048, .046, .042], [0, 0, 0], M);
+      for (const s of [-1, 1]) ball([s * .062, .0, .01], [.03, .07, .06], [0, 0, s * .15], M); }
+    if (o.hood) {
+      // a deep kappie: a shell open to the front, its stiff brim standing proud of the face
+      const h = new T.SphereGeometry(1, seg, seg, 0, 2 * Math.PI, .85, Math.PI - .85).rotateX(-Math.PI / 2);
+      cast(h, [0, .02, .035], [.14, .165, .175], [0, 0, 0], M);
+      cast(new T.CylinderGeometry(1, 1.06, .055, seg, 1, true).rotateX(Math.PI / 2), [0, .02, -.085], [.108, .128, 1], [0, 0, 0], M);
+      cast(new T.SphereGeometry(1, seg, seg, 0, 2 * Math.PI, 0, Math.PI / 2), [0, -.1, .1], [.17, .12, .13], [-.3, 0, 0], M);   // the curtain over the neck
+    }
+  }
+  const XW = .24, ZW = -.02, XS = -.27, ZS = .17;
+  cast(new T.BoxGeometry(1.3, .12, .86), [0, -.06, .02]);
+  // the seated woman (east): a full skirt falling from her lap to the ground, a gathered blouse with puffed sleeves
+  form([[0, XW, ZW - .13, .35, .43], [.22, XW, ZW - .08, .33, .37], [.42, XW, ZW - .02, .3, .3], [.55, XW, ZW + .04, .26, .2]], .06);
+  sweep([[XW, .02, ZW - .55, .31, .12], [XW, .22, ZW - .52, .29, .13], [XW, .44, ZW - .47, .27, .12], [XW, .55, ZW - .37, .28, .1], [XW, .59, ZW - .16, .29, .11], [XW, .57, ZW + .06, .29, .12]], .07);
+  for (const [dx, dz] of [[-.09, -.6], [.1, -.58]]) ball([XW + dx, .035, ZW + dz], [.045, .035, .08]);
+  form([[.52, XW, ZW + .07, .19, .13], [.68, XW, ZW + .07, .155, .11], [.84, XW, ZW + .06, .175, .11], [.98, XW, ZW + .07, .2, .1], [1.06, XW, ZW + .08, .13, .08]], .05);
+  for (const s of [-1, 1]) ball([XW + s * .17, 1.01, ZW + .07], [.08, .07, .08]);
+  sweep([[XW, 1.04, ZW + .07, .052, .05], [XW, 1.15, ZW + .05, .048, .046]], 0);
+  head([XW, 1.24, ZW + .03], .32, .22, { hair: true });
+  sweep([[XW + .19, 1.01, ZW + .07, .07, .07], [XW + .27, .9, ZW + .05, .085, .08], [XW + .3, .8, ZW + .01, .06, .06], [XW + .29, .74, ZW - .12, .046, .046], [XW + .28, .72, ZW - .26, .036, .034]], .06);
+  ball([XW + .27, .715, ZW - .32], [.036, .022, .062], [0, .15, 0]);
+  sweep([[XW - .19, 1.01, ZW + .07, .07, .07], [XW - .26, .9, ZW + .04, .085, .08], [XW - .28, .8, ZW - .02, .06, .06], [XW - .21, .85, ZW - .14, .046, .046], [XW - .14, .87, ZW - .2, .036, .034]], .06);
+  // the child, limp across her lap: head against her breast, an arm hanging, bare legs over her right knee
+  ball([XW - .13, .955, ZW - .19], [.072, .084, .078], [-.5, .4, .2]); ball([XW - .12, .975, ZW - .17], [.075, .068, .074]);
+  sweep([[XW - .09, .91, ZW - .2, .05, .045], [XW - .03, .86, ZW - .22, .09, .07], [XW + .07, .79, ZW - .25, .095, .075], [XW + .16, .75, ZW - .28, .09, .07]], .05);
+  for (const [k, a] of [[ZW - .34, 0], [ZW - .25, .04]]) {
+    sweep([[XW + .15, .74, k + .04, .055, .05], [XW + .27, .73, k, .048, .045], [XW + .34 + a, .66, k - .02, .04, .04], [XW + .36 + a, .4, k - .04, .03, .03]], 0);
+    ball([XW + .36 + a, .37, k - .07], [.025, .045, .05], [-.3, 0, 0]);
+  }
+  sweep([[XW + .01, .85, ZW - .32, .035, .035], [XW + .04, .77, ZW - .42, .03, .03], [XW + .05, .73, ZW - .5, .025, .025]], 0);
+  ball([XW + .06, .725, ZW - .55], [.026, .02, .05]);
+  // the standing woman (west, behind): hooded, a cape to the ground, her right hand on a book at her waist
+  form([[0, XS, ZS - .02, .3, .27], [.25, XS, ZS - .02, .28, .25], [.55, XS, ZS - .01, .24, .21], [.85, XS, ZS, .2, .16], [1.0, XS, ZS, .17, .13]], .08);
+  form([[1.0, XS, ZS, .17, .13], [1.18, XS, ZS - .02, .17, .13], [1.32, XS, ZS - .01, .19, .12], [1.42, XS, ZS, .2, .11], [1.48, XS, ZS + .01, .11, .08]], .05);
+  const cape = new T.LatheGeometry([[.31, .3], [.3, .7], [.29, 1.0], [.275, 1.2], [.255, 1.36], [.22, 1.46], [.15, 1.53], [.08, 1.58]].map(([r, y]) => new T.Vector2(r, y)), seg + 4, Math.PI + .8, 2 * Math.PI - 1.6);
+  cast(cape, [XS, 0, ZS + .02], [1, 1, .8]);
+  ball([XS + .06, .03, ZS - .3], [.05, .035, .09]);
+  head([XS, 1.585, ZS - .02], .3, -.5, { hood: true });
+  sweep([[XS + .19, 1.38, ZS, .065, .065], [XS + .23, 1.25, ZS - .03, .07, .065], [XS + .22, 1.13, ZS - .1, .055, .05], [XS + .12, 1.14, ZS - .17, .045, .042], [XS + .03, 1.15, ZS - .19, .036, .034]], .05);
+  ball([XS - .02, 1.15, ZS - .2], [.06, .025, .035], [0, 0, .2]);
+  cast(new T.BoxGeometry(.12, .16, .035), [XS - .06, 1.08, ZS - .19], [1, 1, 1], [.15, .1, 0]);
+  sweep([[XS - .19, 1.38, ZS, .065, .065], [XS - .25, 1.2, ZS + .01, .065, .06], [XS - .27, 1.02, ZS - .01, .05, .05], [XS - .25, .86, ZS - .05, .04, .04]], .05);
+  ball([XS - .25, .8, ZS - .06], [.035, .06, .025]);
+  flush(building);
+
+  // ---- the grounds: red-brick plaza and the long approach from the museum, lined by the 44 camp stones
+  if (viewer) {   // lawns and the koppie only in the viewer: on the map the base map is the ground
+    put(lawn, new T.CircleGeometry(52, 72).rotateX(-Math.PI / 2), [0, -.03, cz - 8], [0, 0, 0], [1, 1, 1], 3);
+    put(lawn, new T.PlaneGeometry(30, 150).rotateX(-Math.PI / 2), [0, -.03, cz - 130], [0, 0, 0], [1, 1, 1], 3);
+  }
+  put(brick, new T.CircleGeometry(25, 72).rotateX(-Math.PI / 2), [0, 0, cz - 2], [0, 0, 0], [1, 1, 1], 2);
+  put(brick, new T.PlaneGeometry(7, 150).rotateX(-Math.PI / 2), [0, 0, cz - 26 - 73], [0, 0, 0], [1, 1, 1], 2);
+  for (let i = 0; i < 44; i++) {
+    const s = i % 2 ? -1 : 1, z = cz - 31 - Math.floor(i / 2) * 5.6, x = s * 4.4;
+    B(trim, .95, .3, .62, x, .15, z, 0, 2);
+    put(darkPlate, box(.78, .05, .48), [x, .31, z], [0, 0, s * .08], [1, 1, 1], 1);
+  }
+  // the koppie behind, scrub and trees
+  const HX = -40, HZ = 88, HR = [38, 17, 26];
+  if (viewer) {   // the koppie behind, with rocks
+    const hill = new T.SphereGeometry(1, 56, 18, 0, 2 * Math.PI, 0, Math.PI / 2), hp = hill.attributes.position;
+    for (let i = 0; i < hp.count; i++) { const x = hp.getX(i), y = hp.getY(i), z = hp.getZ(i), k = 1 + .07 * Math.sin(x * 7 + z * 5) + .05 * Math.sin(z * 13 - x * 3);
+      hp.setXYZ(i, HX + x * k * HR[0], -.4 + y * HR[1] * (.9 + .6 * (k - 1)), HZ + z * k * HR[2]); }
+    hill.computeVertexNormals();
+    const huv = new Float32Array(hp.count * 2); for (let i = 0; i < hp.count; i++) { huv[i * 2] = hp.getX(i) / 4; huv[i * 2 + 1] = hp.getZ(i) / 4; }
+    hill.setAttribute('uv', new T.BufferAttribute(huv, 2));
+    put(veld, hill, undefined, undefined, undefined, 0);
+    const rock = new T.DodecahedronGeometry(1, 0);
+    for (let i = 0; i < 70; i++) {
+      const a = rand() * Math.PI * 2, r = Math.sqrt(rand()) * .85, x = Math.cos(a) * r, z = Math.sin(a) * r, y = Math.sqrt(Math.max(0, 1 - r * r)) * HR[1] * .88;
+      const px = HX + x * HR[0], pz = HZ + z * HR[2], sc = .4 + rand() * 1.1;
+      put(rockM, rock.clone(), [px, y - .5, pz], [rand() * 3, rand() * 6, 0], [sc * 1.4, sc * .7, sc], 2);
+    }
+  }
+  const crown = new T.IcosahedronGeometry(1, 1);
+  const tree = (x, z, h, y0 = 0) => {
+    put(trunk, new T.CylinderGeometry(.12 * h / 5, .2 * h / 5, h * .5, 7), [x, y0 + h * .25, z], [0, 0, 0], [1, 1, 1], 2);
+    const mats = [leafA, leafB, leafC];
+    for (let k = 0; k < 3; k++) put(mats[Math.floor(rand() * 3)], crown.clone(), [x + (rand() - .5) * h * .35, y0 + h * (.62 + rand() * .2), z + (rand() - .5) * h * .35], [0, rand() * 6, 0], [h * (.28 + rand() * .12), h * (.2 + rand() * .08), h * (.28 + rand() * .12)], 3);
+  };
+  for (const [x, z, h] of [[-24, 4, 7], [-30, -6, 6], [-34, 14, 8], [22, 6, 7], [28, -4, 6], [33, 16, 7], [-12, 16, 6], [12, 18, 6.5], [0, 26, 7], [-40, -24, 6], [40, -26, 6.5],
+    [-20, 30, 7], [18, 34, 6], [-38, 36, 7], [36, 40, 6], [-14, -60, 7], [16, -64, 8], [-14, -92, 6], [15, -100, 7], [-15, -130, 7], [16, -138, 6], [-16, -160, 8], [15, -168, 7]]) tree(x, z, h);
+  if (viewer) for (let i = 0; i < 16; i++) { const a = rand() * Math.PI * 2, r = Math.sqrt(rand()) * .8; tree(HX + Math.cos(a) * r * HR[0], HZ + Math.sin(a) * r * HR[2], 3.5 + rand() * 3, Math.sqrt(1 - r * r) * HR[1] * .85 - .6); }
+  flush(site);
+  inside.visible = false; beam.visible = false;
+  return viewer ? { group: root, parts: { building, inside, site, beam } } : root;
 }
 
 // ------------------------------------------------------------------ Paardekraal Monument
