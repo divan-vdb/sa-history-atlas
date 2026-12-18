@@ -63,9 +63,9 @@ Detailed models already in the viewer are not counted here.
 | people-001 | people | 40 | 40 | claude | done |
 | models-001 | models | 40 | 0 | claude | open |
 | models-002 | models | 40 | 0 | chatgpt | open |
-| models-003 | models | 40 | 0 | claude | open |
-| models-004 | models | 40 | 0 | chatgpt | open |
-| models-005 | models | 40 | 0 | claude | open |
+| models-003 | models | 40 | 2 | claude | open |
+| models-004 | models | 40 | 2 | chatgpt | open |
+| models-005 | models | 40 | 1 | claude | open |
 | models-006 | models | 40 | 0 | chatgpt | open |
 | models-007 | models | 40 | 0 | claude | open |
 | models-008 | models | 40 | 0 | chatgpt | open |

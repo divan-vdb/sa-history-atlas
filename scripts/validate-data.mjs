@@ -396,12 +396,14 @@ if (existsSync(join(DATA, 'model-specs.json'))) {
   const STUFF = new Set(['sandstone', 'granite', 'marble', 'bronze', 'brick', 'concrete', 'whitewash', 'stone', 'iron', 'steel', 'wood', 'thatch', 'tile', 'slate', 'paving']);
   const DATE = /^-?\d{1,4}(-\d{2}(-\d{2})?)?$/, num = (v, lo, hi) => typeof v === 'number' && v > lo && v <= hi;
   const sitesById = new Map(records.filter(r => r.kind === 'site').map(r => [r.id, r]));
+  const lightIds = new Set(existsSync(join(DATA, 'lighthouses.json')) ? readLines('lighthouses.json').map(l => l.id) : []);
   const seen = new Set();
   for (const m of readLines('model-specs.json')) {
     const w = `model-specs/${m.id}`;
     if (!m.id || seen.has(m.id)) err(w, 'missing or duplicate id'); seen.add(m.id);
-    if (!/^site-[a-z0-9-]+$/.test(m.id || '') && !/^Q\d+$/.test(m.id || '')) err(w, 'id must be a site record id or a Wikidata id (Q…)');
+    if (!/^(site|light)-[a-z0-9-]+$/.test(m.id || '') && !/^Q\d+$/.test(m.id || '')) err(w, 'id must be a site record id, a coastal light id (light-…) or a Wikidata id (Q…)');
     if (/^site-/.test(m.id || '') && !sitesById.has(m.id)) err(w, 'no site record with this id');
+    if (/^light-/.test(m.id || '') && !lightIds.has(m.id)) err(w, 'no coastal light with this id in data/lighthouses.json');
     if (!m.name || !m.name_af) err(w, 'needs name and name_af');
     for (const k of ['name', 'name_af', 'notes', 'notes_af']) if (m[k] != null && String(m[k]).length > 400) err(w, `${k} is longer than 400 characters`);
     if (!TYPES.has(m.type)) err(w, `type must be one of ${[...TYPES].join(', ')}`);

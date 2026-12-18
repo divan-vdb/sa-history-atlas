@@ -4,7 +4,7 @@
 
 | # | Name | Kind | Province or country | Key | Done or skipped |
 |---|---|---|---|---|---|
-| 1 | Southern Africa mangroves | heritage | Eastern Cape | [poi:Q7569580](https://www.wikidata.org/wiki/Q7569580) |  |
+| 1 | Southern Africa mangroves | heritage | Eastern Cape | [poi:Q7569580](https://www.wikidata.org/wiki/Q7569580) | skipped: Not a built structure (a WWF ecoregion). |
 | 2 | 1820 Settlers National Monument | monument | Eastern Cape | [poi:Q4554132](https://www.wikidata.org/wiki/Q4554132) |  |
 | 3 | Paul Sauer Bridge | bridge | Eastern Cape | [poi:Q6421837](https://www.wikidata.org/wiki/Q6421837) |  |
 | 4 | Horse Memorial | monument | Eastern Cape | [poi:Q5905499](https://www.wikidata.org/wiki/Q5905499) |  |
@@ -26,7 +26,7 @@
 | 20 | Witkruis Monument | monument | Limpopo | [poi:Q122442131](https://www.wikidata.org/wiki/Q122442131) |  |
 | 21 | Blaauboschkraal stone ruins | heritage | Mpumalanga | [poi:Q4920004](https://www.wikidata.org/wiki/Q4920004) |  |
 | 22 | Honoured Dead Memorial | monument | Northern Cape | [poi:Q5897215](https://www.wikidata.org/wiki/Q5897215) |  |
-| 23 | Maputaland coastal forest mosaic | heritage | KwaZulu-Natal | [poi:Q6754248](https://www.wikidata.org/wiki/Q6754248) |  |
+| 23 | Maputaland coastal forest mosaic | heritage | KwaZulu-Natal | [poi:Q6754248](https://www.wikidata.org/wiki/Q6754248) | skipped: Not a built structure (a WWF ecoregion). |
 | 24 | Fort Pearson | fort | KwaZulu-Natal | [poi:Q115794833](https://www.wikidata.org/wiki/Q115794833) |  |
 | 25 | Umhlanga Rocks Lighthouse | lighthouse | KwaZulu-Natal | [poi:Q13036249](https://www.wikidata.org/wiki/Q13036249) |  |
 | 26 | Statue of Mahatma Gandhi, Pietermaritzburg | monument | KwaZulu-Natal | [poi:Q56477159](https://www.wikidata.org/wiki/Q56477159) |  |

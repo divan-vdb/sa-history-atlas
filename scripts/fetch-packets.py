@@ -252,6 +252,7 @@ def model_packets(items, ctx):
     recs, poi_text, town_text, facts, saho, places = ctx
     byid = {r['id']: r for r in recs}
     srcs = {s['id']: s for s in lines(ROOT / 'data/sources.json')}
+    lights = {l['id']: l for l in lines(ROOT / 'data/lighthouses.json')}
     qids = [k.split(':', 1)[1] for k in items if k.startswith('poi:')]
     ents = entities(qids)
     refs = set()
@@ -273,6 +274,11 @@ def model_packets(items, ctx):
                         'status_today': r.get('status_today'), 'sources': [{'id': i, 'title': srcs.get(i, {}).get('title'), 'url': srcs.get(i, {}).get('url')} for i in r.get('sources') or []]})
             out.append(item); print(' ', k, r.get('title')); continue
         p = places.get(k)
+        if not p and ident in lights:                       # coastal lights kept in data/lighthouses.json (no Wikidata id)
+            l = lights[ident]
+            item.update(name=f"{l['title']} Lighthouse", type='lighthouse', loc={'lng': l['lng'], 'lat': l['lat']},
+                        atlas={'lighthouse': l, 'note': 'From data/lighthouses.json: first_light is the year the light was first shown.'})
+            out.append(item); print(' ', k, item['name'], '(atlas lighthouse)'); continue
         if not p: out.append({**item, 'error': 'not found in the atlas'}); continue
         e = ents.get(ident, {})
         wd = None

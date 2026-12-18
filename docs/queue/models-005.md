@@ -21,7 +21,7 @@
 | 15 | Zonderwater Prison | prison | Gauteng | [poi:Q19623844](https://www.wikidata.org/wiki/Q19623844) |  |
 | 16 | Grayston Pedestrian and Cycle Bridge | bridge | Gauteng | [poi:Q39046804](https://www.wikidata.org/wiki/Q39046804) |  |
 | 17 | Lindela Repatriation Centre | prison | Gauteng | [poi:Q6552208](https://www.wikidata.org/wiki/Q6552208) |  |
-| 18 | Lapalala Wilderness | heritage | Limpopo | [poi:Q6488096](https://www.wikidata.org/wiki/Q6488096) |  |
+| 18 | Lapalala Wilderness | heritage | Limpopo | [poi:Q6488096](https://www.wikidata.org/wiki/Q6488096) | skipped: Not a built structure (a protected wilderness area). |
 | 19 | Moorddrift Monument | monument | Limpopo | [poi:Q6908087](https://www.wikidata.org/wiki/Q6908087) |  |
 | 20 | Fort Merensky | fort | Mpumalanga | [poi:Q24233867](https://www.wikidata.org/wiki/Q24233867) |  |
 | 21 | Goedehoop natural rock bridge | heritage | Mpumalanga | [poi:Q5577113](https://www.wikidata.org/wiki/Q5577113) |  |

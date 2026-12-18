@@ -23,7 +23,7 @@ One JSON object per line in `data/model-specs.json`, in the order the batches ar
 
 | Field | Required | What to put |
 |---|---|---|
-| `id` | yes | The item's key without its prefix: a site record id (`site-…`) for `site:` items, the Wikidata id (`Q…`) for `poi:` items. |
+| `id` | yes | The item's key without its prefix: a site record id (`site-…`) for `site:` items, the Wikidata id (`Q…`) or coastal light id (`light-…`, from `data/lighthouses.json`) for `poi:` items. |
 | `name`, `name_af` | yes | The monument's name in English and Afrikaans (the official Afrikaans name where there is one). |
 | `type` | yes | One of: `obelisk`, `column`, `statue`, `bust`, `equestrian`, `cross`, `cairn`, `wall`, `arch`, `tower`, `blockhouse`, `fort`, `church`, `house`, `building`, `lighthouse`, `tablet`, `grave`, `gateway`, `bridge`, `sculpture`, `dam` (a dam wall), `ruin` (stone walls of an old settlement), `shelter` (a rock shelter or cave). Pick what it looks like, not what it commemorates. A statue on a tall pedestal is `statue`; a plaque on a low stone is `tablet`; a cemetery is `grave`; a museum in an old house is `house`. |
 | `lng`, `lat` | yes | The object itself, to 5 decimals (about 1 m), from the best source: OpenStreetMap, SAHRIS, the official site or Wikidata. For a site record, start from its `loc`. If you correct it, say why in `notes`. |
@@ -49,6 +49,7 @@ One JSON object per line in `data/model-specs.json`, in the order the batches ar
 2. Confirm the dates and the position in a second source: SAHRIS (`sahris.org.za`), the Artefacts register (`artefacts.co.za`), the official site, a municipal heritage list, a newspaper report of the unveiling, a SAHO page (links and facts only).
 3. Measure: a published height first; otherwise estimate from a photograph and say so. Reference pictures are for measuring only: never copy, trace, upload or show them.
 4. If nothing can be sourced, skip the item with the reason on the batch line (`skipped`). Never invent a size, date or position.
+5. Skip, with the reason, anything that is not a built structure or a site with one: an ecoregion, a nature reserve without a monument or building, a whole town. The batch lists come from broad Wikidata classes and a few of these slip in.
 
 ## Checks
 

@@ -34,8 +34,8 @@
 | 28 | Just Nuisance bronze statue, Simon's Town | statue | Western Cape | site:site-just-nuisance-statue |  |
 | 29 | Louis Botha Memorial, Cape Town | memorial | Western Cape | site:site-louis-botha-memorial-cape-town |  |
 | 30 | Bloukrans Bridge | bridge | Eastern Cape | [poi:Q885469](https://www.wikidata.org/wiki/Q885469) |  |
-| 31 | Maputaland–Pondoland bushland and thickets | heritage | Eastern Cape | [poi:Q493341](https://www.wikidata.org/wiki/Q493341) |  |
-| 32 | Succulent Karoo | heritage | Northern Cape | [poi:Q2655033](https://www.wikidata.org/wiki/Q2655033) |  |
+| 31 | Maputaland–Pondoland bushland and thickets | heritage | Eastern Cape | [poi:Q493341](https://www.wikidata.org/wiki/Q493341) | skipped: Not a built structure (a WWF ecoregion). |
+| 32 | Succulent Karoo | heritage | Northern Cape | [poi:Q2655033](https://www.wikidata.org/wiki/Q2655033) | skipped: Not a built structure (a WWF ecoregion). |
 | 33 | Maloti-Drakensberg Park | heritage | KwaZulu-Natal | [poi:Q6744547](https://www.wikidata.org/wiki/Q6744547) |  |
 | 34 | UKhahlamba-Drakensberg Park | heritage | KwaZulu-Natal | [poi:Q2744060](https://www.wikidata.org/wiki/Q2744060) |  |
 | 35 | Lake Sibaya | heritage | KwaZulu-Natal | [poi:Q1453557](https://www.wikidata.org/wiki/Q1453557) |  |
