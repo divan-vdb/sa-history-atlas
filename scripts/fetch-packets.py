@@ -49,8 +49,11 @@ def entities(ids, props='labels|descriptions|aliases|claims|sitelinks', langs=LA
     out = {}
     ids = [i for i in dict.fromkeys(ids) if re.fullmatch(r'Q\d+', i or '')]
     for k in range(0, len(ids), 50):
-        params = {'action': 'wbgetentities', 'ids': '|'.join(ids[k:k + 50]), 'props': props, 'languages': langs, 'format': 'json', 'maxlag': 5}
+        params = {'action': 'wbgetentities', 'ids': '|'.join(ids[k:k + 50]), 'props': props, 'languages': langs, 'format': 'json'}   # read-only: no maxlag
         d = get('https://www.wikidata.org/w/api.php', params)
+        for wait in (20, 40, 60):                      # Wikidata asks callers to wait while it is lagged
+            if d.get('error', {}).get('code') != 'maxlag': break
+            time.sleep(wait); d = get('https://www.wikidata.org/w/api.php', params)
         if 'error' in d or not d.get('entities'):      # say why, then try once more with English and Afrikaans only
             print('  wikidata:', json.dumps(d.get('error', d))[:300], file=sys.stderr)
             d = get('https://www.wikidata.org/w/api.php', {**params, 'languages': 'en|af'})
