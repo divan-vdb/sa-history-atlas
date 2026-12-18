@@ -538,7 +538,23 @@
   {
    "key": "poi:light-cape-recife",
    "spec_id": "light-cape-recife",
-   "error": "not found in the atlas"
+   "name": "Cape Recife Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 25.7010833,
+    "lat": -34.0288806
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-cape-recife",
+     "title": "Cape Recife",
+     "place": "Cape Recife, Algoa Bay",
+     "lat": -34.0288806,
+     "lng": 25.7010833,
+     "first_light": 1851
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:Q19623439",
