@@ -83,19 +83,35 @@ export function initHydro(m, opts = {}) {
   // the base map's generalised rivers make way for the detailed ones close up
   for (const id of ['rivers', 'rivers-minor']) if (map.getLayer(id)) map.setLayerZoomRange(id, 0, CELL_MINZOOM + 0.2);
   load();
-  map.on('moveend', loadCells);
+  map.on('moveend', () => { loadDetail(); loadCells(); });
 }
 
 async function load() {
   try {
     const [ov, idx] = await Promise.all([fetch(`${base}geo/hydro/overview.geojson`).then(r => r.json()), fetch(`${base}geo/hydro/cells/index.json`).then(r => r.json())]);
     cellIndex = new Set(idx);
-    const water = ov.features.filter(f => !f.properties.label && !f.properties.dampt);
+    ovWater = ov.features.filter(f => !f.properties.label && !f.properties.dampt);
     damPoints = ov.features.filter(f => f.properties.dampt || f.properties.label);
-    map.getSource('hydro-ov').setData({ type: 'FeatureCollection', features: water });
+    map.getSource('hydro-ov').setData({ type: 'FeatureCollection', features: ovWater });
     apply(true);
+    loadDetail();
     loadCells();
   } catch (e) { console.warn('water layer:', e); }
+}
+
+/** The pans and dams under 5 km2 are smaller than a pixel at the opening zoom, so they come in a second file that is
+ *  fetched only once the map is zoomed in to DETAIL_MINZOOM (lighter first visit, owner's go-ahead 18 Dec 2026;
+ *  scripts/slim-hydro-overview.py makes the split). */
+const DETAIL_MINZOOM = 6;
+let ovWater = [], detailState = null;   // null → not asked, 'loading', 'done'
+function loadDetail() {
+  if (detailState || !map || map.getZoom() < DETAIL_MINZOOM - 0.3) return;
+  detailState = 'loading';
+  fetch(`${base}geo/hydro/overview-detail.geojson`).then(r => r.json()).then(fc => {
+    ovWater = ovWater.concat(fc.features);
+    map.getSource('hydro-ov').setData({ type: 'FeatureCollection', features: ovWater });
+    detailState = 'done'; apply(true);
+  }).catch(e => { detailState = null; console.warn('water detail:', e); });
 }
 
 function loadFill() {

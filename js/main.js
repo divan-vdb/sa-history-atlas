@@ -1,4 +1,5 @@
-import { addLights } from './coastal-lights.js';
+import { addLights } from './coastal-lights.js?v=ps1';
+import { loadPlaceStories } from './placestory.js?v=ps1';
 // Boot, shared state and URL hash (#y1891-12/site-paardekraal-monument/af).
 import { loadLang, getLang, t, tr, applyStatic, LANGS } from './i18n.js';
 import { initSearch, relabelSearch } from './search.js?v=coast53';
@@ -17,7 +18,7 @@ import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js?v=vegkop1984';
 import { initTimeline } from './timeline.js';
 import { relabelWorld } from './world.js';
-import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=durban1497';
+import { initPanels, openRecord, openChooser, openPoi, openStory, openEntry, close as closePanel, currentId, markPhase, markStoryStep } from './panels.js?v=ps1';
 import { initCalendar, openCalendar, indexDays } from './calendar.js';
 import { initMiniCal, render as renderMiniCal } from './minical.js?v=nooverlap1';
 import * as story from './story.js';
@@ -93,21 +94,29 @@ function writeHash() {
 export function permalink(id) { return `${location.origin}${location.pathname}${hashFor(id)}`; }
 
 // ---------------------------------------------------------------- data
+// Data files carry a stamp of their content (data/index.json "rev", written by scripts/stamp-data.mjs), so a browser
+// downloads a file again only when it has changed, not after every release (owner's go-ahead, 18 Dec 2026). The index
+// itself is tiny and always fetched fresh. A file without a current stamp is revalidated with the server instead, and
+// ?v=anything in the page address still forces fresh copies of everything.
+let revs = null;
 async function getJSON(url) {
-  // Revalidate historical content on every load. A release token also
-  // bypasses older GitHub Pages/CDN cached responses after a deployment.
   const isData = url.startsWith('data/');
-  const revision = new URL(location.href).searchParams.get('v') ||
-    new URL(import.meta.url).searchParams.get('v');
-  const target = isData && revision ? new URL(url, document.baseURI) : url;
-  if (isData && revision) target.searchParams.set('v', revision);
-  const res = await fetch(target, isData ? { cache: 'no-cache' } : undefined);
+  const force = new URL(location.href).searchParams.get('v');
+  let target = url, opts;
+  if (url === 'data/index.json') { target = `${url}?t=${Date.now()}`; opts = { cache: 'no-store' }; }
+  else if (isData) {
+    const rev = force || revs?.[url.slice(5)];
+    if (rev) { target = new URL(url, document.baseURI); target.searchParams.set('r', rev); }
+    opts = rev && !force ? undefined : { cache: 'no-cache' };
+  }
+  const res = await fetch(target, opts);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.json();
 }
 
 async function loadData() {
   const index = await getJSON('data/index.json');
+  revs = index.rev ?? null;
   const [sources, ...files] = await Promise.all([getJSON(`data/${index.sources}`), ...index.files.map(f => getJSON(`data/${f}`))]);
   for (const s of sources) db.sources.set(s.id, s);
   for (const list of files) for (const r of list) { db.records.push(r); db.byId.set(r.id, r); }
@@ -309,6 +318,7 @@ async function openTownCard(p, opts = {}) {
       if (!db.sahoLinks) { try { db.sahoLinks = await getJSON('data/saho-links.json'); } catch { db.sahoLinks = {}; } }
       const town = { qid: p.qid, name: p.name_en ?? p.label, name_af: p.name_af, kind: 'town', cat: 'landmarks', year: p.from ?? null, year_src: p.from_src ?? (p.from ? 'wikidata' : null), ...tx, saho_url: db.sahoLinks[p.qid] ?? null, facts: (key && db.facts[key]) || [], getSource: (id) => db.sources.get(id),
         where: c ? whereFor(c[0], c[1], true) : null };
+      await loadPlaceStories(getJSON);
       openPoi(town); insight.showPoi(town);
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     }
@@ -319,6 +329,7 @@ async function openPoiCard(p) {
   openPlace = { kind: 'poi', p };
   mapView.setFocus({ lng: p.lng, lat: p.lat, qid: p.qid, town: false });
       if (!db.poiText) { try { db.poiText = await getJSON('data/poi-text.json'); } catch { db.poiText = {}; } }
+      await loadPlaceStories(getJSON);
       openPoi({ ...p, ...(db.poiText[p.qid] ?? {}), where: whereFor(p.lng, p.lat, false) }); insight.showPoi({ ...p, ...(db.poiText[p.qid] ?? {}) });
       state.selected = null; mapView.setCallout(null); battle.hideBattle(); sound.sfx('select'); refresh();
     }
@@ -422,9 +433,9 @@ async function boot() {
   applyStatic();
   document.title = `${t('app.title')} · ${t('app.tagline')}`;
 
-  const [geo] = await Promise.all([loadGeo(), loadData(), loadSides()]);
+  const [geo, , , lights] = await Promise.all([loadGeo(), loadData(), loadSides(), getJSON('data/lighthouses.json').catch(() => [])]);
   if (geo.poi) {
-    addLights(geo.poi);
+    addLights(geo.poi, lights);
     const poiIds = new Set(geo.poi.features.map(f => f.properties.qid));
     geo.poi.features = geo.poi.features.filter(f => !db.byId.has(canonicalPoi.get(f.properties.qid)) && !poiIds.has(genericPoiAliases.get(f.properties.qid)));
   }
@@ -627,7 +638,7 @@ async function boot() {
   document.body.classList.remove('loading');
   refresh();
   if (fromHash.rec) selectRecord(fromHash.rec, { fly: true });
-  window.atlas = { state, db, setTime, selectRecord, map: mapView.getMap() }; // handy for debugging in the console
+  window.atlas = { state, db, setTime, selectRecord, openKey, map: mapView.getMap() }; // handy for debugging in the console
 }
 
 boot().catch((e) => {

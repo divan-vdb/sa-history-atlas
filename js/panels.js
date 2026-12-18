@@ -1,5 +1,5 @@
-import { isDurban, durbanHistory } from './durban.js?v=durban1497';
-import {lightHistory} from './coastal-lights.js';
+import { storyForPlace, storySub, renderPlaceStory } from './placestory.js?v=ps1';
+import { lightHistory } from './coastal-lights.js?v=ps1';
 // The dossier: a cinematic record card (hero, key facts, battle plan, people, sources kept small
 // at the foot), the multi-record chooser and the point-of-interest card.
 import { openLightbox } from './lightbox.js';
@@ -927,6 +927,7 @@ function namingHistory(p) {
 
 export function openPoi(p) {
   const lang = getLang();
+  const story = storyForPlace(p);   // data/place-stories.json (loaded before the card opens)
   LS = linkScope(`${p.kind === 'town' ? 'town' : 'poi'}:${p.qid}`);
   const color = '#5aa9e6';
   const extract = (lang === 'af' && p.extract_af) ? p.extract_af : p.extract;
@@ -941,18 +942,14 @@ export function openPoi(p) {
       <div class="hero-emblem">${svg(CAT_ICON[p.cat] ?? CAT_ICON.discoveries, 26)}</div>
       <div class="hero-kicker">${esc(t('poi.kicker'))} · ${esc(kindLabel)}</div>
       <h2 class="hero-title" tabindex="-1">${esc(title)}</h2>
-      ${p.year ? `<div class="hero-sub">${p.qid === 'Q5468' ? (lang === 'af' ? 'Durban genoem in 1835 · Stadstatus in 1935' : 'Named Durban in 1835 · City status in 1935') : p.kind === 'town' ? esc(t('poi.founded', { y: p.year })) : esc(p.year < 0 ? fmtRange(String(p.year), null, 'year') : String(p.year))}</div>` : ''}
+      ${p.year ? `<div class="hero-sub">${storySub(story, lang === 'af') ? esc(storySub(story, lang === 'af')) : p.kind === 'town' ? esc(t('poi.founded', { y: p.year })) : esc(p.year < 0 ? fmtRange(String(p.year), null, 'year') : String(p.year))}</div>` : ''}
       <span class="poi-badge">${esc(t(p.src === 'saho' ? 'poi.badge_saho' : 'poi.badge'))}</span>
       
     </header>
     <div class="panel-body">
       ${whereChips(p.where)}
-      ${isDurban(p) ? durbanHistory(lang === 'af', esc, link) : ''}
+      ${renderPlaceStory(story, { af: lang === 'af', esc, t, link, getSource: ctx.getSource })}
       ${namingHistory(p)}
-      ${p.qid === 'Q2678218' ? `<p class="poi-extract">${lang === 'af' ? 'Die sendingstasie is vernoem na' : 'The mission was named after'} ${link('per-john-philip')}. ${lang === 'af' ? 'Philippolis het die setel geword van' : 'Philippolis became the seat of'} ${link('evt-1825-adam-koks-land')}.</p>` : ''}
-      ${p.qid === 'Q1671256' ? `<p class="poi-extract">${lang === 'af' ? 'Kokstad is vernoem na' : 'Kokstad was named after'} ${link('per-adam-kok')}. ${link('evt-1861-griqua-trek')} · ${link('evt-1869-kokstad-mission')}</p>` : ''}
-      ${p.qid === 'Q7538646' ? `<p class="poi-extract">${lang === 'af' ? 'Die jaartal 1914 bo die deur verwys na die vervaardiging van die toring. Die Eerste Wêreldoorlog het die amptelike opening tot 4 Maart 1919 vertraag.' : 'The date 1914 above the entrance marks the manufacture of the tower. The First World War delayed official commissioning until 4 March 1919.'}</p>
-      <div class="replica-cta"><a class="btn btn-replica" href="./slangkop.html#${lang}" target="_blank" rel="noopener"><span class="rc-badge">3D</span> ${lang === 'af' ? 'Verken die model en geskiedenis' : 'Explore the 3D model and history'} ↗</a></div>` : ''}
       <div class="poi-actions">${p.year != null ? `<button type="button" class="btn btn-primary" data-action="poi-time">${svg(CLOCK, 16)}<span>${esc(t('poi.take_me'))}</span></button>` : ''}<button type="button" class="btn" data-action="poi-fly"><span>${esc(t('poi.show_on_map'))}</span></button></div>
       ${p.coast ? `<p class="poi-extract">${lightHistory(p,lang==='af').map(esc).join('<br>')}</p>
         <p class="wiki-credit"><a href="https://en.wikipedia.org/wiki/List_of_lighthouses_in_South_Africa" target="_blank" rel="noopener">${lang==='af'?'Kusregister':'Coastal directory'} ↗</a>

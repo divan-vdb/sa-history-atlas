@@ -876,5 +876,15 @@
       "trek": "The treks 1834–1839",
       "major": "Major happening"
     }
+  },
+  "place_story": {
+    "name": "How it got its name",
+    "likeness": "Then and now",
+    "facts": "Did you know?",
+    "people": "People connected",
+    "visit": "Visiting today",
+    "sources": "Sources",
+    "replica": "Explore the 3D model and history",
+    "before": "Before"
   }
 }

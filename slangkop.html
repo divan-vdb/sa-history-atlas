@@ -13,32 +13,25 @@ function labels(){
  q('footer').textContent=af?'SLEEP OM TE DRAAI  ·  ROL OM TE ZOEM':'DRAG TO ORBIT  ·  SCROLL TO ZOOM'
  q('nav').innerHTML=(af?['Toring','Lantaarn','Ingang',night?'Dag':'Nag']:['Tower','Lantern','Entrance',night?'Day':'Night']).map((v,i)=>'<button class="'+(i===mode?'active':'')+'">'+v+'</button>').join(' ')
  q('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{if(i===3){night=!night;start=performance.now()}else{mode=i;reset()}labels();draw()})
- q('aside').innerHTML='<button>'+(af?'EN':'AF')+'</button><small>KOMMETJIE &nbsp; / &nbsp; '+(af?'WES-KAAP':'WESTERN CAPE')+'</small>'+(af?
- `<h1>Slangkop-<br>vuurtoring</h1>Die jaartal bokant die deur is 1914. Waarom het die vuurtoring eers vyf jaar later amptelik in werking getree?
- <section>33 m &nbsp; · &nbsp; 272 gietysterplate &nbsp; · &nbsp; 139 trappe</section>
- <h2>Van Birmingham tot by die see</h2>
- <p>Ná skeepsrampe langs die Kaapse Skiereiland het ’n kommissie wat die Kaapse goewerneur, sir Walter Francis Hely-Hutchinson, in 1906 aangestel het, die plan vir ’n lig by Slangkoppunt goedgekeur.</p>
- <p><b>1913–1914</b> &nbsp; Chance Brothers van Birmingham het die kontrak gekry en die toring, lens en toerusting vervaardig. Werkers het die plate, elk sowat 500 kg, op die terrein aan mekaar vasgebout.</p>
- <p><b>19 Julie 1917</b> &nbsp; Die Eerste Wêreldoorlog het die opening vertraag. Die bemanning van HMS <i>Himalaya</i> het die vuurtoring reeds in die skeepsjoernaal aangeteken.</p>
- <p><b>4 Maart 1919</b> &nbsp; Suid-Afrika se hoogste gietystervuurtoring is amptelik in gebruik geneem.</p>
- <p><b>1936–1979</b> &nbsp; ’n Elektriese lamp van 4 kW het die oliebranders in 1936 vervang. Die ligtoestel is in 1974 vervang en in 1979 ten volle geoutomatiseer.</p>
- <h2>Waar kom die naam vandaan?</h2>Die toring is vernoem na Slangkop, die heuwel agter die vuurtoring. Die naam kan letterlik na ’n slang se kop verwys. Die bronne noem geen individuele naamgewer nie.
- <h2>Vier wit flitse</h2>Die wentelende eersteordelens lewer vier wit flitse elke 30 sekondes. Kies Nag om die ritme te sien. Die lig is sowat 40–41 m bo die see. Die gepubliseerde ligsterkte is vyf miljoen candela en die nominale reikafstand 30 seemyl (55,6 km).
- <p>Transnet National Ports Authority se eenheid vir vuurtorings en navigasiestelsels bestuur die stasie. Die wenteltrap het vyf rusplekke. Die model toon die buitekant. Afmetings buiten die hoogte is uit foto’s beraam.</p><h2>Bronne</h2>`:
- `<h1>Slangkop<br>Lighthouse</h1>The date above the door reads 1914. Why did the lighthouse officially enter service five years later?
- <section>33 m &nbsp; · &nbsp; 272 iron plates &nbsp; · &nbsp; 139 steps</section>
- <h2>From Birmingham to the Cape</h2>
- <p>After a series of wrecks along the Cape Peninsula, a commission appointed in 1906 by Cape governor Sir Walter Francis Hely-Hutchinson approved a light at Slangkop Point.</p>
- <p><b>1913–1914</b> &nbsp; Chance Brothers of Birmingham won the contract and manufactured the tower, lens and equipment. On the shore at Kommetjie, workers bolted together iron sections weighing roughly half a tonne each.</p>
- <p><b>19 July 1917</b> &nbsp; The First World War delayed the opening. The crew of HMS <i>Himalaya</i> recorded a sighting of the lighthouse in the ship’s log well before its formal commissioning.</p>
- <p><b>4 March 1919</b> &nbsp; South Africa’s tallest cast-iron lighthouse officially entered service.</p>
- <p><b>1936–1979</b> &nbsp; A 4 kW electric lamp replaced the oil burners in 1936. The lighting equipment was replaced in 1974 and fully automated in 1979.</p>
- <h2>Who named Slangkop?</h2>The lighthouse took its name from the hill behind it. In Afrikaans, <i>slang</i> means snake and <i>kop</i> can mean head or hill. The sources give no individual credit for naming the hill.
- <h2>Four white flashes</h2>The revolving first-order optic produces four white flashes every 30 seconds. Select Night to see the rhythm. The light sits about 40–41 m above the sea. Published figures give an intensity of five million candela and a nominal range of 30 nautical miles (55.6 km).
- <p>Transnet National Ports Authority oversees the station through its Lighthouse and Navigational Systems unit. The spiral stair has five landings. This exterior model uses photographic estimates for dimensions other than tower height.</p><h2>Sources</h2>`)+
- '<a href="https://www.kommetjie.org/slankop-lighthouse">Kommetjie · KRRA ↗</a><a href="https://publishedetenders.blob.core.windows.net/publishedetenderscontainer/81539/RFP%20Advert%20%20Lighthouses.pdf">Transnet · LNS ↗</a><a href="https://chanceht.org/lighthouse/slangkoppunt-slangkop-point/">Chance Heritage Trust ↗</a><a href="https://lighthousessouthafrica.com/uploads/1/3/7/1/137110215/slangkop_point_lighthouse.pdf">Lighthouses South Africa · Slangkop Point ↗</a>'
+ // the history comes from the place story (data/place-stories.json, ps-slangkop), the same text as the map card
+ const e=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),L=(o,k)=>af&&o?.[k+'_af']?o[k+'_af']:o?.[k]
+ const M=af?['Januarie','Februarie','Maart','April','Mei','Junie','Julie','Augustus','September','Oktober','November','Desember']:['January','February','March','April','May','June','July','August','September','October','November','December']
+ const day=d=>{const m=/^(\d\d)·(\d\d)·(\d{4})$/.exec(d||'');return m?(+m[1])+' '+M[m[2]-1]+' '+m[3]:d}
+ const st=story;if(!st){q('aside').innerHTML='<button>'+(af?'EN':'AF')+'</button>';return}
+ let h='<button>'+(af?'EN':'AF')+'</button><small>'+e(L(st,'place')).toUpperCase().replace(' · ',' &nbsp; / &nbsp; ')+'</small>'
+ h+='<h1>'+e(L(st,'title')).replace(/([- ])(?=[^ -]+$)/,'$1<br>').replace(' <br>','<br>')+'</h1>'+e(L(st,'hook'))
+ h+='<section>'+(st.numbers||[]).map(n=>e(L(n,'value'))+' '+e(L(n,'label'))).join(' &nbsp; · &nbsp; ')+'</section>'
+ for(const g of st.periods||[])h+='<h2>'+e(L(g,'title'))+'</h2>'+g.items.map(x=>'<p>'+(x.date?'<b>'+e(day(x.date))+'</b> &nbsp; ':'')+e(L(x,'text'))+'</p>').join('')
+ if(st.name)h+='<h2>'+e(L(st.name,'title'))+'</h2>'+e(L(st.name,'text'))
+ const [lead,...more]=st.facts||[]
+ if(lead)h+='<h2>'+e(L(lead,'title'))+'</h2>'+e(L(lead,'text')).replace(/(\. )/,'$1'+(af?'Kies Nag om die ritme te sien. ':'Select Night to see the rhythm. '))
+ h+='<p>'+[L(st.visit,'text'),...more.map(f=>L(f,'text')),L(st.replica,'note')].filter(Boolean).map(e).join(' ')+'</p><h2>'+(af?'Bronne':'Sources')+'</h2>'
+ h+=(st.refs||[]).map(([n,u])=>'<a href="'+e(u)+'">'+e(n)+' ↗</a>').join('')
+ q('aside').innerHTML=h
  q('aside button').onclick=()=>{af=!af;labels()}
 }
+let story=null
+fetch('./data/place-stories.json').then(r=>r.json()).then(l=>{story=l.find(x=>x.id==='ps-slangkop');labels()}).catch(()=>{})
 labels()
 const scene=new T.Scene(),cam=new T.OrthographicCamera(),renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true}),tower=build(T),sun=new T.DirectionalLight(0xfff1d8,2.3),sky=new T.HemisphereLight(0xeaf5ff,0xa9adaf,1.7),lamp=new T.PointLight(0xffefd0,0,7)
 sun.position.set(5,6,4);lamp.position.y=28.9;scene.add(tower,sun,sky,lamp)

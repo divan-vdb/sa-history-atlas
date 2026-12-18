@@ -726,3 +726,18 @@ body.region-open .cat-widget, body.region-open .ppl-widget { visibility: hidden;
   .cw-btn, .pw-btn { padding: 5px 10px; font-size: 10px; gap: 6px; }
   .ppl-widget { top: 42px; }
 }
+
+/* ------------------------------------------------------------ 18 Dec: place stories (js/placestory.js) */
+.place-story { display: grid; gap: 10px; margin: 4px 0 10px; }
+.place-story .ps-hook { margin: 0; font-style: italic; font-size: 16px; line-height: 1.5; color: #f1e6cf; border-left: 3px solid #c9a24a; padding: 2px 0 2px 12px; }
+.place-story .ps-numbers { display: flex; flex-wrap: wrap; gap: 8px; }
+.place-story .ps-numbers span { padding: 6px 10px; border-radius: 10px; background: rgba(201, 162, 74, 0.12); border: 1px solid rgba(201, 162, 74, 0.35); font-size: 12px; letter-spacing: 0.04em; }
+.place-story .ps-numbers b { font-size: 15px; color: #e6c46e; margin-right: 2px; }
+.place-story .ps-text { margin: 6px 0 2px; line-height: 1.55; }
+.place-story .ps-likeness { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; margin-top: 8px; }
+.place-story .ps-fig { margin: 0; }
+.place-story .ps-fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+.place-story .ps-fig figcaption { font-size: 12px; line-height: 1.4; margin-top: 4px; }
+.place-story .ps-people { margin: 0; font-size: 14px; }
+.place-story .ps-people .fb-k { display: inline; margin-right: 6px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
+.place-story h3.sub { margin: 4px 0 0; }

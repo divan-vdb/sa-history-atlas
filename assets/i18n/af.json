@@ -876,5 +876,15 @@
       "trek": "Die treks 1834–1839",
       "major": "Belangrike gebeurtenis"
     }
+  },
+  "place_story": {
+    "name": "Hoe dit sy naam gekry het",
+    "likeness": "Toe en nou",
+    "facts": "Het jy geweet?",
+    "people": "Mense betrokke",
+    "visit": "Besoek vandag",
+    "sources": "Bronne",
+    "replica": "Verken die model en geskiedenis",
+    "before": "Voor"
   }
 }

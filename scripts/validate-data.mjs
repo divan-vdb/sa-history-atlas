@@ -6,6 +6,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Ajv2020 from 'ajv/dist/2020.js';
+import { stamps } from './stamp-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -46,10 +47,14 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json', 'headlines.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json', 'headlines.json', 'place-stories.json', 'lighthouses.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
+// content stamps (scripts/stamp-data.mjs): a stale stamp only means visitors revalidate that file, so it is a warning
+{ const now = stamps(), old = index.rev ?? {};
+  const stale = Object.keys(now).filter(f => old[f] !== now[f]);
+  if (stale.length) warn('data/index.json', `content stamps out of date for ${stale.length} file(s) (${stale.slice(0, 4).join(', ')}${stale.length > 4 ? ' …' : ''}); run node scripts/stamp-data.mjs`); }
 
 // ---------------------------------------------------------------- sources
 const sources = readLines(index.sources);
@@ -304,6 +309,83 @@ if (existsSync(join(DATA, 'headlines.json'))) {
     if (!m.src?.length) err(w, 'needs a source'); else { checkSrc(w, m.src); m.src.forEach(id => usedSources.add(id)); }
     if (m.status && !['verified', 'single-source', 'contested', 'claim'].includes(m.status)) err(w, `unknown status ${m.status}`);
     if ((m.status ?? 'verified') === 'verified' && (m.src?.length < 2 || !hasTierA(m.src))) err(w, 'a verified heading needs two sources incl. one Tier A (else give a status)');
+  }
+}
+// place stories: the one standard for the story of a place (owner, 18 Dec 2026; docs/place-story-format.md)
+if (existsSync(join(DATA, 'place-stories.json'))) {
+  const list = readLines('place-stories.json'); const seen = new Set(); const claimed = new Map();
+  const isUrl = (u) => typeof u === 'string' && /^https:\/\/[^\s]+$/.test(u);
+  const checkRefs = (w, refs) => {
+    for (const r of refs ?? []) {
+      if (typeof r === 'string') { checkSrc(w, [r]); usedSources.add(r); }
+      else if (!Array.isArray(r) || r.length !== 2 || !r[0] || !isUrl(r[1])) err(w, `a ref must be a source id or ["label", "https://…"], not ${JSON.stringify(r).slice(0, 80)}`);
+    }
+  };
+  const checkLinks = (w, links) => {
+    for (const l of links ?? []) {
+      const to = typeof l === 'string' ? l : l?.to;
+      if (!to) { err(w, 'a link needs a target'); continue; }
+      if (/^(poi|town|story):/.test(to)) { if (typeof l === 'string') warn(w, `link ${to} has no label; write {"to": "${to}", "label": …, "label_af": …}`); else checkPair(w, l, 'label', 90); }
+      else if (!byId.has(to)) err(w, `link ${to}: no such record`);
+    }
+  };
+  // each piece of text needs its own refs or links to cards (which carry sources); the story's general refs are a fallback
+  const sourced = (w, o, st) => {
+    checkRefs(w, o.refs); checkLinks(w, o.links);
+    if (!o.refs?.length && !o.links?.length) { if (st.refs?.length) warn(w, 'no refs of its own; relies on the story\'s sources'); else err(w, 'needs refs or links'); }
+  };
+  for (const st of list) {
+    const w = `place-stories/${st.id}`;
+    if (!/^ps-[a-z0-9-]+$/.test(st.id ?? '')) err(w, 'id must look like ps-place-name');
+    if (seen.has(st.id)) err(w, 'duplicate id'); seen.add(st.id);
+    const m = st.match ?? {};
+    const keys = [...(m.qid ?? []).map(q => `qid:${q}`), ...(m.saho ?? []).map(q => `saho:${q}`), ...(m.records ?? []).map(q => `rec:${q}`), ...(m.names ?? []).map(q => `name:${q.toLowerCase()}`)];
+    if (!keys.length) err(w, 'match needs a qid, saho id, record id or name');
+    for (const k of keys) { if (claimed.has(k)) err(w, `${k} is already matched by ${claimed.get(k)}`); claimed.set(k, st.id); }
+    for (const r of m.records ?? []) if (!byId.has(r)) err(w, `match record ${r} not found`);
+    checkPair(w, st, 'title', 90);
+    for (const [k, max] of [['sub', 120], ['heading', 90], ['hook', 300], ['intro', 400], ['place', 90]]) if (st[k] != null || st[`${k}_af`] != null) checkPair(w, st, k, max);
+    checkLinks(`${w}/intro`, st.intro_links);
+    for (const n of st.numbers ?? []) { checkPair(`${w}/numbers`, n, 'value', 40); checkPair(`${w}/numbers`, n, 'label', 40); }
+    checkRefs(`${w}/refs`, st.refs);
+    if (st.name) { checkPair(`${w}/name`, st.name, 'text', 400); if (st.name.title || st.name.title_af) checkPair(`${w}/name`, st.name, 'title', 90); sourced(`${w}/name`, st.name, st); }
+    for (const [gi, g] of (st.periods ?? []).entries()) {
+      checkPair(`${w}/periods/${gi}`, g, 'title', 120);
+      if (!g.items?.length) err(`${w}/periods/${gi}`, 'a period needs items');
+      for (const [ii, x] of (g.items ?? []).entries()) {
+        const wi = `${w}/periods/${gi}/${ii}`;
+        if (typeof (x.date ?? '') !== 'string') err(wi, 'date must be text, e.g. "1835", "23·06·1835" or "1950s–1960s"');
+        checkPair(wi, x, 'title', 90); checkPair(wi, x, 'text', 400); sourced(wi, x, st);
+      }
+    }
+    for (const [fi, f] of (st.facts ?? []).entries()) {
+      const wf = `${w}/facts/${fi}`;
+      checkPair(wf, f, 'text', 400); if (f.title || f.title_af) checkPair(wf, f, 'title', 90); sourced(wf, f, st);
+      if (f.status && !['single-source', 'contested', 'claim'].includes(f.status)) err(wf, `unknown status ${f.status}`);
+    }
+    for (const [li, x] of (st.likeness ?? []).entries()) {
+      const wl = `${w}/likeness/${li}`;
+      if (!isUrl(x.url)) err(wl, 'url must be an https image address'); if (x.page && !isUrl(x.page)) err(wl, 'page must be https');
+      checkPair(wl, x, 'caption', 200); if (!x.credit) err(wl, 'needs a credit (author or holder)'); if (!x.licence) err(wl, 'needs a licence');
+      if (x.year != null && !Number.isInteger(x.year)) err(wl, 'year must be a whole number');
+    }
+    if (st.visit) { checkPair(`${w}/visit`, st.visit, 'text', 400); sourced(`${w}/visit`, st.visit, st); }
+    if (st.replica) { if (!existsSync(join(ROOT, st.replica.url ?? ''))) err(`${w}/replica`, `${st.replica.url} not found`); if (st.replica.note || st.replica.note_af) checkPair(`${w}/replica`, st.replica, 'note', 300); }
+    for (const id of st.people ?? []) if (byId.get(id)?.kind !== 'person') err(w, `people: ${id} is not a person record`);
+  }
+}
+// coastal lighthouses (moved out of js/coastal-lights.js, 18 Dec 2026)
+if (existsSync(join(DATA, 'lighthouses.json'))) {
+  const seen = new Set();
+  for (const l of readLines('lighthouses.json')) {
+    const w = `lighthouses/${l.id}`;
+    if (!l.id || seen.has(l.id)) err(w, 'missing or duplicate id'); seen.add(l.id);
+    if (!l.title || !l.place) err(w, 'needs title and place');
+    if (!(l.lat < -21.5 && l.lat > -35.5 && l.lng > 16 && l.lng < 33.5)) err(w, 'coordinates outside South Africa');
+    if (!Number.isInteger(l.first_light) || l.first_light < 1600 || l.first_light > 2030) err(w, 'first_light must be a year');
+    if (l.end != null && !(l.end >= l.first_light)) err(w, 'end is before first light');
+    if (l.ref && !/^https:\/\//.test(l.ref)) err(w, 'ref must be an https address');
+    if (l.note || l.note_af) checkPair(w, l, 'note', 300);
   }
 }
 for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');
