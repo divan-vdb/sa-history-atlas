@@ -2,7 +2,7 @@
 
 *Best-known places without a story, grouped by province: Eastern Cape, Eswatini, Free State, Gauteng, KwaZulu-Natal, Lesotho, Limpopo, Mpumalanga, North West, Northern Cape, Western Cape. Status: **open**, assigned to: **nobody yet**. Made by `scripts/coverage.py`; the fact sheet is `docs/queue/packets/places-001.json`; the rules are in `docs/queue/README.md`.*
 
-| # | Name | Kind | Province or country | Key | Done |
+| # | Name | Kind | Province or country | Key | Done or skipped |
 |---|---|---|---|---|---|
 | 1 | Maseru | town | Lesotho | [town:Q3909](https://www.wikidata.org/wiki/Q3909) |  |
 | 2 | Mbabane | town | Eswatini | [town:Q3904](https://www.wikidata.org/wiki/Q3904) |  |

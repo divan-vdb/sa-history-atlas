@@ -2,7 +2,7 @@
 
 *Best-known places without a story, grouped by province: Eastern Cape, Eswatini, Gauteng, KwaZulu-Natal, Lesotho, Limpopo, North West, Northern Cape, Western Cape. Status: **open**, assigned to: **nobody yet**. Made by `scripts/coverage.py`; the fact sheet is `docs/queue/packets/places-002.json`; the rules are in `docs/queue/README.md`.*
 
-| # | Name | Kind | Province or country | Key | Done |
+| # | Name | Kind | Province or country | Key | Done or skipped |
 |---|---|---|---|---|---|
 | 1 | Teyateyaneng | town | Lesotho | [town:Q844423](https://www.wikidata.org/wiki/Q844423) |  |
 | 2 | Mafeteng | town | Lesotho | [town:Q1013379](https://www.wikidata.org/wiki/Q1013379) |  |

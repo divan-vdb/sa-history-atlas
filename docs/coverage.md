@@ -36,8 +36,8 @@
 
 ## People
 
-- Person cards: 416 (of which 89 placeholders: named in a record, story not yet written).
-- Register, best-known (A): 118, with a card: 16.
+- Person cards: 452 (of which 89 placeholders: named in a record, story not yet written).
+- Register, best-known (A): 118, with a card: 53.
 - Register, well-known (B): 850, with a card: 22.
 - The register misses visitors (people who lived, fought, studied or worked here without being born or buried here); batches note them as they turn up.
 
@@ -47,4 +47,4 @@
 |---|---|---|---|---|---|
 | places-001 | places | 40 | 0 | — | open |
 | places-002 | places | 40 | 0 | — | open |
-| people-001 | people | 40 | 0 | — | open |
+| people-001 | people | 40 | 40 | claude | done |

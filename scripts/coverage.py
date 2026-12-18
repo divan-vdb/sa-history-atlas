@@ -147,6 +147,7 @@ def queue():
 def new_batch(kind):
     q = queue()
     busy = {k for b in q if b.get('status') != 'done' for k in b['items']}
+    busy |= {k for b in q for k in (b.get('skipped') or {})}  # checked and skipped: never queue again
     n = 1 + sum(1 for b in q if b['kind'] == kind)
     if kind == 'places':
         idx, levels, _ = story_index()
@@ -211,7 +212,7 @@ def report():
     done_place = {x['key'] for x in P if x['story']}
     done_person = {r['key'] for r in reg if r['has_card']}
     for b in q:
-        d = sum(1 for k in b['items'] if k in done_place or k in done_person)
+        d = sum(1 for k in b['items'] if k in done_place or k in done_person or k in (b.get('skipped') or {}))
         out.append(f"| {b['id']} | {b['kind']} | {len(b['items'])} | {d} | {b.get('assigned') or '—'} | {b['status']} |")
     if not q: out.append('| — | | | | | |')
     (ROOT / 'docs/coverage.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
@@ -221,7 +222,7 @@ def report():
         rows = [f"# Batch {b['id']}", '',
                 f"*{b['note']}. Status: **{b['status']}**, assigned to: **{b.get('assigned') or 'nobody yet'}**. "
                 f"Made by `scripts/coverage.py`; the fact sheet is `docs/queue/packets/{b['id']}.json`; the rules are in `docs/queue/README.md`.*", '',
-                '| # | Name | Kind | Province or country | Key | Done |', '|---|---|---|---|---|---|']
+                '| # | Name | Kind | Province or country | Key | Done or skipped |', '|---|---|---|---|---|---|']
         for n, k in enumerate(b['items'], 1):
             x = byk.get(k); r = byr.get(k)
             if x: name, kind, area, done = x['name'], x['type'], x['area_name'], bool(x['story'])
@@ -229,7 +230,9 @@ def report():
             else: name, kind, area, done = '?', '?', '', False
             q_id = k.split(':')[-1]
             key = f"[{k}](https://www.wikidata.org/wiki/{q_id})" if q_id.startswith('Q') else k
-            rows.append(f"| {n} | {name} | {kind} | {area} | {key} | {'✅' if done else ''} |")
+            skip = (b.get('skipped') or {}).get(k)
+            mark = '✅' if done else f'skipped: {skip}' if skip else ''
+            rows.append(f"| {n} | {name} | {kind} | {area} | {key} | {mark} |")
         (ROOT / f"docs/queue/{b['id']}.md").write_text('\n'.join(rows) + '\n', encoding='utf-8')
     print('wrote docs/coverage.md:', len(P), 'places,', sum(1 for x in P if x['story']), 'with a story;', len(recs), 'person cards')
 

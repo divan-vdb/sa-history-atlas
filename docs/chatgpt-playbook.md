@@ -17,6 +17,21 @@
 2. **Everything goes in the data files, never in the code.** Place stories go in `data/place-stories.json`, people in `data/people.json` and `data/appearances.json`, sources in `data/sources.json`. Never put content into `js/` files or a separate HTML page: that's what had to be undone for Durban and Slangkop.
 3. **Everything goes through a pull request.** ChatGPT pushes to a branch `batch/<id>` and opens a pull request; the data check runs there. Merge when it's green. If it's red, paste the red lines to Claude. No more failed-check emails from `main`.
 
+## Where facts come from (owner, 18 Dec 2026: "interesting facts will most likely come from other sources and websites")
+
+The fact sheet is the **starting point, not the limit**. Wikidata and Wikipedia give the skeleton: names, dates, places, links. The story, the surprising detail and the "did you know" come from searching further, item by item. Look in this order, and cite the page you used:
+
+| For | Search first | Examples used so far |
+|---|---|---|
+| Dates, offices, awards, national orders | Government and official pages | gov.za, The Presidency, SAnews, Vuk'uzenzele, NobelPrize.org, royal.uk, foreign missions (India's High Commission for Gandhi) |
+| Heritage sites, monuments, place names | Heritage registers and museums | SAHRA/SAHRIS, provincial heritage bodies, museum and university pages, the Heritage Portal |
+| What happened on the day | Newspapers of the time | Papers Past (free, New Zealand national library: Reuters cables from South Africa 1860s–1940s), the Mail & Guardian archive |
+| Science, astronomy, medicine | The institution itself | SAAO, UCT and Wits pages, journal articles |
+| Court cases | The judgment | Laws.Africa Legal Library, SAFLII |
+| Leads and cross-checks | SA History Online | Link to it and credit it; never copy its text or scrape it |
+
+Rules that still apply: every fact needs a source that states it; write in your own words; where sources disagree, record both (`discrepancies`, status `contested`). Never use Britannica's text, Wereldspektrum, news24 pages, Facebook, Scribd or Google result links. The owner keeps a list of extra sites he trusts in `docs/sources-to-check.md`; look there too.
+
 ## Prompts to paste
 
 Replace `places-003` with the batch you're giving it. Each prompt is complete on its own; ChatGPT needs access to the GitHub repository `divan-vdb/sa-history-atlas` (the same access it already uses to commit).
@@ -46,10 +61,11 @@ Then:
    (only existing person ids) and refs on every piece of text. Aim for Silver or Gold.
 3. English and Afrikaans for every text field; natural Afrikaans; max 400 characters per
    field per language. Write original text: never copy sentences from Wikipedia or any site.
-4. Use the fact sheet as notes. Confirm every important fact (the name, the founding date,
-   the main events) in a second, better source and cite that page: SA History Online,
-   SAHRA, a university, museum, archive or government page. Never invent a fact, date,
-   source or access date. If you cannot source an item, skip it and add a note to the batch.
+4. Use the fact sheet as notes only. Search further for each place as the playbook's "Where
+   facts come from" table says, and confirm every important fact (the name, the founding date,
+   the main events) in a second, better source; cite that page. The best "did you know" facts
+   come from these other sources. Never invent a fact, date, source or access date. If you
+   cannot source an item, skip it: list it under "skipped" on the batch line with the reason.
 5. Pictures: only free-licence images (public domain or Creative Commons) with page, credit
    and licence. No photographs of people.
 6. Do not edit any file in js/, css/ or any .html file. Do not change other batches.
@@ -75,8 +91,9 @@ Then:
 2. For each person: search data/people.json for the name, other spellings and the Wikidata id
    first. If a card exists (even a placeholder), extend it instead of adding a second one.
 3. Confirm the tie to South Africa (born, grew up, lived, studied, fought, notable visit,
-   died, buried) in two sources, one of them Tier A. If there is no real tie, skip the person
-   and note it in the batch.
+   died, buried) in two sources, one of them Tier A, searching beyond the fact sheet as the
+   playbook's "Where facts come from" table says. If there is no real tie, skip the person:
+   list them under "skipped" on the batch line with the reason. Model: batch people-001.
 4. Write a tie card exactly as docs/person-card-format.md says: one person line in
    data/people.json and one appearance line per tie in data/appearances.json, English and
    Afrikaans, max 400 characters per text field, original wording. Add each new source as one
