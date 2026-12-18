@@ -1,0 +1,3 @@
+  502 on https://query.wikidata.org/sparql; retry in 5s
+battle: 89 rows, 81 new items (83s)
+massacre: 13 rows, 12 new items (3s)
