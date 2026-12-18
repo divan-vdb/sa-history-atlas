@@ -1,0 +1,5 @@
+polities resolved: 38 of 43 missing: ['Goshen (state)', 'Maroteng', 'Zoutpansberg (republic)', 'Winburg-Potchefstroom', 'Swaziland (protectorate)']
+citizen: 16472 rows, 16472 new, total 16472
+born-in-sa: 14581 rows, 4585 new, total 21057
+died-in-sa: 4139 rows, 1281 new, total 22338
+  retry 1 after error: HTTP Error 500: Internal Server Error; waiting 5s
