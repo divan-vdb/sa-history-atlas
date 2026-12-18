@@ -215,6 +215,22 @@ def report():
         out.append(f"| {b['id']} | {b['kind']} | {len(b['items'])} | {d} | {b.get('assigned') or '—'} | {b['status']} |")
     if not q: out.append('| — | | | | | |')
     (ROOT / 'docs/coverage.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
+    # a readable list per batch (names, kind, province, done or not) for the owner and whoever fills it
+    byk = {x['key']: x for x in P}; byr = {r['key']: r for r in reg}
+    for b in q:
+        rows = [f"# Batch {b['id']}", '',
+                f"*{b['note']}. Status: **{b['status']}**, assigned to: **{b.get('assigned') or 'nobody yet'}**. "
+                f"Made by `scripts/coverage.py`; the fact sheet is `docs/queue/packets/{b['id']}.json`; the rules are in `docs/queue/README.md`.*", '',
+                '| # | Name | Kind | Province or country | Key | Done |', '|---|---|---|---|---|---|']
+        for n, k in enumerate(b['items'], 1):
+            x = byk.get(k); r = byr.get(k)
+            if x: name, kind, area, done = x['name'], x['type'], x['area_name'], bool(x['story'])
+            elif r: name, kind, area, done = r.get('name'), 'person', r.get('born_place') or '', r['has_card']
+            else: name, kind, area, done = '?', '?', '', False
+            q_id = k.split(':')[-1]
+            key = f"[{k}](https://www.wikidata.org/wiki/{q_id})" if q_id.startswith('Q') else k
+            rows.append(f"| {n} | {name} | {kind} | {area} | {key} | {'✅' if done else ''} |")
+        (ROOT / f"docs/queue/{b['id']}.md").write_text('\n'.join(rows) + '\n', encoding='utf-8')
     print('wrote docs/coverage.md:', len(P), 'places,', sum(1 for x in P if x['story']), 'with a story;', len(recs), 'person cards')
 
 

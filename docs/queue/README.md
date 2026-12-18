@@ -7,6 +7,7 @@
 | File | What it is |
 |---|---|
 | `docs/queue/batches.json` | The list of batches. Each batch is a fixed list of 40 items (`town:Q…`, `poi:Q…`, `poi:saho:P-…`, `person:Q…`), one per line, with `assigned` (who does it) and `status`. |
+| `docs/queue/<batch>.md` | The same batch as a readable list: the 40 names, kind, province, Wikidata id, and ✅ when done. Made by `scripts/coverage.py`. |
 | `docs/queue/packets/<batch>.json` | The **fact sheet** for that batch: what Wikidata, Wikipedia and the atlas already know about each item. It's built automatically on GitHub when a batch is added. Work from it instead of researching from scratch. |
 | `docs/coverage.md` | The progress report: how many places have a story at each level, per province; people cards; and how many items of each batch are done. |
 | `docs/place-story-format.md`, `docs/person-card-format.md`, `docs/3d-model-standard.md` | The formats. |

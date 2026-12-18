@@ -19,7 +19,9 @@
 
 ## Prompts to paste
 
-Replace `places-003` with the batch you're giving it. Each prompt is complete on its own; ChatGPT needs access to the GitHub repository `divan-vdb/sa-history-atlas`.
+Replace `places-003` with the batch you're giving it. Each prompt is complete on its own; ChatGPT needs access to the GitHub repository `divan-vdb/sa-history-atlas` (the same access it already uses to commit).
+
+**Where a batch's items are listed:** every batch has a readable list, `docs/queue/<batch>.md` (e.g. `docs/queue/places-002.md`): numbered names, kind, province and Wikidata id, with a ✅ once done. The batch line in `docs/queue/batches.json` holds the same items as ids, and the fact sheet `docs/queue/packets/<batch>.json` holds the research notes for each. ChatGPT reads the list from the repository; nothing is hidden. If it ever says it can't open the repository, paste the table from the list file into the chat with the prompt.
 
 ### 1. Fill a batch of place stories
 
@@ -29,7 +31,9 @@ Your batch: places-003. Do only the items in this batch.
 
 Before writing, read these files in the repository:
 - AGENTS.md (house rules), docs/chatgpt-playbook.md, docs/place-story-format.md
-- docs/queue/batches.json (find places-003) and docs/queue/packets/places-003.json (the fact sheet)
+- docs/queue/places-003.md (the list of the 40 places in your batch: name, kind, province, Wikidata id)
+- docs/queue/packets/places-003.json (the fact sheet: research notes for each of those places)
+- docs/queue/batches.json (the batch line you will mark as yours)
 - data/place-stories.json, lines "ps-durban" and "ps-slangkop" (the examples to match)
 
 Then:
@@ -61,6 +65,7 @@ You are working on the South African History Atlas, GitHub repository divan-vdb/
 Your batch: people-002. Do only the people in this batch.
 
 Read first: AGENTS.md, docs/chatgpt-playbook.md, docs/person-card-format.md,
+docs/queue/people-002.md (the list of the 40 people in your batch),
 docs/queue/packets/people-002.json (the fact sheet), and in data/people.json the line
 "per-francis-rhodes", in data/appearances.json the line "app-baartman-1810-cape-town".
 
