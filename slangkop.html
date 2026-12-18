@@ -1,53 +1,7 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Slangkop · Kommetjie</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#faf7ee;color:#173744;font:16px/1.58 system-ui;display:grid;grid-template-columns:55% 45%}main{height:100dvh;position:sticky;top:0;background:radial-gradient(ellipse at 45% 42%,#527a89,#112d40 84%)}canvas{width:100%;height:100%;touch-action:none;cursor:grab}aside{padding:6vw 5vw}nav,footer{position:absolute;left:0;width:100%;text-align:center;bottom:2%;color:#d8e6ea;font-size:12px}footer{top:2%;bottom:auto;letter-spacing:.12em}button{font:inherit;border:1px solid #ffffff60;border-radius:24px;background:#133042;color:white;padding:7px 13px;cursor:pointer}button:hover,button.active{background:#f1d6a2;color:#133042}aside button{float:right;font-size:12px}h1,h2{font:normal clamp(42px,5vw,84px)/1 Georgia;margin:24px 0}h2{font-size:29px}b,small,a{color:#256460}small{font-weight:bold;letter-spacing:.14em;font-size:11px}section{border-block:1px solid #c1c9be;padding:15px 0;margin:25px 0;color:#865321;font-weight:600}a{display:block}p{margin:12px 0} @media(max-width:760px){body{display:block}main{height:68dvh;position:relative}aside{padding:28px}nav button{padding:6px 9px}}
-</style>
-<main><canvas></canvas><footer></footer><nav></nav></main><aside></aside>
-<script type=module>
-import * as T from './vendor/three/three.min.mjs'
-import {build} from './js/slangkop.js'
-const q=s=>document.querySelector(s),canvas=q('canvas')
-let af=location.hash==='#af',mode=0,night=false
-function labels(){
- document.documentElement.lang=af?'af':'en'
- q('footer').textContent=af?'SLEEP OM TE DRAAI  ·  ROL OM TE ZOEM':'DRAG TO ORBIT  ·  SCROLL TO ZOOM'
- q('nav').innerHTML=(af?['Toring','Lantaarn','Ingang',night?'Dag':'Nag']:['Tower','Lantern','Entrance',night?'Day':'Night']).map((v,i)=>'<button class="'+(i===mode?'active':'')+'">'+v+'</button>').join(' ')
- q('nav').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{if(i===3){night=!night;start=performance.now()}else{mode=i;reset()}labels();draw()})
- // the history comes from the place story (data/place-stories.json, ps-slangkop), the same text as the map card
- const e=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),L=(o,k)=>af&&o?.[k+'_af']?o[k+'_af']:o?.[k]
- const M=af?['Januarie','Februarie','Maart','April','Mei','Junie','Julie','Augustus','September','Oktober','November','Desember']:['January','February','March','April','May','June','July','August','September','October','November','December']
- const day=d=>{const m=/^(\d\d)·(\d\d)·(\d{4})$/.exec(d||'');return m?(+m[1])+' '+M[m[2]-1]+' '+m[3]:d}
- const st=story;if(!st){q('aside').innerHTML='<button>'+(af?'EN':'AF')+'</button>';return}
- let h='<button>'+(af?'EN':'AF')+'</button><small>'+e(L(st,'place')).toUpperCase().replace(' · ',' &nbsp; / &nbsp; ')+'</small>'
- h+='<h1>'+e(L(st,'title')).replace(/([- ])(?=[^ -]+$)/,'$1<br>').replace(' <br>','<br>')+'</h1>'+e(L(st,'hook'))
- h+='<section>'+(st.numbers||[]).map(n=>e(L(n,'value'))+' '+e(L(n,'label'))).join(' &nbsp; · &nbsp; ')+'</section>'
- for(const g of st.periods||[])h+='<h2>'+e(L(g,'title'))+'</h2>'+g.items.map(x=>'<p>'+(x.date?'<b>'+e(day(x.date))+'</b> &nbsp; ':'')+e(L(x,'text'))+'</p>').join('')
- if(st.name)h+='<h2>'+e(L(st.name,'title'))+'</h2>'+e(L(st.name,'text'))
- const [lead,...more]=st.facts||[]
- if(lead)h+='<h2>'+e(L(lead,'title'))+'</h2>'+e(L(lead,'text')).replace(/(\. )/,'$1'+(af?'Kies Nag om die ritme te sien. ':'Select Night to see the rhythm. '))
- h+='<p>'+[L(st.visit,'text'),...more.map(f=>L(f,'text')),L(st.replica,'note')].filter(Boolean).map(e).join(' ')+'</p><h2>'+(af?'Bronne':'Sources')+'</h2>'
- h+=(st.refs||[]).map(([n,u])=>'<a href="'+e(u)+'">'+e(n)+' ↗</a>').join('')
- q('aside').innerHTML=h
- q('aside button').onclick=()=>{af=!af;labels()}
-}
-let story=null
-fetch('./data/place-stories.json').then(r=>r.json()).then(l=>{story=l.find(x=>x.id==='ps-slangkop');labels()}).catch(()=>{})
-labels()
-const scene=new T.Scene(),cam=new T.OrthographicCamera(),renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true}),tower=build(T),sun=new T.DirectionalLight(0xfff1d8,2.3),sky=new T.HemisphereLight(0xeaf5ff,0xa9adaf,1.7),lamp=new T.PointLight(0xffefd0,0,7)
-sun.position.set(5,6,4);lamp.position.y=28.9;scene.add(tower,sun,sky,lamp)
-let angle,tilt,y,span,start=0,flash=false
-function reset(){angle=[-.32,-.48,.27][mode];tilt=[.08,.12,.18][mode];y=[16.5,28.3,2.42][mode];span=[38.8,11.2,7.2][mode]}
-function draw(){
- let w=canvas.clientWidth,h=canvas.clientHeight,v=Math.max(span,[9,6,9][mode]*h/w*span/[38.8,11.2,7.2][mode])/2
- Object.assign(cam,{left:-v*w/h,right:v*w/h,top:v,bottom:-v,near:.1,far:200});cam.updateProjectionMatrix()
- cam.position.set(Math.sin(angle)*Math.cos(tilt)*60,y+60*Math.sin(tilt),60*Math.cos(angle)*Math.cos(tilt));cam.lookAt(0,y,0)
- sky.intensity=night?.44:1.68;sun.intensity=night?.38:2.21;lamp.intensity=night&&flash?19:0
- tower.children.forEach(m=>{if(m.material.color.getHex()===0x83bac3)m.material.emissive.setHex(lamp.intensity?0xfff4d2:0)})
- canvas.style.background=night?'radial-gradient(#18334d,#030d1e)':'none';renderer.render(scene,cam)
-}
-setInterval(()=>{if(night){let t=(performance.now()-start)%30000,f=t<14000&&t%4500<600;if(f!==flash){flash=f;draw()}}},40)
-canvas.onpointerdown=e=>canvas.setPointerCapture(e.pointerId)
-canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId)){angle-=e.movementX*.009;tilt=T.MathUtils.clamp(tilt+e.movementY*.007,-1.45,1.45);draw()}}
-canvas.onwheel=e=>{e.preventDefault();span=T.MathUtils.clamp(span*Math.exp(.001*e.deltaY),2,55);draw()}
-reset();window.onresize=()=>{renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);draw()};onresize()
-</script></html>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Slangkop Lighthouse · SA History Atlas</title>
+<meta http-equiv="refresh" content="0; url=./">
+<!-- The Slangkop model now lives in the atlas's standard 3D viewer (open the lighthouse at Kommetjie and choose
+     "Explore the 3D model"); its history is the place story ps-slangkop in data/place-stories.json. -->
+<body style="font:16px/1.5 system-ui;padding:2em"><p>The Slangkop Lighthouse model has moved into the atlas. <a href="./">Open the atlas</a> and choose the lighthouse at Kommetjie.</p>
+<p lang=af>Die Slangkop-vuurtoring se model is nou in die atlas. <a href="./">Maak die atlas oop</a> en kies die vuurtoring by Kommetjie.</p></body></html>

@@ -4,13 +4,17 @@ import { infoClose } from './info-close.js';
 // grounds on or off, a cut-away section of the interior, the sunbeam of 16 December, and numbered features with
 // their sources. Nothing moves by itself (D19): the camera only moves when the viewer drags, scrolls or presses.
 
-import { buildViewerModel } from './replicas.js?v=vegkop1984';
+import { buildViewerModel } from './replicas.js?v=ps1';
 
 const VIEWERS = {
  'site-vegkop-monument':{title:'Vegkop Monument · 1984',title_af:'Vegkop-monument · 1984',exteriorOnly:true,cleanModel:true,
     note:'Reconstructed from photographs. Dimensions, bronze patina and relief panels are interpreted. The separate museum building is outside this model.',
     note_af:'Uit foto’s gerekonstrueer. Afmetings, bronspatina en reliëfpanele is vertolk. Die afsonderlike museumgebou val buite hierdie model.',
     sources:[['Vegkop · Fig. 5.14–15','https://epub.ub.uni-muenchen.de/75609/1/10.1515_9783110668797.pdf#page=111'],['SAHRIS · Vegkop','https://sahris-bucket.s3.af-south-1.amazonaws.com/web%20folders/live%20site/media/heritage-reports/docs/2023-10/AIA_Cemetery_Vegkop_Van_Ryneveld_K_May09_0.pdf?VersionId=x7wobvL76IInLoTOxsKhL_1kWo3VC9XH#page=26']],hotspots:[]},
+ 'Q7538646': { title: 'Slangkop Lighthouse · 1919', title_af: 'Slangkop-vuurtoring · 1919', cleanModel: true, beamLabel: 'Light on', beamLabel_af: 'Lig aan',
+   note: 'Reconstruction in the atlas style: the 33 m cast-iron tower of 272 plates (17 tiers of 16), the 139-step spiral stair with five landings and the first-order optic follow the published figures; other dimensions are photographic estimates and the grounds are interpretive. Cut away shows the stair; Light on shows the four beams.',
+   note_af: 'Rekonstruksie in die atlasstyl: die gietystertoring van 33 m uit 272 plate (17 lae van 16), die wenteltrap van 139 trappe met vyf rusplekke en die eersteordelens volg die gepubliseerde syfers; ander afmetings is uit foto’s beraam en die terrein is vertolk. Sny oop toon die trap; Lig aan toon die vier ligbundels.',
+   sources: [['Kommetjie · KRRA', 'https://www.kommetjie.org/slankop-lighthouse'], ['Chance Heritage Trust', 'https://chanceht.org/lighthouse/slangkoppunt-slangkop-point/'], ['Lighthouses South Africa · Slangkop Point', 'https://lighthousessouthafrica.com/uploads/1/3/7/1/137110215/slangkop_point_lighthouse.pdf'], ['Transnet · LNS', 'https://publishedetenders.blob.core.windows.net/publishedetenderscontainer/81539/RFP%20Advert%20%20Lighthouses.pdf']], hotspots: [] },
  'site-slagtersnek-monument':{title:'Slagtersnek Monument',title_af:'Slagtersnek-monument',exteriorOnly:true,cleanModel:true,note:'Photo-based reconstruction; estimated dimensions and fence layout.',note_af:'Foto-gebaseerde rekonstruksie; benaderde afmetings en heininguitleg.',sources:[['Karoo Heartland','https://www.karooheartland.com/listings/slagtersnek-monument/']],hotspots:[]},
   'site-paardekraal-monument': {title:'Paardekraal Monument',title_af:'Paardekraal-monument',exteriorOnly:true,cleanModel:true,note:'Photo-based reconstruction scaled to 18.29 m. The cairn, inscriptions, grounds and other dimensions are interpretive.',note_af:'Foto-gebaseerde rekonstruksie op 18,29 m. Die klipstapel, inskripsies, terrein en ander afmetings is vertolk.',sources:[['Paardekraal Monument','https://www.sahistory.org.za/place/paardekraal-monument-market-street-krugersdorp']],hotspots:[]},
   'site-fort-amiel': { title: 'Fort Amiel', title_af: 'Fort Amiel', exteriorOnly: true, cleanModel: true, note: 'Photo-based exterior reconstruction of the whitewashed guard building and rooftop lookout, corrugated roof, ladder and adjoining dry-stone walls. Dimensions and orientation are approximate; unseen rear details are interpreted.', note_af: 'Foto-gebaseerde buitekantrekonstruksie van die witgekalkte waggebou en uitkykplatform, sinkdak, leer en aangrensende droëklipmure. Afmetings en oriëntasie is benaderd; onsigbare agterkantbesonderhede is vertolk.', sources: [['Fort Amiel Museum', 'https://newcastle.gov.za/venues/museum/']], hotspots: [] },
@@ -152,6 +156,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
     </aside>`;
   document.body.append(el);
   if (cfg.laager || cfg.exteriorOnly) for (const v of ['section', 'sun']) el.querySelector(`[data-v="${v}"]`)?.remove();
+  if (cfg.beamLabel) { const b = el.querySelector('[data-v="sun"]'); if (b) b.textContent = L(cfg, 'beamLabel'); }
   if (cfg.cleanModel) { el.querySelector('[data-v="labels"]')?.remove(); el.querySelector('.rv-list')?.setAttribute('hidden',''); el.querySelector('.rv-side')?.setAttribute('hidden',''); el.style.gridTemplateColumns = 'minmax(0, 1fr)'; }
   const stage = el.querySelector('.rv-stage'), pins = el.querySelector('.rv-pins'), list = el.querySelector('.rv-list'), info = el.querySelector('.rv-info');
   const state = { section: false, sun: false, grounds: true, labels: true, sel: null };
@@ -172,7 +177,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
   stage.prepend(renderer.domElement);
   const scene = new T.Scene();
   scene.background = new T.Color('#c9d6df'); scene.fog = new T.Fog('#c9d6df', 260, 700);
-  scene.add(new T.HemisphereLight('#eef4ff', '#6e5d42', 1.1));
+  const hemi = new T.HemisphereLight('#eef4ff', '#6e5d42', 1.1); scene.add(hemi);
   const sun = new T.DirectionalLight('#fff3dc', 2.3); sun.position.set(isVeg ? -58 : 45, 90, isVeg ? 74 : -70); sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -70, right: 70, top: 70, bottom: -70, near: 10, far: 260 }); sun.shadow.bias = -0.0004;
   scene.add(sun);
@@ -192,7 +197,8 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
   const apply = () => {
     for (const m of clipped) { m.clippingPlanes = state.section ? [cut] : null; m.needsUpdate = true; }
     parts.inside.visible = state.section; parts.beam.visible = state.sun; parts.site.visible = state.grounds; ground.visible = true;
-    sun.intensity = state.sun ? 1.2 : 2.3;
+    sun.intensity = state.sun ? (cfg.beamLabel ? .3 : 1.2) : 2.3;
+    if (cfg.beamLabel) { const dusk = state.sun; scene.background.set(dusk ? '#1d2c3e' : '#c9d6df'); scene.fog.color.set(dusk ? '#1d2c3e' : '#c9d6df'); hemi.intensity = dusk ? .35 : 1.1; }   // the lighthouse lit at dusk
     for (const b of el.querySelectorAll('[data-v][aria-pressed]')) b.setAttribute('aria-pressed', String(!!state[{ section: 'section', sun: 'sun', grounds: 'grounds', labels: 'labels' }[b.dataset.v]]));
     renderList(); need();
   };
@@ -200,7 +206,7 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
   // ---- camera and orbit (drag to turn, scroll or pinch to zoom, shift/right-drag or two fingers to move)
   const cam = new T.PerspectiveCamera(38, 1, 0.5, 2000);
   const fitVeg = Math.max(1,1.28*stage.clientHeight/Math.max(1,stage.clientWidth));
-  const home = isVeg ? {theta:.22,phi:1.14,r:42*fitVeg,target:new T.Vector3(0,4.2,0)} : id === 'site-slagtersnek-monument' ? {theta:.46,phi:1.30,r:13,target:new T.Vector3(0,2.4,0)} : id === 'site-paardekraal-monument' ? {theta:.55,phi:1.34,r:36,target:new T.Vector3(0,9.0,0)} : cfg.cleanModel ? { theta: -0.58, phi: 1.23, r: 31, target: new T.Vector3(0,3.0,0) } : cfg.exteriorOnly ? { theta: 0.72, phi: 1.47, r: 42, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
+  const home = id === 'Q7538646' ? {theta:.62,phi:1.36,r:64,target:new T.Vector3(0,15.5,0)} : isVeg ? {theta:.22,phi:1.14,r:42*fitVeg,target:new T.Vector3(0,4.2,0)} : id === 'site-slagtersnek-monument' ? {theta:.46,phi:1.30,r:13,target:new T.Vector3(0,2.4,0)} : id === 'site-paardekraal-monument' ? {theta:.55,phi:1.34,r:36,target:new T.Vector3(0,9.0,0)} : cfg.cleanModel ? { theta: -0.58, phi: 1.23, r: 31, target: new T.Vector3(0,3.0,0) } : cfg.exteriorOnly ? { theta: 0.72, phi: 1.47, r: 42, target: new T.Vector3(0, 12.4, 0) } : cfg.laager ? { theta: Math.PI + 0.62, phi: 1.0, r: 95, target: new T.Vector3(0, 1, 0) } : { theta: Math.PI + 0.62, phi: 1.2, r: 105, target: new T.Vector3(0, 17, 0) };
   const o = { theta: home.theta, phi: home.phi, r: home.r, target: home.target.clone() };
   const place = () => {
     o.phi = Math.min(Math.max(o.phi, 0.08), 1.56); o.r = Math.min(Math.max(o.r, isVeg ? 1.5 : 8), 420);
@@ -209,9 +215,9 @@ export async function openViewer(id, { lang = 'en', tr = (k, fb) => fb } = {}) {
   };
   const views = {
     statue: {theta:.08,phi:1.48,r:8.65*Math.max(1,fitVeg*.68),target:[0,9.13,0]},
-    front: isVeg ? {theta:0,phi:1.38,r:40*fitVeg,target:[0,4.7,0]} : id === 'site-slagtersnek-monument' ? {theta:0,phi:1.42,r:12,target:[0,2.4,0]} : id === 'site-paardekraal-monument' ? {theta:0,phi:1.43,r:35,target:[0,9,0]} : cfg.cleanModel ? { theta: 0, phi: 1.42, r: 24, target: [0,3.0,0] } : cfg.exteriorOnly ? { theta: 0, phi: 1.48, r: 42, target: [0,12.4,0] } : { theta: Math.PI, phi: 1.42, r: 100, target: [0, 17, 0] },
-    aerial: isVeg ? {theta:0,phi:.24,r:47*fitVeg,target:[0,1,0]} : id === 'site-slagtersnek-monument' ? {theta:.65,phi:.65,r:18,target:[0,2,0]} : id === 'site-paardekraal-monument' ? {theta:.65,phi:.65,r:47,target:[0,7,0]} : cfg.cleanModel ? { theta: -0.65, phi: 0.62, r: 38, target: [0,2.4,0] } : cfg.exteriorOnly ? { theta: 0.72, phi: 0.72, r: 48, target: [0,12.4,0] } : { theta: Math.PI + 0.7, phi: 0.55, r: 190, target: [0, 6, 0] },
-    section: { theta: Math.PI / 2 - 0.35, phi: 1.32, r: 82, target: [0, 18, 0] },
+    front: id === 'Q7538646' ? {theta:0,phi:1.45,r:62,target:[0,15.5,0]} : isVeg ? {theta:0,phi:1.38,r:40*fitVeg,target:[0,4.7,0]} : id === 'site-slagtersnek-monument' ? {theta:0,phi:1.42,r:12,target:[0,2.4,0]} : id === 'site-paardekraal-monument' ? {theta:0,phi:1.43,r:35,target:[0,9,0]} : cfg.cleanModel ? { theta: 0, phi: 1.42, r: 24, target: [0,3.0,0] } : cfg.exteriorOnly ? { theta: 0, phi: 1.48, r: 42, target: [0,12.4,0] } : { theta: Math.PI, phi: 1.42, r: 100, target: [0, 17, 0] },
+    aerial: id === 'Q7538646' ? {theta:.7,phi:.62,r:74,target:[0,8,0]} : isVeg ? {theta:0,phi:.24,r:47*fitVeg,target:[0,1,0]} : id === 'site-slagtersnek-monument' ? {theta:.65,phi:.65,r:18,target:[0,2,0]} : id === 'site-paardekraal-monument' ? {theta:.65,phi:.65,r:47,target:[0,7,0]} : cfg.cleanModel ? { theta: -0.65, phi: 0.62, r: 38, target: [0,2.4,0] } : cfg.exteriorOnly ? { theta: 0.72, phi: 0.72, r: 48, target: [0,12.4,0] } : { theta: Math.PI + 0.7, phi: 0.55, r: 190, target: [0, 6, 0] },
+    section: id === 'Q7538646' ? { theta: Math.PI / 2 - 0.3, phi: 1.3, r: 46, target: [0, 14, 0] } : { theta: Math.PI / 2 - 0.35, phi: 1.32, r: 82, target: [0, 18, 0] },
   };
   const go = (v) => { o.theta = v.theta; o.phi = v.phi; o.r = v.r; o.target.set(...v.target); place(); };
   const ptrs = new Map(); let last = null, pinch = null;

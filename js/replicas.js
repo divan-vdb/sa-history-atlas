@@ -41,17 +41,16 @@ const built = new Map();      // id → { group, matrix }
 
 // ------------------------------------------------------------------ the landmarks
 // facts: what the replica is built from, with the source the viewer can open.
-import { mapTower } from './slangkop.js';
 const lighthouseId = 'Q7538646';
 let riseStart = null;
 export const MODELS = [
   {id:vegId, lng:27.91405556, lat:-27.47766667, radius:16, from:1984+9/12,
     build:()=>vegkop(T), title:'Vegkop Monument',title_af:'Vegkop-monument',
     facts:[['Steynberg monument, 10 October 1984. The dimensions and patina are estimated from photographs.','Steynberg-monument, 10 Oktober 1984. Afmetings en patina is uit foto’s beraam.','https://epub.ub.uni-muenchen.de/75609/1/10.1515_9783110668797.pdf#page=111']]},
-  {id:lighthouseId,lng:18.31926,lat:-34.14849,radius:6,from:1919,build:()=>mapTower(T),
+  {id:lighthouseId,lng:18.31926,lat:-34.14849,radius:6,from:1919,build:()=>buildSlangkop(),
    title:'Slangkop Lighthouse',title_af:'Slangkop-vuurtoring',
-   facts:[['33 m tower, commissioned on 4 March 1919. Tilted for legibility on flat maps.',
-   'Toring van 33 m, op 4 Maart 1919 in gebruik geneem. Skuins vertoon op plat kaarte.',
+   facts:[['33 m cast-iron tower of 272 plates, commissioned on 4 March 1919. Tilted for legibility on flat maps.',
+   'Gietystertoring van 33 m uit 272 plate, op 4 Maart 1919 in gebruik geneem. Skuins vertoon op plat kaarte.',
    'https://lighthousessouthafrica.com/uploads/1/3/7/1/137110215/slangkop_point_lighthouse.pdf']]},
   {id:'site-slagtersnek-monument',lng:25.81,lat:-32.74,radius:9,from:1916+68/366,build:buildSlagtersnek,title:'Slagtersnek Monument',title_af:'Slagtersnek-monument',facts:[['Photo-based reconstruction; dimensions and position approximate.','Foto-gebaseerde rekonstruksie; afmetings en ligging benaderd.','https://www.karooheartland.com/listings/slagtersnek-monument/']]},
   { id: 'site-fort-amiel', lng: 29.9215, lat: -27.7466, radius: 18, from: 1876, build: buildFortAmiel, title: 'Fort Amiel', title_af: 'Fort Amiel', facts: [['Photo-based exterior reconstruction: dimensions and compass orientation are approximate.', 'Foto-gebaseerde buitekantrekonstruksie: afmetings en kompasoriëntasie is benaderd.', 'https://newcastle.gov.za/venues/museum/']] },
@@ -730,6 +729,7 @@ export async function buildViewerModel(id) {
   const m = MODELS.find(x => x.id === id);
   if (id === 'site-slagtersnek-monument' && m) return {T,...buildSlagtersnek({viewer:true})};
   if (id === 'site-paardekraal-monument' && m) return { T, ...buildPaardekraal({viewer:true}) };
+  if (id === lighthouseId) return { T, ...buildSlangkop({ viewer: true }) };
   if (id === 'site-fort-amiel' && m) return { T, ...buildFortAmiel({ viewer: true }) };
   if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
   if (id !== 'site-voortrekker-monument' || !m) return null;
@@ -1022,6 +1022,168 @@ function buildPaardekraal({viewer=false}={}) {
   for(let i=0;i<6;i++)B(site,trim,1.25,.18*(i+1),.38,-3.65,.09*(i+1),-1.6-i*.38);
   inside.visible=false;beam.visible=false;
   return viewer?{group:root,parts:{building,inside,site,beam}}:root;
+}
+
+// ------------------------------------------------------------------ Slangkop Lighthouse, Kommetjie
+// Rebuilt in the atlas's standard replica style, at the Paardekraal Monument's level of detail (owner, 18 Dec 2026:
+// "standardise the 3D models"). Published: a 33 m cast-iron tower of 272 plates (17 tiers of 16), 139 steps and five
+// landings, a first-order optic giving four white flashes. Other dimensions are photographic estimates, kept from the
+// earlier model; the grounds are interpretive.
+function buildSlangkop({ viewer = false } = {}) {
+  const root = new T.Group(), building = new T.Group(), site = new T.Group(), inside = new T.Group(), beam = new T.Group();
+  root.add(building, site, inside, beam); root.userData.site = site;
+  const rand = rng(1919), mat = (color, extra = {}) => new T.MeshStandardMaterial({ color, roughness: .91, ...extra });
+  const TIERS = 17, PLATES = 16, TIER_H = 1.45, Y0 = 1, Y1 = Y0 + TIERS * TIER_H, LEAN = .052;   // shaft 1 → 25.65 m
+  const R = y => 2.92 - (y - Y0) * LEAN;
+  const { sin, cos, PI } = Math;
+  // Painted cast iron: one canvas for the whole shaft, plate seams staggered by half a plate on each tier.
+  const plates = canvasTex('slangkop-plates', 1024, (g, S) => {
+    speckle(g, S, '#f3f0e6', ['#ebe6d8', '#f9f7f0', '#e2dccb', '#efeadc', '#f6f3ea'], 70000, .6, 2.2, 1919);
+    const rr = rng(272), h = S / TIERS, w = S / PLATES;
+    for (let j = 0; j < TIERS; j++) {
+      const off = (j % 2) * w / 2, y = S - (j + 1) * h;
+      for (let i = -1; i <= PLATES; i++) {
+        const x = i * w + off;
+        g.fillStyle = `rgba(118,108,88,${.02 + rr() * .05})`; g.fillRect(x + 3, y + 3, w - 6, h - 6);
+        for (let k = 0; k < 2; k++) if (rr() < .3) { g.fillStyle = 'rgba(139,96,58,.09)'; g.fillRect(x + 4 + rr() * (w - 8), y + h * .12, 1.3, h * (.25 + rr() * .55)); }
+        g.fillStyle = 'rgba(72,68,60,.5)'; g.fillRect(x, y, 2, h); g.fillStyle = 'rgba(255,255,255,.75)'; g.fillRect(x + 2, y, 1, h);
+        for (let b = 0; b < 6; b++) { g.fillStyle = 'rgba(84,78,66,.55)'; g.fillRect(x - 2, y + (b + .5) * h / 6 - 1.5, 5, 3); }
+      }
+      g.fillStyle = 'rgba(62,60,54,.55)'; g.fillRect(0, y, S, 2.5); g.fillStyle = 'rgba(255,255,255,.7)'; g.fillRect(0, y + 2.5, S, 1);
+    }
+  });
+  const concrete = canvasTex('slangkop-concrete', 256, (g, S) => speckle(g, S, '#c8ccc6', ['#b4b9b3', '#d6d9d2', '#a9aea7', '#bfc4bd'], 16000, .6, 2, 1913));
+  const paint = mat('#f5f2e9', { map: plates, roughness: .62 }), white = mat('#f3f0e6', { roughness: .66 }), shade = mat('#e3dfd2', { roughness: .7 });
+  const silver = mat('#bec9c9', { metalness: .35, roughness: .55 }), dark = mat('#24383e', { roughness: .6 }), teal = mat('#47716e', { roughness: .8 });
+  const brass = mat('#c99853', { metalness: .7, roughness: .35 }), base = mat('#cfd2cc', { map: concrete });
+  const glass = new T.MeshStandardMaterial({ color: '#62a5b4', roughness: .08, metalness: .1, transparent: true, opacity: .23, depthWrite: false, side: T.DoubleSide });
+  const pane = mat('#2b4249', { metalness: .3, roughness: .2 }), prism = new T.MeshStandardMaterial({ color: '#9fd0da', roughness: .05, metalness: .15, transparent: true, opacity: .62 });
+  const cyl = (g, ma, r0, r1, y, h, n = 64, open = false) => { const o = new T.Mesh(new T.CylinderGeometry(r1, r0, h, n, 1, open), ma); o.position.y = y + h / 2; g.add(o); return o; };
+  const ring = (g, ma, r, y, t, n = 96) => { const o = new T.Mesh(new T.TorusGeometry(r, t, 8, n), ma); o.rotation.x = PI / 2; o.position.y = y; g.add(o); return o; };
+  const B = (g, ma, w, h, d, x, y, z) => { const o = mesh(box(w, h, d), ma, x, y, z, 2); g.add(o); return o; };
+  const rod = (g, ma, a, b, r = .025) => { const A = new T.Vector3(...a), C = new T.Vector3(...b), d = C.clone().sub(A); const o = new T.Mesh(new T.CylinderGeometry(r, r, d.length(), 8), ma); o.position.copy(A).add(C).multiplyScalar(.5); o.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), d.normalize()); g.add(o); return o; };
+  const at = (a, r, y) => [sin(a) * r, y, cos(a) * r];
+  const facing = (g, a, r, y, tilt = 0) => { const q = new T.Group(); q.position.set(...at(a, r, y)); q.rotation.y = a; q.rotateX(-tilt); g.add(q); return q; };
+
+  // ---- footing: concrete plinth, painted base ring and the flared iron skirt with gussets
+  cyl(building, base, 3.51, 3.51, 0, .16); cyl(building, white, 3.42, 3.42, .16, .73); cyl(building, shade, 3.42, 2.92, .89, .16);
+  for (let i = 0; i < 40; i++) {
+    const a = i * PI / 20; if (cos(a) > .96) continue;          // none across the entrance
+    const sh = new T.Shape(); sh.moveTo(0, 0); sh.lineTo(.47, 0); sh.quadraticCurveTo(.12, .12, 0, .53); sh.closePath();
+    const gz = new T.ExtrudeGeometry(sh, { depth: .07, bevelEnabled: false, curveSegments: 6 }); gz.translate(0, 0, -.035); gz.rotateY(-PI / 2);
+    const q = facing(building, a, 2.86, .9); q.add(mesh(gz, white, 0, 0, 0, 2));
+  }
+  // ---- the shaft: 272 painted plates, their tier flanges and staggered vertical seams in relief
+  const shaft = new T.Mesh(new T.CylinderGeometry(R(Y1), R(Y0), Y1 - Y0, 128, TIERS, true), paint); shaft.position.y = (Y0 + Y1) / 2; building.add(shaft);
+  const lining = new T.Mesh(new T.CylinderGeometry(R(Y1) - .05, R(Y0) - .05, Y1 - Y0, 64, 1, true), mat('#ece7da', { side: T.BackSide, roughness: .8 })); lining.position.y = shaft.position.y; inside.add(lining);
+  for (let j = 0; j <= TIERS; j++) ring(building, shade, R(Y0 + j * TIER_H) + .015, Y0 + j * TIER_H, j === 0 || j === TIERS ? .055 : .032);
+  const ribs = new T.InstancedMesh(new T.BoxGeometry(.055, TIER_H - .06, .05), shade, TIERS * PLATES), m4 = new T.Matrix4(), qn = new T.Quaternion(), e = new T.Euler();
+  for (let j = 0, n = 0; j < TIERS; j++) for (let i = 0; i < PLATES; i++, n++) {
+    const a = (i + (j % 2) / 2) * 2 * PI / PLATES, y = Y0 + (j + .5) * TIER_H;
+    e.set(-Math.atan(LEAN), a, 0, 'YXZ'); qn.setFromEuler(e);
+    m4.compose(new T.Vector3(...at(a, R(y) + .018, y)), qn, new T.Vector3(1, 1, 1)); ribs.setMatrixAt(n, m4);
+  }
+  building.add(ribs);
+  // ---- twelve windows lighting the stair, with reveals, glazing bars, sills and hood mouldings
+  for (const [y, a] of [[4.4, -.61], [6.98, .69], [9.97, .72], [12.8, 2], [15.9, -2.4], [18.8, -.55], [20.38, .85], [22, -.49], [23.6, 2.6], [5.8, 3.2], [11.5, -1.9], [17.4, 2.9]]) {
+    const q = facing(building, a, R(y), y, Math.atan(LEAN));
+    B(q, white, .5, .76, .13, 0, 0, .02); B(q, pane, .34, .56, .02, 0, 0, .09); B(q, white, .03, .56, .025, 0, 0, .1); B(q, white, .34, .03, .025, 0, .05, .1);
+    B(q, shade, .58, .055, .17, 0, -.41, .05); B(q, white, .58, .07, .12, 0, .42, .05);
+  }
+  // ---- the entrance: doorcase, panelled door with its two lights, hood, "1914" and the stepped approach
+  B(building, white, 1.24, 2.14, .28, 0, 2.23, 2.85); B(building, dark, .96, 1.99, .09, 0, 2.18, 3);
+  for (const y of [1.68, 2.65]) { B(building, pane, .76, .79, .04, 0, y, 3.06); B(building, dark, .03, .79, .05, 0, y, 3.07); }
+  for (const y of [1.36, 2.98]) B(building, dark, .9, .05, .05, 0, y, 3.07);
+  const knob = new T.Mesh(new T.SphereGeometry(.035, 10, 8), brass); knob.position.set(.36, 2.08, 3.08); building.add(knob);
+  B(building, white, 1.43, .1, .54, 0, 3.32, 2.95); B(building, shade, 1.5, .05, .6, 0, 3.39, 2.95);
+  ['010010010010010', '111101111001111', '010110010010111', '101101111001001'].forEach((s2, i) => [...s2].forEach((v, j) => { if (+v) B(building, dark, .042, .042, .038, (i - 1.5) * .165 + (j % 3 - 1) * .04, 3.61 - Math.floor(j / 3) * .04, 2.814); }));
+  for (let i = 0; i < 8; i++) B(building, teal, 1.51, 1.2 - i * .15, .32, 0, .6 - i * .075, 3.17 + i * .31);
+  for (const x of [-.85, .85]) {
+    for (let i = 0; i < 8; i++) B(building, white, .21, 1.65 - i * .15, .32, x, .825 - i * .075, 3.17 + i * .31);
+    const rail = B(building, white, .26, .11, 2.76, x, 1.13, 4.25); rail.rotation.x = .45;
+  }
+  // ---- watch room, gallery and lantern gallery on curved consoles, with three-rail balustrades
+  cyl(building, white, 1.64, 1.64, 25.58, 1.45); cyl(building, shade, 1.64, 2.05, 27, .33);
+  for (const a of [-1.5, .5, 1.9, 3.7]) {
+    const q = facing(building, a, 1.64, 26.3); B(q, silver, .5, 1.1, .08, 0, 0, .02); B(q, dark, .36, .9, .03, 0, 0, .06); B(q, white, .58, .07, .12, 0, .6, .03);
+  }
+  for (const [y, r, inner, drop] of [[25.58, 2.33, R(Y1) - .02, .95], [27.32, 2.15, 1.62, .42]]) {
+    cyl(building, silver, r, r, y, .1, 96); ring(building, shade, r, y + .07, .03);
+    for (let i = 0; i < 24; i++) {
+      const a = i * PI / 12, q = facing(building, a, 0, 0);
+      const sh = new T.Shape(); sh.moveTo(inner, y - drop); sh.lineTo(inner, y); sh.lineTo(r - .05, y); sh.quadraticCurveTo(r - .15, y - drop * .35, inner + .12, y - drop);
+      sh.closePath(); const gz = new T.ExtrudeGeometry(sh, { depth: .06, bevelEnabled: false, curveSegments: 8 }); gz.translate(0, 0, -.03); gz.rotateY(-PI / 2);
+      q.add(new T.Mesh(gz, white));
+      rod(building, silver, at(a, r - .03, y + .1), at(a, r - .03, y + 1.13), .022);
+      const k = new T.Mesh(new T.SphereGeometry(.035, 8, 6), silver); k.position.set(...at(a, r - .03, y + 1.15)); building.add(k);
+    }
+    for (const h of [.34, .66, 1.02]) ring(building, dark, r - .03, y + .1 + h, .018);
+  }
+  // ---- the lantern: glazing in sixteen panes, astragals, bands, and the outside ladder
+  cyl(building, glass, 1.78, 1.78, 27.42, 2.63, 16, true);
+  for (let i = 0; i < 16; i++) { const a = (i + .5) * PI / 8; rod(building, silver, at(a, 1.79, 27.42), at(a, 1.79, 30.05), .035); }
+  for (const y of [27.47, 28.78, 30.04]) ring(building, white, 1.79, y, .04);
+  for (const x of [-.17, .17]) rod(building, mat('#92684c', { metalness: .4, roughness: .5 }), [x, 27.4, -1.86], [x, 30.24, -1.86], .022);
+  for (let i = 0; i < 11; i++) B(building, silver, .38, .03, .04, 0, 27.55 + i * .24, -1.86);
+  // ---- the first-order optic on its pedestal: 31 prism rings in brass frames around the lamp
+  cyl(building, dark, .67, .67, 27.42, .26); cyl(building, brass, .39, .39, 27.68, .49); cyl(building, dark, .82, .82, 28.1, .11);
+  const lamp = new T.MeshStandardMaterial({ color: '#ffe7ac', emissive: '#ffd77a', emissiveIntensity: .25, roughness: .4 });
+  cyl(building, lamp, .29, .29, 28.21, 1.3, 24);
+  for (let i = 0; i < 31; i++) ring(building, i % 5 ? prism : brass, .81 - .0011 * (i - 15) ** 2, 28.23 + i * .045, .026, 64);
+  for (let i = 0; i < 8; i++) { const a = i * PI / 4; rod(building, brass, at(a, .83, 28.17), at(a, .83, 29.62), .028); }
+  cyl(building, brass, .79, .79, 29.62, .1);
+  // ---- roof: dome, ventilator, cowl, finial and wind vane
+  cyl(building, silver, 1.93, 1.93, 30.05, .1, 96);
+  const dome = new T.Mesh(new T.SphereGeometry(1.88, 64, 24, 0, PI * 2, 0, PI / 2), white); dome.scale.y = .8; dome.position.y = 30.15; building.add(dome);
+  for (let i = 0; i < 16; i++) { const a = i * PI / 8; const rib = new T.Mesh(new T.TorusGeometry(1.885, .02, 6, 24, PI / 2), shade); rib.scale.y = .8; rib.position.y = 30.15; rib.rotation.set(0, a, 0); building.add(rib); }
+  cyl(building, white, .72, .72, 31.47, .46, 48); ring(building, silver, .72, 31.91, .046); cyl(building, white, .79, .13, 31.94, .25, 48);
+  for (let i = 0; i < 12; i++) { const a = i * PI / 6; B(facing(building, a, .73, 31.7), dark, .1, .22, .02, 0, 0, 0); }
+  rod(building, dark, [0, 32.16, 0], [0, 33, 0], .035); B(building, silver, 1.34, .044, .044, 0, 32.65, 0); B(building, silver, .43, .27, .043, .48, 32.65, 0);
+  const ball = new T.Mesh(new T.SphereGeometry(.09, 12, 8), brass); ball.position.y = 33.02; building.add(ball);
+
+  // ---- inside (seen with "Cut away"): the spiral stair of 139 steps round a newel, with five landings
+  const STEPS = 139, PER_TURN = 15, landingsAt = new Set([24, 48, 72, 96, 120]);
+  const rise = (25.2 - Y0) / (STEPS + landingsAt.size);
+  const steps = new T.InstancedMesh(new T.BoxGeometry(1, .05, .42), mat('#8f9b9c', { metalness: .3, roughness: .6 }), STEPS);
+  cyl(inside, mat('#8a9697', { metalness: .3, roughness: .55 }), .12, .12, Y0, 25.4 - Y0, 16);
+  let y = Y0 + rise, a = 0;
+  const rail = [];
+  for (let i = 0; i < STEPS; i++) {
+    if (landingsAt.has(i)) {
+      const land = new T.Mesh(new T.CylinderGeometry(R(y) - .07, R(y) - .07, .06, 48), mat('#6b7779', { metalness: .35, roughness: .6 })); land.position.y = y; inside.add(land);
+      y += rise;
+    }
+    const len = R(y) - .2;
+    e.set(0, a, 0); qn.setFromEuler(e); m4.compose(new T.Vector3(sin(a + PI / 2) * (len / 2 + .12), y, cos(a + PI / 2) * (len / 2 + .12)), qn, new T.Vector3(len, 1, 1));
+    steps.setMatrixAt(i, m4); rail.push(new T.Vector3(...at(a + PI / 2, len * .55 + .1, y + .9)));
+    y += rise; a += 2 * PI / PER_TURN;
+  }
+  inside.add(steps);
+  inside.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(rail), 600, .02, 6), mat('#2e3335', { metalness: .5, roughness: .45 })));
+
+  // ---- the light (the viewer's "Light on"): the lamp glows and the optic's four panels throw four beams
+  const glow = new T.Mesh(new T.SphereGeometry(.42, 24, 16), new T.MeshBasicMaterial({ color: '#fff3c4' })); glow.position.y = 28.9; beam.add(glow);
+  for (let i = 0; i < 4; i++) {
+    const cone = new T.Mesh(new T.ConeGeometry(2.4, 46, 32, 1, true), new T.MeshBasicMaterial({ color: '#fff6d8', transparent: true, opacity: .11, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide }));
+    cone.geometry.translate(0, -23, 0); cone.position.y = 28.9; cone.rotation.set(PI / 2, 0, 0); cone.rotateOnWorldAxis(new T.Vector3(0, 1, 0), .35 + i * PI / 2); beam.add(cone);
+  }
+
+  // ---- grounds (interpretive): fynbos and sand, Kommetjie granite boulders, a low whitewashed wall and the path
+  const veld = mat('#9c9a72', { map: canvasTex('slangkop-fynbos', 256, (g, S) => speckle(g, S, '#a8a47a', ['#7f8a5c', '#c2b78c', '#8f9467', '#b8ad86', '#6f7a52'], 16000, .7, 2.4, 34)) });
+  B(site, veld, 44, .11, 40, 0, -.055, 0);
+  B(site, mat('#d8d2bf', { map: concrete }), 1.6, .06, 10, 0, .03, 9.6);
+  const granite = ['#8f8a84', '#a39d95', '#77726c', '#b3ada4', '#6c6761'].map(c => mat(c)), rockGeo = new T.DodecahedronGeometry(1, 1);
+  for (let i = 0; i < 90; i++) {
+    const ang = PI * .55 + rand() * PI * 1.6, r = 7.5 + rand() * 12, s2 = .25 + rand() * (r > 13 ? 1.4 : .7);
+    const o = new T.Mesh(rockGeo, granite[Math.floor(rand() * granite.length)]); o.position.set(sin(ang) * r, s2 * .25, cos(ang) * r);
+    o.scale.set(s2 * (1 + rand() * .6), s2 * (.45 + rand() * .3), s2 * (.8 + rand() * .4)); o.rotation.set(rand() * 3, rand() * 6, rand() * 2); site.add(o);
+  }
+  for (let i = 0; i < 28; i++) {
+    const a2 = i * PI / 14 + PI / 28; if (cos(a2) > .985) continue;
+    const q = facing(site, a2, 7.2, 0); B(q, white, 1.55, .62, .3, 0, .31, 0); B(q, shade, 1.6, .06, .36, 0, .65, 0);
+  }
+  inside.visible = false; beam.visible = false;
+  return viewer ? { group: root, parts: { building, inside, site, beam } } : root;
 }
 
 // ------------------------------------------------------------------ Danie Theron Gedenksuil

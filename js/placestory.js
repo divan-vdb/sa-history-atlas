@@ -99,7 +99,12 @@ export function renderPlaceStory(s, h) {
   }
   if (s.people?.length) out.push(`<p class="ps-people"><span class="fb-k">${esc(t('place_story.people'))}</span> ${s.people.map(linkTo).join(' · ')}</p>`);
   if (s.visit) out.push(box(esc(t('place_story.visit')), 0, `<p class="ps-text">${esc(L(s.visit, 'text'))}${links(s.visit.links)}${refs(s.visit.refs)}</p>`));
-  if (s.replica) out.push(`<div class="replica-cta"><a class="btn btn-replica" href="./${esc(s.replica.url)}#${af ? 'af' : 'en'}" target="_blank" rel="noopener"><span class="rc-badge">3D</span> ${esc(t('place_story.replica'))} ↗</a></div>${s.replica.note ? `<p class="status-note">${esc(L(s.replica, 'note'))}</p>` : ''}`);
+  if (s.replica) {
+    const btn = s.replica.viewer
+      ? `<button type="button" class="btn btn-replica" data-viewer="${esc(s.replica.viewer)}"><span class="rc-badge">3D</span> ${esc(t('place_story.replica'))}</button>`
+      : `<a class="btn btn-replica" href="./${esc(s.replica.url)}#${af ? 'af' : 'en'}" target="_blank" rel="noopener"><span class="rc-badge">3D</span> ${esc(t('place_story.replica'))} ↗</a>`;
+    out.push(`<div class="replica-cta">${btn}</div>${s.replica.note ? `<p class="status-note">${esc(L(s.replica, 'note'))}</p>` : ''}`);
+  }
   if (s.refs?.length) out.push(`<p class="wiki-credit">${esc(t('place_story.sources'))}: ${refs(s.refs).replace(/^<br>/, '')}</p>`);
   return `<section class="place-story" data-story-id="${esc(s.id)}">${out.join('\n')}</section>`;
 }

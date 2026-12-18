@@ -31,6 +31,8 @@ export function initPanels(panelEl, context) {
     if (tg) { tg.closest('.inv-card')?.classList.toggle('open'); return; }
     const a = e.target.closest('[data-open]');
     if (a) { e.preventDefault(); ctx.onOpen(a.dataset.open); return; }
+    const vw = e.target.closest('[data-viewer]');
+    if (vw) { e.preventDefault(); ctx.onViewer?.(vw.dataset.viewer); return; }
     const x = e.target.closest('[data-link]');
     if (x) { e.preventDefault(); ctx.onLink?.(x.dataset.link); return; }
     const nv = e.target.closest('[data-nav]');

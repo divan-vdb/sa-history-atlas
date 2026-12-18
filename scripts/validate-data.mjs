@@ -370,7 +370,7 @@ if (existsSync(join(DATA, 'place-stories.json'))) {
       if (x.year != null && !Number.isInteger(x.year)) err(wl, 'year must be a whole number');
     }
     if (st.visit) { checkPair(`${w}/visit`, st.visit, 'text', 400); sourced(`${w}/visit`, st.visit, st); }
-    if (st.replica) { if (!existsSync(join(ROOT, st.replica.url ?? ''))) err(`${w}/replica`, `${st.replica.url} not found`); if (st.replica.note || st.replica.note_af) checkPair(`${w}/replica`, st.replica, 'note', 300); }
+    if (st.replica) { if (st.replica.viewer) { if (!/^[A-Za-z0-9-]+$/.test(st.replica.viewer)) err(`${w}/replica`, 'viewer must be a 3D viewer id'); } else if (!existsSync(join(ROOT, st.replica.url ?? ''))) err(`${w}/replica`, `${st.replica.url} not found`); if (st.replica.note || st.replica.note_af) checkPair(`${w}/replica`, st.replica, 'note', 300); }
     for (const id of st.people ?? []) if (byId.get(id)?.kind !== 'person') err(w, `people: ${id} is not a person record`);
   }
 }
