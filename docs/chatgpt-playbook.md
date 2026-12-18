@@ -150,9 +150,10 @@ Then:
 
 ```
 Repository divan-vdb/sa-history-atlas. Check pull request "<title>" (batch <id>) against
-docs/place-story-format.md (or docs/person-card-format.md). For every story or card:
-open each cited page and confirm it supports the text; check dates, places, the Afrikaans,
-the 400-character limit and that nothing is copied from Wikipedia. Do not rewrite style.
+docs/place-story-format.md (or docs/person-card-format.md, or docs/model-specs.md). For every
+story, card or spec: open each cited page and confirm it supports the text, dates, sizes and
+position; check the Afrikaans, the 400-character limit and that nothing is copied from
+Wikipedia. Do not rewrite style.
 Comment on the pull request with a list: item, problem, the source that shows it, the fix.
 Change nothing else.
 ```
