@@ -1,0 +1,1 @@
+  retry 1: HTTP Error 500: Internal Server Error; waiting 10s
