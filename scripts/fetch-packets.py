@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 QUEUE = ROOT / 'docs/queue/batches.json'
 OUT = ROOT / 'docs/queue/packets'
 UA = 'SA-History-Atlas/1.0 (https://github.com/divan-vdb/sa-history-atlas; fact sheets for editors)'
-LANGS = 'en|af|zu|xh|st|tn|nso|ss|ve|ts|nr|pt|nl|de'
+LANGS = 'en|af|zu|xh|st|tn|nso|ss|ve|ts|pt|nl|de'
 SA_WORDS = re.compile(r'South Africa|Cape (Colony|Town|of Good Hope)|\bthe Cape\b|Natal|Transvaal|Orange Free State|Orange River|Johannesburg|Pretoria|Durban|'
                       r'Bloemfontein|Kimberley|Port Elizabeth|Gqeberha|East London|Pietermaritzburg|Boer|Zulu|Xhosa|apartheid|Soweto|Basutoland|Lesotho|'
                       r'Swaziland|Eswatini|Witwatersrand|Rand\b|Robben Island|Stellenbosch|Grahamstown|Makhanda|Ladysmith|Mafeking|Mahikeng|Kruger', re.I)
@@ -49,8 +49,12 @@ def entities(ids, props='labels|descriptions|aliases|claims|sitelinks', langs=LA
     out = {}
     ids = [i for i in dict.fromkeys(ids) if re.fullmatch(r'Q\d+', i or '')]
     for k in range(0, len(ids), 50):
-        d = get('https://www.wikidata.org/w/api.php', {'action': 'wbgetentities', 'ids': '|'.join(ids[k:k + 50]), 'props': props,
-                                                        'languages': langs, 'format': 'json', 'maxlag': 5})
+        params = {'action': 'wbgetentities', 'ids': '|'.join(ids[k:k + 50]), 'props': props, 'languages': langs, 'format': 'json', 'maxlag': 5}
+        d = get('https://www.wikidata.org/w/api.php', params)
+        if 'error' in d or not d.get('entities'):      # say why, then try once more with English and Afrikaans only
+            print('  wikidata:', json.dumps(d.get('error', d))[:300], file=sys.stderr)
+            d = get('https://www.wikidata.org/w/api.php', {**params, 'languages': 'en|af'})
+            if 'error' in d: print('  wikidata again:', json.dumps(d['error'])[:300], file=sys.stderr)
         out.update(d.get('entities', {})); time.sleep(0.5)
     return out
 
@@ -242,6 +246,8 @@ def build(batch, ctx):
     items = batch['items']
     print(batch['id'], len(items), 'items')
     body = place_packets(items, ctx) if batch['kind'] == 'places' else person_packets(items, ctx)
+    if items and not any(x.get('wikidata') for x in body):
+        sys.exit(f"{batch['id']}: Wikidata returned nothing for any item; not writing an empty fact sheet")
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {'batch': batch['id'], 'kind': batch['kind'], 'made': time.strftime('%Y-%m-%d'),
            'read_first': 'docs/chatgpt-playbook.md and docs/place-story-format.md. Wikipedia text is research notes (CC BY-SA): write original text; never copy.',
