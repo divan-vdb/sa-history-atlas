@@ -1,0 +1,2534 @@
+{
+ "batch": "models-015",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q7161012",
+   "spec_id": "Q7161012",
+   "name": "Peka Bridge",
+   "name_af": "Pekabrug",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.734,
+    "lat": -28.944
+   },
+   "atlas": {
+    "card_text": "\nPeka Bridge is a border post located between South Africa and Lesotho.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7161012",
+    "url": "https://www.wikidata.org/wiki/Q7161012",
+    "labels": {
+     "en": "Peka Bridge",
+     "af": "Pekabrug"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -28.944,
+     "lng": 27.734
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Peka Bridge",
+     "url": "https://en.wikipedia.org/wiki/Peka_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Peka Bridge is a border post located between South Africa and Lesotho.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Pekabrug",
+     "url": "https://af.wikipedia.org/wiki/Pekabrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pekabrug is 'n grenspos geleë tussen Suid-Afrika en Lesotho.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7913635",
+   "spec_id": "Q7913635",
+   "name": "Van Rooyen's Gate",
+   "name_af": "Van Rooyenshek",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.10834,
+    "lat": -29.7563
+   },
+   "atlas": {
+    "card_text": "\nVan Rooyen's Gate is a Border Post located between South Africa and Lesotho, currently in Lesotho.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7913635",
+    "url": "https://www.wikidata.org/wiki/Q7913635",
+    "labels": {
+     "en": "Van Rooyen's Gate",
+     "af": "Van Rooyenshek"
+    },
+    "description": "South African border post",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -29.7563,
+     "lng": 27.10834
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Van Rooyen's Gate",
+     "url": "https://en.wikipedia.org/wiki/Van_Rooyen%27s_Gate",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Van Rooyen's Gate is a Border Post located between South Africa and Lesotho, currently in Lesotho.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Van Rooyenshek",
+     "url": "https://af.wikipedia.org/wiki/Van_Rooyenshek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Van Rooyenshek is 'n grenspos geleë tussen Suid-Afrika en Lesotho. Die R702-streeksroete verbind die grenspos met onder andere die R26-provinsiale pad.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13035096",
+   "spec_id": "Q13035096",
+   "name": "Josefsdal",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.1183,
+    "lat": -25.9434
+   },
+   "atlas": {
+    "card_text": "\nJosefsdal is a border crossing between South Africa and Eswatini on the R40 road in Mpumalanga. The Eswatini side of the border post is known as Bulembu. The border is open between 08:00 and 16:00.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035096",
+    "url": "https://www.wikidata.org/wiki/Q13035096",
+    "labels": {
+     "af": "Josefsdal",
+     "en": "Josefsdal"
+    },
+    "description": "border crossing between South Africa and Eswatini",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -25.9434,
+     "lng": 31.1183
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Josefsdal",
+     "url": "https://en.wikipedia.org/wiki/Josefsdal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Josefsdal  is a border crossing between South Africa and Eswatini on the R40 road in Mpumalanga. The Eswatini side of the border post is known as Bulembu. The border is open between 08:00 and 16:00.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Josefsdal",
+     "url": "https://af.wikipedia.org/wiki/Josefsdal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Josefsdal is 'n grenspos in Mpumalanga tussen Suid-Afrika en Eswatini. Die naaste dorp is Barberton en is verbind met die R40 hoofpad vanaf die grenspos.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20858945",
+   "spec_id": "Q20858945",
+   "name": "Waverley, Mpumalanga",
+   "name_af": "Waverley",
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.8885,
+    "lat": -26.3275
+   },
+   "atlas": {
+    "card_text": "\nWaverley in Mpumalanga is a small border crossing between South Africa and Eswatini. The Eswatini side of the border post is known as Lundzi. The border is open between 08:00 and 16:00.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20858945",
+    "url": "https://www.wikidata.org/wiki/Q20858945",
+    "labels": {
+     "en": "Waverley",
+     "af": "Waverley"
+    },
+    "description": "small border crossing between South Africa and Swaziland",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -26.3275,
+     "lng": 30.8885
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Waverley, Mpumalanga",
+     "url": "https://en.wikipedia.org/wiki/Waverley%2C_Mpumalanga",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Waverley in Mpumalanga is a small border crossing between South Africa and Eswatini. The Eswatini side of the border post is known as Lundzi. The border is open between 08:00 and 16:00.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Waverley, Mpumalanga",
+     "url": "https://af.wikipedia.org/wiki/Waverley%2C_Mpumalanga",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Waverley is 'n klein grenspos in Mpumalanga tussen Suid-Afrika en Eswatini.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7374895",
+   "spec_id": "Q7374895",
+   "name": "Royal Swazi Spa",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.16961,
+    "lat": -26.40772
+   },
+   "atlas": {
+    "card_text": "The Royal Swazi Spa is a major entertainment complex in the Ezulwini Valley of Eswatini. Founded in 1965, the complex is located 4 hours from Johannesburg by road. It is home to a casino, a par-72 golf course, and a spa. The hotel features 149 rooms and is known for its luxurious accommodation. Business Insights called the Royal Swazi Sun Hotel the flagship of Sun International's four hotels in the area.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7374895",
+    "url": "https://www.wikidata.org/wiki/Q7374895",
+    "labels": {
+     "en": "Royal Swazi Sun Hotel"
+    },
+    "description": "building in Eswatini",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -26.407722,
+     "lng": 31.169611
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1965-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Royalswazisungolf.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Royalswazisungolf.JPG/960px-Royalswazisungolf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Royalswazisungolf.JPG",
+     "credit": "bobrayner",
+     "licence": "Public domain",
+     "date": "",
+     "description": "golf at the royal swazi sun, on a misty day"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Royal Swazi Spa",
+     "url": "https://en.wikipedia.org/wiki/Royal_Swazi_Spa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Royal Swazi Spa is a major entertainment complex in the Ezulwini Valley of Eswatini. Founded in 1965, the complex is located 4 hours from Johannesburg by road. It is home to a casino, a par-72 golf course, and a spa. The hotel features 149 rooms and is known for its luxurious accommodation. Business Insights called the Royal Swazi Sun Hotel the flagship of Sun International's four hotels in the area.\nIt opened in 1965, three years prior to Swaziland's independence. It was the first casino-hotel in the region. It was important as a major resort in the area that did not adhere to the \nApartheid policies of South Africa. The casino is considered an important part of the country's foreign exchange and serves 250,000 people a year, primarily from neighboring South Africa and Mozambique as well as Italy, Switzerland and France.\nThe golf course has hosted many professional tournaments, and is the venue for two current Sunshine Tour events, the Royal Swazi Sun Open and the Lombard Insurance Classic.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q62640323",
+   "spec_id": "Q62640323",
+   "name": "Colley Wobbles Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.57836,
+    "lat": -32.01145
+   },
+   "atlas": {
+    "card_text": "The Colley Wobbles Power Station is a hydroelectric power facility located approximately 30 km east of Dutywa in the Amathole District Municipality of the Eastern Cape of South Africa. Water is drawn from behind a dam on the Mbhashe River and diverted through a penstock to the Colley Wobbles Power Station. The power station discharges into the Mbhashe River.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q62640323",
+    "url": "https://www.wikidata.org/wiki/Q62640323",
+    "labels": {
+     "en": "Colley Wobbles Power Station"
+    },
+    "description": "dam in Amathole District Municipality, Eastern Cape",
+    "instance_of": [
+     "hydroelectric power station"
+    ],
+    "coordinates": {
+     "lat": -32.0114546,
+     "lng": 28.5783604
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Colley Wobbles Power Station",
+     "url": "https://en.wikipedia.org/wiki/Colley_Wobbles_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Colley Wobbles Power Station is a hydroelectric power facility located approximately 30 km east of Dutywa in the Amathole District Municipality of the Eastern Cape of South Africa. Water is drawn from behind a dam on the Mbhashe River and diverted through a penstock to the Colley Wobbles Power Station. The power station discharges into the Mbhashe River.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7269956",
+   "spec_id": "Q7269956",
+   "name": "Queen's College Boys' High School",
+   "name_af": "Queen’s College",
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.87686,
+    "lat": -31.88922
+   },
+   "atlas": {
+    "card_text": "Queen's College Boys' High School, more commonly referred to as Queen's College, is a public English medium high school for boys situated in the town of Komani in the Eastern Cape province of South Africa. Established in 1858 first as Prospect House Academy, it is the oldest school in the Border region and among the 100 oldest schools in South Africa. The college is associated with Queen's College Boys' Primary School, which was established on 15 November 1957, a year before the high school marked 100 years of existence.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7269956",
+    "url": "https://www.wikidata.org/wiki/Q7269956",
+    "labels": {
+     "en": "Queen's College",
+     "af": "Queen's College"
+    },
+    "description": "College in Eastern Cape, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -31.88922222,
+     "lng": 26.87686389
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1858-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Queenstown"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Queen's College Boys' High School",
+     "url": "https://en.wikipedia.org/wiki/Queen%27s_College_Boys%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Queen's College Boys' High School, more commonly referred to as Queen's College (or simply QC), is a public English medium high school for boys situated in the town of Komani in the Eastern Cape province of South Africa. Established in 1858 first as Prospect House Academy, it is the oldest school in the Border region and among the 100 oldest schools in South Africa.  The college is associated with Queen's College Boys' Primary School, which was established on 15 November 1957, a year before the high school marked 100 years of existence.",
+     "sections": {
+      "History": "Queen's College started as Prospect House Academy when Mr C.E Ham first opened the doors to his school on 21 April 1858 at 6 Shepstone Street in Queenstown. The school was situated in an outbuilding on the property and consisted of a single room with a mud floor and holes in the wall for ventilation. The enrollment had reached 30 boys by 1859 and was also known as the Queenstown District School. It was in receipt of a government grant of £50, backdated to the initial opening of the school. From inception the school offered boarding facilities, in the home of Mr Ham, conveniently situated directly across the road from the schoolhouse.\nIn 1864, a dispute regarding financial support for the school by the district council, led to the abrupt closure of the school by Mr Ham and he ceased teaching in order to open a general store in the town. Boys returning from their holiday in July 1864 discovered that their school house had been let to another tenant and their schoolmaster had become a haberdasher. Public concern was such that a committee was formed, which decides that St Michael's Grammar School should assume the mantle of Prospect House Academy by accepting the status of a government-aided school. The resulting amalgamated school becomes the Public School for Boys and classes are held in a billiard hall.\nIt was only in 1910 that the school was renamed Queen's College."
+     }
+    },
+    "af": {
+     "title": "Queen’s College",
+     "url": "https://af.wikipedia.org/wiki/Queen%E2%80%99s_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Queen's College is 'n staatskool vir seuns op Queenstown in die Oos-Kaap. Die skool het sy oorsprong met die stigting in 1855 van die eerste skool op Queenstown gehad. Die skool het in 1869 saamgesmelt met 'n privaat skool wat twee jaar vantevore gestig is. Meisies is die eerste keer in 1875 tot die Boy's Public School toegelaat en die naam is in 1880 gewysig tot Queenstown High Skool. In 1887 word die Boy's High School opnuut gestig en die ou skool word terselfdertyd die Girls' High School. Die seunskool se gebou is in Julie 1898 amptelik geopen deur sir Thomas Muir. In 1902 smelt dit saam met die Wesleyaanse skool. Die huidige naam, Queen's College Boys' High School, is eers in 1925 aanvaar.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q14245569",
+   "spec_id": "Q14245569",
+   "name": "Telle Bridge",
+   "name_af": "Telebrug",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.5658,
+    "lat": -30.4303
+   },
+   "atlas": {
+    "card_text": "\nTelle Bridge, also spelled as Tele Bridge, is a border post located between South Africa and Lesotho.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q14245569",
+    "url": "https://www.wikidata.org/wiki/Q14245569",
+    "labels": {
+     "en": "Telle Bridge",
+     "af": "Telebrug"
+    },
+    "description": "bridge and border checkpoint on the Lesotho-South Africa border",
+    "instance_of": [
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -30.4303,
+     "lng": 27.5658
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Telle Bridge",
+     "url": "https://en.wikipedia.org/wiki/Telle_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Telle Bridge, also spelled as Tele Bridge, is a border post located between South Africa and Lesotho.\nThe actual steel motorbridge spans the Telle River, a tributary of the Orange River that flows across half of South Africa.\nThe anti-apartheid South African journalist and editor of the Daily Dispatch, Donald Woods entered Lesotho through the Telle Bridge disguised as a priest, as he was fleeing from  South Africa on New Year's Eve, 1977, which was depicted in the 1987 film Cry Freedom.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Telebrug",
+     "url": "https://af.wikipedia.org/wiki/Telebrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Telebrug of Tellebrug is 'n grenspos tussen Suid-Afrika en Lesotho, geleë in die Oos-Kaap.\nDie motorbrug kruis die Telerivier, 'n sytak van die magtige Oranjerivier wat deur Suid-Afrika vloei. Die grenspos word verbind met die Suid-Afrikaanse padnetwerk met die R393-streekroete.\nDie anti-apartheid Suid-Afrikaanse joernalis en redakteur van die Daily Dispatch, Donald Woods, het Lesotho deur die Telebrug vermom as 'n priester binnegekom terwyl hy op Oujaarsaand 1977 uit Suid-Afrika gevlug het, wat in die 1987-film Cry Freedom uitgebeeld is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6413768",
+   "spec_id": "Q6413768",
+   "name": "Kingswood College (South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.53111,
+    "lat": -33.30389
+   },
+   "atlas": {
+    "card_text": "Kingswood College is an independent, co-educational Methodist school in Makhanda,. Founded in 1894 by Clifford Witheridge Dold, William Burnett Stocks and Richard Restall Stocks, Kingswood caters for boys and girls from Grade 0000 to Grade 13 from all over the world.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6413768",
+    "url": "https://www.wikidata.org/wiki/Q6413768",
+    "labels": {
+     "en": "Kingswood College"
+    },
+    "description": "school in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -33.30388889,
+     "lng": 26.53111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1894-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kingswood College (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/Kingswood_College_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kingswood College is an independent, co-educational Methodist school in Makhanda, (formerly Grahamstown). Founded in 1894 by Clifford Witheridge Dold, William Burnett Stocks and Richard Restall Stocks, Kingswood caters for boys and girls from Grade 0000 to Grade 13 (Bridging Year) from all over the world.\nAt Kingswood College, the National Senior Certificate examination is administered by the Independent Examinations Board.",
+     "sections": {
+      "History": "Kingswood College was founded in March 1894 by Clifford Witheridge Dold, William Burnett Stocks and Richard Restall Stocks, who considered that there was a need for a school for boys on the same lines of the local Wesleyan High School for Girls. The foresight of the four visionaries initially led to the establishment of the Wesleyan Collegiate School for Boys, which subsequently became Kingswood College. The first Trust Deed formalising the establishment of Kingswood College was notarially executed by Lorimer Dold on 20 August 1895.\nThe College was based on the British Public School model and until 1972 was a boys only school, becoming co-educational in 1973, when the first girls were enrolled, and fully co-educational by 1975.\nThe school is closely associated with Kingswood School, in Bath, England. As a Methodist School, it has close ties with St Stithians and Kearsney College."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13036108",
+   "spec_id": "Q13036108",
+   "name": "Observatory Theatre",
+   "name_af": "Sterrewagteater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.23611,
+    "lat": -29.09667
+   },
+   "atlas": {
+    "card_text": "The Observatory Theatre (Afrikaans:Sterrewagteater) is an observatory in the neighborhood of Naval Hill, Bloemfontein, South Africa, where Sukovs founded a theater in 1978.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13036108",
+    "url": "https://www.wikidata.org/wiki/Q13036108",
+    "labels": {
+     "af": "Sterrewagteater",
+     "en": "Observatory Theatre"
+    },
+    "description": null,
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -29.096666666666668,
+     "lng": 26.23611111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1979",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mangaung Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Observatory Theatre",
+     "url": "https://en.wikipedia.org/wiki/Observatory_Theatre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Observatory Theatre (Afrikaans:Sterrewagteater) is an observatory in the neighborhood of Naval Hill, Bloemfontein, South Africa, where Sukovs founded a theater in 1978.",
+     "sections": {
+      "History": "The Lamont–Hussey Observatory was founded in 1928 and was owned by the University of Michigan. The site was later taken over by the University of the Free State. In 1971, it ceased to be used, and in 1972, it was closed. Since the University no longer needed the building, the municipality of Bloemfontein took over the site and it remained empty for a few years.\nIn 1978, the municipality made the space available to Sukovs for experimental theatre. The crescent-shaped venue seated 119. It opened in 1979 with the Sukovs production of Die Huigelaar, an Afrikaans translation of Molière's Tartuffe, under the direction of Jannie Gildenhuys. In 1997, the Free State Ensemble took over the theatre and renovated it.\nThe theatre has fallen into disuse, and was last used for a performance in 2006.\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Sterrewagteater",
+     "url": "https://af.wikipedia.org/wiki/Sterrewagteater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Sterrewagteater is ’n sterrewag op Naval Hill in Bloemfontein wat in 1978 deur Sukovs in ’n teater omskep is.",
+     "sections": {
+      "Geskiedenis": "Die Lamont-Hussey-sterrewag is in 1928 voltooi en het aan die Universiteit van Michigan behoort. Die bestuur daarvan is later deur die Universiteit van die Vrystaat oorgeneem. Teen 1971 is dit egter nie meer gebruik nie en in 1972 is dit gesluit. Aangesien die Universiteit van Michigan nie meer die gebou kon gebruik nie, het hulle dit aan die Bloemfonteinse munisipaliteit geskenk en dit het daarna ’n paar jaar lank leeg gestaan. \nIn 1978 het die munisipaliteit dit aan Sukovs beskikbaar gestel om vir eksperimentele teater te gebruik en hulle het die gebou in 'n teater omskep. Dit is heeltemal rond met ’n halfmaanvormige verhoog en 119 sitplekke. Dit het in 1979 geopen met ’n Sukovs-produksie van Die Huigelaar, ’n Afrikaanse vertaling van Molière se Tartuffe,  onder spelleiding van Jannie Gildenhuys. In 1997 het die Vrystaat-ensemble die bedryf van die teater oorgeneem en dit opgeknap.\nDie teater het intussen in onbruik geraak. Dit is in 2006 laas gebruik.\n\n\n== Verwysings =="
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q25212617",
+   "spec_id": "Q25212617",
+   "name": "Carlton Hotel (Johannesburg)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04639,
+    "lat": -26.20611
+   },
+   "atlas": {
+    "card_text": "The Carlton Hotel is a historic hotel in the Central Business District of Johannesburg, South Africa. It opened in 1972 as part of the enormous Carlton Centre complex, and has been closed since 1998. Its closure has been attributed to the decay of the Central Business District, resulting in a severe crime wave and the flight of the city's corporate offices north to areas like Sandton and Rosebank. This created a plethora of vacant rooms that were unable to be filled. The main hotel tower was closed in December 1997.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25212617",
+    "url": "https://www.wikidata.org/wiki/Q25212617",
+    "labels": {
+     "en": "Carlton Hotel"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -26.20611111,
+     "lng": 28.04638889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Gordon Bunshaft"
+    ],
+    "commemorates": [],
+    "inception": "1906-01-01",
+    "opened": "1972-10-01",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "The Carlton Hotel 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/The_Carlton_Hotel_1.jpg/960px-The_Carlton_Hotel_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Carlton_Hotel_1.jpg",
+     "credit": "Thuvack",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-24 12:36:44",
+     "description": "Linked to the Carlton centre, the Carlton Hotel has always been a symbol of Johannesburg's luxury accommodation. Renowned for hosting nelson Mandela inauguration dinner, Sadly closed now... it remains an icon."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Carlton Hotel (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Carlton_Hotel_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Carlton Hotel is a historic hotel in the Central Business District of Johannesburg, South Africa. It opened in 1972 as part of the enormous Carlton Centre complex, and has been closed since 1998. Its closure has been attributed to the decay of the Central Business District, resulting in a severe crime wave and the flight of the city's corporate offices north to areas like Sandton and Rosebank. This created a plethora of vacant rooms that were unable to be filled. The main hotel tower was closed in December 1997.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q51884242",
+   "spec_id": "Q51884242",
+   "name": "Doornfontein Synagogue",
+   "name_af": "Doornfontein-sinagoge",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05821,
+    "lat": -26.19404
+   },
+   "atlas": {
+    "card_text": "The Doornfontein Synagogue or Lions Synagogue is an Orthodox Jewish congregation and synagogue, located at 120 Siemert Road, New Doornfontein, in Greater Johannesburg, in the region of Gauteng, South Africa. It is the oldest synagogue in use in South Africa. The synagogue is located two blocks from Ellis Park Stadium.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q51884242",
+    "url": "https://www.wikidata.org/wiki/Q51884242",
+    "labels": {
+     "af": "Doornfontein-sinagoge",
+     "en": "Doornfontein Synagogue"
+    },
+    "description": "oldest synagogue in Johannesburg, South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.194035755764038,
+     "lng": 28.058213272790876
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Doornfontein Synagogue",
+     "url": "https://en.wikipedia.org/wiki/Doornfontein_Synagogue",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Doornfontein Synagogue or Lions Synagogue is an Orthodox Jewish congregation and synagogue, located at 120 Siemert Road, New Doornfontein, in Greater Johannesburg, in the region of Gauteng, South Africa. It is the oldest synagogue in use in South Africa. The synagogue is located two blocks from Ellis Park Stadium.",
+     "sections": {
+      "History": "The neighbourhood of Doornfontein was founded in 1886, and after wealthy residents moved to more affluent neighbourhoods in the aftermath of the Anglo-Boer War, Doornfontein became popular with Jewish immigrants from the United Kingdom and Western Europe. Beit Street in Doornfontein was once the commercial hub of the neighborhood, with Kosher butchers and other Jewish merchants. During the 1880s, religious services were held at the nearby Rand Club and at private residences.\nThe Lions Synagogue was the third synagogue to be built in the neighbourhood. It was built in 1905 at a cost of £4,000 and nicknamed the \"Lions Synagogue\" (also commonly known as Lions Shul) after the two cast iron lions watching over either side of the entrance. The architect was Morrie Jacob Harris. A fire damaged the building in 1930. It has been completely restored, but the original look has therefore changed.\nThe synagogue was documented and photographed by renowned photographer, David Goldblatt in 2014.\nTo the left of the synagogue was a Jewish Community Center, which was added in the 1950s as part of an extension to the building. This was later sold off and converted for other uses as the congregation's membership resettled to other suburbs. The synagogue was led by Rabbi Ilan Herrmann until 2017. Herrmann had served the congregation for the last 18 years. Today, the synagogue usually has about 60 congregants for weekly Shabbat services and about 200 congregants for the High Holy Days. Most current congregants live outside of Doornfontein, in Sandton, Morningside and Highlands North."
+     }
+    },
+    "af": {
+     "title": "Doornfontein-sinagoge",
+     "url": "https://af.wikipedia.org/wiki/Doornfontein-sinagoge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Doornfontein-sinagoge of Leeue-sinagoge is die oudste sinagoge in Johannesburg wat nog as sodanig gebruik word.\nDie sinagoge is geleë by Siemertweg 120, Nieu-Doornfontein, twee straatblokke vanaf Ellispark. Dis in 1905 opgerig teen ’n koste van £4 000 en die Leeue-sinagoge (Lions Shul) genoem na die twee leeus van gegote yster wat waghou aan weerskante van die ingang. Die argitek was Morrie Jacob Harris. ’n Brand het die gebou in 1930 in puin gelê. Dit is volledig gerestoureer, maar so is die gebou se oorspronklik voorkoms verander.\nLinks van die sinagoge was ’n saal wat die Joodse gemeente vir geleenthede gebruik het. Dit is later verkoop en omskep toe die gemeente se lidmate afgeneem het weens die verhuising van inwoners na aangenamer voorstede.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q51884248",
+   "spec_id": "Q51884248",
+   "name": "Temple Israel (Johannesburg)",
+   "name_af": "Tempel Israel, Johannesburg",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04815,
+    "lat": -26.18481
+   },
+   "atlas": {
+    "card_text": "The Temple Israel is a Progressive Jewish congregation and synagogue, located in Hillbrow, a suburb of Johannesburg, in the district of Gauteng, South Africa. Designed by Hermann Kallenbach in the Art Deco style, the synagogue was completed in 1936 and is the oldest of eleven Progressive synagogues in South Africa. The synagogue is classified as a provincial heritage site. The congregation is affiliated with the South African Union for Progressive Judaism (SAUPJ), which is part of the World Union for Progressive Judaism (WUPJ).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q51884248",
+    "url": "https://www.wikidata.org/wiki/Q51884248",
+    "labels": {
+     "af": "Tempel Israel, Johannesburg",
+     "en": "Temple Israel, Johannesburg"
+    },
+    "description": "synagogue in South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.184808926448447,
+     "lng": 28.048148353470182
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q173782"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1936",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Temple Israel (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Temple_Israel_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Temple Israel is a Progressive Jewish congregation and synagogue, located in Hillbrow, a suburb of Johannesburg, in the district of Gauteng, South Africa. Designed by Hermann Kallenbach in the Art Deco style, the synagogue was completed in 1936 and is the oldest of eleven Progressive synagogues in South Africa. The synagogue is classified as a provincial heritage site. The congregation is affiliated with the South African Union for Progressive Judaism (SAUPJ), which is part of the World Union for Progressive Judaism (WUPJ).\nTemple Israel officially opened on August 23, 1936, as the mother synagogue of Progressive Judaism in the country. Johannesburg mayor Maurice Freeman, a member of the Jewish community, laid the cornerstone on September 22, 1935. The founding rabbi was Moses Cyrus Weiler.",
+     "sections": {
+      "History": "Temple Israel was built in 1936 on the corner of Claim and Paul Nel Streets when the Jewish population of Hillbrow  amounted to around 800. The interior maintains much of the original features such as wood panelling and parquet floors. The bimah has twin gold columns and menorah shapes going up the wall. There is also an egalitarian three-sided gallery that runs around the main seating area.\nThe idea to build the synagogue was sparked by a visit in 1929 of Prof. Abraham Zvi Idelsohn (1882-1938) who was visiting family in Johannesburg at the time. He held forth on Jewish music and the origins of Progressive Judaism, as Reform was also called. Idelsohn encouraged his brother Jerry to found a Reform group in the Gold City. After beginning to hold services in private homes in 1930, Jerry founded the South African Jewish Religious Union for Liberal Judaism (later the South African Union for Progressive Judaism). Jerry made contact with Moses Cyrus Weiler, at the time a student of the elder Idelsohn's at the Hebrew Union College-Jewish Institute of Religion. After he was ordained in August 1933, Rabbi Weiler came to Johannesburg to found a Reform congregation. His first service was held in the Freemason's Hall at Clarendon Place at the edge of Hillbrow.\nAfter Weiler's arrival, a plot was purchased on Empire Road, Parktown and Weiler hired Herman Kallenbach  to build a grand synagogue with lush gardens and where Weiler would serve as rabbi. However, just as building work was set to commence, a neighbourhood petition circulated against plans for a synagogue in a residential area. Eventually a decision was made to sell the plot and buy a smaller 0.30 ha (.75-acre) plot on Paul Nel Street in Hillbrow, where there were already synagogues such as the Great Synagogue and Poswohl Synagogue. Kallenbach used the same Art Deco design that he and his partners A.M. Kennedy and A.S. Furner had prepared for the Parktown site, but scaled it down according to the smaller plot size. Kallenbach also choose the site for the Great Synagogue on Wolmarans Street.\nWeiler fostered what has been referred to as ‘Weilerism’, a specific form of Reform Judaism specific to a South African context. This was \"rather more cautious than the principles of his American and British counterparts\" however, still quite radical by South African standards. Weiler was keen to replicate a trend in American Reform Judaism, where the Bar Mitzvah at age 13 was replaced with Confirmation at age 16, requiring students to study for an exam and then lead a service. However, in South Africa there was instant backlash to the Christian-sounding name of Confirmation and because of the ingrained rite of passage that a Bar Mitzvah held for Jewish boys and men. Weiler quickly reintroduced the Bar Mitzah and any dedicated students that were committed to Conformation did so under the guise of Hebrew names such as Bnei Emunah. The innovations in the services included the use of English alongside Hebrew, gender eq"
+     }
+    },
+    "af": {
+     "title": "Tempel Israel, Johannesburg",
+     "url": "https://af.wikipedia.org/wiki/Tempel_Israel%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tempel Israel in die Johannesburgse voorstad Hillbrow is die oudste van Suid-Afrika se nege Hervormde sinagoges. Dis 'n provinsiale erfenisterrein. \nTempel Israel is amptelik op 23 Augustus 1936 geopen as die moedersinagoge van al die Hervormde sinagoges wat in die land sou volg. Johannesburg se burgemeester Maurice Freeman, 'n lid van die Joodse gemeenskap, het die hoeksteen op 22 September 1935 gelê. \nDis gestig deur rabbi M.C. Weiler. Weens die wit uittog uit die sinagoge se bedieningsgebied sedert die 1980's, het die gemeente se lidmate afgeneem en bestaan nou hoofsaaklik uit ouer, verswakte, eensame en verarmde mense van Hillbrow, Berea, Yeoville en Parktown. Dié Jode beskou Tempel Israel steeds as hul geestelike tuiste. Die sinagoge reik ook uit na die omliggende, nie-Joodse gemeenskap en verhuur die klaskamers langs die shul teen 'n nominale bedrag aan 'n kleuterskool, terwyl 'n Christenkerk die sinagoge op Sondae vir eredienste gebruik, ook teen geringe huur. Met Tempel Israel se 80-jarige bestaansviering in 2016 is ’n permanente uitstalling van die Hervormde beweging in Suid-Afrika en die geskiedenis van die sinagoge geopen, die sogenaamde erfenissentrum.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q51884244",
+   "spec_id": "Q51884244",
+   "name": "Great Park Synagogue (Johannesburg)",
+   "name_af": "Groot Sinagoge, Johannesburg",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.06115,
+    "lat": -26.1464
+   },
+   "atlas": {
+    "card_text": "The Great Park Synagogue is an Orthodox Jewish congregation and synagogue, located at 75 4th Street, in Houghton, Johannesburg, in the region of Gauteng, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q51884244",
+    "url": "https://www.wikidata.org/wiki/Q51884244",
+    "labels": {
+     "af": "Groot Sinagoge, Johannesburg",
+     "en": "Great Synagogue (Johannesburg)"
+    },
+    "description": "Orthodox Jewish synagogue in Johannesburg. South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.1464,
+     "lng": 28.06115
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Great Park Synagogue (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Great_Park_Synagogue_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Great Park Synagogue is an Orthodox Jewish congregation and synagogue, located at 75 4th Street, in Houghton, Johannesburg, in the region of Gauteng, South Africa.\nThe present building was consecrated in 2000, after the congregation vacated their long-time home, the Great Synagogue on Wolmarans Street, Hillbrow in 1994, after eighty years. The Wolmarans Street synagogue came to be known as the city's mother synagogue and \"the crown jewel of Orthodox Judaism in South Africa.\" All large-scale Jewish events in Johannesburg were held in the building, and throughout its existence it was the seat of the country's chief rabbi. Northward migration by congregation members led to the synagogue closing its doors in 1994. The relocated synagogue was built on the model of the Great Synagogue, whose own architecture in turn was inspired by the Hagia Sophia. Great Park Synagogue was also the original name of the synagogue on Wolmarans Street before it became the Great Synagogue.",
+     "sections": {
+      "History": "On July 10, 1887, a year after the city's founding, the Witwatersrand Goldfields Jewish Association was founded at a gathering in B. Wainstein's shop. The Association's original purposes included maintaining the Jewish cemetery and offering services to the Jewish residents of the city. On September 19, 1887, the first Rosh Hashanah service was held in the Rand Club, attended by 500 people. Several months after the association's foundation, its name was changed to the Witwatersrand Hebrew Congregation. In January 1888 the congregation purchased two plots of land on President Street to build a synagogue. On November 7 of that year, the Rev. Mark L. Harris of Kimberley laid the cornerstone and the work on Johannesburg's first synagogue officially began. The President Street Synagogue opened on 22 September 1889. At the time, schisms were forming in the young congregation and several Eastern European Jewish immigrants seceded to form the Johannesburg Hebrew Congregation as they found that the services were too anglicised. Their style of worship, fostered in Lithuania had been uninhibited and brief in comparison to the longer, formal services at the President Street synagogue. They built their own synagogue, Beth Hamedrash (‘House of Learning’) on Fox Street in 1893. A group of more established members also broke away from President Street. They took issue with Harris' approach to Halakha, Jewish religious law after he introduced a ‘mixed choir’ among other innovations. In December 1891, 150 of the founding and most wealthy members (including Sammy Marks) seceded from Prince Street to form Johannesburg Hebrew Congregation (JHC), under the leadership of Emanuel Mendelssohn."
+     }
+    },
+    "af": {
+     "title": "Groot Sinagoge, Johannesburg",
+     "url": "https://af.wikipedia.org/wiki/Groot_Sinagoge%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Groot Sinagoge in Wolmaransstraat, Johannesburg, is beskou as die moedersinagoge van die stad en \"die kroonjuweel van Ortodokse Judaïsme in Suid-Afrika\". Al die groot Joodse geleenthede in die Goudstad is in sy saal gebou en al die jare was dit die setel van die land se hoofrabbi. Weens die noordwaartse verhuising van die gemeentelede het die sinagoge in 1994 verhuis en is dit vervang deur die Groot-Park-sinagoge in Glenhoveweg, Oaklands, wie se argitektuur gegrond is op dié van die Groot Sinagoge, op sy beurt gegrond op dié van die Hagia Sophia.\nDie geskiedenis van die Groot Sinagoge strek terug tot die begin van die stad Johannesburg, want op 10 Julie 1887, ’n jaar ná die nedersetting se stigting, is ’n vergadering in B. Wainstein se winkel gehou waar eenparig besluit is die tyd was ryp om die Witwatersrandse Goudveldse Joodse Vereniging te stig. Die vereniging se oorspronklike verantwoordelikhede was onder meer om die Joodse begraafplaas in stand te hou en eredienste te hou vir die Joodse baanbrekers van die Goudstad. Op 19 September 1887 is die eerste Roosj Hasjana-diens in die Randse Klub gehou sodat daar genoeg plek sou wees vir die meer as 500 mense wat dit bygewoon het.\nEnkele maande ná sy stigting het die vereniging besluit om sy naam te verander na die Witwatersrandse Hebreeuse Gemeente, wat sy doelstellings as ’n godsdienstige organisasie beter gepas het. In Januarie 1888 het die gemeente twee erwe aan Presidentstraat gekoop met die doel om ’n sinagoge op te ri",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q51884238",
+   "spec_id": "Q51884238",
+   "name": "President Street Synagogue",
+   "name_af": "Presidentstraat-sinagoge",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0452,
+    "lat": -26.2036
+   },
+   "atlas": {
+    "card_text": "The President Street Synagogue was a former Jewish congregation and synagogue, located in Johannesburg, Transvaal, South Africa. It was the first synagogue in Transvaal and was completed in 1889. The synagogue building was sold in 1926.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q51884238",
+    "url": "https://www.wikidata.org/wiki/Q51884238",
+    "labels": {
+     "af": "Presidentstraat-sinagoge",
+     "en": "President Street Synagogue"
+    },
+    "description": "first synagogue in Transvaal, South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.2036,
+     "lng": 28.0452
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Transvaal Province"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "President Street Synagogue",
+     "url": "https://en.wikipedia.org/wiki/President_Street_Synagogue",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The President Street Synagogue was a former Jewish congregation and synagogue, located in Johannesburg, Transvaal, South Africa. It was the first synagogue in Transvaal and was completed in 1889. The synagogue building was sold in 1926.",
+     "sections": {
+      "History": "The first Jewish service in Johannesburg was held in the store of a Mr. Weinstein on the corner of Mark and Harrison Streets. The first High Holy Days services were held in 1887 in the old Rand Club of Johannesburg on Commissioner Street by the rabbi Joel Rabinowitz.\nShortly, afterwards, from 1888–89, the President Street Synagogue was built. It was one of the first brick buildings in the young city and was designed by Arthur Reid and Robert McCowat and contracted to a Mr. Rowe. E. Mendelsohn laid the cornerstone on September 24, 1889, but the date was later held to be November 1888. When it was completed, Johannesburg had a Jewish population of approximately 100. The synagogue looked south onto President Street and stretched between Kruis and Von Brandis Streets. It was sold in March 1926."
+     }
+    },
+    "af": {
+     "title": "Presidentstraat-sinagoge",
+     "url": "https://af.wikipedia.org/wiki/Presidentstraat-sinagoge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Presidentstraat-sinagoge was die eerste sinagoge in Transvaal.\nDie eerste Joodse erediens in Johannesburg is blykbaar in die winkel van ene Weinstein gehou op die hoek van Mark- en Harrisonstraat. Die eerste diens die heilige dae in 1887 is in die oorspronklike Randklub in Commissionerstraat deur rabbi Joel Rabinowitz waargeneem.\nKort daarna, in 1888/’89, is die Presidentstraat-sinagoge opgerig. Dit was een van die eerste baksteengeboue in die ontluikende Goudstad en is ontwerp deur Arthur Reid & Robert McCowat en gebou deur ene Rowe. E. Mendelsohn het die hoeksteen op 24 September 1889 gelê, maar die datum daarop was blykbaar November 1888. Toe dit voltooi is, het Johannesburg se Joodse bevolking sowat 100 getel. Die sinagoge het suid op Presidentstraat gefront en was tussen Kruis- en Von Brandisstraat. Dis in Maart 1926 verkoop.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7281304",
+   "spec_id": "Q7281304",
+   "name": "Radiopark",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.01082,
+    "lat": -26.18664
+   },
+   "atlas": {
+    "card_text": "Radiopark, also known as South African Broadcasting Corporation Building, is a 33-story skyscraper located in Auckland Park, Johannesburg, South Africa. At 150.9 m (495 ft) tall, it is currently the 5th tallest building in Johannesburg and serves as the headquarters of the South African Broadcasting Corporation.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7281304",
+    "url": "https://www.wikidata.org/wiki/Q7281304",
+    "labels": {
+     "en": "Radiopark",
+     "af": "Radiopark"
+    },
+    "description": "building in Auckland Park, Johannesburg",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.1866414,
+     "lng": 28.0108214
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Radiopark",
+     "url": "https://en.wikipedia.org/wiki/Radiopark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Radiopark, also known as South African Broadcasting Corporation Building, is a 33-story skyscraper located in Auckland Park, Johannesburg, South Africa. At 150.9 m (495 ft) tall, it is currently the 5th tallest building in Johannesburg and serves as the headquarters of the South African Broadcasting Corporation.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Radiopark",
+     "url": "https://af.wikipedia.org/wiki/Radiopark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Radiopark is 'n wolkekrabber in Auckland Park, Johannesburg, Suid-Afrika. Die gebou is 151 meter en drie-en-dertig verdiepings hoog en huisves die hoofkantoor en verskeie ateljees van die Suid-Afrikaanse Uitsaaikorporasie.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7859848",
+   "spec_id": "Q7859848",
+   "name": "Tygerberg building",
+   "name_af": "Tygerberg-gebou",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05528,
+    "lat": -26.19056
+   },
+   "atlas": {
+    "card_text": "\nThe Tygerberg is an apartment highrise complex in Tudhope Avenue, Berea, Johannesburg, South Africa. It is 25 storeys tall. It overlooks Ponte Tower and Ellis Park Stadium. It is located near the Ponte City Apartments building.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7859848",
+    "url": "https://www.wikidata.org/wiki/Q7859848",
+    "labels": {
+     "en": "Tygerberg building",
+     "af": "Tygerberg-gebou"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.19055556,
+     "lng": 28.05527778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Tygerberg building",
+     "url": "https://en.wikipedia.org/wiki/Tygerberg_building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Tygerberg is an apartment highrise complex in Tudhope Avenue, Berea, Johannesburg, South Africa. It is 25 storeys tall. It overlooks Ponte Tower and Ellis Park Stadium. It is located near the Ponte City Apartments building.\nThe Tygerberg was designed by architect Daniel Hattingh. It houses 228 apartments over 23 floors. It is currently managed by PAL Property Management.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Tygerberg-gebou",
+     "url": "https://af.wikipedia.org/wiki/Tygerberg-gebou",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Tygerberg-gebou is 'n 29-verdieping hoë woonstelblok in Berea, Johannesburg. Dit het 'n hoogte van ongeveer 113 meter, en daar kan uitgekyk word oor Ellis Park-stadion, die Doornfonteinkampus van die Universiteit van Johannesburg, en die middestad van Johannesburg. Dit is in dieselfde blok as die Ponte-toringgebou geleë.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6410662",
+   "spec_id": "Q6410662",
+   "name": "Kine Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0463,
+    "lat": -26.20458
+   },
+   "atlas": {
+    "card_text": "The Kine Centre is a modern style skyscraper in the Central Business District of Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6410662",
+    "url": "https://www.wikidata.org/wiki/Q6410662",
+    "labels": {
+     "en": "Kine Centre"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.20458,
+     "lng": 28.0463
+    },
+    "height": [
+     {
+      "amount": "123",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1974-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kine Centre",
+     "url": "https://en.wikipedia.org/wiki/Kine_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Kine Centre is a modern style skyscraper in the Central Business District of Johannesburg, South Africa.",
+     "sections": {
+      "History": "The Kine Centre was built on the site of the Empire Theatre. The theatre was closed in April 1971 and was demolished by the Schlesinger Corporation. It was built in 1974 to a height of 123 metres. The building has 25 floors of office space, several large stores, a 10-screen cinema complex that seats 2500 people which was mothballed in 2004, and two levels of underground parking. The building also has a famous penthouse located on the top floor. Kine Centre's Ster-Kinekor cinema complex opened in September 1974 with three screens and was refurnished in 1988 to ten screens as Ster-Kinekor’s Kine Entertainment Centre. The Kine Centre is connected to the Carlton Centre via a pedestrian tunnel. The building was sold for Rand 9.1 million (US$910,000) in February 2003.\n\n\n== References =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6411506",
+   "spec_id": "Q6411506",
+   "name": "King Edward VII School, Johannesburg",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.06278,
+    "lat": -26.17333
+   },
+   "atlas": {
+    "card_text": "King Edward VII School (KES) is a public English medium high school for boys situated within the city of Johannesburg in South Africa's Gauteng Province, one of the historically significant Milner Schools.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6411506",
+    "url": "https://www.wikidata.org/wiki/Q6411506",
+    "labels": {
+     "en": "King Edward VII School"
+    },
+    "description": "school in Johannesburg",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.17333333,
+     "lng": 28.06277778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1902",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Houghton Estate"
+    ],
+    "picture_for_reference_only": {
+     "file": "King Edward VII School Crest.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/King_Edward_VII_School_Crest.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:King_Edward_VII_School_Crest.png",
+     "credit": "Paul Ogier",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-01-03",
+     "description": "The official crest of King Edward VII School"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "King Edward VII School, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/King_Edward_VII_School%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "King Edward VII School (KES) is a public English medium high school for boys situated within the city of Johannesburg in South Africa's Gauteng Province, one of the historically significant Milner Schools.\nThe school is a public school, with an enrollment of over 1,100 boys from grades 8 to 12 (ages 13 to 18). King Edward VII Preparatory School (KEPS), which is situated adjacent to the High School and shares its grounds, caters to boys from grades R to 7.",
+     "sections": {
+      "History": "In 1902, when the Boer War came to an end, there was an urgent need for schools in the Transvaal. The Milner Administration, in search of suitable buildings in which to establish temporary classrooms, found a vacant cigar factory in Johannesburg, on the corner of Gold and Kerk Streets, which was chosen as venue for \"The Government High School for Boys\", also known as the \"Johannesburg High School for Boys\". Thus was born a school which ultimately became the King Edward VII School.\nIt grew so rapidly that, in 1904, it was moved to Barnato Park where it was established in the mansion that originally had been designed for the mining millionaire Barney Barnato, who died at sea in 1897. At its new location, it was referenced as \"Johannesburg College\" but, within seven years, the premises were deemed inadequate and, in 1911, the school was moved to its present site on the Houghton ridge where new buildings had been impressively-designed and specifically constructed for the school.  The time frame, within less than a year after the founding of the Union of South Africa and the death of Queen Victoria's eldest son and successor, Edward VII, led to the proposal that the institution's name be changed to honour his memory, thus establishing the appellation, King Edward VII School."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6180413",
+   "spec_id": "Q6180413",
+   "name": "Jeppe High School for Girls",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.09177,
+    "lat": -26.19742
+   },
+   "atlas": {
+    "card_text": "Jeppe High School for Girls is a public English language high school for girls in the suburb of Kensington in Johannesburg in the Gauteng province of South Africa. The school had a 100% matric pass rate in 2014. It was once part of the oldest public school in Johannesburg, Jeppe High School for Boys until 1919, when a separate premises for the girls was built. The brother school is Jeppe High School for Boys.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6180413",
+    "url": "https://www.wikidata.org/wiki/Q6180413",
+    "labels": {
+     "en": "Jeppe High School for Girls"
+    },
+    "description": "public & boarding school in Johannesburg, Gauteng, South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school",
+     "secondary school"
+    ],
+    "coordinates": {
+     "lat": -26.1974202,
+     "lng": 28.0917653
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1919",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Jeppe High School for Girls",
+     "url": "https://en.wikipedia.org/wiki/Jeppe_High_School_for_Girls",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Jeppe High School for Girls is a public English language high school for girls in the suburb of Kensington in Johannesburg in the Gauteng province of South Africa. The school had a 100% matric pass rate in 2014. It was once part of the oldest public school in Johannesburg, Jeppe High School for Boys (known then as Jeppestown High School for Boys and Girls) until 1919, when a separate premises for the girls was built. The brother school is Jeppe High School for Boys.",
+     "sections": {
+      "History": "The predecessor of the Jeppe Schools, was St. Michael's College. This was an Anglican private school on the corner of Commissioner and Crowns Street in Fairview. The initial number of learners when the school opened was 25. The headmaster of the school was Rev. H B Sidwell. His successor was Rev. George Perry, in 1891.\nThe buildings of the college and the site on which its grounds lay were bought by the Witwatersrand Council for education, in 1896, as the school was struggling to function. The school was re-opened, in April 1897, by the council as Jeppestown Grammar School. 15 boys enrolled into the school and the first headmaster of the school was Mr. H Hardwick. However, financial issues of the school forced the council to reduce its disbursement. As a result, Mr. Hardwick and the rest of the schools staff were given notice. On 1 October 1898, a group of Jeppestown parents bought the school from the council for £2,500. The staff had been replaced, but Mr. Hardwick remained the headmaster of the school.\nIn 1899, the outbreak of the Anglo-Boer War forced the school to close down as the number of students slowly decreased. Mr. Harwick left in 1899, in September.\nThe school re-opened, after the war, as Jeppestown High School for Girls and Boys. It was opened in the same building of the Grammar School, and was one of the first co-educational schools, opened by the Transvaal Education Department (T.E.D). The precise date of the re-opening is unknown. it is believed to be during the first quarter of the year 1902, as a letter sent to the Department of education by the school about the teachers being unwilling to teach under the conditions of the unfinished building as well as there not being enough space for the number of children, was sent on 9 April of that year.\nThe Parents' Committee experienced financial hardships at the same time of the school's construction. In September 1902, the Education Department was presented with an ultimatum, which stated that either they purchase the premises or vacate it, by October that year. The Public Works Department advised for. Purchase to be made, until a new school building could be constructed.\nThe new headmaster of the school, in 1902, was Mr. C D Hope. He remained headmaster until he left in 1904. He was succeeded by Mr. J H Payne, who became a staff member in 1902 and remained headmaster until his death, in 1917, during his service in the First World War. Mr. Payne acquired the building that the Jeppe Boys students currently occupy.\nBy 1912 the new school's grounds were insufficient for the accumulating number of pupils at the school. Due to the boys out-numbering the girls, and pressure from the Governing Body of the school, who were against the co-educational system of the school, it was decided that the girls would be moved to other premises.\nMiss E L Cummins, the first headmistress of a Jeppe High School for Girls, joined the schools staff in 1904. She and Mr. Payne worked together on the planning of t"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4548102",
+   "spec_id": "Q4548102",
+   "name": "120 End Street",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.053,
+    "lat": -26.1977
+   },
+   "atlas": {
+    "card_text": "\n\n120 End Street is a skyscraper in Hillbrow, Johannesburg, South Africa. It is 28 storeys tall. The three wings of the building are set at 120 degrees from each other so that each apartment in the building has a clear view.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4548102",
+    "url": "https://www.wikidata.org/wiki/Q4548102",
+    "labels": {
+     "en": "120 End Street"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.1977,
+     "lng": 28.053
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "120 End Street",
+     "url": "https://en.wikipedia.org/wiki/120_End_Street",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "120 End Street is a skyscraper in Hillbrow, Johannesburg, South Africa. It is 28 storeys tall. The three wings of the building are set at 120 degrees from each other so that each apartment in the building has a clear view.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5070773",
+   "spec_id": "Q5070773",
+   "name": "Chancellor House (building)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0345,
+    "lat": -26.2066
+   },
+   "atlas": {
+    "card_text": "Chancellor House is a law office building situated at 25 Fox Street, Ferreirasdorp, Johannesburg, that once housed the Mandela and Tambo law firm of Nelson Mandela and Oliver Tambo. It is a provincial heritage site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5070773",
+    "url": "https://www.wikidata.org/wiki/Q5070773",
+    "labels": {
+     "en": "Chancellor House"
+    },
+    "description": "historic building in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.2066,
+     "lng": 28.0345
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Chancellor House before renovations.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Chancellor_House_before_renovations.JPG/960px-Chancellor_House_before_renovations.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chancellor_House_before_renovations.JPG",
+     "credit": "Jackie05",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-07-30 12:28:14",
+     "description": "Chancellor House, where Oliver Tambo and Nelson Mandela had their law firm, this photograph was taken before the renovations."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Chancellor House (building)",
+     "url": "https://en.wikipedia.org/wiki/Chancellor_House_%28building%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Chancellor House is a law office building situated at 25 Fox Street, Ferreirasdorp, Johannesburg, that once housed the Mandela and Tambo law firm of Nelson Mandela and Oliver Tambo. It is a provincial heritage site.\nThe building was due to be bought by the Johannesburg Heritage Trust in 2004 \nand developed into a tourist destination, with R300 000 earmarked for the construction of a visitor center.\nAs of 2008, however, no purchase had been consummated and the building reportedly continued to fall into ruin.\nFull restoration of the building was completed in May, 2011.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13035846",
+   "spec_id": "Q13035846",
+   "name": "Pontdrif",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.13966,
+    "lat": -22.21697
+   },
+   "atlas": {
+    "card_text": "\nPontdrif is a border crossing between South Africa and Botswana on the Limpopo River in Limpopo. The borderpost is situated just west of Mapungubwe National Park.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035846",
+    "url": "https://www.wikidata.org/wiki/Q13035846",
+    "labels": {
+     "af": "Pontdrif",
+     "en": "Pontdrif"
+    },
+    "description": "border crossing between South Africa and Botswana",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -22.21697,
+     "lng": 29.13966
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pontdrif",
+     "url": "https://en.wikipedia.org/wiki/Pontdrif",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pontdrif is a border crossing between South Africa and Botswana on the Limpopo River in Limpopo. The borderpost is situated just west of Mapungubwe National Park.\nThe crossing is impassable to vehicles when the Limpopo is in flood; an open steel cage cable car carries pedestrians across the river for a fee of R30 or P30 (May 2014).\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Pontdrif",
+     "url": "https://af.wikipedia.org/wiki/Pontdrif",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pontdrif is 'n grenspos tussen Suid-Afrika en Botswana teen die Limpoporivier in Limpopo. Die grenspos is 'n klein entjie wes van die Mapungubwe Nasionale Park.\nDie kruising is nie begaanbaar wanneer die Limpoporivier in vloed is nie. Voetgangers mag van 'n kabelkar oor die rivier gebruik maak.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20858407",
+   "spec_id": "Q20858407",
+   "name": "Stockpoort",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.3527,
+    "lat": -23.4023
+   },
+   "atlas": {
+    "card_text": "\nStockpoort is a border crossing between South Africa and Botswana in the Limpopo province. On the Botswana side the post is known as Parr's Halt. The Limpopo River separates the border posts.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20858407",
+    "url": "https://www.wikidata.org/wiki/Q20858407",
+    "labels": {
+     "en": "Stockpoort",
+     "af": "Stockpoort"
+    },
+    "description": "border crossing between South Africa and Botswana in the Limpopo province",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -23.4023,
+     "lng": 27.3527
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Limpopo"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Stockpoort",
+     "url": "https://en.wikipedia.org/wiki/Stockpoort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Stockpoort is a border crossing between South Africa and Botswana in the Limpopo province. On the Botswana side the post is known as Parr's Halt. The Limpopo River separates the border posts.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Stockpoort",
+     "url": "https://af.wikipedia.org/wiki/Stockpoort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Stockpoort is 'n grenspos tussen Suid-Afrika en Botswana in die Limpopo provinsie. Aan die Botswana kant staan die grenspos bekend as Parr se Halte. Die Limpoporivier skei die twee grensposte. Die R510-streeksroete verbind die grenspos met die Suid-Afrikaanse padnetwerk.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20858948",
+   "spec_id": "Q20858948",
+   "name": "Mananga",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.7613,
+    "lat": -25.9331
+   },
+   "atlas": {
+    "card_text": "\nMananga in Mpumalanga is a border post between South Africa and the north of Eswatini. The border is open between 07:00 and 18:00.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20858948",
+    "url": "https://www.wikidata.org/wiki/Q20858948",
+    "labels": {
+     "en": "Mananga",
+     "af": "Mananga"
+    },
+    "description": "border crossing between South Africa and Eswatini",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -25.9331,
+     "lng": 31.7613
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mananga",
+     "url": "https://en.wikipedia.org/wiki/Mananga",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mananga in Mpumalanga is a border post between South Africa and the north of Eswatini. The border is open between 07:00 and 18:00.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mananga",
+     "url": "https://af.wikipedia.org/wiki/Mananga",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mananga is 'n grenspos in Mpumalanga tussen Suid-Afrika en die noorde van Eswatini. \nDie R571-provinsiale pad verbind die grenspos met die N4-nasionale pad tussen Nelspruit (nou Mbombela) en Komatipoort. Managa lê aan die Komatirivier se oewer waar dit die grens tussen Suid-Afrika en Eswatini kruis.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q48815929",
+   "spec_id": "Q48815929",
+   "name": "Kathu Solar Park",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.0426,
+    "lat": -27.6135
+   },
+   "atlas": {
+    "card_text": "Kathu Solar Park is a concentrated solar power (CSP) thermal energy power plant, located near Kathu in the Northern Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q48815929",
+    "url": "https://www.wikidata.org/wiki/Q48815929",
+    "labels": {
+     "en": "Kathu Solar Park"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -27.6135,
+     "lng": 23.0426
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Northern Cape"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kathu Solar Park",
+     "url": "https://en.wikipedia.org/wiki/Kathu_Solar_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kathu Solar Park is a concentrated solar power (CSP) thermal energy power plant, located near Kathu in the Northern Cape province of South Africa.\nIt has a capacity of 100.0 megawatts (MW), and full-load molten storage capacity of 4.5 hours. It covers an area of approximately 800 hectares (1,977 acres).\nThe project shareholders, led by Engie include the Public Investment Corporation, SIOC Community Development Trust, Development Bank of Southern Africa, Investec, Lereko Metier and the Kathu Trust. The plant was constructed by the consortium formed by Acciona and SENER, acting as Engineering, Procurement and Construction (EPC) provider.\nThe plant began commercial operations in January 2019, and currently supplies power for an estimated 179,000 households in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15231917",
+   "spec_id": "Q15231917",
+   "name": "KaXu Solar One",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.62083,
+    "lat": -28.90167
+   },
+   "atlas": {
+    "card_text": "KaXu Solar One (KXSO) is a concentrated solar thermal plant located in the Northern Cape province of South Africa, NE from the town of Pofadder, Khâi-Ma Local Municipality. KaXu Solar One is a 100 megawatt (MW) parabolic trough plant and covers an area of 1,100 hectares.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15231917",
+    "url": "https://www.wikidata.org/wiki/Q15231917",
+    "labels": {
+     "en": "KaXu Solar One",
+     "af": "KaXu Solar One"
+    },
+    "description": "concentrated solar thermal plant in South Africa",
+    "instance_of": [
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -28.90166667,
+     "lng": 19.62083333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "KaXu Solar One",
+     "url": "https://en.wikipedia.org/wiki/KaXu_Solar_One",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "KaXu Solar One (KXSO) is a concentrated solar thermal plant located in the Northern Cape province of South Africa, NE from the town of Pofadder, Khâi-Ma Local Municipality. KaXu Solar One is a 100 megawatt (MW) parabolic trough plant and covers an area of 1,100 hectares (2,718 acres).\nThe KXSO collector surface is more than 800,000 m2 (8,600,000 ft2) with a full-load molten salt storage capacity of 2.5 hours.\nThe project is developed by the Spanish company Abengoa, and financed with help from Industrial Development Corporation (IDC) and Community Trust group. \nThe name comes from Khoekhoe: !Ka xu //nu, lit. 'The whole sky'.",
+     "sections": {}
+    },
+    "af": {
+     "title": "KaXu Solar One",
+     "url": "https://af.wikipedia.org/wiki/KaXu_Solar_One",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "KaXu Solar One is 'n sonkragsentrale naby Pofadder, Noord-Kaap. Dit is gebou deur die Spaanse maatskappy Abengoa Solar en in 2015 in bedryf gestel.\nDie sentrale beslaan 'n oppervlak van 313 ha, kan 100 MW produseer en voorsien 80 000 gesinne van hernubare energie. Dit voorkom die atmosferiese vrystelling van 300 000 ton koolstofdioksied per jaar. Die sentrale gebruik paraboliese trôe om die sonkrag in hitte om te sit en op te slaan in gesmelte sout.\nTydens die bou daarvan het dit aan tot 1 000 mense werk gebied, maar tans bied dit aan 80 mense 'n permanente goeie besoldiging.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q28449993",
+   "spec_id": "Q28449993",
+   "name": "Old Mutual Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.02403,
+    "lat": -29.85866
+   },
+   "atlas": {
+    "card_text": "Old Mutual Centre is a skyscraper in Durban, South Africa. The 33 story building was completed in 1995.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28449993",
+    "url": "https://www.wikidata.org/wiki/Q28449993",
+    "labels": {
+     "en": "Old Mutual Centre"
+    },
+    "description": "skyscraper in Durban, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.85865604062915,
+     "lng": 31.02403429286374
+    },
+    "height": [
+     {
+      "amount": "137",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1995-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Mutual Centre",
+     "url": "https://en.wikipedia.org/wiki/Old_Mutual_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Old Mutual Centre is a skyscraper in Durban, South Africa. The 33 story building was completed in 1995.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6765932",
+   "spec_id": "Q6765932",
+   "name": "Maritzburg College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.382,
+    "lat": -29.6168
+   },
+   "atlas": {
+    "card_text": "Maritzburg College is a semi-private English-medium high school for boys situated in the city of Pietermaritzburg in the KwaZulu-Natal province of South Africa. Founded in 1863, it is the oldest boys' high school in KwaZulu-Natal, and one of the oldest schools in South Africa. As of December 2024 it is attended by 1,260 students, of whom approximately 495 are boarders.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6765932",
+    "url": "https://www.wikidata.org/wiki/Q6765932",
+    "labels": {
+     "en": "Maritzburg College"
+    },
+    "description": "high school in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.6168,
+     "lng": 30.382
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1863",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Maritzburg College",
+     "url": "https://en.wikipedia.org/wiki/Maritzburg_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Maritzburg College is a semi-private English-medium high school for boys situated in the city of Pietermaritzburg in the KwaZulu-Natal province of South Africa. Founded in 1863, it is the oldest boys' high school in KwaZulu-Natal, and one of the oldest schools in South Africa. As of December 2024 it is attended by 1,260 students, of whom approximately 495 are boarders.\nKnown in the main for its rugby and traditional ethos, Maritzburg College also attains high results in the annual National Senior Certificate results. Since the start of the 21st century, it has added cultural and pastoral programmes, including a jazz band and inter-house programme. With (amongst others) 28 rugby teams, 22 cricket teams, 19 basketball teams, and 18 hockey teams, the school offers a long-established sporting programme. In late 2024, alumni Andile Simelane (cricket) and Sheldon de Klerk (bodybuilding) earned national colours - in doing so, becoming the school's 338th and 339th sporting internationals. Its brother school is Pretoria Boys High School, sharing many cultural and sports exchanges for the past 54 years.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2317205",
+   "spec_id": "Q2317205",
+   "name": "St. Anne's Diocesan College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.29917,
+    "lat": -29.55861
+   },
+   "atlas": {
+    "card_text": "St Anne's Diocesan College is a private girls' boarding school situated in the small town of Hilton in the KwaZulu-Natal Midlands of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2317205",
+    "url": "https://www.wikidata.org/wiki/Q2317205",
+    "labels": {
+     "en": "St. Anne's Diocesan College"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school",
+     "private school"
+    ],
+    "coordinates": {
+     "lat": -29.55861111,
+     "lng": 30.29916667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1877-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "uMgungundlovu District Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Anne's Diocesan College",
+     "url": "https://en.wikipedia.org/wiki/St._Anne%27s_Diocesan_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Anne's Diocesan College is a private girls' boarding school situated in the small town of Hilton (Umgungundlovu District Municipality) in the KwaZulu-Natal Midlands of South Africa.",
+     "sections": {
+      "History": "St Anne's Diocesan College was founded by the Rt Revd William Macrorie, Bishop of Maritzburg and Miss Creswell in 1877 in the Manse Building in Pietermaritz Street in Pietermaritzburg. In 1878 the school was moved to the corner of Loop Street and Pine Street in Pietermartzburg. The move to its current location in the village of Hilton which lies above Pietermaritzburg happened in 1904.\nIn 1977 the tradition to wear white to the matric ball was started."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5316283",
+   "spec_id": "Q5316283",
+   "name": "Durban Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.98613,
+    "lat": -29.87371
+   },
+   "atlas": {
+    "card_text": "Durban Girls' High School is a public high school for girls located in Glenwood, a suburb of Durban, KwaZulu-Natal, South Africa. It was founded in 1882 and is home to over 1200 students.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5316283",
+    "url": "https://www.wikidata.org/wiki/Q5316283",
+    "labels": {
+     "en": "Durban Girls' High School"
+    },
+    "description": "state school in Durban, KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "secondary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -29.87371,
+     "lng": 30.98613
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1882-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Durban Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Durban_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Durban Girls' High School (known to the students of the school as DGHS) is a public high school for girls located in Glenwood, a suburb of Durban, KwaZulu-Natal, South Africa. It was founded in 1882 and is home to over 1200 students.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6835637",
+   "spec_id": "Q6835637",
+   "name": "Michaelhouse",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.03333,
+    "lat": -29.4
+   },
+   "atlas": {
+    "card_text": "Michaelhouse is a full boarding senior school for boys founded in 1896. It is located in the Balgowan valley in the Midlands of KwaZulu-Natal, South Africa. The Spear's Schools Index 2025 recognises Michaelhouse as one of the world's 100 leading private schools, for demonstrating excellence in academics, innovation and student development.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6835637",
+    "url": "https://www.wikidata.org/wiki/Q6835637",
+    "labels": {
+     "en": "Michaelhouse"
+    },
+    "description": "Private boarding school in Balgowan, KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.4,
+     "lng": 30.03333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1896",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Balgowan"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Michaelhouse",
+     "url": "https://en.wikipedia.org/wiki/Michaelhouse",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Michaelhouse is a full boarding senior school for boys founded in 1896. It is located in the Balgowan valley in the Midlands of KwaZulu-Natal, South Africa. The Spear's Schools Index 2025 recognises Michaelhouse as one of the world's 100 leading private schools (Rest of the World category), for demonstrating excellence in academics, innovation and student development.",
+     "sections": {
+      "History": "St. Michael's Diocesan College was founded in Pietermaritzburg in 1896 by James Cameron Todd, an Anglican canon. The school was established as a private venture with fifteen boys in two small houses in Loop Street.\nJames Cameron Todd had a clear idea of what he wanted the school to be. He wrote: \"A man's tone, moral and spiritual, as well as intellectual, is largely determined for life by his school.\"\nWithin a few years, Michaelhouse became the Diocesan College of Natal, governed by a permanent trust deed and administered by a board of governors.\nIn 1901 the school relocated to Balgowan, when some 77 boys took up residence in the buildings which remain the core to the school to this day. Its name was later changed to Michaelhouse. The school adopted the 9th century chorale \"Stars of the Morning\" as its official school hymn."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7192864",
+   "spec_id": "Q7192864",
+   "name": "Pietermaritzburg Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.38442,
+    "lat": -29.62542
+   },
+   "atlas": {
+    "card_text": "Pietermaritzburg Girls' High School (GHS) is a semi-private, all girls, day and boarding school situated in the urban city of Pietermaritzburg, KwaZulu-Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7192864",
+    "url": "https://www.wikidata.org/wiki/Q7192864",
+    "labels": {
+     "en": "Pietermaritzburg Girls' High School"
+    },
+    "description": "school in Pietermaritzburg, KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -29.62542,
+     "lng": 30.38442
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1920",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pietermaritzburg Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Pietermaritzburg_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pietermaritzburg Girls' High School (GHS) is a semi-private, all girls, day and boarding school situated in the urban city of Pietermaritzburg, KwaZulu-Natal, South Africa.",
+     "sections": {
+      "History": "The school was founded in 1920 in the family mansion of Morningside, the home of Peter and Mary Davis. In 1925, Morningside became a boarding establishment. The main school building, designed after the style of Sir Herbert Baker, is now a National Monument."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18125461",
+   "spec_id": "Q18125461",
+   "name": "Harold Cressy High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42486,
+    "lat": -33.93133
+   },
+   "atlas": {
+    "card_text": "Harold Cressy High School is a secondary school in District Six of Cape Town in South Africa. It was founded in January 1951 as the Cape Town Secondary School. The school has played a substantial role in South African history during the apartheid period and the building is identified as an important landmark.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18125461",
+    "url": "https://www.wikidata.org/wiki/Q18125461",
+    "labels": {
+     "en": "Harold Cressy High School"
+    },
+    "description": "High School in South Africa",
+    "instance_of": [
+     "secondary school",
+     "high school",
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.931328,
+     "lng": 18.424859
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1951",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "HCHS 6.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/HCHS_6.jpg/960px-HCHS_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:HCHS_6.jpg",
+     "credit": "HelenOnline",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-07 14:33:27",
+     "description": "Harold Cressy High School, Cape Town, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Harold Cressy High School",
+     "url": "https://en.wikipedia.org/wiki/Harold_Cressy_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Harold Cressy High School is a secondary school in District Six of Cape Town in South Africa. It was founded in January 1951 as the Cape Town Secondary School. The school has played a substantial role in South African history during the apartheid period and the building is identified as an important landmark.",
+     "sections": {
+      "History": "The school's site has a long association with education. In 1934 the Jewish community built Hope Lodge Primary School on this site. Later the first tertiary education facility for coloured students was established here. It was called the Hewat Training College and it was still training teachers here in 1961; but it has since been renamed the College of Cape Town and is now based in Crawford.\nThis school was founded in January 1951 as the Cape Town Secondary School but it changed its name in 1953. In the beginning the school had three teachers supervising two year seven classes and one year eight. The building was a wooden framed fabrication with three classrooms in the grounds of the college.\nThe school is named for Harold Cressy who was the first coloured man to gain a Bachelor of Arts degree in South Africa."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6464928",
+   "spec_id": "Q6464928",
+   "name": "La Rochelle Girls' High School",
+   "name_af": "Hoër Meisieskool La Rochelle",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.96364,
+    "lat": -33.73734
+   },
+   "atlas": {
+    "card_text": "La Rochelle Girls' High School, in Paarl is the oldest girls' school in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6464928",
+    "url": "https://www.wikidata.org/wiki/Q6464928",
+    "labels": {
+     "en": "La Rochelle Girls' High School",
+     "af": "Hoër Meisieskool La Rochelle"
+    },
+    "description": "High School in South Africa",
+    "instance_of": [
+     "secondary school",
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.737338,
+     "lng": 18.963639
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1860",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Drakenstein Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "La Rochelle Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/La_Rochelle_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "La Rochelle Girls' High School, (Afrikaans: Hoër Meisieskool La Rochelle) in Paarl is the oldest girls' school in South Africa (tied with Rhenish Girls' High School in Stellenbosch).",
+     "sections": {
+      "History": "The school was established in 1860 with 40 girls together with a seminary for young ladies open to the daughters of citizens and farmers in the Paarl district. In 1872, Jan de Villiers (Jan Orrelis) became head of the school, which he renamed Paarl Meisieseminarium. He held the post until his retirement in 1890. Andrew Murray, a strong supporter of Afrikaans as a medium of instruction merged the Ladies' Seminary with the Huguenot Seminary he had founded in Wellington. An American, Virginia Lee Pride, was appointed to the school administration and under her leadership the enrollment increased from 80 to 240 in 1899. Martha Helena Cillié, who had been acting head during 1894, was appointed head in 1899, and remained in that post until 1921. In 1913, the school was separated from the Huguenot High School, essentially an extension of Murray's Huguenot College in Wellington, and was given its current name. In 1914, two of the school's teachers were killed in one of the first fatal car accidents in Paarl. During the 1960s, approximately 400 people were forcibly evicted from their land in order to provide the school with about two hectares to be used as hockey fields. In 2009 enrollment had increased to 537."
+     }
+    },
+    "af": {
+     "title": "Hoër Meisieskool La Rochelle",
+     "url": "https://af.wikipedia.org/wiki/Ho%C3%ABr_Meisieskool_La_Rochelle",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Hoër Meisieskool La Rochelle in die Paarl is een van die oudste meisieskole in die land.\nDit is reeds in 1860 met 40 meisies as seminarium vir jonge dames geopen vir die dogters van die burgers en boere in die Paarlse distrik. In 1872 word prof. Jan de Villiers (Jan Orrelis) hoof van die skool, wat hy die Paarlse Meisieseminarium noem. Hy beklee die pos tot en met sy aftrede in 1890.\nDr. Andrew Murray, 'n groot voorstander van Afrikaans as onderrigmedium, word toe niedoserende hoof. Die skool word snaaks genoeg hernoem tot die Hugenote-Hoërskool, in wese 'n uitbreiding van Murray se Hugenote-kollege op Wellington. 'n Amerikaner, mej. Virginia Lee Pryde, word aangestel om die skool te bestuur en onder haar leierskap styg die leerdertal  van 80 tot 240 in 1899.\nDie laerskool is later jare in die oorspronklike gebou van die hoërskool gehuisves. Die hoërskool, wat 'n groot terrein in die middel van die dorp in Faurestraat gekry het, se leerdertal in 2009 was 537 en die skoolhoof mev. A. Lochner. Die skool is parallelmedium met ietwat meer Afrikaanse as Engelse leerders. Hoewel die skool se skoolfonds in 2014 teen R17 000 goedkoper as talle ander staatskole was, handhaaf die skool 'n besonder wye vakkeuse met byvoorbeeld twee derde tale, te wete Duits (een van net 32 skole in die Wes-Kaap) en Frans (een van net 42), maar Latyn is onlangs afgeskaf.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5923151",
+   "spec_id": "Q5923151",
+   "name": "Hoërskool Strand",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.83939,
+    "lat": -34.10196
+   },
+   "atlas": {
+    "card_text": "Hoërskool Strand is an Afrikaans high school located in Strand, South Africa. 1 089 students attend the school, mostly residents of Strand, although students from as far as Gordon's Bay, Somerset West, and even Grabouw attend the school. The school is the major provider of secondary education in the area and is headmastered by Mr Danie Malan, that took the lead from former headmaster Mr Christiaan Klopper.\nWith the post-war growth of the Hottentots Holland district, in 1962 a second High School was opened, which mainly served the Strand.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5923151",
+    "url": "https://www.wikidata.org/wiki/Q5923151",
+    "labels": {
+     "en": "Hoërskool Strand",
+     "af": "Hoërskool Strand"
+    },
+    "description": "high school in Strand, Western Cape",
+    "instance_of": [
+     "boarding school",
+     "high school",
+     "secondary school"
+    ],
+    "coordinates": {
+     "lat": -34.101963,
+     "lng": 18.839386
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1962",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hoërskool Strand",
+     "url": "https://en.wikipedia.org/wiki/Ho%C3%ABrskool_Strand",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hoërskool Strand (English: Strand High School) is an Afrikaans high school located in Strand, South Africa. 1 089 students attend the school, mostly residents of Strand, although students from as far as Gordon's Bay, Somerset West, and even Grabouw attend the school. The school is the major provider of secondary education in the area and is headmastered by Mr Danie Malan, that took the lead from former headmaster Mr Christiaan Klopper.\nWith the post-war growth of the Hottentots Holland district, in 1962 a second High School (Afrikaans medium) was opened, which mainly served the Strand.\nHoërskool Strand has four quarters in a school year, from January to December. The school provides classes from grade eight to grade twelve (the latter also known as matric).",
+     "sections": {}
+    },
+    "af": {
+     "title": "Hoërskool Strand",
+     "url": "https://af.wikipedia.org/wiki/Ho%C3%ABrskool_Strand",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hoërskool Strand is 'n Afrikaanse hoërskool wat in Sarel Cilliersstraat, Strand, geleë is. Die skoolhoof is Danie Malan. Die skoolhoof voor hom was Christiaan Klopper, voormalige adjunkhoof van Paul Roos Gimnasium. Hy volg Sanette Nowers op, wat op haar beurt in 2010 by Christo P. Vorster oorgeneem het. Nowers, wat voorheen skoolhoof van Hoër Meisieskool Bloemhof in Stellenbosch was, is bevorder tot Direkteur: Metro-Sentraal Onderwysdistrik.\nDie leerdertal staan in 2014 op 1 067. In 2013 huisves Hoërskool Strand die grootste matriekklas in sy geskiedenis, met 231 leerders wat die Nasionale Seniorsertifikaat skryf. In 2014 het die matriekklas 195 leerders.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q18378411",
+   "spec_id": "Q18378411",
+   "name": "Belmond Mount Nelson Hotel",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41326,
+    "lat": -33.93133
+   },
+   "atlas": {
+    "card_text": "Belmond Mount Nelson Hotel is a luxury hotel situated in the Gardens neighbourhood of the city of Cape Town, South Africa. The hotel is located in a garden estate, overlooked by Table Mountain.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18378411",
+    "url": "https://www.wikidata.org/wiki/Q18378411",
+    "labels": {
+     "en": "Belmond Mount Nelson Hotel",
+     "af": "Belmond Mount Nelson Hotel"
+    },
+    "description": "hotel in Cape Town",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -33.93209237065384,
+     "lng": 18.411665556762298
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1899-01-01",
+    "opened": "1899-03-06",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "The National Archives UK - CO 1069-214-204.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/The_National_Archives_UK_-_CO_1069-214-204.jpg/960px-The_National_Archives_UK_-_CO_1069-214-204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_National_Archives_UK_-_CO_1069-214-204.jpg",
+     "credit": "The National Archives UK - Flickr account",
+     "licence": "OGL v1.0",
+     "date": "",
+     "description": "Description: Mount Nelson Hotel, Cape Town.\nLocation: Cape Town, South Africa\nOur Catalogue Reference: Part of CO 1069/214\n\nThis image is part of the Colonial Office photographic collection held at The National Archives, uploaded as part of the Africa Through a Lens project. Feel free to share it wi"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Belmond Mount Nelson Hotel",
+     "url": "https://en.wikipedia.org/wiki/Belmond_Mount_Nelson_Hotel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Belmond Mount Nelson Hotel is a luxury hotel situated in the Gardens neighbourhood of the city of Cape Town, South Africa. The hotel is located in a garden estate, overlooked by Table Mountain.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5934710",
+   "spec_id": "Q5934710",
+   "name": "Huguenot Memorial Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41639,
+    "lat": -33.92639
+   },
+   "atlas": {
+    "card_text": "The Huguenot Memorial Building, located at 48 Queen Victoria Street, Cape Town, is a provincial heritage site in Cape Town in the Western Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5934710",
+    "url": "https://www.wikidata.org/wiki/Q5934710",
+    "labels": {
+     "en": "Huguenot Memorial Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building of public administration"
+    ],
+    "coordinates": {
+     "lat": -33.92638889,
+     "lng": 18.41638889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1980-11-04"
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Huguenot Memorial Building 5.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Huguenot_Memorial_Building_5.jpg/960px-Huguenot_Memorial_Building_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Huguenot_Memorial_Building_5.jpg",
+     "credit": "HelenOnline",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-10 16:31:11",
+     "description": "Huguenot Memorial Building, 48 Queen Victoria Street, Cape Town\n\nThis media shows a South African Protected Site with SAHRA file reference 9/2/018/0196."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Huguenot Memorial Building",
+     "url": "https://en.wikipedia.org/wiki/Huguenot_Memorial_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Huguenot Memorial Building, located at 48 Queen Victoria Street, Cape Town, is a  provincial heritage site in Cape Town in the Western Cape province of South Africa.\nIn 1980 it was described in the Government Gazette as\n\nThis predominantly Edwardian building was erected by the Synod of the Dutch Reformed Church to commemorate the arrival of the French Huguenots (1688). The foundation stone was laid on 24 August 1899 and the building was officially opened on 15 October 1903. The mortal remains of President S.J.P. Kruger lay in state here from 1 December to 6 December 1904.\nThe grounds for the memorial were not easily obtained. The Huguenot Memorial Society had to go to the Supreme Court in order to secure the rights to the disused cemetery where they intended to erect the building.\nThe building houses the Cape Town office of the South African Social Security Agency (SASSA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6507553",
+   "spec_id": "Q6507553",
+   "name": "Le Quartier Français",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.1209,
+    "lat": -33.91269
+   },
+   "atlas": {
+    "card_text": "\nLe Quartier Français is a South African tourist complex located in the heart of Franschhoek village. It includes a romantic boutique hotel and cottage, two restaurants - Protégé, a casual fine-dining-style eatery, and fine-dining establishment Épice, Everard Read Franschhoek Art Gallery, and the Great Heart Wine Boutique.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6507553",
+    "url": "https://www.wikidata.org/wiki/Q6507553",
+    "labels": {
+     "en": "Le Quartier Français"
+    },
+    "description": "South African restaurant",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -33.91268611,
+     "lng": 19.12089722
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Le Quartier Français",
+     "url": "https://en.wikipedia.org/wiki/Le_Quartier_Fran%C3%A7ais",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Le Quartier Français is a South African tourist complex located in the heart of Franschhoek village (Cape Winelands District Municipality, Western Cape). It includes a romantic boutique hotel and cottage, two restaurants - Protégé, a casual fine-dining-style eatery, and fine-dining establishment Épice, Everard Read Franschhoek Art Gallery, and the Great Heart Wine Boutique.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5223942",
+   "spec_id": "Q5223942",
+   "name": "Darling Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.25944,
+    "lat": -33.31694
+   },
+   "atlas": {
+    "card_text": "Darling Wind Farm was one of the first three wind farms in South Africa. It is located 70 km (43 mi) north of Cape Town, between Darling and Yzerfontein on the west coast of South Africa. Darling Wind Power was incorporated in 2004 as the special purpose vehicle to develop, construct, finance, own and operate the Darling Wind Farm, which was at the time declared a national demonstration project.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5223942",
+    "url": "https://www.wikidata.org/wiki/Q5223942",
+    "labels": {
+     "en": "Darling Wind Farm"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.31694444,
+     "lng": 18.25944444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Darling South Africa wind turbines.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Darling_South_Africa_wind_turbines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Darling_South_Africa_wind_turbines.jpg",
+     "credit": "Kalle Pihlajasaari",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-04-10",
+     "description": "Wind turbines at Darling wind farm near Yzerfontein, Western Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Darling Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Darling_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Darling Wind Farm was one of the first three wind farms in South Africa. It is located 70 km (43 mi) north of Cape Town, between Darling and Yzerfontein on the west coast of South Africa. Darling Wind Power was incorporated in 2004 as the special purpose vehicle to develop, construct, finance, own and operate the Darling Wind Farm, which was at the time declared a national demonstration project. \nOn 16 October 2018, ENERTRAG South Africa acquired 100% of the shares of Darling Wind Power (Pty) Ltd from Clean Energy Africa Investments (Pty) Ltd.",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

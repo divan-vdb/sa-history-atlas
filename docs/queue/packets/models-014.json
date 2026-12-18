@@ -1,0 +1,2648 @@
+{
+ "batch": "models-014",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q135113933",
+   "spec_id": "Q135113933",
+   "name": "Port Elizabeth Main Library",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.62274,
+    "lat": -33.96202
+   },
+   "atlas": {
+    "card_text": "Port Elizabeth Main Library is a historic building located in Port Elizabeth, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q135113933",
+    "url": "https://www.wikidata.org/wiki/Q135113933",
+    "labels": {
+     "en": "Port Elizabeth Main Library"
+    },
+    "description": "building in Port Elizabeth, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.96201805002049,
+     "lng": 25.622740674262936
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Main Library, Port Elizabeth, South Africa.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Main_Library%2C_Port_Elizabeth%2C_South_Africa.jpg/960px-Main_Library%2C_Port_Elizabeth%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Main_Library,_Port_Elizabeth,_South_Africa.jpg",
+     "credit": "Kay-africa",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-15 10:29:37",
+     "description": "Main Library, Govan Mbeki Street, Port Elizabeth, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Port Elizabeth Main Library",
+     "url": "https://en.wikipedia.org/wiki/Port_Elizabeth_Main_Library",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Port Elizabeth Main Library is a historic building located in Port Elizabeth, South Africa.",
+     "sections": {
+      "History": "The origins of the library date back to 1844, when a small reading society called the Port Elizabeth News Society was founded, initially housed in a rented room above a shop in Jetty Street. In 1845, the society moved into the building known as the Commercial Hall, located on the site where the present library now stands. In 1848, a public assembly led to the establishment of a subscription library, funded by public donations, guaranteed annual income, and a state contribution. With these resources, the society acquired ownership of the Commercial Hall. In 1854, the building was leased to the government and converted into a courthouse. Meanwhile, the library moved to several different locations before returning in 31 July 1902, when the current building was officially inaugurated on the site of the old Commercial Hall.\nIn the 1960s, plans were made to demolish the building to make way for a new administrative block, but the project was never carried out and, in 1983, the library was declared a historical monument."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q134961561",
+   "spec_id": "Q134961561",
+   "name": "Harbour Board Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.62504,
+    "lat": -33.96219
+   },
+   "atlas": {
+    "card_text": "The Harbour Board Building is a historic building located in Port Elizabeth, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q134961561",
+    "url": "https://www.wikidata.org/wiki/Q134961561",
+    "labels": {
+     "en": "Old Harbour Board Building"
+    },
+    "description": "building in Port Elizabeth, South Africa",
+    "instance_of": [
+     "historic building"
+    ],
+    "coordinates": {
+     "lat": -33.962194956826515,
+     "lng": 25.62504196786848
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Old Harbour Board Building Fleming Street - Port Elizabeth.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Old_Harbour_Board_Building_Fleming_Street_-_Port_Elizabeth.jpg/960px-Old_Harbour_Board_Building_Fleming_Street_-_Port_Elizabeth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Harbour_Board_Building_Fleming_Street_-_Port_Elizabeth.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-13 18:22:04",
+     "description": "Old Harbour Board Building, Fleming Street, Port Elizabeth"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Harbour Board Building",
+     "url": "https://en.wikipedia.org/wiki/Harbour_Board_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Harbour Board Building is a historic building located in Port Elizabeth, South Africa.",
+     "sections": {
+      "History": "The building, designed by the architecture firm Jones & McWilliams, was used for harbour administration by South African Railways and Harbours for over seventy years. The foundation stone was laid on 14 January 1904 by J. Searle, then Managing Commissioner of the Port Elizabeth Harbour Board. The building was declared a national monument in 1968 and later restored in 1998 by Portnet with architect John Rushmere."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q114393002",
+   "spec_id": "Q114393002",
+   "name": "Port Elizabeth City Hall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.62367,
+    "lat": -33.96245
+   },
+   "atlas": {
+    "card_text": "Port Elizabeth City Hall is a historic city hall located in Port Elizabeth (Gqeberha) in the Eastern Cape, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q114393002",
+    "url": "https://www.wikidata.org/wiki/Q114393002",
+    "labels": {
+     "en": "Port Elizabeth City Hall"
+    },
+    "description": "building in Port Elizabeth, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.96245386043412,
+     "lng": 25.62367329063579
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q615196"
+    ],
+    "creator": [],
+    "architect": [
+     "Robert Archibald"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Port Elizabeth City Hall, front facade.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Port_Elizabeth_City_Hall%2C_front_facade.jpg/960px-Port_Elizabeth_City_Hall%2C_front_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Port_Elizabeth_City_Hall,_front_facade.jpg",
+     "credit": "Martinvl",
+     "licence": "CC BY-SA 4.0",
+     "date": "2016-11-24 21:25:11",
+     "description": "The Port Elizabeth City Hall was built between 1858 and 1862. It was proclaimed a national monument in 1973, burnt down in 1977 and subsequently rebuilt."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Port Elizabeth City Hall",
+     "url": "https://en.wikipedia.org/wiki/Port_Elizabeth_City_Hall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Port Elizabeth City Hall is a historic city hall located in Port Elizabeth (Gqeberha) in the Eastern Cape, South Africa.",
+     "sections": {
+      "History": "The building was erected around 1862 by the design of architect Robert Archibald. The clock tower was added in 1883.\nThe building was declared a national monument on 7 December 1973."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13034222",
+   "spec_id": "Q13034222",
+   "name": "Alhambra Theatre (Johannesburg)",
+   "name_af": "Alhambra-teater, Johannesburg",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05846,
+    "lat": -26.19455
+   },
+   "atlas": {
+    "card_text": "\nThe Alhambra Theatre is a theatre that opened in 1977 in Doornfontein, Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13034222",
+    "url": "https://www.wikidata.org/wiki/Q13034222",
+    "labels": {
+     "af": "Alhambra-teater, Johannesburg",
+     "en": "Alhambra Theatre"
+    },
+    "description": "theatre in Johannesburg, South Africa, originally a cinema",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -26.1945491,
+     "lng": 28.0584628
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1977-04-17",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Alhambra Theatre (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Alhambra_Theatre_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Alhambra Theatre is a theatre that opened in 1977 in Doornfontein, Johannesburg, South Africa.",
+     "sections": {
+      "History": "A cinema in Doornfontein was restored in 1977 and converted into a live performance space for musical theatre by the Johannesburg Operatic and Dramatic Society. On17 April of that year, it opened with A Night to Remember, directed by Anthony Farmer.\nPieter Toerien bought the theatre around 1981 and staged Peter Shaffer's Amadeus here. Other Toerien productions presented at the Alhambra include Agatha Christie's The Unexpected Guest (1982), John Chapman and Dave Freeman's Key for Two, A. R. Gurney's The Dining Room, and Dan Goggin's Nunsense under the direction of Tobie Cronjé (1988).\nIn 1983, Toerien opened a new auditorium, the Leonard Rayne Theare, here. In 1991, he renovated the Alhambra and added a third auditorium, the Richard Haines Theatre. The restored theatre opened that year on 27 September 1991 with three productions, A Slice of Saturday Night, Love Letters, and Never the Sinner.\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Alhambra-teater, Johannesburg",
+     "url": "https://af.wikipedia.org/wiki/Alhambra-teater%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Alhambra-teater is ’n teater wat in 1977 in Doornfontein, Johannesburg, geopen het.",
+     "sections": {
+      "Geskiedenis": "’n Bioskoop in Doornfontein is in 1977 gerestoureer en in ’n teater omskep vir die Johannesburg Operatic and Dramatic Society se musiekspele. Dit het op 17 April van dié jaar geopen met A Night to Remember, onder regie van Anthony Farmer. Einde Januarie 1979 is die teater gesluit. Pieter Toerien het dit omstreeks 1981 gekoop en Peter Shaffer se Amadeus hier aangebied. Nog Toerien-produksies was onder meer Agatha Christie se The Unexpected Guest (1982), John Chapman en Dave Freeman se Key for Two, A.R. Gurney jr. se The Dining Room en Dan Goggin se Nunsense onder regie van Tobie Cronjé (1988).  \nIn 1983 het Toerien ’n nuwe ouditorium, die Leonard Rayne-teater, hier geopen. In 1991 het hy die Alhambra opgeknap en ’n derde ouditorium, die Richard Haines-teater, bygevoeg. Die gerestoureerde teater het op 27 September van dié jaar heropen met drie produksies: A Slice of Saturday Night, Love Letters en Never the Sinner.    \n\n\n== Verwysings =="
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q20616735",
+   "spec_id": "Q20616735",
+   "name": "Pierneef Theatre",
+   "name_af": "Pierneefteater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.21667,
+    "lat": -25.72389
+   },
+   "atlas": {
+    "card_text": "The Pierneef Theatre is located in the neighborhood of Villieria, Pretoria, South Africa, on the grounds of Rietondale High School, formerly known as Hoërskool Hendrik Verwoerd. The first performance in this theatre was in March 2003, a collaboration with Die Teaterhuisie in Sunnyside, featured acting couple Petru Wessels and Carel Trichardt. It has become renowned nationwide since then, and hosted several foreign entertainers as well.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20616735",
+    "url": "https://www.wikidata.org/wiki/Q20616735",
+    "labels": {
+     "af": "Pierneefteater",
+     "en": "Pierneef Theatre"
+    },
+    "description": "theatre in Pretoria, South Africa",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -25.72388889,
+     "lng": 28.21666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "2003-03",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Pierneefteater2.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pierneefteater2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Pierneefteater2.jpg",
+     "credit": "Own work",
+     "licence": "CC BY-SA 3.0",
+     "date": "Unknown date",
+     "description": "Pierneefteater"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pierneef Theatre",
+     "url": "https://en.wikipedia.org/wiki/Pierneef_Theatre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Pierneef Theatre is located in the neighborhood of Villieria, Pretoria, South Africa, on the grounds of Rietondale High School, formerly known as Hoërskool Hendrik Verwoerd. The first performance in this theatre was in March 2003, a collaboration with Die Teaterhuisie in Sunnyside, featured acting couple Petru Wessels and Carel Trichardt. It has become renowned nationwide since then, and hosted several foreign entertainers as well.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Pierneefteater",
+     "url": "https://af.wikipedia.org/wiki/Pierneefteater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Pierneefteater is geleë in Villieria, Pretoria, op die terrein van die destydse Hoërskool Hendrik Verwoerd, wat in 2019 herdoop is tot Rietondale Secondary School. Dit het in Maart 2003 sy eerste opvoering op die planke gebring, en was 'n voortvloeisel van Die Teaterhuisie in Sunnyside, wat deur die akteurspaar Petru Wessels en Carel Trichardt bestuur is. Dit het sedertdien landwyd bekend geraak, en enkele buitelandse kunstenaars het ook al by die teater opgetree.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17402128",
+   "spec_id": "Q17402128",
+   "name": "Fountains Valley, Pretoria",
+   "name_af": "Fonteinedal",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.1939,
+    "lat": -25.7811
+   },
+   "atlas": {
+    "card_text": "The Fountains Valley is a recreational resort at the southern entrance to Pretoria in South Africa. It was proclaimed as a nature reserve by President Paul Kruger on 1 February 1895. Consequently, this 60 ha reserve, along with the contiguous Groenkloof Nature Reserve, constitute the oldest nature reserves on the African continent.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17402128",
+    "url": "https://www.wikidata.org/wiki/Q17402128",
+    "labels": {
+     "af": "Fonteinedal",
+     "en": "Fountains Valley, Pretoria"
+    },
+    "description": "natural reserve and recreational resort",
+    "instance_of": [
+     "resort"
+    ],
+    "coordinates": {
+     "lat": -25.7811,
+     "lng": 28.1939
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fountains Valley, Pretoria",
+     "url": "https://en.wikipedia.org/wiki/Fountains_Valley%2C_Pretoria",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Fountains Valley is a recreational resort at the southern entrance to Pretoria in South Africa. It was proclaimed as a nature reserve by President Paul Kruger on 1 February 1895. Consequently, this 60 ha reserve, along with the contiguous Groenkloof Nature Reserve, constitute the oldest nature reserves on the African continent.\nThe Apies River flows through the resort, and the area has two natural water sources. The resort has various recreational facilities such as a caravan park, swimming pool, lapa, playground and barbecue facilities.\nThe historic ruins of the house of Lucas Cornelius Bronkhorst (1795–1875) are located near the resort. The Bronkhorst family was part of Hendrik Potgieter's trek party during the Great Trek, and were the first owners of the farms in the district where Pretoria was later established.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Fonteinedal",
+     "url": "https://af.wikipedia.org/wiki/Fonteinedal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Fonteinedal is 'n ontspanningsoord in die suide van Pretoria wat deur President Paul Kruger as 'n natuurreservaat geproklameer is op 1 Februarie 1895 - dit is die oudste natuurreservaat op die Afrika-kontinent.\nDie Apiesrivier vloei deur die oord, en daar is twee natuurlike waterbronne in die gebied. Die oord beskik oor verskeie ontspanningsgeriewe, soos 'n karavaanpark, swembad, lapas, speelpark en braaigeriewe. \nDie geskiedkundige ruïnes van Lucas Cornelius Bronkhorst (1795-1875) se huis is op die oord geleë. Die Bronkhorst-familie was deel van Hendrik Potgieter se trekgeselskap gedurende die Groot Trek, en was die eerste eienaars van die plase in die distrik waar Pretoria later gestig is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13034217",
+   "spec_id": "Q13034217",
+   "name": "Alexander Theatre (Johannesburg)",
+   "name_af": "Alexander-teater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03513,
+    "lat": -26.19217
+   },
+   "atlas": {
+    "card_text": "The Alexander Theatre is a theatre in Braamfontein, Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13034217",
+    "url": "https://www.wikidata.org/wiki/Q13034217",
+    "labels": {
+     "af": "Alexander-teater",
+     "en": "Alexander Theatre"
+    },
+    "description": "theater in Johannesburg, South Africa",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -26.19216676159896,
+     "lng": 28.03512700993462
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1951-11",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Braamfontein"
+    ],
+    "picture_for_reference_only": {
+     "file": "Alexander Theatre, Johannesburg.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Alexander_Theatre%2C_Johannesburg.jpg/960px-Alexander_Theatre%2C_Johannesburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Alexander_Theatre,_Johannesburg.jpg",
+     "credit": "None",
+     "licence": "CC0",
+     "date": "2013-03-02 17:21:24",
+     "description": "Alexander Theatre, Johannesburg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Alexander Theatre (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Alexander_Theatre_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Alexander Theatre (also known as The Alex) is a theatre in Braamfontein, Johannesburg, South Africa.",
+     "sections": {
+      "History": "The initial idea for the theatre came about in 1929, however plans did not come to fruition until 1951 when the theatre could be built thanks to life memberships and public donations. The theatre was originally founded as the Johannesburg Repertory Theatre (also known as the Reps' Theatre), seating 550 people in a Scandinavian design. It opened in Braamfontein in November 1951 as the home of the Johannesburg Repertory Players (Johannesburg Reps).\nOn March 10, 1960, it was renamed the Alexander Theatre after Muriel Alexander, the founder of the Johannesburg Reps and a renowned actress, director and\nteacher of speech and drama. It opened with Hugh Goldie's production of George Bernard Shaw's Caesar and Cleopatra. The theatre was later used for professional performances by the Reps as well as by other companies. The Reps' last performance here was held in 1969: Noël Coward's Present Laughter. Later, TRUK (Transvaal Performing Arts Center) leased it, and around 1978, that arts council purchased it. By 1997 the theatre had fallen victim to the urban decay of the inner city and subsequently closed with a fall in attendance. In 2001 due to the efforts of the Reps and the theatre's owners, including Jack Ginsburg, the building underwent a R2.5 million refurbishment program and the theatre reopened. In 2006, Adam Levy bought and restored the theatre as part of his urban renewal program in Braamfontein. As much as possible of the original architecture has been preserved. The new venue opened in July 2007 with Hazel Feldman's production of the rock musical Rent."
+     }
+    },
+    "af": {
+     "title": "Alexander-teater",
+     "url": "https://af.wikipedia.org/wiki/Alexander-teater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Alexander-teater (algemeen bekend as Die Alex) is ’n teater in Braamfontein, Johannesburg.",
+     "sections": {
+      "Geskiedenis": "Die teater was oorspronklik bekend as die Johannesburg Repertory Theatre (algemeen bekend as die Reps' Theatre), met sitplek vir 550 mense en ’n Skandinawiese ontwerp. Dit het in November 1951 in Braamfontein geopen as die tuiste van die Johannesburg Repertory Players (Johannesburg Reps).\nOp 10 Maart 1960 is dit na die Alexander-teater hernoem ter ere van Muriel Alexander, die stigter van die Johannesburg Reps. Dit het toe geopen met Hugh Goldie se produksie van Bernard Shaw se Caesar and Cleopatra. Die teater is daarna vir professionele vertonings deur die Reps sowel as ander geselskappe gebruik. Die Reps het hul laaste vertoning in 1969 hier gehou: Noël Coward se Present Laughter. Later het Truk dit gehuur en omstreeks 1978 het die kunsteraad dit gekoop. In die 1990's is die teater se deure gesluit weens ’n afname in bywoning met ’n vertoning van Ipi Thombi en teen 1997 is die gebou nie meer gebruik nie omdat dit in ’n verwaarloosde toestand was.\nIn 2006 is dit deur Adam Levy gekoop en gerestoureer as deel van ’n opknappingsprogram in Braamfontein. So ’n groot deel as moontlik van die oorspronklike argitektuur het behoue gebly. Die nuwe ruimte het in Julie 2007 heropen met Hazel Feldman se produksie van die rockmusiekspel Rent."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q3182656",
+   "spec_id": "Q3182656",
+   "name": "Johannesburg Central Police Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03139,
+    "lat": -26.20639
+   },
+   "atlas": {
+    "card_text": "The Johannesburg Central Police Station is a South African Police Service police station in downtown Johannesburg, South Africa. From its unveiling in 1968 until September 1997, it was called John Vorster Square, after Prime Minister B.J. Vorster.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3182656",
+    "url": "https://www.wikidata.org/wiki/Q3182656",
+    "labels": {
+     "en": "Johannesburg Central Police Station"
+    },
+    "description": "building",
+    "instance_of": [
+     "police station"
+    ],
+    "coordinates": {
+     "lat": -26.20638889,
+     "lng": 28.03138889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1968",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Johannesburg Central Police Station",
+     "url": "https://en.wikipedia.org/wiki/Johannesburg_Central_Police_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Johannesburg Central Police Station is a South African Police Service police station in downtown Johannesburg, South Africa. From its unveiling in 1968 until September 1997, it was called John Vorster Square, after Prime Minister B.J. Vorster.",
+     "sections": {
+      "History": "John Vorster Square was officially opened on the 23 August 1968 by John Vorster, then the prime minister of the Republic of South Africa. It was a 10 storey, blue-coloured cement building. The ninth and tenth floors were occupied by the Security Branch of the South African Police, while the detainees cells were on the lower floors of the building. In September 1997, John Vorster Square was renamed Johannesburg Central Police Station, and the decorative bust of Vorster was removed. It now houses the South African Police Service."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4205816",
+   "spec_id": "Q4205816",
+   "name": "Yale–Columbia Southern Observatory",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.02917,
+    "lat": -26.18722
+   },
+   "atlas": {
+    "card_text": " ·",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4205816",
+    "url": "https://www.wikidata.org/wiki/Q4205816",
+    "labels": {
+     "en": "Yale-Columbia Station"
+    },
+    "description": "South Africa",
+    "instance_of": [
+     "astronomical observatory",
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.18722222,
+     "lng": 28.02916667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "1762",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1925",
+    "opened": "1925",
+    "removed_or_demolished": "1951",
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Yale telescope at night.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Yale_telescope_at_night.jpg/960px-Yale_telescope_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Yale_telescope_at_night.jpg",
+     "credit": "Derek J Moore",
+     "licence": "CC BY 4.0",
+     "date": "2025-09-24",
+     "description": "Yale telescope at night"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Yale–Columbia Southern Observatory",
+     "url": "https://en.wikipedia.org/wiki/Yale%E2%80%93Columbia_Southern_Observatory",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "· \n\nThe Yale Southern Observatory is an astronomical observatory established by Yale University in 1925 on Milner Park Show Grounds in Johannesburg, South Africa. The building would soon be incorporated into the campus of the University of the Witwatersrand, as campus expanded.\nColumbia University subsequently collaborated with Yale in the 1940s, and this facility became known as the Yale-Columbia Southern Observatory (YCSO).\nThe establishment of the southern observatory was initiated by Frank Schlesinger, director of the Yale University Observatory and publisher of the Bright Star Catalogue. Schlesinger wanted to determine the distances of southern stars, but he also wanted to do so economically. He sailed to South Africa with a 26-inch refractor, intended for the Yale Southern Telescope, and supervised the refractor's mounting.\nThe refractor was housed in a meridian building and movement on either side of the meridian was restricted, resulting in large \"dead zones\", areas of the sky that are not available for observations. No residences were built near the meridian building to avoid light pollution. Intensive observations with this telescope, in conjunction with those at the Cape Observatory, made the knowledge of the distances of southern stars almost as complete as for northern stars. In 1951, the 23 year program for determining distances to stars in the Southern Hemisphere was completely completed. The observatory had fulfilled its primary function and, due to increasing",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7291434",
+   "spec_id": "Q7291434",
+   "name": "Rand Refinery",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.155,
+    "lat": -26.21889
+   },
+   "atlas": {
+    "card_text": "Rand Refinery (Pty) Limited is the world's largest integrated single-site precious metals refining and smelting complex. It was established in 1920 to refine gold within South Africa, which had previously been refined in London.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7291434",
+    "url": "https://www.wikidata.org/wiki/Q7291434",
+    "labels": {
+     "en": "Rand Refinery"
+    },
+    "description": "precious metals refinery in South Africa",
+    "instance_of": [
+     "mint"
+    ],
+    "coordinates": {
+     "lat": -26.218889,
+     "lng": 28.155
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1920-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rand Refinery",
+     "url": "https://en.wikipedia.org/wiki/Rand_Refinery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rand Refinery (Pty) Limited is the world's largest integrated single-site precious metals refining and smelting complex. It was established in 1920 to refine gold within South Africa, which had previously been refined in London.",
+     "sections": {
+      "History": "It was established in 1920 in Germiston, South Africa, by the Chamber of Mines of South Africa to refine all the gold produced by South Africa's gold mines instead of in London. As of 1919, the Bank of England would receive consignments of raw gold from the producers and issue it to individual refineries, refined and then returned to the Bank for sale, and the hope was that after the Rand Refinery was built, the gold industry would still be financed in London and that the refined gold would be sold in the latter. On 27 November 1920, Rand Refinery Ltd was registered as a private company, the capital raised from shares of gold mining companies that were members of the Chamber of Mines. The building of the facilities commenced in August 1920. Low-quality ingots would be received from the gold mines and then refined to 99.6% purity and then sold to the South African Reserve Bank for sale around the world on the London and Zurich bullion markets. By 1922, the supply of gold to London was almost nonexistent and impacted the two major UK refiners, Johnson Matthey and Rothschild. Rand Refinery is one of five companies accredited as Good Delivery Referees by London Bullion Market Association (LBMA)."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7115456",
+   "spec_id": "Q7115456",
+   "name": "Oxford Shul",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05157,
+    "lat": -26.16336
+   },
+   "atlas": {
+    "card_text": "The Oxford Shul is an Orthodox Jewish congregation and synagogue, located in Riviera, near the suburbs of Saxonwold, Houghton and Killarney, in Johannesburg, in the region of Gauteng, South Africa. The congregation was established in 1943 and moved into its current building in 1962. The sanctuary is one of the largest in the Southern Hemisphere, with seating for 1,500 congregants.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7115456",
+    "url": "https://www.wikidata.org/wiki/Q7115456",
+    "labels": {
+     "en": "Oxford Shul"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.163364,
+     "lng": 28.051569
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oxford Shul",
+     "url": "https://en.wikipedia.org/wiki/Oxford_Shul",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Oxford Shul is an Orthodox Jewish congregation and synagogue, located in Riviera, near the suburbs of Saxonwold, Houghton and Killarney, in Johannesburg, in the region of Gauteng, South Africa. The congregation was established in 1943 and moved into its current building in 1962. The sanctuary is one of the largest in the Southern Hemisphere, with seating for 1,500 congregants.",
+     "sections": {
+      "History": "The Oxford Synagogue was founded in 1943 and a 0.81-hectare (2-acre) site was purchased.\nIn 1944 the Oxford Synagogue joined the United Hebrew Congregation of South Africa as a third constituent synagogue. In 1945 the first High Festival Services were held in the large Tudor House, by then partly converted into a small synagogue accommodating 400 congregants. In November of the same year a dedication service was held with the Chief Rabbi Louis Isaac Rabinowitz officiating. The first rabbi was W. Yesorsky, who was succeeded in 1947 by J. Rozowski.\nIn 1949 building began on the hall, a synagogue accommodating 800 worshippers. In 1954 an extra 0.81 ha (2 acres) of land adjacent to the synagogue property and facing Riviera Road were purchased, and the present nursery school and the double-storey education block opened. The official opening of the synagogue took place in August 1962. In 1963 at a banquet the reconstructed hall was named “The Simon Kuper Hall” in honour of a member of the congregation.\nIn 1964 the architects, S. A. Abramowitch, Pinshow and Schneider, received an Award of Merit from the Transvaal Provincial Institute of Architects for the best ecclesiastical building erected in the Transvaal from 1954 to 1964. In 1965 the Menorah Primary School began as a branch of the Yeshiva College of South Africa. Many of the older members of the congregation lived in neighbouring Killarney, with several residing in the Art Deco building, Daventry Court, now a heritage landmark.\nOver 2,000 people attended a memorial service at the synagogue in 2013 for former president, Nelson Mandela. Mandela's successor, Thabo Mbeki addressed the congregation."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6905024",
+   "spec_id": "Q6905024",
+   "name": "Montecasino",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.01282,
+    "lat": -26.02413
+   },
+   "atlas": {
+    "card_text": "Montecasino, popularly shortened to Monte, is a casino and leisure development in Fourways, Sandton, in the Gauteng province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6905024",
+    "url": "https://www.wikidata.org/wiki/Q6905024",
+    "labels": {
+     "en": "Montecasino"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "casino"
+    ],
+    "coordinates": {
+     "lat": -26.0241333,
+     "lng": 28.0128193
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Montecasino helium balloon-002.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Montecasino_helium_balloon-002.jpg/960px-Montecasino_helium_balloon-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Montecasino_helium_balloon-002.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2006-09-23",
+     "description": "Lindstrand tethered helium aerostat HiFlyer, passenger balloon rising over Montecasino in Fourways, Johannesburg, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Montecasino",
+     "url": "https://en.wikipedia.org/wiki/Montecasino",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Montecasino, popularly shortened to Monte, is a casino and leisure development in Fourways, Sandton, in the Gauteng province of South Africa.\nIt was designed by American company Creative Kingdom Inc. and built by South African architect Joel Martins of the architectural firm Bentel Associates International at a cost of R1.6 billion. It first opened its doors on 30 November 2001 and it currently attracts over 9.3 million visitors annually.\nThe development is themed after Monte Cassino . It has been designed to replicate an ancient Tuscan village. The main casino building has a fake sky painted on the ceiling, transitioning from light on one side to dark on the other.\nMontecasino is owned by Joel Martins – a partnership between Southern Sun and Tsogo Investments. Tsogo Investments is a Black Economic Empowerment (BEE) group, and the hotel component of Tsogo Sun's casinos are developed and managed by Southern Sun. Tsogo Sun holds the casino license for Montecasino.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7098682",
+   "spec_id": "Q7098682",
+   "name": "Oprah Winfrey Leadership Academy for Girls",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05528,
+    "lat": -26.54694
+   },
+   "atlas": {
+    "card_text": "The Oprah Winfrey Leadership Academy for Girls – South Africa (OWLAG) is a boarding school for girls, grades 8–12, in Henley on Klip, Gauteng Province, South Africa. The school is a project begun by the American entrepreneur and philanthropist Oprah Winfrey in 2002, after discussion with former South African president Nelson Mandela in 2000. OWLAG opened in 2007, and its inaugural class of 72 girls graduated in 2011.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7098682",
+    "url": "https://www.wikidata.org/wiki/Q7098682",
+    "labels": {
+     "en": "Oprah Winfrey Leadership Academy for Girls"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.54694444,
+     "lng": 28.05527778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2007-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Oprah Winfrey School.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Oprah_Winfrey_School.JPG/960px-Oprah_Winfrey_School.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_School.JPG",
+     "credit": "Andbrew.downes",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-04-07",
+     "description": "Main entrance to the Oprah Winfrey Leadership Academy for Girls"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oprah Winfrey Leadership Academy for Girls",
+     "url": "https://en.wikipedia.org/wiki/Oprah_Winfrey_Leadership_Academy_for_Girls",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Oprah Winfrey Leadership Academy for Girls – South Africa  (OWLAG) is a boarding school for girls, grades 8–12, in Henley on Klip, Gauteng Province, South Africa. The school is a project begun by the American entrepreneur and philanthropist Oprah Winfrey in 2002, after discussion with former South African president Nelson Mandela in 2000. OWLAG opened in 2007, and its inaugural class of 72 girls graduated in 2011.\nInspired by her own disadvantaged childhood, Winfrey stated that she founded the Leadership Academy to provide educational and leadership opportunities for academically gifted girls from impoverished backgrounds in South Africa who exhibited leadership qualities for making a difference in the world. She wanted to help girls who grew up like her, \"economically disadvantaged, but not poor in mind or spirit\".\nThe school teaches the Independent Examinations Board (IEB) curriculum writes the South African National Senior Certificate.\nIn May 2021, Lindiwe Tsope became the first graduate of the Academy to be awarded a PhD.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7416989",
+   "spec_id": "Q7416989",
+   "name": "Sandton City",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05417,
+    "lat": -26.10833
+   },
+   "atlas": {
+    "card_text": "Sandton City is a large shopping centre situated in Sandton, Gauteng, South Africa. It was built and owned by property development company Rapp and Maister, in partnership with brothers Hilliard and Eli Leibowitz, and was later taken over by Liberty Life.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7416989",
+    "url": "https://www.wikidata.org/wiki/Q7416989",
+    "labels": {
+     "en": "Sandton City"
+    },
+    "description": "shopping mall and cinema in Sandton, Johannesburg Metro, South Africa",
+    "instance_of": [
+     "shopping center",
+     "movie theater"
+    ],
+    "coordinates": {
+     "lat": -26.108333333333,
+     "lng": 28.054166666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2004-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Sandton"
+    ],
+    "picture_for_reference_only": {
+     "file": "Sandton City Logo New.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sandton_City_Logo_New.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Sandton_City_Logo_New.jpg",
+     "credit": "Jtorcato99",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-06-30",
+     "description": "Sandton City New Logo 2011"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sandton City",
+     "url": "https://en.wikipedia.org/wiki/Sandton_City",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sandton City is a large shopping centre situated in Sandton, Gauteng, South Africa. It was built and owned by property development company Rapp and Maister, in partnership with brothers Hilliard and Eli Leibowitz, and was later taken over by Liberty Life (now part of Liberty Holdings Limited).\nThe centre opened to the public on 12 September 1973 and has a gross leasable area of 128,000 m2 (1,380,000 sq ft) of retail space. The office space combined with the Sandton Sun Hotel increase the total area to 215,000 m2 (2,310,000 sq ft). Together, Sandton City and the adjacent Nelson Mandela Square (formerly Sandton Square) form one of the largest retail complexes in Africa with shops such as Louis Vuitton, Gucci, Prada, Patek Phillipe, Dolce & Gabbana and other exclusive boutiques - sometimes referred to as \"the richest square mile in Africa\".\nAs of 2026, Sandton City is the fifth-largest shopping center in South Africa by total gross leasable area.",
+     "sections": {
+      "History": "Sandton City was built as a twenty-one storey, concrete block shopping centre that opened in late 1973. It is an example of the Brutalist architecture that was common in South Africa in the early 1970s. The architecture is also seen in the Golden Acre (Goue Akker), a similar shopping centre built in Cape Town before the construction of Sandton City, the International Terminal at OR Tambo International Airport, the Carlton Centre, new Rand Afrikaans University (now University of Johannesburg), and the JG Strijdom (since renamed the Hillbrow Tower) in Hillbrow, Central Johannesburg. Most of these buildings were conceived in the late 1960s."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7595495",
+   "spec_id": "Q7595495",
+   "name": "St Stithians College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0171,
+    "lat": -26.0864
+   },
+   "atlas": {
+    "card_text": "St Stithians College is a private Methodist school situated in the suburb of Lyme Park in the border of Sandton and Randburg in the Gauteng province of South Africa. Founded in 1953 by Albert Collins, William Mountstephens and Gilbert Tucker, it has consistently ranked amongst the top performing independent schools in South Africa. It follows a co-ordinate educational model within a village of schools consisting of boys' and girls' colleges, boys' and girls' preparatory schools, and a junior preparatory. It is built on a 100 hectare estate, one of the largest school campuses in the country.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7595495",
+    "url": "https://www.wikidata.org/wiki/Q7595495",
+    "labels": {
+     "en": "St Stithians College"
+    },
+    "description": "combined school in South Africa",
+    "instance_of": [
+     "boarding school",
+     "primary school",
+     "combined school"
+    ],
+    "coordinates": {
+     "lat": -26.0864,
+     "lng": 28.0171
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1953",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg",
+     "Gauteng"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Stithians College",
+     "url": "https://en.wikipedia.org/wiki/St_Stithians_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Stithians College (colloquially known as Saints) is a private Methodist school situated in the suburb of Lyme Park in the border of Sandton and Randburg in the Gauteng province of South Africa. Founded in 1953 by Albert Collins, William Mountstephens and Gilbert Tucker, it has consistently ranked amongst the top performing independent schools in South Africa. It follows a co-ordinate educational model within a village of schools consisting of boys' and girls' colleges, boys' and girls' preparatory schools, and a junior preparatory. It is built on a 100 hectare estate, one of the largest school campuses in the country.\nThe college is organized into six schools on its main campus in Johannesburg and maintains facilities at the Kamoka Bush School near Modimolle and the virtual St Stithians Online School. As a Methodist school, it has ties to Kearsney College, Epworth High School, Penryn College and Kingswood College.\nThe Boys' and the Girls' Colleges are members of the Round Square Conference of Schools and G30 Schools Conference.\nSt Stithians College is also the host of the annual Saints Sports Festival, the largest and longest continuous school sports festival in the world. The 2017 edition witnessed over 1,400 participants in 8 fields of sport, 200 fixtures and over 50,000 spectators.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18345797",
+   "spec_id": "Q18345797",
+   "name": "Chamber of Mines Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03876,
+    "lat": -26.2076
+   },
+   "atlas": {
+    "card_text": "The Chamber of Mines building in Johannesburg was constructed by the company of Emely and Scott in 1921. It was then renovated by the partnership of Kef Gardiner & McFadyan. The building is owned by the South African Chamber of Mines which does not participate in mining directly but undertakes many functions and activities including research on behalf of the industry as a whole.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18345797",
+    "url": "https://www.wikidata.org/wiki/Q18345797",
+    "labels": {
+     "en": "Chamber of Mines Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.207599362122373,
+     "lng": 28.038755410442658
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1954",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Chamber of Mines 001 (another copy).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Chamber_of_Mines_001_%28another_copy%29.jpg/500px-Chamber_of_Mines_001_%28another_copy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chamber_of_Mines_001_(another_copy).jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-10-19 13:06:42",
+     "description": "This is the Chamber of mines building in Main street and Saur streets. It is a building that belongs to the Johannesburg Chamber of Mines South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Chamber of Mines Building",
+     "url": "https://en.wikipedia.org/wiki/Chamber_of_Mines_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Chamber of Mines building  in Johannesburg was constructed by the company of  Emely and Scott in 1921. It was then renovated by the partnership of Kef Gardiner & McFadyan. The building is owned by the South African Chamber of Mines which does not participate in mining directly but undertakes many functions and activities including research on behalf of the industry as a whole.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18393436",
+   "spec_id": "Q18393436",
+   "name": "Rand Club",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0413,
+    "lat": -26.2061
+   },
+   "atlas": {
+    "card_text": "The Rand Club is a private members' club in Johannesburg, South Africa, founded in October 1887. The current (third) clubhouse was designed by architects Leck & Emley in 1902 and its construction completed in 1904. Cecil John Rhodes helped to select the location. Reconceived in 2016, it changed policy to welcome members regardless of race or gender.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18393436",
+    "url": "https://www.wikidata.org/wiki/Q18393436",
+    "labels": {
+     "en": "Rand Club Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.2061,
+     "lng": 28.0413
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1904",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "00000-Rand Club-Johannesburg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/00000-Rand_Club-Johannesburg-s.jpg/960px-00000-Rand_Club-Johannesburg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:00000-Rand_Club-Johannesburg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 000000000."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rand Club",
+     "url": "https://en.wikipedia.org/wiki/Rand_Club",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Rand Club is a private members' club in Johannesburg, South Africa, founded in October 1887. The current (third) clubhouse was designed by architects Leck & Emley in 1902 and its construction completed in 1904. Cecil John Rhodes helped to select the location. Reconceived in 2016, it changed policy to welcome members regardless of race or gender.",
+     "sections": {
+      "History": "The club was founded in 1887 only a year after the city of Johannesburg itself was formed. The need for such an establishment was felt as, in the burgeoning gold rush tent town of the time, there was little infrastructure and no suitable locale for distinguished visitors or pioneers to call in or be received at. It is said that Cecil John Rhodes was walking along the newly laid-out Marshall's Township together with Dr Hans Sauer, the first District Surgeon of the Transvaal Republic; both of them stopped at the intersection of what is now Commissioner and Loveday streets, with Rhodes proclaiming that \"this place will do for a club.” The official address is 33 Loveday Street, Marshalltown, Johannesburg.\nThe first subscribers, who became the founding Members, received two plots as a voluntary contribution and purchased two additional ones to ensure that the future building provided spacious facilities. The construction of the first clubhouse promptly began with the erection of a simple single-story structure, housing a bar, a billiards room, four conference rooms, and offices for the chairman and the secretary. This quickly proved inadequate and this structure was demolished to make way for a double-story Victorian building, then deemed the finest in Johannesburg, with colonnaded verandas, trelliswork, French windows, and Corinthian pillars. By 1902, this too proved inadequate and was replaced with the current, third, clubhouse.\nThe club and its Members have played important parts and have held notable positions in South African history. Mining magnates such as Sir Jilius Jeppe, Sir Hermann Eckstein and Sir Lionel Phillips were instrumental in turning the Witwatersrand into the largest goldfield in the world, as well as for sponsoring the construction of the Johannesburg Art Gallery and donating important pieces of art to it. Rhodes's associate, Dr Leander Starr Jameson, together with his fellow plotters from the Transvaal Reform Committee plotted the overthrow of the government of the Transvaal from the club's Main Bar. The club was one of the targets of the striking miners during the Rand Rebellion of 1922 and was briefly barricaded during the disturbances.\nAlthough once having around 3,000 members, the club had around 450 members in 2025."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233916",
+   "spec_id": "Q24233916",
+   "name": "Joburg Theatre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04,
+    "lat": -26.19
+   },
+   "atlas": {
+    "card_text": "Joburg Theatre Complex, previously known as the Johannesburg Civic Theatre, is a group of four theatres situated in Braamfontein, Johannesburg, South Africa. It was built in 1962, refurnished in the late 1980s and reopened in the early 1990s before it was re-branded in 2009. It is a venue that stages both Broadway musicals and home-grown productions, and is one of the few theatres open in Johannesburg for independent productions.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233916",
+    "url": "https://www.wikidata.org/wiki/Q24233916",
+    "labels": {
+     "en": "Joburg Theatre"
+    },
+    "description": "theatre in Johannesburg, South Africa",
+    "instance_of": [
+     "theatre building",
+     "organization"
+    ],
+    "coordinates": {
+     "lat": -26.19,
+     "lng": 28.04
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1962",
+    "opened": "1962",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "South Africa-Johannesburg-Johannesburg Civic Theatre01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/South_Africa-Johannesburg-Johannesburg_Civic_Theatre01.jpg/960px-South_Africa-Johannesburg-Johannesburg_Civic_Theatre01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_Africa-Johannesburg-Johannesburg_Civic_Theatre01.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-05-31",
+     "description": "Johannesburg  Civic Theater, Loveday Street, Braamfontein, Johannesburg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Joburg Theatre",
+     "url": "https://en.wikipedia.org/wiki/Joburg_Theatre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Joburg Theatre Complex, previously known as the Johannesburg Civic Theatre, is a group of four theatres situated in Braamfontein, Johannesburg, South Africa. It was built in 1962, refurnished in the late 1980s and reopened in the early 1990s before it was re-branded in 2009. It is a venue that stages both Broadway musicals and home-grown productions, and is one of the few theatres open in Johannesburg for independent productions.",
+     "sections": {
+      "History": "The idea for a theatre has its origins in 1959 to celebrate the 50th anniversary of the Union of South Africa called the Union Festival; an initial fund of R100,000 had been set aside by the Johannesburg City Council for an event and when the city was excluded from arranging a cultural event by the South African government, the idea of using the money for a civic theatre was introduced. Initially the idea was for a 750-seat theatre but this was soon scrapped in favour of an 1120-seat facility. Johannesburg City Council Mayor, Alec Gorshel, would break the ground at a ceremony at the construction site on 16 September 1960. Johannesburg Civic Theatre was completed in 1962, at a cost of R720,000 and was opened with a gala event on 27 August 1962, attended by the Mayor of Johannesburg and other civic dignitaries. The first production was Offenbach's Tales of Hoffmann with the next 31 weeks devoted to operas, ballet, dramas' light music and recitals with 145,000 guests attending in the first year and by the end of 1963, the figure had risen to 216,000. The theatre, owned by council, would be managed by the non-profit Johannesburg Civic Theatre Association which up until 1992 was made up of all white governors and management committee consisting of city council members and civic leaders. Johannesburg councillor Pieter M. Roos was its first chairman. \nFrom its opening in 1962, the theatre was open to white people only due to the Reservation of Separate Amenities Act, 1953, which made mixed audiences at live theatre a criminal act. By April 1978, theatres could apply to open their seating to integrated audiences. The late 1970s saw the beginnings of an international cultural boycott of South Africa by international performers, playwrights and of new works, which affected what was available for production at the Civic Theatre and this boycott would continue until the early 1990s. A more local effect on the size of audiences attending the theatre was caused by the introduction of television in South Africa in January 1976.\nA puppet theatre was established at the Civic Theatre in 1964. Children were entertained outside the complex, at the Rand Easter Show and by the use of a city bus that had been outfitted as a mobile theatre. The theatre was attended by international puppeteer companies. The puppet theatre was disbanded in 1987 and the puppets were donated to Rand Afrikaans University (RAU) now the University of Johannesburg.\nIn 1987, the Theatre was closed for two years of renovations costing R29 million; however, it would be five years before the theatre reopened, with renovations having cost R120 million. The backstage facilities and technical areas were overhauled, the main theatres height increased, and electrical work, lightning and cooling and heating improved. To reopen in September 1992, the theatre failed to secure an international act for its opening night. Les Misérables international producers cancelled and after much negotiation with the ant"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18111456",
+   "spec_id": "Q18111456",
+   "name": "Cuthberts Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04354,
+    "lat": -26.20329
+   },
+   "atlas": {
+    "card_text": "The Cuthberts Building is a Victorian style building found in the city of Johannesburg. The building was designed by architects Stucke & Bannister. Construction of the building began in 1903 and completed in 1904. It rapidly became a major landmark in the mining town and was declared a National Monument on 27 June 1986.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18111456",
+    "url": "https://www.wikidata.org/wiki/Q18111456",
+    "labels": {
+     "en": "Cuthberts Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.203287160736668,
+     "lng": 28.043539725306594
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1904",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cuthberts Building Johannesburg.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cuthberts_Building_Johannesburg.jpg/960px-Cuthberts_Building_Johannesburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuthberts_Building_Johannesburg.jpg",
+     "credit": "Steamhunter",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-10-29",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/228/0099.\n The firm of WM Cuthbert &amp; Co, shoe merchants, was established in 1882. Their Johannesburg building was designed by architects Stucke &amp; Bannister and was completed in 1904. It rapidly became a major landm"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cuthberts Building",
+     "url": "https://en.wikipedia.org/wiki/Cuthberts_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cuthberts Building is a Victorian style building found in the city of Johannesburg. The building was designed by architects Stucke & Bannister. Construction of the building began in 1903 and completed in 1904. It rapidly became a major landmark in the mining town and was declared a National Monument on 27 June 1986.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2369624",
+   "spec_id": "Q2369624",
+   "name": "Secunda CTL",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.16575,
+    "lat": -26.55369
+   },
+   "atlas": {
+    "card_text": "Secunda CTL is a synthetic fuel plant owned by Sasol at Secunda, Mpumalanga in South Africa. It uses coal liquefaction to produce petroleum-like synthetic crude oil from coal. The process used by Sasol is based on the Fischer–Tropsch process. It is the largest coal liquefaction plant in the world.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2369624",
+    "url": "https://www.wikidata.org/wiki/Q2369624",
+    "labels": {
+     "en": "Secunda CTL"
+    },
+    "description": "synthetic fuel plant in South Africa",
+    "instance_of": [
+     "coal liquefaction plant",
+     "oil refinery"
+    ],
+    "coordinates": {
+     "lat": -26.553694444444446,
+     "lng": 29.16575
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Secunda CTL",
+     "url": "https://en.wikipedia.org/wiki/Secunda_CTL",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Secunda CTL is a synthetic fuel plant owned by Sasol at Secunda, Mpumalanga in South Africa. It uses coal liquefaction to produce petroleum-like synthetic crude oil from coal. The process used by Sasol is based on the Fischer–Tropsch process. It is the largest coal liquefaction plant in the world.\nSecunda CTL consists of two production units. The Sasol II unit was constructed in 1980 and the Sasol III unit in 1984.  It has total production capacity of 160,000 barrels per day (25,000 m3/d).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q25613683",
+   "spec_id": "Q25613683",
+   "name": "Peperbus",
+   "name_af": "Peperbus, Fraserburg",
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.51227,
+    "lat": -31.91344
+   },
+   "atlas": {
+    "card_text": "The Peperbus was an unusual, hexagonal building on Meyburgh Street, Fraserburg, in the Karoo of South Africa. Along with the Old Parsonage Museum and the Afrikaner Protestant church, earlier an Anglican church designed by Sophy Gray, the Peperbus was one of three national heritage sites the province used to maintain in the town, until it collapsed on 26 September 2026.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25613683",
+    "url": "https://www.wikidata.org/wiki/Q25613683",
+    "labels": {
+     "af": "Peperbus, Fraserburg",
+     "en": "Peperbus"
+    },
+    "description": "building in Fraserburg, Northern Cape, South Afrika",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -31.91343611111111,
+     "lng": 21.512269444444446
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1861",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Karoo Hoogland Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Peperbus, Fraserburg.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Peperbus%2C_Fraserburg.jpg/960px-Peperbus%2C_Fraserburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Peperbus,_Fraserburg.jpg",
+     "credit": "Designed by Carl Arnoldus Bamberger, photographed by Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "Taken on 31 December 2013",
+     "description": "The Peperbus of Fraserburg."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Peperbus",
+     "url": "https://en.wikipedia.org/wiki/Peperbus",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Peperbus (Afrikaans for \"pepper pot\") was an unusual, hexagonal building on Meyburgh Street, Fraserburg, in the Karoo of South Africa. Along with the Old Parsonage Museum and the Afrikaner Protestant church, earlier an Anglican church designed by Sophy Gray, the Peperbus was one of three national heritage sites the province used to maintain in the town, until it collapsed on 26 September 2026.\nA Baster, Adam Jacobs, built the Peperbus in 1861 according to plans drawn up by the Rev. Carl Arnoldus Bamberger, first pastor of the Fraserburg Reformed Church. D.A. Scholtz described it as a shack resembling an 18th-century Baroque pavilion with its curved lines and geometric design. A line drawing holds the building as 10 m from foundation to ceiling, but the building itself is around 8 m. It was originally intended to be the market house, whose bell would open the market. The local market gradually declined in importance, but the Peperbus went on to serve as the town's first library and an office or study for the magistrate, the town clerk, and the curate. It became a municipal election site and provided a place for the AACV to store their hospital furniture. Around 1951, it was the school board office. In the 1960s, the city council established a committee to promote the building as a museum, but it remained vacant for many years. Long-needed restoration work began in April 2016, but the increasingly deteriorated building collapsed on 26 September 2026.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Peperbus, Fraserburg",
+     "url": "https://af.wikipedia.org/wiki/Peperbus%2C_Fraserburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Peperbus was 'n eienaardige, seskantige gebou in Meyburghstraat, Fraserburg, in die Karoo. Saam met die ou pastorie en Afrikaanse Protestantse kerkie, vroeër die Anglikaanse kerk en ontwerp deur Sophia Gray, was dit een van net drie nasionale gedenkwaardighede of provinsiale erfenisterreine op die dorp. Die gebou het op Saterdag 26 September 2026 ineengestort ná langdurige reën.\n'n Baster, Adam Jacobs, het die Peperbus in 1861 opgerig na 'n plan deur ds. Carl Arnoldus Bamberger, eerste leraar van die NG gemeente Fraserburg. D.A. Scholtz beskryf dit as 'n geboutjie wat lyk soos 'n pawiljoentjie van die Barok-tydperk van die 18de eeu met sy gekurfde lyne en geometriese ontwerp. In 'n lyntekening word die deursnit buitemate van die gebou se klipfondasie as 10 meter aangedui en die gebou self sowat 8 meter. Hoogte onbekend. Die oorspronklike bedoeling was dat dit die markhuis moes wees en die klok die opening van die mark moes aankondig. Die mark was gou iets van die verlede, maar daarna het die Peperbus diens gedoen as die magistraat se privaat kantoor, die dorp se eerste biblioteek, die stadsklerk se kantoor, kerkkantoor en studeerkamer van die hulpprediker. Munisipale stemmings is al daarin gehou en later het dit gedien as bergplek van die ACVV se hospitaalmeubels. Omstreeks 1951 was dit die skoolraadskantoor. In die sestigerjare van die 20ste eeu het die stadsraad dit aan 'n komitee afgestaan sodat dit as museum kon dien, maar tans (2015) staan dit al jare lank leeg en is",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q14979156",
+   "spec_id": "Q14979156",
+   "name": "Hilton College (South Africa)",
+   "name_af": "Hilton College",
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.3,
+    "lat": -29.48333
+   },
+   "atlas": {
+    "card_text": "Hilton College, more commonly referred to as Hilton, is a South African private boarding school for boys located near the town of Hilton in the KwaZulu-Natal Midlands. It is situated on a 1,762 ha estate that includes a 550 ha wildlife reserve and the 150 ha school campus.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q14979156",
+    "url": "https://www.wikidata.org/wiki/Q14979156",
+    "labels": {
+     "en": "Hilton College",
+     "af": "Hilton College"
+    },
+    "description": "boarding school in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.48333333,
+     "lng": 30.3
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1872-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Hilton"
+    ],
+    "picture_for_reference_only": {
+     "file": "William Cambell Building.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/William_Cambell_Building.jpg/960px-William_Cambell_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:William_Cambell_Building.jpg",
+     "credit": "Mattpbarry",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-05-16",
+     "description": "A view of the William Campbell Building, Hilton College."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hilton College (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/Hilton_College_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hilton College, more commonly referred to as Hilton, is a South African private boarding school for boys located near the town of Hilton in the KwaZulu-Natal Midlands. It is situated on a 1,762 ha (4,350 acre) estate that includes a 550 ha (1,400 acre) wildlife reserve and the 150 ha (370 acre) school campus.\nHilton College was founded in 1872 by Gould Arthur Lucas and Reverend William Orde Newnham as a non-denominational Christian boys' school. It follows English public school tradition and is a full boarding school, which means all pupils live at the school, and is one of only two such remaining single-sex boys' schools (the other being Michaelhouse) to continue this practice in South Africa.\nHilton's 500 pupils each have access to a personal tutor and have a bespoke academic plan. It has maintained its position as the most expensive school in South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Hilton College",
+     "url": "https://af.wikipedia.org/wiki/Hilton_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hilton College is 'n privaatseunskool wat in 1868 deur eerwaarde William C. Newnham in Pietermaritzburg gestig is. In 1872 is die skool tot 7 km noord van Hiltonweg verskuif.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2598986",
+   "spec_id": "Q2598986",
+   "name": "Gateway Theatre of Shopping",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.06655,
+    "lat": -29.72559
+   },
+   "atlas": {
+    "card_text": "Gateway Theatre of Shopping is a large shopping mall located on uMhlanga Ridge in uMhlanga, KwaZulu-Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2598986",
+    "url": "https://www.wikidata.org/wiki/Q2598986",
+    "labels": {
+     "en": "Gateway Theatre of Shopping"
+    },
+    "description": "shopping centre located on Umhlanga Ridge in Umhlanga, north of Durban, KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -29.725589,
+     "lng": 31.066547
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2001",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": {
+     "file": "Gateway Mall Fountain.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gateway_Mall_Fountain.JPG/960px-Gateway_Mall_Fountain.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Gateway_Mall_Fountain.JPG",
+     "credit": "Nroets",
+     "licence": "CC0",
+     "date": "",
+     "description": "Gateway Mall Fountain"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gateway Theatre of Shopping",
+     "url": "https://en.wikipedia.org/wiki/Gateway_Theatre_of_Shopping",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Gateway Theatre of Shopping (also known simply as Gateway) is a large shopping mall located on uMhlanga Ridge in uMhlanga, KwaZulu-Natal, South Africa. As of 2026, Gateway is the third-largest shopping center in South Africa by total gross leasable area.\nGateway is one of the 100 largest malls in the world.\nThe mall sees more than two million visitors coming through its doors per month. The centre was modelled on the Mall of America and West Edmonton Mall centres and was developed by Old Mutual Properties.\nThe construction and opening of Gateway Theatre of Shopping has also been the driving force for many new developments in the area. Originally a sugar cane plantation, the establishment of Gateway on the site has led to the development of a new town centre and both commercial and residential developments within the region. There is also a hotel attached to the mall called the Gateway Hotel operated by AHA Hotels.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7755822",
+   "spec_id": "Q7755822",
+   "name": "The Oyster Box (South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.08528,
+    "lat": -29.72722
+   },
+   "atlas": {
+    "card_text": "The Oyster Box is a luxury five-star hotel in uMhlanga, just north of Durban, South Africa. It is known for its spa and the outdoor pools which have views on the Indian Ocean.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7755822",
+    "url": "https://www.wikidata.org/wiki/Q7755822",
+    "labels": {
+     "en": "The Oyster Box"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.727222222222,
+     "lng": 31.085277777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "uMhlanga"
+    ],
+    "picture_for_reference_only": {
+     "file": "Oyster Box South Africa.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Oyster_Box_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Oyster_Box_South_Africa.jpg",
+     "credit": "This Particular Greg",
+     "licence": "CC BY-SA 2.0",
+     "date": "2001-09-05",
+     "description": "The Oyster Box Hotel, north Durban"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Oyster Box (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/The_Oyster_Box_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Oyster Box is a luxury five-star hotel in uMhlanga, just north of Durban, South Africa. It is known for its spa and the outdoor pools which have views on the Indian Ocean.",
+     "sections": {
+      "History": "The cottage, originally called Oyster Lodge, was built privately in 1863 with teak, corrugated iron and reinforced concrete. In 1952, the hotel was bought by Ken and Kay O’Connor (brother and sister) who turned it into a tea garden, then a restaurant, and finally a hotel in March 1954.\nThe Oyster hotel has been the official custodian of the Umhlanga lighthouse.\nIn 2006, the hotel, then owned by Wayne Reed, was bought by Stanley and Bea Tollman of Red Carnation Hotels. Renovation work lasted from 2007 to 2009.\nIn October 2016, the South African version of the Monopoly, Monopoly Mzansi, included the Oyster Box as one of the country's top 22 locations and the only hotel in the game."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17052738",
+   "spec_id": "Q17052738",
+   "name": "Nkandla homestead",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.09941,
+    "lat": -28.84397
+   },
+   "atlas": {
+    "card_text": "The private residence of former South African President Jacob Zuma is situated about 24 km (15 mi) south of the rural town of Nkandla in KwaZulu-Natal and is commonly referred to as the Nkandla homestead. During Zuma's presidency, the homestead was the subject of a major public controversy, sometimes referred to as Nkandlagate, concerning what were ostensibly security upgrades to Zuma's compound, at a cost of over R246 million. The use of public funds to make these improvements received significant media coverage and political opposition.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17052738",
+    "url": "https://www.wikidata.org/wiki/Q17052738",
+    "labels": {
+     "en": "Nkandla"
+    },
+    "description": "Jacob Zuma's house",
+    "instance_of": [
+     "homestead",
+     "house"
+    ],
+    "coordinates": {
+     "lat": -28.843968,
+     "lng": 31.099414
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Nkandla"
+    ],
+    "picture_for_reference_only": {
+     "file": "President Jacob Zuma's Nkandla homestead.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/President_Jacob_Zuma%27s_Nkandla_homestead.jpg/960px-President_Jacob_Zuma%27s_Nkandla_homestead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:President_Jacob_Zuma%27s_Nkandla_homestead.jpg",
+     "credit": "John A Forbes",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-01-08 14:21:12",
+     "description": "President Jacob Zuma's homestead/compound between Kranskop and Eshowe in the greater Nkandla District"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nkandla homestead",
+     "url": "https://en.wikipedia.org/wiki/Nkandla_homestead",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The private residence of former South African President Jacob Zuma is situated about 24 km (15 mi) south of the rural town of Nkandla in KwaZulu-Natal and is commonly referred to as the Nkandla homestead. During Zuma's presidency, the homestead was the subject of a major public controversy, sometimes referred to as Nkandlagate, concerning what were ostensibly security upgrades to Zuma's compound, at a cost of over R246 million. The use of public funds to make these improvements (including a controversial firepool) received significant media coverage and political opposition.\nA report of the Public Protector found that Zuma unduly benefited from these improvements and the Constitutional Court subsequently found that Zuma's non-compliance with the report constituted a violation of the country's Constitution. Zuma ultimately apologised for using public money to improve his private residence and in April 2016 he was asked to resign by prominent public figures, including anti-apartheid activist Ahmed Kathrada, due to the scandal. In line with the Constitutional Court's judgement, Zuma repaid the state for the non-security upgrades – priced at R7.81 million by the National Treasury – in September 2016.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6530317",
+   "spec_id": "Q6530317",
+   "name": "Lesedi Cultural Village",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.8825,
+    "lat": -25.83778
+   },
+   "atlas": {
+    "card_text": "Lesedi Cultural Village is a tourist village which celebrates the cultural traditions of several different peoples of Southern Africa. It reproduces traditional dwellings and offers demonstrations of dances and other cultural activities. It is situated near Johannesburg, within the Cradle of Humankind, in Gauteng, South Africa. During the COVID-19 pandemic it was closed for 2 years, until its reopen on 2022.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6530317",
+    "url": "https://www.wikidata.org/wiki/Q6530317",
+    "labels": {
+     "en": "Lesedi Cultural Village"
+    },
+    "description": "cultural village in Gauteng, South Africa",
+    "instance_of": [
+     "tourist village"
+    ],
+    "coordinates": {
+     "lat": -25.837777777777777,
+     "lng": 27.8825
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Exit at Lesedi Cultural Village.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Exit_at_Lesedi_Cultural_Village.jpg/960px-Exit_at_Lesedi_Cultural_Village.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Exit_at_Lesedi_Cultural_Village.jpg",
+     "credit": "Stephantom",
+     "licence": "CC BY 3.0",
+     "date": "1/30/2005 at 3:00 PM",
+     "description": "Exit at Lesedi Cultural Village. The colorful car on the far left can be found in this image."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lesedi Cultural Village",
+     "url": "https://en.wikipedia.org/wiki/Lesedi_Cultural_Village",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lesedi Cultural Village is a tourist village which celebrates the cultural traditions of several different peoples of Southern Africa. It reproduces traditional dwellings and offers demonstrations of dances and other cultural activities. It is situated near Johannesburg, within the Cradle of Humankind, in Gauteng, South Africa. During the COVID-19 pandemic it was closed for 2 years, until its reopen on 2022.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q128796784",
+   "spec_id": "Q128796784",
+   "name": "Wilgenhof",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.86231,
+    "lat": -33.93048
+   },
+   "atlas": {
+    "card_text": "Wilgenhof is a men's residence located in Stellenbosch, commonly referred by its residences as \"Die Plek\". The residence was established in 1903 which predates the official university status of Stellenbosch University. It was the oldest university men's residence in Africa, established in 1903. It served as a home for students at Stellenbosch University.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q128796784",
+    "url": "https://www.wikidata.org/wiki/Q128796784",
+    "labels": {
+     "en": "Wilgenhof",
+     "af": "Wilgenhof"
+    },
+    "description": "former University residence in Stellenbosch",
+    "instance_of": [
+     "university dormitory"
+    ],
+    "coordinates": {
+     "lat": -33.93047985079534,
+     "lng": 18.862309382736616
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1903",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Stellenbosch Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Wilgenhof CMS Die bekfluitjie 800x600.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wilgenhof_CMS_Die_bekfluitjie_800x600.jpg/960px-Wilgenhof_CMS_Die_bekfluitjie_800x600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wilgenhof_CMS_Die_bekfluitjie_800x600.jpg",
+     "credit": "Robotskilpad",
+     "licence": "Public domain",
+     "date": "2010",
+     "description": "This in essence is the illustration of the term bekfluitjie"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Wilgenhof",
+     "url": "https://en.wikipedia.org/wiki/Wilgenhof",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Wilgenhof is a men's residence located in Stellenbosch, commonly referred by its residences as \"Die Plek\" (Afrikaans for \"The Place\"). The residence was established in 1903 which predates the official university status of Stellenbosch University. It was the oldest university men's residence in Africa, established in 1903. It served as a home for students at Stellenbosch University.\nNotable alumni include former Constitutional Court Justice Edwin Cameron, anti-Apartheid activist Beyers Naudé, business leaders such as Christo Wiese, Michael Jordaan, Paul Harris, and Whitey Basson, and rugby players such as Danie Craven, Morné du Plessis, and Schalk Brits. The residence has come into controversy after News24 published information regarding two rooms within the residence which contained white supremacist paraphernalia and where it is alleged that students were tortured.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Wilgenhof",
+     "url": "https://af.wikipedia.org/wiki/Wilgenhof",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Wilgenhof is 'n manshuis geleë in Stellenbosch, algemeen bekend onder sy inwoners as \"Die Plek\", en is die oudste manskoshuis in Stellenbosch. Die huis is in 1903 gestig. Dit is die oudste universiteitse manshuis in Afrika, wat in 1903 gestig is. Dit dien as 'n huis vir studente by die Universiteit Stellenbosch.\nNoemenswaardige alumni sluit voormalige Grondwetlike Hofregter Edwin Cameron, anti-apartheid aktivis Beyers Naudé, besigheidsleiers soos Christo Wiese, Michael Jordaan, Paul Harris, en Whitey Basson, en rugby legendes soos Doc Danie Craven, Morné du Plessis, en Schalk Burger in.\nDr. Craven het in 1967 as Resident Head begin en het hierdie posisie tot 8 Oktober 1981 beklee. Die 'slaweklok' (die groot klok), wat elke dag honger Wilgenhoffers na die eetkamer roep, is ook in 1967 gebou. Met die bou van die sementplaat in die tantrap in 1969 het die ‘buste’ ontstaan en ‘Os in die Bos’ (n gewoonte om in die bos agter die huis te braai) het verdwyn. Die modernisering van die mensdom het 'n menigte veranderinge en nuwe idees (en tradisies) na Wilgenhof gebring, maar hoe meer dinge verander, hoe meer bly hulle dieselfde.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20613636",
+   "spec_id": "Q20613636",
+   "name": "Hawthorndon House",
+   "name_af": "Hawthornden",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4577,
+    "lat": -33.9979
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20613636",
+    "url": "https://www.wikidata.org/wiki/Q20613636",
+    "labels": {
+     "af": "Hawthornden",
+     "en": "Hawthorndon House"
+    },
+    "description": "historic property in Cape Town, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.9979,
+     "lng": 18.4577
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "9 2 111 0107-Hawthornden-Herschell Walk-Wynberg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/9_2_111_0107-Hawthornden-Herschell_Walk-Wynberg-s.jpg/960px-9_2_111_0107-Hawthornden-Herschell_Walk-Wynberg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_111_0107-Hawthornden-Herschell_Walk-Wynberg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/111/0107."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hawthorndon House",
+     "url": "https://en.wikipedia.org/wiki/Hawthorndon_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hawthornden House is a double-storeyed house on Herschel Walk in the suburb of Wynberg in Cape Town, South Africa. The house likely dates from 1683, but was substantially rebuilt in the French Victorian style in 1881 by a Capt. John Spence. \n\nIt was bought by the Randlord  Sir J.B. Robinson in 1891 and was where he lived until his death in 1927. Count Natale Labia, grandson of J.B. Robinson, donated Hawthornden to what is now the Government of the Western Cape in 1978, but continued to live there until his death in 2016.\nThe site was declared a national monument in 1983 and became a provincial heritage site in 2000 when the legislation changed.  In 2014 the area protected was extended to include the entire remaining gardens.\nHawthornden is one of the major surviving examples of high style Victorian domestic architecture in Cape Town. It is a private dwelling and is not open to the public.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Hawthornden",
+     "url": "https://af.wikipedia.org/wiki/Hawthornden",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hawthornden is 'n besonder groot dubbelverdiepinghuis waarvan die geskiedenis terug dateer tot sover as 1683. Dit is geleë in Herschel Walk in Wynberg (Kaapstad) en grens aan die terrein van die Hoër Seunskool Wynberg.\nDie huis is gebou in die Victoriaanse styl. Die versierde plafonne en mure en die meubels is in die Victoriaans-Edwardiaanse styl met 'n sterk Italiaanse invloed.\nIn 1891 het die mynmagnaat sir J.B. Robinson die huis en landgoed gekoop en daar gewoon tot sy dood. Hy het die huis vergroot en opgeknap. Later is dit deur sy oudste dogter Ida Labia en haar man bewoon. Die huis met sy unieke versameling laat-Victoriaanse skilderye en beeldhoukuns en twee antieke motors is in 1976 deur Robinson se kleinseun, graaf Natale Labia, as 'n museum aan die Kaapse regering geskenk. Op die terrein is die grafkelder van die Robinson- en Labia-families.\nDie huis en die oorblywende deel van die landgoed is tot gedenkwaardigheid verklaar. Omdat dit 'n private woning is, is dit nie vry toeganklik nie.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20615074",
+   "spec_id": "Q20615074",
+   "name": "Martin Melck House",
+   "name_af": "Martin Melck-huis",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41972,
+    "lat": -33.91917
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20615074",
+    "url": "https://www.wikidata.org/wiki/Q20615074",
+    "labels": {
+     "af": "Martin Melck Huis",
+     "en": "Martin Melck House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.91916666666667,
+     "lng": 18.419722222222223
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Martin Melck House, Strand Street.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Martin_Melck_House%2C_Strand_Street.jpg/960px-Martin_Melck_House%2C_Strand_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Martin_Melck_House,_Strand_Street.jpg",
+     "credit": "Raymond Ellis",
+     "licence": "CC0",
+     "date": "2011-11-10",
+     "description": "The Martin Melck House, at 96 Strand Street, Cape Town, was built by the Lutheran Church as a house for their pastor. It was finished in 1782, and first occupied by Rev. Andreas Kolver and his family."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Martin Melck House",
+     "url": "https://en.wikipedia.org/wiki/Martin_Melck_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Martin Melck House (Afrikaans: Martin Melck-huis) on 96 Strand Street and the Kostershuis on 100 Strand Street, on either side of the Lutheran Church in Cape Town, are both national heritage sites of South Africa.\n\nWith the building of the Lutheran church, Martin Melck, a German immigrant whose business success and advantageous marriage rendered him the wealthiest man in Cape Colony in the 18th century, lent part of his property on the east side of the church for a parsonage. He donated the property to the congregation in the end, and in 1781, after Melck's death, construction began on the house. Louis Michel Thibault was probably the original architect. Anton Anreith is generally considered to have been responsible for the stained-glass windows, the swan in the gable, and the engravings on the front door. The building is influenced by French Renaissance architecture. It is also unique in that the attic (a \"belvedere\") had four windows, at the time giving a wide view of the city and Table Bay. Spacious rooms, paved entryways, African teak floors on the ground floor and Real yellowwood floors on the top floor, African teak beams over the living room, and a courtyard make it a distinctive structure.\nUntil 1891, it served as the parsonage for the church. In 1929, there was talk of demolition, but conservationists and the wider community saved it through intensive renovation. From 1932 on, it was named the Martin Melck House, earning the distinction of a national monument in ",
+     "sections": {}
+    },
+    "af": {
+     "title": "Martin Melck-huis",
+     "url": "https://af.wikipedia.org/wiki/Martin_Melck-huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Martin Melck-huis by Strandstraat 96 en die Kostershuis by Strandstraat 100, aan weerskante van die Lutherse kerk, in Kaapstad is albei nasionale gedenkwaardighede.\nMet die bou van die Lutherse kerk het Martin Melck, 'n Duitse immigrant wat met sy besighede en danksy suksesvolle huwelike die welvarendste burger in die 18de eeuse Kaapkolonie geword het, sy erf aan die oostekant van die kerk oop gehou met die oog op die latere bou van 'n pastorie. Naderhand skenk hy die erf aan die gemeente en in 1781 na Melck se dood is begin met die  bouwerk aan die huis. Louis Thibault was waarskynlik die bouer. Daar word algemeen aanvaar dat die beeldhouer Anton Anreith vir die sierlike middelvensters, die swaan in die gewel en die houtsnywerk in die voordeur verantwoordelik was. Die gebou toon invloed van die Franse Renaissance. Dit is 'n unieke gebou omdat dit 'n dakkamer ('n “belvedere”)  het met vier vensters wat in daardie tyd 'n wye uitsig gebied het op die stad en Tafelbaai. Ruim vertrekke, geplaveide portale, kiaathoutvloere op die grondverdieping en geelhoutvloere op die boonste verdieping, 'n kiaathoutbalk oor die vurmaakplek en 'n binneplaas maak dit 'n unieke gebou.\nTot 1891 was dit die pastorie van die kerk. In 1929 was daar sprake van sloping, maar deur die bemoeienis van bewaringsbewustes en samewerking van die gemeente is die gebou ingrypend opgeknap. Vanaf 1932 dra dit die naam Martin Melck Huis, in 1936 is dit tot nasionale monument verklaar en is dit deur kultuurgroep",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13034757",
+   "spec_id": "Q13034757",
+   "name": "District Six Homecoming Centre",
+   "name_af": "Fugard-teater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42463,
+    "lat": -33.92715
+   },
+   "atlas": {
+    "card_text": "The District Six Homecoming Center, formerly the Fugard Theatre, is a small theatre in Cape Town, South Africa. It was opened in the District Six suburb in February 2010. The theatre closed in March 2021 and was handed over to the District Six Museum by its founder Eric Abraham. The theatre reopened in 2022 as the District Six Homecoming Centre, and the Fugard's archive moved online.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13034757",
+    "url": "https://www.wikidata.org/wiki/Q13034757",
+    "labels": {
+     "af": "Fugard-teater",
+     "en": "District Six Homecoming Centre"
+    },
+    "description": "Theater in Cape Town, South Africa",
+    "instance_of": [
+     "theatre building",
+     "venue"
+    ],
+    "coordinates": {
+     "lat": -33.92714722,
+     "lng": 18.42462778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2010",
+    "opened": "2010-02-12",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Fugard Theatre, front relief, Cape Town.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fugard_Theatre%2C_front_relief%2C_Cape_Town.JPG/960px-Fugard_Theatre%2C_front_relief%2C_Cape_Town.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fugard_Theatre,_front_relief,_Cape_Town.JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-09-07 09:49:26",
+     "description": "The Fugard Theatre in Cape Town is housed in an old converted church."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "District Six Homecoming Centre",
+     "url": "https://en.wikipedia.org/wiki/District_Six_Homecoming_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The District Six Homecoming Center, formerly the Fugard Theatre, is a small theatre in Cape Town, South Africa. It was opened in the District Six suburb in February 2010. The theatre closed in March 2021 and was handed over to the District Six Museum by its founder Eric Abraham. The theatre reopened in 2022 as the District Six Homecoming Centre, and the Fugard's archive moved online.",
+     "sections": {
+      "History": "Following the Laurence Olivier Award-winning revival of The Magic Flute, starring South African performers of Mark Dornford-May's Isango Portobello, Eric Abraham wanted to create a space in Cape Town to house South African talent. Abraham underwrote the construction of the theatre, naming it after playwright Athol Fugard. Developed with Dornford-May and Mannie Manim, Rennie Scurr Adendorff began renovating the National Heritage listed neo-Gothic Congregational Church Hall and two former warehouses, including the Sacks Futeran building, in September 2009.\nPoliticians such as Kgalema Motlanthe and Trevor Manuel as well as actors such as Alan Rickman and Janet Suzman attended the grand opening in February 2010. Fugard himself premiered his play The Train Driver at the theatre in March 2010. The Fugard became a venue that hosted plays, musicals, operas, and cinema and book events such as film premieres and the Open Book Festival.\nAbraham, with Daniel Galloway as the managing director and producer (December 2010 to January 2020), ran the Fugard as a philanthropic endeavour. After announcing a temporary closure, owing to the COVID-19 pandemic, in March 2020, the theatre offered online streaming performances overseen by then newly appointed general manager Lamees Albertus and Artistic Director Greg Karvellas. However, the financial losses became too great, and there was little confidence that it would be safe enough to reopen soon. Abraham announced in March 2021 that the theatre would be closing and the building would be handed back to the District Six Museum Board, whom Abraham hoped would find use out of the space. \nSince its physical closure, the Fugard Theatre website has been changed into an online archive, which lays out the full history of the Fugard Theatre including a full listing of all past productions as well as a video series detailing the journey of the theatre. The archive intends to secure the memory of the space and offer the public a free-to-access, accurate historical archive of the theatre. \n\"Another icon has fallen\", John Kani wrote of the closure, and Lebo Mashile called it a \"painful death\". Many in the artistic community, the press, and the EFF called on Minister of Arts and Culture Nathi Mthethwa to do more to support the sector. Board chair Siraj Desai stated that a search for new tenants was under way.\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Fugard-teater",
+     "url": "https://af.wikipedia.org/wiki/Fugard-teater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Fugard-teater, wat genoem is na die dramaturg Athol Fugard, is op 12 Februarie 2010 in die nasionale erfenisgebied Distrik Ses, Kaapstad, geopen.\nDit is in die historiese Sacks Futeran-gebou, voorheen ’n materiaal- en klerewinkel, in Caledonstraat geleë. Fugard het die teater amptelik geopen. ’n Groep sangers, musikante en akteurs uit Kaapstad se townships, wat in 2006 deur Eric Abraham bymekaargebring is as die Isango Portobello-groep, het Mozart se opera Die Towerfluit uitgevoer.\nIn Maart 2010 het die wêreldpremière van The Train Driver, ’n nuwe Fugard-stuk wat spesiaal vir die teater se opening geskryf is, hier plaasgevind.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q19623720",
+   "spec_id": "Q19623720",
+   "name": "Theatre on the Bay",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.3767,
+    "lat": -33.9541
+   },
+   "atlas": {
+    "card_text": "Theatre on the Bay is a theatre in Camps Bay, Cape Town, South Africa. Pieter Toerien converted the building into a theatre in the 1980s. It opened in December 1988 with a production of Dan Goggin's Nunsense.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19623720",
+    "url": "https://www.wikidata.org/wiki/Q19623720",
+    "labels": {
+     "af": "Theatre on the Bay",
+     "en": "Theatre on the Bay"
+    },
+    "description": "theatre in Camps Bay",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -33.9541,
+     "lng": 18.3767
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1988-12",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Camps Bay"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Theatre on the Bay",
+     "url": "https://en.wikipedia.org/wiki/Theatre_on_the_Bay",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Theatre on the Bay is a theatre in Camps Bay, Cape Town, South Africa. Pieter Toerien converted the building into a theatre in the 1980s. It opened in December 1988 with a production of Dan Goggin's Nunsense.\nToerien's theatre hosts a mix of local and international drama, concerts, comedies, and dance.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Theatre on the Bay",
+     "url": "https://af.wikipedia.org/wiki/Theatre_on_the_Bay",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Theatre on the Bay is ’n teater in Kampsbaai, Kaapstad. Die gebou is in die 1980's deur Pieter Toerien in ’n teater omskep. Dit het in Desember 1988 geopen met ’n produksie van Dan Goggin se Nunsense.\nToerien se teater bied ’n mengsel van plaaslike en internasionale drama, musiekspele, komedie en dans.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7761694",
+   "spec_id": "Q7761694",
+   "name": "The Royal Hotel (South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.8967,
+    "lat": -33.383
+   },
+   "atlas": {
+    "card_text": "The Royal Hotel is a hotel located in Riebeek Kasteel, in the Western Cape province of South Africa. Built in 1862, it is the oldest licensed hotel in the province.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7761694",
+    "url": "https://www.wikidata.org/wiki/Q7761694",
+    "labels": {
+     "en": "The Royal Hotel"
+    },
+    "description": "hotel in Riebeek Kasteel, South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -33.383,
+     "lng": 18.8967
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1862-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Riebeek-Kasteel"
+    ],
+    "picture_for_reference_only": {
+     "file": "Royal Hotel Riebeek-Kasteel.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Royal_Hotel_Riebeek-Kasteel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Royal_Hotel_Riebeek-Kasteel.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "11 January 2011 (according to Exif data)",
+     "description": "Ingan van die Royal Hotel, Riebeek-Kasteel."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Royal Hotel (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/The_Royal_Hotel_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Royal Hotel is a hotel located in Riebeek Kasteel, in the Western Cape province of South Africa. Built in 1862, it is the oldest licensed hotel in the province.\nThis now fully-restored heritage building is one of the few hotels left of that particular colonial era of South Africa. Famous visitors in history were Jan Smuts and Daniel Malan, both from the Riebeek Valley and both prime ministers of South Africa during troubled times.\nIn 2006, southafrica.org placed The Royal as only hotel on the list of \"The 50 Most Fabulous Places to Visit in SA\". According to the site, the hotel has the longest veranda south of the Limpopo.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q135483472",
+   "spec_id": "Q135483472",
+   "name": "Groot Phesantekraal View",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.6879,
+    "lat": -33.80025
+   },
+   "atlas": {
+    "card_text": "Groot Phesantekraal View is a shopping centre located in the town of Durbanville, in the City of Cape Town metro, South Africa. It is part of the Groot Phesantekraal Precinct, a mixed-use development on old farmland in the north of the town.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q135483472",
+    "url": "https://www.wikidata.org/wiki/Q135483472",
+    "labels": {
+     "en": "Groot Phesantekraal View"
+    },
+    "description": "shopping center in Cape Town, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -33.800252645505545,
+     "lng": 18.687895199999815
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Groot Phesantekraal View Shopping Center, in Durbanville, Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Groot_Phesantekraal_View_Shopping_Center%2C_in_Durbanville%2C_Cape_Town.jpg/960px-Groot_Phesantekraal_View_Shopping_Center%2C_in_Durbanville%2C_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Groot_Phesantekraal_View_Shopping_Center,_in_Durbanville,_Cape_Town.jpg",
+     "credit": "Husskeyy",
+     "licence": "CC BY-SA 4.0",
+     "date": "2025-09-20",
+     "description": "Groot Phesantekraal View Shopping Center, in Durbanville, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Groot Phesantekraal View",
+     "url": "https://en.wikipedia.org/wiki/Groot_Phesantekraal_View",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groot Phesantekraal View is a shopping centre located in the town of Durbanville, in the City of Cape Town metro, South Africa. It is part of the Groot Phesantekraal Precinct, a mixed-use development on old farmland in the north of the town.\nOpened in July 2025, the centre features over 40 stores, spread across 30,000 square meters of retail space.",
+     "sections": {
+      "History": "Phesantekraal opened in July 2025. The mall, situated at the gateway to the Cape Winelands region, is named in accordance with the Groot Phesantekraal farmland on which it is built. The working farm, operated by the Brink family, was opened in 1698. The mall's logo features a pheasant.\nOnce operational, the centre was expected to draw in customers from surrounding regions, not just consumers residing in the Cape Winelands. The development was also expected to increase local property demand, and contribute towards the establishment of Durbanville as an economic hub within the Western Cape.\nThe development cost of the centre was approximately R1 billion."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16736574",
+   "spec_id": "Q16736574",
+   "name": "De Nieuwe Molen",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.48234,
+    "lat": -33.93256
+   },
+   "atlas": {
+    "card_text": "De Nieuwe Molen is the oldest and the largest extant mill in South Africa and was built in 1782 near the Black River. The mill is situated in the Alexandra Hospital in Maitland, Cape Town and was declared a National Monument in 1978.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16736574",
+    "url": "https://www.wikidata.org/wiki/Q16736574",
+    "labels": {
+     "en": "De Nieuwe Molen"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "windmill"
+    ],
+    "coordinates": {
+     "lat": -33.932557,
+     "lng": 18.482342
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "De Nieuwe Molen back.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/De_Nieuwe_Molen_back.JPG/960px-De_Nieuwe_Molen_back.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:De_Nieuwe_Molen_back.JPG",
+     "credit": "Zaian",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-19 08:42:38",
+     "description": "De Nieuwe Molen (back view)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "De Nieuwe Molen",
+     "url": "https://en.wikipedia.org/wiki/De_Nieuwe_Molen",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "De Nieuwe Molen is the oldest and the largest extant mill in South Africa and was built in 1782 near the Black River. The mill is situated in the Alexandra Hospital in Maitland, Cape Town and was declared a National Monument in 1978.",
+     "sections": {
+      "History": "In 1780, master mason Johan Gottfried Mocke was employed to build the new mill. It was built of imported Dutch baked bricks that were used by sailing ships as ballast material. The mill stood 42m high (including sails) with a diameter of about 10m at the base, and the blades had a flight of 23m. Around 1870, the sails of the windmill were torn off by a storm. The damage was not repaired and the mill became obsolete. The machinery and other woodwork were removed around the year 1920.\nIn 1906, the Alexandra Institute for the disabled was opened near the mill and after 1928, the mill was included in the premises of this institution. The mill was renovated and used as a chapel. The most recent renovation of the mill was in 1996."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16736575",
+   "spec_id": "Q16736575",
+   "name": "Onze Molen",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.63917,
+    "lat": -33.83236
+   },
+   "atlas": {
+    "card_text": "Onze Molen is a mill in Durbanville, South Africa. The mill was built between 1837 and 1842 at the Johannesfontein farm.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16736575",
+    "url": "https://www.wikidata.org/wiki/Q16736575",
+    "labels": {
+     "en": "Onze Molen, Durbanville"
+    },
+    "description": "windmill in Durbanville near Cape Town, South Africa",
+    "instance_of": [
+     "windmill"
+    ],
+    "coordinates": {
+     "lat": -33.83236,
+     "lng": 18.63917
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1840",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durbanville"
+    ],
+    "picture_for_reference_only": {
+     "file": "Onze Molen, Durbanville (3).JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Onze_Molen%2C_Durbanville_%283%29.JPG/960px-Onze_Molen%2C_Durbanville_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Onze_Molen,_Durbanville_(3).JPG",
+     "credit": "Kari Kruger",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-26",
+     "description": "9/2/012/0017"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Onze Molen",
+     "url": "https://en.wikipedia.org/wiki/Onze_Molen",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Onze Molen is a mill in Durbanville, South Africa. The mill was built between 1837 and 1842 at the Johannesfontein farm.\n\nIn 1984 the mill was restored by the Natal Bouvereniging. A year earlier, the mill was added to the monument list. An article in the newspaper Die Burger of 4 May 1996 criticised the restoration as historically incorrect. A certain James Walton states that the restorers were after a copy of Mostert's Mill than on a restoration of the original. In 1999, a plan to get the mill working again was rejected. Locally, the mill is also known as Die Ou Meul. The Afrikaans word for mill is meul. Nevertheless, the building is called Onze Molen in official documents, after the original Dutch spelling.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113453861",
+   "spec_id": "Q113453861",
+   "name": "C. H. Pearne Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4212,
+    "lat": -33.92418
+   },
+   "atlas": {
+    "card_text": "The C. H. Pearne Building is a commercial building situated in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113453861",
+    "url": "https://www.wikidata.org/wiki/Q113453861",
+    "labels": {
+     "en": "C. H. Pearne Building"
+    },
+    "description": "building in Cape Town, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.924181,
+     "lng": 18.421202
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "C H Pearne Building, 25 Adderley Street, Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/C_H_Pearne_Building%2C_25_Adderley_Street%2C_Cape_Town.jpg/960px-C_H_Pearne_Building%2C_25_Adderley_Street%2C_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:C_H_Pearne_Building,_25_Adderley_Street,_Cape_Town.jpg",
+     "credit": "MCanzi",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-03-31 15:06:03",
+     "description": "C H Pearne Building, 25 Adderley Street, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "C. H. Pearne Building",
+     "url": "https://en.wikipedia.org/wiki/C._H._Pearne_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The C. H. Pearne Building is a commercial building situated in Cape Town, South Africa.",
+     "sections": {
+      "History": "The building, built in 1903, was designed by architects D. MacGilliveray e W. H. Grant."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q105627686",
+   "spec_id": "Q105627686",
+   "name": "Mandela Rhodes Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41934,
+    "lat": -33.92419
+   },
+   "atlas": {
+    "card_text": "The Mandela Rhodes Building is a Cape Dutch revival building situated in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q105627686",
+    "url": "https://www.wikidata.org/wiki/Q105627686",
+    "labels": {
+     "en": "Mandela Rhodes Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.92419148925665,
+     "lng": 18.419343763807653
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Herbert Baker"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Mandela Rhodes building alone.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Mandela_Rhodes_building_alone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Mandela_Rhodes_building_alone.jpg",
+     "credit": "Mahendra13",
+     "licence": "Public domain",
+     "date": "2009-12-01",
+     "description": "Home of the Mandela Rhodes Foundation"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mandela Rhodes Building",
+     "url": "https://en.wikipedia.org/wiki/Mandela_Rhodes_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Mandela Rhodes Building is a Cape Dutch revival building situated in Cape Town, South Africa.",
+     "sections": {
+      "History": "The building, built in 1903, was designed by famous architect Herbert Baker to house the newly founded De Beers mining corporation. At this time, it was known as the Rhodes House after Cecil John Rhodes.\nIn 2003, it was gifted by Nicky Oppenheimer, De Beers chairperson, to the Mandela Rhodes Foundation, becoming the seat of its headquarters."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q123663738",
+   "spec_id": "Q123663738",
+   "name": "Muizenberg Shul",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46718,
+    "lat": -34.10664
+   },
+   "atlas": {
+    "card_text": "The Muizenberg Shul, formally the Muizenberg Hebrew Congregation, is a Modern Orthodox Jewish congregation and synagogue, located in Muizenberg, in Greater Cape Town, in the Western Cape region of South Africa. The congregation was established in 1924, and the synagogue was completed in the following year.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q123663738",
+    "url": "https://www.wikidata.org/wiki/Q123663738",
+    "labels": {
+     "en": "Muizenberg Hebrew Congregation"
+    },
+    "description": "Synagogue in Cape Town, South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -34.10664097622444,
+     "lng": 18.467184833237816
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1924",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Sinagoge, Muizenberg, Morné van Rooyen, 20 Januarie 2018.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sinagoge%2C_Muizenberg%2C_Morn%C3%A9_van_Rooyen%2C_20_Januarie_2018.jpg/960px-Sinagoge%2C_Muizenberg%2C_Morn%C3%A9_van_Rooyen%2C_20_Januarie_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sinagoge,_Muizenberg,_Morn%C3%A9_van_Rooyen,_20_Januarie_2018.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "20 Januarie 2018",
+     "description": "Die sinagoge in Muizenberg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Muizenberg Shul",
+     "url": "https://en.wikipedia.org/wiki/Muizenberg_Shul",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Muizenberg Shul, formally the Muizenberg Hebrew Congregation, is a Modern Orthodox Jewish congregation and synagogue, located in Muizenberg, in Greater Cape Town, in the Western Cape region of South Africa. The congregation was established in 1924, and the synagogue was completed in the following year.",
+     "sections": {
+      "History": "The foundation stone was laid on 14 February 1924 by Rev. A. P. Bender, who led the Gardens Shul. Construction was completed at the end of 1925 and the synagogue officially opened in 1926. It was built to serve both the growing Jewish resident population and the high volume of Jewish holidaymakers. 600 Jewish families from Eastern Europe settled in the town in the 1920s. Rabbi Lionel Mirvis served the community as did his son, Rabbi Ephraim Mirvis (currently Chief Rabbi of the United Hebrew Congregations of the Commonwealth), who led high holy days services at the shul. In a blue plaque unveiling ceremony attended by former Premier of the Western Cape, Helen Zille, the synagogue was honoured for its historical significance in 2021.\nSince 2020, the congregation has been led by full-time rabbi, Ryan Newman. According to Newman:  “Muizenberg may be the largest Jewish community in South Africa during the holidays. We have a minyan of over fifty men every single day. You can’t walk a minute on the beach without seeing a group of people you know sitting together. The amazing thing is that you see Jews here from across the spectrum of Orthodoxy. You have people – and often very different rabbis – from Chabad, Mizrachi, Ohr Somayach, etc. all joining together in a single shul.”\nSouth Africa's Chief Rabbi, Warren Goldstein and his counterpart in the UK, Rabbi Ephraim Mirvis, attended centenary celebrations for the congregation in January 2024."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q134561967",
+   "spec_id": "Q134561967",
+   "name": "Commercial Union Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42059,
+    "lat": -33.92286
+   },
+   "atlas": {
+    "card_text": "The Commercial Union Building is a historic building located in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q134561967",
+    "url": "https://www.wikidata.org/wiki/Q134561967",
+    "labels": {
+     "en": "Commercial Union Building"
+    },
+    "description": "building in Cape Town, South Africa",
+    "instance_of": [
+     "commercial building",
+     "historic building"
+    ],
+    "coordinates": {
+     "lat": -33.92285664801369,
+     "lng": 18.42058529543297
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Greenmarket Square and Art Deco buildings behind (4610411558).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Greenmarket_Square_and_Art_Deco_buildings_behind_%284610411558%29.jpg/960px-Greenmarket_Square_and_Art_Deco_buildings_behind_%284610411558%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Greenmarket_Square_and_Art_Deco_buildings_behind_(4610411558).jpg",
+     "credit": "Jorge Láscar from Australia",
+     "licence": "CC BY 2.0",
+     "date": "2007-12-05 17:46",
+     "description": "Greenmarket Square and Art Deco buildings behind"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Commercial Union Building",
+     "url": "https://en.wikipedia.org/wiki/Commercial_Union_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Commercial Union Building is a historic building located in Cape Town, South Africa.",
+     "sections": {
+      "History": "The building, erected in 1933 and designed by William Hood Grant, was constructed to house the headquarters of Commercial Union Assurance."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233913",
+   "spec_id": "Q24233913",
+   "name": "Genadendal Residence",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4652,
+    "lat": -33.9643
+   },
+   "atlas": {
+    "card_text": "Genadendal Residence is the official Cape Town residence of the president of South Africa, situated on the Groote Schuur estate in Rondebosch. It has been the official residence since 1994 when Nelson Mandela took up residence here rather than the main Groote Schuur manor house. The mixed Victorian-Georgian residence, formerly known as Westbrooke, is named after the town of Genadendal – itself an Afrikaans word meaning \"Valley of Mercy\", until it was changed to the current name in 1995.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233913",
+    "url": "https://www.wikidata.org/wiki/Q24233913",
+    "labels": {
+     "en": "Genadendal Residence"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "government building"
+    ],
+    "coordinates": {
+     "lat": -33.9643,
+     "lng": 18.4652
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Genadendal Residence",
+     "url": "https://en.wikipedia.org/wiki/Genadendal_Residence",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Genadendal Residence [χəˈnɑːdəndal] is the official Cape Town residence of the president of South Africa, situated on the Groote Schuur estate in Rondebosch. It has been the official residence since 1994 when Nelson Mandela took up residence here rather than the main Groote Schuur manor house. The mixed Victorian-Georgian residence, formerly known as Westbrooke, is named after the town of Genadendal – itself an Afrikaans word meaning \"Valley of Mercy\", until it was changed to the current name in 1995.\nThe residence first came into existence in the early 18th century as a grain barn, and was converted into a residence in the mid-1800s.",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

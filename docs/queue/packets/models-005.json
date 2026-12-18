@@ -1,0 +1,2582 @@
+{
+ "batch": "models-005",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q60997898",
+   "spec_id": "Q60997898",
+   "name": "Van Eck Dam",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 31.92361,
+    "lat": -26.77361
+   },
+   "atlas": {
+    "card_text": "Van Eck Dam is an artificial reservoir within the Mhlosinga Nature Reserve, near Big Bend in the Lubombo District of Eswatini. Covering an area of 187 hectares, it is an important site for waterfowl and other waterbirds, as well as animals such as the Nile crocodile and hippopotamus. It has been recognised as a wetland of international importance under the Ramsar Convention.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q60997898",
+    "url": "https://www.wikidata.org/wiki/Q60997898",
+    "labels": {
+     "en": "Van Rck Dam"
+    },
+    "description": "Artificial reservoir in Eswatini",
+    "instance_of": [
+     "reservoir"
+    ],
+    "coordinates": {
+     "lat": -26.773611111111,
+     "lng": 31.923611111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "Ramsar site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Lubombo Region"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Van Eck Dam",
+     "url": "https://en.wikipedia.org/wiki/Van_Eck_Dam",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Van Eck Dam is an artificial reservoir within the Mhlosinga Nature Reserve, near Big Bend in the Lubombo District of Eswatini. Covering an area of 187 hectares, it is an important site for waterfowl and other waterbirds, as well as animals such as the Nile crocodile and hippopotamus. It has been recognised as a wetland of international importance under the Ramsar Convention.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13553755",
+   "spec_id": "Q13553755",
+   "name": "Fort Cox, Eastern Cape",
+   "name_af": "Fort Cox",
+   "type": "fort",
+   "loc": {
+    "lng": 27.04435,
+    "lat": -32.77488
+   },
+   "atlas": {
+    "card_text": "Fort Cox near Middledrift in the Eastern Cape, South Africa was a frontier fort in the Amatola Mountains on a loop of the Keiskamma River.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13553755",
+    "url": "https://www.wikidata.org/wiki/Q13553755",
+    "labels": {
+     "en": "Fort Cox",
+     "af": "Fort Cox"
+    },
+    "description": "fort in Eastern Cape, South Africa",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -32.77488074,
+     "lng": 27.04434872
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Cox, Eastern Cape",
+     "url": "https://en.wikipedia.org/wiki/Fort_Cox%2C_Eastern_Cape",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Cox near Middledrift in the Eastern Cape, South Africa was a frontier fort in the Amatola Mountains on a loop of the Keiskamma River.",
+     "sections": {
+      "History": "Dating back to 1835, it was named after Major William Cox of the 75th Regiment and accommodated a garrison of six Royal Artillery, one company of British Infantry and 160 Hottentots. Like many fortifications of its time, it was simply an earth redoubt reinforced with stone and consisting of a quadrangle of strong stone cottages and walls. Surrounded by high hills, Mount MacDonald and Seven Kloof Mountain towering beyond, it was well situated as a base for patrols of the valleys and ravines of the Amatola and Keiskamma Mountains during the frequent wars and unrest of the period. The ruins of the fort are still to be seen. Fort White, situated on the Debe Flats, was its nearest neighbour on the way to King William’s Town. The site was abandoned in 1836 when the British left the region, and was rebuilt in 1846 to deal with the Seventh Xhosa War.\nOn 29 December 1850, during the Eighth Frontier War with the Xhosas, some 220 British troops were forced to retreat to Fort Hare after an unsuccessful attempt to relieve Sir Harry Smith, besieged at Fort Cox.\nThe site currently houses the Fort Cox College of Agriculture & Forestry."
+     }
+    },
+    "af": {
+     "title": "Fort Cox",
+     "url": "https://af.wikipedia.org/wiki/Fort_Cox",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tydens die Kaapse grensoorloë van 1779 tot 1877 het die Britse owerheid 'n reeks forte in die Oos-Kaap gebou. Fort Cox en Fort White is aan die boloop van die Keiskammarivier in die Provinsie van Koningin Adelaide opgerig.\nFort Cox lê in 'n boog van die Keiskammarivier, noord van die R63-pad tussen Alice en Dimbaza, 5 km van Middeldrif op die pad na Keiskammahoek. Dit is omring deur heuwels waarvandaan die klowe van die Amatola- en Keiskammaberge  tydens die voortdurende onrus en oorloë goed gepatrolleer kon word.  Die fort is vernoem na maj. William Cox van die 75ste Regiment.\nDit is in 1835 onder moeilike omstandighede gebou weens die Gaikas se voortdurende aanvalle.  Aanvanklik was die fort bloot 'n eenvoudige grondwal versterk met klip. In 'n binneplaas was mure en enkele huise van steen. Toe die Provinsie van Koningin Adelaide in 1836 opgehef word, is slegs die forte te King William's Town en Fort Cox behou. Met die uitbreek van die Oorlog van die Byl (Sewende Grensoorlog, 1846-47) is die fort egter opgeknap.\nToe die Agtste Grensoorlog (1850-53) uitbreek, haas die goewerneur van die kolonie, sir Harry Smith, hom na die oorlogsterrein. Die Gaikas onder Sandile keer Smith in Fort Cox vas en 'n Britse leërmag van 200 moes na Fort Hare terugval toe hulle nie daarin slaag om die goewerneur te ontset nie. Smith het daarna self deurgebreek en King William's Town veilig bereik.\n'n Landbou- en bosboukollege is nou op die terrein van Fort Cox gevestig. Van die fort het slegs 'n ru",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q96374175",
+   "spec_id": "Q96374175",
+   "name": "C. H. Mitchell Bridge",
+   "name_af": "C.H. Mitchellbrug",
+   "type": "bridge",
+   "loc": {
+    "lng": 30.1925,
+    "lat": -31.07528
+   },
+   "atlas": {
+    "card_text": "The C. H. Mitchell bridge, also known as the Mtamvuna bridge, is the second longest single span bridge in South Africa. The bridge's deck is suspended by a pair of cable hangers systems, which are supported by a cross-braced double steel arch. It is 206 metres (676 ft) in length and the highest point on its arch is 35 metres (115 ft) above the roadway.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q96374175",
+    "url": "https://www.wikidata.org/wiki/Q96374175",
+    "labels": {
+     "en": "C. H. Mitchell Bridge",
+     "af": "C.H. Mitchellbrug"
+    },
+    "description": "bridge between KwaZulu-Natal and the Eastern Cape, South Africa",
+    "instance_of": [
+     "road bridge"
+    ],
+    "coordinates": {
+     "lat": -31.075278,
+     "lng": 30.1925
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Mtamvuna bridge 20080126.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Mtamvuna_bridge_20080126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Mtamvuna_bridge_20080126.jpg",
+     "credit": "Mybelline",
+     "licence": "CC BY-SA 4.0",
+     "date": "2008-01-26",
+     "description": "Mtamvuna bridge crossing the Mtamvuna River mouth in KwaZulu-Natal, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "C. H. Mitchell Bridge",
+     "url": "https://en.wikipedia.org/wiki/C._H._Mitchell_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The C. H. Mitchell bridge, also known as the Mtamvuna bridge, is the second longest single span bridge in South Africa. The bridge's deck is suspended by a pair of cable hangers systems, which are supported by a cross-braced double steel arch. It is 206 metres (676 ft) in length and the highest point on its arch is 35 metres (115 ft) above the roadway.\nThe bridge is located south of Port Edward and spans the Mtamvuna River. It connects KwaZulu-Natal to the Eastern Cape and is one of the largest truss arch bridges in South Africa. It is located on the R61 Route (future N2 Wild Coast Toll Route).",
+     "sections": {
+      "History": "The bridge was constructed in 1966 and is similar in design to the Fredrikstad Bridge in Norway. It replaced a ferry crossing that had been in operation since 1943. The ferry crossing was originally located about 1 km (0.62 mi) from the mouth of the river but was moved further upstream. In 1963 JBH were awarded the R. 535,000 contract for the construction of the new bridge. It was constructed from corten steel, which is known for its increased resistance to atmospheric corrosion. It was formally handed over to the Public Works Department on 9 September 1966 and opened at the end of that year. The South African Institute of Civil Engineers awarded it the 'Outstanding Civil Engineering Achievement' for 1966. The bridge was named after a local pioneer, Charles Henry Mitchell, the father of Douglas Edgar Mitchell (1896–1988), MP for Natal South Coast (1948-1972).\nThe bridge underwent substantial refurbishment and modifications between 2000 and 2001. In the late evening on 27 November 2002 the bridge was significantly damaged by two explosive devices which were detonated on the Eastern Cape side of the bridge. The bombings were later attributed to the Boeremag, a right-wing terrorist organisation, with white separatist aims. The explosions damaged the steel arch structure as well as its two supports, and the bridge was closed to traffic for three weeks whilst being repaired. The bridge repair received a South African Institute of Civil Engineers award in the technical category in 2006."
+     }
+    },
+    "af": {
+     "title": "C.H. Mitchellbrug",
+     "url": "https://af.wikipedia.org/wiki/C.H._Mitchellbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die C.H. Mitchellbrug (ook bekend as die Mtamvunabrug) is 'n motorbrug oor die Mtamvunarivier op die R61-provinsiale pad wat die Oos-Kaap met KwaZulu-Natal verbind.\nVanaf 1943 was die oorgang oor die rivier met 'n pont totdat die brug in 1966 gebou is. Die brug is by 31° 4′ 31.4″ suid en 30° 11′ 33.8″ oos, net suid van Port Edward en digby die Wildekus-kasino. Dit verbind die Hibiskuskus met die Wildekus.\nHierdie staalboogbrug het 'n oorspanning van 206 m, 'n lengte van 210 m en is 30 m bo die watervlak. Ten tye van sy ingebruikname was  dit die langste hangbrug in die land. Dit dra die naam van 'n plaaslike politikus.\nIn die jare 2000 en 2001 is ingrypende onderhoudswerk aan die brug uitgevoer. Op 27 November 2002 het die brug in 'n sabotasieaanval deur verregses ernstige skade opgedoen.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7243801",
+   "spec_id": "Q7243801",
+   "name": "Prince Alfred's Guard Memorial",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 25.6062,
+    "lat": -33.9639
+   },
+   "atlas": {
+    "card_text": "Prince Alfred's Guard Memorial is a provincial heritage site in St George's Park in Port Elizabeth in South Africa's Eastern Cape province. The memorial is situated on top of Port Elizabeth's second oldest reservoir. On November 6, 1907 the Honourable Edgar H Walton, MLA, Treasurer General of the Cape Colony, unveiled the memorial to the fallen of the Prince Alfred's Guard.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7243801",
+    "url": "https://www.wikidata.org/wiki/Q7243801",
+    "labels": {
+     "en": "Prince Alfred's Guard Memorial"
+    },
+    "description": null,
+    "instance_of": [
+     "war memorial"
+    ],
+    "coordinates": {
+     "lat": -33.9639,
+     "lng": 25.6062
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1907-11-06",
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1983-10-06"
+     }
+    ],
+    "located_in": [
+     "Nelson Mandela Bay Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Prince Alfred's Guard Memorial at St Georges Park.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Prince_Alfred%27s_Guard_Memorial_at_St_Georges_Park.jpg/960px-Prince_Alfred%27s_Guard_Memorial_at_St_Georges_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Prince_Alfred%27s_Guard_Memorial_at_St_Georges_Park.jpg",
+     "credit": "Kay-africa",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-02-01 03:07:38",
+     "description": "The Prince Alfred's Guard Memorial at St George's Park, which sits on top of one of the city's oldest water resevoirs."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Prince Alfred's Guard Memorial",
+     "url": "https://en.wikipedia.org/wiki/Prince_Alfred%27s_Guard_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Prince Alfred's Guard Memorial is a  provincial heritage site in St George's Park in Port Elizabeth in South Africa's Eastern Cape province. The memorial is situated on top of Port Elizabeth's second oldest reservoir. On November 6, 1907 the Honourable Edgar H Walton, MLA, Treasurer General of the Cape Colony, unveiled the memorial to the fallen of the Prince Alfred's Guard.\nIn 1983, it was described in the Government Gazette as\n\nThe Prince Alfred's Guard Memorial is one of the largest and heaviest architectural products in the Victorian idiom manufactured by the Saracen foundry of Walter MacFarlane of Glasgow in Scotland. The structure is a fitting tribute to the memory of the officers and men who made the supreme sacrifice in the Transkei War (1877), Basuto War (1880-1881), Bechuana War (1897) and the Anglo Boer War (1899-1902).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q123003923",
+   "spec_id": "Q123003923",
+   "name": "Donkin Memorial",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 25.62049,
+    "lat": -33.96239
+   },
+   "atlas": {
+    "card_text": "The Donkin Memorial is a four-sided stone pyramid located in the Donkin Reserve, central Gqeberha, South Africa. It was constructed at the behest of Sir Rufane Donkin in memory of his wife Elizabeth Donkin née Markam, who died in India in 1818. The pyramid measures 10 metres (33 ft) high and is constructed of local stone. It was declared a national monument in 1938 by the South African Historical Monuments Commission.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q123003923",
+    "url": "https://www.wikidata.org/wiki/Q123003923",
+    "labels": {
+     "en": "Donkin Memorial"
+    },
+    "description": "four-sided stone pyramid in South Africa",
+    "instance_of": [
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -33.96238611111111,
+     "lng": 25.62048888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [
+     "Elizabeth Donkin"
+    ],
+    "inception": "1800",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "Historical Monuments Commission",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Eastern Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Donkin Reserve, Port Elizabeth.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Donkin_Reserve%2C_Port_Elizabeth.JPG/960px-Donkin_Reserve%2C_Port_Elizabeth.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Donkin_Reserve,_Port_Elizabeth.JPG",
+     "credit": "Portiatn",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-12-29 14:54:41",
+     "description": "Donkin Reserve in Port Elizabeth, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Donkin Memorial",
+     "url": "https://en.wikipedia.org/wiki/Donkin_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Donkin Memorial is a four-sided stone pyramid located in the Donkin Reserve, central Gqeberha, South Africa.  It was constructed at the behest of Sir Rufane Donkin (acting governor of the Cape 1820–1821) in memory of his wife Elizabeth Donkin née Markam, who died in India in 1818. The pyramid measures 10 metres (33 ft) high and is constructed of local stone. It was declared a national monument in 1938 by the South African Historical Monuments Commission.\nThe pyramid bears the following inscription: \"In the memory of one of the most perfect of human beings who has given her name to the name to the town below\".\n\nSir Rufane Donkin named the town Port Elizabeth after his late wife and declared that the land around the pyramid would be a reserve \"open to all in perpetuity\". The Donkin Memorial and reserve is part of the Donkin Heritage Trail.\nA lighthouse (built in 1861) stands next to the pyramid, serving the harbour below.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233866",
+   "spec_id": "Q24233866",
+   "name": "Fort Armstrong, Eastern Cape",
+   "name_af": "Fort Armstrong",
+   "type": "fort",
+   "loc": {
+    "lng": 26.69194,
+    "lat": -32.56167
+   },
+   "atlas": {
+    "card_text": "Fort Armstrong was constructed in 1836 to act as an important military outpost of the British during the Cape Frontier Wars. It has been under attack multiple times and served as a safe haven for the early pioneers of the Kat River area.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233866",
+    "url": "https://www.wikidata.org/wiki/Q24233866",
+    "labels": {
+     "en": "Fort Armstrong, Eastern Cape",
+     "af": "Fort Armstrong"
+    },
+    "description": null,
+    "instance_of": [
+     "blockhouse"
+    ],
+    "coordinates": {
+     "lat": -32.56166666666666,
+     "lng": 26.691944444444445
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Armstrong, Eastern Cape",
+     "url": "https://en.wikipedia.org/wiki/Fort_Armstrong%2C_Eastern_Cape",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Armstrong was constructed in 1836 to act as an important military outpost of the British during the Cape Frontier Wars. It has been under attack multiple times and served as a safe haven for the early pioneers of the Kat River area.",
+     "sections": {
+      "History": "Fort Armstrong was constructed in 1836 to protect the Kat River's valuable source of water. It was named after Captain Armstrong who fought in the area alongside the Cape Mounted Rifles during the 6th Frontier War.\nBecause of its relative isolation, the fort was designed to operate independently if need be. It had wattle and daub barracks that could accommodate up to 30 mounted men with ordnance stores, a powder magazine, officers quarters, kitchen stables and cells. A few meters away was a cattle kraal.\nThe fort's first test came when forces led by Maqoma and Kona took possession of it for about a month. On 22 February 1851, Major-General Henry Somerset, son of the Governor of the Cape, Charles Somerset, reclaimed it – killing 46 people and taking 560 prisoners including 400 women and children. Six male settlers were killed and 25 sustained injuries.\nIn 1853, during the 8th Frontier War, William Uithaalder, a Khoi who had served in the Cape Corps, led an attack on and took over control of the Fort. Colonial forces consisting of 200 British soldiers, 400 Burghers, 200 Fingoes, and volunteers from Grahamstown under Commandant Currie regrouped and launched two howitzer attacks against the fort, partially destroying what they built to protect themselves in order to oust Uithaalder."
+     }
+    },
+    "af": {
+     "title": "Fort Armstrong",
+     "url": "https://af.wikipedia.org/wiki/Fort_Armstrong",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Armstrong in die Amatolaberge was een van 'n reeks forte wat deur die Britse owerheid tydens die Kaapse grensoorloë van 1779 tot 1877 in die Oos-Kaap gebou is. Die insident wat by hierdie fort afgespeel het, is van geskiedkundige belang.\nNet suidoos van die dorp Balfour op 'n heuwel in 'n hoefystervormige boog gevorm  deur  die Katrivier staan die oorblywende toring van Fort Armstrong. Dit is teenswoordig deel van die lemoenplaas Mesopotamia en die toring is sigbaar vanaf die Fort Beaufort-Katberg-Queenstown-pad (die R351) en vanaf die R67-pad van Fort Beaufort na Seymour.\nDie koloniale owerheid het in 1829 vir die hawelose Khoikhoi in die bolope van die Katrivier die Katrivier-nedersetting aangelê. Om hulle daar  teen aanvalle van oor die grens te beskerm, is 'n militêre pos bekend as Camp Adelaide gestig. In ooreenstemming met goewerneur sir Benjamin D'Urban se grensverdedigingsplanne is dit tot 'n behoorlike fort uitgebou. Dit is toe vernoem na kapt. A.B. Armstrong wat die Khoikhoi in die Sesde Grensoorlog oorreed het om lojaal aan die Britse bewind te bly en om teen die oorlogsgeweld by Camp Adelaide te kom skuil. Omdat die fort so afgeleë was, is probeer om dit so onafhanklik moontlik te maak. Die fort het bestaan uit klipmure, 'n toring met skietgate, 'n menasie, 'n kombuis, selle en ruimte vir 30 ruiters. Buite die vestingmure was huise vir burgerlikes en 'n veekraal.\nMet die uitbreek van die Agtste Grensoorlog (1850-53) rebelleer die Khoikhoi van die Katrivier-ne",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q96394205",
+   "spec_id": "Q96394205",
+   "name": "Mtentu Bridge",
+   "name_af": "Mtentu-brug",
+   "type": "bridge",
+   "loc": {
+    "lng": 29.92833,
+    "lat": -31.17889
+   },
+   "atlas": {
+    "card_text": "The Mtentu Bridge is a multi span box girder bridge, currently under construction, spanning the Mtentu River, near Lundini in the Eastern Cape of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q96394205",
+    "url": "https://www.wikidata.org/wiki/Q96394205",
+    "labels": {
+     "en": "Mtentu Bridge",
+     "af": "Mtentu-brug"
+    },
+    "description": "multi span box girder bridge",
+    "instance_of": [
+     "road bridge"
+    ],
+    "coordinates": {
+     "lat": -31.17888888888889,
+     "lng": 29.928333333333335
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mtentu Bridge",
+     "url": "https://en.wikipedia.org/wiki/Mtentu_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Mtentu Bridge is a multi span box girder bridge, currently under construction, spanning the Mtentu River, near Lundini in the Eastern Cape of South Africa.\nThe Mtentu Bridge forms part of the N2 Wild Coast road (N2WC) project, which aims to improve the travel time between Durban and East London for heavy freight vehicles.\nWhen complete, it would be the highest bridge in Africa at 223 metres and one of the longest main-span balanced cantilever bridge in the world at 260 metres.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mtentu-brug",
+     "url": "https://af.wikipedia.org/wiki/Mtentu-brug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Mtentu-brug in die historiese Pondoland is deel van die beoogde nuwe roete van die N2-hoofpad langs die Wildekus in die voormalige Transkei.\nHierdie brug oor die Mtenturivier is by 31° 10′ 43.3″ suid, 29° 55′ 43″ oos, by die nedersetting Lundini, die Mkambati-natuurreservaat en suidoos van Flagstaff. Dit gaan deel wees van die nuwe roete van die N2-pad tussen Gonubie (by Oos-Londen) tot by die Mtamvunarivier by Port Edward.\nNa voltooiing sal die brug die hoogste brug in Afrika wees en een van die langste vrydraende brûe in die wêreld. Die brug sal 1 132 m lank en 223 m bo die rivierbedding wees en ‘n sentrale oorspanning van 260 m hê.\nSANRAL het die kontrak vir die konstruksie in Augustus 2017 aan die firmas Aveng en Strabag toegken met ‘n beoogde boutyd van 40 maande.\nBetogings deur die omringende gemeenskap het die bouwerk tot stilstand gedwing.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q104861911",
+   "spec_id": "Q104861911",
+   "name": "Msikaba Bridge",
+   "name_af": "Msikaba-brug",
+   "type": "bridge",
+   "loc": {
+    "lng": 29.79722,
+    "lat": -31.29222
+   },
+   "atlas": {
+    "card_text": "The Msikaba Bridge is a cable-stayed steel deck bridge, currently under construction, spanning the Msikaba River, near Lusikisiki in the Eastern Cape of South Africa.\nThe Msikaba Bridge forms part of the N2 Wild Coast road (N2WC) project, which aims to improve the travel time between Durban and East London for heavy freight vehicles.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q104861911",
+    "url": "https://www.wikidata.org/wiki/Q104861911",
+    "labels": {
+     "en": "Msikaba Bridge",
+     "af": "Msikaba-brug"
+    },
+    "description": "cable-stayed steel deck bridge",
+    "instance_of": [
+     "road bridge",
+     "cable-stayed bridge"
+    ],
+    "coordinates": {
+     "lat": -31.29222222222222,
+     "lng": 29.79722222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Msikaba Bridge",
+     "url": "https://en.wikipedia.org/wiki/Msikaba_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Msikaba Bridge is a cable-stayed steel deck bridge, currently under construction, spanning the Msikaba River, near Lusikisiki in the Eastern Cape of South Africa.\nThe Msikaba Bridge forms part of the N2 Wild Coast road (N2WC) project, which aims to improve the travel time between Durban and East London for heavy freight vehicles.\nThe making of this epic bridge was shown in the National Geographic show \"Building Impossible With Daniel Ashville\" in Episode 2 of Season 1.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Msikaba-brug",
+     "url": "https://af.wikipedia.org/wiki/Msikaba-brug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Msikaba-brug is deel van die beoogde roete van die N2-hoofpad langs die Wildekus van die Oos-Kaap.\nHierdie brug oor die Msikabarivier is in aanbou by die koördinate 31°17′31.5″S 29°47′49.2″O, by die nedersetting Nkcele, ongeveer 15 km stroomop van die riviermonding af. Dit is net wes van die Mkambati-natuurreservaat en noordoos van Lusikisiki (historiese Pondoland).\nDie brug van 580 m in lengte gaan tussen spanmaste hang op elke oewer, elk 127 m hoog. Die brug sal na verwagting 195 m bo die rivierbedding wees.\nDit is ontwerp deur die Deense firma Dissing + Weitling en die kontrak vir die bou daarvan is in 2017 toegeken aan die firmas Concor Mota en Engil. Ná die beoogde voltooiing teen die einde van 2030 sal die brug een van die grootse in Afrika wees.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:light-cape-recife",
+   "spec_id": "light-cape-recife",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:Q19623439",
+   "spec_id": "Q19623439",
+   "name": "Mangaung Prison",
+   "name_af": "Mangaung-gevangenis",
+   "type": "prison",
+   "loc": {
+    "lng": 26.30222,
+    "lat": -29.23194
+   },
+   "atlas": {
+    "card_text": "\nThe Mangaung Prison is a maximum security prison in Bloemfontein, Free State, South Africa. The prison is privately owned and managed by the company G4S as part of a consortium. The South African Department of Correctional Services signed a 25-year contract with the consortium in 2000. The prison can accommodate around 3,000 prisoners.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19623439",
+    "url": "https://www.wikidata.org/wiki/Q19623439",
+    "labels": {
+     "af": "Mangaung-gevangenis",
+     "en": "Mangaung Prison"
+    },
+    "description": "prison in Bloemfontein, South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -29.231944444444444,
+     "lng": 26.302222222222223
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mangaung Prison",
+     "url": "https://en.wikipedia.org/wiki/Mangaung_Prison",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Mangaung Prison (Afrikaans: Mangaung-gevangenis) is a maximum security prison in Bloemfontein, Free State, South Africa. The prison is privately owned and managed by the company G4S as part of a consortium. The South African Department of Correctional Services signed a 25-year contract with the consortium in 2000. The prison can accommodate around 3,000 prisoners.\nIn October 2013, the department temporarily took over the prison, after G4S \"lost effective control of the facility\". In October, a female custodian with 13 years of experience was taken hostage by prisoners. She was later saved unharmed by a special police task force.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mangaung-gevangenis",
+     "url": "https://af.wikipedia.org/wiki/Mangaung-gevangenis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Mangaung-gevangenis is 'n privaat bestuurde tronk in Bloemfontein in die Vrystaat, Suid-Afrika. Die gevangenis word deur die maatskappy G4S as deel van 'n konsortium bestuur. Die Suid-Afrikaanse Departement van Korrektiewe Dienste het in 2000 'n kontrak vir 25 jaar met die konsortium onderteken. Die tronk kan ongeveer 2 000 prisoniers akkommodeer.\nDie gevangenis was in Oktober 2013 in die nuus nadat die departement die bestuur van die gevangenis tydelik oorgeneem het. In September van daardie jaar is 330 lede van Popcru afgedank nadat hulle geweier het om ná 'n staking terug te keer werk toe. In Oktober is 'n vroulike bewaarder  13 uur lank as gyselaar gehou deur gevangenes. Sy is later ongedeerd deur 'n spesiale taakspan van die polisie gered.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q61359564",
+   "spec_id": "Q61359564",
+   "name": "Scottish Horse War Memorial",
+   "name_af": "Scottish Horse-gedenkteken",
+   "type": "monument",
+   "loc": {
+    "lng": 28.08486,
+    "lat": -26.20048
+   },
+   "atlas": {
+    "card_text": "The Scottish Horse War Memorial is a monument in Kensington, Johannesburg, South Africa. It was built on Caledonia Hill, between Somerset Road on the north side, Katoomba Street on the east, Highland Rd on the south, and Good Hope Street on the west. It was built to commemorate soldiers who fought in the Scottish Horse British Army yeomanry regiment during the Second Boer War.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q61359564",
+    "url": "https://www.wikidata.org/wiki/Q61359564",
+    "labels": {
+     "af": "Scottish Horse-gedenkteken",
+     "en": "Scottish Horse War Memorial"
+    },
+    "description": "monument in Johannesburg, South Africa",
+    "instance_of": [
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -26.200480555555554,
+     "lng": 28.08486388888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Scottish Horse War Memorial",
+     "url": "https://en.wikipedia.org/wiki/Scottish_Horse_War_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Scottish Horse War Memorial (Afrikaans: Scottish Horse-gedenkteken) is a monument in Kensington, Johannesburg, South Africa. It was built on Caledonia Hill, between Somerset Road on the north side, Katoomba Street on the east, Highland Rd on the south, and Good Hope Street on the west. It was built to commemorate soldiers who fought in the Scottish Horse British Army yeomanry regiment during the Second Boer War.",
+     "sections": {
+      "History": "During the Second Boer War, the Scottish Horse was raised in 1900 with a second battalion being raised by men of Scottish origin in Australia in 1901. After the war, the Caledonian Clubs in southern Africa wished to demonstrate their loyalty to the British Empire but also to celebrate their Scottish heritage. The monument was designed by William Tait-Conner and unveiled on 19 May 1904. An exact replica was erected in the same year at Edinburgh Castle in Scotland. It consists of a Celtic cross embossed on a granite-lined pedestal. \nThe Memorial can be reached by steps from Highland Rd and is a popular lookout with a view of the surrounding suburbs and beyond them of the Hillbrow Tower downtown. The memorial contains the names of members of the Scottish Horse regiment that died during the war. The memorial also later came to be viewed as the official memorial for the Transvaal Scottish regiment, that traced its origins back to the Scottish Horse. This notably includes the names of four Zulu Scouts who fought in the regiment, being a rare early example of black soldiers being commemorated in a war memorial in South Africa. Jeppe High School for Boys holds an annual Remembrance Day service and lay wreaths at the Memorial."
+     }
+    },
+    "af": {
+     "title": "Scottish Horse-gedenkteken",
+     "url": "https://af.wikipedia.org/wiki/Scottish_Horse-gedenkteken",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Scottish Horse-gedenkteken is ’n monument in Kensington, Johannesburg. Dit is opgerig op ’n koppie, Caledoniaheuwel, wat begrens word deur Somersetweg in die noorde, Katoombastraat in die ooste, Highlandweg in die suide en Good Hopestraat in die weste.\nDie gedenkteken is ontwerp deur William Tait-Conner en onthul op 19 Mei 1904. Dit bestaan uit ’n Keltiese kruis met reliëfwerk op ’n voetstuk wat in graniet uitgevoer is. Die gedenkteken kan met trappies uit Highlandweg bereik word en is ’n gewilde uitkykpunt oor die omliggende voorstede en verder tot by die toringblokke van Hillbrow en die middestad.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20981430",
+   "spec_id": "Q20981430",
+   "name": "Chris Hani Memorial",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.22388,
+    "lat": -26.27951
+   },
+   "atlas": {
+    "card_text": "The Chris Hani Memorial commemorates the life of Chris Hani, and celebrates his far-reaching political legacy.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981430",
+    "url": "https://www.wikidata.org/wiki/Q20981430",
+    "labels": {
+     "en": "Chris Hani Memorial"
+    },
+    "description": "memorial in Boksburg, South Africa",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -26.279515,
+     "lng": 28.223877
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [
+     "Chris Hani"
+    ],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Boksburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Chris Hani Monument 4.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Chris_Hani_Monument_4.jpg/960px-Chris_Hani_Monument_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chris_Hani_Monument_4.jpg",
+     "credit": "Nqobimfundo",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-07-18 14:00:21",
+     "description": "This is part of the Chris Hani Monument. It is located in the Thomas Nkobi Memorial Garden in Boksburg, Gauteng, South Africa. This site, which includes his grave, the memorial, and a \"Walk of Remembrance,\" was declared a national heritage site in 2017."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Chris Hani Memorial",
+     "url": "https://en.wikipedia.org/wiki/Chris_Hani_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Chris Hani Memorial commemorates the life of Chris Hani, and celebrates his far-reaching political legacy.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q140500205",
+   "spec_id": "Q140500205",
+   "name": "Boipatong Memorial and Youth Heritage Centre",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 27.85047,
+    "lat": -26.66605
+   },
+   "atlas": {
+    "card_text": "The Boipatong Memorial and Youth Heritage Centre is a South African heritage site and community center located in the township of Boipatong, near Vanderbijlpark in the Gauteng Province. The center was established to honor the victims of the Boipatong massacre, which took place on 17 June 1992, and to serve as a hub for local youth development, skills training, and historical education.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q140500205",
+    "url": "https://www.wikidata.org/wiki/Q140500205",
+    "labels": {
+     "en": "Boipatong Memorial and Youth Heritage Centre"
+    },
+    "description": "memorial and Centre, South Africa",
+    "instance_of": [
+     "memorial",
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -26.666045738823854,
+     "lng": 27.850466308562133
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2016-06-17",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Boipatong"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Boipatong Memorial and Youth Heritage Centre",
+     "url": "https://en.wikipedia.org/wiki/Boipatong_Memorial_and_Youth_Heritage_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Boipatong Memorial and Youth Heritage Centre (often referred to as the Boipatong Monument) is a South African heritage site and community center located in the township of Boipatong, near Vanderbijlpark in the Gauteng Province. The center was established to honor the victims of the Boipatong massacre, which took place on 17 June 1992, and to serve as a hub for local youth development, skills training, and historical education.",
+     "sections": {
+      "History": "The center stands as a direct memorial to the Boipatong massacre, an important event in South Africa’s transition out of apartheid. On the night of 17 June 1992, a heavily armed group of Inkatha Freedom Party (IFP) hostel-dwellers from the nearby Kwa-Madala migrant worker hostel attacked the sleeping residents of the Boipatong township. The attack resulted in the deaths of dozens of people, including women and infants, and left scores injured.\nAt the time, multi-party negotiations under the Convention for a Democratic South Africa (CODESA) were underway to establish a democratic framework for the country. Following allegations of state complicity and the involvement of apartheid security forces in facilitating the attack, the African National Congress (ANC) walked out of the CODESA talks. This suspension marked a significant turning point in South Africa’s modern political history, forcing greater international scrutiny and eventually compelling then-President F. W. de Klerk to implement stricter controls over security forces before negotiations could resume."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233874",
+   "spec_id": "Q24233874",
+   "name": "Voortrekker Fort, Elandsfontein",
+   "name_af": "Elandsfontein-fort",
+   "type": "fort",
+   "loc": {
+    "lng": 27.43611,
+    "lat": -26.47889
+   },
+   "atlas": {
+    "card_text": "The Voortrekker Fort situated on the farm, Elandsfontein, was constructed by the Voortrekkers under Commandant General A.M. Potgieter in 1842. A commemorative tablet of the former National Monuments Council states that the fort was built \"for the protection of families with the view of possible departure of a commando against the British troops from Natal\".",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233874",
+    "url": "https://www.wikidata.org/wiki/Q24233874",
+    "labels": {
+     "en": "Voortrekker Fort, Elandsfontein",
+     "af": "Elandsfontein-fort"
+    },
+    "description": null,
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -26.47888888888889,
+     "lng": 27.43611111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1842",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Voortrekker Fort, Elandsfontein",
+     "url": "https://en.wikipedia.org/wiki/Voortrekker_Fort%2C_Elandsfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Voortrekker Fort situated on the farm, Elandsfontein, was constructed by the Voortrekkers under Commandant General A.M. Potgieter in 1842. A commemorative tablet of the former National Monuments Council states that the fort was built \"for the protection of families with the view of possible departure of a commando against the British troops from Natal\".",
+     "sections": {
+      "History": "According to tradition, this stone fort was built by the Voortrekkers under the leadership of Andries Hendrik Potgieter. It was presumably erected in 1842 to serve as a shelter for women and children in case the men had to leave for Port Natal to assist the Voortrekkers there against a British invasion.\nThe fort was built of stone and was about 24 m long and 12 m wide with embrasures at the corners to provide enfilading fire. The walls must have been about 1,5 m high. There are two roads that lead to Fochville from the national road between Johannesburg and Potchefstroom. The more southerly of these roads, the main route from Potchefstroom to Fochville, crosses the farm Elandsfontein where the ruins of this Voortrekker Fort."
+     }
+    },
+    "af": {
+     "title": "Elandsfontein-fort",
+     "url": "https://af.wikipedia.org/wiki/Elandsfontein-fort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Elandsfontein-fort by Fochville dateer uit die tyd van die Groot Trek.",
+     "sections": {
+      "Geskiedenis": "Die Voortrekkers onder Andries Hendrik Potgieter het dit in 1842 gebou op die vooraand van die Britse besetting van Port Natal. Andries Pretorius het ‘n beroep op die Trekkers in die binneland gedoen om ‘n kommando te stuur om hulle te help. Die fortjie moes dien as beskerming van die vroue en kinders wat sou agterbly."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q19623844",
+   "spec_id": "Q19623844",
+   "name": "Zonderwater Prison",
+   "name_af": "Zonderwater-gevangenis",
+   "type": "prison",
+   "loc": {
+    "lng": 28.54722,
+    "lat": -25.68389
+   },
+   "atlas": {
+    "card_text": "Zonderwater Prison, also known as Zonderwater Correctional Services, is a prison in Cullinan, 10 km outside Rayton in Gauteng, South Africa. It is managed by the South African Department of Correctional Services. Some of South Africa's most notorious prisoners in history were held here.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19623844",
+    "url": "https://www.wikidata.org/wiki/Q19623844",
+    "labels": {
+     "af": "Zonderwater-gevangenis",
+     "en": "Zonderwater Prison"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -25.683888888888887,
+     "lng": 28.54722222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Zonderwater Prison-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Zonderwater_Prison-001.jpg/960px-Zonderwater_Prison-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Zonderwater_Prison-001.jpg",
+     "credit": "Paul Parsons (paul.parsons@hyphen.co.za)",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-05-18",
+     "description": "Zonderwater Prison near Cullinan, Gauteng, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Zonderwater Prison",
+     "url": "https://en.wikipedia.org/wiki/Zonderwater_Prison",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Zonderwater Prison, also known as Zonderwater Correctional Services, is a prison in Cullinan, 10 km outside Rayton in Gauteng, South Africa. It is managed by the South African Department of Correctional Services. Some of South Africa's most notorious prisoners in history were held here.\nDuring World War II, Zonderwater housed tens of thousands of Italian POWs. These prisoners were actively engaged in cultural, sports, and manufacturing activities to maintain morale.\nSome people detained here include:\n\nDimitri Tsafendas, murderer who stabbed Hendrik Verwoerd to death on 6 September 1966;\nAndré Stander, South African police officer and a bank robber;\nTwo members of the so-called Waterkloof Four;\nMembers of the Boeremag.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Zonderwater-gevangenis",
+     "url": "https://af.wikipedia.org/wiki/Zonderwater-gevangenis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Zonderwater-gevangenis is 'n tronk in Cullinan, 10 km buite Rayton in Gauteng, Suid-Afrika. Dit word deur die Suid-Afrikaanse Departement van Korrektiewe Dienste bestuur. Sommige van Suid-Afrika se mees\nberugte gevangenes in die geskiedenis is hier aangehou.\nBekendes wat hier aangehou is sluit in:\n\nDemetrios Tsafendas, moordenaar wat Hendrik Verwoerd, op 6 September 1966 doodgesteek het;\nAndré Stander,  Suid-Afrikaanse polisieoffisier en 'n bankrower;\nTwee lede van die sogenaamde Waterkloof-vier;\nLede van die Boeremag.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q39046804",
+   "spec_id": "Q39046804",
+   "name": "Grayston Pedestrian and Cycle Bridge",
+   "name_af": null,
+   "type": "bridge",
+   "loc": {
+    "lng": 28.07643,
+    "lat": -26.10746
+   },
+   "atlas": {
+    "card_text": "The Grayston Pedestrian and Cycle Bridge, previously also known as The Great Walk Bridge, forms part of a 5 km dedicated path between Alexandra on the eastern and Sandton on the western side of the M1 motorway in Johannesburg. Proposals have been made by City of Johannesburg to adopt the official name Kopanang Bridge.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q39046804",
+    "url": "https://www.wikidata.org/wiki/Q39046804",
+    "labels": {
+     "en": "Grayston Pedestrian and Cycle Bridge"
+    },
+    "description": "bridge in South Africa",
+    "instance_of": [
+     "footbridge"
+    ],
+    "coordinates": {
+     "lat": -26.107458,
+     "lng": 28.076428
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Grayston Pedestrian and Cycle Bridge",
+     "url": "https://en.wikipedia.org/wiki/Grayston_Pedestrian_and_Cycle_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Grayston Pedestrian and Cycle Bridge, previously also known as The Great Walk Bridge, forms part of a 5 km dedicated path between Alexandra on the eastern and Sandton on the western side of the M1 motorway in Johannesburg. Proposals have been made by City of Johannesburg to adopt the official name Kopanang Bridge.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6552208",
+   "spec_id": "Q6552208",
+   "name": "Lindela Repatriation Centre",
+   "name_af": null,
+   "type": "prison",
+   "loc": {
+    "lng": 27.74696,
+    "lat": -26.11786
+   },
+   "atlas": {
+    "card_text": "\n\nThe Lindela Repatriation Centre is a detention centre for undocumented migrants in South Africa. \nThe Lindela Repatriation Centre (Lindela) is one of South Africa's largest facilities for the holding of undocumented migrants. These people are all awaiting determination of their legal status in South Africa. Due to an ever increasing burden on SAPS holding cells and the lack of detention capacity in the country's prisons, the need for a repatriation centre in Gauteng was identified by the Department of Home Affairs. In 1996, Lindela was opened to meet this requirement. It claims to be compliant with all good governance and lawful criteria.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6552208",
+    "url": "https://www.wikidata.org/wiki/Q6552208",
+    "labels": {
+     "en": "Lindela Repatriation Centre"
+    },
+    "description": "detention center for undocumented migrants in South Africa",
+    "instance_of": [
+     "detention center"
+    ],
+    "coordinates": {
+     "lat": -26.117864,
+     "lng": 27.746959
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mogale City Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lindela Repatriation Centre",
+     "url": "https://en.wikipedia.org/wiki/Lindela_Repatriation_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Lindela Repatriation Centre is a detention centre for undocumented migrants in South Africa. \nThe Lindela Repatriation Centre (Lindela) is one of South Africa's largest facilities for the holding of undocumented migrants. These people are all awaiting determination of their legal status in South Africa (or deportation). Due to an ever increasing burden on SAPS holding cells and the lack of detention capacity in the country's prisons, the need for a repatriation centre in Gauteng was identified by the Department of Home Affairs. In 1996, Lindela was opened to meet this requirement. It claims to be compliant with all good governance and lawful criteria.\nThe Department of Home Affairs is legally and administratively responsible for all matters pertaining to the apprehension, holding, processing, repatriation and release of illegal aliens at the Lindela repatriation centre.\nDetainees are repatriated and transported by Home Affairs, almost on a daily basis, to border posts or O. R. Tambo International Airport and Lanseria International Airport. Contact number for Deportation Agent: +27 69 102 0065",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6488096",
+   "spec_id": "Q6488096",
+   "name": "Lapalala Wilderness",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 28.36639,
+    "lat": -23.84222
+   },
+   "atlas": {
+    "card_text": "Lapalala Wilderness is a 48,000 hectare Big 5 conservation area situated within the UNESCO declared Waterberg Biosphere and protected under the National Environmental Management Protected Areas Act of 57 of 2003.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6488096",
+    "url": "https://www.wikidata.org/wiki/Q6488096",
+    "labels": {
+     "en": "Lapalala Wilderness"
+    },
+    "description": "conservation area in Waterberg Biosphere, Limpopo, South Africa",
+    "instance_of": [
+     "protected area",
+     "game reserve"
+    ],
+    "coordinates": {
+     "lat": -23.842222222222222,
+     "lng": 28.36638888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "International Dark Sky Park",
+      "from": "2025"
+     }
+    ],
+    "located_in": [
+     "Waterberg District Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Lapalala Wilderness.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lapalala_Wilderness.jpg/960px-Lapalala_Wilderness.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lapalala_Wilderness.jpg",
+     "credit": "Online Brand Ambassadors",
+     "licence": "CC BY-SA 4.0",
+     "date": "2022-09-21",
+     "description": "Lapalala Wilderness is the largest private protected area within the 654,033 hectare Waterberg Biosphere in the north of the Limpopo province, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lapalala Wilderness",
+     "url": "https://en.wikipedia.org/wiki/Lapalala_Wilderness",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lapalala Wilderness is a 48,000 hectare Big 5 conservation area situated within the UNESCO declared Waterberg Biosphere and protected under the National Environmental Management Protected Areas Act of 57 of 2003.\nThe Palala and Blocklands rivers flow through Lapalala for over 60 km and are identified as National Freshwater Ecosystem Priority Areas. The landscape forms part of the Central Bushveld Biome.\nEight different types of land have been identified in the reserve, which is an indicator of heterogeneity, and thus the diversity of Lapalala habitats. Its vegetation ranges from grasslands and sparse woody vegetation to dense woodlands with high diversity of woody plant species. The diversity of habitats and long-term conservation is attractive to a large number of birds and wildlife. It was the first privately protected area in South Africa to reintroduce black rhinoceros in 1981.\nLapalala Wilderness School was established in 1985 with the aim of promoting wildlife conservation among young people – often from historically disadvantaged communities. The school is today widely recognised as a centre of excellence for its environmental education programmes, which include teacher training, internships, and outreach programmes. Brand-new, eco-friendly facilities were officially opened in 2022.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6908087",
+   "spec_id": "Q6908087",
+   "name": "Moorddrift Monument",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.974,
+    "lat": -24.2768
+   },
+   "atlas": {
+    "card_text": "\n\nThe Moorddrift Monument is a provincial heritage site in Potgietersrus in the Limpopo province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6908087",
+    "url": "https://www.wikidata.org/wiki/Q6908087",
+    "labels": {
+     "en": "Moorddrift Monument",
+     "af": "Moorddrift Monument"
+    },
+    "description": "memorial in South Africa",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -24.2768,
+     "lng": 28.974
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Mokopane"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Moorddrift Monument",
+     "url": "https://en.wikipedia.org/wiki/Moorddrift_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Moorddrift Monument (lit. Murder Ford Monument) is a provincial heritage site  in Potgietersrus (Waterberg District Municipality) in the Limpopo province of South Africa.\nIn 1993 it was described in the Government Gazette as\n\nThis simple but important little monument stands under two large camelthorn trees beside the national road 16 km south of Potgietersrust, just where the road used to cross the Nyl River by a drift. It commemorates the murder of a number of settlers in this region.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Moorddrift Monument",
+     "url": "https://af.wikipedia.org/wiki/Moorddrift_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Moorddrift Monument naby Mokopane herdenk die bloedige botsings in hierdie kontrei tussen blanke boere en swart stamlede in September 1854.",
+     "sections": {
+      "Geskiedenis": "In September 1854 het 28 blanke mans, vroue en kinders in botsings met die impi’s van hoofmanne Makapan en Mankopane omgekom.  Drie gebeure het plaasgevind op drie plekke op dieselfde dag. M.A. Venter en sy seun  Willem het gesterf by Makapan se kraal op die huidige plaas Preuzen (net suidwes van Mokopane). Hermanus Potgier en 13 man sterf by Mankopane se se stat net noord van Preuzen. ‘n Derde groep onder Willem Prinsloo sterf by die Moorddrif. Duidelike motiewe vir die moorde is nie bekend nie en daaroor kan bloot bespiegel word. Waarskynlik het dit te doen met die spanning veroorsaak deur blanke indringing in stamgebiede. Dit lei egter tot die Slag van Makapansgat van 25 Oktober tot 21 November 1854 waarin honderde mense sneuwel."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q24233867",
+   "spec_id": "Q24233867",
+   "name": "Fort Merensky",
+   "name_af": null,
+   "type": "fort",
+   "loc": {
+    "lng": 29.41083,
+    "lat": -25.6975
+   },
+   "atlas": {
+    "card_text": "Fort Merensky, also called Fort Wilhelm, stands on a prominent hill in a commanding position near Botshabelo, a former Berlin Mission Station (BMS), 13 kilometers from Middelburg on the road to Groblersdal. It was built in order to protect the mission's convert from attacks by the local Bantu tribes using dry wall construction.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233867",
+    "url": "https://www.wikidata.org/wiki/Q24233867",
+    "labels": {
+     "en": "Fort Merensky",
+     "af": "Fort Merensky"
+    },
+    "description": null,
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -25.6975,
+     "lng": 29.41083333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Middelburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 242 0002-Fort Merensky-Middelburg-Mpumalanga-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/9_2_242_0002-Fort_Merensky-Middelburg-Mpumalanga-s.jpg/960px-9_2_242_0002-Fort_Merensky-Middelburg-Mpumalanga-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_242_0002-Fort_Merensky-Middelburg-Mpumalanga-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/242/0002."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Merensky",
+     "url": "https://en.wikipedia.org/wiki/Fort_Merensky",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Merensky, also called Fort Wilhelm, stands on a prominent hill in a commanding position near Botshabelo, a former Berlin Mission Station (BMS), 13 kilometers from Middelburg on the road to Groblersdal. It was built in order to protect the mission's convert from attacks by the local Bantu tribes using dry wall construction.",
+     "sections": {
+      "History": "In February 1865 in what was then the Transvaal Republic (ZAR).  Merensky had fled with a small number of parishioners, following the attacks on his previous mission station, Ga-Ratau, by the soldiers of Sekhukhune, the king of the baPedi. Within a year of having established the mission station, the population had grown to 420 persons. In order to protect their new settlement Merensky had Fort Wilhelm built above the church and village and two further forts that protected the Moutse area were built. Botshabelo was the major spiritual, cultural and educational centre of the Berliner Mission Society in that part of the Zuid Afrikaansche Republiek (ZAR). It played a significant role during the Sekhukuni, the Mapoch, First Boer and the Second Boer Wars."
+     }
+    },
+    "af": {
+     "title": "Fort Merensky",
+     "url": "https://af.wikipedia.org/wiki/Fort_Merensky",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Merensky, ook genoem Fort Wilhelm, staan op 'n prominente heuwel in 'n indrukwekkende posisie naby Botshabelo, 'n voormalige Berlynse Sendingstasie, 13 kilometer vanaf Middelburg op die pad na Groblersdal. Dit is gebou om die sendelinge en hulle kudde te beskerm teen die aanvalle deur die plaaslike Bantoestamme. Die fort is gebou met behulp van stapelmuurkonstruksies.",
+     "sections": {
+      "Geskiedenis": "In Februarie 1865 in die voormalige Transvaalse Republiek (ZAR) het Merensky gevlug met 'n klein aantal van die gemeentelede na aanleiding van die aanvalle op sy vorige sendingstasie, Ga-Ratau, deur die soldate van Sekhukhune, die koning van die Pedi's. Binne 'n jaar nadat die sendingstasie gevestig is, het die bevolking gegroei tot 420 persone. Om hulle nuwe nedersetting te beskerm het Merensky Fort Wilhelm gebou. Die fort staan waak bo die kerk en die dorp en saam met twee verdere forte was die hele Moutse area beskerm. Botshabelo was die groot geestelike, kulturele en opvoedkundige sentrum van die Berlynse Sendinggenootskap in daardie deel van die Zuid-Afrikaansche Republiek (ZAR). Dit het 'n belangrike rol gespeel tydens die Sekhukuni-, die Mapoch-, die Eerste en die Tweede Vryheidsoorlog."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5577113",
+   "spec_id": "Q5577113",
+   "name": "Goedehoop natural rock bridge",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 30.15963,
+    "lat": -26.40489
+   },
+   "atlas": {
+    "card_text": "The Goedehoop natural rock bridge is a provincial heritage site in Ermelo in the Mpumalanga province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5577113",
+    "url": "https://www.wikidata.org/wiki/Q5577113",
+    "labels": {
+     "en": "Goedehoop natural rock bridge"
+    },
+    "description": "natural sandstone formation on the Vaal River, South Africa",
+    "instance_of": [
+     "natural arch"
+    ],
+    "coordinates": {
+     "lat": -26.404892,
+     "lng": 30.159631
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Msukaligwa Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Natural Rock Bridge from a distance.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Natural_Rock_Bridge_from_a_distance.JPG/960px-Natural_Rock_Bridge_from_a_distance.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Natural_Rock_Bridge_from_a_distance.JPG",
+     "credit": "Richard Osborne",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-05-05 10:36:53",
+     "description": "Natural Rock Bridge, Goedehoop, Ermelo District"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Goedehoop natural rock bridge",
+     "url": "https://en.wikipedia.org/wiki/Goedehoop_natural_rock_bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Goedehoop natural rock bridge  is a provincial heritage site in Ermelo in the Mpumalanga province of South Africa.\n\nIn 1982 it was described in the Government Gazette of South Africa:\n\nThis natural sandstone bridge over the Vaal River is approximately 22 metres long, five to eight metres wide and four metres high. Large natural rock bridges are rare landforms and this bridge, therefore, can justly be regarded as one of South Africa's geomorphologic gems.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5179002",
+   "spec_id": "Q5179002",
+   "name": "Covenant Monument",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 30.08333,
+    "lat": -25.66667
+   },
+   "atlas": {
+    "card_text": "\nThe Covenant Monument is a provincial heritage site in Belfast in the Mpumalanga province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5179002",
+    "url": "https://www.wikidata.org/wiki/Q5179002",
+    "labels": {
+     "en": "Covenant Monument"
+    },
+    "description": "obelisk in in Belfast, Mpumalanga province, South Africa",
+    "instance_of": [
+     "obelisk"
+    ],
+    "coordinates": {
+     "lat": -25.66666667,
+     "lng": 30.08333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Covenant Monument",
+     "url": "https://en.wikipedia.org/wiki/Covenant_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Covenant Monument is a provincial heritage site in Belfast in the Mpumalanga province of South Africa.\nIn 1982 it was described in the Government Gazette as\n\nThis obelisk was erected in 1886 to commemorate the vow taken by Andries Pretorius and his men shortly before the Battle of Blood River in 1838. It is the oldest monument of its kind in the Transvaal.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16979594",
+   "spec_id": "Q16979594",
+   "name": "Kuruman Moffat Mission",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 23.42843,
+    "lat": -27.42163
+   },
+   "atlas": {
+    "card_text": "The Kuruman Moffat Mission at Seodin outside Kuruman, South Africa, traces its establishment, by the London Missionary Society, to 1816, although the first settlement was not where the mission now stands but at ‘New Lattakoo’. The move to the present site at Seodin was made in 1824. Missionaries William Edwards and Robert Hamilton founded the mission but it was Robert Moffat, who joined them in 1820, whose name became synonymous with the Kuruman Mission. He with his wife Mary Moffat remained there until 1870. Having learnt Setswana, Moffat produced a complete translation of the Bible by 1857, in which year it was printed on the mission press at Kuruman - the first time that the Bible had been printed in its entirety anywhere in Africa, and the first time in a previously unwritten African language.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16979594",
+    "url": "https://www.wikidata.org/wiki/Q16979594",
+    "labels": {
+     "en": "Kuruman Moffat Mission"
+    },
+    "description": null,
+    "instance_of": [
+     "Christian mission"
+    ],
+    "coordinates": {
+     "lat": -27.421630238835796,
+     "lng": 23.428426199999944
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Kuruman"
+    ],
+    "picture_for_reference_only": {
+     "file": "Hamilton House, Moffat Mission, Kuruman.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Hamilton_House%2C_Moffat_Mission%2C_Kuruman.JPG/960px-Hamilton_House%2C_Moffat_Mission%2C_Kuruman.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hamilton_House,_Moffat_Mission,_Kuruman.JPG",
+     "credit": "Andrew Hall",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-12-13 16:08:05",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/055/0003-001."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kuruman Moffat Mission",
+     "url": "https://en.wikipedia.org/wiki/Kuruman_Moffat_Mission",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Kuruman Moffat Mission at Seodin outside Kuruman, South Africa, traces its establishment, by the London Missionary Society, to 1816, although the first settlement was not where the mission now stands but at ‘New Lattakoo’. The move to the present site at Seodin was made in 1824.  Missionaries William Edwards and Robert Hamilton founded the mission but it was Robert Moffat, who joined them in 1820, whose name became synonymous with the Kuruman Mission. He with his wife Mary Moffat remained there until 1870.  Having learnt Setswana, Moffat produced a complete translation of the Bible by 1857, in which year it was printed on the mission press at Kuruman - the first time that the Bible had been printed in its entirety anywhere in Africa, and the first time in a previously unwritten African language.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q57975306",
+   "spec_id": "Q57975306",
+   "name": "Fort Nongqayi",
+   "name_af": null,
+   "type": "fort",
+   "loc": {
+    "lng": 31.475,
+    "lat": -28.88778
+   },
+   "atlas": {
+    "card_text": "Fort Nongqayi, near Eshowe, KwaZulu-Natal, was built to house the \"barefoot\" Zulu police force known as the Nongqayi.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q57975306",
+    "url": "https://www.wikidata.org/wiki/Q57975306",
+    "labels": {
+     "en": "Fort Nongqayi",
+     "af": "Fort Nongqayi"
+    },
+    "description": "fort in Eshowe, KwaZulu-Natal",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -28.887777777778,
+     "lng": 31.475
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "uMlalazi Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Fort Nonquai Eshowe.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Fort_Nonquai_Eshowe.jpg/960px-Fort_Nonquai_Eshowe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Fort_Nonquai_Eshowe.jpg",
+     "credit": "RN Nobby Clarke",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-07-16 11:07:33",
+     "description": "The front of the fort"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Nongqayi",
+     "url": "https://en.wikipedia.org/wiki/Fort_Nongqayi",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Nongqayi, near Eshowe, KwaZulu-Natal, was built to house the \"barefoot\" Zulu police force known as the Nongqayi.\nThe intent of the force was to reinforce the British authority after the Anglo-Zulu War and to impose the authority of the resident commissioner, Sir Melmoth Osborn. The fort was built in 1883 about 2 kilometres from the town center on a high point that offers observation in all directions. This colonial police unit was based here until it was disbanded in 1904. The unit was recalled in 1906 to help the authorities suppress the Bambatha Rebellion. Once the insurrection was suppressed, the unit was finally dissolved.\nThe building has three granulated towers and a spacious courtyard. Weapon slits for rifles were built into the walls to repel possible attackers.\nA village museum was established in 1961 to tell the story of the history of the fort and the surroundings. It pays particular attention to the military, cultural and missionary history of the region.\nIn 2019 the Vukani Cultural Museum, operating on the same presinct was incorporated into the greater facility. The new entity is called the Fort Nongqayi Museum Village. \nCurrently Johannes Diemont is the Curator of the Fort Nongqayi Museum Village.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Fort Nongqayi",
+     "url": "https://af.wikipedia.org/wiki/Fort_Nongqayi",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Nongqayi by Eshowe is gebou om die kaalvoet Zoeloe-polisiemag bekend as die Nongqayi te huisves. Hul doel was om na die Anglo-Zoeloeoorlog die Britse gesag of te dwing en die resident-kommissaris, sir Melmoth Osborn, te beskerm.\nDie fort is in 1883 'n 2 km van die middedorp gebou op 'n hooggeleë punt wat 'n uitsig na alle kante toe bied. Hierdie polisie-eenheid was tot 1904 hier gevestig en toe ontbind, maar in 1906 weer byeengeroep om die owerheid te help om die Bambata-rebellie te onderdruk. Daarna is dit finaal ontbind.\nDie gebou het drie torings en 'n ruim binneplaas. In die mure is skietgate ingebou om moontlike aanvallers af te weer.\nSedert 1961 is die dorpsmuseum in en rondom die fort gevestig. Dit gee veral aandag aan die militêre, kulturele en sendinggeskiedenis van die streek.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7577692",
+   "spec_id": "Q7577692",
+   "name": "Spion Kop Battlefield Memorials",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 29.5167,
+    "lat": -28.6483
+   },
+   "atlas": {
+    "card_text": "The Spion Kop Battlefield, graves and memorials are maintained by Heritage KZN. The battlefield was proclaimed as a heritage landmark in 1978. The site is open to the public and an overview of the battle as well as a map of the battlefield is available at the entrance gate.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7577692",
+    "url": "https://www.wikidata.org/wiki/Q7577692",
+    "labels": {
+     "en": "Spion Kop Battlefield Memorials"
+    },
+    "description": null,
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -28.6483,
+     "lng": 29.5167
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1978-07-07"
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Spioenkop-ILI Memorial-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Spioenkop-ILI_Memorial-001.jpg/960px-Spioenkop-ILI_Memorial-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Spioenkop-ILI_Memorial-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-09-04",
+     "description": "Imperial Light Infantry Memorial at Spion Kop."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Spion Kop Battlefield Memorials",
+     "url": "https://en.wikipedia.org/wiki/Spion_Kop_Battlefield_Memorials",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Spion Kop Battlefield, graves and memorials are maintained by Heritage KZN. The battlefield was proclaimed as a  heritage landmark in 1978. The site is open to the public and an overview of the battle as well as a map of the battlefield is available at the entrance gate.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5603079",
+   "spec_id": "Q5603079",
+   "name": "Green Point Lighthouse, KwaZulu-Natal",
+   "name_af": "Green Point-vuurtoring, Clansthal",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 30.77722,
+    "lat": -30.24889
+   },
+   "atlas": {
+    "card_text": "The Green Point Lighthouse is a provincial heritage site in Clansthal in the KwaZulu-Natal province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5603079",
+    "url": "https://www.wikidata.org/wiki/Q5603079",
+    "labels": {
+     "en": "Green Point Lighthouse, KwaZulu-Natal",
+     "af": "Green Pointvuurtoring, Clansthal"
+    },
+    "description": "lighthouse in South Africa",
+    "instance_of": [
+     "lighthouse"
+    ],
+    "coordinates": {
+     "lat": -30.24888889,
+     "lng": 30.77722222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Green Point Lighthouse, KwaZulu-Natal",
+     "url": "https://en.wikipedia.org/wiki/Green_Point_Lighthouse%2C_KwaZulu-Natal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Green Point Lighthouse  is a provincial heritage site in Clansthal in the KwaZulu-Natal province of South Africa.\nIn 1995 it was described in the Government Gazette as an \"unusual cast-iron structure, erected in 1905, [...] the oldest lighthouse on the KwaZulu-Natal coast.\"",
+     "sections": {}
+    },
+    "af": {
+     "title": "Green Point-vuurtoring, Clansthal",
+     "url": "https://af.wikipedia.org/wiki/Green_Point-vuurtoring%2C_Clansthal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Green Point-vuurtoring by Clansthal, KwaZulu-Natal, is 'n aktiewe 21 m (69 voet) hoë gietystertoring met 'n lantern en galery. Dit is geverf in rooi en wit horisontale bane en gebruik 'n Fresnel-lens. Dit het 'n fokale vlak van 85 m (279 voet) en is in 1905 in gebruik geneem. Dit lewer twee wit flitse elke 15 sekondes, met 'n vaste rooi lig wat skyn oor die Aliwal-bank in 'n oostelike en suidoostelike rigting. \nDie Aliwal-bank is een van die mees berugte riwwe van die Suid-Afrikaanse kus aan die Indiese Oseaan. In 1892 is twee gietystervuurtorings in hierdie omgewing geïnstalleer, in Scottburgh en aan die noordekant van die Mahlongwanarivier net suid van Umkomaas. Die torings was onvoldoende en daar is besluit om die Green Point-vuurtoring, 'n hoër toring, tussen die twee ouer torings te bou. Die Scottburgh-vuurtoring is na Port Shepstone en die Mahlongwana-vuurtoring na Kaap St. Lucia verskuif. \nDie Green Point-vuurtoring is geleë aan die R102-kushoofweg naby Clansthal, 'n klein nedersetting tussen Scottburgh en Umkomaas en sowat 60 km suidwes van Durban.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7989785",
+   "spec_id": "Q7989785",
+   "name": "Westville Prison",
+   "name_af": "Westville-gevangenis",
+   "type": "prison",
+   "loc": {
+    "lng": 30.91389,
+    "lat": -29.85722
+   },
+   "atlas": {
+    "card_text": "\nWestville Prison is located on the outskirts of Westville, a town inland of Durban. It is one of the largest prisons in South Africa and the only prison located in the Durban area. As of 2005, there were 40,000 inmates at Westville Prison.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7989785",
+    "url": "https://www.wikidata.org/wiki/Q7989785",
+    "labels": {
+     "en": "Westville Prison",
+     "af": "Westville-gevangenis"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -29.85722222,
+     "lng": 30.91388889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Westville Prison",
+     "url": "https://en.wikipedia.org/wiki/Westville_Prison",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Westville Prison is located on the outskirts of Westville (eThekwini Metropolitan Municipality), a town inland of Durban. It is one of the largest prisons in South Africa and the only prison located in the Durban area. As of 2005, there were 40,000 inmates at Westville Prison.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Westville-gevangenis",
+     "url": "https://af.wikipedia.org/wiki/Westville-gevangenis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Westville-gevangenis is 'n tronk in Westville, 'n woonbuurt van Durban, Suid-Afrika. Dit is een van die grootste tronke in die land en is die enigste tronk in die Durban-area. Dit word deur die Suid-Afrikaanse Departement van Korrektiewe Dienste bestuur. Die gemiddelde daaglikse bevolking vir 2010 was 3 281.\nOp 21 Februarie 2010 ontsnap die sogenaamde \"suikerriet-reeksmoordenaar\", Thozamile Taki, saam met agt ander verhoorafwagtende gevangenes uit die tronk. Hulle saag deur 'n staaldeur en roosterhekke en ontvlug uit die tronk se \"Medium A\"-afdeling.  Teen 7 Maart 2010 is drie van die ontsnaptes, saam met Thozamile Taki, weer gevang en is een gevangene deur die polisie geskiet.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q136349575",
+   "spec_id": "Q136349575",
+   "name": "Babanango Game Reserve",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 31.0837,
+    "lat": -28.26808
+   },
+   "atlas": {
+    "card_text": "Babanango Game Reserve, located in the KwaZulu-Natal province of South Africa, is a malaria-free game reserve covering almost 21,000 hectares of restored wilderness. The reserve supports endemic flora and fauna including the Big Five as well as species like the brown hyena, aardvark and aardwolf. It is one of the largest biodiversity projects in South Africa in recent decades, particularly notable for its extensive rewildling initiatives. The reserve has been recognised by the 30x30 global initiative as a role model of community-led conservation, biodiversity restoration, and economic upliftment in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q136349575",
+    "url": "https://www.wikidata.org/wiki/Q136349575",
+    "labels": {
+     "en": "Babanago Game Reserve"
+    },
+    "description": "private game reserve in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "protected area"
+    ],
+    "coordinates": {
+     "lat": -28.268077,
+     "lng": 31.083698
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "eMakhosini valley",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Ulundi Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "BGR Landscape (2).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/BGR_Landscape_%282%29.jpg/960px-BGR_Landscape_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:BGR_Landscape_(2).jpg",
+     "credit": "Van1985",
+     "licence": "CC BY-SA 4.0",
+     "date": "2025-02-10",
+     "description": "babanango game reserve landscape"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Babanango Game Reserve",
+     "url": "https://en.wikipedia.org/wiki/Babanango_Game_Reserve",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Babanango Game Reserve, located in the KwaZulu-Natal province of South Africa, is a malaria-free game reserve covering almost 21,000 hectares (200 km2) of restored wilderness. The reserve supports endemic flora and fauna including the Big Five as well as species like the brown hyena, aardvark and aardwolf. It is one of the largest biodiversity projects in South Africa in recent decades, particularly notable for its extensive rewildling initiatives. The reserve has been recognised by the 30x30 global initiative as a role model of community-led conservation, biodiversity restoration, and economic upliftment in South Africa.",
+     "sections": {
+      "History": "KwaZulu-Natal has a rich history influenced by diverse cultures. Originally settled by Nguni-speaking peoples who migrated from Central Africa in the 16th century, the region laid the foundation for the Zulu nation. In 1497, Portuguese explorer Vasco da Gama arrived on the coast and named the area 'Natal'. British settlers established a presence in the Port of Natal in 1824, later developing sugar plantations along the coastline.\nBy the early 19th century, the area of the Babanango Game Reserve was part of a Zulu kingdom ruled by King Shaka Zulu. The British invaded Zululand in 1879, and several significant battles including Isandlwana and Rorke's Drift, took place close to Babanango. After the British victory, land once grazed by the Zulu people was handed to white farmers.\nWith the end of apartheid and South Africa's reconciliation in the mid-1990s, the land was returned to its traditional Zulu owners. However, it remained largely uninhabited and underutilised, turning into a series of cattle farms and degraded grasslands.\nIn 2018, a conservation partnership was formed between local community trusts (Emcakwini, Esibongweni and KwaNgono), Ezemvelo KZN Wildlife and the African Habitat Conservancy - a wildlife conservation management company formed by private German investors. This partnership initiated a major rehabilitation project to restore indigenous flora and reintroduce native wildlife.\nThe project focused on rehabilitating the reserve through eradicating invasive plant species, repairing erosion damage, and re-establishing natural grazing and browsing systems. After relocating livestock from the reserve, the 81km perimeter fence was completed in 2022, allowing translocations of animals into the area to roam freely within the reserve."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q110443221",
+   "spec_id": "Q110443221",
+   "name": "Prince Imperial Memorial",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 30.79708,
+    "lat": -28.13203
+   },
+   "atlas": {
+    "card_text": "The Prince Imperial Memorial is a memorial cross and battlefield in Nqutu, KwaZulu-Natal, South Africa. It is dedicated to Napoléon, Prince Imperial of France who made his last stand on the site in 1879 and was built on the spot where he died. The memorial was erected on the orders of Queen Victoria, who paid for it, in 1880.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q110443221",
+    "url": "https://www.wikidata.org/wiki/Q110443221",
+    "labels": {
+     "en": "Prince Imperial Memorial"
+    },
+    "description": "memorial cross and battlefield in South Africa.",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -28.13202777777778,
+     "lng": 30.797083333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Prince Imperial Memorial",
+     "url": "https://en.wikipedia.org/wiki/Prince_Imperial_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Prince Imperial Memorial is a memorial cross and battlefield in Nqutu, KwaZulu-Natal, South Africa. It is dedicated to Napoléon, Prince Imperial of France who made his last stand on the site in 1879 and was built on the spot where he died. The memorial was erected on the orders of Queen Victoria, who paid for it, in 1880.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q130213974",
+   "spec_id": "Q130213974",
+   "name": "Old Durban Brook Street Cemetery",
+   "name_af": null,
+   "type": "cemetery",
+   "loc": {
+    "lng": 31.01389,
+    "lat": -29.85861
+   },
+   "atlas": {
+    "card_text": "Old Durban Brook Street Cemetery is a cemetery in Durban, KwaZulu-Natal, South Africa. It was also known as the West Street Cemetery.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q130213974",
+    "url": "https://www.wikidata.org/wiki/Q130213974",
+    "labels": {
+     "en": "Old Durban Brook Street Cemetery"
+    },
+    "description": "cemetery in Durban, South Africa",
+    "instance_of": [
+     "cemetery"
+    ],
+    "coordinates": {
+     "lat": -29.858611111111113,
+     "lng": 31.01388888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Durban Brook Street Cemetery",
+     "url": "https://en.wikipedia.org/wiki/Old_Durban_Brook_Street_Cemetery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Old Durban Brook Street Cemetery is a cemetery in Durban, KwaZulu-Natal, South Africa. It was also known as the West Street Cemetery.\nAdjacent to the cemetery is the Emmanuel Cathedral and the Juma Mosque.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q123413959",
+   "spec_id": "Q123413959",
+   "name": "Lichtenstein Castle (South Africa)",
+   "name_af": "Lichtenstein-kasteel (Suid-Afrika)",
+   "type": "fort",
+   "loc": {
+    "lng": 18.34186,
+    "lat": -34.04217
+   },
+   "atlas": {
+    "card_text": "Lichtenstein Castle is a mock castle in Hout Bay, Western Cape, South Africa, built on the Karbonkelberg and modelled after Lichtenstein Castle in Baden-Württemberg, Germany.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q123413959",
+    "url": "https://www.wikidata.org/wiki/Q123413959",
+    "labels": {
+     "en": "Lichtenstein Castle",
+     "af": "Lichtenstein-kasteel (Suid-Afrika)"
+    },
+    "description": "castle in South Africa",
+    "instance_of": [
+     "castle"
+    ],
+    "coordinates": {
+     "lat": -34.0421705,
+     "lng": 18.3418572
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q186363"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lichtenstein Castle (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/Lichtenstein_Castle_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lichtenstein Castle (German: Schloss Lichtenstein, Afrikaans: Lichtenstein Kasteel) is a mock castle in Hout Bay, Western Cape, South Africa, built on the Karbonkelberg and modelled after Lichtenstein Castle in Baden-Württemberg, Germany.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Lichtenstein-kasteel (Suid-Afrika)",
+     "url": "https://af.wikipedia.org/wiki/Lichtenstein-kasteel_%28Suid-Afrika%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lichtenstein-kasteel (Duits: Schloss Lichtenstein) is 'n namaakkasteel in Houtbaai, Wes-Kaap, Suid-Afrika, gebou op die Karbonkelberg en gemodelleer na Lichtenstein-kasteel in Baden-Württemberg, Duitsland.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17058755",
+   "spec_id": "Q17058755",
+   "name": "Japanese Lantern Monument",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 18.4183,
+    "lat": -33.9258
+   },
+   "atlas": {
+    "card_text": "The Japanese Lantern Monument is a symbol of political relations between the Japanese government and South Africa. This monument is currently located at the Company's Garden in Cape Town. A stone lantern is portable light device used as a source of light or touch like mechanism to illuminate an area of darkness. In traditional Japanese society, lanterns have been very significant in both culture and religion. In 1933, the Japanese government offered to construct a lantern monument in the Company's Garden which was handed to the Government of South Africa as a symbol of appreciation for their benevolence towards Japanese immigrants during World War I.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17058755",
+    "url": "https://www.wikidata.org/wiki/Q17058755",
+    "labels": {
+     "en": "Japanese Lantern Monument"
+    },
+    "description": "memorial in Cape Town, South Africa",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -33.9258,
+     "lng": 18.4183
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "granite"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1932",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Japanese Lantern Monument, Company's Garden.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Japanese_Lantern_Monument%2C_Company%27s_Garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Japanese_Lantern_Monument,_Company%27s_Garden.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-11-25",
+     "description": "Japanese Lantern Monument, Company's Garden, Cape Town, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Japanese Lantern Monument",
+     "url": "https://en.wikipedia.org/wiki/Japanese_Lantern_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Japanese Lantern Monument is a symbol of political relations between the Japanese government and South Africa. This monument is currently located at the Company's Garden in Cape Town. A stone lantern is portable light device used as a source of light or touch like mechanism to illuminate an area of darkness. In traditional Japanese society, lanterns have been very significant in both culture and religion. In 1933, the Japanese government offered to construct a lantern monument in the Company's Garden which was handed to the Government of South Africa as a symbol of appreciation for their benevolence towards Japanese immigrants during World War I.",
+     "sections": {
+      "History": "The history of Japanese lanterns can be traced to have had its roots from China. As far back as 250 B.C.E. the Chinese used lanterns to celebrate religious and cultural festivals as well a form of decoration for Chinese homes. However, Chinese lanterns originated as a form of communication within the military between soldiers in the battle field. It is believed that \"a popular military strategist Zhuge Liang created the first flying lantern in China. This was later incorporated into Buddhism and Hinduism once Chinese Monks began to use lanterns to light temples. A Korean Buddhist monk is said to have transported the use of lanterns to Japan. With the introduction of Buddhism in Japan, the use of lanterns became a part of the common religious practices, and later became very symbolic in the Japanese military and culture. Japanese lanterns were first used in cultural festivals held in honour of departed loved ones. These sculptured lanterns, floating lanterns, hanging lanterns, and hand held lanterns are believed to guide the spirit of the departed ones. The names of the departed loved ones are inscribed on the lanterns. Lanterns are often used during special ceremonies such as marriages, births, and deaths.\nThe Japanese government in 1932 erected a granite-like stone lantern which was handed to the government of Cape Town in appreciation of their benevolence towards Japanese immigrants in the 1930s. \"According to Crump & van Niekerk (1988) this gift was the first of two gifts from the Government of Japan.\" The gift symbolises a political co-operation between Japan and South Africa about a decade after the end of the First World War. It is not clear who designed and constructed the monument. Though the monument was built to represent a symbol of appreciation to the South African government, it was also intended to fulfil cultural heritages of former soldiers who carried out the lighting of lanterns to appease the spirit of their war victims."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q129479108",
+   "spec_id": "Q129479108",
+   "name": "Woutersen Wessels Vault",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 18.41263,
+    "lat": -33.91213
+   },
+   "atlas": {
+    "card_text": "The Woutersen Wessels Vault is a historically significant heritage site likely designed by well-known architect Herman Schutte, who designed the Green Point Lighthouse.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q129479108",
+    "url": "https://www.wikidata.org/wiki/Q129479108",
+    "labels": {
+     "en": "Woutersen Wessels Vault"
+    },
+    "description": null,
+    "instance_of": [
+     "burial vault"
+    ],
+    "coordinates": {
+     "lat": -33.912125,
+     "lng": 18.412626
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Woutersen Wessels Vault.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Woutersen_Wessels_Vault.jpg/960px-Woutersen_Wessels_Vault.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Woutersen_Wessels_Vault.jpg",
+     "credit": "KarmanApproach",
+     "licence": "CC0",
+     "date": "2024-08-20",
+     "description": "The Woutersen Wessels Vault is a historically significant heritage site located on Wessels Road in Green Point, Cape Town, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Woutersen Wessels Vault",
+     "url": "https://en.wikipedia.org/wiki/Woutersen_Wessels_Vault",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Woutersen Wessels Vault is a historically significant heritage site likely designed by well-known architect Herman Schutte, who designed the Green Point Lighthouse.\nAccording to available records, the vault was built by merchant Pieter Woutersen in the 1820s when it was still practice for Dutch families to bury their dead on their farms and estates. Woutersen was married to Maria de Villiers, who remarried to J. J. L. Smuts, the second mayor of Cape Town, after his death.\nThe vault, an important part of Cape Town's cultural landscape, is in the quiet residential suburb of Braemar Estate, which was established by the Wessels family in the 1930s on their farmstead.\n\nIt served as a burial site for members of the Woutersen and Wessels family, who were prominent residents in the area. This list includes Adv. M L Wessels, brother of Sir John Wessels, the former Chief Justice of South Africa from 1932 to 1936.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7306199",
+   "spec_id": "Q7306199",
+   "name": "Redoubt Duijnhoop",
+   "name_af": null,
+   "type": "fort",
+   "loc": {
+    "lng": 18.425,
+    "lat": -33.925
+   },
+   "atlas": {
+    "card_text": "The Redoubt Duijnhoop was a square demi-bastioned clay and timber Redoubt built fort constructed at the mouth of the Salt River, leading into Table Bay, South Africa in January–February 1654. It formed part of the defences of the Vereenigde Oost-Indische Compagnie 'VOC' replenishment station, which had been established under Jan van Riebeeck in 1652. The purpose of the station was to supply ships travelling between the Netherlands and the Dutch East Indies.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7306199",
+    "url": "https://www.wikidata.org/wiki/Q7306199",
+    "labels": {
+     "en": "Redoubt Duijnhoop",
+     "af": "Redoubt Duijnhoop"
+    },
+    "description": "fort",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -33.925,
+     "lng": 18.425
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1654-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "AMH-2544-NA Ground plan of the Duynhoop redoubt.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/AMH-2544-NA_Ground_plan_of_the_Duynhoop_redoubt.jpg/960px-AMH-2544-NA_Ground_plan_of_the_Duynhoop_redoubt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:AMH-2544-NA_Ground_plan_of_the_Duynhoop_redoubt.jpg",
+     "credit": "Anoniem / Anonymous",
+     "licence": "Public domain",
+     "date": "circa 1654date QS:P571,+1654-00-00T00:00",
+     "description": "According to the catalogue Leupe (NA), the original title reads: Plan van de redout Duynhoop.\nNotes on reverse: 654 van de Kaap II deel n. 204; 498e.\n\nKey: a-g"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Redoubt Duijnhoop",
+     "url": "https://en.wikipedia.org/wiki/Redoubt_Duijnhoop",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Redoubt Duijnhoop was a square demi-bastioned clay and timber Redoubt built fort constructed at the mouth of the Salt River, leading into Table Bay, South Africa in January–February 1654. It formed part of the defences of the Vereenigde Oost-Indische Compagnie 'VOC' replenishment station, which had been established under Jan van Riebeeck in 1652. The purpose of the station was to supply ships travelling between the Netherlands and the Dutch East Indies.\nThe redoubt was armed with two 12-pounder guns, and on 22 April 1654, Van Riebeeck informed the VOC's directors that \"in addition to the Fort de Goede Hoop, a redoubt named Duijnhoop standing at the Salt River for the protection and reinforcement of this Table Bay, has been fully placed in a position of defence.\" In addition to covering the approach to the Salt River mouth, Duijnhoop served as a signalling station to warn the Fort of approaching ships.\nBy 1661, Duijnhoop had been abandoned, and fallen into disrepair. It was repaired after a warning that a French fleet might pass the Cape, and a second redoubt, named Santhoop, was built nearby. By 1666, however, both had been allowed to fall into disrepair again. Duijnhoop was demolished in 1672.\nDuijnhoop is sometimes confused with the Fort de Goede Hoop.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13035114",
+   "spec_id": "Q13035114",
+   "name": "Cape Columbine Lighthouse",
+   "name_af": "Kaap Columbine-vuurtoring",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 17.8555,
+    "lat": -32.82767
+   },
+   "atlas": {
+    "card_text": "The Cape Columbine Lighthouse is a South African lighthouse on the shore of the Atlantic Ocean at Cape Columbine, about 3 km from Paternoster on the West Coast.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035114",
+    "url": "https://www.wikidata.org/wiki/Q13035114",
+    "labels": {
+     "af": "Kaap Columbinevuurtoring",
+     "en": "Cape Columbine Lighthouse"
+    },
+    "description": "lighthouse in South Africa",
+    "instance_of": [
+     "lighthouse"
+    ],
+    "coordinates": {
+     "lat": -32.827666666667,
+     "lng": 17.8555
+    },
+    "height": [
+     {
+      "amount": "15",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1936",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Cape Columbine Lighthouse, near Paternoster, South Africa 10Sep07.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cape_Columbine_Lighthouse%2C_near_Paternoster%2C_South_Africa_10Sep07.jpg/960px-Cape_Columbine_Lighthouse%2C_near_Paternoster%2C_South_Africa_10Sep07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cape_Columbine_Lighthouse,_near_Paternoster,_South_Africa_10Sep07.jpg",
+     "credit": "Yttop",
+     "licence": "CC BY-SA 4.0",
+     "date": "2007-09-10 01:10:26",
+     "description": "Please add photo to Cape Columbine Lighthouse, South Africa, page."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cape Columbine Lighthouse",
+     "url": "https://en.wikipedia.org/wiki/Cape_Columbine_Lighthouse",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cape Columbine Lighthouse is a South African lighthouse on the shore of the Atlantic Ocean at Cape Columbine, about 3 km from Paternoster on the West Coast.\nThe 15-metre-high (49 ft) tower is made of wood. It was built in 1936 on a piece of higher ground called Castle Rock, which places the light 80 metres (260 ft) above sea level. The tower was designed and built by H. C. Cooper. It was opened by his wife at sunset on October 1, 1936.\nCape Columbine was named after the ship Columbine that sank there in 1829.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kaap Columbine-vuurtoring",
+     "url": "https://af.wikipedia.org/wiki/Kaap_Columbine-vuurtoring",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kaap Columbine-vuurtoring is 'n vuurtoring aan die kus van die Atlantiese Oseaan by Kaap Columbine, omtrent 3 km van Paternoster aan die Weskus. \nDie 15 meter hoë toring is uit hout vervaardig. Dit is in 1936 gebou op 'n stukkie hoër grond genaamd Castle Rock, wat die lig 80 meter bo seevlak plaas. Die toring is deur H.C. Cooper ontwerp en gebou. Dit is teen sononder op 1 Oktober 1936 deur sy vrou geopen. \nKaap Columbine is genoem na die skuit Columbine wat in 1829 daar vergaan het.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q38129747",
+   "spec_id": "Q38129747",
+   "name": "Gouritz River Bridge",
+   "name_af": "Gouritsrivierbrug",
+   "type": "bridge",
+   "loc": {
+    "lng": 21.7529,
+    "lat": -34.18599
+   },
+   "atlas": {
+    "card_text": "The Gouritz River Bridge on the N2 route between Cape Town and Port Elizabeth is a rigid-frame bridge which crosses the Gouritz River 34 kilometres (21 mi) west of Mossel Bay in the Western Cape.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q38129747",
+    "url": "https://www.wikidata.org/wiki/Q38129747",
+    "labels": {
+     "af": "Gouritsrivierbrug",
+     "en": "Gouritz River Bridge"
+    },
+    "description": "bridge in South Africa",
+    "instance_of": [
+     "road bridge"
+    ],
+    "coordinates": {
+     "lat": -34.18599,
+     "lng": 21.7529
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Gouritz River Bridges2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gouritz_River_Bridges2.jpg/960px-Gouritz_River_Bridges2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Gouritz_River_Bridges2.jpg",
+     "credit": "Damien du Toit from Cape Town, South Africa",
+     "licence": "CC BY 2.0",
+     "date": "2007-06-04 20:17",
+     "description": "The Gourits River Bridge near Mossel Bay, Western Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gouritz River Bridge",
+     "url": "https://en.wikipedia.org/wiki/Gouritz_River_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Gouritz River Bridge on the N2 route between Cape Town and Port Elizabeth is a rigid-frame bridge which crosses the Gouritz River  34 kilometres (21 mi) west of Mossel Bay in the Western Cape.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Gouritsrivierbrug",
+     "url": "https://af.wikipedia.org/wiki/Gouritsrivierbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die bekendste Gouritsrivierbrug is 'n padbrug oor die N2-nasionale pad tussen Albertinia en Mosselbaai.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q4957206",
+   "spec_id": "Q4957206",
+   "name": "Brandvlei Correctional Centre",
+   "name_af": "Brandvlei-gevangenis",
+   "type": "prison",
+   "loc": {
+    "lng": 19.40972,
+    "lat": -33.75556
+   },
+   "atlas": {
+    "card_text": "Brandvlei Correctional Centre is a prison situated on the bank of the Brandvlei Dam near Worcester, Western Cape, South Africa. It contains a maximum-security unit, a medium-security unit, and a juvenile unit. The facility also houses members of the notorious The Numbers Gang or numbers gangs. In 2021, it was featured in a Netflix series, Inside the World's Toughest Prisons.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4957206",
+    "url": "https://www.wikidata.org/wiki/Q4957206",
+    "labels": {
+     "en": "Brandvlei Correctional Centre",
+     "af": "Brandvlei-gevangenis"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -33.75555556,
+     "lng": 19.40972222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Brandvlei Correctional Centre",
+     "url": "https://en.wikipedia.org/wiki/Brandvlei_Correctional_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Brandvlei Correctional Centre (formerly Brandvlei Prison) is a prison situated on the bank of the Brandvlei Dam near Worcester, Western Cape, South Africa. It contains a maximum-security unit, a medium-security unit, and a juvenile unit. The facility also houses members of the notorious The Numbers Gang or numbers gangs. In 2021, it was featured in a Netflix series, Inside the World's Toughest Prisons.\nAccording to the Census of 2001, the population of the prison (including prisoners and resident staff) was 3,020.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Brandvlei-gevangenis",
+     "url": "https://af.wikipedia.org/wiki/Brandvlei-gevangenis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Brandvlei-gevangenis is 'n tronk op die oewers van die Groter Brandvleidam naby Worcester in die Wes-Kaap, Suid-Afrika. Die tronk word deur die Suid-Afrikaanse Departement van Korrektiewe Dienste bestuur.\nDie tronk het 'n maksimum- en minimum-sekuriteitseenheid asook 'n jeugafdeling. Volgens die 2011-sensus het die tronk 'n bevolking van 3 020, wat beide prisoniers en personeel insluit.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q104822356",
+   "spec_id": "Q104822356",
+   "name": "Montebello Design Centre",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 18.45732,
+    "lat": -33.97014
+   },
+   "atlas": {
+    "card_text": "The Montebello Design Centre is a non-profit art and craft space established in 1993 and located in Newlands, Cape Town, South Africa. The centre hosts over twenty craft workshops, shops, restaurants, and artist studios.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q104822356",
+    "url": "https://www.wikidata.org/wiki/Q104822356",
+    "labels": {
+     "en": "Montebello Design Centre"
+    },
+    "description": "non-profit art space in Cape Town, South Africa",
+    "instance_of": [
+     "venue"
+    ],
+    "coordinates": {
+     "lat": -33.970139,
+     "lng": 18.457318
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Montebello Design Centre.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Montebello_Design_Centre.jpg/960px-Montebello_Design_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Montebello_Design_Centre.jpg",
+     "credit": "Discott",
+     "licence": "CC BY-SA 4.0",
+     "date": "2019-11-01 11:58:36",
+     "description": "The Montebello Design Centre gift shop and stable building/clock tower in Newlands, Cape Town, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Montebello Design Centre",
+     "url": "https://en.wikipedia.org/wiki/Montebello_Design_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Montebello Design Centre is a non-profit art and craft space established in 1993 and located in Newlands, Cape Town, South Africa. The centre hosts over twenty craft workshops, shops, restaurants, and artist studios.",
+     "sections": {
+      "History": "Situated beneath Devil's Peak, the design centre stands in what was once a substantial tract of woods. Described on 6 May 1652 as a, \"fine, large forest of very tall, straight growing trees\" these lands were the hunting and grazing grounds of the Khoisan Cochoqua people. Remnants of these original forests can still be seen on the lower slopes of the mountain. The Dutch East India Company established the brewer Ruttgert Menssink on the site in 1696.\nBy the late 19th century the area was an outlying suburb of Cape Town. After the break-up of the original Pappenboom Estate, Daniel Cloete, owner of the Newlands Brewery, purchased a section of the Pappenboom estates and built a mansion.  This existing homestead later became the South African College School's Michaelis House. The adjacent face brick stables currently housing the Montebello Design Centre were  built in about 1880. The complex is considered one of the finest of its period in South Africa.\nCape Town brewer Anders Ohlsson purchased the estate from Cloete in 1888 and named it Montebello. Ohlsson, who established Ohlsson's Brewery on the site sometime after 1881.\nMontebello sits on the site of the brewery's stables which housed the horses that helped support the brewery's logistical operations. The site was sold to the randlord Max Michaelis in 1919 when automotives started replacing horse-drawn wagons. His son, the artist Cecil Michaelis, first experimented with South African clays and kaolin in the late 1940s."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7984795",
+   "spec_id": "Q7984795",
+   "name": "West Coast Fossil Park",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 18.1172,
+    "lat": -32.9592
+   },
+   "atlas": {
+    "card_text": "The West Coast Fossil Park is a fossil park near Langebaanweg, Western Cape, South Africa, approximately 150 kilometres (93 mi) north of Cape Town. The fossil sites of Langebaanweg have exceptionally well-preserved remains of fossil fauna that date to circa 5.2 million years ago. In this period, sea levels were higher and many now extinct animals lived in the riverine forests, wooded savanna and along the sea coast near the present day Langebaanweg site. Phosphate mining operations at Langebaanweg uncovered these rich fossil deposits. The fossils include bones of over 300 different animal species. This represents possibly the greatest diversity of five-million-year-old fossils found anywhere in the world. The fossil park was formed after mining operations ceased in 1993. The park is partnered with the Iziko South African Museum.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7984795",
+    "url": "https://www.wikidata.org/wiki/Q7984795",
+    "labels": {
+     "en": "West Coast Fossil Park"
+    },
+    "description": "protected area preserving fossil specimens in South Africa",
+    "instance_of": [
+     "protected area",
+     "park",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -32.9592,
+     "lng": 18.1172
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Langebaanweg"
+    ],
+    "picture_for_reference_only": {
+     "file": "West Coast Fossil Park fossil bed 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/West_Coast_Fossil_Park_fossil_bed_1.jpg/960px-West_Coast_Fossil_Park_fossil_bed_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:West_Coast_Fossil_Park_fossil_bed_1.jpg",
+     "credit": "TinJack",
+     "licence": "CC BY 3.0",
+     "date": "5 December 2009",
+     "description": "Fossils in situ at the West Coast Fossil Park excavation."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "West Coast Fossil Park",
+     "url": "https://en.wikipedia.org/wiki/West_Coast_Fossil_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The West Coast Fossil Park is a fossil park near Langebaanweg, Western Cape, South Africa, approximately 150 kilometres (93 mi) north of Cape Town. The fossil sites of Langebaanweg have exceptionally well-preserved remains of fossil fauna that date to circa 5.2 million years ago.  In this period, sea levels were higher and many now extinct animals lived in the riverine forests, wooded savanna and along the sea coast near the present day Langebaanweg site. Phosphate mining operations at Langebaanweg uncovered these rich fossil deposits. The fossils include bones of over 300 different animal species. This represents possibly the greatest diversity of five-million-year-old fossils found anywhere in the world. The fossil park was formed after mining operations ceased in 1993. The park is partnered with the Iziko South African Museum.\nIn 1996, the former National Monuments Council declared the site a national monument.  With the introduction of the National Heritage Resources Act in 2000, it became a provincial heritage site and in March 2012 the provincial heritage resources authority, Heritage Western Cape significantly expanded the area that is protected.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28134488",
+   "spec_id": "Q28134488",
+   "name": "Goodwood Centre of Excellence",
+   "name_af": null,
+   "type": "prison",
+   "loc": {
+    "lng": 18.541,
+    "lat": -33.885
+   },
+   "atlas": {
+    "card_text": "Goodwood Centre of Excellence or Goodwood Correctional Centre is a medium security prison in Edgemead, Cape Town and run by the South African Department of Correctional Services. Despite its location in Edgemead the prison is named after the nearby neighbourhood of Goodwood.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28134488",
+    "url": "https://www.wikidata.org/wiki/Q28134488",
+    "labels": {
+     "en": "Goodwood Centre of Excellence"
+    },
+    "description": "prison in Cape Town, South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -33.885,
+     "lng": 18.541
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1997",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Goodwood Centre of Excellence",
+     "url": "https://en.wikipedia.org/wiki/Goodwood_Centre_of_Excellence",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Goodwood Centre of Excellence or Goodwood Correctional Centre is a medium security prison in Edgemead, Cape Town and run by the South African Department of Correctional Services.  Despite its location in Edgemead the prison is named after the nearby neighbourhood of Goodwood.",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

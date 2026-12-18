@@ -1,0 +1,2810 @@
+{
+ "batch": "models-007",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q2942235",
+   "spec_id": "Q2942235",
+   "name": "Our Lady of Assumption Cathedral, Manzini",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.3774,
+    "lat": -26.5006
+   },
+   "atlas": {
+    "card_text": "The Our Lady of Assumption Cathedral or Cathedral of Manzini, is a religious building belonging to the Catholic Church and is located in the town of Manzini, in the district capital of the same name, and the most populous city and an important industrial and commercial center in Eswatini.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2942235",
+    "url": "https://www.wikidata.org/wiki/Q2942235",
+    "labels": {
+     "en": "Our Lady of Assumption Cathedral, Manzini"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "cathedral"
+    ],
+    "coordinates": {
+     "lat": -26.5006,
+     "lng": 31.3774
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Manzini"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Our Lady of Assumption Cathedral, Manzini",
+     "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Assumption_Cathedral%2C_Manzini",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Our Lady of Assumption Cathedral or Cathedral of Manzini, is a religious building belonging to the Catholic Church and is located in the town of Manzini, in the district capital of the same name, and the most populous city and an important industrial and commercial center in Eswatini.\nIt is the seat of the Diocese of Manzini (Latin: Dioecesis Manziniensis) which was created in 1951 by the bull Suprema Nobis of Pope Pius XII. This included in the ecclesiastical province of Johannesburg in South Africa, whose leaders are bishops of Manzini since 1955.\nIt was visited by Pope John Paul II on September 16, 1988, on his tour in Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1960512",
+   "spec_id": "Q1960512",
+   "name": "Indingilizi Gallery",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 31.14444,
+    "lat": -26.32056
+   },
+   "atlas": {
+    "card_text": "Indingilizi Gallery is an art gallery in Mbabane, Eswatini, established in 1982. Most of Eswatini's top artists have had their work showcased here. The gallery showcases a range of Swazi art including sculptures, paintings, batiks, mohair, ethnic jewellery and pottery.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1960512",
+    "url": "https://www.wikidata.org/wiki/Q1960512",
+    "labels": {
+     "en": "Indingilizi Gallery"
+    },
+    "description": null,
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -26.32055556,
+     "lng": 31.14444444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1982",
+    "opened": "1982",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Indingilizi Gallery",
+     "url": "https://en.wikipedia.org/wiki/Indingilizi_Gallery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Indingilizi Gallery is an art gallery in Mbabane, Eswatini, established in 1982. Most of Eswatini's top artists have had their work showcased here. The gallery showcases a range of Swazi art including sculptures, paintings, batiks, mohair, ethnic jewellery and pottery.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4709352",
+   "spec_id": "Q4709352",
+   "name": "Albany Museum, South Africa",
+   "name_af": "Albanie-museum",
+   "type": "museum",
+   "loc": {
+    "lng": 26.52192,
+    "lat": -33.31334
+   },
+   "atlas": {
+    "card_text": "The Albany Museum, South Africa, situated in Makhanda, South Africa, is affiliated to Rhodes University and dates back to 1855, making it the second oldest museum in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4709352",
+    "url": "https://www.wikidata.org/wiki/Q4709352",
+    "labels": {
+     "en": "Albany Museum",
+     "af": "Albanie-museum"
+    },
+    "description": "museum located in Grahamstown in the Eastern Cape Province, South Africa",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -33.31334,
+     "lng": 26.52192
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1855-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": {
+     "file": "Albany museum naturalhistory dep.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Albany_museum_naturalhistory_dep.jpg/960px-Albany_museum_naturalhistory_dep.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Albany_museum_naturalhistory_dep.jpg",
+     "credit": "Lysippos",
+     "licence": "CC BY-SA 2.0 de",
+     "date": "2008",
+     "description": "Albany Museum, Naturalhistory Department"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Albany Museum, South Africa",
+     "url": "https://en.wikipedia.org/wiki/Albany_Museum%2C_South_Africa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Albany Museum, South Africa, situated in Makhanda, South Africa, is affiliated to Rhodes University  and dates back to 1855, making it the second oldest museum in South Africa.\n\nThe natural history and geology collections of the Eastern Province Literary, Scientific and Medical Society were used as its nucleus. The herbarium is staffed by the South African National Biodiversity Institute and has material dating back to 1812, collected by William John Burchell, and a collection of 240 specimens donated by Constance Georgina Adams in 1919, as well as geological material gathered by Andrew Geddes Bain and W. G. Atherstone. It also houses a large collection of invertebrate, vertebrate and tetrapod fossils (some of which are from the world renowned Waterloo Farm lagerstätte), and palaeolithic stone tools discovered by Thomas Holden Bowker (1808–1885) near the Great Fish River.\nThe Museum currently is spread over seven buildings housing the Natural Sciences Museum, the History Museum, the Observatory Museum, Fort Selwyn, the Old Provost military prison, Drostdy Arch and the Old Priest's House.\nThe first curator was B. J. Glanville, who acted in an honorary capacity between 1855 and 1882. Then a small stipend was offered and the position was taken by Mary Glanville until 1888 when S. Mundy, a temporary curator took over and was replaced by Selmar Schonland in 1889. Schonland filled the post until 1910 and handed the reins to John Hewitt who managed the museum for an extraordinar",
+     "sections": {}
+    },
+    "af": {
+     "title": "Albanie-museum",
+     "url": "https://af.wikipedia.org/wiki/Albanie-museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Albanie-museum is in Grahamstad in Suid-Afrika geleë en is geaffilieer aan Rhodes-universiteit. Dit dateer terug na 1855, wat dit die tweede oudste museum in Suid-Afrika maak.\nDie natuurlike geskiedenis en geologiese versamelings van die Oostelike Provinsie Letterkundige, Wetenskaplike en Mediese Vereniging is as sy kern gebruik. Die herbarium word deur die Suid-Afrikaanse Nasionale Biodiversiteitsinstituut beman en het materiaal wat terugdateer na 1812, versamel deur William John Burchell, en 'n versameling van 240 eksemplare wat in 1919, deur Constance Georgina Adams geskenk is, sowel as geologiese materiaal wat deur Andrew Geddes Bain en W.G. Atherstone versamel is. Dit huisves ook 'n groot versameling ongewerwelde, gewerwelde en vierpotige fossiele (waarvan sommige van die wêreldbekende Waterloo Farm lagerstätte is), en paleolitiese klipwerktuie wat deur Thomas Holden Bowker (1808–1885) naby die Groot-Visrivier ontdek is.\nDie museum is tans versprei oor sewe geboue wat die Natuurwetenskapmuseum, die Geskiedenismuseum, die Sterrewagmuseum, Fort Selwyn, Die Provoos, Drosdyhek en die Old Priest's House huisves.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6990626",
+   "spec_id": "Q6990626",
+   "name": "Nelson Mandela Metropolitan Art Museum",
+   "name_af": "Nelson Mandela Metropolitaanse Kunsmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 25.6113,
+    "lat": -33.9656
+   },
+   "atlas": {
+    "card_text": "Nelson Mandela Metropolitan Art Museum was opened on 22 June 1956 as the King George VI Art Gallery. It is located in St George's Park in Port Elizabeth, South Africa. It was renamed in December 2002 in honour of Nelson Mandela and in line with the name of the Nelson Mandela Bay Metropolitan Municipality, of which Port Elizabeth is a part.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6990626",
+    "url": "https://www.wikidata.org/wiki/Q6990626",
+    "labels": {
+     "en": "Nelson Mandela Metropolitan Art Museum",
+     "af": "Nelson Mandela Metropolitaanse Kunsmuseum"
+    },
+    "description": "art museums in Eastern Cape, South Africa",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -33.9656,
+     "lng": 25.6113
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1956-06-22",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nelson Mandela Metropolitan Art Museum",
+     "url": "https://en.wikipedia.org/wiki/Nelson_Mandela_Metropolitan_Art_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Nelson Mandela Metropolitan Art Museum was opened on 22 June 1956 as the King George VI Art Gallery. It is located in St George's Park in Port Elizabeth, South Africa. It was renamed in December 2002 in honour of Nelson Mandela and in line with the name of the Nelson Mandela Bay Metropolitan Municipality, of which Port Elizabeth is a part.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Nelson Mandela Metropolitaanse Kunsmuseum",
+     "url": "https://af.wikipedia.org/wiki/Nelson_Mandela_Metropolitaanse_Kunsmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Nelson Mandela Metropolitaanse Kunsmuseum is op 22 Junie 1956 as die Koning George VI-kunsmuseum geopen. Dit is geleë in St George's Park in Port Elizabeth, Suid-Afrika. Dit is in Desember 2002 hernoem ter ere van Nelson Mandela, en om saam te val met die naam van die Nelson Mandelabaai Metropolitaanse Munisipaliteit, waarvan Port Elizabeth (op daardie tydstip, nou Gqeberha) deel is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3787281",
+   "spec_id": "Q3787281",
+   "name": "Howieson's Poort Shelter",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 26.01833,
+    "lat": -33.57972
+   },
+   "atlas": {
+    "card_text": "Howieson's Poort Shelter is a small rock shelter in South Africa containing the archaeological site from which the Howiesons Poort period in the Middle Stone Age gets its name. This period lasted around 5,000 years, between roughly 65,800 BP and 59,500 BP.\nThis period is important as it, together with the Stillbay period 7,000 years earlier, provides the first evidence of human symbolism and technological skills that were later to appear in the Upper Paleolithic.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3787281",
+    "url": "https://www.wikidata.org/wiki/Q3787281",
+    "labels": {
+     "en": "Howieson's Poort Shelter"
+    },
+    "description": "Rock shelter in South Africa",
+    "instance_of": [
+     "rock shelter"
+    ],
+    "coordinates": {
+     "lat": -33.57972222222222,
+     "lng": 26.01833333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Howieson's Poort Shelter",
+     "url": "https://en.wikipedia.org/wiki/Howieson%27s_Poort_Shelter",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Howieson's Poort Shelter is a small rock shelter in South Africa containing the archaeological site from which the Howiesons Poort period in the Middle Stone Age gets its name. This period lasted around 5,000 years, between roughly 65,800 BP and 59,500 BP.\nThis period is important as it, together with the Stillbay period 7,000 years earlier, provides the first evidence of human symbolism and technological skills that were later to appear in the Upper Paleolithic.",
+     "sections": {
+      "Naming": "The poort was named after a \"Mr Howison\" but it was misspelt by Stapleton and Hewitt as Howieson and their error has been used ever since for the stone tool industry named after it.\nNote the site is always spelled with an apostrophe but the period can be spelt variably with and without it."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2227247",
+   "spec_id": "Q2227247",
+   "name": "Anglo-Boer War Museum",
+   "name_af": "Anglo-Boereoorlogmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 26.2086,
+    "lat": -29.1406
+   },
+   "atlas": {
+    "card_text": "The Anglo-Boer War Museum is also known officially as the War Museum of the Boer Republics in Bloemfontein. It is the only museum in the world dedicated solely to the Anglo-Boer Wars of 1899 to 1902. The museum has a unique art collection, dioramas and exhibits but also brings the visitor closer to understanding the background against which the war took place. The National Women's Monument dedicated to all women and children is situated at the same location and was unveiled in 1913.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2227247",
+    "url": "https://www.wikidata.org/wiki/Q2227247",
+    "labels": {
+     "en": "Anglo-Boer War Museum",
+     "af": "Anglo-Boereoorlogmuseum"
+    },
+    "description": "military museum in Bloemfontein, South Africa",
+    "instance_of": [
+     "military museum"
+    ],
+    "coordinates": {
+     "lat": -29.1406,
+     "lng": 26.2086
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1931-09-30",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bloemfontein"
+    ],
+    "picture_for_reference_only": {
+     "file": "Anglo-Boereoorlogmuseum.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Anglo-Boereoorlogmuseum.JPG/960px-Anglo-Boereoorlogmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Anglo-Boereoorlogmuseum.JPG",
+     "credit": "User:Katangais",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-07",
+     "description": "Boer War museum (in foreground) and Women's Memorial (in background), Bloemfontein"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Anglo-Boer War Museum",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Boer_War_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Anglo-Boer War Museum (War Museum for short) is also known officially as the War Museum of the Boer Republics in Bloemfontein. It is the only museum in the world dedicated solely to the Anglo-Boer Wars (South African War) of 1899 to 1902. The museum has a unique art collection, dioramas and exhibits but also brings the visitor closer to understanding the background against which the war took place. The National Women's Monument dedicated to all women and children is situated at the same location and was unveiled in 1913.",
+     "sections": {
+      "History of the museum": "Women's Monument 1913\nThe establishment of the War Museum of the Boer Republics in Bloemfontein is synonymous with the creation of the National Women's Monument. The suffering and hardship endured by women and children during the Anglo-Boer War made such an impression on President M.T. Steyn that, in 1905, he resolved to honour them by erecting a monument in their memory. Following a meeting in 1906 at the Steyn family farm, Onze Rust, outside Bloemfontein, a special committee was appointed to pursue the matter further.\nThe idea of a monument dedicated to those who had perished in the concentration camps and on the battlefield found widespread support, particularly among Afrikaners, and collection lists were circulated across the country in February 1907. Although most contributions were gathered in the form of pennies, sufficient funds were soon available to begin considering design proposals for such a monument. The final choice was the design submitted by a Pretoria architect, Frans Soff, in collaboration with the sculptor Anton van Wouw. Their plan featured an obelisk with two side panels, enclosed within a circular wall. The design was completed with a central bronze sculpture group, as well as two side panels created by Van Wouw.\nBy 1911, it was reported that approximately £10,236 had been raised, enabling construction to commence under the contractors Medlin & Lehman. The monument, which would thereafter be known as the National Women's Monument, was unveiled on 13 December 1913 by Mrs Rachel Isabella Steyn, wife of President Steyn, on behalf of Miss Emily Hobhouse.\nThe Commission, which would later become known as the National Women's Monument Commission, began over the following years to receive donated items related to the Anglo-Boer War from the public. This in turn led to the idea of erecting a museum near the monument where all such war-related items could be collected, preserved, and displayed. To investigate the feasibility of this need a committee consisting of members of the National Women's Monument Commission was established.\nFunds for the construction of such a building were lacking, however, individuals such as Mr Gordon Fraser, the secretary of the National Women's Monument Commission, felt so strongly about the matter that he began energetically raising the necessary money for the project. His success was such that plans for a design in harmony with the Monument could soon be requested. For this, Frans Soff was once again approached. His design incorporated sandstone elements with several stepped gables reminiscent of Flemish architecture, slate roof tiles complementing the Monument's bronze work, and a rounded sandstone veranda that echoed the Monument's circular wall. Although some members of the public were dissatisfied that the design was once again produced by an “outsider,” the proposal nevertheless found strong favour among the members of the commission, who judged that Soff's design fitted well with the Monument and"
+     }
+    },
+    "af": {
+     "title": "Anglo-Boereoorlogmuseum",
+     "url": "https://af.wikipedia.org/wiki/Anglo-Boereoorlogmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Anglo-Boereoorlogmuseum (ook amptelik bekend as die Oorlogsmuseum van die Boererepublieke) in Bloemfontein is die enigste museum ter wêreld wat uitsluitlik aan die Anglo-Boereoorlog van 1899 tot 1902 gewy is. Die museum het 'n unieke kunsversameling, dioramas en uitstallings, maar help ook die besoeker om die agtergrond waarteen die oorlog plaasgevind het te verstaan  Die Nasionale Vrouemonument wat aan alle vroue en kinders gewy is, is op dieselfde plek geleë en is in 1913 onthul.",
+     "sections": {
+      "Geskiedenis van die museum": "Dit was die Nasionale Vrouemonument se komitee wat die idee gekry het om 'n museum, uitsluitlik toegewy aan die bewaring van die Anglo-Boereoorlog se geskiedenis en objekte, op te rig.  Die stigting van die Oorlogsmuseum van die Boererepublieke in Bloemfontein is sinoniem met die skepping van die Nasionale Vrouemonument. Die lyding en ontbering wat vroue en kinders tydens die Anglo-Boereoorlog verduur het, het so 'n indruk op President M.T. Steyn gemaak dat hy in 1905 besluit het om hulle te vereer deur 'n monument ter nagedagtenis aan hulle op te rig. Na 'n vergadering in 1906 op die Steyn-familieplaas, Onze Rust, buite Bloemfontein, is 'n spesiale komitee aangestel om die saak verder te voer.\nDie idee van 'n monument gewy aan diegene wat in die konsentrasiekampe en op die slagveld omgekom het, het wydverspreide steun gevind, veral onder Afrikaners, en kollektelyste is in Februarie 1907 regoor die land versprei. Alhoewel die meeste bydraes in die vorm van pennies ingesamel is, was voldoende fondse gou beskikbaar om ontwerpvoorstelle vir so 'n monument te begin oorweeg. Die finale keuse was die ontwerp wat deur 'n Pretoriase argitek, Frans Soff, in samewerking met die beeldhouer Anton van Wouw, ingedien is. Hul plan het 'n obelisk met twee sypanele bevat, omhul binne 'n sirkelvormige muur. Die ontwerp is voltooi met 'n sentrale bronsbeeldhougroep, sowel as twee sypanele wat deur Van Wouw geskep is.\nTeen 1911 is berig dat ongeveer £10 236 ingesamel is, wat die konstruksie onder die kontrakteurs Medlin & Lehman moontlik gemaak het. Die monument, wat daarna bekend sou staan ​​as die Nasionale Vrouemonument, is op 13 Desember 1913 deur mev. Rachel Isabella Steyn, vrou van president Steyn, namens mej. Emily Hobhouse onthul.\nDie kommissie, wat later bekend sou staan ​​as die Nasionale Vrouemonumentkommissie, het oor die volgende jare begin om geskenkte items wat verband hou met die Anglo-Boereoorlog van die publiek te ontvang. Dit het weer gelei tot die idee om 'n museum naby die monument op te rig waar al sulke oorlogverwante items versamel, bewaar en vertoon kon word. Om die haalbaarheid van hierdie behoefte te ondersoek, is 'n komitee bestaande uit lede van die Nasionale Vrouemonumentkommissie gestig. Die rede hiervoor was dat lede van die publiek objekte vanuit die Oorlog aan die komitee begin skenk het, maar hulle het geen plek gehad om dit te stoor of om dit uit te stal. Om die uitvoerbaarheid van hierdie behoefte te ondersoek, is 'n komitee bestaande uit lede van die Nasionale Vrouemonumentkommissie gestig.\nFondse vir die oprigting van so 'n gebou het egter ontbreek, maar individue soos mnr. Gordon Fraser, die sekretaris van die Nasionale Vrouemonumentkommissie, het so sterk oor die saak gevoel dat hy energiek begin het om die nodige geld vir die projek in te samel. Sy sukses was sodanig dat planne vir 'n ontwerp in harmonie met die Monument binnekort aangevra kon word. Hiervoor is Frans Soff weer eens genader. Sy ontwerp het sandsteenelemente i"
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5588880",
+   "spec_id": "Q5588880",
+   "name": "Government House, Orange Free State",
+   "name_af": "Oliewenhuis",
+   "type": "museum",
+   "loc": {
+    "lng": 26.22006,
+    "lat": -29.09845
+   },
+   "atlas": {
+    "card_text": "A Neo-Dutch style mansion in Bloemfontein was designed in 1935. Completed in 1941, this mansion located on Grant's Hill served as residence for the Governor General of the Union of South Africa from 1942.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5588880",
+    "url": "https://www.wikidata.org/wiki/Q5588880",
+    "labels": {
+     "en": "Government House, Orange Free State",
+     "af": "Oliewenhuis Kunsmuseum"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building",
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -29.09845,
+     "lng": 26.22005556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1989",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bloemfontein"
+    ],
+    "picture_for_reference_only": {
+     "file": "Bloemfontein Oliewenhuis Art Museum seen from the south.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bloemfontein_Oliewenhuis_Art_Museum_seen_from_the_south.jpg/960px-Bloemfontein_Oliewenhuis_Art_Museum_seen_from_the_south.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bloemfontein_Oliewenhuis_Art_Museum_seen_from_the_south.jpg",
+     "credit": "Ymblanter",
+     "licence": "CC BY-SA 4.0",
+     "date": "2 April 2025, 08:52:52 +01:00",
+     "description": "Oliewenhuis Art Museum seen from the south, Bloemfontein, Free State, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Government House, Orange Free State",
+     "url": "https://en.wikipedia.org/wiki/Government_House%2C_Orange_Free_State",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "A Neo-Dutch style mansion in Bloemfontein was designed in 1935. Completed in 1941, this mansion located on Grant's Hill served as residence for the Governor General of the Union of South Africa from 1942.\nIn 1972, the building was officially named Oliewenhuis, the name derived from the abundance of wild olive trees growing on the hills nearby. In 1985 the building became an art museum.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Oliewenhuis",
+     "url": "https://af.wikipedia.org/wiki/Oliewenhuis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oliewenhuis in Bloemfontein huisves die enigste kunsmuseum in die Vrystaat.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7416951",
+   "spec_id": "Q7416951",
+   "name": "Sandstone Estates",
+   "name_af": "Sandstone Landgoed",
+   "type": "museum",
+   "loc": {
+    "lng": 28.0024,
+    "lat": -28.8449
+   },
+   "atlas": {
+    "card_text": "\nSandstone Estates (Pty) Ltd is a large commercial agricultural enterprise covering over 7,000 hectares, located on the border with Lesotho in South Africa's Eastern Free State province, close to the Maluti Mountains. The nearest town is Ficksburg, 14 kilometres (8.7 mi) away on the R26. It is a hub of transport preservation.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7416951",
+    "url": "https://www.wikidata.org/wiki/Q7416951",
+    "labels": {
+     "en": "Sandstone Estates",
+     "af": "Sandstone Landgoed"
+    },
+    "description": "large commercial agricultural enterprise",
+    "instance_of": [
+     "business",
+     "railway museum"
+    ],
+    "coordinates": {
+     "lat": -28.8449,
+     "lng": 28.0024
+    },
+    "height": [],
+    "width": [],
+    "length": [
+     {
+      "amount": "12.7",
+      "unit": "Q828224"
+     }
+    ],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Beira Ry BR7 (4-4-0) SAR Class NG6 a.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Beira_Ry_BR7_%284-4-0%29_SAR_Class_NG6_a.JPG/960px-Beira_Ry_BR7_%284-4-0%29_SAR_Class_NG6_a.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Beira_Ry_BR7_(4-4-0)_SAR_Class_NG6_a.JPG",
+     "credit": "Col André Kritzinger",
+     "licence": "CC BY-SA 3.0",
+     "date": "2006-04-09",
+     "description": "Beira Railway BR7 (4-4-0), SAR Class NG6Location: Sandstone Estates, Ficksburg, Free State"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sandstone Estates",
+     "url": "https://en.wikipedia.org/wiki/Sandstone_Estates",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sandstone Estates (Pty) Ltd is a large commercial agricultural enterprise covering over 7,000 hectares (17,000 acres), located on the border with Lesotho in South Africa's Eastern Free State province, close to the Maluti Mountains. The nearest town is Ficksburg, 14 kilometres (8.7 mi) away on the R26. It is a hub of transport preservation.",
+     "sections": {
+      "History": "The farm was built up by the Wille family from the 1830s, who were originally German missionaries. Today it is part of an international agri-business that produces wheat, soya beans, maize and sunflowers. It has been 100% organic since 2005.\nAs steam enthusiasts, in the mid-1990s, the Sandstone owners were approached by Alan Clarke of Transnet Heritage Foundation, who realised the foundation did not have the resources to rescue the collapsing Midmar Museum in KwaZulu-Natal. The collection formed the basis of what became the Sandstone Heritage collection. Today, the main collection is still based around the railway transport of Southern Africa, but also covers an extensive global road transport and military vehicle collection.\nThe \"Stars of Sandstone\" 10-day event held in March, April or May attracts thousands of visitors, 70% of whom are from overseas."
+     }
+    },
+    "af": {
+     "title": "Sandstone Landgoed",
+     "url": "https://af.wikipedia.org/wiki/Sandstone_Landgoed",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sandstone Landgoed (amptelik Sandstone Estates (Pty) Ltd) is 'n groot kommersiële landbou-onderneming wat meer as 7 000 hektaar beslaan, geleë op die grens met Lesotho in Suid-Afrika se Oos-Vrystaat, naby die Malutiberge. Die naaste dorp is Ficksburg, 14 kilometer (8.7 myl) verder op die R26. Dit is deur die entrepreneur Wilfred Mole in 1995 aangeskaf, en is vandag ook 'n middelpunt van vervoerbewaring.",
+     "sections": {
+      "Geskiedenis": "Die plaas is in die 1830's opgebou deur die Wille-familie, oorspronklik Duitse sendelinge. Mole koop die kompleks met sy vrou Linda in 1995 nadat hy sy geld gemaak het as die eienaar van die Nokia-franchise vir Suid-Afrika. Synde 100% organies sedert 2005, met die verbouing van koring, sojabone, mielies en sonneblomme, word dit vandag gehou as deel van 'n portefeulje van internasionale agri-besighede."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q15262414",
+   "spec_id": "Q15262414",
+   "name": "Nizamiye Mosque",
+   "name_af": "Nizamiye Masjid",
+   "type": "religious",
+   "loc": {
+    "lng": 28.12917,
+    "lat": -26.01417
+   },
+   "atlas": {
+    "card_text": "The Nizamiye Masjid, often called the Nizamiye Mosque, is a Sunni mosque, located in the city of Midrand, in Greater Johannesburg, in the province of Gauteng, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15262414",
+    "url": "https://www.wikidata.org/wiki/Q15262414",
+    "labels": {
+     "en": "Nizamiye Masjid",
+     "af": "Nizamiye Masjid"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -26.01416667,
+     "lng": 28.12916667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q527449"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2012",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Midrand"
+    ],
+    "picture_for_reference_only": {
+     "file": "Nizamiye Mosque.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Nizamiye_Mosque.jpg/960px-Nizamiye_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nizamiye_Mosque.jpg",
+     "credit": "HorizonZA",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-03-24",
+     "description": "Nizamiye Mosque Picture"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nizamiye Mosque",
+     "url": "https://en.wikipedia.org/wiki/Nizamiye_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Nizamiye Masjid (Arabic: مسجد النظامية), (Turkish: Nizamiye Camii) often called the Nizamiye Mosque, is a Sunni mosque, located in the city of Midrand, in Greater Johannesburg, in the province of Gauteng, South Africa.\nIt is often stated to be the largest mosque in the Southern Hemisphere, occupying less than two-thirds of a hectare in a 10 ha (25-acre) site. The plans for the mosque were originally designed in Turkey, but a South African architect adapted the design to South African building standards. Construction began in October 2009 and was completed in 2012.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Nizamiye Masjid",
+     "url": "https://af.wikipedia.org/wiki/Nizamiye_Masjid",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Nizamiye Masjid, ook die Nizamiye Moskee, is 'n Gülenistiese moskee wat in Midrand, Johannesburg, Suid-Afrika, geleë is. Daar word dikwels gesê dat dit die grootste moskee in die Suidelike Halfrond is, en dat dit 10 hektaar grond beset, maar dit beslaan in werklikheid minder as twee-derdes van 'n hektaar. Die planne vir die moskee is in Turkye geskep, maar 'n Suid-Afrikaanse argitek het die ontwerp vir die Suid-Afrikaanse boustandaarde aangepas. Bouwerk het in Oktober 2009 begin en dit is in 2012 voltooi.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q18210338",
+   "spec_id": "Q18210338",
+   "name": "Cathedral of Christ the King, Johannesburg",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.05194,
+    "lat": -26.19333
+   },
+   "atlas": {
+    "card_text": "The Cathedral of Christ the King is a Catholic cathedral in Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18210338",
+    "url": "https://www.wikidata.org/wiki/Q18210338",
+    "labels": {
+     "en": "Cathedral of Christ the King"
+    },
+    "description": "Catholic cathedral in Berea, Johannesburg",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -26.19333,
+     "lng": 28.05194
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "David O'Leary"
+    ],
+    "commemorates": [],
+    "inception": "1958",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cathedral of Christ the King 001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Cathedral_of_Christ_the_King_001.jpg/960px-Cathedral_of_Christ_the_King_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Christ_the_King_001.jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-14 19:59:00",
+     "description": "Cathedral of Christ The King in the city of Johannesburg. These are works from the Johannesburg Heritage Foundation released to be used in the Joburgpedia which I'm a Wikipedian in Residence."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cathedral of Christ the King, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_King%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cathedral of Christ the King is a Catholic cathedral in Johannesburg, South Africa.",
+     "sections": {
+      "History": "The current cathedral was built in 1958 in Berea. The old cathedral on Kerk Street, built in 1896, had served the catholic community well, but with increasing numbers, it was decided to erect a new and larger cathedral. The plans to build the cathedral were envisioned in 1937 by David O'Leary, the first South African born Catholic Bishop of Johannesburg. O'Leary had originally intended the cathedral to be built on a site near Kerk Street but that land was partially sold and the remainder became the Kerk Street Church.\nThe cathedral plans were put on hold due to the outbreak of the Second World War and O'Leary died in 1950. In 1957 a site was bought on Saratoga Avenue by Bishop W. P. Whelan and funds were collected to lay the first stone in 1958. The Cathedral of Christ the King was designed by architect Brian Gregory from Belfast, Northern Ireland. The construction work was overseen by John P. Monahan and completed in 1958 by contractors John Burrow (Pty) Ltd of Johannesburg. The cathedral was consecrated and opened in 1960.\nWhelan went on to be Archbishop of Bloemfontein and to cause some controversy when he failed to distance the South African Catholic church from apartheid in 1964.\n\nThe new cathedral now stands at the corner of End Street (once the limit, as its name implies, of the town's development) and Saratoga Avenue. This is a reasonably quiet situation, which, with the city's expansion, is now comparatively centrally located. The site was originally the location of Henry Nourse's House, which was recorded in property records for 1913 and 1925."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q3277765",
+   "spec_id": "Q3277765",
+   "name": "Mahlamba Ndlopfu",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 28.22667,
+    "lat": -25.73778
+   },
+   "atlas": {
+    "card_text": "Mahlamba Ndlopfu is the chief official residence of the President of the Republic of South Africa. The head of government has made it their official home since 1940 and it is located in the Bryntirion Estate in Pretoria.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3277765",
+    "url": "https://www.wikidata.org/wiki/Q3277765",
+    "labels": {
+     "en": "Mahlamba Ndlopfu",
+     "af": "Mahlamba Ndlopfu"
+    },
+    "description": "an official residence of the President of South Africa",
+    "instance_of": [
+     "official residence",
+     "architectural landmark"
+    ],
+    "coordinates": {
+     "lat": -25.73777778,
+     "lng": 28.22666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q1073342"
+    ],
+    "creator": [],
+    "architect": [
+     "Gerard Moerdijk"
+    ],
+    "commemorates": [],
+    "inception": "1940",
+    "opened": "1940",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Libertas, since 1994 known as Mahlamba Ndlopfu, in 1934 by Gerard Moerdijk designed as official residence in Pretoria for the state of the Union of South Africa. - panoramio.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Libertas%2C_since_1994_known_as_Mahlamba_Ndlopfu%2C_in_1934_by_Gerard_Moerdijk_designed_as_official_residence_in_Pretoria_for_the_state_of_the_Union_of_South_Africa._-_panoramio.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Libertas,_since_1994_known_as_Mahlamba_Ndlopfu,_in_1934_by_Gerard_Moerdijk_designed_as_official_residence_in_Pretoria_for_the_state_of_the_Union_of_South_Africa._-_panoramio.jpg",
+     "credit": "Hendrik van den Berg",
+     "licence": "CC BY 3.0",
+     "date": "Taken on 22 August 2009",
+     "description": "Libertas, since 1994 known as Mahlamba Ndlopfu, designed in 1934 by Gerard Moerdijk as official residence in Pretoria for the head of state of the Union of South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mahlamba Ndlopfu",
+     "url": "https://en.wikipedia.org/wiki/Mahlamba_Ndlopfu",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mahlamba Ndlopfu (formerly known as Libertas) is the chief official residence of the President of the Republic of South Africa. The head of government has made it their official home since 1940 and it is located in the Bryntirion Estate in Pretoria.\n\nThe building was built in 1940 and was designed by Gerard Moerdijk, a South African architect, to be the official residence in Pretoria of the Prime Minister of the time, General Jan Smuts. Since its creation, Mahlamba Ndlopfu has also hosted official visits from foreign heads of state, such as visits by François Mitterrand, the President of the French Republic, and Barack Obama, the President of the United States.\nThe current occupant of Mahlamba Ndlopfu is Cyril Ramaphosa, President of the Republic of South Africa since February 14, 2018.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mahlamba Ndlopfu",
+     "url": "https://af.wikipedia.org/wiki/Mahlamba_Ndlopfu",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mahlamba Ndlopfu (voorheen Libertas) is die naam van die ampswoning van die President van Suid-Afrika in Bryntirion in Pretoria.\nIn 1935 is 'n kompetisie uitgeskryf om 'n huis vir die Eerste Minister in die Kaaps-Hollandse boustyl te ontwerp. Dit sou gebou word op 'n stuk grond aan die noordelike helling van Meintjieskop wat deur burgemeester Tom Jenkins aan die staat verkoop is. Gerard Moerdijk se inskrywing was die wenner en die huis het een van Moerdijk se bekendste ontwerpe geword. Hy is bygestaan deur Henry Watson.\nGenl. J.C. Smuts en sy vrou was die eerste bewoners. Mev. Issie Smuts het die huis genoem na die historiese Libertas op Stellenbosch. Die premierswoning is gemeubileer met 18de-eeuse meubels uit Engeland, Frankryk en Nederland.\nSedert 1984 is dit die presidentswoning. In 1995 is die naam verander na Mahlamba Ndlopfu, Tsonga vir “nuwe dagbreek”. Toe het ook 'n beskeie modernisering van die huis plaasgevind.\nDie huis in Tom Jenkinsrylaan is op die hoogste punt van die Bryntirion-landgoed, omring deur mooi tuine en bied 'n wye blik oor die Magaliesberge. Die tuin is in 1994 tot 'n nasionale gedenkwaardigheid verklaar.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q110486875",
+   "spec_id": "Q110486875",
+   "name": "Bolt's Farm",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.71206,
+    "lat": -26.03324
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q110486875",
+    "url": "https://www.wikidata.org/wiki/Q110486875",
+    "labels": {
+     "en": "Bolt's Farm"
+    },
+    "description": "paleontological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -26.033235,
+     "lng": 27.712057
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bolt's Farm",
+     "url": "https://en.wikipedia.org/wiki/Bolt%27s_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Bolt's Farm is a palaeontological site in the Cradle of Humankind World Heritage Site, Gauteng province, South Africa. With more than 30 fossil deposits dating back 4.5 Ma, it is one of the oldest sites currently discovered in the Cradle of Humankind. It consists of multiple cavities, pits, and quarries, where caves have eroded away, exposing their fossiliferous interiors. Although this site has not yet yielded the hominid fossils for which the Cradle of Humankind is known, Bolt's Farm is still an important source of fossils from various species of Early Pliocene and Plio-Pleistocene fauna, including primates and big cats.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q704439",
+   "spec_id": "Q704439",
+   "name": "MuseuMAfricA",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.0312,
+    "lat": -26.2017
+   },
+   "atlas": {
+    "card_text": "Museum Africa or MuseuMAfricA is a historical museum in Newtown, Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q704439",
+    "url": "https://www.wikidata.org/wiki/Q704439",
+    "labels": {
+     "en": "MuseuMAfricA",
+     "af": "MuseuMAfricA"
+    },
+    "description": "history museum",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -26.2017,
+     "lng": 28.0312
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1933-01-01",
+    "opened": "1935",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Newtown"
+    ],
+    "picture_for_reference_only": {
+     "file": "MuseumAfrica.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/MuseumAfrica.JPG/960px-MuseumAfrica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:MuseumAfrica.JPG",
+     "credit": "Thomas.macmillan (talk)",
+     "licence": "CC BY 3.0",
+     "date": "2008-02",
+     "description": "The entrance to the MuseuMAfrica"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "MuseuMAfricA",
+     "url": "https://en.wikipedia.org/wiki/MuseuMAfricA",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Museum Africa or MuseuMAfricA (formerly known as the Africana Museum) is a historical museum in Newtown, Johannesburg, South Africa.",
+     "sections": {
+      "History": "The museum was established in 1933, when the Johannesburg Public Library bought a large quantity of Africana material and books from John Gaspard Gubbins. From the mid-1930s, the museum's scope widened to include all aspects of African cultural history and material culture.\nThe museum regularly published catalogues of the Africana it had in its collections, with titles such as \"Military medals of South African interest\", \"Artists' impressions of Johannesburg, 1886-1956\" and \"Claudius water-colours in the Africana Museum\". From 1943 to 1993 the museum also published the quarterly journal Africana Notes and News.\nThe museum established the following branch museums: James Hall Museum of Transport, 1964; Bensusan Photographic Museum and Library, 1969; The Museum of South African Rock Art, 1969; and the Bernberg Museum of Costume, 1973. In 1978, it took over the Museum of Man and Science.\nIn 1994, after the fall of apartheid and the election of a representative democratic government in South Africa, the museum was refurbished and renamed MuseuMAfricA.\nMuseuMAfrica launched an exhibit entitled \"Never, never again\" which led to the establishment of the Hector Pieterson Museum in Soweto. The Apartheid Museum in Gold Reef City was created and run by Christopher Till, former head of the Africana Museum."
+     }
+    },
+    "af": {
+     "title": "MuseuMAfricA",
+     "url": "https://af.wikipedia.org/wiki/MuseuMAfricA",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "MuseuMAfricA (voorheen die Africana Museum) is 'n historiese museum in Johannesburg, Suid-Afrika. Die museum word in die stad se eertydse vrugte- en groentemark in Newtown gehuisves. Dit is oorkant die Mary Fitzgerald Plein in dieselfde blok as die Markteater geleë.",
+     "sections": {
+      "Geskiedenis": "Die museum is in 1933 gestig nadat die Johannesburgse Publieke Biblioteek 'n groot versameling kulturele materiaal en boeke van John Gaspard Gubbins gekoop het. Vanaf die middel 1930 het die museum sy versameling uitgebrei om alle aspekte van Afrika se kultuurgeskeidenis vas te vang.\nIn 1994 is die museum oorgedoen en na MuseuMAfricA hernoem."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1020664",
+   "spec_id": "Q1020664",
+   "name": "Ditsong National Museum of Cultural History",
+   "name_af": "Ditsong Nasionale Kultuurhistoriese Museum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.18444,
+    "lat": -25.75333
+   },
+   "atlas": {
+    "card_text": "The Ditsong National Museum of Cultural History is a museum that showcases the various stages and forms of culture in South Africa. It is part of the Ditsong Museums of South Africa. The museum is located in Pretoria, Gauteng, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1020664",
+    "url": "https://www.wikidata.org/wiki/Q1020664",
+    "labels": {
+     "en": "Ditsong National Museum of Cultural History",
+     "af": "African Window"
+    },
+    "description": "history museum",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -25.75333333,
+     "lng": 28.18444444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Culthistory.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Culthistory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Culthistory.jpg",
+     "credit": "Borisgorelik",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-09",
+     "description": "National Cultural History Museum, Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ditsong National Museum of Cultural History",
+     "url": "https://en.wikipedia.org/wiki/Ditsong_National_Museum_of_Cultural_History",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Ditsong National Museum of Cultural History is a museum that showcases the various stages and forms of culture in South Africa. It is part of the Ditsong Museums of South Africa. The museum is located in Pretoria, Gauteng, South Africa.",
+     "sections": {
+      "History": "The Ditsong National Museum of Cultural History is housed in the old South African Mint building. The museum was amalgamated with the Pretoria-based Transvaal Museum for Natural History (now the Ditsong National Museum of Natural History) and the Johannesburg-based South African National Museum of Military History on 1 April 1999 to form the Northern Flagship Institution (NFI), and the NFI was renamed the Ditsong Museums of South Africa in April 2010. The Ditsong Museums of South Africa are managed by a chief executive officer and a board, which replaced the three separate boards of its component institutions."
+     }
+    },
+    "af": {
+     "title": "Ditsong Nasionale Kultuurhistoriese Museum",
+     "url": "https://af.wikipedia.org/wiki/Ditsong_Nasionale_Kultuurhistoriese_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Ditsong Nasionale Kultuurhistoriese Museum, in Visagiestraat, Pretoria, ook bekend as die African Window, is geleë in die ou Muntgebou, wes van die Stadsaal van Pretoria. Die museum se uitstallings vertoon die kulturele diversiteit van Suid-Afrika. Dit huisves uitstallings van rotstekeninge en gravures van die Sanmense, ystertydperkfigure uit Schroda in die Limpopoprovinsie en 'n kunsgalery van kulturele voorwerpe, handwerk, beeldhouwerk en skilderye, wat 'n oorsig van die Suid-Afrikaanse kultuur bied.",
+     "sections": {
+      "Geskiedenis": "Die museum is op 1 Maart 1997 geopen. Op 1 April 1999 het die museum met die Transvaal Museum vir Natuurgeskiedenis en die Suid-Afrikaanse Nasionale Museum vir Militêre Geskiedenis (in Johannesburg) saamgesmelt om die Northern Flagship Institution te vorm."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q24233878",
+   "spec_id": "Q24233878",
+   "name": "Ditsong Museums of South Africa",
+   "name_af": "Ditsong Museums van Suid-Afrika",
+   "type": "museum",
+   "loc": {
+    "lng": 28.18167,
+    "lat": -25.74642
+   },
+   "atlas": {
+    "card_text": "Ditsong Museums is an amalgamation of eight museums in the Pretoria and Johannesburg environs in the Gauteng Province. The museums \"have diverse collections covering the fields of fauna and flora, palaeontology, military history, cultural history, geology, anthropology and archaeology.\"",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233878",
+    "url": "https://www.wikidata.org/wiki/Q24233878",
+    "labels": {
+     "en": "Ditsong Museums of South Africa",
+     "af": "Ditsong Museums van Suid-Afrika"
+    },
+    "description": "military museum, cultural museum, archaeology museum, anthropology museum, natural history museum in Pretoria and Johannesburg, South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -25.746416741698322,
+     "lng": 28.18167397912762
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2008",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "National Cultural History Museum-166.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/National_Cultural_History_Museum-166.jpg/960px-National_Cultural_History_Museum-166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:National_Cultural_History_Museum-166.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-15 10:07:55",
+     "description": "National Cultural History Museum, Boom Street, Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ditsong Museums of South Africa",
+     "url": "https://en.wikipedia.org/wiki/Ditsong_Museums_of_South_Africa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ditsong Museums is an amalgamation of eight museums in the Pretoria and Johannesburg environs in the Gauteng Province. The museums \"have diverse collections covering the fields of fauna and flora, palaeontology, military history, cultural history, geology, anthropology and archaeology.\"",
+     "sections": {}
+    },
+    "af": {
+     "title": "Ditsong Museums van Suid-Afrika",
+     "url": "https://af.wikipedia.org/wiki/Ditsong_Museums_van_Suid-Afrika",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Ditsong Museums is 'n samestelling van agt museums in die Pretoria- en Johannesburg-omgewings in die Gautengprovinsie. Die museums huisves uiteenlopende versamelings wat die velde van fauna en flora, paleontologie, militêre geskiedenis, kulturele geskiedenis, geologie, antropologie en argeologie insluit.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7913781",
+   "spec_id": "Q7913781",
+   "name": "Van Wouw Museum",
+   "name_af": "Anton van Wouw-huis",
+   "type": "museum",
+   "loc": {
+    "lng": 28.24167,
+    "lat": -25.77303
+   },
+   "atlas": {
+    "card_text": "The Van Wouw House, was the last residence of the South African artist Anton van Wouw.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7913781",
+    "url": "https://www.wikidata.org/wiki/Q7913781",
+    "labels": {
+     "en": "Van Wouw Museum",
+     "af": "Anton van Wouw-huis"
+    },
+    "description": "art museum (sculpture) in Pretoria, South Africa",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -25.77303333,
+     "lng": 28.24167222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1974-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Brooklyn"
+    ],
+    "picture_for_reference_only": {
+     "file": "Antonvanwouwhouse.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Antonvanwouwhouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Antonvanwouwhouse.jpg",
+     "credit": "Borisgorelik",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-09",
+     "description": "Anton van Wouw House, Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Van Wouw Museum",
+     "url": "https://en.wikipedia.org/wiki/Van_Wouw_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Van Wouw House, was the last residence of the South African artist Anton van Wouw.",
+     "sections": {
+      "History of the Van Wouw House": "The Van Wouw House, now the property of the University of Pretoria, was the last home and studio of the sculptor Anton van Wouw (1862–1945), which he built in 1937.  He commissioned the architect Norman Eaton to build a house for him on the southern property.\nThere was an ornamental pool, and later on a garden. The house was built with face brick, has a thatch roof and wooden window frames with shutters.\nVan Wouw moved into his new home early in 1939 and lived there until his death on 30 June 1945.  Another professor then occupied the house until 1973. During the 25th Annual General Meeting of the Rembrandt Group on 16 November 1973, Anton Rupert announced that a sum of money equal to the selling price of the property had been given to the University of Pretoria to purchase the Van Wouw House. Rupert officially handed over the house to the University on 21 May 1974.\nFrom about 1976 to 2008 the house was dedicated to being a museum for the artist, however in 2008 the University of Pretoria moved the museum contents to the Hatfield campus due to security problems as well as the access it provided for students. The House houses the Tangible Heritage Conservation Studio of the university where future conservators are trained."
+     }
+    },
+    "af": {
+     "title": "Anton van Wouw-huis",
+     "url": "https://af.wikipedia.org/wiki/Anton_van_Wouw-huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Anton van Wouw-huis was die laaste tuiste en ateljee van die beeldhouer Anton van Wouw (1862-1945). Die huis, wat nou aan die Universiteit van Pretoria behoort, staan op die hoek van Clark- en Rupertstraat in Brooklyn, Pretoria.",
+     "sections": {
+      "Geskiedenis": "Die erf waarop die huis gebou is, het aanvanklik aan mnr J Brookes behoort. Die erf het drie keer van eienaar verwissel voordat Van Wouw dit in 1937 gekoop het. Van Wouw het die argitek Norman Eaton aangestel om die huis as woonplek en ateljee te ontwerp en die huis is in 1938 voltooi. Van Wouw wat 'n natuurliefhebber was, het Eaton aangesê om ‘n woning te ontwerp waar argitektuur en die natuur ‘n verwantskap met mekaar het.\nVan Wouw het in die huis gewoon vanaf 1939 tot en met sy dood op 30 Junie 1945. Professor en mev S F Oosthuizen van die Universiteit van Pretoria het daarna in die huis gewoon tot en met 1973.\nDr Anton Rupert van die Rembrandt Groep, het op 16 November 1973 aangekondig dat die groep ‘n donasie aan die Universiteit van Pretoria gemaak het om die Van Wouw Huis aan te koop, en die huis het die universiteit se eiendom geword. Dr Rupert het die huis amptelik op 21 Mei 1974 aan die universiteit oorhandig."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q7565423",
+   "spec_id": "Q7565423",
+   "name": "South African Air Force Museum",
+   "name_af": "Suid-Afrikaanse Lugmagmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.15861,
+    "lat": -25.80361
+   },
+   "atlas": {
+    "card_text": "The South African Air Force Museum houses exhibits and restores material related to the history of the South African Air Force. The museum is divided into three locations, AFB Swartkop outside Pretoria, AFB Ysterplaat in Cape Town and at Gqeberha's Chief Dawid Stuurman International Airport.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7565423",
+    "url": "https://www.wikidata.org/wiki/Q7565423",
+    "labels": {
+     "en": "South African Air Force Museum",
+     "af": "Suid-Afrikaanse Lugmagmuseum"
+    },
+    "description": "aviation museum in Cape Town, Port Elizabeth Airport South Africa",
+    "instance_of": [
+     "aviation museum",
+     "military museum"
+    ],
+    "coordinates": {
+     "lat": -25.80361111111111,
+     "lng": 28.15861111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1973-10-26",
+    "opened": "1973-10-26",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "North American Harvard IIa '7111' (16530793468).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/North_American_Harvard_IIa_%277111%27_%2816530793468%29.jpg/960px-North_American_Harvard_IIa_%277111%27_%2816530793468%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:North_American_Harvard_IIa_%277111%27_(16530793468).jpg",
+     "credit": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+     "licence": "CC BY-SA 2.0",
+     "date": "2014-09-19 14:48",
+     "description": "c/n 88-9684.\nBuilt as '41-33241' for the USAAC but transferred immediately to the RAF as 'EX268'.\nLater saw South African Air Force service as '7111'.\nNow operated by the South African Air Force Historic Flight and seen in the flight's hangar at Swartkop AFB, Pretoria, South Africa.\n\n19-09-2014"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Air Force Museum",
+     "url": "https://en.wikipedia.org/wiki/South_African_Air_Force_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Air Force Museum houses exhibits and restores material related to the history of the South African Air Force. The museum is divided into three locations, AFB Swartkop outside Pretoria, AFB Ysterplaat in Cape Town and at Gqeberha's Chief Dawid Stuurman International Airport.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Lugmagmuseum",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Lugmagmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Lugmagmuseum is 'n militêre lugvaartmuseum vir die versameling, bewaring, herstel en uitstalling van artikels en rekords wat verband hou met die geskiedenis van die Suid-Afrikaanse Lugmag. Die museum het drie takke: Lugmagbasis Swartkop buite Pretoria, Lugmagbasis Ysterplaat in Kaapstad en by die lughawe in Port Elizabeth.",
+     "sections": {
+      "Geskiedenis": "Die Minister van Verdediging het op 26 Oktober 1973 toestemming gegee vir die vestiging van 'n Lugmagmuseum. Kol. PJM McGregor was die eerste bevelvoerder van die museum.\nDie opleidingskool van die Suid-Afrikaanse Mediese Korps het op 2 November 1973 die Lockheed PV-1 Ventura met die reeksnommer 6487 aan die Museum aangebied (dit was die SALM-museum se eerste vliegtuig). Loods nommer 13 by Lugmagstasie Snake Valley naby Pretoria is as museumstoorfasiliteit beskikbaar gestel.\nDaar is oral in Suid-Afrika wrakke en oorblyfsels van vliegtuie gevind. Van hierdie vliegtuie is teen Desember 1973 geïnspekteer; daaronder het vyf B-34 Ventura II-vliegtuie op ’n plaas en ’n Sikorsky S-51-helikopter by ’n skrootwerf in Soutrivier naby Kaapstad getel. Verskillende mense het verskillende items aan die Museum geskenk.\nDie SALM-museum het uitgebrei en die Suid-Afrikaanse Nasionale Oorlogsmuseum het ’n Fieseler Storch aan die Museum geleen. (Hierdie lening is later in ’n skenking omskep.) Ander items het ook na die Museum toe gekom.\n’n Vliegtuig wat ’n groot bydrae gelewer het om belangstelling in die geskiedenis van plaaslike lugvaart te bevorder was die Spitfire Merk IX E wat deur Larry Barnett en Alan Lurie gerestoureer is. Evelyn is vir die eerste keer in 1975 ten toon gestel. Die vliegtuig is op 6 April 1976 tydens ’n seremonie op die grondslag van ’n jaarlikse lening aan die SALM oorhandig en is vir promosiedoeleindes gebruik."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q3845280",
+   "spec_id": "Q3845280",
+   "name": "Johannesburg South Africa Temple",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.03919,
+    "lat": -26.17805
+   },
+   "atlas": {
+    "card_text": "The Johannesburg South Africa Temple is a temple of the Church of Jesus Christ of Latter-day Saints located in Parktown, Johannesburg, South Africa. The intent to construct the temple was announced by church president Spencer W. Kimball in April 1981. A groundbreaking ceremony was held in November 1982, directed by Marvin J. Ashton of the Quorum of the Twelve Apostles. Dedicated in August 1985 by Gordon B. Hinckley, it was the first temple built on the African continent, marking the point when temples had been established on every inhabited continent. It was also the furthest away geographically from any other operating temple. It was the church's only one in South Africa until the Durban South Africa Temple was dedicated in 2020.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3845280",
+    "url": "https://www.wikidata.org/wiki/Q3845280",
+    "labels": {
+     "en": "Johannesburg South Africa Temple"
+    },
+    "description": "temple of the LDS church",
+    "instance_of": [
+     "temple"
+    ],
+    "coordinates": {
+     "lat": -26.178051,
+     "lng": 28.039195
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1985-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Johannesburg Temple from skyline.jpeg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Johannesburg_Temple_from_skyline.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Johannesburg_Temple_from_skyline.jpeg",
+     "credit": "Greg",
+     "licence": "CC BY-SA 2.0",
+     "date": "2005-03-10 15:15",
+     "description": "The Johannesburg South Africa Temple of The Church of Jesus Christ of Latter-day Saints as part of the Johannesburg skyline."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Johannesburg South Africa Temple",
+     "url": "https://en.wikipedia.org/wiki/Johannesburg_South_Africa_Temple",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Johannesburg South Africa Temple is a temple of the Church of Jesus Christ of Latter-day Saints located in Parktown, Johannesburg, South Africa. The intent to construct the temple was announced by church president Spencer W. Kimball in April 1981. A groundbreaking ceremony was held in November 1982, directed by Marvin J. Ashton of the Quorum of the Twelve Apostles. Dedicated in August 1985 by Gordon B. Hinckley, it was the first temple built on the African continent, marking the point when temples had been established on every inhabited continent. It was also the furthest away geographically from any other operating temple. It was the church's only one in South Africa until the Durban South Africa Temple was dedicated in 2020.\nThe temple is on a 1-acre site on top of Parktown Ridge, with views extending toward Pretoria. Its modern six-spire design, designed by church architects in collaboration with Hartford & Hartford, has a brick exterior, slate roof, and angel Moroni statue. Inside, the building has four ordinance rooms, three sealing room, and a baptistry.\nOver the years, the temple has undergone updates, including a 2017 regilding of the angel Moroni and interior refurbishments. It has been a spiritual hub for church members across southern Africa, supporting congregations from South Africa, Zimbabwe, Botswana, Lesotho, Swaziland, Ghana, and Nigeria.",
+     "sections": {
+      "History": "The intent to construct the temple was announced by church president Spencer W. Kimball on April 1, 1981, during a press conference on Temple Square, along with nine other new temples worldwide. On November 27, 1982, a groundbreaking and site dedication was held in Parktown, led by apostle Marvin J. Ashton.\nThe site at 7 Jubilee Road, Parktown covered 1 acre (0.40 ha) north of central Johannesburg. Plans were created for a modern six-spire design with a total floor area of 19,184 square feet (1,782 m²). Construction used brick cladding (a first for a temple), an original stone from the Nauvoo Temple was placed in the gate.\nFollowing construction, a public open house was held from July 30 to August 10, 1985. The temple was dedicated on August 24 and 25, 1985, in four sessions by Gordon B. Hinckley, then a counselor in the First Presidency. Attendance across the sessions totaled about 3,480 church members.\nWhen it opened, the temple district included South Africa, Zimbabwe, Botswana, Lesotho, Swaziland, Ghana, Namibia, Mascarene Islands, and Nigeria. It remained the sole temple in southern Africa until the Durban South Africa Temple, which was dedicated 35 years later. After it was dedicated, the church then had a temple on every continent except Antartica."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q426102",
+   "spec_id": "Q426102",
+   "name": "Canteen Kopje",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 24.53111,
+    "lat": -28.54278
+   },
+   "atlas": {
+    "card_text": "Canteen Kopje is an archaeological site, formally protected as a grade 2 provincial heritage site, and approved in 2017 for re-grading to national status, situated outside Barkly West in the Northern Cape, South Africa. The place was previously known as Klipdrift, meaning stony drift, a translation from a still earlier !Ora name, !a |aub. Canteen Kopje is best known for its long and exceptionally rich Earlier Stone Age sequence, spanning circa >0.5 to 1.7 million years, occurring within gravels exposed in late nineteenth and early twentieth century mining pits. Also attracting attention are more recent archaeological levels in the overlying Hutton Sands, which contain material known as Fauresmith, Middle Stone Age, Later Stone Age, and late Iron Age with evidence of protocolonial and colonial contact and interaction, probably, with nineteenth century diamond diggers.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q426102",
+    "url": "https://www.wikidata.org/wiki/Q426102",
+    "labels": {
+     "en": "Canteen Kopje"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -28.54277778,
+     "lng": 24.53111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Canteen Kopje.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Canteen_Kopje.JPG/960px-Canteen_Kopje.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Canteen_Kopje.JPG",
+     "credit": "120 / V. Mourre, Inrap",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-06-13",
+     "description": "archaeological site of Canteen Kopje in South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Canteen Kopje",
+     "url": "https://en.wikipedia.org/wiki/Canteen_Kopje",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Canteen Kopje is an archaeological site, formally protected as a grade 2 provincial heritage site, and approved in 2017 for re-grading to national status, situated outside Barkly West in the Northern Cape, South Africa. The place was previously known as Klipdrift, meaning stony drift, a translation from a still earlier !Ora name, !a |aub. Canteen Kopje is best known for its long and exceptionally rich Earlier Stone Age sequence, spanning circa >0.5 to 1.7 million years, occurring within gravels exposed in late nineteenth and early twentieth century mining pits. Also attracting attention are more recent archaeological levels in the overlying Hutton Sands, which contain material known as Fauresmith, Middle Stone Age, Later Stone Age, and late Iron Age with evidence of protocolonial and colonial contact and interaction, probably, with nineteenth century diamond diggers. \nThe importance of Canteen Kopje as a heritage site was recognized, and a 9 hectares (22 acres) area known as Erf 91 was proclaimed as a protected reserve in 1948. Gideon Retief, Mining Commissioner of Barkly West from 1942 to 1951, was instrumental in preserving the site and creating the first open air exhibit here. Subsequently, in 2000, information panels were erected by the McGregor Museum. These were refurbished in 2016. A walking trail was laid out for visitors to view the early diamond diggings and archaeological research sites. The Barkly West Museum contains further information and examples of artefacts ",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q3853378",
+   "spec_id": "Q3853378",
+   "name": "McGregor Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 24.78,
+    "lat": -28.74972
+   },
+   "atlas": {
+    "card_text": "The McGregor Museum in Kimberley, South Africa, originally known as the Alexander McGregor Memorial Museum, is a multidisciplinary museum which serves Kimberley and the Northern Cape, established in 1907.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3853378",
+    "url": "https://www.wikidata.org/wiki/Q3853378",
+    "labels": {
+     "en": "McGregor Museum"
+    },
+    "description": "multidisciplinary museum in Northern Cape, South Africa",
+    "instance_of": [
+     "history museum",
+     "organization"
+    ],
+    "coordinates": {
+     "lat": -28.74972222,
+     "lng": 24.78
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1907-01-01",
+    "opened": "1907-09-24",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kimberley"
+    ],
+    "picture_for_reference_only": {
+     "file": "McGregor Museum, Kimberley (4527868638).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/McGregor_Museum%2C_Kimberley_%284527868638%29.jpg/960px-McGregor_Museum%2C_Kimberley_%284527868638%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:McGregor_Museum,_Kimberley_(4527868638).jpg",
+     "credit": "flowcomm",
+     "licence": "CC BY 2.0",
+     "date": "2010-04-10 10:09",
+     "description": "McGregor Museum, Kimberley"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "McGregor Museum",
+     "url": "https://en.wikipedia.org/wiki/McGregor_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The McGregor Museum in Kimberley, South Africa, originally known as the Alexander McGregor Memorial Museum, is a multidisciplinary museum which serves Kimberley and the Northern Cape, established in 1907.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2942866",
+   "spec_id": "Q2942866",
+   "name": "Immaculate Conception Cathedral, Pella",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 19.154,
+    "lat": -29.0315
+   },
+   "atlas": {
+    "card_text": "The Immaculate Conception Cathedral is a religious building belonging to the Roman Catholic Church and is located in the town of Pella in the region of Namakwa in the Northern Cape (Noord-Kaap) in South Africa, near the border with neighboring Namibia.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2942866",
+    "url": "https://www.wikidata.org/wiki/Q2942866",
+    "labels": {
+     "en": "Immaculate Conception Cathedral, Pella"
+    },
+    "description": "cathedral in Pella, South Africa",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -29.0315,
+     "lng": 19.154
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1872",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pella"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cathedral, Pella.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cathedral%2C_Pella.JPG/960px-Cathedral%2C_Pella.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cathedral,_Pella.JPG",
+     "credit": "Andrew Hall",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-09-13 10:23:12",
+     "description": "Cathedral in the desert."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Immaculate Conception Cathedral, Pella",
+     "url": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral%2C_Pella",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Immaculate Conception Cathedral is a religious building belonging to the Roman Catholic Church and is located in the town of Pella in the region of Namakwa in the Northern Cape (Noord-Kaap) in South Africa, near the border with neighboring Namibia.\nStresses since it is the seat of the bishop of the diocese of Keimoes-Upington (Dioecesis Keimoesanus-Upingtonensis) which was created in 1951 by the bull Suprema Nobis of Pope Pius XII.\nWork on its construction was completed in 1895, and follows the Roman or Latin rite.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17009622",
+   "spec_id": "Q17009622",
+   "name": "Duggan-Cronin Gallery",
+   "name_af": "Duggan-Cronin-versameling",
+   "type": "museum",
+   "loc": {
+    "lng": 24.7816,
+    "lat": -28.7479
+   },
+   "atlas": {
+    "card_text": "The Duggan-Cronin Gallery, which is a satellite of the McGregor Museum in Kimberley, South Africa, houses in part the legacy in photographs and ethnographic artefacts of the photographer Alfred Martin Duggan-Cronin. It occupies a former dwelling known as The Lodge. Built in 1889, to a design by the architect Sydney Stent, The Lodge was the residence of John Blades Currey, manager of the London & S.A. Exploration Co. De Beers Consolidated Mines Ltd acquired the extensive property of the London & S.A. Exploration Co in 1899, including The Lodge, which continued to be used as a residence.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17009622",
+    "url": "https://www.wikidata.org/wiki/Q17009622",
+    "labels": {
+     "en": "Duggan-Cronin Gallery",
+     "af": "Duggan-Cronin-versameling"
+    },
+    "description": null,
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -28.7479,
+     "lng": 24.7816
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kimberley"
+    ],
+    "picture_for_reference_only": {
+     "file": "Duggan Cronin Gallery (The Lodge), 12 Egerton Road, Belgravia, Kimberley.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Duggan_Cronin_Gallery_%28The_Lodge%29%2C_12_Egerton_Road%2C_Belgravia%2C_Kimberley.jpg/960px-Duggan_Cronin_Gallery_%28The_Lodge%29%2C_12_Egerton_Road%2C_Belgravia%2C_Kimberley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Duggan_Cronin_Gallery_(The_Lodge),_12_Egerton_Road,_Belgravia,_Kimberley.jpg",
+     "credit": "Andrew Hall",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-03-31 00:04:35",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/049/0023."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Duggan-Cronin Gallery",
+     "url": "https://en.wikipedia.org/wiki/Duggan-Cronin_Gallery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Duggan-Cronin Gallery, which is a satellite of the McGregor Museum in Kimberley, South Africa, houses in part the legacy in photographs and ethnographic artefacts of the photographer Alfred Martin Duggan-Cronin. It occupies a former dwelling known as The Lodge. Built in 1889, to a design by the architect Sydney Stent, The Lodge was the residence of John Blades Currey, manager of the London & S.A. Exploration Co. De Beers Consolidated Mines Ltd acquired the extensive property of the London & S.A. Exploration Co  in 1899, including The Lodge, which continued to be used as a residence.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Duggan-Cronin-versameling",
+     "url": "https://af.wikipedia.org/wiki/Duggan-Cronin-versameling",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Duggan-Cronin-versameling bestaan uit ongeveer 8 000 foto's wat die swart volkere van Suider-Afrika en hul leefwyse in stamverband in die eerste helfte van die 20ste eeu uitbeeld. Hierdie foto's is geneem kort voordat die Westerse kultuur sy stempel so op die Afrika-samelewings begin afdruk het, dat die tradisionele Afrika-kulture begin verdwyn het. Die foto's is dus uniek omdat dit nie weer gemaak kan  word nie en daarom wek dit die belangstelling van kultuur-historici, volkekundiges, kunstenaars en fotograwe.\nAlfred Martin Duggan-Cronin, 'n Ierse immigrant, het vanaf 1897 by die De Beers Maatskappy in Kimberley gewerk. Sy stokperdjie was om foto's te neem van die swart mynwerkers voordat hulle die Westerse kleredrag en lewenstyl aangeneem het. Later op reise in Suider-Afrika het hy    hulle in hul huise in die afgeleë platteland besoek. Hy het nie slegs foto's van mense gemaak nie, maar ook van hul kleredrag, haarstyle, ornamente, volksgebruike, wapens, gesigsversierings, kralewerk, huttipes, rondawels, kleipotte, gereedskap, houtwerk, seremonies, bygelowe en rotskuns. \nIn 1924 en 1931 hou Duggan-Cronin uitstallings van sy foto's in Londen. Sy toenemende bekendheid lei tot finansiële steun. Vanaf 1929 is Richard Madela sy tolk en later fotografiese assistent.  Op hul reise neem hulle foto's van die Zulu, Pondo, Korana, Khoikhoi en Boesman van Suid-Afrika, die Betsjoeana van Botswana, die Basoeto van Lesotho, die Sjangaan van Mosambiek, die Barotse van Zambië en die Ovam",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q8012674",
+   "spec_id": "Q8012674",
+   "name": "William Humphreys Art Gallery",
+   "name_af": "William Humphreys-kunsgalery",
+   "type": "museum",
+   "loc": {
+    "lng": 24.7689,
+    "lat": -28.7436
+   },
+   "atlas": {
+    "card_text": "\nThe William Humphreys Art Gallery, in Kimberley, South Africa, was opened in 1952 and named after its principal benefactor, William Benbow Humphreys (1889–1965).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q8012674",
+    "url": "https://www.wikidata.org/wiki/Q8012674",
+    "labels": {
+     "en": "William Humphreys Art Gallery",
+     "af": "William Humphreys-kunsgalery"
+    },
+    "description": "art museum",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -28.7436,
+     "lng": 24.7689
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1952-12-05",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kimberley"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "William Humphreys Art Gallery",
+     "url": "https://en.wikipedia.org/wiki/William_Humphreys_Art_Gallery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The William Humphreys Art Gallery, in Kimberley, South Africa, was opened in 1952 and named after its principal benefactor, William Benbow Humphreys (1889–1965).",
+     "sections": {}
+    },
+    "af": {
+     "title": "William Humphreys-kunsgalery",
+     "url": "https://af.wikipedia.org/wiki/William_Humphreys-kunsgalery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die William Humphreys-kunsgalery in Kimberley is een van die belangrikste kunsmuseums in Suid-Afrika. Sedert sy opening in 1952 het dit tot 'n kultuursentrum vir die Noord-Kaap ontwikkel.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17006922",
+   "spec_id": "Q17006922",
+   "name": "Juma Mosque, Durban",
+   "name_af": "Juma Masjid-moskee",
+   "type": "religious",
+   "loc": {
+    "lng": 31.01658,
+    "lat": -29.85715
+   },
+   "atlas": {
+    "card_text": "The Juma Mosque of Durban, also known as the Grey Street Mosque, is a Sunni Islam jama masjid located in Durban, Kwazulu-Natal in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17006922",
+    "url": "https://www.wikidata.org/wiki/Q17006922",
+    "labels": {
+     "en": "Juma Mosque",
+     "af": "Juma Masjid-moskee"
+    },
+    "description": "mosque in Durban, South Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -29.857147,
+     "lng": 31.016576
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1930",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": {
+     "file": "Grey Street Masjid (Grey &Queen Street)-20140223.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Grey_Street_Masjid_%28Grey_%26Queen_Street%29-20140223.jpg/960px-Grey_Street_Masjid_%28Grey_%26Queen_Street%29-20140223.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grey_Street_Masjid_(Grey_%26Queen_Street)-20140223.jpg",
+     "credit": "Akidjoh",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-02-23 08:02:52",
+     "description": "Durban - South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Juma Mosque, Durban",
+     "url": "https://en.wikipedia.org/wiki/Juma_Mosque%2C_Durban",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Juma Mosque of Durban (Arabic: جُـمُـعَـة مَـسْـجِـد, romanized: Jumu‘ah Masjid, lit. 'Mosque of the Congregation'), also known as the Grey Street Mosque, is a Sunni Islam jama masjid (congregational mosque) located in Durban, Kwazulu-Natal in South Africa.",
+     "sections": {
+      "History and origin": "In August 1881, a site was bought by Aboobaker Amod Jhaveri and Hajee Mohamed in Grey Street (now known as Dr. Yusuf Dadoo Street) from K. Munsamy for £115 for the construction of a mosque. A tiny brick and mortar structure which stood on the site was converted into the mosque.\nIn February 1884 Aboobaker's estate bought land next to the mosque to enable its further expansion. In 1889 Hajee Mahomed Dada, in his capacity as the only surviving trustee of the mosque purchased more adjoining land due to the swift rise in the number of worshipers. The first of the two minarets on the mosque was constructed in 1904. At the same time, two shops were built alongside the mosque providing an income for its maintenance. A second minaret was added to the mosque in 1905 and several rooms, toilets and shower facilities were also added at the rear of the mosque for travelers to use. Rooms were also built for the Mu‘adh-dhin (Arabic: جُـمُـعَـة مَـسْـجِـد, who calls worshipers to prayer).\nThese minarets were at time two of the highest structures in the city of Durban. The mosque was rebuilt in 1927 following the design of the architects Payne & Payne. In 1943 William Bruce Barboure also contributed to the design of the building. The building is a unique blend of Islamic decorations and strong Union period vernacular style. The mosque is actually a series of interlinking buildings, arcades and corridors, in which commerce, religion and community exist in equilibrium.\nFurther extensions and alterations were made to the mosque in 1943. Today the mosque building is a large plastered structure which features a mixture of various styles. A bridge extends from the neighbouring girls' school to the roof of the mosque. The flat roof, which is used for prayer during festivals is used as a playground during school days as the school is not equipped with one. The style of the mosque is essentially geometrical. The windows and inter-leading doors and the arched doorways all stress this geometrical design. It's gilt-domed minarets protrude above the bustling commercial area, but inside the marbled worship hall is peaceful and boasts a simple elegance. The mosque until the late 1970s enjoyed the status of being the largest mosque in the southern hemisphere."
+     }
+    },
+    "af": {
+     "title": "Juma Masjid-moskee",
+     "url": "https://af.wikipedia.org/wiki/Juma_Masjid-moskee",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Juma Masjid-moskee (Arabies: جمعة مسجد, Juma Masjid, letterlik: \"Moskee van Samekoms\") is 'n moskee in Durban, KwaZulu-Natal, Suid-Afrika.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7338607",
+   "spec_id": "Q7338607",
+   "name": "Riverside Soofie Mosque and Mausoleum",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.03503,
+    "lat": -29.80553
+   },
+   "atlas": {
+    "card_text": "The Riverside Soofie Mosque and Mausoleum is a mosque, mausoleum, and provincial heritage site in Durban, in the KwaZulu-Natal province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7338607",
+    "url": "https://www.wikidata.org/wiki/Q7338607",
+    "labels": {
+     "en": "Riverside Soofie Mosque and Mausoleum"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -29.805527777777776,
+     "lng": 31.035027777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": {
+     "file": "Riverside Mosque Soofie Saheb.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Riverside_Mosque_Soofie_Saheb.jpg/960px-Riverside_Mosque_Soofie_Saheb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Riverside_Mosque_Soofie_Saheb.jpg",
+     "credit": "Anabbie",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-08-06 14:02:57",
+     "description": "Riverside Soofie Mosque and Mausoleum, 50 Lower Bridge Road, Durban"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Riverside Soofie Mosque and Mausoleum",
+     "url": "https://en.wikipedia.org/wiki/Riverside_Soofie_Mosque_and_Mausoleum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Riverside Soofie Mosque and Mausoleum is a mosque, mausoleum, and provincial heritage site in Durban, in the KwaZulu-Natal province of South Africa.\nIn 1980 it was described in the Government Gazette as\n\nThis mosque was erected by the celebrated Soofie Saheb, who immigrated to South Africa in 1895. He was responsible for the construction of 11 other mosques, the establishment of 13 madresas and the laying out of a large number of cemeteries. Soofie Saheb passed away on the 29th June 1911 and his body lies interred in the octagonal mausoleum which he had originally built for his spiritual master.\nThey are two of the holiest Muslim shrines in South Africa. The octagonal mausoleum was declared a National Monument on 17 October 1980.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5581472",
+   "spec_id": "Q5581472",
+   "name": "Gondolin Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.847,
+    "lat": -25.827
+   },
+   "atlas": {
+    "card_text": "Gondolin Cave is a fossiliferous dolomitic paleocave system in the Northwest Province, South Africa. The paleocave formed in the Eccles Formation dolomites. Gondolin is currently the only described hominin-bearing fossil site in the Northwest Province-portion of the designated Cradle of Humankind UNESCO World Heritage Site. The cave is located on privately owned land and is not accessible to the public. As is the case with other South African Paleo-cave systems with Pliocene and/or Pleistocene fossil deposits, the system was mined for lime during the early 20th century. As a result, the system has been heavily disturbed and consists of only a small active cave, a series of in situ remnant cave deposits, and extensive dumpsites of ex situ calcified sediments produced during mining activities.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5581472",
+    "url": "https://www.wikidata.org/wiki/Q5581472",
+    "labels": {
+     "en": "Gondolin Cave"
+    },
+    "description": "South African cave system",
+    "instance_of": [
+     "cave",
+     "archaeological site",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -25.82699966,
+     "lng": 27.84700012
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "North West"
+    ],
+    "picture_for_reference_only": {
+     "file": "View of the GD 1 Excavations In Progress.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/View_of_the_GD_1_Excavations_In_Progress.jpg/960px-View_of_the_GD_1_Excavations_In_Progress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:View_of_the_GD_1_Excavations_In_Progress.jpg",
+     "credit": "Oreotragus",
+     "licence": "CC BY-SA 3.0",
+     "date": "2004-09",
+     "description": "Photo of the GD 1 portion of the modern Gondolin Cave system during the 2004 excavations into the fossil-bearing deposits"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gondolin Cave",
+     "url": "https://en.wikipedia.org/wiki/Gondolin_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Gondolin Cave is a fossiliferous dolomitic paleocave system in the Northwest Province, South Africa. The paleocave formed in the Eccles Formation dolomites (Malmani Subgroup, Chuniespoort Group carbonate-banded iron formation marine platform). Gondolin is currently the only described hominin-bearing fossil site in the Northwest Province-portion of the designated Cradle of Humankind UNESCO World Heritage Site. The cave is located on privately owned land and is not accessible to the public. As is the case with other South African Paleo-cave systems with Pliocene and/or Pleistocene fossil deposits, the system was mined for lime during the early 20th century. As a result, the system has been heavily disturbed and consists of only a small active cave, a series of in situ remnant cave deposits, and extensive dumpsites of ex situ calcified sediments produced during mining activities.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5636560",
+   "spec_id": "Q5636560",
+   "name": "Haasgat",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.83583,
+    "lat": -25.85861
+   },
+   "atlas": {
+    "card_text": "Haasgat is a fossil-bearing cave system in the UNESCO-designated Cradle of Humankind in the Gauteng province in South Africa. It is located about 20 kilometres (12 mi) northeast of the hominin-bearing sites of Sterkfontein and Swartkrans and 60 kilometres (37 mi) north-northwest of Johannesburg. Haasgat is on private land and is not accessible by the public.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5636560",
+    "url": "https://www.wikidata.org/wiki/Q5636560",
+    "labels": {
+     "en": "Haasgat"
+    },
+    "description": "cave in South Africa",
+    "instance_of": [
+     "cave",
+     "paleontological site",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -25.85861111,
+     "lng": 27.83583333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "North West"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Haasgat",
+     "url": "https://en.wikipedia.org/wiki/Haasgat",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Haasgat is a fossil-bearing cave system in the UNESCO-designated Cradle of Humankind in the Gauteng province in South Africa. It is located about 20 kilometres (12 mi) northeast of the hominin-bearing sites of Sterkfontein and Swartkrans and 60 kilometres (37 mi) north-northwest of Johannesburg. Haasgat is on private land and is not accessible by the public.\nThe cave system formed on the western slope of a narrow, north-south valley excised by a southeastern tributary of the Witwatersrandspruit River. As is the case with many of the dolomitic paleocaves in the region, the system was extensively mined for lime during the early 20th century. Although this mining obliterated the original cave entrance and parts of the system, the miners largely followed the original contours of the system. As a result, Haasgat is somewhat unusual in maintaining both the original roof and parietal contours, as well as remnant fossiliferous bands of calcified sediments throughout the ~100m long tunnel that comprises the modern cave.",
+     "sections": {
+      "History of investigations": "While Haasgat was long known to residents of the Kalkheuvel West region (who named the cave Haasgat [Afrikaans: hare hole] after a resident red rock hare), the system was first mapped during a survey of regional caves by Martini and Keyser in 1987.  The extensive ex situ calificied sediment miner's dumps at Haasgat were sampled by Andre Keyser in the late 1980s, yielding a fossil assemblage that was partially described in a series of publications. The site was abandoned after this single phase of sampling and data from the site has rarely been incorporated into studies of South African Plio-Pleistocene fossil record. Since 2010, an international interdisciplinary team has initiated a new phase of ex situ and in situ excavation, geological sampling, and faunal analysis.} Currently, this research program integrates researchers from the Ditsong National Museum of Natural History (South Africa; Stephany Potze, Lazarus Kgasi), Monash University (Australia; Justin W. Adams), La Trobe University (Australia; Andy I.R. Herries), Grand Valley State University (USA; Anthony D.T. Kegley), University of Melbourne (Australia; Robyn Pickering), and the School of Anatomical Sciences at the University of the Witwatersrand (South Africa; Jason Hemingway)."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1942347",
+   "spec_id": "Q1942347",
+   "name": "Moederkerk, George",
+   "name_af": "NG gemeente George",
+   "type": "religious",
+   "loc": {
+    "lng": 22.46313,
+    "lat": -33.9562
+   },
+   "atlas": {
+    "card_text": "The Moederkerk is a place of worship of the Dutch Reformed Church in George, South Africa. The church was built in 1842. The cornerstone for the church was laid on 14 April 1832. Slaves were used for some of the building work like the digging of the six-foot deep by five-foot wide foundations. Due to financial problems it took 12 years to complete the church and it was consecrated on 9 October 1842. Although a historical building, the church is still active and sermons are held every Sunday.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1942347",
+    "url": "https://www.wikidata.org/wiki/Q1942347",
+    "labels": {
+     "af": "NG gemeente George",
+     "en": "Moederkerk, George"
+    },
+    "description": "church in George, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.956198,
+     "lng": 22.463131
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "George"
+    ],
+    "picture_for_reference_only": {
+     "file": "George NG Moedergemeente.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/George_NG_Moedergemeente.JPG/960px-George_NG_Moedergemeente.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:George_NG_Moedergemeente.JPG",
+     "credit": "Lugerda",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-01-02 12:04:14",
+     "description": "The cornerstone for the church was laid on 14 April 1832.  Slaves were used for some of the building work like the digging of the six-foot deep by five-foot wide foundations.  Due to financial problems it took 12 years to complete the church and it was consecrated in 9 October 1842."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Moederkerk, George",
+     "url": "https://en.wikipedia.org/wiki/Moederkerk%2C_George",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Moederkerk (Mother Church) is a place of worship of the Dutch Reformed Church in George, South Africa. The church was built in 1842. The cornerstone for the church was laid on 14 April 1832. Slaves were used for some of the building work like the digging of the six-foot deep by five-foot wide foundations. Due to financial problems it took 12 years to complete the church and it was consecrated on 9 October 1842. Although a historical building, the church is still active and sermons are held every Sunday.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente George",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_George",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente George is in 1813 gestig as die negende gemeente van die Nederduitse Gereformeerde Kerk en die agste gemeente in die teenswoordige Sinode van Wes-Kaapland.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q117235829",
+   "spec_id": "Q117235829",
+   "name": "Stadsaal Caves",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 19.3175,
+    "lat": -32.52278
+   },
+   "atlas": {
+    "card_text": "The Stadsaal Caves are located in the Cederberg, South Africa. The area is notable for rock formations, caves and overhangs formed by erosion of lower layers of the sandstone, as well as prehistoric rock paintings. Stadsaal forms part of the Matjiesrivier Nature Reserve, which was purchased by WWF South Africa in 1995 and is administered by CapeNature.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q117235829",
+    "url": "https://www.wikidata.org/wiki/Q117235829",
+    "labels": {
+     "en": "Stadsaal Caves"
+    },
+    "description": "Stadsaal",
+    "instance_of": [
+     "archaeological site",
+     "cave"
+    ],
+    "coordinates": {
+     "lat": -32.522777777777776,
+     "lng": 19.3175
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cederberg Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "San Rock Art - Cederberg.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/San_Rock_Art_-_Cederberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:San_Rock_Art_-_Cederberg.jpg",
+     "credit": "Valroe at English Wikipedia",
+     "licence": "Public domain",
+     "date": "19 May 2008 (original upload date)",
+     "description": "Cave painting created by the San people in the Cederberg Cave near Stadsaal."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Stadsaal Caves",
+     "url": "https://en.wikipedia.org/wiki/Stadsaal_Caves",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Stadsaal Caves (or Stadtsaal, meaning \"town hall\") are located in the Cederberg, South Africa. The area is notable for rock formations, caves and overhangs formed by erosion of lower layers of the sandstone, as well as prehistoric rock paintings. Stadsaal forms part of the Matjiesrivier Nature Reserve, which was purchased by WWF South Africa in 1995 and is administered by CapeNature.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2616757",
+   "spec_id": "Q2616757",
+   "name": "District Six Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.4237,
+    "lat": -33.9277
+   },
+   "atlas": {
+    "card_text": "District Six Museum is a museum in the former inner-city residential area known as District Six, in Cape Town, South Africa housed in an old Methodist church. The floor of the museum is covered with a big map of the district with hand written notes of former inhabitants, which indicate where their houses were located. One former resident is jazz musician, Abdullah Ibrahim, better known by the name Dollar Brand. Other pieces in the museum are old traffic signs, exhibits of historical moments and lives of families from the area, historical declarations, and exhibits about the demolition.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2616757",
+    "url": "https://www.wikidata.org/wiki/Q2616757",
+    "labels": {
+     "en": "District Six Museum"
+    },
+    "description": "memorial in Cape Town, South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.9277,
+     "lng": 18.4237
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1994",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "At Cape Town (MP) 2018 029.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/At_Cape_Town_%28MP%29_2018_029.jpg/960px-At_Cape_Town_%28MP%29_2018_029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:At_Cape_Town_(MP)_2018_029.jpg",
+     "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-07-15 10:51:33",
+     "description": "Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "District Six Museum",
+     "url": "https://en.wikipedia.org/wiki/District_Six_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "District Six Museum is a museum in the former inner-city residential area known as District Six, in Cape Town, South Africa housed in an old Methodist church. The floor of the museum is covered with a big map of the district with hand written notes of former inhabitants, which indicate where their houses were located. One former resident is jazz musician, Abdullah Ibrahim, better known by the name Dollar Brand. Other pieces in the museum are old traffic signs, exhibits of historical moments and lives of families from the area, historical declarations, and exhibits about the demolition.\nThe museum also offers programmes for current inhabitants to help develop the district. The museum is dedicated to the construction of housing, environmental planning, and the organisation of music, literature, and art activities, with the active involvement of the public. The museum's goal is to join people into a community where there is respect for dignity, identity and the co-existence of different races.",
+     "sections": {
+      "History": "District Six Foundation was founded in 1989 and the museum in 1994, as a memorial to the forced movement of 60,000 inhabitants of various races in District Six during Apartheid in South Africa in the 1970s.\nIn 2003, the museum was honoured with a Prince Claus Award from the Netherlands."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1553299",
+   "spec_id": "Q1553299",
+   "name": "Moederkerk, Stellenbosch",
+   "name_af": "NG gemeente Stellenbosch",
+   "type": "religious",
+   "loc": {
+    "lng": 18.8643,
+    "lat": -33.93768
+   },
+   "atlas": {
+    "card_text": "\nThe Moederkerk in Stellenbosch is the second oldest congregation of the Dutch Reformed Church in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1553299",
+    "url": "https://www.wikidata.org/wiki/Q1553299",
+    "labels": {
+     "en": "Mother Church (Stellenbosch)",
+     "af": "NG gemeente Stellenbosch"
+    },
+    "description": "church in Stellenbosch",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.93768,
+     "lng": 18.8643
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q186363"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "StellenboschMoederKerk.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/StellenboschMoederKerk.jpg/960px-StellenboschMoederKerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:StellenboschMoederKerk.jpg",
+     "credit": "Fmalan at Afrikaans Wikipedia",
+     "licence": "Public domain",
+     "date": "2007-01-07",
+     "description": "Stellenbosch: Voorkant van die Gotiese styl NG Moedergemeente aan die punt van Kerkstraat"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Moederkerk, Stellenbosch",
+     "url": "https://en.wikipedia.org/wiki/Moederkerk%2C_Stellenbosch",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Moederkerk (Mother Church) in Stellenbosch is the second oldest congregation of the Dutch Reformed Church in South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Stellenbosch",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Stellenbosch",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Stellenbosch is die tweede oudste gemeente van die Nederduitse Gereformeerde Kerk in Suid-Afrika.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q113331159",
+   "spec_id": "Q113331159",
+   "name": "Irma Stern Museum",
+   "name_af": "Irma Stern-museum",
+   "type": "museum",
+   "loc": {
+    "lng": 18.46942,
+    "lat": -33.95276
+   },
+   "atlas": {
+    "card_text": "The Irma Stern Museum was a South African museum dedicated to the life and work of Irma Stern and the artists associated with her.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113331159",
+    "url": "https://www.wikidata.org/wiki/Q113331159",
+    "labels": {
+     "en": "Irma Stern Museum",
+     "af": "Irma Stern-museum"
+    },
+    "description": "home and studio of Irma Stern, a South African artist.",
+    "instance_of": [
+     "art museum",
+     "artist museum"
+    ],
+    "coordinates": {
+     "lat": -33.9527601,
+     "lng": 18.4694213
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1971",
+    "opened": null,
+    "removed_or_demolished": "2025",
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Irma Stern Museum.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Irma_Stern_Museum.jpg/960px-Irma_Stern_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Irma_Stern_Museum.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 4.0",
+     "date": "2022-11-04 11:56:07",
+     "description": "home and studio of Irma Stern, a South African artist."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Irma Stern Museum",
+     "url": "https://en.wikipedia.org/wiki/Irma_Stern_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Irma Stern Museum was a South African museum dedicated to the life and work of Irma Stern and the artists associated with her.",
+     "sections": {
+      "History": "The Irma Stern Museum was founded in July 1972 and housed in Irma's home known as \"The Firs\" in Rosebank, Cape Town. In her will, Irma Stern bequeathed her collections to a trust fund for the advancement and promotion of the Fine Arts. This was the basis for the museum's creation, so that these collections contribute to the advancement of the arts. Some rooms in the museum remained largely as Irma would have wanted them, including her studio where her brushes, easel, rags and painting coat are kept, just as she left them.\nOther rooms hosted temporary exhibitions, such as those for Jo Ractliffe (1998), Esther Mahlangu (2003 and 2015) and Georgina Gratrix in 2021, drawing on the Irma Stern Museum's funds to highlight and interact with art and culture."
+     }
+    },
+    "af": {
+     "title": "Irma Stern-museum",
+     "url": "https://af.wikipedia.org/wiki/Irma_Stern-museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Irma Stern-museum was 'n Suid-Afrikaanse museum gewy aan die lewe en werk van Irma Stern en die kunstenaars wat met haar geassosieer is.\nDie Kaapstad Erfenisstigting het op 30 Oktober 2025 bekend gemaak dat die museum sluit. Die kunsversameling wat in die museum was, sal na die Universiteit Kaapstad verskuif word.",
+     "sections": {
+      "Geskiedenis": "Die huis dateer uit 1842, maar is in 1906 opgegegradeer. Stern het in 1927 ingetrek en daar gewoon tot haar afsterwe in 1966.\nDie Irma Stern Museum is in Julie 1972 gestig en gehuisves in Irma se huis bekend as \"The Firs\" in Rosebank, Kaapstad. In haar testament het Irma Stern haar versamelings aan 'n trustfonds nagelaat vir die bevordering van die Beeldende Kunste. Dit is die basis vir die museum se skepping sodat hierdie versamelings bydra tot die bevordering van die kunste. Sommige kamers in die museum bly grootliks soos Irma dit sou wou hê, insluitend haar ateljee waar haar kwaste, esel, lappe en skilderjas gehou word, net soos sy dit agtergelaat het.\nAnder kamers bied tydelike uitstallings aan, soos dié vir Jo Ractliffe (1998), Esther Mahlangu (2003 en 2015) en Georgina Gratrix in 2021, wat gebruik maak van die Irma Stern-museum se fondse om kuns en kultuur uit te lig en daarmee te kommunikeer.\nDie museum het op 31 Oktober 2025 gesluit."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5712574",
+   "spec_id": "Q5712574",
+   "name": "Rust en Vreugd",
+   "name_af": "Rust-en-Vreugd",
+   "type": "museum",
+   "loc": {
+    "lng": 18.42058,
+    "lat": -33.93032
+   },
+   "atlas": {
+    "card_text": "Rust en Vreugd, is a historic house and garden, located on Buitekant Street at the edge of the central business district of Cape Town, South Africa. It is one of the few remaining 18th-century buildings in the city. The Rust en Vreugd is home to the William Fehr Collection of pictorial Africana. It is a part of the Iziko Museums.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5712574",
+    "url": "https://www.wikidata.org/wiki/Q5712574",
+    "labels": {
+     "af": "Rust en Vreugd",
+     "en": "Rust en Vreugd"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "building",
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.930322,
+     "lng": 18.420578
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Rust en Vreugd.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Rust_en_Vreugd.jpg/960px-Rust_en_Vreugd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rust_en_Vreugd.jpg",
+     "credit": "Raymond Ellis",
+     "licence": "CC0",
+     "date": "2011-12-06",
+     "description": "This house in Buitenkant Street, Cape Town, was built in 1777 by Independent Fiscal Willem Cornelis Boers."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rust en Vreugd",
+     "url": "https://en.wikipedia.org/wiki/Rust_en_Vreugd",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rust en Vreugd (meaning Rest and Joy), is a historic house and garden, located on Buitekant Street at the edge of the central business district of Cape Town, South Africa. It is one of the few remaining 18th-century buildings in the city. The Rust en Vreugd is home to the William Fehr Collection of pictorial Africana. It is a part of the Iziko Museums.",
+     "sections": {
+      "History": "The Rust en Vreudg house was built as a residence for Williem Cornelis Boers of the Dutch East India Company (VOC) in 1778. A rococo fanlight at the entrance of the house has been ascribed to sculptor Anton Anreith."
+     }
+    },
+    "af": {
+     "title": "Rust-en-Vreugd",
+     "url": "https://af.wikipedia.org/wiki/Rust-en-Vreugd",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rust-en-Vreugd in Buitenkantstraat is een van die weinige 18de-eeuse huise wat in Kaapstad oorgebly het.  Dit is in 1940 tot nasionale gedenkwaardigheid verklaar en huisves nou 'n deel van die William Fehr-versameling.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13035520",
+   "spec_id": "Q13035520",
+   "name": "Dutch Reformed Church, Barrydale",
+   "name_af": "NG gemeente Barrydale",
+   "type": "religious",
+   "loc": {
+    "lng": 20.72183,
+    "lat": -33.9031
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Barrydale is a congregation of the Dutch Reformed Church centered on the village of Barrydale in the picturesque surroundings of the Langeberg on the R62, 62.5 km (38.8 mi) south-east of Montagu, 76 km (47 mi) south-west of Ladismith and more or less equidistant through the Tradouw Pass from Swellendam and Heidelberg. In 2014, the congregation had 49 baptized and 211 professing members. In that year the pastor was Rev. W. J. van Zyl.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035520",
+    "url": "https://www.wikidata.org/wiki/Q13035520",
+    "labels": {
+     "af": "NG gemeente Barrydale",
+     "en": "Dutch Reformed Church, Barrydale"
+    },
+    "description": "church in Barrydale, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.903103,
+     "lng": 20.721833
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Barrydale"
+    ],
+    "picture_for_reference_only": {
+     "file": "NRK-Barrydale.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/NRK-Barrydale.jpg/960px-NRK-Barrydale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NRK-Barrydale.jpg",
+     "credit": "Taurus65",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-11-04",
+     "description": "Niederländisch Reformierte Kirche, Barrydale, Westkap"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Barrydale",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Barrydale",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Barrydale is a congregation of the Dutch Reformed Church centered on the village of Barrydale in the picturesque surroundings of the Langeberg on the R62, 62.5 km (38.8 mi) south-east of Montagu, 76 km (47 mi) south-west of Ladismith and more or less equidistant (45 km or 28 mi) through the Tradouw Pass from Swellendam and Heidelberg. In 2014, the congregation had 49 baptized and 211 professing members. In that year the pastor was Rev. W. J. van Zyl.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Barrydale",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Barrydale",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Barrydale is 'n gemeente van die Nederduitse Gereformeerde Kerk met as middelpunt die dorpie Barrydale in die skilderagtige omgewing van die Langeberg aan die R62, 62,5 km suidoos van Montagu, 76 km suidwes van Ladismith en min of meer ewe ver (45 km) deur die Tradouwpas van Swellendam en Heidelberg. In 2014 het die gemeente 49 doop- en 211 belydende lidmate gehad. In daardie jaar was die leraar ds. W.J. van Zyl.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q16861746",
+   "spec_id": "Q16861746",
+   "name": "Dutch Reformed Church, Franschhoek",
+   "name_af": "NG gemeente Franschhoek",
+   "type": "religious",
+   "loc": {
+    "lng": 19.11912,
+    "lat": -33.90934
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church is a Dutch Reformed church in Franschhoek, South Africa. The church was built in 1847 and is situated on the main road running through the town. This valley, tightly hemmed in by mountains, is named after the French Huguenots who fled to the Cape after religious persecution in 1688. They brought with them knowledge of viniculture and settled to make wine.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16861746",
+    "url": "https://www.wikidata.org/wiki/Q16861746",
+    "labels": {
+     "af": "NG gemeente Franschhoek",
+     "en": "Dutch Reformed Church"
+    },
+    "description": "church in Franschhoek, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.90934,
+     "lng": 19.11912
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Franschhoek"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church, Franschhoek, South Africa.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dutch_Reformed_Church%2C_Franschhoek%2C_South_Africa.jpg/960px-Dutch_Reformed_Church%2C_Franschhoek%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church,_Franschhoek,_South_Africa.jpg",
+     "credit": "Danie van der Merwe from Cape Town, South Africa",
+     "licence": "CC BY 2.0",
+     "date": "2006-01-25 14:59",
+     "description": "Built in 1847 and situated on the main road running through the town.  This valley tightly hemmed in by mountains, is named after the French Huguenots who fled to the Cape after religious persecution in 1688. They brought with them a sound knowledge of viniculture and settled down to make wine in th"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Franschhoek",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Franschhoek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church is a Dutch Reformed church in Franschhoek, South Africa. The church was built in 1847 and is situated on the main road running through the town. This valley, tightly hemmed in by mountains, is named after the French Huguenots who fled to the Cape after religious persecution in 1688. They brought with them knowledge of viniculture and settled to make wine.\nIn 1923 a new organ was purchased at a cost of £1,200 (equivalent to £212,400 in 2013 or about R3,800,00 in 2013). In 1926, the presbytery completely renovated which also involved substantial costs for the church with it. From 1929 on services in the church were held in Afrikaans instead of Dutch. The first Afrikaans church council minutes dating from December 1929 From 1933 uses Afrikaans Bibles and from 1937 used with an Afrikaans Psalter.\nIn the years 1967 and 1968 the building was extensively restored at a cost of R60,000 (equivalent to roughly R5,000,000 in 2013) with restorations completed on 16 and 17 November 1968. An earthquake occurred a year later causing only minor damage to the building due to the restoration work completed the previous year. The building was declared Nasionale Memorable in 1972 during the ministry of Rev. Muller. In 1975, the building was equipped with a sound system.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Franschhoek",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Franschhoek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Franschhoek is 'n gemeente van die Nederduitse Gereformeerde Kerk in die Sinode van Wes-en-Suid-Kaapland. Dit is in 1847 gestig as die 32ste gemeente in dié kerkverband.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q15261578",
+   "spec_id": "Q15261578",
+   "name": "Nelson Bay Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 23.37561,
+    "lat": -34.10113
+   },
+   "atlas": {
+    "card_text": "Nelson Bay Cave, previously known as Wagenaar's Cave, is a coastal archaeological site in the Robberg Nature Reserve on the Robberg Peninsula in Plettenberg Bay, South Africa, about 250 km east of Cape Town. The cave is 18 meters (59 ft) wide and 35 meters (115 ft) deep, and the cave opening is 21 meters (68 ft) above mean sea level. The cave was amongst the first sites excavated in the southern Cape aimed at recording changes in terrestrial fauna caused by changes in climate and sea levels. It documents environmental changes during glacial and interglacial periods. Additionally, the cave is recognized for its Stone Age artifacts that show the transition from Middle Stone Age (MSA) to Later Stone Age (LSA) technologies. It has been regarded as a type-site of the Robberg Later Stone Age Industry.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15261578",
+    "url": "https://www.wikidata.org/wiki/Q15261578",
+    "labels": {
+     "en": "Nelson Bay Cave"
+    },
+    "description": "stone Age archaeological site in South Africa",
+    "instance_of": [
+     "cave",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -34.10113,
+     "lng": 23.37561
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bitou Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Nelson Bay Cave, Robberg Penninsula, Plettenberg Bay, South Africa.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nelson_Bay_Cave%2C_Robberg_Penninsula%2C_Plettenberg_Bay%2C_South_Africa.jpg/960px-Nelson_Bay_Cave%2C_Robberg_Penninsula%2C_Plettenberg_Bay%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nelson_Bay_Cave,_Robberg_Penninsula,_Plettenberg_Bay,_South_Africa.jpg",
+     "credit": "Andrew Hall",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-03-24 10:47:45",
+     "description": "Entrance to Nelson Bay Cave archaeological site and provincial heritage site."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nelson Bay Cave",
+     "url": "https://en.wikipedia.org/wiki/Nelson_Bay_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Nelson Bay Cave, previously known as Wagenaar's Cave, is a coastal archaeological site in the Robberg Nature Reserve on the Robberg Peninsula in Plettenberg Bay, South Africa, about 250 km east of Cape Town. The cave is 18 meters (59 ft) wide and 35 meters (115 ft) deep, and the cave opening is 21 meters (68 ft) above mean sea level. The cave was amongst the first sites excavated in the southern Cape aimed at recording changes in terrestrial fauna caused by changes in climate and sea levels. It documents environmental changes during glacial and interglacial periods. Additionally, the cave is recognized for its Stone Age artifacts that show the transition from Middle Stone Age (MSA) to Later Stone Age (LSA) technologies. It has been regarded as a type-site (site where a particular industry, period, or any significant evidence was first studied in detail and can be used as a standard to be referenced by other sites)  of the Robberg Later Stone Age Industry.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1022553",
+   "spec_id": "Q1022553",
+   "name": "CP Nel Museum",
+   "name_af": "C.P. Nel-museum",
+   "type": "museum",
+   "loc": {
+    "lng": 22.20194,
+    "lat": -33.59194
+   },
+   "atlas": {
+    "card_text": "The CP Nel Museum is a museum in Oudtshoorn, South Africa, which houses exhibits depicting the role of the ostrich trade in the town's history, as well as the cultural history and lifestyle of the people of the Little Karoo region, as it was during the Victorian era and early 20th century.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1022553",
+    "url": "https://www.wikidata.org/wiki/Q1022553",
+    "labels": {
+     "en": "CP Nel Museum",
+     "af": "C.P. Nel-museum"
+    },
+    "description": "history museum in Oudtshoorn, Western Cape",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.591944,
+     "lng": 22.201944
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1972",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Oudtshoorn"
+    ],
+    "picture_for_reference_only": {
+     "file": "Oudsthoorn CP Nel Museum.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Oudsthoorn_CP_Nel_Museum.JPG/960px-Oudsthoorn_CP_Nel_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oudsthoorn_CP_Nel_Museum.JPG",
+     "credit": "Suzi-k",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-08-31 09:35:35",
+     "description": "C P Nel Museum, Baron van Rheede Street, Oudtshoorn. Designed in part by Bullock and Vixseboxe, the well known architects, it reflects the former's copiousness and the latter's Transvaal Republic influence. Especially worthy of note is the facade, with its harmonious blending of styles."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "CP Nel Museum",
+     "url": "https://en.wikipedia.org/wiki/CP_Nel_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The CP Nel Museum is a museum in Oudtshoorn, South Africa, which houses exhibits depicting the role of the ostrich trade in the town's history, as well as the cultural history and lifestyle of the people of the Little Karoo region, as it was during the Victorian era and early 20th century.",
+     "sections": {
+      "History": "The original building was designed and erected in 1906 by a local British architect, Charles Bullock, and was opened in 1907 as the Oudtshoorn Boys' High School. A school hall was added to the building in 1912 by J.E. Vixeboxse.\nBy 1963, when Oudtshoorn's single-sex schools were amalgamated, the building was in such a state of disrepair that it was almost demolished. However, a petition by the school's alumni convinced the National Monuments Commission to withdraw this recommendation. The Education Department decided instead to sell the building. It was renamed in honour of Colonel CP Nel, who had bequeathed a valuable collection of antiques to the public. These antiques were transferred to the building in 1972, and the CP Nel Museum was officially opened.\nIn 1979, the building was declared a national monument."
+     }
+    },
+    "af": {
+     "title": "C.P. Nel-museum",
+     "url": "https://af.wikipedia.org/wiki/C.P._Nel-museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die C.P. Nel-museum is ‘n kultuur-historiese museum in Oudtshoorn.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2429656",
+   "spec_id": "Q2429656",
+   "name": "Huguenot Memorial Museum",
+   "name_af": "Hugenote-gedenkmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 19.12388,
+    "lat": -33.91401
+   },
+   "atlas": {
+    "card_text": "Huguenot Memorial Museum portrays the history of the French Huguenots who came to South Africa at the end of the seventeenth century. Displays are housed in the main building, and continue in the annex. The museum also has a shop, and is adjacent to the Huguenot Monument.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2429656",
+    "url": "https://www.wikidata.org/wiki/Q2429656",
+    "labels": {
+     "af": "Hugenote-gedenkmuseum",
+     "en": "Huguenot Memorial Museum"
+    },
+    "description": "museum in South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.914006,
+     "lng": 19.123878
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Franschhoek"
+    ],
+    "picture_for_reference_only": {
+     "file": "Franschhoek Huguenot Museum.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Franschhoek_Huguenot_Museum.jpg/960px-Franschhoek_Huguenot_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Franschhoek_Huguenot_Museum.jpg",
+     "credit": "Adri Alb",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-12-19 13:53:22",
+     "description": "Franschhoek Huguenot Museum."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Huguenot Memorial Museum",
+     "url": "https://en.wikipedia.org/wiki/Huguenot_Memorial_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Huguenot Memorial Museum portrays the history of the French Huguenots who came to South Africa at the end of the seventeenth century. Displays are housed in the main building, and continue in the annex.  The museum also has a shop, and is adjacent to the Huguenot Monument.",
+     "sections": {
+      "History": "Built in 1967, the main building was originally a building called Saasveld House situated in Kloof Street, Cape Town. Saasveld House was the home of Dutch East India Company employee William Ferdinand van Reede van Oudtshoorn, the son of Baron Pieter van Reede van Oudtshoorn, built on land granted to his father in the 1740s. The architect of Saasveld House was Louis Michel Thibault. It was demolished and rebuilt brick by brick in Franschhoek. The main building features original items from this building, e.g. door frame, slates from Robben Island, the gates to the premises. All were brought to Franschhoek by the Huguenot Society."
+     }
+    },
+    "af": {
+     "title": "Hugenote-gedenkmuseum",
+     "url": "https://af.wikipedia.org/wiki/Hugenote-gedenkmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Hugenote-gedenkmuseum by Franschhoek, in die Wes-Kaap, Suid-Afrika, gedenk die koms van die Hugenote na die Kaap van Goeie Hoop nadat hulle uit Frankryk moes vlug as gevolg van vervolging na die herroeping van die Edik van Nantes in 1685, en die bydrae wat hulle tot die ontwikkeling van Suid-Afrika gelewer het. Dit staan op dieselfde terrein as die Hugenotemonument.\nDie museumgebou is die herboude Saasveld, die elegante agtiende-eeuse woning van baron Willem Ferdinand van Reede van Oudtshoorn.\nDie museum beskik oor 'n groot verskeidenheid meubels, Bybels, silwerware, kombuisgereedskap, dokumente en artefakte wat die lewe van die Hugenote aan die Kaap van Goeie Hoop treffend uitbeeld. Aandenkings is ook hier te koop, onder meer die Hugenotekruis wat gereeld deur nasate van die Hugenote by geskikte geleenthede as identifikasieteken gedra word.\nAgter die gedenkmuseum is 'n boog aangebring waarop die woorde “Post tenebras lux” – wat “na die duisternis: lig” beteken, herinner aan die feit dat baie van die Hugenote as vlugtelinge in Suid-Afrika 'n heenkome gevind het.\nDie museum-anneks is geleë oorkant die straat en bevat verdere uitstallings, asook 'n aandenkingswinkel.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5773209",
+   "spec_id": "Q5773209",
+   "name": "Oom Samie se Winkel",
+   "name_af": "Oom Samie se winkel",
+   "type": "museum",
+   "loc": {
+    "lng": 18.85581,
+    "lat": -33.93954
+   },
+   "atlas": {
+    "card_text": "Oom Samie se Winkel is a tourist attraction and one of the oldest surviving shops in Stellenbosch, South Africa. It is a known general dealer in Dorp street and is famous for operating almost in exactly the same way as it did in the Victorian era. The store was established in 1904 by Samuel Hannes Volsteedt, who later became known as \"Oom Samie\", as a general dealer in Stellenbosch. The shop still sells traditional ingredients such as bokkoms, sour fig jam, honey, chest sugar, offal, sheepheads and Rooibos tea.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5773209",
+    "url": "https://www.wikidata.org/wiki/Q5773209",
+    "labels": {
+     "af": "Oom Samie se winkel",
+     "en": "Oom Samie se Winkel"
+    },
+    "description": "building in Stellenbosch, South Africa",
+    "instance_of": [
+     "shop",
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.939542,
+     "lng": 18.855808
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Stellenbosch Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Oom Samie se winkel 02 (3556639892).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Oom_Samie_se_winkel_02_%283556639892%29.jpg/960px-Oom_Samie_se_winkel_02_%283556639892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oom_Samie_se_winkel_02_(3556639892).jpg",
+     "credit": "michael clarke stuff",
+     "licence": "CC BY-SA 2.0",
+     "date": "2009-03-13 09:32",
+     "description": "Oom Samie se winkel 02"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oom Samie se Winkel",
+     "url": "https://en.wikipedia.org/wiki/Oom_Samie_se_Winkel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oom Samie se Winkel (Afrikaans for Uncle Samie's Shop) is a tourist attraction and one of the oldest surviving shops in Stellenbosch, South Africa. It is a known general dealer in Dorp street and is famous for operating almost in exactly the same way as it did in the Victorian era. The store was established in 1904 by Samuel Hannes (or Johannes) Volsteedt, who later became known as \"Oom Samie\", as a general dealer in Stellenbosch. The shop still sells traditional ingredients such as bokkoms, sour fig jam, honey, chest sugar, offal, sheepheads and Rooibos tea.",
+     "sections": {
+      "History": "The Volsteedt family bought the shop in 1904 for their son, Samuel Volsteedt, who was born in 1879. Samuel had a weak back and was therefore unsuited to do work on their farm. Samuel later began trading as SJ Volsteedt Algemene Handelaar and later became known as ''Oom Samie''.\nOom Samie operated the shop until his death in 1944 and was buried in the Stellenbosch Cemetery.\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Oom Samie se winkel",
+     "url": "https://af.wikipedia.org/wiki/Oom_Samie_se_winkel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oom Samie se winkel is 'n reisbestemming in die stad Stellenbosch in Suid-Afrika. Die winkel is in Dorpstraat geleë. Dit is feitlik onveranderd sedert die stigting daarvan as 'n landelike handelspos in 1904. Ruilhandel is vroeërjare algemeen hier bedryf. Tans dien dit as 'n werkende winkel sowel as 'n museum. Besoekers kan lekkernye, vrugte, groente, handgemaakte strooibesems en ander kuns en kunsvlyt hier koop en die oudhede bekyk.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6430729",
+   "spec_id": "Q6430729",
+   "name": "Koopmans-de Wet House",
+   "name_af": "Koopmans-de Wet-huis",
+   "type": "museum",
+   "loc": {
+    "lng": 18.42129,
+    "lat": -33.92094
+   },
+   "atlas": {
+    "card_text": "Koopmans-de Wet House is a former residence and current museum in Strand Street, Cape Town, South Africa. The house became part of the South African Museum in 1913 and was opened to the public on 10 March 1914. It was declared a National Monument under National Monuments Council legislation on 1 November 1940. It is the oldest house museum in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6430729",
+    "url": "https://www.wikidata.org/wiki/Q6430729",
+    "labels": {
+     "en": "Koopmans-de Wet House",
+     "af": "Koopmans-De Wet Huis"
+    },
+    "description": "house museum in Cape Town",
+    "instance_of": [
+     "historic house museum"
+    ],
+    "coordinates": {
+     "lat": -33.920941,
+     "lng": 18.421291
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q54111"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1914-03-10",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1940-11-01"
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Koopmans-de Wet House 2015.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Koopmans-de_Wet_House_2015.jpg/960px-Koopmans-de_Wet_House_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Koopmans-de_Wet_House_2015.jpg",
+     "credit": "Martinvl",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-11-02 10:24:59",
+     "description": "The Koopmans-de Wet House is a historic residence in Strand Street, Cape Town. It was originally built in 1701 and the current facade dates from about 1780. Marie Koopmans-de Wet (1834 - 1906), a prominent Capetownian gave her name to the house. The house became part of the South African Museum in 1"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Koopmans-de Wet House",
+     "url": "https://en.wikipedia.org/wiki/Koopmans-de_Wet_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Koopmans-de Wet House (locally  KOORP-munz də VET) is a former residence and current museum in Strand Street, Cape Town, South Africa. The house became part of the South African Museum in 1913 and was opened to the public on 10 March 1914. It was declared a National Monument under National Monuments Council legislation on 1 November 1940. It is the oldest house museum in South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Koopmans-de Wet-huis",
+     "url": "https://af.wikipedia.org/wiki/Koopmans-de_Wet-huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Koopmans-de Wet-huis is 'n nasionale gedenkwaardigheid en tuiste van 'n tak van die Iziko-museums in Strandstraat, Kaapstad.",
+     "sections": {}
+    }
+   }
+  }
+ ]
+}

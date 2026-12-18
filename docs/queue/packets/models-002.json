@@ -1,0 +1,1752 @@
+{
+ "batch": "models-002",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "site:site-bhisho-massacre-memorial",
+   "spec_id": "site-bhisho-massacre-memorial",
+   "name": "Bhisho Massacre Memorial",
+   "name_af": "Bhisho-slagtinggedenkteken",
+   "type": "memorial",
+   "date": "1997",
+   "loc": {
+    "lat": -32.8614,
+    "lng": 27.425325,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The memorial commemorates those killed in the 7 September 1992 Bhisho protest. Archbishop Desmond Tutu unveiled the original monument in 1997; an expanded memorial was opened on 7 September 2012. The pin denotes the adjacent memorial precinct, not the exact monument centre.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1997",
+      "note": null
+     },
+     {
+      "type": "opened",
+      "date": "2012-09-07",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-edinburgh-bhisho-memorial",
+      "title": "Bhisho Massacre Memorial",
+      "url": "https://www.sawarmemorials.ed.ac.uk/bhisho-massacre-memorial/"
+     },
+     {
+      "id": "src-baines-bhisho-memory",
+      "title": "The Politics of Remembering and Commemorating Atrocity in South Africa",
+      "url": "https://www.researchgate.net/publication/273291989_The_Politics_of_Remembering_and_Commemorating_Atrocity_in_South_Africa_The_Bhisho_Massacre_and_its_Aftermath_1992-2012"
+     },
+     {
+      "id": "src-artefacts-bhisho-contact-centre",
+      "title": "Bhisho Massacre Contact Centre (adjacent location)",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=16913"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-langa-massacre-memorial",
+   "spec_id": "site-langa-massacre-memorial",
+   "name": "Langa Massacre memorial, Kariega",
+   "name_af": "Langa-slagtinggedenkteken, Kariega",
+   "type": "memorial",
+   "date": "1986",
+   "loc": {
+    "lat": -33.81355,
+    "lng": 25.37322,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "A memorial tombstone to victims of the 21 March 1985 Langa massacre was unveiled at KwaNobuhle cemetery in 1986, damaged in 1987 and re-erected in 1994. The pin represents the cemetery, not a surveyed position of the tombstone. The separate Heroes Monument stands elsewhere.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1986",
+      "note": null
+     },
+     {
+      "type": "damaged",
+      "date": "1987-06",
+      "note": null
+     },
+     {
+      "type": "restored",
+      "date": "1994-03",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-nmbt-langa-memorial",
+      "title": "Langa Memorial",
+      "url": "https://www.nmbt.co.za/listing/langa_memorial.html"
+     },
+     {
+      "id": "src-osm-kwanobuhle-cemetery",
+      "title": "KwaNobuhle Cemetery location",
+      "url": "https://mapcarta.com/W162030085"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-sarah-baartman-centre",
+   "spec_id": "site-sarah-baartman-centre",
+   "name": "Sarah Baartman Centre of Remembrance, Hankey",
+   "name_af": "Sarah Baartman-herinneringsentrum, Hankey",
+   "type": "museum",
+   "date": "2014-08",
+   "loc": {
+    "lat": -33.83669,
+    "lng": 24.8875,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Construction began in August 2014 on a heritage centre dedicated to Sarah Baartman and Khoekhoe and San heritage. The design competition was announced in 2009. The building remained incomplete at the atlas's 2023 endpoint; a new contractor was appointed in 2026. The 2002 date refers to her burial, not the centre's opening.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "planned",
+      "date": "2009",
+      "note": null
+     },
+     {
+      "type": "construction",
+      "date": "2014-08",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-groundup-baartman-construction",
+      "title": "Broken promises: Sarah Baartman Centre",
+      "url": "https://groundup.org.za/article/broken-promises-sarah-baartman-centre-is-a-case-study-in-government-failure/"
+     },
+     {
+      "id": "src-gov-baartman-centre-2026",
+      "title": "New contractor for incomplete Sarah Baartman Centre",
+      "url": "https://www.gov.za/news/media-advisories/government-activities/minister-dean-macpherson-hands-over-sarah-baartman"
+     },
+     {
+      "id": "src-osm-baartman-centre",
+      "title": "Sarah Baartman Memorial Centre location",
+      "url": "https://mapcarta.com/N9468663224"
+     },
+     {
+      "id": "src-gov-baartman-design",
+      "title": "Competition for design of Sarah Baartman Centre",
+      "url": "https://www.gov.za/news/p-jordan-competition-design-sarah-baartman-centre-remembrance-09-mar-2009"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-sarah-baartman-grave",
+   "spec_id": "site-sarah-baartman-grave",
+   "name": "Sarah Baartman grave and memorial, Hankey",
+   "name_af": "Sarah Baartman-graf en gedenkteken, Hankey",
+   "type": "cemetery",
+   "date": "2002-08-09",
+   "loc": {
+    "lat": -33.837321,
+    "lng": 24.884903,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "After repatriation from France, Sarah Baartman's remains were buried at Hankey on National Women's Day, 9 August 2002. The grave memorial is distinct from the nearby remembrance centre begun in 2014.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "2002-08-09",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-unesco-baartman-memorial",
+      "title": "Saartjie Baartman Memorial",
+      "url": "https://www.cipdh.gob.ar/memorias-situadas/en/lugar-de-memoria/memorial-saartjie-baartman/"
+     },
+     {
+      "id": "src-ectour-baartman-grave",
+      "title": "Sarah Baartman burial site",
+      "url": "https://www.ectour.org.za/listing/sarah-baartman"
+     },
+     {
+      "id": "src-osm-baartman-grave",
+      "title": "Sarah Baartman Memorial location",
+      "url": "https://mapcarta.com/N2144703309"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-desmond-tutu-memorial-east-london",
+   "spec_id": "site-desmond-tutu-memorial-east-london",
+   "name": "Former Desmond Tutu memorial, East London",
+   "name_af": "Voormalige Desmond Tutu-gedenkteken, Oos-Londen",
+   "type": "statue",
+   "date": "2008-06-23",
+   "loc": {
+    "lat": -33.014561,
+    "lng": 27.903939,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Anton Momberg's sculpture outside City Hall commemorated Tutu's role in the Truth and Reconciliation Commission. Contemporary reporting confirms the statue existed by June 2008 and was vandalised; by April 2022 only its stand remained. The pin denotes the historic City Hall precinct. A 2013 unveiling is inconsistent with the earlier record.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2008-06-23",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     },
+     {
+      "type": "removed",
+      "date": "2022-04-30",
+      "note": "By this date only the stand remained; precise removal date unknown."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-saha-tutu-memorial",
+      "title": "Archbishop Desmond Tutu memorial",
+      "url": "https://sthp.saha.org.za/memorial/archbishop_desmond_tutu.htm"
+     },
+     {
+      "id": "src-iol-tutu-vandalism-2008",
+      "title": "Tutu desecrated",
+      "url": "https://iol.co.za/news/south-africa/2008-06-23-tutu-desecrated/"
+     },
+     {
+      "id": "src-dispatch-tutu-remains-2022",
+      "title": "Steve Biko statue in front of EL City Hall vandalised",
+      "url": "https://www.dailydispatch.co.za/news/2022-04-30-steve-biko-statue-in-front-of-el-city-hall-vandalised/"
+     },
+     {
+      "id": "src-artefacts-monument-13592",
+      "title": "Steve Biko statue, East London — Artefacts.co.za",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=13592"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-kerkenberg-retief-memorial",
+   "spec_id": "site-kerkenberg-retief-memorial",
+   "name": "Retiefklip centenary memorial, Kerkenberg",
+   "name_af": "Retiefklip-eeufeesgedenkteken, Kerkenberg",
+   "type": "memorial",
+   "date": "1938-11-09",
+   "loc": {
+    "lat": -28.505278,
+    "lng": 29.109444,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The 1938 symbolic trek left a cairn and commemorative stone at Retiefklip, where Debora Retief inscribed her father's name and date in 1837. The map position is the historic rock rather than a surveyed position of the cairn.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938-11-09",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-up-1938-centenary-monuments",
+      "title": "Monumente en gedenktekens opgerig (catalogue of 1938 commemorative sites)",
+      "url": "https://repository.up.ac.za/bitstream/handle/2263/29552/dissertation.pdf?sequence=1#page=178"
+     },
+     {
+      "id": "src-heritage-foundation-kerkenberg",
+      "title": "Heritage sites: Kerkenberg",
+      "url": "https://es.org.za/en/sites/"
+     },
+     {
+      "id": "src-wikidata-retief-rock",
+      "title": "Retief Rock location",
+      "url": "https://www.wikidata.org/wiki/Q76503403"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-mt-steyn-statue",
+   "spec_id": "site-mt-steyn-statue",
+   "name": "President M.T. Steyn statue, Bloemfontein",
+   "name_af": "President M.T. Steyn-standbeeld, Bloemfontein",
+   "type": "statue",
+   "date": "1929-09-28",
+   "loc": {
+    "lat": -29.141603,
+    "lng": 26.208357,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Anton van Wouw's statue was unveiled at the University of the Free State on 28 September 1929. It was dismantled on 27 June 2020 after consultation and relocated to the War Museum grounds during 2020. The pin represents the museum precinct, not the original university site or a surveyed sculpture position.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1929-09-28",
+      "note": null
+     },
+     {
+      "type": "removed",
+      "date": "2020-06-27",
+      "note": null
+     },
+     {
+      "type": "restored",
+      "date": "2020-12",
+      "note": "Museum confirms relocation during 2020; December is an end-of-year display approximation, not an exact installation date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-nationalmuseum-steyn-statue",
+      "title": "Burning heritage issues: the removal of the President Steyn statue",
+      "url": "https://nationalmuseumpublications.co.za/burning-heritage-issues-the-removal-of-the-president-steyn-statue/"
+     },
+     {
+      "id": "src-ufs-steyn-removal",
+      "title": "The two ends of the SA statue debate",
+      "url": "https://www.ufs.ac.za/templates/news-archive/campus-news/2020/july/the-two-ends-of-the-sa-statue-debate-the-cleaning-of-painful-reminders-of-past-atrocities-vs-the-juxtaposition-model?NewsItemID=1208"
+     },
+     {
+      "id": "src-war-museum-steyn-relocation",
+      "title": "Reconciliation Month: Transformation of a Museum",
+      "url": "https://www.wmbr.org.za/online-exhibitions/reconciliation-month-transformation-of-a-museum/"
+     },
+     {
+      "id": "src-academic-steyn-relocation",
+      "title": "Rescripting contested monuments",
+      "url": "https://link.springer.com/article/10.1186/s43238-024-00161-0"
+     },
+     {
+      "id": "src-dm-steyn-unveiling",
+      "title": "As statues fall globally, the UFS chose a different path",
+      "url": "https://www.dailymaverick.co.za/article/2020-07-09-as-statues-fall-globally-the-university-of-the-free-state-chose-a-different-path/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-magersfontein-burgher-memorial",
+   "spec_id": "site-magersfontein-burgher-memorial",
+   "name": "Magersfontein Burgher Monument",
+   "name_af": "Magersfontein-burgermonument",
+   "type": "memorial",
+   "date": "1969",
+   "loc": {
+    "lat": -28.953589,
+    "lng": 24.734161,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The pyramid-shaped monument designed by Bosman and Smal was unveiled in 1969. The site contains burials from the war and subsequent reinterments, including an earlier memorial beneath the apex. It is a separate memorial from the 1908 Scandinavian Corps monument.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1969",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-samh-magersfontein-burgher",
+      "title": "Count de Villebois-Mareuil and Magersfontein Burgher Monument information board",
+      "url": "https://samilitaryhistory.org/memorial/mareuil.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-jh-brand-statue",
+   "spec_id": "site-jh-brand-statue",
+   "name": "President J.H. Brand statue, Bloemfontein",
+   "name_af": "President J.H. Brand-standbeeld, Bloemfontein",
+   "type": "statue",
+   "date": "1893-07-05",
+   "loc": {
+    "lat": -29.116594,
+    "lng": 26.216119,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The bronze statue of the former Orange Free State president was unveiled on 5 July 1893. It was moved back within the government-building grounds in 1915 to accommodate tram lines. The pin identifies the historic government-building precinct, not a surveyed statue centre.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1893-07-05",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-ufs-brand-statue-dissertation",
+      "title": "Historical development of the Fourth Raadsaal, pp. 61–62",
+      "url": "https://scholar.ufs.ac.za/server/api/core/bitstreams/559085ef-e77d-4010-ba4a-4ad7d07a9dc6/content"
+     },
+     {
+      "id": "src-artefacts-third-raadsaal",
+      "title": "Government buildings, Third Raadzaal",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=6943"
+     },
+     {
+      "id": "src-loc-brand-statue-archive",
+      "title": "Statue of the late President Brand, in front of the government house",
+      "url": "https://www.loc.gov/item/2021645986/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-louis-botha-equestrian-pretoria",
+   "spec_id": "site-louis-botha-equestrian-pretoria",
+   "name": "Louis Botha equestrian statue, Union Buildings",
+   "name_af": "Louis Botha-ruiterstandbeeld, Uniegebou",
+   "type": "statue",
+   "date": "1946",
+   "loc": {
+    "lat": -25.7442,
+    "lng": 28.211,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Coert Steynberg's equestrian sculpture of the first prime minister of the Union of South Africa. Distinct from the Cape Town memorial and the Union Buildings themselves.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1946",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-wikidata-louis-botha-equestrian",
+      "title": "Louis Botha equestrian statue, Union Buildings — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20972971"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-hertzog-statue-union-buildings",
+   "spec_id": "site-hertzog-statue-union-buildings",
+   "name": "J.B.M. Hertzog statue, Union Buildings",
+   "name_af": "J.B.M. Hertzog-standbeeld, Uniegebou",
+   "type": "statue",
+   "date": "1977",
+   "loc": {
+    "lat": -25.742561,
+    "lng": 28.212419,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Coert Steynberg's statue commemorates the former prime minister. It was relocated within the Union Buildings grounds in 2013 to accommodate the Nelson Mandela statue. Coordinates refer to the relocated monument.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1977",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-commons-hertzog-union-statue",
+      "title": "J.B.M. Hertzog statue, Union Buildings — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category%3AJBM_Hertzog_statue%2C_Union_Buildings"
+     },
+     {
+      "id": "src-presidency-hertzog-relocation",
+      "title": "J.B.M. Hertzog statue, Union Buildings — The Presidency",
+      "url": "https://thepresidency.gov.za/node/5782"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-or-tambo-airport-arrivals-statue",
+   "spec_id": "site-or-tambo-airport-arrivals-statue",
+   "name": "O.R. Tambo statue, international arrivals",
+   "name_af": "O.R. Tambo-standbeeld, internasionale aankomste",
+   "type": "statue",
+   "date": "2017-10-19",
+   "loc": {
+    "lat": -26.136,
+    "lng": 28.241,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "A 2.5-metre bronze statue of Oliver Tambo unveiled by President Jacob Zuma in the international arrivals hall on 19 October 2017. This is the indoor sculpture, not the later outdoor statue or the airport itself. The pin marks the airport precinct, not a surveyed indoor position.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "2017-10-19",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-gov-or-tambo-arrivals-2017",
+      "title": "Unveiling of OR Tambo Statue",
+      "url": "https://www.gov.za/news/speeches/president-jacob-zuma-unveiling-or-tambo-statue-bust-and-renaming-of-air-traffic-and"
+     },
+     {
+      "id": "src-sanews-or-tambo-arrivals",
+      "title": "OR Tambo statue greets international visitors",
+      "url": "https://www.sanews.gov.za/south-africa/or-tambo-statue-greets-international-visitors"
+     },
+     {
+      "id": "src-saho-or-tambo-airport-location",
+      "title": "O.R. Tambo International Airport, Johannesburg",
+      "url": "https://sahistory.org.za/place/or-tambo-international-airport-johannesburg"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-paul-kruger-statue-krugersdorp",
+   "spec_id": "site-paul-kruger-statue-krugersdorp",
+   "name": "Paul Kruger statue, Krugersdorp",
+   "name_af": "Paul Kruger-standbeeld, Krugersdorp",
+   "type": "statue",
+   "date": "1962",
+   "loc": {
+    "lat": -26.091667,
+    "lng": 27.778333,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Laurika Postma's statue beside Begin Street is separate from the Paardekraal obelisk. Jan de Klerk laid the pedestal cornerstone on 10 December 1961 and C.R. Swart unveiled the sculpture the following year. The coordinate is from a geotagged photograph, not a survey.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1961-12-10",
+      "note": "Pedestal cornerstone laid."
+     },
+     {
+      "type": "unveiled",
+      "date": "1962",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-commons-krugersdorp-kruger-statue",
+      "title": "Paul Kruger statue, Krugersdorp (photograph and inscription notes)",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_Kruger-standbeeld,_Krugersdorp.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-andries-pretorius-equestrian-pretoria",
+   "spec_id": "site-andries-pretorius-equestrian-pretoria",
+   "name": "Andries Pretorius equestrian statue, Pretoria",
+   "name_af": "Andries Pretorius-ruiterstandbeeld, Pretoria",
+   "type": "statue",
+   "date": "1955-10-21",
+   "loc": {
+    "lat": -25.7531,
+    "lng": 28.18826,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Coert Steynberg created the equestrian bronze for Pretoria's centenary. It was unveiled on 21 October 1955 and forms part of the Pretorius Square commemorative ensemble with the distinct statue of his son.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1955-10-21",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-fak-andries-pretorius-statues",
+      "title": "Andries Pretorius standbeelde",
+      "url": "https://afrikanergeskiedenis.co.za/andries-pretorius-standbeelde/"
+     },
+     {
+      "id": "src-tshwane-heritage-statues",
+      "title": "Heritage Site Listing",
+      "url": "https://www.tshwane.gov.za/?page_id=4840"
+     },
+     {
+      "id": "src-osm-andries-pretorius-pretoria",
+      "title": "Andries Pretorius Statue",
+      "url": "https://mapcarta.com/N4322840905"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-mw-pretorius-statue",
+   "spec_id": "site-mw-pretorius-statue",
+   "name": "Marthinus Wessel Pretorius statue, Pretoria",
+   "name_af": "Marthinus Wessel Pretorius-standbeeld, Pretoria",
+   "type": "statue",
+   "date": "1955-10-21",
+   "loc": {
+    "lat": -25.75306,
+    "lng": 28.18722,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Coert Steynberg's standing bronze commemorates Pretoria's founder and former republican president. A contemporary 1955 report dates the unveiling of both Pretorius statues to 21 October; a later account gives 22 October. The son and father's equestrian statue are separate artworks in one commemorative ensemble. The pin represents the City Hall precinct; the exact position of the individual sculpture is not verified.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1955-10-21",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-neerlandia-pretoria-centenary-1955",
+      "title": "Pretoria Honderd Jaar, 1955",
+      "url": "https://www.dbnl.org/tekst/_nee003195501_01/_nee003195501_01_0114.php"
+     },
+     {
+      "id": "src-wiki-mw-pretorius-statue",
+      "title": "Statue de Marthinus Wessel Pretorius",
+      "url": "https://fr.wikipedia.org/wiki/Statue_de_Marthinus_Wessel_Pretorius"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-strijdom-bust-krugersdorp",
+   "spec_id": "site-strijdom-bust-krugersdorp",
+   "name": "J.G. Strijdom bust, Krugersdorp",
+   "name_af": "J.G. Strijdom-borsbeeld, Krugersdorp",
+   "type": "statue",
+   "date": "2012-12-16",
+   "loc": {
+    "lat": -26.091944,
+    "lng": 27.778056,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "J.H. Labuscagne's bust of the former prime minister stands beside Begin Street, opposite the Kruger statue. The dated photograph establishes its presence by December 2012; the claimed 1966 unveiling is not confirmed. Its inscription reflects republican commemoration, while Strijdom's government entrenched apartheid.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2012-12-16",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-commons-strijdom-bust",
+      "title": "JG Strijdom-beeld, Krugersdorp, photograph and camera location",
+      "url": "https://commons.wikimedia.org/wiki/File:JG_Strijdom-beeld,_Krugersdorp.jpg"
+     },
+     {
+      "id": "src-commons-strijdom-inscription",
+      "title": "JG Strijdom-beeld, voetstuk, inscription photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:JG_Strijdom-beeld,_voetstuk,_Krugersdorp.jpg"
+     },
+     {
+      "id": "src-krugersdorp-bust-2015",
+      "title": "Paul Kruger statue vandalism",
+      "url": "https://www.citizen.co.za/krugersdorp-news/news-headlines/2015/07/02/paul-kruger-statue-vandalism-a-piece-of-art/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-bronkhorstspruit-memorials",
+   "spec_id": "site-bronkhorstspruit-memorials",
+   "name": "Bronkhorstspruit battlefield memorials",
+   "name_af": "Bronkhorstspruit-slagveldgedenktekens",
+   "type": "memorial",
+   "date": "1961-04-23",
+   "loc": {
+    "lat": -25.84028,
+    "lng": 28.74194,
+    "precision": "region"
+   },
+   "atlas": {
+    "summary": "A memorial ensemble commemorates the 1880 battle and includes British and Boer memorials on opposite sides of the R25. The heritage survey transcribes the British cemetery dedication dated 23 April 1961. This is a documented dedication, not evidence that the whole ensemble dates to 1906. The pin is at the mapped battlefield vicinity, not either individual monument.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "1961-04-23",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-sahris-bronkhorstspruit-survey",
+      "title": "Cultural resources survey, Bronkhorstspruit cemetery inscription",
+      "url": "https://sahris-bucket.s3.af-south-1.amazonaws.com/web%20folders/live%20site/media/heritage-reports/docs/2023-10/9-2-286-0001-20070301-NCHM_0.pdf"
+     },
+     {
+      "id": "src-samh-bronkhorstspruit-cemetery",
+      "title": "Bronkhorstspruit Cemetery",
+      "url": "https://www.samilitaryhistory.org/memorial/bronkhorst.html"
+     },
+     {
+      "id": "src-wildebeest-bronkhorstspruit-memorials",
+      "title": "Battle of Bronkhorstspruit, memorial photographs",
+      "url": "https://thewildebeest.co.za/06314-battle-of-bronkhorstspruit.php"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-danie-theron-sculpture-schanskop",
+   "spec_id": "site-danie-theron-sculpture-schanskop",
+   "name": "Danie Theron statue, Fort Schanskop",
+   "name_af": "Danie Theron-standbeeld, Fort Schanskop",
+   "type": "statue",
+   "date": "2002-03-06",
+   "loc": {
+    "lat": -25.77745,
+    "lng": 28.18413,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Charl Engela's full-figure bronze was unveiled at the Kimberley combat school on 1 November 1969. It was moved to Fort Schanskop in late 2001 and commemorated there on 6 March 2002 by Nelson Mandela. One POI marks the new site from 2002; the reported 1968 bust has not been independently identified. Distinct from the 1950 Gatsrand memorial.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2002-03-06",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-fak-danie-theron-statue-1969",
+      "title": "Danie Theron monument, Gatsrand (Afrikanerbakens, 1989)",
+      "url": "https://afrikanergeskiedenis.co.za/danie-theron-monument-gatsrand/"
+     },
+     {
+      "id": "src-iol-theron-mandela-2002",
+      "title": "Mandela pays tribute to Boer freedom fighter",
+      "url": "https://iol.co.za/news/politics/2002-03-06-mandela-pays-tribute-to-boer-freedom-fighter/"
+     },
+     {
+      "id": "src-osm-theron-schanskop",
+      "title": "Danie Theron statue coordinates",
+      "url": "https://mapcarta.com/N345703017"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-tf-burgers-statue-pretoria",
+   "spec_id": "site-tf-burgers-statue-pretoria",
+   "name": "President T.F. Burgers statue, Pretoria",
+   "name_af": "President T.F. Burgers-standbeeld, Pretoria",
+   "type": "statue",
+   "date": "1953",
+   "loc": {
+    "lat": -25.754106,
+    "lng": 28.191831,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "M.K. Kottler's life-size bronze stands in Burgers Park, Pretoria. Afrikanerbakens dates its unveiling to 1953; the Heritage Portal gives erection in 1954. The pin is the park precinct; the claimed 1955 Burgersdorp statue is not established.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1953",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-fak-burgers-statue",
+      "title": "TF Burgers-standbeeld, Pretoria",
+      "url": "https://afrikanergeskiedenis.co.za/tf-burgers-standbeeld-pretoria/"
+     },
+     {
+      "id": "src-heritageportal-burgers-park",
+      "title": "Burgers Park — A Victorian Heritage",
+      "url": "https://www.theheritageportal.co.za/article/burgers-park-victorian-heritage-portrayed-picture-postcards-more-century-ago"
+     },
+     {
+      "id": "src-artefacts-burgers-park-coordinate",
+      "title": "Scottish War Memorial, Burgers' Park (park precinct location)",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=3833"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-doornbult-concentration-camp-cemetery",
+   "spec_id": "site-doornbult-concentration-camp-cemetery",
+   "name": "Doornbult (Orange River Station) concentration camp cemetery",
+   "name_af": "Doornbult (Oranjerivierstasie)-konsentrasiekampbegraafplaas",
+   "type": "cemetery",
+   "date": "1901",
+   "loc": {
+    "lat": -29.671103,
+    "lng": 24.205942,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The burial ground associated with the Orange River Station concentration camp on Doornbult farm near Hopetown. The camp operated from 1901 to 1902. This is a documented cemetery location, not evidence of a separate monument in Lichtenburg or an erection in 1938.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1901",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-fak-doornbult-camp",
+      "title": "Oranjerivierstasie-konsentrasiekamp",
+      "url": "https://afrikanergeskiedenis.co.za/oranjerivierstasie-konsentrasiekamp-2/"
+     },
+     {
+      "id": "src-bvb-doornbult-cemetery",
+      "title": "Doornbult – Orange River Station cemetery",
+      "url": "https://boervolkerfenisbewaring.co.za/en/doornbult-orange-river-station/"
+     },
+     {
+      "id": "src-uct-doornbult-camp",
+      "title": "Doornbult farm record",
+      "url": "https://www2.lib.uct.ac.za/mss/bccd/Farm/20660/Doornbult/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-piet-retief-statue-pmb",
+   "spec_id": "site-piet-retief-statue-pmb",
+   "name": "Piet Retief statue, Pietermaritzburg",
+   "name_af": "Piet Retief-standbeeld, Pietermaritzburg",
+   "type": "statue",
+   "date": "1962-04-06",
+   "loc": {
+    "lat": -29.599081,
+    "lng": 30.382249,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Coert Steynberg's bronze of Piet Retief was unveiled by Mabel Jansen on 6 April 1962 in the Voortrekker Museum complex. The pin is the museum precinct; exact statue coordinates have not been established.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1962-04-06",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-fak-piet-retief-statue-pmb",
+      "title": "Piet Retief-standbeeld, Geloftekerk, Pietermaritzburg",
+      "url": "https://afrikanergeskiedenis.co.za/piet-retief-standbeeld-geloftekerk-pietermaritzburg/"
+     },
+     {
+      "id": "src-narssa-piet-retief-statue-pmb",
+      "title": "Piet Retief statue, Voortrekker Memorial Church",
+      "url": "https://www.nationalarchives.gov.za/node/8464182"
+     },
+     {
+      "id": "src-artefacts-geloftekerk-11917",
+      "title": "Voortrekker Museum / Church of the Vow",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=11917"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-gerrit-maritz-statue-pmb",
+   "spec_id": "site-gerrit-maritz-statue-pmb",
+   "name": "Gerrit Maritz statue, Pietermaritzburg",
+   "name_af": "Gerrit Maritz-standbeeld, Pietermaritzburg",
+   "type": "statue",
+   "date": "1970-12-16",
+   "loc": {
+    "lat": -29.599081,
+    "lng": 30.382249,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Jo Roos's bronze statue of Gerrit Maritz was unveiled on 16 December 1970 at the Voortrekker church complex. It is a distinct artwork from the Piet Retief statue. The pin marks the shared precinct pending exact individual coordinates.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1970-12-16",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-rekord-maritz-statue",
+      "title": "Retief en Maritz skiet wortel in dié historiese Trekroetetuin",
+      "url": "https://www.citizen.co.za/rekord/news-headlines/local-news/2022/11/15/retief-en-maritz-skiet-wortel-in-di-historiese-trekroetetuin/"
+     },
+     {
+      "id": "src-artefacts-geloftekerk-11917",
+      "title": "Voortrekker Museum / Church of the Vow",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=11917"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-albert-luthuli-statue-kwadukuza",
+   "spec_id": "site-albert-luthuli-statue-kwadukuza",
+   "name": "Nkosi Albert Luthuli statue, KwaDukuza",
+   "name_af": "Nkosi Albert Luthuli-standbeeld, KwaDukuza",
+   "type": "statue",
+   "date": "2004",
+   "loc": {
+    "lat": -29.338362,
+    "lng": 31.290665,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The public statue of the Nobel Peace Prize laureate and ANC president was installed at the municipal grounds as part of the 2004 legacy project. Distinct from his house museum in Groutville. Coordinates represent the municipal precinct, not the surveyed sculpture position.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "2004",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-dsac-luthuli-statue",
+      "title": "Citation of honour for Chief Albert Luthuli",
+      "url": "https://www.dsac.gov.za/MinisterGoodenoughKodwa%E2%80%99sspeechattheHRC%E2%80%99ScitationofhonourforlateChiefAlbertLuthuli"
+     },
+     {
+      "id": "src-luthuli-legacy-unveiling",
+      "title": "President Mbeki at the Luthuli Legacy Project, 21 August 2004",
+      "url": "https://www.polity.org.za/article/mbeki-unveiling-of-luthuli-legacy-project-21082004-2004-08-21"
+     },
+     {
+      "id": "src-luthuli-museum-statue-directions",
+      "title": "Directions to the statue",
+      "url": "https://luthulimuseum.org.za/contact_luthuli_museum/"
+     },
+     {
+      "id": "src-osm-kwadukuza-townhall",
+      "title": "KwaDukuza Town Hall location",
+      "url": "https://mapcarta.com/W168965709"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-wagon-hill-burgher-memorial",
+   "spec_id": "site-wagon-hill-burgher-memorial",
+   "name": "Wagon Hill Burgher Memorial, Ladysmith",
+   "name_af": "Platrand-burgergedenkteken, Ladysmith",
+   "type": "memorial",
+   "date": "1979-10-10",
+   "loc": {
+    "lat": -28.583889,
+    "lng": 29.767778,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The memorial on Platrand commemorates Boer burghers who died in the Natal campaigns of the South African War. The Military History Society's contemporary newsletter records the dedication on 10 October 1979. It is separate from the battlefield's other monuments and cemeteries.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1979-10-10",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-samh-wagon-hill-1979",
+      "title": "November 1979 newsletter",
+      "url": "https://samilitaryhistory.org/79/79novnl.html"
+     },
+     {
+      "id": "src-commons-wagon-hill-photo",
+      "title": "Wagon Hill Burgher Memorial photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Wagon_Hill-Burgher_Memorial-004.jpg"
+     },
+     {
+      "id": "src-wiki-kwazulu-heritage-sites",
+      "title": "List of heritage sites in KwaZulu-Natal",
+      "url": "https://en.wikipedia.org/wiki/List_of_heritage_sites_in_KwaZulu-Natal"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-petrus-lafras-uys-monument-utrecht",
+   "spec_id": "site-petrus-lafras-uys-monument-utrecht",
+   "name": "Petrus Lafras Uys Monument, Utrecht",
+   "name_af": "Petrus Lafras Uys-monument, Utrecht",
+   "type": "memorial",
+   "date": "1883",
+   "loc": {
+    "lat": -27.655017,
+    "lng": 30.3198,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The obelisk commemorates Petrus Lafras Uys (1827–1879), son of the Voortrekker Piet Uys, who died during the Anglo-Zulu War. Contributions by burghers and soldiers funded the 1883 memorial. This is not a 1938 monument jointly dedicated to Piet and Dirkie Uys; the provincial register records the Utrecht heritage site.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1883",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-amafa-heritage-schedule-2018",
+      "title": "KwaZulu-Natal Amafa and Research Institute Act, 2018, heritage schedule",
+      "url": "https://lawlibrary.org.za/akn/za-kzn/act/2018/5/eng@2018-12-14"
+     },
+     {
+      "id": "src-samh-utrecht-uys-1883",
+      "title": "Utrecht District and the Anglo-Zulu War, 1879",
+      "url": "https://www.samilitaryhistory.org/vol133hj.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-danskraal-centenary-cairn",
+   "spec_id": "site-danskraal-centenary-cairn",
+   "name": "Danskraal Voortrekker Centenary Cairn",
+   "name_af": "Danskraal Voortrekker-eeufeesklipstapel",
+   "type": "memorial",
+   "date": "1938-12-07",
+   "loc": {
+    "lat": -28.537,
+    "lng": 29.795,
+    "precision": "region"
+   },
+   "atlas": {
+    "summary": "The regional inventory dates the cemented stone cairn to the visit of the Natal symbolic trek on 7 December 1938. The pin indicates the historical Danskraal area north-east of Ladysmith, not a surveyed cairn location. Accounts differ over the exact location where the vow was taken in 1838.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938-12-07",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-wiki-danskraal-location",
+      "title": "Danskraal historical locality coordinates",
+      "url": "https://en.wikipedia.org/wiki/Danskraal"
+     },
+     {
+      "id": "src-narssa-danskraal-vow",
+      "title": "Danskraal Geloftemonumentkommissie records",
+      "url": "https://www.nationalarchives.gov.za/search-the-collections/repository/2760/repository/2791/register/National%20Registers%20of%20Manuscripts%20and%20Photographs%20%28NAREM%20and%20NAREF%29%20National%20Archives%27%20cartographic%20and%20library%20material%2C%20microfilms%20and%20copies-362?field_end_date_date=&field_start_date_date=&items_per_page=10&page=190&search_api_views_fulltext=&search_api_views_fulltext_op=AND"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-saailaer-maritz-monument",
+   "spec_id": "site-saailaer-maritz-monument",
+   "name": "Saailaer Maritz Monument, Estcourt district",
+   "name_af": "Saailaer-Maritzmonument, Estcourt-distrik",
+   "type": "memorial",
+   "date": "1938-11-15",
+   "loc": {
+    "lat": -29.008117,
+    "lng": 29.887783,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The granite obelisk on farm Zaay Lager commemorates Gerrit Maritz's Voortrekker camp. It was unveiled during the centenary wagon visit on 15 November 1938. The heritage register places Saailaer near Estcourt, not Harrismith; coordinates identify the registered site.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1938-11-15",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-amafa-heritage-schedule-2018",
+      "title": "KwaZulu-Natal Amafa and Research Institute Act, 2018, heritage schedule",
+      "url": "https://lawlibrary.org.za/akn/za-kzn/act/2018/5/eng@2018-12-14"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-majuba-boer-monument",
+   "spec_id": "site-majuba-boer-monument",
+   "name": "Majuba Hill Boer Memorial",
+   "name_af": "Majubaheuwel-Boeregedenkteken",
+   "type": "memorial",
+   "date": "1989",
+   "loc": {
+    "lat": -27.4616,
+    "lng": 29.8613,
+    "precision": "region"
+   },
+   "atlas": {
+    "summary": "The 1989 Afrikanerbakens account documents a Boer memorial on the summit commemorating those who died on the republican side in 1881. The exact erection date and position on the summit remain unverified; the marker represents the battlefield vicinity. The supplied 1903 date is not established.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "1989",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-fak-majuba-1989",
+      "title": "Majuba, Volksrust (Afrikanerbakens, 1989)",
+      "url": "https://afrikanergeskiedenis.co.za/majuba-volksrust/"
+     },
+     {
+      "id": "src-wiki-majuba-battle-location",
+      "title": "Battle of Majuba Hill, battlefield coordinates",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Majuba_Hill"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-oneils-cottage",
+   "spec_id": "site-oneils-cottage",
+   "name": "O'Neil's Cottage, Newcastle district",
+   "name_af": "O'Neil se huisie, Newcastle-distrik",
+   "type": "other",
+   "date": "1881-03",
+   "loc": {
+    "lat": -27.500278,
+    "lng": 29.856667,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The historic farmhouse served as a hospital and venue for negotiations in March 1881 following the Battle of Majuba. Its heritage listing is for the cottage itself; a separate 1938 peace-treaty monument has not been verified. The marker represents the surviving heritage building and the documented historical use.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "1881-03",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-amafa-heritage-schedule-2018",
+      "title": "KwaZulu-Natal Amafa and Research Institute Act, 2018, heritage schedule",
+      "url": "https://lawlibrary.org.za/akn/za-kzn/act/2018/5/eng@2018-12-14"
+     },
+     {
+      "id": "src-commons-oneil-cottage-location",
+      "title": "O'Neil's Cottage, heritage photograph and object coordinates",
+      "url": "https://commons.wikimedia.org/wiki/File:9_2_429_0001-O%27Neil%27s_Cottage-Newcastle-s.jpg"
+     },
+     {
+      "id": "src-samh-oneil-restoration",
+      "title": "June 2013 newsletter: restoration of O'Neil's Cottage",
+      "url": "https://www.samilitaryhistory.org/13/d13junne.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-louis-botha-birthplace-cairn",
+   "spec_id": "site-louis-botha-birthplace-cairn",
+   "name": "Louis Botha birthplace memorial, Greytown district",
+   "name_af": "Louis Botha-geboorteplekgedenkteken, Greytown-distrik",
+   "type": "memorial",
+   "date": "1938",
+   "loc": {
+    "lat": -29.088889,
+    "lng": 30.605556,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "A cairn marks the birthplace of Louis Botha south of Greytown. The regional catalogue dates its unveiling to the 1938 symbolic trek; the site was proclaimed a national monument on 30 August 1939. A separate 1932 bust has not been established.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1938",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-amafa-heritage-schedule-2018",
+      "title": "KwaZulu-Natal Amafa and Research Institute Act, 2018, heritage schedule",
+      "url": "https://lawlibrary.org.za/akn/za-kzn/act/2018/5/eng@2018-12-14"
+     },
+     {
+      "id": "src-greytown-botha-cairn",
+      "title": "Greytown tourism — birthplace cairn",
+      "url": "https://greytown.co.za/sights.htm"
+     },
+     {
+      "id": "src-wiki-kzn-heritage-list",
+      "title": "List of heritage sites in KwaZulu-Natal, birthplace of Louis Botha",
+      "url": "https://en.wikipedia.org/wiki/List_of_heritage_sites_in_KwaZulu-Natal"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-paul-kruger-statue-rustenburg",
+   "spec_id": "site-paul-kruger-statue-rustenburg",
+   "name": "Paul Kruger in exile statue, Rustenburg",
+   "name_af": "Paul Kruger in ballingskap-standbeeld, Rustenburg",
+   "type": "statue",
+   "date": "1921",
+   "loc": {
+    "lat": -25.672025,
+    "lng": 27.244644,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Jean Georges Achard's bronze portrait depicts Kruger in exile. It was inaugurated in 1921 and stands at the Rustenburg town hall, which was rebuilt after a fire in 1931. The pin marks the town hall frontage.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1921",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-kruger-rustenburg-academic",
+      "title": "The Boer Republics, France, and the South African War",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9789048563869-008/html"
+     },
+     {
+      "id": "src-artefacts-rustenburg-town-hall",
+      "title": "Town Hall - Second, Rustenburg",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=6434"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-koos-de-la-rey-equestrian",
+   "spec_id": "site-koos-de-la-rey-equestrian",
+   "name": "General Koos de la Rey equestrian statue, Lichtenburg",
+   "name_af": "Generaal Koos de la Rey-ruiterstandbeeld, Lichtenburg",
+   "type": "statue",
+   "date": "1965",
+   "loc": {
+    "lat": -26.149762,
+    "lng": 26.159294,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The equestrian statue outside Lichtenburg town hall was unveiled in 1965. It is separate from the general's grave and its bust. Location is based on a geotagged photograph, not a surveyed monument centre.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1965",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-academic-delarey-equestrian",
+      "title": "De La Rey rides (yet) again",
+      "url": "https://www.academia.edu/926803/De_La_Rey_rides_yet_again_Afrikaner_identity_politics_and_nostalgia_in_post_apartheid_South_Africa"
+     },
+     {
+      "id": "src-commons-delarey-equestrian-location",
+      "title": "Equestrian statue photograph and camera coordinates",
+      "url": "https://commons.wikimedia.org/wiki/File:Gen_De_Le_Rey_sitting_on_his_horse,_b.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-queen-victoria-statue-cape-town",
+   "spec_id": "site-queen-victoria-statue-cape-town",
+   "name": "Queen Victoria statue, Parliament, Cape Town",
+   "name_af": "Koningin Victoria-standbeeld, Parlement, Kaapstad",
+   "type": "statue",
+   "date": "1890-01-21",
+   "loc": {
+    "lat": -33.925394,
+    "lng": 18.420158,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Thomas Brock's statue was unveiled by Lord Loch to commemorate Victoria's Golden Jubilee, in the Parliament garden.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1890-01-21",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-queen-victoria-cape-town-commons",
+      "title": "Queen Victoria statue, Parliament, Cape Town — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category%3AStatue_of_Queen_Victoria%2C_Cape_Town"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-rhodes-statue-uct",
+   "spec_id": "site-rhodes-statue-uct",
+   "name": "Former Cecil Rhodes statue, UCT",
+   "name_af": "Voormalige Cecil Rhodes-standbeeld, UK",
+   "type": "statue",
+   "date": "1934",
+   "loc": {
+    "lat": -33.957928,
+    "lng": 18.462442,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Marion Walgate's bronze statue was erected in 1934 and moved to the upper campus in the early 1960s. It was removed on 9 April 2015 following Rhodes Must Fall protests. The marker identifies its last public location, not its current storage location.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1934",
+      "note": null
+     },
+     {
+      "type": "removed",
+      "date": "2015-04-09",
+      "note": null
+     }
+    ],
+    "status_today": {
+     "state": "gone",
+     "note": "Removed from its public location in 2015.",
+     "note_af": "In 2015 van sy openbare ligging verwyder.",
+     "src": [
+      "src-uct-rhodes-removal-application",
+      "src-uct-rhodes-statue-location",
+      "src-saho-uct-rhodes-removed"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-uct-rhodes-removal-application",
+      "title": "Former Cecil Rhodes statue, UCT — University of Cape Town",
+      "url": "https://www.hwc.org.za/system/tdf/Projects/Files/03%20Rhodes%20statue%20-%20Motivation%20by%20UCT.pdf?file=1&force=&id=246&type=node"
+     },
+     {
+      "id": "src-uct-rhodes-statue-location",
+      "title": "Former Cecil Rhodes statue, UCT — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/Category%3ACecil_Rhodes_Statue_%28University_of_Cape_Town%29"
+     },
+     {
+      "id": "src-saho-uct-rhodes-removed",
+      "title": "Former Cecil Rhodes statue, UCT — South African History Online",
+      "url": "https://sahistory.org.za/dated-event/rhodes-statue-removed-uct"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-jan-smuts-company-garden",
+   "spec_id": "site-jan-smuts-company-garden",
+   "name": "Jan Smuts statue, Company's Garden",
+   "name_af": "Jan Smuts-standbeeld, Kompanjiestuin",
+   "type": "statue",
+   "date": "1964-05-29",
+   "loc": {
+    "lat": -33.928467,
+    "lng": 18.416464,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Sydney Harpley's modernist bronze statue of Jan Smuts was unveiled by his granddaughter Louise Smuts. It is separate from the 1974 Smuts statue outside the Slave Lodge.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1964-05-29",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-cape-town-gis-smuts-1964",
+      "title": "Jan Smuts statue, Company's Garden — City of Cape Town",
+      "url": "https://citymaps.capetown.gov.za/agsext/rest/services/Theme_Based/ODP_SPLIT_1/FeatureServer/11/11"
+     },
+     {
+      "id": "src-litnet-two-smuts-statues",
+      "title": "Jan Smuts statue, Company's Garden — LitNet",
+      "url": "https://www.litnet.co.za/twee-kaapstadse-jan-smuts-beelde-en-die-wanbalans-in-die-kompanjiestuin-se-monumentelandskap-n-holistiese-voorstel-vir-behoud-verskuiwing-en-vervanging/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-elim-emancipation-monument",
+   "spec_id": "site-elim-emancipation-monument",
+   "name": "Slavery Emancipation Monument, Elim",
+   "name_af": "Slawernybevrydingsmonument, Elim",
+   "type": "memorial",
+   "date": "1938-12-01",
+   "loc": {
+    "lat": -34.592114,
+    "lng": 19.759611,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The inscription marks the centenary of final emancipation from compulsory apprenticeship in the Cape on 1 December 1838. The monument was renovated in 2004.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1938-12-01",
+      "note": null
+     },
+     {
+      "type": "restored",
+      "date": "2004",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-14997",
+      "title": "Slavery Emancipation Monument, Elim — Artefacts.co.za",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=14997"
+     },
+     {
+      "id": "src-saho-elim-emancipation",
+      "title": "Slavery Emancipation Monument, Elim — South African History Online",
+      "url": "https://sahistory.org.za/place/elim"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-prestwich-memorial",
+   "spec_id": "site-prestwich-memorial",
+   "name": "Prestwich Memorial, Cape Town",
+   "name_af": "Prestwich-gedenkteken, Kaapstad",
+   "type": "memorial",
+   "date": "2008",
+   "loc": {
+    "lat": -33.917564,
+    "lng": 18.419564,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The memorial and burial chamber were opened in 2008 after human remains from historic unmarked burials were uncovered in 2003. The architectural catalogue lists 2001, inconsistent with the discovery and documented opening.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "2008",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-11667",
+      "title": "Prestwich Memorial, Cape Town — Artefacts.co.za",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=11667"
+     },
+     {
+      "id": "src-saho-prestwich-memorial",
+      "title": "Prestwich Memorial, Cape Town — South African History Online",
+      "url": "https://sahistory.org.za/place/prestwich-memorial-and-garden"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-long-march-to-freedom-century-city",
+   "spec_id": "site-long-march-to-freedom-century-city",
+   "name": "Long March to Freedom, Century City",
+   "name_af": "Long March to Freedom, Century City",
+   "type": "memorial",
+   "date": "2019-11-15",
+   "loc": {
+    "lat": -33.892977,
+    "lng": 18.516882,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The outdoor bronze sculpture collection opened at Century City on 15 November 2019 following earlier exhibitions in Gauteng. Its figures represent centuries of resistance and the struggle for democracy. The collection is mapped as one ensemble, not one pin per figure.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "2019-11-15",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-long-march-academic-2019",
+      "title": "The march continues: A critique of The Long March to Freedom statue collection exhibited in Century City",
+      "url": "https://upjournals.up.ac.za/index.php/imageandtext/article/view/351"
+     },
+     {
+      "id": "src-long-march-century-tourism",
+      "title": "Long March to Freedom",
+      "url": "https://www.capetown.travel/listing/long-march-to-freedom-2/"
+     },
+     {
+      "id": "src-long-march-location",
+      "title": "Long March for Freedom",
+      "url": "https://www.atlasobscura.com/places/long-march-for-freedom"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-wolraad-woltemade-statue",
+   "spec_id": "site-wolraad-woltemade-statue",
+   "name": "Wolraad Woltemade statue, Pinelands",
+   "name_af": "Wolraad Woltemade-standbeeld, Pinelands",
+   "type": "statue",
+   "date": "1956",
+   "loc": {
+    "lat": -33.92375,
+    "lng": 18.513333,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Ivan Mitford-Barberton's bronze at the Old Mutual headquarters commemorates the Cape rescuer who died while saving shipwreck survivors in 1773. Unveiled in 1956. The statue was moved to Loxton Heritage Park, Milnerton, and unveiled there in June 2026, beyond the atlas's 2023 endpoint. The pin therefore shows its historical Pinelands location.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1956",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-pinelands-woltemade-history",
+      "title": "Preserving Heritage",
+      "url": "https://pinelandshistory.co.za/preserving-heritage/"
+     },
+     {
+      "id": "src-afriforum-woltemade-statue",
+      "title": "Wolraad Woltemade, a hero of the Cape",
+      "url": "https://wereldwyd.co.za/en/wolraad-woltemade-a-hero-of-the-cape-with-international-tracks/"
+     },
+     {
+      "id": "src-commons-woltemade-location",
+      "title": "Wolraad Woltemade statue photograph and location",
+      "url": "https://commons.wikimedia.org/wiki/File:WolraadWoltemadeStatue.jpg"
+     },
+     {
+      "id": "src-tabletalk-woltemade-relocation-2026",
+      "title": "Milnerton honours Wolraad Woltemade: A hero's homecoming after decades",
+      "url": "https://tabletalk.co.za/table-talk/news/2026-06-02-milnerton-honours-wolraad-woltemade-a-heros-homecoming-after-decades/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-cape-town-heavy-artillery-memorial",
+   "spec_id": "site-cape-town-heavy-artillery-memorial",
+   "name": "Heavy Artillery Memorial, Cape Town",
+   "name_af": "Swaarartilleriegedenkteken, Kaapstad",
+   "type": "memorial",
+   "date": "1970-04-26",
+   "loc": {
+    "lat": -33.927933,
+    "lng": 18.416092,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The Company's Garden memorial honours South African artillery personnel who died in the First World War. An inscription records a further dedication on 26 April 1970 to all artillery personnel who died in service. The original erection date is unconfirmed; 1970 is the documented dedication used for the timeline, not the original construction date.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1970-04-26",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-samh-cape-heavy-artillery",
+      "title": "Heavy Artillery Memorial, Cape Town",
+      "url": "https://www.samilitaryhistory.org/memorial/hamct.html"
+     }
+    ]
+   }
+  }
+ ]
+}

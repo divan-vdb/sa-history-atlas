@@ -1,0 +1,2314 @@
+{
+ "batch": "models-019",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q112683435",
+   "spec_id": "Q112683435",
+   "name": "Edwaleni Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.30972,
+    "lat": -26.57111
+   },
+   "atlas": {
+    "card_text": "Edwaleni Solar Power Station, is a 100 megawatts solar power plant under construction in Eswatini. The solar farm is under development by Frazium Energy, a subsidiary of the Frazer Solar Group, an Australian-German conglomerate. The solar component is complemented by a battery energy storage system, expected to be the largest in Africa. The energy off-taker is Eswatini Electricity Company (EEC), the national electricity utility parastatal company, under a 40-year power purchase agreement (PPA). EEC plans to inject the energy into the Southern Africa Power Pool, for use primarily in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q112683435",
+    "url": "https://www.wikidata.org/wiki/Q112683435",
+    "labels": {
+     "en": "Edwaleni Solar Power Station"
+    },
+    "description": "solar farm in Eswatini",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -26.57111111111111,
+     "lng": 31.309722222222224
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Edwaleni Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Edwaleni_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Edwaleni Solar Power Station, is a 100 megawatts solar power plant under construction in Eswatini. The solar farm is under development by Frazium Energy, a subsidiary of the Frazer Solar Group, an Australian-German conglomerate. The solar component is complemented by a battery energy storage system, expected to be the largest in Africa. The energy off-taker is Eswatini Electricity Company (EEC), the national electricity utility parastatal company, under a 40-year power purchase agreement (PPA). EEC plans to inject the energy into the Southern Africa Power Pool, for use primarily in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q109237166",
+   "spec_id": "Q109237166",
+   "name": "Nxuba Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.94639,
+    "lat": -32.74167
+   },
+   "atlas": {
+    "card_text": "The Nxuba Wind Power Station is an operational 140 MW (190,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel Green Power, an IPP and subsidiary of the Italian multinational, ENEL. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q109237166",
+    "url": "https://www.wikidata.org/wiki/Q109237166",
+    "labels": {
+     "en": "Nxuba Wind Power Station"
+    },
+    "description": "South African wind farm",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -32.74166666666667,
+     "lng": 25.94638888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nxuba Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Nxuba_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Nxuba Wind Power Station is an operational 140 MW (190,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel Green Power, an IPP and subsidiary of the Italian multinational, ENEL. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108113376",
+   "spec_id": "Q108113376",
+   "name": "Wesley–Ciskei Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.37056,
+    "lat": -33.3025
+   },
+   "atlas": {
+    "card_text": "The Wesley–Ciskei Wind Power Station is a 34.5 megawatts wind power energy project in South Africa. The power station is owned by EDF Renewables, a subsidiary of the French energy conglomerate Électricité de France (EDF). EDF won the concession for this project in June 2015, during the 4th round of the South African government's Renewable Energy Independent Power Producer Procurement Programme of South Africa (REIPPP).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108113376",
+    "url": "https://www.wikidata.org/wiki/Q108113376",
+    "labels": {
+     "en": "Wesley–Ciskei Wind Power Station"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.302499999999995,
+     "lng": 27.370555555555555
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Wesley–Ciskei Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Wesley%E2%80%93Ciskei_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Wesley–Ciskei Wind Power Station is a 34.5 megawatts wind power energy project in South Africa. The power station is owned by EDF Renewables, a subsidiary of the French energy conglomerate Électricité de France (EDF). EDF won the concession for this project in June 2015, during the 4th round of the South African government's Renewable Energy Independent Power Producer Procurement Programme of South Africa (REIPPP).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q125314769",
+   "spec_id": "Q125314769",
+   "name": "Impofu Wind Power Farms Complex",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.53,
+    "lat": -34.10111
+   },
+   "atlas": {
+    "card_text": "The Impofu Wind Power Farms Complex (IWPFC), is a cluster of three wind power plants under construction in South Africa. The power stations together with the associated high-voltage substations and 120 kilometres (75 mi) of 132 kV overhead power lines are expected to generate 330 MW of power. The power is then expected to be transmitted to Secunda in Mpumalanga, where the French industrial group Air Liquide, will use the power in the largest oxygen-production plant in the world, that is located there. The power will be transmitted from the wind farms to the off-taker by Eskom, the national electricity utility company under a long-term \"wheeling agreement\".",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q125314769",
+    "url": "https://www.wikidata.org/wiki/Q125314769",
+    "labels": {
+     "en": "Impofu Wind Power Farms Complex"
+    },
+    "description": "wind farm complex in South Africa",
+    "instance_of": [
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -34.10111111111111,
+     "lng": 24.529999999999998
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Impofu Wind Power Farms Complex",
+     "url": "https://en.wikipedia.org/wiki/Impofu_Wind_Power_Farms_Complex",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Impofu Wind Power Farms Complex (IWPFC), is a cluster of three wind power plants under construction in South Africa. The power stations together with the associated high-voltage substations and 120 kilometres (75 mi) of 132 kV overhead power lines are expected to generate 330 MW of power. The power is then expected to be transmitted to Secunda in Mpumalanga, where the French industrial group Air Liquide, will use the power in the largest oxygen-production plant in the world, that is located there. The power will be transmitted from the wind farms to the off-taker by Eskom, the national electricity utility company under a long-term  \"wheeling agreement\".",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q131152342",
+   "spec_id": "Q131152342",
+   "name": "Msenge Emoyeni Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.99861,
+    "lat": -32.875
+   },
+   "atlas": {
+    "card_text": "The Msenge Emoyeni Wind Power Station is an operational 69 MW (93,000 hp) wind power plant in South Africa. The power station was developed by a consortium of international IPPs and financiers. Commercial operations started in October 2024. The energy generated at this wind farm is sold to Sasol, the South African energy conglomerate, under a long-term power purchase agreement (PPA). The power is transmitted (\"wheeled\") through the transmission network of Eskom, to Sasol's premises in Sasolburg, Free State.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q131152342",
+    "url": "https://www.wikidata.org/wiki/Q131152342",
+    "labels": {
+     "en": "Msenge Emoyeni Wind Power Station"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -32.875,
+     "lng": 25.998611111111114
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Msenge Emoyeni Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Msenge_Emoyeni_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Msenge Emoyeni Wind Power Station is an operational 69 MW (93,000 hp) wind power plant in South Africa. The power station was developed by a consortium of international IPPs and financiers. Commercial operations started in October 2024. The energy generated at this wind farm is sold to Sasol, the South African energy conglomerate, under a long-term power purchase agreement (PPA). The power is transmitted (\"wheeled\") through the transmission network of Eskom, to Sasol's premises in Sasolburg,  Free State.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q129744507",
+   "spec_id": "Q129744507",
+   "name": "Grootspruit Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.08361,
+    "lat": -27.98722
+   },
+   "atlas": {
+    "card_text": "The Grootspruit Solar Power Station, is a 75 megawatts solar power plant under construction in South Africa. The solar farm is under development and is owned by a consortium comprising Engie, the French multinational utility company and Pele Green Energy, a South African independent power producer. The off-taker of the power generated here is Eskom Holdings, the public electricity utility parastatal company of South Africa. A long-term power purchase agreement between Engie and Eskom, governs the sale and purchase of electricity between the power station and the electric utility company.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q129744507",
+    "url": "https://www.wikidata.org/wiki/Q129744507",
+    "labels": {
+     "en": "Grootspruit Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "solar power plant"
+    ],
+    "coordinates": {
+     "lat": -27.987222222222222,
+     "lng": 27.08361111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Grootspruit Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Grootspruit_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Grootspruit Solar Power Station, is a 75 megawatts solar power plant under construction in South Africa. The solar farm is under development and is owned by a consortium comprising Engie, the French multinational utility company and Pele Green Energy, a South African independent power producer. The off-taker of the power generated here is  Eskom Holdings, the public electricity utility parastatal company of South Africa. A long-term power purchase agreement between Engie and Eskom, governs the sale and purchase of electricity between the power station and the electric utility company.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q19597710",
+   "spec_id": "Q19597710",
+   "name": "Letsatsi Solar Park",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.92099,
+    "lat": -28.92044
+   },
+   "atlas": {
+    "card_text": "The Letsatsi Solar Park is a 75-megawatt (MW) solar photovoltaic power station in Bloemfontein, Free State, South Africa. The solar park uses 277,632 conventional, multicrystalline silicon PV solar panels and went fully on line in May 2014. Its annual generation will be about 150 gigawatt-hours, enough to supply electricity for about 50,000 to 60,000 homes, while reducing the use of pollution-generating fossil fuels. The Letsatsi Solar Park cost $487 million and is operated by the Letsatsi Solar Energy Ltd., which plans to operate the solar park for at least 20 years.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19597710",
+    "url": "https://www.wikidata.org/wiki/Q19597710",
+    "labels": {
+     "en": "Letsatsi Solar Park"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -28.9204413,
+     "lng": 25.9209939
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Letsatsi Solar Park",
+     "url": "https://en.wikipedia.org/wiki/Letsatsi_Solar_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Letsatsi Solar Park is a 75-megawatt (MW) solar photovoltaic power station in Bloemfontein, Free State, South Africa.  The solar park uses 277,632 conventional, multicrystalline silicon PV solar panels and went fully on line in May 2014. Its annual generation will be about 150 gigawatt-hours, enough to supply electricity for about 50,000 to 60,000 homes, while reducing the use of pollution-generating fossil fuels. The Letsatsi Solar Park cost $487 million and is operated by the Letsatsi Solar Energy Ltd., which plans to operate the solar park for at least 20 years.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q132116566",
+   "spec_id": "Q132116566",
+   "name": "Bet David",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.06312,
+    "lat": -26.08901
+   },
+   "atlas": {
+    "card_text": "Bet David Progressive Jewish Congregation, is a Progressive Jewish congregation and synagogue. It is located in Morningside in the Sandton area of Johannesburg. The congregation has had three synagogues during its lifetime, beginning in 1971. A larger synagogue was then built and consecrated in 1977. More recently, it's present and third synagogue was consecrated in 2017. It is an affiliate of the South African Union for Progressive Judaism (SAUPJ), which is part of the World Union for Progressive Judaism (WUPJ).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q132116566",
+    "url": "https://www.wikidata.org/wiki/Q132116566",
+    "labels": {
+     "en": "Bet David"
+    },
+    "description": "Reform Jewish synagogue in South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.089010936889412,
+     "lng": 28.063117198825356
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bet David",
+     "url": "https://en.wikipedia.org/wiki/Bet_David",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Bet David Progressive Jewish Congregation (previously Temple David), is a Progressive Jewish congregation and synagogue. It is located in Morningside in the Sandton area of Johannesburg. The congregation has had three synagogues during its lifetime, beginning in 1971. A larger synagogue was then built and consecrated in 1977. More recently, it's present and third synagogue was consecrated in 2017. It is an affiliate of the South African Union for Progressive Judaism (SAUPJ), which is part of the World Union for Progressive Judaism (WUPJ).",
+     "sections": {
+      "History": "The congregation was established with its first synagogue in Morningside, consecrated in 1971. A larger rondavel-style synagogue was built on the site and consecrated in 1977. It was designed by architect Jack Jankes, who was also chairman of the congregation. Rabbi Moses Cyrus Weiler returned to Johannesburg from his home in Israel to attend the consecration. It was set among gardens on a large plot.\nIn 1986, the Mitzvah School was opened in the congregation's grounds. The school catered to disadvantaged students from Alexandra township in their final year of Matric. This came in defiance of the Group Areas Act which forbade black students from a township from studying in Morningside, then designated as a whites-only suburb. The school received financial support from donors and the Temple David congregation. It closed in 2023 after 37 years of operations.\nIn recent years a decision was made to sell most of the plot and build a new sanctuary on the remaining plot. Stained glass windows depicting the Ten Commandments and two large Temple menorah lights from the older sanctuary were removed and refitted in the new sanctuary. The new sanctuary was consecrated on Erev Rosh Hashanah in 2017 and incorporates some of the design of the previous sanctuaries."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q125503764",
+   "spec_id": "Q125503764",
+   "name": "Parkview, Gauteng",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0256,
+    "lat": -26.16
+   },
+   "atlas": {
+    "card_text": "Parkview is a suburb of Johannesburg, South Africa. It borders the suburb of Greenside and overlooks Zoo Lake, a park which lies on the opposite side of Jan Smuts Avenue from the Johannesburg Zoo. All of its streets are named after Irish counties. Parkview is one of the oldest suburbs in Johannesburg, and much of its historic architecture remains intact. The Alliance Française in Johannesburg is situated in Parkview.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q125503764",
+    "url": "https://www.wikidata.org/wiki/Q125503764",
+    "labels": {
+     "en": "Parkview Library"
+    },
+    "description": "Public library in Johannesburg, South Africa",
+    "instance_of": [
+     "public library",
+     "library",
+     "library building"
+    ],
+    "coordinates": {
+     "lat": -26.16,
+     "lng": 28.0256
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Parkview",
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Parkview Library and Playground.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Parkview_Library_and_Playground.jpg/960px-Parkview_Library_and_Playground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Parkview_Library_and_Playground.jpg",
+     "credit": "Derek J Moore",
+     "licence": "CC BY 4.0",
+     "date": "2024-05-02",
+     "description": "Play ground equipment on grass in front of a building"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Parkview, Gauteng",
+     "url": "https://en.wikipedia.org/wiki/Parkview%2C_Gauteng",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Parkview is a suburb of Johannesburg, South Africa. It borders the suburb of Greenside and overlooks Zoo Lake, a park which lies on the opposite side of Jan Smuts Avenue from the Johannesburg Zoo. All of its streets are named after Irish counties. Parkview is one of the oldest suburbs in Johannesburg, and much of its historic architecture remains intact. The Alliance Française in Johannesburg is situated in Parkview.",
+     "sections": {
+      "History": "The suburb lies on land on one of the original farms that make up Johannesburg, called Braamfontein. Its name comes from the view of the park that is now called Zoo Lake. All of the streets in Parkview are named after Irish counties. At the time of the establishment of Parkview the Mayor of Johannesburg was Irish."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q115805475",
+   "spec_id": "Q115805475",
+   "name": "Sedibeng Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.06333,
+    "lat": -26.43
+   },
+   "atlas": {
+    "card_text": "The Sedibeng Solar Power Station is an 6.5 MW solar power plant in South Africa. The solar farm is owned by South African independent power producer (IPP), SOLA Group, which is headquartered in Cape Town. The off-taker of the power generated here is Heineken South Africa, a subsidiary of Heineken N.V., the Dutch beverage conglomerate. The power is used to power manufacturing processes in the Sedibeng Heineken Brewery. A 25-year power purchase agreement (PPA), governs the sale and purchase of electricity between the parties.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q115805475",
+    "url": "https://www.wikidata.org/wiki/Q115805475",
+    "labels": {
+     "en": "Sedibeng Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -26.43,
+     "lng": 28.063333333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sedibeng Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Sedibeng_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Sedibeng Solar Power Station is an 6.5 MW solar power plant in South Africa. The solar farm is owned by South African independent power producer (IPP), SOLA Group, which is headquartered in Cape Town. The off-taker of the power generated here is Heineken South Africa, a subsidiary of Heineken N.V., the Dutch beverage conglomerate. The power is used to power manufacturing processes in the Sedibeng Heineken Brewery. A 25-year power purchase agreement (PPA), governs the sale and purchase of electricity between the parties (buyer and seller).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q25349526",
+   "spec_id": "Q25349526",
+   "name": "Circle Court, Johannesburg",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04224,
+    "lat": -26.20452
+   },
+   "atlas": {
+    "card_text": "Circle Court is a residential building in Johannesburg, Hillbrow was designed by the company of brothers Luis Theodore Obel and Mark Obel in 1936. They both favoured the Art Deco style of design. During the time when the building was constructed, Clarendon circle was a famous landmark with a large traffic circle surrounding an island of grass and palm trees, this was replaced by traffic lights in 1959. Louis lived in this building and died here in 1956.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25349526",
+    "url": "https://www.wikidata.org/wiki/Q25349526",
+    "labels": {
+     "en": "Circle Court, Johannesburg"
+    },
+    "description": "residence apartments in Hillbrow, Johannesburg South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.20452,
+     "lng": 28.04224
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1936",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Hillbrow"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Circle Court, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Circle_Court%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Circle Court is a residential building in Johannesburg, Hillbrow was designed by the company of brothers Luis Theodore Obel and Mark Obel in 1936. They both favoured the Art Deco style of design. During the time when the building was constructed, Clarendon circle was a famous landmark with a large traffic circle surrounding an island of grass and palm trees, this was replaced by traffic lights in 1959. Louis lived in this building and died here in 1956.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18125731",
+   "spec_id": "Q18125731",
+   "name": "House Hains",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.06071,
+    "lat": -26.18359
+   },
+   "atlas": {
+    "card_text": "House Hains is a historic residence in the Yeoville section of Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18125731",
+    "url": "https://www.wikidata.org/wiki/Q18125731",
+    "labels": {
+     "en": "House Hains"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.183590944677483,
+     "lng": 28.060705905762116
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Yeoville"
+    ],
+    "picture_for_reference_only": {
+     "file": "House Hains 002.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/House_Hains_002.jpg/960px-House_Hains_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:House_Hains_002.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-15 20:23:52",
+     "description": "House Hains in Johannesburg, This is part of the works from the Johannesburg heritage foundation released to be used by the Joburgpedia Project and other Wikimedia projects."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "House Hains",
+     "url": "https://en.wikipedia.org/wiki/House_Hains",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "House Hains is a historic residence in the Yeoville section of Johannesburg, South Africa.\nConstructed in 1903, the house was designed for Henry Hains by architects James Cope Christie and C.E.H. May.  Hains was an editor and accountant who immigrated in 1888.\nThe site occupied two stands in what was then an up-market middle class suburb. In 1933, the third owner, Mrs Socher, tore down the outbuildings, stables and garden and built a second house.\nIn 1942, Hains House itself was sub-divided into two units.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18111388",
+   "spec_id": "Q18111388",
+   "name": "Corona Lodge",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05193,
+    "lat": -26.19036
+   },
+   "atlas": {
+    "card_text": "Corona Lodge was constructed as a Masonic Society Lodge in 1902. It is situated on stand 62 (1494) on O’Reilly Road in the Berea district of Johannesburg. Corona Lodge is one of the few remaining original buildings in this part of the city. The architect of the original building was J A Cope Christie.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18111388",
+    "url": "https://www.wikidata.org/wiki/Q18111388",
+    "labels": {
+     "en": "Corona Lodge"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.190356769469975,
+     "lng": 28.051927294110993
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1902",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Berea"
+    ],
+    "picture_for_reference_only": {
+     "file": "Corona Lodge Berea JHF 001 (copy).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Corona_Lodge_Berea_JHF_001_%28copy%29.jpg/960px-Corona_Lodge_Berea_JHF_001_%28copy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Corona_Lodge_Berea_JHF_001_(copy).jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-22 09:36:39",
+     "description": "The Corona Lodge in Berea. this is part of the Johannesburg Heritage Foundation works given to the Joburgpedia project which I'm a Wikipedian in Residence"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Corona Lodge",
+     "url": "https://en.wikipedia.org/wiki/Corona_Lodge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Corona Lodge was constructed as a Masonic Society Lodge in 1902. It is situated on stand 62 (1494) on O’Reilly Road in the Berea district of Johannesburg. Corona Lodge is one of the few remaining original buildings in this part of the city. The architect of the original building was J A Cope Christie.",
+     "sections": {
+      "History": "The foundation stone of the building was laid by W Bro. S. Sykes W.M. on 1 November 1902.\nThe Corona Lodge fell out of use around 1920. When Coronoa Lodge was taken over by the Palestine Society in about 1935 it became the meeting place for the Jewish Society and the Jewish community from Palestine who settled in Berea.\nThe lodge was used by the precursor to the Yeshiva College of South Africa, which was established in 1953. The Yeshiva Katanah divided classes between Corona Lodge and the Beth Hamedrash Hagadol in Doornfontein. Afternoon classes were held at the lodge under the supervision of  Rabbi Michel Kossowsky, an Eastern European Talmudic scholar who had settled in South Africa during the Holocaust, and  Rabbi Baruch Rabinowitz. The subjects the rabbis taught classes around Talmud, Mishnah, Prophets,\nLaws and Customs and Ethics of Judaism.\nAs this community dispersed the building was used no longer as a place of religion.\nIn 1985, the decision was made that it should be sold and although rights were held for the development of a twenty-storey block of flats, it was proposed to convert the lodge to office accommodation."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18378340",
+   "spec_id": "Q18378340",
+   "name": "Beacon Royal",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05933,
+    "lat": -26.17861
+   },
+   "atlas": {
+    "card_text": "The Beacon Royal, also known as the Beacon Court, is an Art Deco block of flats constructed in 1934. This was a time of enormous growth as South Africa and the rest of the world emerged from the Great Depression. All over Yeoville and Bellevue in the years 1933 – 1934, blocks of flats were going up. The Beacon Court is located on stand 1044 at 55 Grafton Road/Louis Botha Avenue in Yeoville, Johannesburg. It was designed for PP Weisholtz by the brothers Obel and Obel who were also responsible for Astor Mansions in Jeppe Street and the Circle Court in Willie Street which overlooked Clarendon Circle at the time.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18378340",
+    "url": "https://www.wikidata.org/wiki/Q18378340",
+    "labels": {
+     "en": "Beacon Royal"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.178611111111113,
+     "lng": 28.059333333333335
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1934",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Yeoville"
+    ],
+    "picture_for_reference_only": {
+     "file": "Beacon Royal 003 (copy).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beacon_Royal_003_%28copy%29.jpg/960px-Beacon_Royal_003_%28copy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Beacon_Royal_003_(copy).jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-18 19:58:05",
+     "description": "This is the Beacon Royal House in Yeoville constructed by Obel and Obel in 1934. These are works from the Johannesburg Heritage Foundation donated to be used by the Joburgpedia project."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Beacon Royal",
+     "url": "https://en.wikipedia.org/wiki/Beacon_Royal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Beacon Royal, also known as the Beacon Court, is an Art Deco block of flats  constructed in 1934. This was a time of enormous growth as South Africa and the rest of the world emerged from the Great Depression. All over Yeoville and Bellevue in the years 1933 – 1934, blocks of flats were going up. The Beacon Court is located on stand 1044 at 55 Grafton Road/Louis Botha Avenue in Yeoville, Johannesburg. It was designed for PP Weisholtz by the brothers Obel and Obel who were also responsible for Astor Mansions in Jeppe Street and the Circle Court in Willie Street which overlooked Clarendon Circle at the time.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18393115",
+   "spec_id": "Q18393115",
+   "name": "Radoma Court",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0655,
+    "lat": -26.1825
+   },
+   "atlas": {
+    "card_text": "Radoma Court is an apartment block in Bellevue, an inner-city neighbourhood of Johannesburg, South Africa. Designed in 1937 by Harold Le Roith and his assistant Kurt Jonas, it is situated prominently on a corner site, at stand 474 where Cavendish and Yeo Streets meet.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18393115",
+    "url": "https://www.wikidata.org/wiki/Q18393115",
+    "labels": {
+     "en": "Radoma Court"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1825,
+     "lng": 28.0655
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1937",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bellevue"
+    ],
+    "picture_for_reference_only": {
+     "file": "Radoma Court , JHF001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Radoma_Court_%2C_JHF001.jpg/960px-Radoma_Court_%2C_JHF001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Radoma_Court_,_JHF001.jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-22 22:13:53",
+     "description": "Radoma Court is situated in Yeoville, bellevue. It was constructed before the first world war as a modern architecture. this is part of the works donated from the Johannesburg Heritage Foundation where I'm a WiR"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Radoma Court",
+     "url": "https://en.wikipedia.org/wiki/Radoma_Court",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Radoma Court is an apartment block in Bellevue, an inner-city neighbourhood of Johannesburg, South Africa. Designed in 1937 by Harold Le Roith and his assistant Kurt Jonas, it is situated prominently on a corner site, at stand 474 where Cavendish and Yeo Streets meet. \nAt the time of construction, it was considered the most important block of flats in the international style of the modern movement.  Clive Chipkin describes Radoma Court as \"a stunning building\" and it has gained iconic status.\nA corner building, Radoma Court has its facade on the south and west boundaries of Cavendish and Yeo streets in Bellevue. It comprises 27 flats, of which 4 have two bedrooms and the rest are bachelor flats, and a basement parking garage. The building has been published both in South Africa and overseas and is regarded by student and architects as iconic.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q115517831",
+   "spec_id": "Q115517831",
+   "name": "Bolobedu Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.34222,
+    "lat": -23.61611
+   },
+   "atlas": {
+    "card_text": "The Bolobedu Solar Power Station is an 148 MW solar power plant planned in South Africa. The solar farm is owned and under development by a consortium led by Voltalia, the French multinational independent power producer (IPP) and Black South African shareholders, including a community trust. The off-taker of the power generated here is Richards Bay Minerals (RBM), a South African mining company owned by the Anglo-Australian mining conglomerate, Rio Tinto. The power will be conveyed from the solar farm to the customer's mine using the transmission lines of Eskom, the national electricity parastatal company, as is permissible under South African law.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q115517831",
+    "url": "https://www.wikidata.org/wiki/Q115517831",
+    "labels": {
+     "en": "Bolobedu Solar Power Station"
+    },
+    "description": "solar park in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -23.616111111111113,
+     "lng": 30.342222222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bolobedu Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Bolobedu_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Bolobedu Solar Power Station is an 148 MW solar power plant planned in South Africa. The solar farm is owned and under development by a consortium led by Voltalia, the French multinational independent power producer (IPP) and Black South African shareholders, including a community trust. The off-taker of the power generated here is Richards Bay Minerals (RBM), a South African mining company owned by the Anglo-Australian mining conglomerate, Rio Tinto. The power will be conveyed from the solar farm to the customer's mine using the transmission lines of Eskom, the national electricity parastatal company, as is permissible under South African law.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q124655651",
+   "spec_id": "Q124655651",
+   "name": "Seriti Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.3075,
+    "lat": -26.98556
+   },
+   "atlas": {
+    "card_text": "The Seriti Wind Power Station is a 155 MW (208,000 hp) wind power plant under construction in South Africa. The power station is under development and is owned by Seriti Green Energy, the renewable energy subsidiary of the South African coal mining conglomerate, Seriti Resources. The power generated at this wind farm is intended for use by Seriti Resources in its coal mining operations in South Africa. The power will be transmitted from the wind farm to its destinations by Eskom, the South African electric utility company, under a \"wheeling agreement\". When completed in 2025 as planned, this will be the largest grid-ready wind power station in South Africa to date.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q124655651",
+    "url": "https://www.wikidata.org/wiki/Q124655651",
+    "labels": {
+     "en": "Seriti Wind Power Station"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -26.985555555555557,
+     "lng": 29.3075
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Seriti Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Seriti_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Seriti Wind Power Station is a 155 MW (208,000 hp) wind power plant under construction in South Africa. The power station is under development and is owned by Seriti Green Energy, the renewable energy subsidiary of the South African coal mining conglomerate, Seriti Resources. The power generated at this wind farm is intended for use by Seriti Resources in its coal mining operations in South Africa. The power will be transmitted from the wind farm to its destinations by Eskom, the South African electric utility company, under a \"wheeling agreement\". When completed in 2025 as planned, this will be the largest grid-ready wind power station in South Africa to date.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113696295",
+   "spec_id": "Q113696295",
+   "name": "Loeriesfontein Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.589,
+    "lat": -30.404
+   },
+   "atlas": {
+    "card_text": "The Loeriesfontein Wind Energy Facility is a wind farm in the Hantam Municipality, located near Loeriesfontein, in the Northern Cape province of South Africa. Construction began in September 2015 and all the turbines were in place by 28 February 2017. The 140MW Loeriesfontein Wind Farm has a capacity of 535,354 MWh/year.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113696295",
+    "url": "https://www.wikidata.org/wiki/Q113696295",
+    "labels": {
+     "en": "Loeriesfontein Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -30.404,
+     "lng": 19.589
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Loeriesfontein Wind Farm.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Loeriesfontein_Wind_Farm.jpg/960px-Loeriesfontein_Wind_Farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Loeriesfontein_Wind_Farm.jpg",
+     "credit": "Caracal Rooikat",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-06-14",
+     "description": "Loeriesfontein Wind Farm"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Loeriesfontein Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Loeriesfontein_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Loeriesfontein Wind Energy Facility  is a wind farm in the Hantam Municipality, located near Loeriesfontein, in the Northern Cape province of South Africa. Construction began in September 2015 and all the turbines were in place by 28 February 2017. The 140MW Loeriesfontein Wind Farm has a capacity of 535,354 MWh/year.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113800694",
+   "spec_id": "Q113800694",
+   "name": "Khobab Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.531,
+    "lat": -30.437
+   },
+   "atlas": {
+    "card_text": "The Khobab Wind Farm is a wind farm in the Hantam Municipality, built in the Northern Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113800694",
+    "url": "https://www.wikidata.org/wiki/Q113800694",
+    "labels": {
+     "en": "Khobab Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm",
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -30.437,
+     "lng": 19.531
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2015",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Hantam Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Khobab Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Khobab_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Khobab Wind Farm  is a wind farm in the Hantam Municipality, built in the Northern Cape province of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113023368",
+   "spec_id": "Q113023368",
+   "name": "Prieska–Total Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 22.31472,
+    "lat": -30.03472
+   },
+   "atlas": {
+    "card_text": "The Prieska–Total Solar Power Station, also Mulilo Prieska Solar Power Station, is an 86 megawatts solar power plant in South Africa. The solar farm was developed and is owned by a consortium comprising five independent power producers (IPPs), development finance companies and private investment firms. The power station owners formed a special purpose vehicle (SPV) company called Mulilo Prieska PV (RF), to design, finance, construct, own, operate and maintain the power station and related infrastructure. The off-taker of the power generated here is Eskom Holdings, the public electricity utility parastatal of South Africa. A 20-year power purchase agreement between Murillo Prieska PV and Eskom, governs the sale and purchase of electricity between the power station and the electric utility.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113023368",
+    "url": "https://www.wikidata.org/wiki/Q113023368",
+    "labels": {
+     "en": "Prieska–Total Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -30.034722222222225,
+     "lng": 22.314722222222223
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Prieska–Total Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Prieska%E2%80%93Total_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Prieska–Total Solar Power Station, also Mulilo Prieska Solar Power Station, is an 86 megawatts solar power plant in South Africa. The solar farm was developed and is owned by a consortium comprising five independent power producers (IPPs), development finance companies and private investment firms. The power station owners formed a special purpose vehicle (SPV) company called Mulilo Prieska PV (RF), to design, finance, construct, own, operate and maintain the power station and related infrastructure. The off-taker of the power generated here is Eskom Holdings, the public electricity utility parastatal of South Africa. A 20-year power purchase agreement between Murillo Prieska PV and Eskom, governs the sale and purchase of electricity between the power station and the electric utility.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113493287",
+   "spec_id": "Q113493287",
+   "name": "Soetwater Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.64528,
+    "lat": -32.75389
+   },
+   "atlas": {
+    "card_text": "The Soetwater Wind Power Station is an operational 147 MW (197,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel Green Power, an IPP and subsidiary of the Italian multinational, ENEL. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom Holdings, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113493287",
+    "url": "https://www.wikidata.org/wiki/Q113493287",
+    "labels": {
+     "en": "Soetwater Wind Power Station"
+    },
+    "description": "wind power station in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -32.75388888888889,
+     "lng": 20.64527777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Soetwater Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Soetwater_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Soetwater Wind Power Station is an operational 147 MW (197,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel Green Power, an IPP and subsidiary of the Italian multinational, ENEL. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom Holdings, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113696333",
+   "spec_id": "Q113696333",
+   "name": "De Aar Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.862,
+    "lat": -30.751
+   },
+   "atlas": {
+    "card_text": "The De Aar Wind Energy Facility is a wind farm in the Emthanjeni Local Municipality, built on the Maanhaarberg near De Aar in the Northern Cape province of South Africa. The facility became operational in November 2017.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113696333",
+    "url": "https://www.wikidata.org/wiki/Q113696333",
+    "labels": {
+     "en": "De Aar Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -30.751,
+     "lng": 23.862
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "De Aar Wind Farm.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/De_Aar_Wind_Farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:De_Aar_Wind_Farm.jpg",
+     "credit": "Caracal Rooikat",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-09-05",
+     "description": "De Aar Wind Farm"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "De Aar Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/De_Aar_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The De Aar Wind Energy Facility is a wind farm in the Emthanjeni Local Municipality, built on the Maanhaarberg near De Aar in the Northern Cape province of South Africa. The facility became operational in November 2017.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q112039684",
+   "spec_id": "Q112039684",
+   "name": "Xina Solar One Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.58972,
+    "lat": -28.88917
+   },
+   "atlas": {
+    "card_text": "The Xina Solar One Power Station is a 100 MW (130,000 hp) concentrated solar power plant in South Africa. Constructed between 2014 and 2016, the power station was commercially commissioned in 2017. The solar component of this power station is complemented by molten salt thermal storage technology, which allows the power station to provide full power for another 5.5 hours, after the sun goes down, thus supplying energy during South African peak hours. The consortium that owns the solar farm comprises a foreign independent power producer (IPP), two domestic finance development companies and a local charity. The energy generated here is sold directly to Eskom, the South African national electricity utility company, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q112039684",
+    "url": "https://www.wikidata.org/wiki/Q112039684",
+    "labels": {
+     "en": "Xina Solar One Power Station"
+    },
+    "description": "solar farm in South Arica",
+    "instance_of": [
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -28.889166666666664,
+     "lng": 19.58972222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Xina Solar One Power Station",
+     "url": "https://en.wikipedia.org/wiki/Xina_Solar_One_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Xina Solar One Power Station is a 100 MW (130,000 hp) concentrated solar power plant in South Africa. Constructed between 2014 and 2016, the power station was commercially commissioned in  2017. The solar component of this power station is complemented by molten salt thermal storage technology, which allows the power station to provide full power for another 5.5 hours, after the sun goes down, thus supplying energy during South African peak hours. The consortium that owns the solar farm comprises a foreign independent power producer (IPP), two domestic finance development companies and a local charity. The energy generated here is sold directly to Eskom, the South African national electricity utility company, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q114257983",
+   "spec_id": "Q114257983",
+   "name": "De Aar 1 Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.09333,
+    "lat": -30.59611
+   },
+   "atlas": {
+    "card_text": "The De Aar 1 Solar Power Station is an 85.26 MW solar power plant in South Africa. The facility is owned by South African independent power producer (IPP) Solar Capital, a subsidiary of Cape Town-based Phelan Green Group. The project's off-taker, under a 20-year power purchase agreement (PPA), is South African state-owned energy company Eskom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q114257983",
+    "url": "https://www.wikidata.org/wiki/Q114257983",
+    "labels": {
+     "en": "De Aar 1 Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -30.59611111111111,
+     "lng": 24.093333333333334
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "De Aar 1 Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/De_Aar_1_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The De Aar 1 Solar Power Station is an 85.26 MW solar power plant in South Africa. The facility is owned by South African independent power producer (IPP) Solar Capital, a subsidiary of Cape Town-based Phelan Green Group. The project's off-taker, under a 20-year power purchase agreement (PPA), is South African state-owned energy company Eskom.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q120024865",
+   "spec_id": "Q120024865",
+   "name": "Castle Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.05167,
+    "lat": -30.72667
+   },
+   "atlas": {
+    "card_text": "The Castle Wind Farm is a privately owned 89 megawatt wind farm under construction in South Africa. The renewable energy infrastructure development project is owned and under development by a consortium comprising two South African businesses; (a) African Clean Energy Developments (Pty) Limited (“ACED”), a renewable energy development company headquartered in Cape Town and (b) Reatile Group, a Johannesburg-headquartered, 100 percent black-owned investment company which focuses on energy, petrochemicals and industry. The power generated at this wind farm is intended for sale to Sibanye-Stillwater, a Johannesburg-based multinational mining conglomerate. The power is intended for use by Sibanye-Stillwater in its mining operations in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q120024865",
+    "url": "https://www.wikidata.org/wiki/Q120024865",
+    "labels": {
+     "en": "Castle Wind Farm, South Africa"
+    },
+    "description": "South African wind farm",
+    "instance_of": [
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -30.726666666666667,
+     "lng": 24.051666666666666
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Castle Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Castle_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Castle Wind Farm  is a privately owned 89 megawatt wind farm under construction in South Africa. The renewable energy infrastructure development project is owned and under development by a consortium comprising two South African businesses; (a) African Clean Energy Developments (Pty) Limited (“ACED”), a renewable energy development company headquartered in Cape Town and (b) Reatile Group, a Johannesburg-headquartered, 100 percent black-owned investment company which focuses on energy, petrochemicals and industry. The power generated at this wind farm is intended for sale to Sibanye-Stillwater, a Johannesburg-based multinational mining conglomerate. The power is intended for use by Sibanye-Stillwater in its mining operations in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q124739835",
+   "spec_id": "Q124739835",
+   "name": "Oya Hybrid Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.29917,
+    "lat": -32.82306
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q124739835",
+    "url": "https://www.wikidata.org/wiki/Q124739835",
+    "labels": {
+     "en": "Oya Hybrid Power Station"
+    },
+    "description": "hybrid power station in South Africa",
+    "instance_of": [
+     "power station"
+    ],
+    "coordinates": {
+     "lat": -32.823055555555555,
+     "lng": 20.299166666666668
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oya Hybrid Power Station",
+     "url": "https://en.wikipedia.org/wiki/Oya_Hybrid_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oya Hybrid Power Station, also Oya Energy Hybrid Facility, is a hybrid power plant under development in South Africa. The power station comprises a 155 MW (208,000 hp) solar power plant, a 92 MW/242 MWh battery energy storage system (BESS), and an 86 MW wind power plant. The power station is owned and under development by a consortium of four independent energy companies. Under a 20-year power purchase agreement (PPA), the power generated here will be sold to Eskom, the national electricity utility company, for integration into the national grid.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q124040234",
+   "spec_id": "Q124040234",
+   "name": "Kenhardt Solar Power Complex Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.15917,
+    "lat": -29.31917
+   },
+   "atlas": {
+    "card_text": "The Kenhardt Solar Power Complex Station is a 540 MW (720,000 hp) solar power plant complex in South Africa. The complex comprises three power stations each with generation capacity of 180 megawatts. The three power plants feed their output into a battery energy storage system (BESS) with capacity of 225MW/1,140MWh, which modulates the power output to discharge a consistent 150 MW for 16.5 hours daily between the hours of 5am and 9.30pm.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q124040234",
+    "url": "https://www.wikidata.org/wiki/Q124040234",
+    "labels": {
+     "en": "Kenhardt Solar Power Complex Station"
+    },
+    "description": "salor farm complex in South Arica",
+    "instance_of": [
+     "solar power plant"
+    ],
+    "coordinates": {
+     "lat": -29.319166666666668,
+     "lng": 21.159166666666664
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kenhardt Solar Power Complex Station",
+     "url": "https://en.wikipedia.org/wiki/Kenhardt_Solar_Power_Complex_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Kenhardt Solar Power Complex Station is a 540 MW (720,000 hp) solar power plant complex in South Africa. The complex comprises three power stations each with generation capacity of 180 megawatts. The three power plants feed their output into a battery energy storage system (BESS) with capacity of 225MW/1,140MWh, which modulates the power output to discharge a consistent 150 MW for 16.5 hours daily between the hours of 5am and 9.30pm.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q20981675",
+   "spec_id": "Q20981675",
+   "name": "Lesedi Solar Park",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.3625,
+    "lat": -28.313
+   },
+   "atlas": {
+    "card_text": "The Lesedi Solar Park is a 75-megawatt (MW) solar photovoltaic power plant in Groenwater, Northern Cape, South Africa. The solar park with 277,632 PV solar panels which went fully on line in May 2014, and will supply electricity for 65,000 homes, while reducing the use of pollution-generating fossil fuels.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981675",
+    "url": "https://www.wikidata.org/wiki/Q20981675",
+    "labels": {
+     "en": "Lesedi Solar Park"
+    },
+    "description": "Photovoltaic power plant in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -28.313,
+     "lng": 23.3625
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lesedi Solar Park",
+     "url": "https://en.wikipedia.org/wiki/Lesedi_Solar_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Lesedi Solar Park is a 75-megawatt (MW) solar photovoltaic power plant in Groenwater, Northern Cape, South Africa.  The solar park with 277,632 PV solar panels which went fully on line in May 2014, and will supply electricity for 65,000 homes, while reducing the use of pollution-generating fossil fuels.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q20981890",
+   "spec_id": "Q20981890",
+   "name": "Redstone Solar Thermal Power",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.365,
+    "lat": -28.298
+   },
+   "atlas": {
+    "card_text": "Redstone Solar Thermal Power (RSTP) is a solar power tower with molten salt energy storage, located in Postmasburg, near Kimberley, in the Northern Cape Region of South Africa. Redstone will have a capacity of 100 megawatts (MW) to deliver power to 200,000 people and was awarded in bid window 3.5 of the REIPPP at a strike price of 122.3 ZAR/KWh including time of day pricing in 2015.\nThe project was initially based on the technology of now bankrupt Solar Reserve, but was delayed for several years because the PPA was not signed by Eskom until 2018.\nAfter the project was revived, the plant was put under construction, until May 2025 when it was connected to the grid for the first time after 4 years of construction. The technology is provided by Brightsource and John Cockerill, as demonstrated in the Noor Energy 1 project in the UAE.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981890",
+    "url": "https://www.wikidata.org/wiki/Q20981890",
+    "labels": {
+     "en": "Redstone Solar Thermal Power"
+    },
+    "description": "planned solar power tower solar thermal power plant",
+    "instance_of": [
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -28.298,
+     "lng": 23.365
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Redstone Solar Thermal Power",
+     "url": "https://en.wikipedia.org/wiki/Redstone_Solar_Thermal_Power",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Redstone Solar Thermal Power (RSTP) is a solar power tower with molten salt energy storage, located in Postmasburg, near Kimberley, in the Northern Cape Region of South Africa.  Redstone will have a capacity of 100 megawatts (MW) to deliver power to 200,000 people and was awarded in bid window 3.5 of the REIPPP at a strike price of  122.3 ZAR/KWh including time of day pricing in 2015.\nThe project was initially based on the technology of now bankrupt Solar Reserve, but was delayed for several years because the PPA was not signed by Eskom until 2018.\nAfter the project was revived, the plant was put under construction, until May 2025 when it was connected to the grid for the first time after 4 years of construction. The technology is provided by Brightsource and John Cockerill, as demonstrated in the  Noor Energy 1 project in the UAE.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q131160787",
+   "spec_id": "Q131160787",
+   "name": "Durban United Hebrew Congregation",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.9972,
+    "lat": -29.84896
+   },
+   "atlas": {
+    "card_text": "The Durban United Hebrew Congregation, also known as Silverton Road Shul, is a Modern Orthodox Jewish congregation and synagogue, located in Berea. The congregation was established in 1883 and its synagogues have since been the main places of worship for Durban Jewry.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q131160787",
+    "url": "https://www.wikidata.org/wiki/Q131160787",
+    "labels": {
+     "en": "Durban United Hebrew Congregation"
+    },
+    "description": "modern Orthodox synagogue in Durban, South Africa",
+    "instance_of": [
+     "religious building"
+    ],
+    "coordinates": {
+     "lat": -29.848961412965078,
+     "lng": 30.99719858233976
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Durban United Hebrew Congregation",
+     "url": "https://en.wikipedia.org/wiki/Durban_United_Hebrew_Congregation",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Durban United Hebrew Congregation, also known as Silverton Road Shul, is a Modern Orthodox Jewish congregation and synagogue, located in Berea. The congregation was established in 1883 and its synagogues have since been the main places of worship for Durban Jewry.\nThe congregation has occupied four buildings, most notably the purpose-built New Synagogue from 1904 to 1961 and the Great Synagogue from 1961 to 2017. The latter was one of the country's largest synagogue buildings.",
+     "sections": {
+      "History": "The congregation was formed in 1883, following a period where services were held in private homes. In 1884, Durban's first synagogue was established in a converted Methodist chapel. A third of the funds for the synagogue were raised by Daniel De Pass, a businessman from a Sephardi Jewish. De Pass was visiting from England as his family had established the sugar cane industry in Natal.\nIn 1904, a larger purpose-built synagogue was dedicated, known as the New Synagogue and located on Musgrave Road in Berea. The imposing synagogue had two domes and was designed by the Australian architect, Edgar Alfred Henry, who had emigrated to Natal from Sydney in 1900. The congregation was served by Rabbi Rabbi Ephraim Moses (Eric Montagu) Levy from 1924 to 1935, before he went on to serve at the Great Synagogue in Sydney. During this period there was a significant Talmud Torah, Hebrew kindergarten and Levy was responsible for bringing Hebrew language teaching into Durban High School. Levy was also president of the fraternal order, the Lodge of the Order of David. Meanwhile, his wife, Mrs Levy, was president of the Women's Zionist League.\nThe congregation relocated again in 1961, building a larger synagogue, the Great Synagogue at 75 Silverton Road in Berea. The building was designed by Samuel Norton Tomkin, a distinguished South African Jewish architect and long-time Durban resident. A landmark building in Durban, a scale model of the building was added to Mini Town in 1987, a tourist attraction consisting of Durban's most iconic buildings in miniature form.\nIn the 1970s, the city's Jewish population peaked with 7, 500 Jews, among South Africa's Jewry's peak population of 120, 000. In the 1970s the community was bolstered by the arrival of Jews from Rhodesia.\nRabbi Abner Weiss led the congregation from the Silverton Road Great Synagogue as Chief Rabbi of Natal from 1969 - 1976. He went on to occupy important pulpits in London as Chief Rabbi of Western Marble Arch Synagogue and the United States at the Beth Jacob Congregation in Beverly Hills, the Riverdale Jewish Centre in New York and Westwood Village Synagogue, Los Angeles.\nTony Leon, future leader of the opposition, grew up in Durban, and had his Bar Mitzvah at the Great Synagogue in the late 1960s, and also attended High Holiday services there.\nIn 1988, the congregation and Durban Jewry were shaken by an antisemitic hate crime, when pigs heads marked with swastikas on their foreheads and Stars of David on each ear were placed on the exterior steps of the Great Synagogue, as well as at the Jewish Club in Durban. An Irish national was arrested for desecration and subsequently fled the country. The incident also prompted a response from then-State President PW Botha, issuing a strong warning to Neo-Nazis in the country, telling them that he was not prepared to tolerate their antics.\nIn 2017, the congregation relocated to a smaller building in Berea to reflect demographic changes, with the city's Jewish communi"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q121308044",
+   "spec_id": "Q121308044",
+   "name": "Engen refinery",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.98419,
+    "lat": -29.9491
+   },
+   "atlas": {
+    "card_text": "The Engen refinery is a South African oil refinery in the eThekwini Metropolitan Municipality. It is owned by Engen Petroleum and operated from 1954 until a fire damaged it in 2020.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q121308044",
+    "url": "https://www.wikidata.org/wiki/Q121308044",
+    "labels": {
+     "en": "Engen refinery"
+    },
+    "description": "crude oil refinery in South Africa",
+    "instance_of": [
+     "oil refinery"
+    ],
+    "coordinates": {
+     "lat": -29.9491,
+     "lng": 30.98419
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1954",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "eThekwini Ward 66"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Engen refinery",
+     "url": "https://en.wikipedia.org/wiki/Engen_refinery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Engen refinery is a South African oil refinery in the eThekwini Metropolitan Municipality. It is owned by Engen Petroleum and operated from 1954 until a fire damaged it in 2020.",
+     "sections": {
+      "History": "The refinery has been in operation since 1954, making it the oldest refinery in South Africa.\nAfter Engen used the 1993 Regulation of Gatherings Act to ban protests outside the refinery, rights group the Right2Know Campaign took action in the High Court to prohibit such bans.\nOn 4 December 2020, an explosion at the refinery injured seven people. By April 2021, the refinery had remained closed since the blast. In 2021, Engen announced plans to convert the refinery into a storage facility. In March 2023, those plans were restated."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q116188687",
+   "spec_id": "Q116188687",
+   "name": "Sibaya Casino and Entertainment Kingdom",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.1002,
+    "lat": -29.6819
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q116188687",
+    "url": "https://www.wikidata.org/wiki/Q116188687",
+    "labels": {
+     "en": "Sibaya Casino and Entertainment Kingdom"
+    },
+    "description": "entertainment complex near uMhlanga, South Africa",
+    "instance_of": [
+     "casino"
+    ],
+    "coordinates": {
+     "lat": -29.6819,
+     "lng": 31.1002
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sibaya Casino and Entertainment Kingdom",
+     "url": "https://en.wikipedia.org/wiki/Sibaya_Casino_and_Entertainment_Kingdom",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sibaya Casino and Entertainment Kingdom is an entertainment complex situated just north of uMhlanga and south-west of eMdloti on the North Coast of KwaZulu-Natal, South Africa.\nSibaya, owned by resort hotel chain and casino destination, Sun International is one of the only two casinos within the Greater Durban metropolitan area with the other one being Suncoast located in the city.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q125966087",
+   "spec_id": "Q125966087",
+   "name": "Doornhoek Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.69167,
+    "lat": -26.895
+   },
+   "atlas": {
+    "card_text": "The Doornhoek Solar Power Station, is a 120 MW (160,000 hp) solar power station, under development in South Africa. The solar farm is owned and is being developed by AMEA Power LLC, headquartered in the United Arab Emirates. The off-taker is Eskom, the South African national electricity parastatal, under a 20-year power purchase agreement. AMEA Power was awarded the concession to build this solar farm under the sixth round of the South African government's Renewable Energy Independent Power Producer Procurement Programme (REIPPP).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q125966087",
+    "url": "https://www.wikidata.org/wiki/Q125966087",
+    "labels": {
+     "en": "Doornhoek Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "solar power plant"
+    ],
+    "coordinates": {
+     "lat": -26.895,
+     "lng": 26.691666666666666
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Doornhoek Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Doornhoek_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Doornhoek Solar Power Station, is a 120 MW (160,000 hp) solar power station, under development in South Africa. The solar farm is owned and is being developed by AMEA Power LLC, headquartered in the United Arab Emirates. The off-taker is Eskom, the South African national electricity parastatal, under a 20-year power purchase agreement. AMEA Power was awarded the concession to build this solar farm under the sixth round of the South African government's Renewable Energy Independent Power Producer Procurement Programme (REIPPP).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q130130713",
+   "spec_id": "Q130130713",
+   "name": "Jwaneng Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.71594,
+    "lat": -26.60559
+   },
+   "atlas": {
+    "card_text": "The Jwaneng Solar Power Station is a 100 MW (130,000 hp) solar power station, under development in Botswana. Two Chinese companies and one Botswana independent power producer (IPP) formed a consortium that owns the project. Botswana Power Corporation (BPC), the national electricity utility company is the power off-taker, under a 25-year power purchase agreement.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q130130713",
+    "url": "https://www.wikidata.org/wiki/Q130130713",
+    "labels": {
+     "en": "Jwaneng Solar Power Station"
+    },
+    "description": "solar farm in Jwaneng,Botswana",
+    "instance_of": [
+     "solar power plant"
+    ],
+    "coordinates": {
+     "lat": -26.605593,
+     "lng": 24.715937
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Jwaneng Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Jwaneng_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Jwaneng Solar Power Station is a 100 MW (130,000 hp) solar power station, under development in Botswana. Two Chinese companies and one Botswana independent power producer (IPP) formed a consortium that owns the project. Botswana Power Corporation (BPC), the national electricity utility company is the power off-taker, under a 25-year power purchase agreement.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q19842762",
+   "spec_id": "Q19842762",
+   "name": "BOP Studios",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.6381,
+    "lat": -25.8167
+   },
+   "atlas": {
+    "card_text": "BOP Studios is a recording studio located in the outskirts of Mahikeng, South Africa. It was established in 1991 by the Sefalana Employee Benefits Organization, a government and employees pension fund in the Republic of Bophuthatswana. Artists who have recorded there include Laura Branigan for her album Over My Heart, Brenda Fassie, Ladysmith Black Mambazo, Miriam Makeba, Stimela, and the Soweto String Quartet. The Lion King soundtrack was also recorded and produced at the studio.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19842762",
+    "url": "https://www.wikidata.org/wiki/Q19842762",
+    "labels": {
+     "en": "BOP Studios"
+    },
+    "description": "recording studio located in Mafikeng, South Africa",
+    "instance_of": [
+     "recording studio"
+    ],
+    "coordinates": {
+     "lat": -25.8167,
+     "lng": 25.6381
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1991-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "BOP Studios",
+     "url": "https://en.wikipedia.org/wiki/BOP_Studios",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "BOP Studios (originally Bophuthatswana Recording Studios and also referred to as BOP or BRS) is a recording studio located in the outskirts of Mahikeng, South Africa. It was established in 1991 by the Sefalana Employee Benefits Organization, a government and employees pension fund in the Republic of Bophuthatswana. Artists who have recorded there include Laura Branigan for her album Over My Heart, Brenda Fassie, Ladysmith Black Mambazo, Miriam Makeba, Stimela, and the Soweto String Quartet. The Lion King soundtrack was also recorded and produced at the studio.",
+     "sections": {
+      "History": "When BOP Studios first opened, there was a lack of Western artists visiting because the South African apartheid referendum was underway.\nBecause BOP Studios was located in a Bantustan amidst a politically charged climate and funded by private investments, most musicians in Africa would not use it out of political conviction and most could not afford the recording costs necessary to ensure investor profit. The studios were leased in 1995 by the South African Broadcasting Corporation, which ended in 2003.  The studios were reopened in 2005 after being purchased by a consortium based in the North West Province."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q111946009",
+   "spec_id": "Q111946009",
+   "name": "Bio2Watt Malmesbury Thermal Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.60417,
+    "lat": -33.75083
+   },
+   "atlas": {
+    "card_text": "Bio2Watt Malmesbury Thermal Power Station is a 4.8 MW (6,400 hp) biogas-fired thermal power plant under development in South Africa. Bio2Watt, a South African company, entirely owned by Black women, has signed a power purchase agreement (PPA) to supply 4.8 megawatts of electricity to South African Breweries (SAB) for use in their brewery near Cape Town. As raw material, the power station is designed to start with animal manure and urine, produced by 7,000 head of cattle at Morester's Vyvlei Dairy Farm. These will be supplemented by other organic waste, collected from farms and businesses in the nearby town of Malmesbury. The raw material will be digested anaerobically to produce industrial-grade biogas. The biogas will then be ignited to produce heat. That heat will be used to turn electric generators and produce electricity.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q111946009",
+    "url": "https://www.wikidata.org/wiki/Q111946009",
+    "labels": {
+     "en": "Bio2Watt Malmesbury Thermal Power Station"
+    },
+    "description": "South African waste to energy plant",
+    "instance_of": [
+     "biogas-fired power station"
+    ],
+    "coordinates": {
+     "lat": -33.75083333333333,
+     "lng": 18.604166666666668
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Swartland Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bio2Watt Malmesbury Thermal Power Station",
+     "url": "https://en.wikipedia.org/wiki/Bio2Watt_Malmesbury_Thermal_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Bio2Watt Malmesbury Thermal Power Station is a 4.8 MW (6,400 hp) biogas-fired thermal power plant under development in South Africa. Bio2Watt, a South African company, entirely owned by Black women, has signed a power purchase agreement (PPA) to supply 4.8 megawatts of electricity to South African Breweries (SAB) for use in their brewery near Cape Town. As raw material, the power station is designed to start with animal manure and urine, produced by 7,000 head of cattle at Morester's Vyvlei Dairy Farm. These will be supplemented by other organic waste, collected from farms and businesses in the nearby town of Malmesbury. The raw material will be digested anaerobically to produce industrial-grade biogas. The biogas will then be ignited to produce heat. That heat will be used to turn electric generators and produce electricity.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113696298",
+   "spec_id": "Q113696298",
+   "name": "Roggeveld Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.54861,
+    "lat": -32.95139
+   },
+   "atlas": {
+    "card_text": "The Roggeveld Wind Power Station is an operational 147 MW (197,000 hp) wind power plant in South Africa. The power station, which began commercial operations in March 2022, was originally developed by G7 Renewable Energies between 2009 and 2015 and thereafter by Red Rocket who owns and operates the project. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113696298",
+    "url": "https://www.wikidata.org/wiki/Q113696298",
+    "labels": {
+     "en": "Roggeveld Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -32.95138888888889,
+     "lng": 20.548611111111114
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Roggeveld Wind Farm.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Roggeveld_Wind_Farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Roggeveld_Wind_Farm.jpg",
+     "credit": "Caracal Rooikat",
+     "licence": "CC BY-SA 4.0",
+     "date": "2021-10-06",
+     "description": "Roggeveld Wind Farm"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Roggeveld Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Roggeveld_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Roggeveld Wind Power Station is an operational 147 MW (197,000 hp) wind power plant in South Africa. The power station, which began commercial operations in March 2022, was originally developed by G7 Renewable Energies between 2009 and 2015 and thereafter by Red Rocket (formerly known as Building Energy) who owns and operates the project. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q132451809",
+   "spec_id": "Q132451809",
+   "name": "Khangela Emoyeni Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.82556,
+    "lat": -31.84889
+   },
+   "atlas": {
+    "card_text": "The Khangela Emoyeni Wind Power Station is a 144 megawatts wind power energy project in South Africa. The power station is owned by and is under development by a consortium comprising (a) African Clean Energy Developments (ACED) and (b) Energy Infrastructure Management Services. Both entities are subsidiaries of African Infrastructure Investment Managers (AIIM), an asset manager entity headquartered in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q132451809",
+    "url": "https://www.wikidata.org/wiki/Q132451809",
+    "labels": {
+     "en": "Khangela Emoyeni Wind Power Station"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -31.84888888888889,
+     "lng": 23.825555555555557
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Murraysburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Khangela Emoyeni Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Khangela_Emoyeni_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Khangela Emoyeni Wind Power Station is a 144 megawatts wind power energy project in South Africa. The power station is owned by and is under development by a consortium comprising (a) African Clean Energy Developments (ACED) and (b) Energy Infrastructure Management Services (EIMS Africa). Both entities are subsidiaries of African Infrastructure Investment Managers (AIIM), an asset manager entity headquartered in Cape Town, South Africa.\nThe power generated here is intended for sale to Richards Bay Minerals (RBM), the South African subsidiary of the international mining conglomerate Rio Tinto, to support its mining operations in South Africa. The power will be transmitted from the wind farm to the off-taker by Eskom, the national electricity utility company under a 20-year power purchase agreement (PPA) and a long-term \"wheeling agreement\".",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q124322351",
+   "spec_id": "Q124322351",
+   "name": "Beit Midrash Morasha",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.38944,
+    "lat": -33.91751
+   },
+   "atlas": {
+    "card_text": "The Beit Midrash Morasha is a Modern Orthodox Jewish congregation and synagogue, located on Arthur's Road, in Sea Point, a seaside suburb of Cape Town, South Africa. The congregation was first established in 1897 in District Six, before relocating to Vredehoek in 1945. It moved to its present location in Sea Point in 1954.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q124322351",
+    "url": "https://www.wikidata.org/wiki/Q124322351",
+    "labels": {
+     "en": "Beit Midrash Morasha"
+    },
+    "description": "Jewish religious building in Cape Town, South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -33.91751336556171,
+     "lng": 18.389435021966364
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Beit Midrash Morasha",
+     "url": "https://en.wikipedia.org/wiki/Beit_Midrash_Morasha",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Beit Midrash Morasha is a Modern Orthodox Jewish congregation and synagogue, located on Arthur's Road, in Sea Point, a seaside suburb of Cape Town, South Africa. The congregation was first established in 1897 in District Six, before relocating to Vredehoek in 1945. It moved to its present location in Sea Point in 1954.",
+     "sections": {
+      "History": "The congregation, then known as Beth Hamedrash was established in 1897 on Buitenkant St in District Six as a Chabad congregation. The building was built and paid for by Mr Israel Roytowski. The congregation was founded by Russian-Jewish immigrants as they felt unfamiliar with the religious traditions of the Anglo-Jewish Gardens Shul. The building was consecrated and opened by Rev A. P. Bender of the Gardens Shul. The area at the time had a high population of Yiddish-speaking Jewish immigrants from Eastern Europe. As the Jewish community increased their economic standing and left the area, the congregation moved briefly to 22 Virginia Avenue in Vredehoek in 1945, where much of the Jewish population had resettled. As the congregation was growing it moved again to a larger building in 1954 on Arthur's Road in Sea Point, where there was an established Jewish community.\nThe 1925 building had been a Dutch Reformed Church, and was converted into a synagogue. In 1957, Rabbi Gourarie was appointed to lead the congregation and he gave his sermons in Yiddish. The Chabad form of Orthodox Judaism failed to connect with Jewish residents in Sea Point, and in response it became a Modern Orthodox synagogue. The newly reformed congregation was led by Rabbi Mendel Popack.\nIn 2018, the synagogue was severely damaged in a fire, and seven Torah scrolls were destroyed. It has since been redesigned and fully restored."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q126811284",
+   "spec_id": "Q126811284",
+   "name": "Umsinde Emoyeni Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.82556,
+    "lat": -31.84889
+   },
+   "atlas": {
+    "card_text": "The Umsinde Emoyeni Wind Power Station (UEWPS), is a 140 MW wind power plant under construction in South Africa. The power station is under development by a consortium comprising (i) African Clean Energy Developments (ACED) and (ii) Energy Infrastructure Management Services. Both entities are subsidiaries of African Infrastructure Investment Managers (AIIM), an asset manager entity headquartered in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q126811284",
+    "url": "https://www.wikidata.org/wiki/Q126811284",
+    "labels": {
+     "en": "Umsinde Emoyeni Wind Power Station"
+    },
+    "description": "wind Farm in South Africa",
+    "instance_of": [
+     "wind farm"
+    ],
+    "coordinates": {
+     "lat": -31.848888888888887,
+     "lng": 23.825555555555557
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Umsinde Emoyeni Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Umsinde_Emoyeni_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Umsinde Emoyeni Wind Power Station (UEWPS), is a 140 MW wind power plant under construction in South Africa. The power station is under development by a consortium comprising (i) African Clean Energy Developments (ACED) and (ii) Energy Infrastructure Management Services (EIMS Africa). Both entities are subsidiaries of African Infrastructure Investment Managers (AIIM), an asset manager entity headquartered in Cape Town, South Africa.\nThe power generated here is intended for sale to Sibanye-Stillwater, the South African mining conglomerate, to support its gold, platinum-group elements and related metals mining operations in South Africa. The power will be transmitted from the wind farm to the off-taker by Eskom, the national electricity utility company under a 20-year power purchase agreement (PPA) and a long-term  \"wheeling agreement\".",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,2191 @@
+{
+ "batch": "models-001",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "site:site-gariep-dam",
+   "spec_id": "site-gariep-dam",
+   "name": "Gariep Dam",
+   "name_af": "Gariepdam",
+   "type": "dam",
+   "date": "1965",
+   "loc": {
+    "lat": -30.6237,
+    "lng": 25.5066,
+    "precision": "exact",
+    "note": "The dam wall on the Orange River, north-east of Colesberg."
+   },
+   "atlas": {
+    "summary": "The Gariep Dam on the Orange River is the largest dam in South Africa and the main storage dam of the Orange River Project, a scheme of dams, a hydro-electric power station and an 83 km tunnel that carries water south to the Fish and Sundays river valleys. Building started in the mid-1960s, and the dam was commissioned in 1971 as the Hendrik Verwoerd Dam. After apartheid ended it was renamed Gariep, the Khoekhoe name for the Orange River, in 1996.",
+    "dimensions": {
+     "height_m": 88,
+     "length_m": 914,
+     "material": "Concrete arch-gravity wall",
+     "material_af": "Betonboog-swaartekragmuur",
+     "src": [
+      "src-wiki-gariep"
+     ],
+     "status": "single-source"
+    },
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1965",
+      "note": "Work on the dam begins; work on the arch wall starts in 1966."
+     },
+     {
+      "type": "completed",
+      "date": "1971",
+      "note": "Commissioned as the Hendrik Verwoerd Dam."
+     },
+     {
+      "type": "renamed",
+      "date": "1996-10-04",
+      "note": "Renamed Gariep Dam."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "src": [
+      "src-britannica-kids-gariep",
+      "src-dm-gariep"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-britannica-orange-project",
+      "title": "The Orange River Project",
+      "url": "https://www.britannica.com/topic/The-Orange-River-Project"
+     },
+     {
+      "id": "src-britannica-kids-gariep",
+      "title": "Gariep Dam",
+      "url": "https://kids.britannica.com/students/article/Gariep-Dam/606501"
+     },
+     {
+      "id": "src-eskom-vanderkloof",
+      "title": "Vanderkloof Power Station (Eskom heritage)",
+      "url": "https://www.eskom.co.za/heritage/?p=7883"
+     },
+     {
+      "id": "src-dm-gariep",
+      "title": "Gariep: the story of South Africa's largest dam",
+      "url": "https://www.dailymaverick.co.za/?p=1571935"
+     },
+     {
+      "id": "src-wiki-gariep",
+      "title": "Gariep Dam",
+      "url": "https://en.wikipedia.org/wiki/Gariep_Dam"
+     },
+     {
+      "id": "src-saho-gariep-renamed",
+      "title": "The H F Verwoerd Dam has been renamed the Gariep Dam",
+      "url": "https://sahistory.org.za/dated-event/h-f-verwoerd-dam-orange-free-state-has-been-renamed-gariep-dam-immediate-effect-water"
+     },
+     {
+      "id": "src-ne-lakes",
+      "title": "Natural Earth 1:10m lakes and reservoirs (dam outlines)",
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-bathurst-toposcope",
+   "spec_id": "site-bathurst-toposcope",
+   "name": "Bathurst Toposcope",
+   "name_af": "Bathurst-toposkoop",
+   "type": "memorial",
+   "date": "1968",
+   "loc": {
+    "lat": -33.496256,
+    "lng": 26.843547,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A directional memorial to the 1820 settler parties, erected in 1968 alongside Bailey's Beacon (1859). A terrace added in 2018 records nearby Xhosa chiefdoms of the 1820 era.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1968",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-4524",
+      "title": "Bathurst Toposcope",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=4524"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-burgersdorp-language-monument",
+   "spec_id": "site-burgersdorp-language-monument",
+   "name": "First Language Monument, Burgersdorp",
+   "name_af": "Eerste Taalmonument, Burgersdorp",
+   "type": "memorial",
+   "date": "1893-01",
+   "loc": {
+    "lat": -30.993853,
+    "lng": 26.331353,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The monument celebrated official recognition of Dutch in the Cape Colony, not Afrikaans as a separate official language. Unveiled in January 1893, damaged and removed during the South African War, it was replaced by a replica in 1907. The damaged original, found in 1939, was later returned; both are treated as a single monument ensemble.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1893-01",
+      "note": null
+     },
+     {
+      "type": "restored",
+      "date": "1907",
+      "note": "Replacement statue installed."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-20053",
+      "title": "First Language Monument, Burgersdorp",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=20053"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-gideon-scheepers-memorial",
+   "spec_id": "site-gideon-scheepers-memorial",
+   "name": "Gideon Scheepers Memorial, Graaff-Reinet district",
+   "name_af": "Gideon Scheepers-gedenkteken, Graaff-Reinet-distrik",
+   "type": "memorial",
+   "date": "1978-05-27",
+   "loc": {
+    "lat": -32.230911,
+    "lng": 24.517975,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A rock-and-steel memorial near the place where the Boer commandant was executed in 1902. Designed by E.C.H. Hough and unveiled by Scheepers's sister in 1978; distinct from the town's earlier collective memorial.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1978-05-27",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-14565",
+      "title": "Gideon Scheepers Memorial, Graaff-Reinet district",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=14565"
+     },
+     {
+      "id": "src-fak-scheepers-memorial",
+      "title": "Gideon Scheepers Memorial, Graaff-Reinet district",
+      "url": "https://afrikanergeskiedenis.co.za/gideon-scheepers-graaff-reinet/"
+     },
+     {
+      "id": "src-sanparks-scheepers-memorial",
+      "title": "Gideon Scheepers Memorial, Graaff-Reinet district",
+      "url": "https://www.sanparks.org/parks/camdeboo/explore/heritage/gideon-scheepers-monument"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-steve-biko-statue-east-london",
+   "spec_id": "site-steve-biko-statue-east-london",
+   "name": "Steve Biko statue, East London",
+   "name_af": "Steve Biko-standbeeld, Oos-Londen",
+   "type": "statue",
+   "date": "1997-09-12",
+   "loc": {
+    "lat": -33.014561,
+    "lng": 27.903939,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Naomi Jacobson's statue in front of City Hall was unveiled by Nelson Mandela on the twentieth anniversary of Biko's death in police custody.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1997-09-12",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-13592",
+      "title": "Steve Biko statue, East London — Artefacts.co.za",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=13592"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-vaal-dam",
+   "spec_id": "site-vaal-dam",
+   "name": "Vaal Dam",
+   "name_af": "Vaaldam",
+   "type": "dam",
+   "date": "1934",
+   "loc": {
+    "lat": -26.8947,
+    "lng": 28.1456,
+    "precision": "exact",
+    "note": "The dam wall on the Vaal River, on the border of Gauteng and the Free State."
+   },
+   "atlas": {
+    "summary": "The Vaal Dam was built by Rand Water and the Department of Irrigation to give the fast-growing Witwatersrand a reliable water supply. Work began during the Great Depression of the early 1930s, providing much-needed jobs, and the dam was completed in 1938 with a wall 54.2 m high. It was later raised, and today it also receives water from the Lesotho Highlands Water Project. The town of Deneysville on its shore is named after Deneys Reitz, the minister responsible when it was built.",
+    "dimensions": {
+     "height_m": 54.2,
+     "src": [
+      "src-wiki-vaal-dam"
+     ],
+     "status": "single-source"
+    },
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1934",
+      "note": "Construction begins under the Vaal River Development Act of 1934."
+     },
+     {
+      "type": "completed",
+      "date": "1938",
+      "note": "Dam completed."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "src": [
+      "src-saice-vaal-dam",
+      "src-wiki-vaal-dam"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-saice-vaal-dam",
+      "title": "1938 Construction of Vaal Dam completed",
+      "url": "https://www.geotechnicaldivision.co.za/time-capsule/1938-construction-of-vaal-dam-completed/"
+     },
+     {
+      "id": "src-wiki-vaal-dam",
+      "title": "Vaal Dam",
+      "url": "https://en.wikipedia.org/wiki/Vaal_Dam"
+     },
+     {
+      "id": "src-vaaltriangle-dam",
+      "title": "Vaal Dam (Vaal Triangle History: resources)",
+      "url": "https://vaaltriangleinfo.co.za/history/resources/water_3.htm"
+     },
+     {
+      "id": "src-ne-lakes",
+      "title": "Natural Earth 1:10m lakes and reservoirs (dam outlines)",
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-winburg-voortrekker-monument",
+   "spec_id": "site-winburg-voortrekker-monument",
+   "name": "Winburg Voortrekker Monument",
+   "name_af": "Winburg-Voortrekkermonument",
+   "type": "memorial",
+   "date": "1967-09-20",
+   "loc": {
+    "lat": -28.546281,
+    "lng": 26.999078,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Hallen and Dibb designed the concrete memorial with five columns representing five Great Trek parties. Construction began in September 1967; the opening ceremony took place on 10 October 1968.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1967-09-20",
+      "note": null
+     },
+     {
+      "type": "unveiled",
+      "date": "1967-12-16",
+      "note": "Bronze plaque unveiled."
+     },
+     {
+      "type": "opened",
+      "date": "1968-10-10",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-249",
+      "title": "Winburg Voortrekker Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=249"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-union-buildings",
+   "spec_id": "site-union-buildings",
+   "name": "Union Buildings",
+   "name_af": "Uniegebou",
+   "type": "public-building",
+   "date": "1910-11",
+   "loc": {
+    "lat": -25.74047,
+    "lng": 28.21202,
+    "precision": "exact",
+    "note": "On Meintjieskop, the highest point of Pretoria, at the northern end of Arcadia."
+   },
+   "atlas": {
+    "summary": "Designed by Herbert Baker for the government of the new Union of South Africa, formed on 31 May 1910, the Union Buildings stand on Meintjieskop above Pretoria, in a disused quarry that became their amphitheatre. Built of light sandstone with red tiled roofs, they are 285 m long: two identical office wings, said to stand for the English and Afrikaans peoples, joined by a semicircular colonnade with twin domed towers crowned by statues of Atlas. Some 1,265 workers took about three years to build them, at a cost of £1,310,640. They have been the seat of government and the office of the head of state ever since. On 10 May 1994 Nelson Mandela was inaugurated here as South Africa's first democratically elected president; the amphitheatre was renamed after him in 2013, and a 9 m bronze statue of him was unveiled in the gardens that December.",
+    "dimensions": {
+     "height_m": 60,
+     "length_m": 285,
+     "width_m": 100,
+     "material": "Light sandstone, red tiled roofs",
+     "material_af": "Ligte sandsteen, rooi teëldakke",
+     "src": [
+      "src-wiki-union-buildings"
+     ],
+     "status": "single-source"
+    },
+    "builders": [
+     {
+      "name": "Herbert Baker",
+      "role": "architect",
+      "role_af": "argitek"
+     }
+    ],
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1910-11",
+      "note": "Corner stone laid, shortly after Union."
+     },
+     {
+      "type": "completed",
+      "date": "1913",
+      "note": "Completed after about three years' work by 1,265 workers."
+     },
+     {
+      "type": "renamed",
+      "date": "2013-12-10",
+      "note": "The amphitheatre is renamed the Nelson Mandela Amphitheatre."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "Seat of government and offices of the President; the gardens are open to the public.",
+     "note_af": "Setel van die regering en kantore van die President; die tuine is oop vir die publiek.",
+     "src": [
+      "src-wiki-union-buildings"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-wiki-union-buildings",
+      "title": "Union Buildings",
+      "url": "https://en.wikipedia.org/wiki/Union_Buildings"
+     },
+     {
+      "id": "src-wiki-af-uniegebou",
+      "title": "Uniegebou",
+      "url": "https://af.wikipedia.org/wiki/Uniegebou"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-cradle-of-humankind",
+   "spec_id": "site-cradle-of-humankind",
+   "name": "Fossil Hominid Sites of South Africa (Cradle of Humankind)",
+   "name_af": "Fossiel-hominiedterreine van Suid-Afrika (Wieg van die Mensdom)",
+   "type": "archaeological-site",
+   "date": "1999-12-04",
+   "loc": {
+    "lat": -25.929,
+    "lng": 27.789,
+    "precision": "region",
+    "note": "Centre point given by UNESCO for the Sterkfontein, Swartkrans and Kromdraai component."
+   },
+   "atlas": {
+    "summary": "The limestone caves north-west of Johannesburg, including Sterkfontein, Swartkrans and Kromdraai, hold one of the richest records of human evolution anywhere, from Mrs Ples and Little Foot to Homo naledi. UNESCO inscribed them as a World Heritage Site in 1999 and in 2005 added the Makapan Valley in Limpopo and the Taung Skull Fossil Site in North West. Together they are now called the Fossil Hominid Sites of South Africa.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": {
+     "body": "UNESCO World Heritage",
+     "declared": "1999-12-04",
+     "note": "World Heritage Site no. 915; proclaimed under South African law in Government Gazette 30590 of 18 December 2007.",
+     "note_af": "Wêrelderfenisterrein nr. 915; volgens Suid-Afrikaanse wetgewing in Staatskoerant 30590 van 18 Desember 2007 geproklameer.",
+     "src": [
+      "src-unesco-915",
+      "src-gazette-30590"
+     ]
+    },
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1999-12-04",
+      "note": "Inscribed on the World Heritage List."
+     },
+     {
+      "type": "renamed",
+      "date": "2005-07-15",
+      "note": "Extended to include the Makapan Valley and the Taung Skull Fossil Site."
+     },
+     {
+      "type": "renamed",
+      "date": "2013",
+      "note": "Renamed Fossil Hominid Sites of South Africa."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "Visitor centres at Maropeng and the Sterkfontein Caves.",
+     "note_af": "Besoekersentrums by Maropeng en die Sterkfontein-grotte.",
+     "src": [
+      "src-wits-naledi",
+      "src-unesco-915"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-unesco-915",
+      "title": "Fossil Hominid Sites of South Africa",
+      "url": "https://whc.unesco.org/en/list/915"
+     },
+     {
+      "id": "src-unesco-915-periodic",
+      "title": "Periodic report: Fossil Hominid Sites of South Africa (property data)",
+      "url": "https://whc.unesco.org/document/217463"
+     },
+     {
+      "id": "src-unesco-915bis-nomination",
+      "title": "Scanned nomination 915bis: dates of inscription",
+      "url": "https://webarchive.unesco.org/web/20190614005258/http://whc.unesco.org/uploads/nominations/915bis.pdf"
+     },
+     {
+      "id": "src-unesco-29com-8b25",
+      "title": "Decision 29 COM 8B.25: extension of the Fossil Hominid Sites",
+      "url": "https://whc.unesco.org/en/decisions/488"
+     },
+     {
+      "id": "src-gazette-30590",
+      "title": "Government Gazette No. 30590: Fossil Hominid Sites of South Africa World Heritage Site",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/30590a.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-ponte-city",
+   "spec_id": "site-ponte-city",
+   "name": "Ponte City",
+   "name_af": "Ponte City",
+   "type": "other",
+   "date": "1975",
+   "loc": {
+    "lat": -26.19056,
+    "lng": 28.057083,
+    "precision": "exact",
+    "note": "Berea, next to Hillbrow, Johannesburg."
+   },
+   "atlas": {
+    "summary": "Ponte City, a 54-storey hollow cylinder of concrete on the ridge above Hillbrow, was completed in 1975 at a height of 173 m and was the tallest residential building in Africa for almost half a century. Designed by the architects Mannie Feldman, Manfred Hermer and Rodney Grosskopff, it was built as luxury flats for white tenants, with an open core so that every kitchen and bathroom had a window. Its first residents moved in during the winter of 1976. In the 1980s and 1990s it became a symbol of Hillbrow's decline, and since the 2000s of the inner city's revival.",
+    "dimensions": {
+     "height_m": 173,
+     "src": [
+      "src-ctbuh-ponte",
+      "src-wiki-ponte"
+     ]
+    },
+    "builders": [
+     {
+      "role": "Architects",
+      "role_af": "Argitekte",
+      "name": "Mannie Feldman, Manfred Hermer and Rodney Grosskopff (Feldman and Hermer Architects)"
+     }
+    ],
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1975",
+      "note": "Building completed; first residents arrive in June and July 1976."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "src": [
+      "src-ctbuh-ponte",
+      "src-wiki-ponte"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-ctbuh-ponte",
+      "title": "Ponte City Apartments",
+      "url": "https://www.skyscrapercenter.com/building/wd/2610"
+     },
+     {
+      "id": "src-londonmet-ponte",
+      "title": "Ponte City, Johannesburg (book chapter)",
+      "url": "https://repository.londonmet.ac.uk/8112/1/Ponte-City-Johannesburg.pdf"
+     },
+     {
+      "id": "src-gac-ponte",
+      "title": "Ponte City Building, Johannesburg",
+      "url": "https://artsandculture.google.com/asset/ponte-city-building-johannesburg/mAFVB2-ijagazg"
+     },
+     {
+      "id": "src-wiki-ponte",
+      "title": "Ponte City",
+      "url": "https://en.wikipedia.org/wiki/Ponte_City"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-heroes-acre-pretoria",
+   "spec_id": "site-heroes-acre-pretoria",
+   "name": "Heroes' Acre, Church Street Cemetery, Pretoria",
+   "name_af": "Heldeakker, Kerkstraat-begraafplaas, Pretoria",
+   "type": "cemetery",
+   "date": "1867",
+   "loc": {
+    "lat": -25.7464,
+    "lng": 28.1747,
+    "precision": "exact",
+    "note": "Corner of WF Nkomo Street (formerly Church Street) and Es'kia Mphahlele Drive (formerly DF Malan Drive)."
+   },
+   "atlas": {
+    "summary": "Pretoria's Church Street Cemetery has taken burials since 1867, and its Heroes' Acre (Heldeakker) became the resting place of leaders of the South African Republic and later of the Union and Republic. Andries Pretorius was reburied here in May 1891 as 'the first hero in the acre'. Paul Kruger, who died in exile in Switzerland in 1904, was brought home and buried here; the presidents Burgers and Van Rensburg, Louis Botha, the poet Eugène Marais, the rebel Jopie Fourie and the prime ministers J.G. Strijdom and H.F. Verwoerd lie here too; about 250,000 people watched Verwoerd's funeral procession in 1966. In another part of the cemetery are the graves of Breaker Morant and Peter Handcock, Australians executed by the British in 1902, near a Commonwealth war plot.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1867",
+      "note": "First burials."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "A listed heritage site; Kruger's bust was vandalised in 2018.",
+     "note_af": "'n Gelyste erfenisterrein; Kruger se borsbeeld is in 2018 beskadig.",
+     "src": [
+      "src-wiki-heroes-acre-pta",
+      "src-news24-kruger-grave-2018"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-wiki-heroes-acre-pta",
+      "title": "Heroes' Acre, Pretoria",
+      "url": "https://en.wikipedia.org/wiki/Heroes%27_Acre,_Pretoria"
+     },
+     {
+      "id": "src-saho-verwoerd-burial",
+      "title": "Dr Verwoerd is buried in Heroes' Acre, Pretoria",
+      "url": "https://sahistory.org.za/dated-event/dr-verwoerd-buried-heros-acre-pretoria-crowd-some-250000-people-watches-mile-long"
+     },
+     {
+      "id": "src-news24-kruger-grave-2018",
+      "title": "Paul Kruger's grave vandalised in Pretoria",
+      "url": "https://www.news24.com/SouthAfrica/News/pics-paul-krugers-grave-vandalised-in-pretoria-20180719"
+     },
+     {
+      "id": "src-wiki-kruger",
+      "title": "Paul Kruger",
+      "url": "https://en.wikipedia.org/wiki/Paul_Kruger"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-braamfontein-cemetery",
+   "spec_id": "site-braamfontein-cemetery",
+   "name": "Braamfontein Cemetery, Johannesburg's oldest",
+   "name_af": "Braamfontein-begraafplaas, Johannesburg se oudste",
+   "type": "cemetery",
+   "date": "1888",
+   "loc": {
+    "lat": -26.19,
+    "lng": 28.027,
+    "precision": "approx",
+    "note": "West end of Braamfontein, between Smit and Graf streets and Enoch Sontonga Avenue; entrance in Graf Street."
+   },
+   "atlas": {
+    "summary": "Opened in 1888, two years after gold was found, Braamfontein is Johannesburg's oldest public cemetery; in the 1890s the bodies from the first town cemetery were moved here. It holds the town's founders, among them the mining commissioners Von Brandis and Jeppe, a memorial to those killed when a dynamite train exploded at Braamfontein in February 1896, and Enoch Sontonga, who wrote 'Nkosi Sikelel' iAfrika' and died in 1905. His grave, recorded only under 'Enoch', was found after a long search, and on Heritage Day, 24 September 1996, it was declared a national monument and a black granite memorial was unveiled.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": {
+     "body": "SAHRA",
+     "sahris_id": "2628AA83",
+     "declared": "1996-09-24",
+     "note": "The Enoch Sontonga Memorial Park was declared a national monument.",
+     "note_af": "Die Enoch Sontonga-gedenkpark is tot nasionale gedenkwaardigheid verklaar.",
+     "src": [
+      "src-sahris-sontonga"
+     ]
+    },
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1888",
+      "note": "First burials."
+     },
+     {
+      "type": "unveiled",
+      "date": "1996-09-24",
+      "note": "The Enoch Sontonga memorial, on the grave declared a national monument."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "src": [
+      "src-joburg-braamfontein-martyrs"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-joburg-braamfontein-martyrs",
+      "title": "Martyrs' graves at Braamfontein",
+      "url": "https://joburg.org.za/media_/Newsroom/Pages/2013%20articles/2011%20%26%202012%20%20Articles/Martyrs-graves-at-Braamfontein-.aspx"
+     },
+     {
+      "id": "src-jcpz-cemetery-history",
+      "title": "The history of Joburg's cemeteries",
+      "url": "https://www.jhbcityparksandzoo.com/services-facilities/cemeteries/history"
+     },
+     {
+      "id": "src-sahris-sontonga",
+      "title": "Enoch Sontonga Memorial Park, Braamfontein Cemetery (2628AA83)",
+      "url": "https://sahris.org.za/node/40578"
+     },
+     {
+      "id": "src-heritageportal-sontonga",
+      "title": "The search for Enoch Sontonga",
+      "url": "https://www.theheritageportal.co.za/article/search-enoch-sontonga"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-fort-harlech",
+   "spec_id": "site-fort-harlech",
+   "name": "Fort Harlech blockhouse",
+   "name_af": "Fort Harlech-blokhuis",
+   "type": "blockhouse",
+   "date": "1900",
+   "loc": {
+    "lat": -26.09693,
+    "lng": 27.78871,
+    "precision": "exact",
+    "note": "Bill Taylor Park, corner of Sarel Oosthuizen and Sarel Potgieter streets, Krugersdorp."
+   },
+   "atlas": {
+    "summary": "A British stone blockhouse from the Anglo-Boer War in Krugersdorp. Of the five blockhouses built around the town it is the only one still standing, and it looked out over the Krugersdorp concentration camp.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": {
+     "grade": "Grade II",
+     "body": "SAHRA",
+     "sahris_id": "2627BB12",
+     "src": [
+      "src-sahris-krugersdorp-blockhouse"
+     ]
+    },
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1900",
+      "note": "Built by British forces during the war; the exact date is not yet confirmed."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "In a public park.",
+     "note_af": "In 'n openbare park.",
+     "src": [
+      "src-samhs-fort-harlech"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-samhs-fort-harlech",
+      "title": "Fort Harlech, Krugersdorp",
+      "url": "https://samilitaryhistory.org/memorial/harlech.html"
+     },
+     {
+      "id": "src-sahris-krugersdorp-blockhouse",
+      "title": "Anglo-Boer War Blockhouse, Memorial, Krugersdorp (inventory 2627BB12)",
+      "url": "https://sahris.org.za/node/40593"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-avalon-cemetery",
+   "spec_id": "site-avalon-cemetery",
+   "name": "Avalon Cemetery, Soweto",
+   "name_af": "Avalon-begraafplaas, Soweto",
+   "type": "cemetery",
+   "date": "1972",
+   "loc": {
+    "lat": -26.2964,
+    "lng": 27.8622,
+    "precision": "exact",
+    "note": "Avalon, between Soweto and Lenasia; the Mendi Memorial stands near the station on its north side."
+   },
+   "atlas": {
+    "summary": "Opened in 1972, Avalon became the cemetery where Soweto buried its struggle heroes, and it is the largest in the country. Hector Pieterson, the 12-year-old killed on 16 June 1976, and Hastings Ndlovu, 15, shot the same morning, lie here, as does the student leader Tsietsi Mashinini, brought home from exile for burial in 1990. Lilian Ngoyi and Helen Joseph, who led the women's march to the Union Buildings in 1956, asked to be buried together here; Charlotte Maxeke and Joe Slovo, whose headstone carries the hammer and sickle, are here too. The graves of Ngoyi, Joseph and Maxeke were declared national heritage sites in August 2010. The cemetery reached capacity in October 2022.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": {
+     "declared": "2010-08",
+     "note": "The graves of Lilian Ngoyi, Helen Joseph and Charlotte Maxeke are national heritage sites.",
+     "note_af": "Die grafte van Lilian Ngoyi, Helen Joseph en Charlotte Maxeke is nasionale erfenisterreine.",
+     "src": [
+      "src-joburg-avalon-heroes"
+     ]
+    },
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1972",
+      "note": null
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "Full for new graves since October 2022; damaged by theft and vandalism.",
+     "note_af": "Vol vir nuwe grafte sedert Oktober 2022; deur diefstal en vandalisme beskadig.",
+     "src": [
+      "src-wiki-avalon",
+      "src-dm-avalon-2022"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-joburg-avalon-heroes",
+      "title": "Heroes buried at Avalon",
+      "url": "https://joburg.org.za/media_/Newsroom/Pages/2013%20articles/2011%20%26%202012%20%20Articles/Heroes-buried-at-Avalon.aspx"
+     },
+     {
+      "id": "src-joburg-avalon-friendship",
+      "title": "Friendship, solidarity at Avalon",
+      "url": "https://joburg.org.za/media_/Newsroom/Pages/2013%20articles/2011%20%26%202012%20%20Articles/2011-02-04-Friendship,solidarity-at-Avalon-.aspx"
+     },
+     {
+      "id": "src-jcpz-avalon-history",
+      "title": "History of Avalon Cemetery",
+      "url": "https://jhbcityparksandzoo.com/blog/history-of-avalon-cemetery"
+     },
+     {
+      "id": "src-wiki-avalon",
+      "title": "Avalon Cemetery",
+      "url": "https://en.wikipedia.org/wiki/Avalon_Cemetery"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-sharpeville-human-rights-precinct",
+   "spec_id": "site-sharpeville-human-rights-precinct",
+   "name": "Sharpeville Human Rights Precinct",
+   "name_af": "Sharpeville Menseregte-erfenisterrein",
+   "type": "memorial",
+   "date": "2001",
+   "loc": {
+    "lat": -26.68722,
+    "lng": 27.87111,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The precinct commemorates victims of the 1960 Sharpeville massacre. South African Tourism dates the memorial opening to 2001; SA History Online records an inauguration on 21 March 2002.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "2001",
+      "note": null
+     },
+     {
+      "type": "opened",
+      "date": "2002-03-21",
+      "note": "Inauguration date reported by SAHO; opening year differs from tourism source."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-tourism-sharpeville-memorial",
+      "title": "Sharpeville Human Rights Precinct",
+      "url": "https://mandela.southafrica.net/map/view/sharpeville-human-rights-precinct"
+     },
+     {
+      "id": "src-wiki-sharpeville-precinct",
+      "title": "Sharpeville Human Rights Precinct",
+      "url": "https://en.wikipedia.org/wiki/Sharpeville_Human_Rights_Precinct"
+     },
+     {
+      "id": "src-saho-sharpeville-precinct",
+      "title": "Sharpeville Human Rights Precinct",
+      "url": "https://sahistory.org.za/place/sharpeville-gauteng"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-walter-sisulu-square",
+   "spec_id": "site-walter-sisulu-square",
+   "name": "Walter Sisulu Square of Dedication, Kliptown",
+   "name_af": "Walter Sisulu-gedenkplein, Kliptown",
+   "type": "memorial",
+   "date": "2005-06-26",
+   "loc": {
+    "lat": -26.27706,
+    "lng": 27.89084,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The square, opened on the fiftieth anniversary of the 1955 Congress of the People, commemorates the Freedom Charter through a public square and central monument.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "2005-06-26",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-8078",
+      "title": "Walter Sisulu Square of Dedication, Kliptown",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=8078"
+     },
+     {
+      "id": "src-jda-walter-sisulu-square",
+      "title": "Walter Sisulu Square of Dedication, Kliptown",
+      "url": "https://www.jda.org.za/walter-sisulu-square-revamp-to-spark-new-growth-in-kliptown/"
+     },
+     {
+      "id": "src-tender-walter-sisulu-location",
+      "title": "Walter Sisulu Square of Dedication, Kliptown",
+      "url": "https://www.etenders.gov.za/home/Download/?blobName=7dd49c15-3792-4326-b931-80e334c2d3e6.pdf&downloadedFileName=RFP10.2024FY.JPC+Walter+Sisulu+of+dedication.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-delville-wood-pretoria",
+   "spec_id": "site-delville-wood-pretoria",
+   "name": "Delville Wood Memorial, Pretoria",
+   "name_af": "Delvillebos-gedenkteken, Pretoria",
+   "type": "memorial",
+   "date": "1925",
+   "loc": {
+    "lat": -25.741369,
+    "lng": 28.211697,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A replica of the central arch at the South African memorial in France, commemorating First World War service. Artefacts catalogues it approximately 1925; the precise Pretoria unveiling date requires confirmation.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1925",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-5075",
+      "title": "Delville Wood Memorial, Pretoria",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=5075"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-mandela-statue-union-buildings",
+   "spec_id": "site-mandela-statue-union-buildings",
+   "name": "Nelson Mandela statue, Union Buildings",
+   "name_af": "Nelson Mandela-standbeeld, Uniegebou",
+   "type": "statue",
+   "date": "2013-12-16",
+   "loc": {
+    "lat": -25.74209,
+    "lng": 28.2115,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The nine-metre bronze statue was unveiled on Reconciliation Day in the Union Buildings' centenary year. It is a distinct sculpture on the grounds of the government complex.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "2013-12-16",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-gov-mandela-union-statue",
+      "title": "Arts and Culture on statue of former President Nelson Mandela at Union Buildings",
+      "url": "https://www.gov.za/news/media-statements/arts-and-culture-statue-former-president-nelson-mandela-union-buildings-21"
+     },
+     {
+      "id": "src-loc-mandela-union-statue",
+      "title": "Statue of Nelson Mandela, Union Buildings (location)",
+      "url": "https://aroundus.com/p/4385546-statue-of-nelson-mandela-union-buildings"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-brenda-fassie-statue",
+   "spec_id": "site-brenda-fassie-statue",
+   "name": "Brenda Fassie Memorial, Newtown",
+   "name_af": "Brenda Fassie-gedenkteken, Newtown",
+   "type": "statue",
+   "date": "2006-03",
+   "loc": {
+    "lat": -26.20407,
+    "lng": 28.03158,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Angus Taylor's seated bronze of the singer was installed beside Bassline in March 2006. The mapped coordinate is its documented original position; the city subsequently moved it to the pedestrian walkway outside Market Theatre after consultation in 2019. The sculpture is a single movable artwork, not two monuments.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "2006-03",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-joburg-brenda-fassie",
+      "title": "Brenda Fassie Memorial, Newtown — City of Johannesburg",
+      "url": "https://arts-culture-heritage.joburg/public-art-inventory/brenda-fassie/"
+     },
+     {
+      "id": "src-brenda-fassie-original-location",
+      "title": "Brenda Fassie Memorial, Newtown — Mapcarta / OpenStreetMap",
+      "url": "https://mapcarta.com/N5733941681"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-kruger-national-park",
+   "spec_id": "site-kruger-national-park",
+   "name": "Kruger National Park",
+   "name_af": "Nasionale Krugerwildtuin",
+   "type": "other",
+   "date": "1926-05-31",
+   "loc": {
+    "lat": -24.9948,
+    "lng": 31.5969,
+    "precision": "town",
+    "note": "Skukuza, the park's main camp and headquarters; the park covers about 19,600 km² of the lowveld."
+   },
+   "atlas": {
+    "summary": "South Africa's first national park was created by the National Parks Act of 1926, which joined the Sabi and Shingwedzi game reserves and the farms between them and named the whole after Paul Kruger, whose government had proclaimed the first reserve in 1898. The minister Piet Grobler steered the bill through Parliament, and the warden James Stevenson-Hamilton, who had spent 24 years building up the reserves, became its first warden. The first tourists drove in in 1927 for a fee of £1. Today the park covers about 19,600 km² and is one of the largest game reserves in Africa.",
+    "dimensions": null,
+    "builders": [
+     {
+      "role": "Proclaimed the first reserve (1898)",
+      "role_af": "Het die eerste reservaat geproklameer (1898)",
+      "name": "President Paul Kruger and the ZAR Volksraad"
+     },
+     {
+      "role": "Warden who built up the reserves (1902–1946)",
+      "role_af": "Opsigter wat die reservate opgebou het (1902–1946)",
+      "name": "James Stevenson-Hamilton"
+     },
+     {
+      "role": "Minister who introduced the National Parks Bill (1926)",
+      "role_af": "Minister wat die wetsontwerp op nasionale parke ingedien het (1926)",
+      "name": "Piet Grobler"
+     }
+    ],
+    "heritage": null,
+    "phases": [
+     {
+      "type": "planned",
+      "date": "1898-03-26",
+      "note": "Sabi Game Reserve proclaimed by the ZAR."
+     },
+     {
+      "type": "opened",
+      "date": "1926-05-31",
+      "note": "National Parks Act: Kruger National Park established."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "Run by South African National Parks.",
+     "note_af": "Word deur Suid-Afrikaanse Nasionale Parke bestuur.",
+     "src": [
+      "src-wiki-kruger-np"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-arcadia-kruger",
+      "title": "A South African Eden: the Kruger National Park (Arcadia)",
+      "url": "https://www.environmentandsociety.org/arcadia/south-african-eden-kruger-national-park"
+     },
+     {
+      "id": "src-saho-sabi-1898",
+      "title": "Hunting is prohibited in the area that is now the Kruger National Park",
+      "url": "https://sahistory.org.za/node/11180"
+     },
+     {
+      "id": "src-wiki-kruger-np",
+      "title": "Kruger National Park",
+      "url": "https://en.wikipedia.org/wiki/Kruger_National_Park"
+     },
+     {
+      "id": "src-wiki-kruger-history",
+      "title": "History of Kruger National Park",
+      "url": "https://en.wikipedia.org/wiki/History_of_Kruger_National_Park"
+     },
+     {
+      "id": "src-mymodernmet-kruger-100",
+      "title": "Kruger National Park celebrates 100 years of wildlife conservation",
+      "url": "https://mymodernmet.com/kruger-national-park-100th-anniversary/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-big-hole-kimberley",
+   "spec_id": "site-big-hole-kimberley",
+   "name": "The Big Hole, Kimberley",
+   "name_af": "Die Groot Gat, Kimberley",
+   "type": "mine",
+   "date": "1871-07",
+   "loc": {
+    "lat": -28.738769,
+    "lng": 24.758263,
+    "precision": "exact",
+    "note": "Centre of the Big Hole, from its OpenStreetMap outline (about 18 ha)."
+   },
+   "atlas": {
+    "summary": "In July 1871 diamonds were found in a low hill called Colesberg Kopje on the farm Vooruitzicht, owned by the De Beer brothers. The rush that followed levelled the hill and turned it into the Kimberley Mine, the 'Big Hole', dug by tens of thousands of workers with picks and shovels. Until it closed in 1914 it yielded about 2,722 kg of diamonds. The diggers' camp, first called New Rush, became the town of Kimberley, and the struggle to control the mine produced De Beers Consolidated Mines under Cecil Rhodes in 1888.",
+    "dimensions": {
+     "width_m": 463,
+     "src": [
+      "src-wiki-kimberley"
+     ],
+     "status": "single-source"
+    },
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1871-07",
+      "note": "Digging begins after diamonds are found on Colesberg Kopje."
+     },
+     {
+      "type": "completed",
+      "date": "1914-08-14",
+      "note": "Mining stops; the hole is left as it is."
+     }
+    ],
+    "status_today": {
+     "state": "museum",
+     "note": "Part of the Big Hole open-mine museum; water now fills the lower part.",
+     "note_af": "Deel van die Big Hole-opemynmuseum; water vul nou die onderste deel.",
+     "src": [
+      "src-wiki-kimberley",
+      "src-showcaves-kimberley"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-britannica-big-hole",
+      "title": "Big Hole",
+      "url": "https://www.britannica.com/topic/Big-Hole"
+     },
+     {
+      "id": "src-tf-kimberley",
+      "title": "Kimberley's Big Hole (chapter in a Routledge volume on mining heritage)",
+      "url": "https://www.taylorfrancis.com/books/9781315263229/chapters/10.4324/9781315263229-11"
+     },
+     {
+      "id": "src-wiki-kimberley",
+      "title": "Kimberley, Northern Cape",
+      "url": "https://en.wikipedia.org/wiki/Kimberley,_Northern_Cape"
+     },
+     {
+      "id": "src-news24-big-hole",
+      "title": "The origin of the Big Hole, Kimberley",
+      "url": "https://www.news24.com/life/travel/go/the-origin-of-the-big-hole-kimberley-20200929"
+     },
+     {
+      "id": "src-showcaves-kimberley",
+      "title": "Big Hole, Kimberley",
+      "url": "https://www.showcaves.com/english/za/mines/Kimberley.html"
+     },
+     {
+      "id": "src-wiki-big-hole",
+      "title": "Big Hole",
+      "url": "https://en.wikipedia.org/wiki/Big_Hole"
+     },
+     {
+      "id": "src-trollope-1878-kimberley",
+      "title": "South Africa, volume 2 (Anthony Trollope, 1878), the Kimberley Mine",
+      "url": "https://en.wikisource.org/wiki/Page:South_Africa_(1878_Volume_2).djvu/188"
+     },
+     {
+      "id": "src-dsae-kimberlite",
+      "title": "kimberlite, noun",
+      "url": "https://dsae.co.za/entry/kimberlite/e03821"
+     },
+     {
+      "id": "src-hansard-1902-kimberley-mines",
+      "title": "Kimberley Diamond Mines (HC Deb 13 March 1902, vol 104 c1262)",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1902/mar/13/kimberley-diamond-mines"
+     },
+     {
+      "id": "src-wiki-jagersfontein-mine",
+      "title": "Jagersfontein Mine",
+      "url": "https://en.wikipedia.org/wiki/Jagersfontein_Mine"
+     },
+     {
+      "id": "src-guinness-hand-excavation",
+      "title": "Largest excavation by hand",
+      "url": "https://www.guinnessworldrecords.com/world-records/93619-largest-excavation-by-hand"
+     },
+     {
+      "id": "src-thebighole-old-town",
+      "title": "Old Town",
+      "url": "https://thebighole.co.za/old_town1.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-magersfontein-scandinavian-memorial",
+   "spec_id": "site-magersfontein-scandinavian-memorial",
+   "name": "Scandinavian Corps memorial, Magersfontein",
+   "name_af": "Skandinawiese Korps-gedenkteken, Magersfontein",
+   "type": "memorial",
+   "date": "1908-04-25",
+   "loc": {
+    "lat": -28.97306,
+    "lng": 24.69827,
+    "precision": "approx",
+    "note": "On the Magersfontein battlefield; the exact spot is not yet mapped"
+   },
+   "atlas": {
+    "summary": "On the Boer side at Magersfontein, the small Scandinavian Corps of volunteers from Sweden, Norway, Denmark and Finland was all but wiped out by the Highland Brigade's attack on 11 December 1899. A memorial to them was unveiled on the battlefield on 25 April 1908, and a new monument followed in 1927. Later research argues that the fallen do not in fact lie beneath the twin crosses long taken to be their graves.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1908-04-25",
+      "note": "The memorial to the Scandinavian Corps is unveiled on the battlefield."
+     },
+     {
+      "type": "unveiled",
+      "date": "1927",
+      "note": "A new monument is unveiled."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-armemuseum-magersfontein-1908",
+      "title": "Skandinaviska monumentet: den finska minnesstenen (photograph, 25 April 1908)",
+      "url": "https://digitaltmuseum.se/0210111533576/skandinaviska-monumentet-den-finska-minnesstenen"
+     },
+     {
+      "id": "src-historia-scandinavian-corps",
+      "title": "The Scandinavian Corps in the Anglo-Boer War (Historia)",
+      "url": "https://upjournals.up.ac.za/index.php/historia/article/download/1851/1736/7220"
+     },
+     {
+      "id": "src-uj-scandinavian-dead",
+      "title": "Scandinavia's Magersfontein dead: their final resting place?",
+      "url": "https://pure.uj.ac.za/en/publications/scandinavias-magersfontein-dead-their-final-resting-place/"
+     },
+     {
+      "id": "src-isidore-scandinavian-memory",
+      "title": "A Scandinavian 'Magna Charta'? The Scandinavian Corps and the politics of memory in South Africa (1899-1927)",
+      "url": "https://isidore.science/document/10670/1.y9mqh2"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-kimberley-diggers-fountain",
+   "spec_id": "site-kimberley-diggers-fountain",
+   "name": "Diggers Memorial Fountain, Kimberley",
+   "name_af": "Delwersgedenkfontein, Kimberley",
+   "type": "memorial",
+   "date": "1960",
+   "loc": {
+    "lat": -28.74425,
+    "lng": 24.767778,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Herman Wald's five-figure fountain in the Ernest Oppenheimer Memorial Gardens commemorates diamond-industry workers.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1960",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-14601",
+      "title": "Diggers Memorial Fountain, Kimberley",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=14601"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-church-of-the-vow",
+   "spec_id": "site-church-of-the-vow",
+   "name": "Church of the Vow (Geloftekerk)",
+   "name_af": "Geloftekerk",
+   "type": "place-of-worship",
+   "date": "1841",
+   "loc": {
+    "lat": -29.599081,
+    "lng": 30.382249,
+    "precision": "exact",
+    "note": "In the grounds of the Msunduzi Museum's Voortrekker Complex, Pietermaritzburg (SAHRIS position)"
+   },
+   "atlas": {
+    "summary": "Before the Battle of Blood River the trekkers vowed that, if God gave them victory, they would build a church in His honour. They kept the promise in Pietermaritzburg, capital of their Republic of Natalia: a building fund was opened in 1839, the church went up in 1839–41, and Erasmus Smit and then Daniel Lindley served as its ministers. On 16 December 1912 it was opened as the Voortrekker Museum, now part of the Msunduzi Museum; its octagonal pulpit of 1840–41 survives.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1839",
+      "note": "A building fund is opened and work begins."
+     },
+     {
+      "type": "completed",
+      "date": "1841",
+      "note": "The church is finished and inaugurated (1840 in some sources)."
+     },
+     {
+      "type": "opened",
+      "date": "1912-12-16",
+      "note": "Opened as the Voortrekker Museum."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-sahris-church-of-the-vow",
+      "title": "Church of the Vow, Pietermaritzburg",
+      "url": "https://sahris.org.za/node/98607"
+     },
+     {
+      "id": "src-sahris-church-of-the-vow-site",
+      "title": "Church of the Vow, Pietermaritzburg (site record)",
+      "url": "https://sahris.sahra.org.za/sites/924360050"
+     },
+     {
+      "id": "src-up-church-of-the-vow",
+      "title": "The cultural significance of the Church of the Vow in Pietermaritzburg, KwaZulu-Natal (dissertation)",
+      "url": "https://repository.up.ac.za/items/000a53cc-4108-40e9-a4f2-fb310bd97528"
+     },
+     {
+      "id": "src-sahris-voortrekker-pulpit",
+      "title": "Site inspection report for the Voortrekker pulpit in KwaZulu-Natal",
+      "url": "https://sahris.sahra.org.za/sites/default/files/additionaldocs/Site%20inspection%20report%20for%20Voortrekker%20Pulpit%20in%20Kwazulu%20Natal%20%20.pdf"
+     },
+     {
+      "id": "src-wiki-pmb-timeline",
+      "title": "Timeline of Pietermaritzburg",
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_Pietermaritzburg"
+     },
+     {
+      "id": "src-fhya-msunduzi",
+      "title": "Msunduzi Museum incorporating the Voortrekker Complex",
+      "url": "https://fhya.uct.ac.za/msunduzi-museum-incorporating-the-voortrekker-complex"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-fort-mistake",
+   "spec_id": "site-fort-mistake",
+   "name": "Fort Mistake (Fort One Tree Hill)",
+   "name_af": "Fort Mistake (Fort One Tree Hill)",
+   "type": "fort",
+   "date": "1881-03",
+   "loc": {
+    "lat": -28.168258,
+    "lng": 29.959644,
+    "precision": "exact",
+    "note": "On a rocky knoll above Mkupe Pass, east of the N11 between Ladysmith and Newcastle, in the western Biggarsberg"
+   },
+   "atlas": {
+    "summary": "A small British signal fort of neatly dressed dry stone, built in early March 1881, after the defeat at Majuba, on a knoll above Mkupe Pass, where the road from Ladysmith to Newcastle crosses the Biggarsberg. Sir Evelyn Wood had a chain of signal posts built along that road during the armistice, in case the war resumed and the Boers came down into Natal. Maps called it Fort One Tree Hill. The heritage register describes it as built in the style of the Indian hill forts; reinforcements from India were camped nearby. After about 1910 a mapmaker moved the name One Tree Hill to the hill across the road, the fort no longer matched its map, and local people began calling it Fort Mistake.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": {
+     "grade": "Grade II",
+     "body": "SAHRA (former national monument)",
+     "sahris_id": "2829BB9",
+     "note": "Declared a national monument in Government Gazette 5810 (notice 2425); SAHRIS does not show the date. A University of the Witwatersrand expedition asked for protection in 1924, and the Talana Museum says this was granted 55 years later, which would be about 1979.",
+     "note_af": "In Staatskoerant 5810 (kennisgewing 2425) tot nasionale gedenkwaardigheid verklaar; SAHRIS toon nie die datum nie. 'n Ekspedisie van die Universiteit van die Witwatersrand het in 1924 om beskerming gevra, en die Talana-museum sê dit is 55 jaar later toegestaan, wat sowat 1979 sou wees.",
+     "src": [
+      "src-sahris-fort-mistake",
+      "src-talana-fort-mistake",
+      "src-heritageportal-fort-mistake"
+     ]
+    },
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1881-03",
+      "note": "Built in early March 1881, after Majuba (27 February), during the armistice, as one of the signal forts Sir Evelyn Wood had put up between Ladysmith and Newcastle. The war artist C. E. Fripp of The Graphic saw the work at Mkupe early that month. No day-by-day record survives."
+     },
+     {
+      "type": "renamed",
+      "date": "1910",
+      "note": "After about 1910 a mapmaker dropped the name Mkupe and moved One Tree Hill across the road; the fort no longer stood on 'its' hill and became known as Fort Mistake. The name was fixed by 1924."
+     }
+    ],
+    "status_today": {
+     "state": "ruin",
+     "note": "The dry-stone walls still stand on the knoll. It is on private land: the Talana Museum advises asking at Fort Mistake Country Lodge, across the road, before climbing up.",
+     "note_af": "Die droëklipmure staan nog op die koppie. Dit is op privaatgrond: die Talana-museum raai aan dat besoekers eers by Fort Mistake Country Lodge, oorkant die pad, vra voordat hulle uitklim.",
+     "src": [
+      "src-talana-fort-mistake",
+      "src-battlefieldsroute-fort-mistake"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-sahris-fort-mistake",
+      "title": "Fort Mistake, Farm Quagga's Kirk 1168, Klip River District (site record 2829BB9)",
+      "url": "https://sahris.org.za/node/41045"
+     },
+     {
+      "id": "src-talana-fort-mistake",
+      "title": "Fort Mistake",
+      "url": "https://www.talana.co.za/?p=30"
+     },
+     {
+      "id": "src-heritageportal-fort-mistake",
+      "title": "How Fort Mistake got its name (Pam McFadden, curator of the Talana Museum, 15 June 2019)",
+      "url": "https://www.theheritageportal.co.za/article/how-fort-mistake-got-its-name"
+     },
+     {
+      "id": "src-battlefieldsroute-fort-mistake",
+      "title": "Fort Mistake (with GPS position and a photograph of the fort)",
+      "url": "https://www.battlefieldsroute.co.za/place/fort-mistake/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-blood-river-laager",
+   "spec_id": "site-blood-river-laager",
+   "name": "Blood River Monument: the bronze laager",
+   "name_af": "Bloedrivier-monument: die bronslaer",
+   "type": "memorial",
+   "date": "1971-12-16",
+   "loc": {
+    "lat": -28.105278,
+    "lng": 30.541667,
+    "precision": "approx",
+    "note": "West bank of the Ncome (Blood River), on the site of the 1838 laager"
+   },
+   "atlas": {
+    "summary": "On the west bank of the Ncome, where Andries Pretorius's laager stood on 16 December 1838, 64 life-size ox-wagons of iron coated in bronze stand in a ring around the stone cairn that marked the battle site. Designed by Kobus Esterhuizen, the laager was unveiled on 16 December 1971; an earlier granite ox-wagon monument was moved to make room for it. The historian John Laband points out that the ring does not follow the real laager's position exactly.",
+    "dimensions": null,
+    "builders": [
+     {
+      "role": "Designer",
+      "role_af": "Ontwerper",
+      "name": "Kobus Esterhuizen"
+     }
+    ],
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1971-12-16",
+      "note": "The bronze laager of 64 wagons is unveiled on the site of the 1838 laager."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-dm-laband-blood-river-2023",
+      "title": "John Laband on the emotional significance of the Battle of Blood River",
+      "url": "https://www.dailymaverick.co.za/article/2023-01-26-john-laband-on-the-emotional-significance-of-battle-of-blood-river/"
+     },
+     {
+      "id": "src-sahris-ncome-museum",
+      "title": "Ncome Museum and Monument (2830BA102)",
+      "url": "https://sahris.org.za/node/346761"
+     },
+     {
+      "id": "src-wheretostay-blood-river",
+      "title": "Battle of Blood River",
+      "url": "https://www.wheretostay.co.za/topic/3381-battle-of-blood-river"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-ncome-museum",
+   "spec_id": "site-ncome-museum",
+   "name": "Ncome Monument and Museum",
+   "name_af": "Ncome-monument en -museum",
+   "type": "museum",
+   "date": "1998",
+   "loc": {
+    "lat": -28.105278,
+    "lng": 30.545833,
+    "precision": "approx",
+    "note": "East bank of the Ncome, facing the bronze laager across the river"
+   },
+   "atlas": {
+    "summary": "Across the river from the bronze laager, on the side from which the Zulu army attacked, the Ncome Monument and Museum remember the amaZulu who fought and died on 16 December 1838. In 1998 a committee appointed by the national Department of Arts, Culture, Science and Technology to reinterpret the battle recommended honouring Zulu courage as the older monuments honour the Voortrekkers; the new monument was built facing the laager, and the museum opened in November 1999.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1998",
+      "note": "The Ncome monument is built facing the laager across the river."
+     },
+     {
+      "type": "opened",
+      "date": "1999-11",
+      "note": "The Ncome Museum opens."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-dm-ncome-extract",
+      "title": "Book extract: the Battle of Blood River Reinterpretation Committee and the Ncome monument",
+      "url": "https://www.dailymaverick.co.za/?p=1540725"
+     },
+     {
+      "id": "src-dm-laband-blood-river-2023",
+      "title": "John Laband on the emotional significance of the Battle of Blood River",
+      "url": "https://www.dailymaverick.co.za/article/2023-01-26-john-laband-on-the-emotional-significance-of-battle-of-blood-river/"
+     },
+     {
+      "id": "src-sahris-ncome-museum",
+      "title": "Ncome Museum and Monument (2830BA102)",
+      "url": "https://sahris.org.za/node/346761"
+     },
+     {
+      "id": "src-v12-ncome-museum",
+      "title": "Ncome Museum",
+      "url": "https://ncome.co.za/museum/"
+     },
+     {
+      "id": "src-places-blood-river",
+      "title": "Blood River Heritage Site",
+      "url": "https://www.places.co.za/info/tourist-attraction/blood-river-heritage-site.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-isandlwana-zulu-memorial",
+   "spec_id": "site-isandlwana-zulu-memorial",
+   "name": "Isandlwana memorial to the Zulu army",
+   "name_af": "Isandlwana-gedenkteken vir die Zoeloeleër",
+   "type": "memorial",
+   "date": "1999-01-22",
+   "loc": {
+    "lat": -28.35748,
+    "lng": 30.65435,
+    "precision": "approx",
+    "note": "On the Isandlwana battlefield near its entrance; the exact spot is not yet mapped"
+   },
+   "atlas": {
+    "summary": "For 120 years the battlefield of Isandlwana had cairns and memorials only for the British dead. On 22 January 1999, the 120th anniversary of the battle, a memorial to the Zulu army was unveiled, commissioned by the KwaZulu Monuments Council and designed by Gert Swart. A giant bronze isiqu, the necklace of valour a Zulu king gave his bravest warriors, lies on a round base that recalls a homestead, with bronze headrests for the fallen. Metal thieves damaged it in 2008.",
+    "dimensions": null,
+    "builders": [
+     {
+      "role": "Designer",
+      "role_af": "Ontwerper",
+      "name": "Gert Swart"
+     }
+    ],
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1999-01-22",
+      "note": "Unveiled on the 120th anniversary of the battle."
+     },
+     {
+      "type": "damaged",
+      "date": "2008-08",
+      "note": "Metal thieves saw off parts of the bronze necklace."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-edinburgh-isandlwana-zulu",
+      "title": "Isandlwana Zulu Memorial, KwaZulu-Natal",
+      "url": "https://www.sawarmemorials.ed.ac.uk/isandlwana-zulu-memorial-kwazulu-natal/"
+     },
+     {
+      "id": "src-artway-swart-isandlwana",
+      "title": "Gert Swart: Isandlwana Monument",
+      "url": "https://artway.eu/nl/posts/gert-swart-isandlwana-monument"
+     },
+     {
+      "id": "src-mg-2008-isandlwana",
+      "title": "Thieves vandalise Isandlwana statue",
+      "url": "https://mg.co.za/?p=451777"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-king-shaka-memorial",
+   "spec_id": "site-king-shaka-memorial",
+   "name": "King Shaka Memorial, KwaDukuza",
+   "name_af": "Koning Shaka-gedenkteken, KwaDukuza",
+   "type": "memorial",
+   "date": "1932",
+   "loc": {
+    "lat": -29.340069,
+    "lng": 31.294461,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Commissioned at the initiative of King Solomon kaDinuzulu and funded by Zulu people, the memorial marks the traditional burial site of King Shaka. It was declared a national monument in 1938.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1932",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-17670",
+      "title": "King Shaka Memorial, KwaDukuza",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17670"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-dick-king-statue-durban",
+   "spec_id": "site-dick-king-statue-durban",
+   "name": "Dick King Memorial, Durban",
+   "name_af": "Dick King-gedenkteken, Durban",
+   "type": "statue",
+   "date": "1915",
+   "loc": {
+    "lat": -29.861594,
+    "lng": 31.025375,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The equestrian memorial commemorates Dick King's 1842 ride to Grahamstown to seek assistance for the British garrison at Port Natal.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1915",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-11828",
+      "title": "Dick King Memorial, Durban",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=11828"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-bloukrans-monument",
+   "spec_id": "site-bloukrans-monument",
+   "name": "Bloukrans Monument, Estcourt district",
+   "name_af": "Bloukransmonument, Estcourt-distrik",
+   "type": "memorial",
+   "date": "1897",
+   "loc": {
+    "lat": -28.850567,
+    "lng": 29.842939,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The memorial marks the common grave of Voortrekkers killed during the February 1838 attacks. The remains were reinterred in 1895 and the monument erected in 1897.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1897",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-17666",
+      "title": "Bloukrans Monument, Estcourt district",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17666"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-castle-of-good-hope",
+   "spec_id": "site-castle-of-good-hope",
+   "name": "Castle of Good Hope",
+   "name_af": "Kasteel die Goeie Hoop",
+   "type": "fort",
+   "date": "1666-01-02",
+   "loc": {
+    "lat": -33.9258,
+    "lng": 18.4278,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The VOC built this five-pointed stone star fort between 1666 and 1679 to replace Van Riebeeck's fort of clay and timber, after rumours in the 1660s of war between England and the Netherlands made a stronger defence urgent. It is the oldest colonial building still standing in South Africa.",
+    "dimensions": null,
+    "builders": [
+     {
+      "role": "Engineer",
+      "role_af": "Ingenieur",
+      "name": "Pieter Dombaer"
+     },
+     {
+      "role": "Carpenter",
+      "role_af": "Timmerman",
+      "name": "Adriaan van Braeckel"
+     },
+     {
+      "role": "Master mason",
+      "role_af": "Meestermesselaar",
+      "name": "Douwe Steyn"
+     }
+    ],
+    "heritage": {
+     "note": "Declared a national monument in 1936.",
+     "note_af": "In 1936 tot nasionale gedenkwaardigheid verklaar.",
+     "declared": "1936",
+     "src": [
+      "src-capetown-travel-castle",
+      "src-wiki-castle"
+     ]
+    },
+    "phases": [
+     {
+      "type": "construction",
+      "date": "1666-01-02",
+      "note": "The four cornerstones are laid, by Commander Zacharias Wagenaer among others."
+     },
+     {
+      "type": "completed",
+      "date": "1679-04-26",
+      "note": "The old fort is vacated and the five bastions are named after titles of William III of Orange."
+     }
+    ],
+    "status_today": {
+     "state": "museum",
+     "note": "Open to the public as a heritage site and museum.",
+     "note_af": "Oop vir die publiek as erfenisterrein en museum.",
+     "src": [
+      "src-wiki-castle",
+      "src-castle-official"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-saho-castle-cornerstones",
+      "title": "The four corner stones of the castle (Kasteel de Goede Hoop) at the Cape are laid",
+      "url": "https://www.sahistory.org.za/dated-event/four-corner-stones-castle-kasteel-de-goede-hoop-cape-are-laid"
+     },
+     {
+      "id": "src-saho-castle-completed",
+      "title": "The Castle of Good Hope, oldest surviving colonial building in South Africa, is completed",
+      "url": "https://sahistory.org.za/dated-event/castle-good-hope-oldest-surviving-colonial-building-south-africa-completed"
+     },
+     {
+      "id": "src-saho-place-castle",
+      "title": "Castle of Good Hope",
+      "url": "https://www.sahistory.org.za/place/castle-good-hope"
+     },
+     {
+      "id": "src-castle-official",
+      "title": "Castle of Good Hope (official website)",
+      "url": "https://www.castleofgoodhope.co.za/"
+     },
+     {
+      "id": "src-govza-castle-350",
+      "title": "Minister Nosiviwe Mapisa-Nqakula: 350 years of existence of Castle of Good Hope",
+      "url": "https://www.gov.za/speeches/castle-good-hope-09-december-9-dec-2016-0000"
+     },
+     {
+      "id": "src-sahris-castle",
+      "title": "Castle of Good Hope (SAHRIS site record 920180056)",
+      "url": "https://sahris.sahra.org.za/sites/920180056"
+     },
+     {
+      "id": "src-britannica-kids-castle",
+      "title": "Castle of Good Hope",
+      "url": "https://kids.britannica.com/students/article/Castle-of-Good-Hope/606896"
+     },
+     {
+      "id": "src-capetown-travel-castle",
+      "title": "Five facts you didn't know about the Castle of Good Hope",
+      "url": "https://www.capetown.travel/fun-facts-about-the-castle-of-good-hope/"
+     },
+     {
+      "id": "src-capetown-travel-castle-materials",
+      "title": "Castle of Good Hope: a Cape Town landmark",
+      "url": "https://www.capetown.travel/?p=140809"
+     },
+     {
+      "id": "src-wanted-castle-350",
+      "title": "350th anniversary of Cape Town Castle",
+      "url": "https://wantedinafrica.com/news/350th-anniversary-of-cape-town-castle.html"
+     },
+     {
+      "id": "src-wiki-castle",
+      "title": "Castle of Good Hope",
+      "url": "https://en.wikipedia.org/wiki/Castle_of_Good_Hope"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-tana-baru",
+   "spec_id": "site-tana-baru",
+   "name": "Tana Baru, the Bo-Kaap's Muslim cemetery",
+   "name_af": "Tana Baru, die Bo-Kaap se Moslembegraafplaas",
+   "type": "cemetery",
+   "date": "1805-10-02",
+   "loc": {
+    "lat": -33.9186,
+    "lng": 18.415,
+    "precision": "exact",
+    "note": "Upper Bo-Kaap, on the slopes of Signal Hill, Cape Town."
+   },
+   "atlas": {
+    "summary": "After the Batavian government granted Muslims at the Cape freedom of worship in 1804, the first piece of land for a Muslim cemetery was granted to Frans van Bengalen on 2 October 1805; the area may have been used for burials unofficially before that. Its Malay name means 'new ground'. Many of those buried here were enslaved people and political exiles from the East Indies and their descendants, and three revered early imams lie here with shrines over their graves: Tuan Nuruman, Tuan Sayed Alawie and Tuan Guru (Imam Abdullah Kadi Abdus Salaam, died 1807), the prince from Tidore who set up the first Islamic school at the Cape after his release from Robben Island. The cemetery was closed in January 1886 under the Public Health Act of 1883, which provoked the 'cemetery riots' in Cape Town.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1805-10-02",
+      "note": "Land granted to Frans van Bengalen."
+     },
+     {
+      "type": "removed",
+      "date": "1886-01-15",
+      "note": "Closed under the Public Health Act No. 4 of 1883."
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "Closed for burials; looked after by the Tana Baru Trust.",
+     "note_af": "Gesluit vir begrafnisse; deur die Tana Baru Trust versorg.",
+     "src": [
+      "src-wiki-tana-baru"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-gori-tana-baru",
+      "title": "Tana Baru: the historical cemetery of the Muslim community of Cape Town (chapter)",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110541441-011/pdf"
+     },
+     {
+      "id": "src-saho-tana-baru-closed",
+      "title": "The historic Tana Baru Muslim cemetery is forced to close",
+      "url": "https://sahistory.org.za/node/11107"
+     },
+     {
+      "id": "src-saho-tana-baru-1805",
+      "title": "Tana Baru granted to Frans van Bengalen (dated event)",
+      "url": "https://sahistory.org.za/st/dated-event/historic-tana-baru-muslim-cemetery-forced-close"
+     },
+     {
+      "id": "src-heritageportal-tana-baru",
+      "title": "Visiting the oldest extant cemetery in South Africa",
+      "url": "https://www.theheritageportal.co.za/article/visiting-oldest-extant-cemetery-south-africa"
+     },
+     {
+      "id": "src-wiki-tana-baru",
+      "title": "Tana Baru Cemetery",
+      "url": "https://en.wikipedia.org/wiki/Tana_Baru_Cemetery"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-post-office-tree",
+   "spec_id": "site-post-office-tree",
+   "name": "Post Office Tree, Mossel Bay",
+   "name_af": "Poskantoorboom, Mosselbaai",
+   "type": "other",
+   "date": "1500",
+   "loc": {
+    "lat": -34.18045,
+    "lng": 22.14145,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A historic milkwood associated with Portuguese shipboard correspondence. The Dias Museum describes a letter left in a sailor's shoe in 1500 and recovered in July 1501. A boot-shaped postbox was installed in 1963; the identity of the original tree is a historical tradition.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1500",
+      "note": "Traditional beginning of the shore-based postal practice at this location; identity of the original tree is not established."
+     },
+     {
+      "type": "completed",
+      "date": "1963",
+      "note": "Commemorative boot-shaped postbox installed; not the date the tree grew."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-dias-post-office-tree",
+      "title": "The Post Office Tree",
+      "url": "https://diasmuseum.co.za/post-office-tree/"
+     },
+     {
+      "id": "src-osm-post-office-tree",
+      "title": "Post Office Tree location",
+      "url": "https://mapcarta.com/N2694265433"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-jan-van-riebeeck-statue",
+   "spec_id": "site-jan-van-riebeeck-statue",
+   "name": "Jan van Riebeeck statue, Cape Town",
+   "name_af": "Jan van Riebeeck-standbeeld, Kaapstad",
+   "type": "statue",
+   "date": "1899-05-18",
+   "loc": {
+    "lat": -33.91944,
+    "lng": 18.42598,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "John Tweed's bronze statue was presented by Cecil Rhodes and unveiled by Cape Town mayor Thomas Ball. It commemorates the VOC administrator associated with the establishment of the Cape settlement and is a contested colonial symbol.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1899-05-18",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-saho-riebeeck-statue",
+      "title": "Jan van Riebeeck statue, Cape Town",
+      "url": "https://sahistory.org.za/dated-event/jan-van-riebeecks-statue-presented-cecil-john-rhodes-unveiled-cape-town"
+     },
+     {
+      "id": "src-loc-riebeeck-statue",
+      "title": "Jan van Riebeeck statue, Cape Town",
+      "url": "https://aroundus.com/p/4351306-statue-of-jan-van-riebeeck"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-cape-town-cenotaph",
+   "spec_id": "site-cape-town-cenotaph",
+   "name": "Cape Town Cenotaph",
+   "name_af": "Kaapstadse Senotaaf",
+   "type": "memorial",
+   "date": "1924-08-03",
+   "loc": {
+    "lat": -33.9187,
+    "lng": 18.4268,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Vernon March designed this war memorial, unveiled by the Earl of Athlone. Later dedications commemorate service in the Second World War and Korean War.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1924-08-03",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-wiki-cape-cenotaph",
+      "title": "Cape Town Cenotaph",
+      "url": "https://en.wikipedia.org/wiki/The_Cenotaph,_Cape_Town"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-maria-van-riebeeck-statue",
+   "spec_id": "site-maria-van-riebeeck-statue",
+   "name": "Maria van Riebeeck statue, Cape Town",
+   "name_af": "Maria van Riebeeck-standbeeld, Kaapstad",
+   "type": "statue",
+   "date": "1954-10-02",
+   "loc": {
+    "lat": -33.919472,
+    "lng": 18.426083,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Dirk Wolbers's bronze statue was a Dutch gift unveiled by Prince Bernhard in the Company's Garden, before being relocated to Heerengracht in 1969 beside the Jan van Riebeeck statue.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1954-10-02",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-wiki-maria-riebeeck-statue",
+      "title": "Maria van Riebeeck statue, Cape Town",
+      "url": "https://en.wikipedia.org/wiki/Statue_of_Maria_van_Riebeeck"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-mandela-statue-drakenstein",
+   "spec_id": "site-mandela-statue-drakenstein",
+   "name": "Nelson Mandela statue, Drakenstein prison",
+   "name_af": "Nelson Mandela-standbeeld, Drakenstein-gevangenis",
+   "type": "statue",
+   "date": "2008-08-21",
+   "loc": {
+    "lat": -33.8439,
+    "lng": 19.01641,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The bronze statue at the former Victor Verster Prison commemorates Mandela's release in February 1990; the monument itself was unveiled in August 2008.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "2008-08-21",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-nmf-drakenstein-statue",
+      "title": "Nelson Mandela statue, Drakenstein prison",
+      "url": "https://www.nelsonmandela.org/news/entry/nelson-mandela-statue-unveiled-in-cape-town"
+     },
+     {
+      "id": "src-osm-drakenstein-statue",
+      "title": "Nelson Mandela statue, Drakenstein prison",
+      "url": "https://mapcarta.com/N11357998569"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-dias-caravel-replica",
+   "spec_id": "site-dias-caravel-replica",
+   "name": "Bartolomeu Dias caravel replica, Mossel Bay",
+   "name_af": "Bartolomeu Dias-karveelreplika, Mosselbaai",
+   "type": "other",
+   "date": "1988",
+   "loc": {
+    "lat": -34.18023,
+    "lng": 22.14162,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "A full-size replica of the caravel associated with Dias's 1488 voyage, displayed in the Maritime Museum during the 500-year commemoration in 1988. Distinct from the Post Office Tree.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1988",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-dias-museum-complex-caravel",
+      "title": "Bartolomeu Dias caravel replica, Mossel Bay — Dias Museum",
+      "url": "https://diasmuseum.co.za/complex/"
+     },
+     {
+      "id": "src-dias-museum-location-caravel",
+      "title": "Bartolomeu Dias caravel replica, Mossel Bay — ShotHotspot",
+      "url": "https://www.shothotspot.com/hotspot/mossel-bay/bartolomeu-dias-museum"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-gugulethu-seven-memorial",
+   "spec_id": "site-gugulethu-seven-memorial",
+   "name": "Gugulethu Seven Memorial",
+   "name_af": "Gugulethu Sewe-gedenkteken",
+   "type": "memorial",
+   "date": "2005-03-21",
+   "loc": {
+    "lat": -33.9674,
+    "lng": 18.567883,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The seven-part memorial honours anti-apartheid activists killed by apartheid security forces on 3 March 1986. Unveiled on Human Rights Day in 2005 and declared a provincial heritage site on 28 May 2021.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": {
+     "grade": "Grade II",
+     "body": "Heritage Western Cape",
+     "declared": "2021-05-28",
+     "src": [
+      "src-gugulethu-seven-gazette"
+     ]
+    },
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "2005-03-21",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-gugulethu-seven-gazette",
+      "title": "Gugulethu Seven Memorial — Heritage Western Cape",
+      "url": "https://hwc.org.za/sites/default/files/Gugulethu%207%20QR%20Code%20Historical%20Information.pdf"
+     },
+     {
+      "id": "src-gugulethu-seven-unveiling",
+      "title": "Gugulethu Seven Memorial — IOL",
+      "url": "https://iol.co.za/news/politics/2005-03-22-memorial-honours-gugulethu-seven/"
+     }
+    ]
+   }
+  }
+ ]
+}

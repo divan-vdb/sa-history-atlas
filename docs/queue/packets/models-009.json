@@ -1,0 +1,2591 @@
+{
+ "batch": "models-009",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q20612491",
+   "spec_id": "Q20612491",
+   "name": "Dutch Reformed Church, Aberdeen",
+   "name_af": "NG gemeente Aberdeen",
+   "type": "religious",
+   "loc": {
+    "lng": 24.06331,
+    "lat": -32.47561
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Aberdeen is a congregation of the Dutch Reformed Church in the Synod of Eastern Cape. It is one of six congregations established in 1855 in what was then the Cape Colony, and the penultimate of the year. Jansenville, also in the Eastern Province, was first on February 4, Ceres was second on March 21, Sutherland third, then Aberdeen, Heidelberg fifth and Simon's Town sixth. The church is the tallest congregation in the country.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20612491",
+    "url": "https://www.wikidata.org/wiki/Q20612491",
+    "labels": {
+     "af": "NG gemeente Aberdeen",
+     "en": "Dutch Reformed Church, Aberdeen"
+    },
+    "description": "church in Aberdeen Eastern Cape",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -32.475611111111114,
+     "lng": 24.063305555555555
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Aberdeen Church, South Africa.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Aberdeen_Church%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Aberdeen_Church,_South_Africa.jpg",
+     "credit": "Ralph Malan",
+     "licence": "CC BY 2.0",
+     "date": "2013-06-12 13:45",
+     "description": "Aberdeen Church, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Aberdeen",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Aberdeen",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Aberdeen is a congregation of the Dutch Reformed Church in the Synod of Eastern Cape. It is one of six congregations established in 1855 in what was then the Cape Colony, and the penultimate of the year. Jansenville, also in the Eastern Province, was first on February 4, Ceres was second on March 21, Sutherland third, then Aberdeen, Heidelberg fifth and Simon's Town sixth. The church is the tallest congregation in the country.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Aberdeen",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Aberdeen",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Aberdeen is ’n gemeente van die Nederduitse Gereformeerde Kerk in die Sinode van Oos-Kaapland. Dit is een van ses gemeentes wat in die jaar 1855 in die destydse Kaapkolonie tot stand gekom het, maar die voorlaaste van die jaar. Jansenville, ook in die Oostelike Provinsie, was eerste op 4 Februarie, Ceres was tweede op 21 Maart, Sutherland derde, dan Aberdeen, Heidelberg vyfde en Simonstad sesde.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20613924",
+   "spec_id": "Q20613924",
+   "name": "Dutch Reformed Church, Jansenville",
+   "name_af": "NG gemeente Jansenville",
+   "type": "religious",
+   "loc": {
+    "lng": 24.6638,
+    "lat": -32.9439
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Jansenville was the first of a total of seven congregations of the Dutch Reformed Church that was founded in 1855 and is therefore the 61st oldest congregation in the entire Church and the 13th oldest congregation in the Synod of Eastern Cape. The NG municipality Middelburg, Cape, merged with its daughter municipality Middelburg-Uitsig as Middelburg-Karoo in 2010 and that year has since been indicated as its founding date, because Jansenville moved up one place.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20613924",
+    "url": "https://www.wikidata.org/wiki/Q20613924",
+    "labels": {
+     "af": "NG gemeente Jansenville",
+     "en": "Dutch Reformed Church, Jansenville"
+    },
+    "description": "church in the Eastern Cape",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -32.9439,
+     "lng": 24.6638
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "NG kerk Jansenville 2013 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/NG_kerk_Jansenville_2013_1.jpg/960px-NG_kerk_Jansenville_2013_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NG_kerk_Jansenville_2013_1.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "2013-11-02",
+     "description": "Kerkgebou, af:NG gemeente Jansenville"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Jansenville",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Jansenville",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Jansenville was the first of a total of seven congregations of the Dutch Reformed Church that was founded in 1855 and is therefore the 61st oldest congregation in the entire Church and the 13th oldest congregation in the Synod of Eastern Cape. The NG municipality Middelburg, Cape, merged with its daughter municipality Middelburg-Uitsig as Middelburg-Karoo in 2010 and that year has since been indicated as its founding date, because Jansenville moved up one place.\nThe Murraysburg Reformed Church and the Dutch Reformed Church in Aberdeen, also both in the Presbytery of Graaff-Reinet, were also founded in the year 1855. The other four congregations are all in the current Synod of Western and Southern Cape, namely Ceres, Sutherland, Heidelberg, Western Cape and Simonstad, which would later be known as Vishoek.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Jansenville",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Jansenville",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Jansenville was die eerste van altesaam sewe gemeentes van die Nederduitse Gereformeerde Kerk wat in 1855 gestig is en is daarom die 61ste oudste gemeente in die hele Kerk en die 13de oudste gemeente in die Sinode van Oos-Kaapland. Die NG gemeente Middelburg, Kaap, het in 2010 met sy dogtergemeente Middelburg-Uitsig saamgesmelt as Middelburg-Karoo en daardie jaartal word sedertdien as sy stigtingsdatum aandui, want Jansenville een plek laat opskuif het.\nDie NG gemeente Murraysburg en Aberdeen, ook albei in die Ring van Graaff-Reinet, is ook in die jaar 1855 gestig. Die ander vier gemeentes is almal in die huidige Sinode van Wes-en-Suid-Kaapland, naamlik Ceres, Sutherland, Heidelberg, Wes-Kaap en Simonstad, wat later as Vishoek sou bekend staan.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13035577",
+   "spec_id": "Q13035577",
+   "name": "Dutch Reformed Church, Nieu-Bethesda",
+   "name_af": "NG gemeente Nieu-Bethesda",
+   "type": "religious",
+   "loc": {
+    "lng": 24.55524,
+    "lat": -31.86776
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Nieu-Bethesda is a congregation of the Dutch Reformed Church in the Eastern Cape province and in the Synodal area of the NG Church in the Eastern Cape with the town of Nieu-Bethesda as its centre. By 2012, it was, after the congregations Klipplaat and Waterford, the smallest NG congregation in the Synod with only 58 professing members.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035577",
+    "url": "https://www.wikidata.org/wiki/Q13035577",
+    "labels": {
+     "af": "NG gemeente Nieu-Bethesda",
+     "en": "Dutch Reformed Church, Nieu-Bethesda"
+    },
+    "description": "church in Nieu-Bethesda, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -31.867762307902133,
+     "lng": 24.55523797414416
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Nieu-Bethesda"
+    ],
+    "picture_for_reference_only": {
+     "file": "NG kerk Nieu-Bethesda.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/NG_kerk_Nieu-Bethesda.jpg/960px-NG_kerk_Nieu-Bethesda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NG_kerk_Nieu-Bethesda.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "11 Junie 2012",
+     "description": "Kerkgebou van die af:NG gemeente Nieu-Bethesda"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Nieu-Bethesda",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Nieu-Bethesda",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Nieu-Bethesda is a congregation of the Dutch Reformed Church in the Eastern Cape province and in the Synodal area of the NG Church in the Eastern Cape with the town of Nieu-Bethesda as its centre. By 2012, it was, after the congregations Klipplaat and Waterford, the smallest NG congregation in the Synod with only 58 professing members.\nThe settlement above which the graceful church building towers is situated in a tree-lined valley, 1 340 m above sea level and near the highest mountain in the Karoo, Kompasberg, the watershed between the Orange and Sundays Rivers. In 1778, the explorer Robert Jacob Gordon saw streams flowing in all directions from the summit of the mountain, hence the name. It was the highest mountain peak in the then Cape Province, but has been in the Eastern Cape Province since 1994. The name of the settlement was initially Nieuwe Bethesda, then Nu-Bethesda (the correct spelling), only to become Nieu-Bethesda in later years. (In English it sometimes appears as New Bethesda, although this is not customary.) According to the charter, the village was founded in 1875, but the congregation only three years later in 1878. About eight years later, Nieu-Bethesda obtained municipal status.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Nieu-Bethesda",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Nieu-Bethesda",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Nieu-Bethesda, soos dit amptelik bekendstaan maar na regte \"Nu-Bethesda\", is 'n gemeente van die Nederduitse Gereformeerde Kerk in die provinsie Oos-Kaap en in die Sinodale gebied van die NG Kerk in Oos-Kaapland met as middelpunt die dorpie Nieu-Bethesda. Teen 2012 was dit, naas die gemeentes Klipplaat en Waterford, die kleinste NG gemeente in die Sinode met net 58 belydende lidmate. \nDie nedersetting waarbo die sierlike kerkgebou uittroon, is geleë in 'n boomryke vallei, 1 340 m bo seespieël en naby die hoogste berg in die Karoo, Kompasberg, die waterskeiding tussen die Oranje- en die Sondagsrivier. Die verkenner Robert Gordon het in 1778 vanaf die kruin van die berg strome in alle rigtings sien vloei, vandaar die naam. Dit was die hoogste bergpiek in die destydse Kaapprovinsie, maar val sedert 1994 in die provinsie Oos-Kaap. Die naam van die nedersetting was aanvanklik Nieuwe Bethesda, toe Nu-Bethesda (die korrekte spelling), net om in latere jare Nieu-Bethesda te word. (In Engels kom dit soms voor as New Bethesda, hoewel dit nie gebruiklik is nie.) Die dorpie is volgens die oorkonde in 1875 gestig, maar die gemeente eers drie jaar later in 1878. Sowat agt jaar later verkry Nieu-Bethesda munisipale status.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q28599397",
+   "spec_id": "Q28599397",
+   "name": "St. Augustine's Cathedral, Gqeberha",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 25.62249,
+    "lat": -33.96285
+   },
+   "atlas": {
+    "card_text": "St. Augustine's Cathedral, also called the Catholic Cathedral of Port Elizabeth, is a Roman Catholic cathedral located on Prospect Hill in the city of Gqeberha, part of the Eastern Cape Province on the coast of the African country of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28599397",
+    "url": "https://www.wikidata.org/wiki/Q28599397",
+    "labels": {
+     "en": "St. Augustine's Cathedral, Port Elizabeth"
+    },
+    "description": "church in Port Elizabeth, South Africa",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -33.962848,
+     "lng": 25.622486
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Augustine's Cathedral, Gqeberha",
+     "url": "https://en.wikipedia.org/wiki/St._Augustine%27s_Cathedral%2C_Gqeberha",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Augustine's Cathedral, also called the Catholic Cathedral of Port Elizabeth, is a Roman Catholic cathedral located on Prospect Hill in the city of Gqeberha, part of the Eastern Cape Province on the coast of the African country of South Africa.\nThe first stone of the present Gothic structure was placed in 1861 under the impulse of Father Thomas Murphy; the church was finished and consecrated in 1866.\nThe congregation follows the Roman or Latin rite, and the cathedral is the mother church of the diocese of Port Elizabeth (Dioecesis Portus Elizabethensis), which obtained its current name in 1939 and received the status of diocese in 1951 through the bull \"Supreme Nobis\" of pope Pius XII.\nIt is under the pastoral responsibility of Bishop Vincent Mduduzi Zungu.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q85803031",
+   "spec_id": "Q85803031",
+   "name": "St Mary's Cathedral, Port Elizabeth",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 25.62246,
+    "lat": -33.9617
+   },
+   "atlas": {
+    "card_text": "St Mary's Cathedral, Port Elizabeth is a religious building that is affiliated with the Anglican Church of South Africa and is located at St Mary's Terrace, Central in the city of Gqeberha in Eastern Cape province, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q85803031",
+    "url": "https://www.wikidata.org/wiki/Q85803031",
+    "labels": {
+     "en": "St Mary's Cathedral, Port Elizabeth"
+    },
+    "description": "Anglican cathedral",
+    "instance_of": [
+     "Anglican or Episcopal cathedral"
+    ],
+    "coordinates": {
+     "lat": -33.961702,
+     "lng": 25.622456
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q186363"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cathedral Church of Saint Mary the Virgin Port Elizabeth-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cathedral_Church_of_Saint_Mary_the_Virgin_Port_Elizabeth-001.jpg/960px-Cathedral_Church_of_Saint_Mary_the_Virgin_Port_Elizabeth-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cathedral_Church_of_Saint_Mary_the_Virgin_Port_Elizabeth-001.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-13 06:25:19",
+     "description": "Cathedral Church of Saint Mary the Virgin Port Elizabeth"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Mary's Cathedral, Port Elizabeth",
+     "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Cathedral%2C_Port_Elizabeth",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Mary's Cathedral, Port Elizabeth is a religious building that is affiliated with the Anglican Church of South Africa and is located at St Mary's Terrace, Central in the city of Gqeberha in Eastern Cape province, South Africa.\nIt serves as the main church and seat of the Diocese of Port Elizabeth which was created in 1970. The current incumbent is The Ven. Fumanekile Witness Kula.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q60785595",
+   "spec_id": "Q60785595",
+   "name": "Isinuka Mud Caves and Sulphur Pools",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 29.48163,
+    "lat": -31.60816
+   },
+   "atlas": {
+    "card_text": "The Isinuka Mud Caves and Sulphur Pools are located next to the Isinuka village which is located in OR Tambo District Municipality, Eastern Cape, South Africa. The name \"Isinuka\", means \"place of smell\", which refers to the odour of the sulfur which diffuses from the springs. This name was given by the Mpondo people of the Eastern Cape who regard this site as a sacred area. The springs are also visited by thousands of tourists who seek relief from various ailments yearly.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q60785595",
+    "url": "https://www.wikidata.org/wiki/Q60785595",
+    "labels": {
+     "en": "Isinuka Mud Caves and Sulphur Pools"
+    },
+    "description": "archaeological site",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -31.608161,
+     "lng": 29.481631
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Isinuka Mud Caves and Sulphur Pools",
+     "url": "https://en.wikipedia.org/wiki/Isinuka_Mud_Caves_and_Sulphur_Pools",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Isinuka Mud Caves and Sulphur Pools are located next to the Isinuka village which is located in OR Tambo District Municipality, Eastern Cape, South Africa. The name \"Isinuka\", means \"place of smell\", which refers to the odour of the sulfur which diffuses from the springs. This name was given by the Mpondo people of the Eastern Cape who regard this site as a sacred area. The springs are also visited by thousands of tourists who seek relief from various ailments yearly.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233922",
+   "spec_id": "Q24233922",
+   "name": "Melkhoutboom Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 25.28333,
+    "lat": -33.31667
+   },
+   "atlas": {
+    "card_text": "Melkhoutboom Cave is an archaeological site dating to the Later Stone Age, located in the Zuurberg Mountains, Cape Folded Mountain Belt, in the Addo Elephant National Park, Sarah Baartman District Municipality in the Eastern Cape Province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233922",
+    "url": "https://www.wikidata.org/wiki/Q24233922",
+    "labels": {
+     "en": "Melkhoutboom Cave"
+    },
+    "description": "archaeological site in the Addo Elephant National Park, South Africa",
+    "instance_of": [
+     "cave",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -33.31666667,
+     "lng": 25.28333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Melkhoutboom Cave",
+     "url": "https://en.wikipedia.org/wiki/Melkhoutboom_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Melkhoutboom Cave is an archaeological site dating to the Later Stone Age, located in the Zuurberg Mountains, Cape Folded Mountain Belt, in the Addo Elephant National Park, Sarah Baartman District Municipality in the Eastern Cape Province of South Africa.",
+     "sections": {
+      "History": "Investigation of Melkhoutboom Cave and other sites in the Eastern Cape Province was spurred by earlier archaeological discoveries, including the discovery in the 1850s by Thomas Holden Bowker of a number of stone artefacts at the mouth of the Great Fish River, about 120 km (74.6 mi) southeast of the cave. John Hewitt, the director of the Albany Museum in Grahamstown from 1910 to 1958, excavated over twenty caves and rock shelters in the area – including an excavation at Melkhoutboom from 1930 to 1931 – and published his findings in a number of papers, which attracted the interest of collectors and helped to build up a large collection of artefacts at the museum. In 1963 Hilary Deacon of the Albany Museum initiated a research project “The Prehistory of the Eastern Cape” as a means of continuing Hewitt's research and evaluating the collection of artefacts his research had helped to amass. The project involved the excavation of a number of rock shelters in the Grahamstown area, including Wilton Large Rockshelter and Cave, Glen Craig, Roodekrantz, and Spitzkop. Hewitt himself was also involved in excavations at Melkhoutboom, as well as Middelkop, Tefelburg Hall, and several sites near the Kabeljous River Mouth.\nOne of the main focuses of the \"Prehistory of the Eastern Cape\" research project was analysing the subsistence ecology of human populations of the early Holocene era in southern Africa. The information gained from Hewitt's work, specifically the excavations at Melkhoutboom Cave in 1967 and 1969, were an important factor in steering the program's focus in this direction."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q20618911",
+   "spec_id": "Q20618911",
+   "name": "Dutch Reformed Church, Winburg",
+   "name_af": "NG gemeente Winburg",
+   "type": "religious",
+   "loc": {
+    "lng": 27.01168,
+    "lat": -28.51868
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Winburg is the oldest congregation in the Free State Synod of the Dutch Reformed Church as well as the oldest in the entire Free State or former Transvaal.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20618911",
+    "url": "https://www.wikidata.org/wiki/Q20618911",
+    "labels": {
+     "af": "NG gemeente Winburg",
+     "en": "Dutch Reformed Church, Winburg"
+    },
+    "description": "church in Winburg, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -28.51867716505677,
+     "lng": 27.01168395646803
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Winburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church Winburg-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dutch_Reformed_Church_Winburg-001.jpg/960px-Dutch_Reformed_Church_Winburg-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church_Winburg-001.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-02 12:15:48",
+     "description": "Dutch Reformed Church in Winburg, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Winburg",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Winburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Winburg is the oldest congregation in the Free State Synod of the Dutch Reformed Church as well as the oldest in the entire Free State or former Transvaal.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Winburg",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Winburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Winburg is die oudste gemeente in die Nederduitse Gereformeerde Kerk se Vrystaatse Sinode asook die oudste in die hele Vrystaat of destydse Transvaal.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17011298",
+   "spec_id": "Q17011298",
+   "name": "Modderpoort",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.45096,
+    "lat": -29.09996
+   },
+   "atlas": {
+    "card_text": "Modderpoort, also known as Lekhalong la Bo Tau or ‘The Pass of the Lions’, is the site in the eastern Free State, South Africa, where the Anglican Missionary Brotherhood, the Brotherhood of St Augustine of Hippo, was established by Bishop Edward Twells in the late 1860s. It is also associated with the BaSotho prophet ‘Mantsopa, while the ‘sacred landscape’ in the vicinity includes San rock painting sites.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17011298",
+    "url": "https://www.wikidata.org/wiki/Q17011298",
+    "labels": {
+     "en": "Modderpoort",
+     "af": "Modderpoort"
+    },
+    "description": "Location in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -29.099956,
+     "lng": 27.450956
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Modderpoort",
+     "url": "https://en.wikipedia.org/wiki/Modderpoort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Modderpoort, also known as Lekhalong la Bo Tau or ‘The Pass of the Lions’, is the site in the eastern Free State, South Africa, where the Anglican Missionary Brotherhood, the Brotherhood of St Augustine of Hippo, was established by Bishop Edward Twells in the late 1860s. It is also associated with the BaSotho prophet ‘Mantsopa, while the ‘sacred landscape’ in the vicinity includes San rock painting sites.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Modderpoort",
+     "url": "https://af.wikipedia.org/wiki/Modderpoort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Modderpoort is ‘n nedersetting en spoorwegknooppunt in die ooste van die Vrystaat.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5461901",
+   "spec_id": "Q5461901",
+   "name": "Florisbad archaeological and paleontological site",
+   "name_af": "Florisbad",
+   "type": "archaeology",
+   "loc": {
+    "lng": 26.0667,
+    "lat": -28.7667
+   },
+   "atlas": {
+    "card_text": "The Florisbad archaeological and paleontological site is a provincial heritage site in Soutpan in the Free State province of South Africa. The most notable find at this site is the Florisbad Skull, the partial skull of an early human species that was discovered in 1932.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5461901",
+    "url": "https://www.wikidata.org/wiki/Q5461901",
+    "labels": {
+     "en": "Florisbad archaeological and paleontological site",
+     "af": "Florisbad"
+    },
+    "description": "Archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -28.7667,
+     "lng": 26.0667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Florisbad archaeological and paleontological site",
+     "url": "https://en.wikipedia.org/wiki/Florisbad_archaeological_and_paleontological_site",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Florisbad archaeological and paleontological site is a provincial heritage site in Soutpan in the Free State province of South Africa. The most notable find at this site is the Florisbad Skull, the partial skull of an early human species that was discovered in 1932.\nIn 1997 it was described in the Government Gazette as:\n\nThe Florisbad fossil site consists of a sequence of Quaternary deposits associated with a thermal spring, situated 45 km NNW of Bloemfontein in central South Africa (28°46’S, 26°04’E). There are two kinds of fossil context at Florisbad: naturally accumulated vertebrate fossil material from spring sedimentary contexts, which includes the human skull fragment, and archaeological remains from old land surfaces. The material from spring contexts represents mainly the remains of ancient carnivore hunting and scavenging around palaeo-waterholes associated with the spring. Spring sediments intrude into the horizontal or sub-horizontal deposits, which, in some cases, represent stable land surfaces. These land surfaces are, to a greater or lesser degree, disturbed by post-depositional spring action and saturation during times of a higher water table...The Florisbad fossil locality is internationally known for producing a pre-modern human skull, Middle Pleistocene fossil vertebrates and Middle Stone Age artefacts...The stratigraphic nature of the site is characterized by distinct sand and peat layers, with the latter allowing for increased preservation of organic m",
+     "sections": {}
+    },
+    "af": {
+     "title": "Florisbad",
+     "url": "https://af.wikipedia.org/wiki/Florisbad",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Florisbad is ‘n wêreldbekende argeologiese vindterrein en navorsingstasie in die Vrystaat.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7388463",
+   "spec_id": "Q7388463",
+   "name": "SAB World of Beer",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.03361,
+    "lat": -26.20444
+   },
+   "atlas": {
+    "card_text": "SAB World of Beer was a museum of beer, and conference venue operated by South African Breweries; it was located in Newtown, Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7388463",
+    "url": "https://www.wikidata.org/wiki/Q7388463",
+    "labels": {
+     "en": "SAB World of Beer"
+    },
+    "description": "South African museum of beer and conference venue",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -26.20444444,
+     "lng": 28.03361111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1995-05-15",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "SAB World of Beer",
+     "url": "https://en.wikipedia.org/wiki/SAB_World_of_Beer",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "SAB World of Beer was a museum of beer, and conference venue operated by South African Breweries; it was located in Newtown, Johannesburg, South Africa.\nIt closed in September 2019.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q20981565",
+   "spec_id": "Q20981565",
+   "name": "Gallery MOMO",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.03104,
+    "lat": -26.1451
+   },
+   "atlas": {
+    "card_text": "Gallery MOMO is a South African contemporary art gallery, which represents South African and international artists at its exhibition spaces in Johannesburg and Cape Town.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981565",
+    "url": "https://www.wikidata.org/wiki/Q20981565",
+    "labels": {
+     "en": "Gallery MOMO"
+    },
+    "description": "art Gallery in Avenue Parktown North, Johannesburg",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -26.145102,
+     "lng": 28.031043
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2002",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Parktown North"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gallery MOMO",
+     "url": "https://en.wikipedia.org/wiki/Gallery_MOMO",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Gallery MOMO is a South African contemporary art gallery, which represents South African and international artists at its exhibition spaces in Johannesburg and Cape Town.",
+     "sections": {
+      "History": "Gallery MOMO was founded in Johannesburg in 2002 by the South African art dealer and collector, Monna Mokoena. In 2015, the organization opened a second branch in Cape Town.\nWriting in 'Art and the Global Economy', Kai Lossgott identified Gallery MOMO as still in 2017, 'South Africa's only black-owned gallery' and recounted that it had 'paved the way for South Africa's return to the Venice Biennial'. In 2018, Ishani Chetty, writing for the lifestyle and listings magazine 'CapeTown Etc.' ranked Gallery MOMO as one of the city's top five 'must visit' art venues."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q123375154",
+   "spec_id": "Q123375154",
+   "name": "Johannesburg Holocaust and Genocide Centre",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.03505,
+    "lat": -26.17068
+   },
+   "atlas": {
+    "card_text": "The Johannesburg Holocaust and Genocide Centre (JHGC) is a Holocaust and genocide centre situated in Forest Town in Johannesburg, South Africa. The building fronts Jan Smuts Avenue, a major road in the city. The centre opened in its permanent purpose-built site in 2019, having operated from a temporary site since 2008.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q123375154",
+    "url": "https://www.wikidata.org/wiki/Q123375154",
+    "labels": {
+     "en": "Johannesburg Holocaust and Genocide Centre"
+    },
+    "description": "holocaust museum in Forest Town, South Africa",
+    "instance_of": [
+     "Holocaust museum"
+    ],
+    "coordinates": {
+     "lat": -26.170685,
+     "lng": 28.035049
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2019",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Forest Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Special Envoy Ellen Germain (53923855322).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Special_Envoy_Ellen_Germain_%2853923855322%29.jpg/960px-Special_Envoy_Ellen_Germain_%2853923855322%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Special_Envoy_Ellen_Germain_(53923855322).jpg",
+     "credit": "USEmbassySA",
+     "licence": "Public domain",
+     "date": "Taken on 13 August 2024, 14:44:27",
+     "description": "Special Envoy Ellen Germain"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Johannesburg Holocaust and Genocide Centre",
+     "url": "https://en.wikipedia.org/wiki/Johannesburg_Holocaust_and_Genocide_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Johannesburg Holocaust and Genocide Centre (JHGC) is a Holocaust and genocide centre situated in Forest Town in Johannesburg, South Africa. The building fronts Jan Smuts Avenue, a major road in the city. The centre opened in its permanent purpose-built site in 2019, having operated from a temporary site since 2008.\nThe JHGC has sister centres in Cape Town (Cape Town Holocaust Centre) and Durban (Durban Holocaust Centre), and together they form part of the association \"the South African Holocaust & Genocide Foundation (SAHGF)\". The SAHGF determines the educational and philosophical direction of the centre. It also conducts teacher training and is the only accredited service-provider for in-service training in Holocaust education in the country. It has trained over 5,000 teachers. The centre explores the history of genocide in the 20th century, focusing on case studies from the Holocaust and the 1994 Genocide Against the Tutsi in Rwanda (Rwandan genocide).",
+     "sections": {
+      "History": "The origins of the centre can be traced back to 1994. There was major public interest in an Anne Frank exhibition that opened in Johannesburg in August of that year. President Nelson Mandela and Archbishop Desmond Tutu attended the opening. The Diary of Anne Frank had also been of the books available to Robben Island prisoners. At the launch, Mandela said: \"During the many years my comrades and I spent in prison, we derived inspiration from the courage and tenacity of those who challenge injustice even under the most difficult circumstances. . . . Some of us read Anne Frank's Diary on Robben Island and derived much encouragement from it.\"\nThe centre was founded by, Tali Nates, a historian and former university lecturer. She is the daughter of Moses Turner, a Holocaust survivor that was saved by Oskar Schindler.  Many of her relatives were murdered at the Belzec death camp. In 2008, Nates had the idea for the centre and began operating from a temporary location and within seven years it had attracted over 35 000 students in Gauteng. The centre partnered with the City of Johannesburg to choose a location for the site. It is located on the previous site of the Bernberg Fashion Museum, started by two sisters, Anna and Theresa Bernberg, to house their fashion collections. The sisters bequeathed the property to the City on the condition that it be used as a museum or art gallery."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q25612913",
+   "spec_id": "Q25612913",
+   "name": "Moederkerk, Krugersdorp",
+   "name_af": "NG gemeente Krugersdorp",
+   "type": "religious",
+   "loc": {
+    "lng": 27.77524,
+    "lat": -26.10139
+   },
+   "atlas": {
+    "card_text": "The  Moederkerk  in Krugersdorp was one of the eldest Afrikaans church communities on the Witwatersrand and these building used to be a place of worship for the Dutch Reformed Community. Today, these historic church buildings serve a new church community with a homeless shelter and the NG church community has moved to Luipaardsvlei.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25612913",
+    "url": "https://www.wikidata.org/wiki/Q25612913",
+    "labels": {
+     "af": "NG gemeente Krugersdorp",
+     "en": "Moederkerk Krugersdorp"
+    },
+    "description": "church in Krugersdorp , South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.101393,
+     "lng": 27.775243
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Moederkerk 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Moederkerk_1.jpg/960px-Moederkerk_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Moederkerk_1.jpg",
+     "credit": "Derek J Moore",
+     "licence": "CC0",
+     "date": "2026-01-28",
+     "description": "Moederkerk in Krugersdorp, now an inner city mission"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Moederkerk, Krugersdorp",
+     "url": "https://en.wikipedia.org/wiki/Moederkerk%2C_Krugersdorp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The  Moederkerk  (Afrikaans for Mother Church) in Krugersdorp (Kruger’s Town) was one of the eldest Afrikaans church communities on the Witwatersrand and these building used to be a place of worship for the Dutch Reformed Community. Today, these historic church buildings serve a new church community with a homeless shelter and the NG church community has moved to Luipaardsvlei.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Krugersdorp",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Krugersdorp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Krugersdorp was die moedergemeente van die Nederduitse Gereformeerde Kerk in Krugersdorp, maar is in 2010 ingelyf by die NG gemeente Luipaardsvlei.\nVoor 1890 het die lidmate van die NG Kerk in hierdie gebied onder die gemeente Pretoria geressorteer. Op 7 Junie 1890 is die gemeente Krugersdorp afgestig en is prop. Becker as leraar op 6 September 1890 bevestig. Die kerkgebou, wat al die jare in gebruik was, is in Januarie 1895 ingewy. Ds. Becker se opvolger was ds. F.G.T. Radloff van Hoopstad wat op 17 Desember 1898 hier bevestig is. Tydens sy bediening het hierdie gemeente, weens die oorlog en naoorlogse ellende, donker dae deurleef. Besonder veel is deur hierdie getroue dienskneg van die Here en deur sy gade ter ondersteuning van die noodlydendes in die konsentrasiekamp asook die krygsgevangenes op die dorp gedoen. Hy het nie net hul geestelik bearbei nie, maar onder sy leiding is 'n kommissie in die lewe geroep wat in die noodsaaklikste behoeftes van die noodlydendes in die kamp en dorp voorsien het. \nNadat ds. Radloff op 11 Oktober 1914 sy emeritaat aanvaar het, is hy opgevolg deur ds. P.J. van Vuuren, wat die gemeente van 1915 tot 1921 gedien het, en toe 'n beroep na Vredefort aangeneem het. Onder sy ywerige leiding is die knellende kerkskuld gedelg. \nDie volgende leraar van die gemeente was ds. J.J. Krige wat op 21 April 1922 hier bevestig is. Veertien jaar lank het hy in die gemeente gearbei, totdat hy onverwags op 29 Oktober 1936 tot hoër diens opgeroep ",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17003322",
+   "spec_id": "Q17003322",
+   "name": "Friedenskirche (Hillbrow)",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.047,
+    "lat": -26.192
+   },
+   "atlas": {
+    "card_text": "The Friedenskirche or Church of Peace is situated at 30, Edith Cavell Street, Johannesburg, South Africa. It was built in 1912 and houses the Evangelical Lutheran Congregation of Johannesburg which was established in 1888 as the Deutsch-Evangelische Gemeinde zu Johannesburg. The building was designed in the Neo-Romanesque style by the Swiss-born architect Theophile Schaerer. The tall bell tower on a rocky prominence above Twist Street remains a landmark to this day.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17003322",
+    "url": "https://www.wikidata.org/wiki/Q17003322",
+    "labels": {
+     "en": "Friedenskirche"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.192,
+     "lng": 28.047
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1912-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Lutheran Friedenskirche - Tower I.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Lutheran_Friedenskirche_-_Tower_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Lutheran_Friedenskirche_-_Tower_I.jpg",
+     "credit": "James Vall",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-07-20 16:15:47",
+     "description": "The Tower of the Friedenskirche (\"Church of Peace\") dates from 1912, built to house a German congregation formed in 1888"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Friedenskirche (Hillbrow)",
+     "url": "https://en.wikipedia.org/wiki/Friedenskirche_%28Hillbrow%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Friedenskirche or Church of Peace is situated at 30, Edith Cavell Street, Johannesburg, South Africa. It was built in 1912 and houses the Evangelical Lutheran Congregation of Johannesburg which was established in 1888 as the Deutsch-Evangelische Gemeinde zu Johannesburg (German-Evangelical Congregation of Johannesburg). The building was designed in the Neo-Romanesque style by the Swiss-born architect Theophile Schaerer [1]. The tall bell tower on a rocky prominence above Twist Street remains a landmark to this day.",
+     "sections": {
+      "History": "The congregation was formed in 1888 after a memorial service had been held on 20 March by the local missionary, Hermann Kuschke, for Kaiser Wilhelm I who had died on 9 March. Two years later the congregation had built a small church on a stand given to them by the South African Republic government. That building served them for twenty-two years.\nThe 'Friedenskirche' which is also known as the Church of Peace of the Evangelical Lutheran Congregation was designed by the Swiss-born architect Theophile Schaerer in a Neo-Romanesque manner and includes elements of other classical styles. It was built in 1912 on grounds lent to the German community by the executive of the Zuid-Afrikaansche Republiek in 1895 free of charge. This land was acquired by the church in 1906 from the government of the Transvaal Colony.\nThe church originally had been designed to be built entirely in sandstone coursed rubble masonry. Cost factors resulted in large plain areas to be brick-built, rendered in Tyrolean plaster.\nThe church was inaugurated on 22 September 1912. At that time its position on a rocky prominence, high above Twist Street, surrounded by single and double storey dwellings, made it a striking landmark. A distinction it hasn't quite lost yet in spite of high-rise buildings towering over it.\nIn 1958 the building underwent a mayor overhaul entailing repairs and minor alterations. In the process thereof the original oak-carved altar was replaced by a concrete and sandstone one; the former being relegated to the vestry.\nThe ten stained glass windows along the side aisles, telling bible stories, were designed by  Elly Holm in 1962 (the two stained glass windows to the apse date from 1932). She also created the larger than life sgraffito  on the transept wall, depicting St. John the Baptist, and the ceiling fresco in the vestibule\nThe building is in excellent repair and still serves its purpose."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5319624",
+   "spec_id": "Q5319624",
+   "name": "Dzata",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 30.15,
+    "lat": -22.86667
+   },
+   "atlas": {
+    "card_text": "The Dzata Ruins, an archaeological site in Dzanani in the Makhado municipality, Vhembe district, in the north of South Africa, is one of the national monuments in South Africa. It was the capital of the Venda kingdom in the 18th century.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5319624",
+    "url": "https://www.wikidata.org/wiki/Q5319624",
+    "labels": {
+     "en": "Dzata ruins"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -22.86666667,
+     "lng": 30.15
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Zoutpansberg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dzata",
+     "url": "https://en.wikipedia.org/wiki/Dzata",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dzata Ruins (or Dzana ruins), an archaeological site in Dzanani in the Makhado municipality, Vhembe district, in the north of South Africa, is one of the national monuments in South Africa. It was the capital of the Venda kingdom in the 18th century.\nScholars who have made a study of the various legends and traditions associated with the ruins, find it clear that they are many contradictions. Archaeological evidence has shed some lights on these events, but a great deal of work still remains to be done. It is certain that Dzata was built at an earlier date than many people are willing to admit. Radiocarbon dates suggest a beginning shortly after AD 1700, with an end some 50 to 60 years later.\nDocumentary proof of this is found in Dutch records, which refer to an interview in 1730 with an African by the name of Mahumane, who had visited the kingdom of Thovhele some five years previously. Mahumane described a settlement built of dark-blue stone, with a wall enclosing the whole area. He also mentioned that the chief cities are made of the same stone. To date no stone-walled settlement has been found that is made of dark blue stone, other than Dzata. There is no doubt that Dzata was the capital of united Venda.\nIt is not clear what the role of the legendary Thohoyandou was at this stage. It is highly unlikely that he could remain chief throughout this period of a minimum of 50 years that Dzata was the capital. Oral history indicates very strongly that it was after the disappe",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q137360335",
+   "spec_id": "Q137360335",
+   "name": "Ratho Kroonkop",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 29.04556,
+    "lat": -22.26167
+   },
+   "atlas": {
+    "card_text": "Ratho Kroonkop is an archaeological site located in South Africa, near the Botswana border. It is part of a wider range of sites that comprise the Shashe-Limpopo Confluence Area (SLCA), the region where the Shashe River and Limpopo intersect. It was occupied as early as 890 BCE by hunter gatherers through 1240 CE by people living in settlements such as Schroda, Mapungubwe, Bambandyanalo. Both Ratho Kroonkop and the wider SLCA are known for their history of rain-control. During times of drought, residents of the area would perform complex rituals in order to encourage rain to fall. At Ratho Kroonkop there are four rock tanks, holes formed in the center of a rock by water-weakened sandstone erosion, that held a combined 33,903 faunal specimens analyzed by zooarchaeologists. Most of these faunal remains are related to water through ethnography, marking this as a rain-control site. Notably, ",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q137360335",
+    "url": "https://www.wikidata.org/wiki/Q137360335",
+    "labels": {
+     "en": "Ratho Kroonkop"
+    },
+    "description": "South African Archeological site",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -22.261666666666667,
+     "lng": 29.045555555555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ratho Kroonkop",
+     "url": "https://en.wikipedia.org/wiki/Ratho_Kroonkop",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ratho Kroonkop is an archaeological site located in South Africa, near the Botswana border. It is part of a wider range of sites that comprise the Shashe-Limpopo Confluence Area (SLCA), the region where the Shashe River and Limpopo intersect. It was occupied as early as 890 BCE by hunter gatherers through 1240 CE by people living in settlements such as Schroda, Mapungubwe, Bambandyanalo. Both Ratho Kroonkop and the wider SLCA are known for their history of rain-control. During times of drought, residents of the area would perform complex rituals in order to encourage rain to fall. At Ratho Kroonkop there are four rock tanks, holes formed in the center of a rock by water-weakened sandstone erosion, that held a combined 33,903 faunal specimens analyzed by zooarchaeologists. Most of these faunal remains are related to water through ethnography, marking this as a rain-control site. Notably, the rain-control rituals practiced at Ratho Kroonkop suggest that a partnership between hunter-gatherers and farmers created a unique culture.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17747446",
+   "spec_id": "Q17747446",
+   "name": "Dutch Reformed Church, Springbok",
+   "name_af": "NG gemeente Namakwaland",
+   "type": "religious",
+   "loc": {
+    "lng": 17.88495,
+    "lat": -29.66664
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Springbok, also known as the Klipkerk, was founded in 1850 as the 42nd congregation in the Dutch Reformed Church in the settlement of Bowesdorp, south of Springbok, which was abandoned with the relocation of Kamieskroon in 1923 and where only a few ruins remained for decades. Although the core of the congregation is in the Northern Cape town of Springbok, the congregation falls under the Synod of the Western and Southern Cape and lends its name to the most northwestern ring of this Synod which also included the diamond mining town of Oranjemund in Namibia until it was transferred to the NG Church in Namibia in 2013.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17747446",
+    "url": "https://www.wikidata.org/wiki/Q17747446",
+    "labels": {
+     "en": "Dutch Reformed Church, Springbok",
+     "af": "NG gemeente Namakwaland"
+    },
+    "description": "church in Springbok, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -29.666638888889,
+     "lng": 17.884952777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Springbok"
+    ],
+    "picture_for_reference_only": {
+     "file": "Klipkerk.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Klipkerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Klipkerk.jpg",
+     "credit": "Original uploader was Morné van Rooyen at af.wikipedia",
+     "licence": "Public domain",
+     "date": "9 September 2008 (original upload date)",
+     "description": "Die NG moederkerk op Springbok"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Springbok",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Springbok",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Springbok, also known as the Klipkerk, was founded in 1850 as the 42nd congregation in the Dutch Reformed Church in the settlement of Bowesdorp, south of Springbok, which was abandoned with the relocation of Kamieskroon in 1923 and where only a few ruins remained for decades. Although the core of the congregation is in the Northern Cape town of Springbok, the congregation falls under the Synod of the Western and Southern Cape and lends its name to the most northwestern ring of this Synod which also included the diamond mining town of Oranjemund in Namibia until it was transferred to the NG Church in Namibia in 2013.\nThe congregation is the mother congregation of the NG churches in Namaqualand. After the membership in the mining towns of Nababeep and Aggeneys declined sharply, so that these congregations could no longer support their own pastor, their church council entered into an agreement with the mother congregation, in terms of which the minister(s) of Namaqualand remained responsible for Simon van der Stel (Nababeep) and Aggeneys.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Namakwaland",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Namakwaland",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Namakwaland is in 1850 as die 42ste gemeente in die Nederduitse Gereformeerde Kerk gestig op die nedersetting Bowesdorp, suid van Springbok, wat met die verskuiwing van Kamieskroon in 1923 aan die genade oorgelaat is en waar al dekades lank net enkele bouvalle oorgebly het. Hoewel die kern van die gemeente op die Noord-Kaapse dorp Springbok is, val die gemeente onder die Sinode van Wes-en-Suid-Kaapland en verleen hy sy naam aan die mees noordwestelike ring van dié Sinode wat ook die diamantmyndorp Oranjemund in Namibië ingesluit het tot dit in 2013 aan die NG Kerk in Namibië oorgedra is.\nDie gemeente is die moedergemeente van die NG kerke in Namakwaland. Nadat die lidmaattalle op die myndorpe Nababeep en Aggeneys skerp afgeneem het sodat dié gemeentes nie meer hul eie leraar kon onderhou nie, het hul kerkraad ’n ooreenkomstig met die moedergemeente aangegaan ingevolge waarvan die predikant(e) van Namakwaland oor vir Simon van der Stel (Nababeep) en Aggeneys verantwoordelik is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q16740960",
+   "spec_id": "Q16740960",
+   "name": "Dutch Reformed Church, Calvinia",
+   "name_af": "NG gemeente Calvinia",
+   "type": "religious",
+   "loc": {
+    "lng": 19.77264,
+    "lat": -31.47544
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Calvinia is a church building of the Dutch Reformed Church in Calvinia, South Africa built in 1899 and declared a National Memorial in 1982. The neo-Gothic building in the village named after Calvin is on the corner of Malan and De Villiers streets.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16740960",
+    "url": "https://www.wikidata.org/wiki/Q16740960",
+    "labels": {
+     "af": "NG gemeente Calvinia",
+     "en": "Dutch Reformed Church, Calvinia"
+    },
+    "description": "church in Calvinia, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -31.475442,
+     "lng": 19.772636
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Calvinia"
+    ],
+    "picture_for_reference_only": {
+     "file": "Calvinia Dutch Reformed Church.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Calvinia_Dutch_Reformed_Church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Calvinia_Dutch_Reformed_Church.JPG",
+     "credit": "Suzi-k",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-03 13:44:34",
+     "description": "9/2/017/0005 15 Dorp Street, Calvinia, Northern Cape. The foundation-stone of this building was laid on 30 September 1899. The church was inaugurated in November 1900. It is an imposing Neo-Gothic cruciform church that was designed by J Gaysford"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Calvinia",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Calvinia",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Calvinia is a church building of the Dutch Reformed Church in Calvinia, South Africa built in 1899 and declared a National Memorial in 1982. The neo-Gothic building in the village named after Calvin is on the corner of Malan and De Villiers streets.\nThe community's first church was built in 1849. Two years later, a parsonage was built for the first pastor, Rev. Hofmeyr, who served for 99 years.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Calvinia",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Calvinia",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Calvinia is die 35ste oudste gemeente in die Nederduitse Gereformeerde Kerk en die 33ste oudste in die destydse Kaapse Kerk met, soos die naam aandui, sy middelpunt op die Noord-Kaapse dorp Calvinia, hoewel die gemeente vir kerklike doeleindes ingedeel is in die Sinode van Wes-en-Suid-Kaapland. Omdat dit die oudste gemeente in die omgewing is, het dit ook sy naam aan die Ring van Calvinia verleen, maar omstreeks die inlywing van Calvinia-Hantam by die moedergmeente het dié ring ontbind en Calvinia, Nieuwoudtville en Loeriesfontein by die Ring van Clanwilliam ingeskakel, terwyl Sutherland deel van die Ring van Worcester geword het. \nDie gemeente se Neogotiese kerkgebou is in 1899 voltooi en in 1982  tot 'n nasionale gedenkwaardigheid verklaar. Naas die moedergemeente het tot 2016 op Calvinia ook die gemeente Calvinia-Hantam bestaan wat in 1962 die laaste afstigting van die moedergemeente en die eerste op die dorp was. Die moedergemeente het in 2014 98 doop- en 393 belydende lidmate gehad en Calvinia-Hantam onderskeidelik 107 en 481.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3715349",
+   "spec_id": "Q3715349",
+   "name": "Driekops Eiland",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 24.22278,
+    "lat": -28.98833
+   },
+   "atlas": {
+    "card_text": "Driekops Eiland is a rock engraving or petroglyph site in the bed of the Riet River close to the town of Plooysburg, near Kimberley, Northern Cape, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3715349",
+    "url": "https://www.wikidata.org/wiki/Q3715349",
+    "labels": {
+     "en": "Driekops Eiland"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -28.98833333,
+     "lng": 24.22277778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Driekops Eiland",
+     "url": "https://en.wikipedia.org/wiki/Driekops_Eiland",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Driekops Eiland (also called Driekopseiland) is a rock engraving or petroglyph site in the bed of the Riet River close to the town of Plooysburg, near Kimberley, Northern Cape, South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28407468",
+   "spec_id": "Q28407468",
+   "name": "Burchell's Shelter",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 23.72642,
+    "lat": -28.81621
+   },
+   "atlas": {
+    "card_text": "Burchell's Shelter is a small rock overhang and archaeological site located in a kloof in the Ghaap Escarpment at Campbell in the Northern Cape, South Africa. As an archaeological site it has a shallow deposit containing late Holocene, mainly nineteenth century remains. Further interest in the shelter derives from the existence of an eyewitness description by the traveller William Burchell of the last Stone Age hunter-gatherers who inhabited the shelter. Hence it presented an opportunity, recognised by archaeologist Anthony Humphreys, to examine the occupation of the shelter from both an historical and an archaeological point of view.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28407468",
+    "url": "https://www.wikidata.org/wiki/Q28407468",
+    "labels": {
+     "en": "Burchell's Shelter"
+    },
+    "description": "Archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -28.816205,
+     "lng": 23.726421
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Burchell's Shelter",
+     "url": "https://en.wikipedia.org/wiki/Burchell%27s_Shelter",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Burchell's Shelter is a small rock overhang and archaeological site located in a kloof in the Ghaap Escarpment at Campbell in the Northern Cape, South Africa. As an archaeological site it has a shallow deposit containing late Holocene, mainly nineteenth century remains. Further interest in the shelter derives from the existence of an eyewitness description by the traveller William Burchell of the last Stone Age hunter-gatherers who inhabited the shelter. Hence it presented an opportunity, recognised by archaeologist Anthony Humphreys, to examine the occupation of the shelter from both an historical and an archaeological point of view.",
+     "sections": {
+      "History": "Strong springs near the head of the valley – at what would become the village of Campbell – had been noted by the Griqua polity based at Klaarwater (Griquatown) in 1805, but it was not before 1811 that they occupied the place, then known as  ‘Knovel Valley'. In that year the missionary the Revd Lambert Jansz, in the company of the traveller William Burchell, took possession of the springs in the name of the London Missionary Society.\nDuring this visit Burchell met and described the inhabitants of the rock shelter in the kloof. As they were soon afterwards absorbed into the community, settling at what became Campbell, Burchell's account is a description of people at the very end of the Stone Age hunter-gatherer phase in this area.\n\n\n== References =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7555565",
+   "spec_id": "Q7555565",
+   "name": "Sol Plaatje Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 24.7635,
+    "lat": -28.746
+   },
+   "atlas": {
+    "card_text": "The Sol Plaatje Museum and Library is in Kimberley, Northern Cape, South Africa, in a house where Solomon T. Plaatje lived during his last years at 32 Angel Street, Malay Camp. It was here that Plaatje wrote Mhudi.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7555565",
+    "url": "https://www.wikidata.org/wiki/Q7555565",
+    "labels": {
+     "en": "Sol Plaatje Museum"
+    },
+    "description": "museum and Library is in Kimberley, Northern Cape, South Africa",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -28.746,
+     "lng": 24.7635
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kimberley"
+    ],
+    "picture_for_reference_only": {
+     "file": "Sol Plaatje Museum.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Sol_Plaatje_Museum.jpg/960px-Sol_Plaatje_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sol_Plaatje_Museum.jpg",
+     "credit": "TwinMosia",
+     "licence": "CC BY-SA 4.0",
+     "date": "2013-01-12 07:02:31",
+     "description": "The Sol Plaatje Museum and Library in Kimberley named after Solomon Tshekisho Plaatje who was a South African intellectual, journalist, linguist, politician, translator and writer. Sol Plaatje was a founder member and first General Secretary of the South African Native National Congress now known as"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sol Plaatje Museum",
+     "url": "https://en.wikipedia.org/wiki/Sol_Plaatje_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Sol Plaatje Museum and Library is in Kimberley, Northern Cape, South Africa, in a house where Solomon T. Plaatje lived during his last years at 32 Angel Street, Malay Camp. It was here that Plaatje wrote Mhudi.\nThe Sol Plaatje Educational Trust was set up in 1991 to serve as a custodian for this and other legacy projects. In 1992, 32 Angel Street was declared a National Monument (Provincial Heritage Site under 1999 legislation. Plaatje's grave in West End Cemetery, Kimberley, is also a declared provincial heritage site.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q96391955",
+   "spec_id": "Q96391955",
+   "name": "Margate Art Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 30.38194,
+    "lat": -30.75333
+   },
+   "atlas": {
+    "card_text": "Margate Art Museum is an art museum in Margate in the KwaZulu-Natal province of South Africa. It is the largest art museum in KwaZulu-Natal.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q96391955",
+    "url": "https://www.wikidata.org/wiki/Q96391955",
+    "labels": {
+     "en": "Margate Art Museum"
+    },
+    "description": "art museum in Margate, South Africa",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -30.753333333333334,
+     "lng": 30.381944444444446
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Margate Art Museum",
+     "url": "https://en.wikipedia.org/wiki/Margate_Art_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Margate Art Museum is an art museum in Margate in the KwaZulu-Natal province of South Africa. It is the largest art museum in KwaZulu-Natal.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q8183718",
+   "spec_id": "Q8183718",
+   "name": "Inkamana Abbey",
+   "name_af": "Inkamana Abdy",
+   "type": "religious",
+   "loc": {
+    "lng": 30.81472,
+    "lat": -27.81861
+   },
+   "atlas": {
+    "card_text": "Inkamana Abbey, also called Sacred Heart Abbey, Inkamana, is a Benedictine abbey in Vryheid, KwaZulu-Natal, South Africa, in the Roman Catholic Diocese of Eshowe. It belongs to the Ottilien Congregation.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q8183718",
+    "url": "https://www.wikidata.org/wiki/Q8183718",
+    "labels": {
+     "en": "Inkamana Abbey",
+     "af": "Inkamana Abdy"
+    },
+    "description": null,
+    "instance_of": [
+     "benedictine abbey"
+    ],
+    "coordinates": {
+     "lat": -27.818611,
+     "lng": 30.814722
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Inkamana Abbey",
+     "url": "https://en.wikipedia.org/wiki/Inkamana_Abbey",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Inkamana Abbey, also called Sacred Heart Abbey, Inkamana, is a Benedictine abbey in Vryheid, KwaZulu-Natal, South Africa, in the Roman Catholic Diocese of Eshowe. It belongs to the Ottilien Congregation.",
+     "sections": {
+      "History": "The abbey was established as a mission on 3 August 1922, after the Ottilien Congregation received permission to do missionary work in the Apostolic Vicariate of Natal. The mission was headed by apostolic vicar Thomas Spreiter, who had been working in German East Africa since 1900. With the help of the Benedictine Sisters of Tutzing, a high school was built, where Spreiter taught religion. A newly built monastery building was finished in 1949, and a church was consecrated in 1953.\nOn 21 June 1968, the abbey was promoted to the rank of conventual priory, and on 25 February it became an abbey. Since 29 June 1998, the abbey's monks also oversee the former mission house of the Missionary Oblates of Mary Immaculate, the St. Boniface House Waldfrieden, 50 km north-west of Windhoek, where they work with the Missionary Benedictine Sisters of Tutzing. A training school for Inkamana's young monks was founded in 1992 in Howick, and moved in 1998 to nearby Cedara. Its current abbot is Godfrey Sieber, also the author of a history of the mission.\nThe abbey's priest is also the custodian of the Ngome Marian Shrine, where between 1955 and 1971 the Blessed Virgin Mary appeared ten times to Sister Reinolda May of the Missionary Benedictine Sisters. Sister Reinolda, who died on 1 April 1981, is buried at Inkamana Abbey.\nDuring a 1997 fire in the hospice, three bed-ridden patients died, as did Sr. Ann Thole, who tried to rescue them."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q112573223",
+   "spec_id": "Q112573223",
+   "name": "Umhlatuzana Rock Shelter",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 30.75611,
+    "lat": -29.80778
+   },
+   "atlas": {
+    "card_text": "Umhlatuzana Rock Shelter is an archaeological site located in KwaZulu-Natal Province, South Africa, near the suburb of Hillcrest. The site preserves a significant archaeological sequence spanning the later parts of the Middle Stone Age (MSA), the transition to the Later Stone Age (LSA) and the Pleistocene LSA, making it one of the few sites in southern Africa with continuous occupation through this important period.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q112573223",
+    "url": "https://www.wikidata.org/wiki/Q112573223",
+    "labels": {
+     "en": "Umhlatuzana Rock Shelter"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -29.807778,
+     "lng": 30.756111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Umhlatuzana Rock Shelter.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Umhlatuzana_Rock_Shelter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Umhlatuzana_Rock_Shelter.jpg",
+     "credit": "Anders Högberg, Marlize Lombard",
+     "licence": "CC BY 4.0",
+     "date": "2016-12-12",
+     "description": "View of a section of the abri Umhlatuzana Rock Shelter, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Umhlatuzana Rock Shelter",
+     "url": "https://en.wikipedia.org/wiki/Umhlatuzana_Rock_Shelter",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Umhlatuzana Rock Shelter is an archaeological site located in KwaZulu-Natal Province, South Africa, near the suburb of Hillcrest. The site preserves a significant archaeological sequence spanning the later parts of the Middle Stone Age (MSA), the transition to the Later Stone Age (LSA) and the Pleistocene LSA, making it one of the few sites in southern Africa with continuous occupation through this important period.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5518993",
+   "spec_id": "Q5518993",
+   "name": "Gallery Mau Mau",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.41583,
+    "lat": -33.92528
+   },
+   "atlas": {
+    "card_text": "Gallery Mau Mau (1996–1998) was a short-lived counter-culture \"art space\" situated in Cape Town, South Africa. The experimental space provided low-cost access to the arts for artists of all races, broke boundaries and defined the period in which a visual arts culture saw enormous growth in the city. It was run by cultural activist David Robert Lewis, multimedia artist Adam Lieber, musician and disk jockey Nick Birkby and fine artist Chris Slack.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5518993",
+    "url": "https://www.wikidata.org/wiki/Q5518993",
+    "labels": {
+     "en": "Gallery Mau Mau"
+    },
+    "description": "\"art space\" in Cape Town, South Africa",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -33.92527778,
+     "lng": 18.41583333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1996",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gallery Mau Mau",
+     "url": "https://en.wikipedia.org/wiki/Gallery_Mau_Mau",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Gallery Mau Mau (1996–1998) was a short-lived counter-culture \"art space\" situated in Cape Town, South Africa. The experimental space provided low-cost access to the arts for artists of all races, broke boundaries and defined the period in which a visual arts culture saw enormous growth in the city. It was run by cultural activist David Robert Lewis, multimedia artist Adam Lieber, musician and disk jockey Nick Birkby and fine artist Chris Slack.\nThe gallery launched the careers of some of South Africa's best known young artists: Mustafa Maluka had his first solo show there, as did Donovon Ward and Julia Clark. Other exhibitors included Barend de Wet, Beezy Bailey, Norman Catherine, (see list of participants below).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q55978914",
+   "spec_id": "Q55978914",
+   "name": "South African Jewish Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.41698,
+    "lat": -33.92986
+   },
+   "atlas": {
+    "card_text": "The South African Jewish Museum is a museum of South African Jewish life, history and identity. The museum is situated in the downtown neighbourhood of Gardens in Cape Town. It is located in the grounds of Gardens Shul, and is in the same complex as the Cape Town Holocaust & Genocide Centre and the Gardens Jewish Community Centre. It is also close to the Iziko South African National Gallery and Houses of Parliament. The museum was founded by the late philanthropist, Mendel Kaplan. It documents the community's historical roots in Lithuania and elsewhere. Thereon it documents the role of South African Jewry in South African society and their contributions to a number of diverse fields.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q55978914",
+    "url": "https://www.wikidata.org/wiki/Q55978914",
+    "labels": {
+     "en": "South African Jewish Museum"
+    },
+    "description": "Museum in South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.92985829565731,
+     "lng": 18.416979946637067
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "SA Jewish Museum CT.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/SA_Jewish_Museum_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:SA_Jewish_Museum_CT.jpg",
+     "credit": "KNewman1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-12-29 15:06:30",
+     "description": "This media shows a South African Protected Site with SAHRA file reference [1]."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Jewish Museum",
+     "url": "https://en.wikipedia.org/wiki/South_African_Jewish_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Jewish Museum is a museum of South African Jewish life, history and identity. The museum is situated in the downtown neighbourhood of Gardens  in Cape Town. It is located in the grounds of Gardens Shul, and is in the same complex as the Cape Town Holocaust & Genocide Centre and the Gardens Jewish Community Centre (which houses the Jacob Gitlin Library). It is also close to the Iziko South African National Gallery and Houses of Parliament. The museum was founded by the late philanthropist, Mendel Kaplan. It documents the community's historical roots in Lithuania and elsewhere. Thereon it documents the role of South African Jewry in South African society and their contributions to a number of diverse fields.",
+     "sections": {
+      "History": "In 1996, philanthropist Mendel Kaplan made the decision to establish a national museum about the South African Jewish community, funding the project through the Kaplan Kushlick Foundation. The foundation commissioned a new purpose-built museum building, while repurposing the original Old Shul (the oldest synagogue in Southern Africa) as the museum's entrance. Since 1958, the Old Shul housed a smaller Jewish museum. The new museum was opened by President Nelson Mandela in 2000, and he was accompanied by Helen Suzman and Mendel Kaplan. The Old Shul was the recipient of a grant from US State Department’s Ambassadorial Fund for Cultural Preservation for its renovation. It reopened in 2023, in a ceremony attended by Reuben Brigety, United States ambassador to South Africa."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5428920",
+   "spec_id": "Q5428920",
+   "name": "St. James Church, Cape Town",
+   "name_af": "St. James Kerk, Kaapstad",
+   "type": "religious",
+   "loc": {
+    "lng": 18.45678,
+    "lat": -34.11975
+   },
+   "atlas": {
+    "card_text": "The St. James Church is a Roman Catholic parish and church, located in St James, Cape Town, South Africa. The large church building was built in c. 1900.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5428920",
+    "url": "https://www.wikidata.org/wiki/Q5428920",
+    "labels": {
+     "en": "St. James Church, Cape Town",
+     "af": "St. James Kerk"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -34.1197461,
+     "lng": 18.4567848
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. James Church, Cape Town",
+     "url": "https://en.wikipedia.org/wiki/St._James_Church%2C_Cape_Town",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The St. James Church is a Roman Catholic parish and church, located in St James, Cape Town, South Africa. The large church building was built in c. 1900.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "St. James Kerk, Kaapstad",
+     "url": "https://af.wikipedia.org/wiki/St._James_Kerk%2C_Kaapstad",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die St. James Kerk in Kaapstad, Suid-Afrika, is ’n groot kerk wat in 1900 gebou is.  Dit staan ook as die St. James Church, Kenilworth, bekend.\nDit was die ligging van die St. James-bloedbad op Sondag, 25 Julie 1993 waartydens vier gewapende APLA-lede 'n aanval tydens die erediens geloods het. Elf kerkgangers is in die slagting gedood en 58 is gewond.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q65302754",
+   "spec_id": "Q65302754",
+   "name": "Dutch Reformed Church, Bredasdorp",
+   "name_af": "NG gemeente Bredasdorp",
+   "type": "religious",
+   "loc": {
+    "lng": 20.0383,
+    "lat": -34.5335
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Bredasdorp is the 23rd existing congregation of the Dutch Reformed Church. Along the coast between Cape Town and George it is the third oldest parish, after Swellendam (1798) and Caledon (1811), and only about a month older than Riversdale, which was founded in April 1839.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q65302754",
+    "url": "https://www.wikidata.org/wiki/Q65302754",
+    "labels": {
+     "af": "NG gemeente Bredasdorp",
+     "en": "Dutch Reformed Church, Bredasdorp"
+    },
+    "description": "church in Bredasdorp, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -34.5335,
+     "lng": 20.0383
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Bredasdorp NG Kerk.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bredasdorp_NG_Kerk.JPG/960px-Bredasdorp_NG_Kerk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bredasdorp_NG_Kerk.JPG",
+     "credit": "Zaian",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-10-28 13:57:54",
+     "description": "Dutch Reformed Church in Bredasdorp"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Bredasdorp",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Bredasdorp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Bredasdorp is the 23rd existing congregation of the Dutch Reformed Church. Along the coast between Cape Town and George it is the third oldest parish, after Swellendam (1798) and Caledon (1811), and only about a month older than Riversdale, which was founded in April 1839.\nThe NG Mission Church was formed in the late 1800s, though only white members were allowed to attend. The Associate Reformed Church was established at the same location in 1914. The two churches remained separate until 20 May 2018.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Bredasdorp",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Bredasdorp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG Gemeente Bredasdorp is die 23ste bestaande gemeente van die NG Kerk. Kuslangs tussen Kaapstad en George is dit die derde oudste gemeente, naas Swellendam (1798), Caledon (1811), en net ’n maand of wat ouer as Riversdal, wat in April 1839 gestig is.\nDie eerste stap in die rigting van ’n eie gemeente in hierdie geweste op Sondag 8 September 1833 by geleentheid van ’n buitediens op die plaas Langefontein aan die Karsrivier gedoen. Nie lank ná dié diens nie is opdrag gegee om die plaas Langefontein aan te koop. Die man wat hom veral beywer het om hier ’n selfstandige gemeente gestig te kry, was Michiel van Breda, na wie die dorp Bredasdorp op 10 September 1838 genoem is. Hy was lid van die Wetgewende Vergadering en deur sy bemiddeling is ’n som geld uit die landskas vir ’n kerk op Bredasdorp gestem.\nNá beraad deur die Ring en owerheid is besluit om op Bredasdorp ’n gemeente in die lewe te roep. Op 22 Maart 1839 kondig die goewerneur aan dat so iets ’n voldonge feit is en dat ds. J.J. Brink as die eerste herder en leraar aangestel is. Ds. Johannes Jacobus Brink het in die gemeente Bredasdorp gearbei van Mei 1839 tot sy dood op 10 Junie 1861.\nReeds in Augustus 1839 het die kerkraad besluit om ’n kerkgebou op te rig. Dit is op 13 Maart 1841 plegtig ingewy en het in sy oorspronklike vorm diens gedoen tot 1856, toe dit met die aanbou van twee vlerke vergroot is.\nDs. Charl Marais het ds. Brink in 1862 opgevolg. Gedurende sy ampsbediening het onaangenaamhede in verband met sendin",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q65302782",
+   "spec_id": "Q65302782",
+   "name": "Dutch Reformed Church, Piketberg",
+   "name_af": "NG gemeente Piketberg",
+   "type": "religious",
+   "loc": {
+    "lng": 18.75314,
+    "lat": -32.90643
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Piketberg, South Africa, is the oldest congregation of the Dutch Reformed Church between Malmesbury and Clanwilliam. It is the 23rd congregation founded in the Cape Colony, but because the Dutch Reformed Church, Stockenström no longer exists, it is now the 22nd oldest. The church was designed by Carl Otto Hager. The interior boasts a beautiful, hand crafted pulpit carved from imported wood from India as well as Yellowwood and Oregon pine.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q65302782",
+    "url": "https://www.wikidata.org/wiki/Q65302782",
+    "labels": {
+     "af": "NG gemeente Piketberg",
+     "en": "Dutch Reformed Church, Piketberg"
+    },
+    "description": "church in Piketberg, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -32.90643,
+     "lng": 18.75314
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Church of piketberg.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Church_of_piketberg.jpg/960px-Church_of_piketberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Church_of_piketberg.jpg",
+     "credit": "Danie van der Merwe from Cape Town, South Africa",
+     "licence": "CC BY 2.0",
+     "date": "2007-05-13 12:36",
+     "description": "Church in Piketberg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Piketberg",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Piketberg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Piketberg, South Africa, is the oldest congregation of the Dutch Reformed Church between Malmesbury and Clanwilliam. It is the 23rd congregation founded in the Cape Colony, but because the Dutch Reformed Church, Stockenström no longer exists, it is now the 22nd oldest. The church was designed by Carl Otto Hager. The interior boasts a beautiful, hand crafted pulpit carved from imported wood from India as well as Yellowwood and Oregon pine.\nThe Piketberg congregation was established in the year 1833. In May 1833, the first church council was appointed by the governor, Sir Galbraith Lowry Cole. On 23 July 1833, Rev. William Robertson of Clanwilliam was appointed as consultant and the first service for the new congregation was held by him at Groenvlei. The first church council was later consecrated at Deze Hoek.\nElder Burger offered to build a temporary church at Deze Hoek at his own expense and had already begun to do so when he died towards the end of 1834. After repeated unsuccessful attempts to purchase the well-watered farm Klein Vogelvallei from the widow Gideon Rossouw for town and church land, Governor Cole ceded the government farm Grootfontein to the church council free of charge. Dr. Robertson, the founder of the congregation, was transferred from Clanwilliam to Swellendam and Rev. J.C. Moorrees van Swartland became consultant of Piketberg (1834–’80).\nThe church building, which had already been started in 1833, was dedicated on 8 October 18",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Piketberg",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Piketberg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG Gemeente Piketberg is die oudste gemeente van die NG Kerk tussen Malmesbury en Clanwilliam. Dis die 23ste gemeente wat in die Kaapkolonie gestig is, maar omdat die NG Gemeente Stockenström nie meer bestaan nie, is dit nou die 22ste oudste.\nDie gemeente Piketberg is in die jaar 1833 afgestig. In Mei 1833 is die eerste kerkraad deur die goewerneur, sir Galbraith Lowry Cole, aangestel. Op 23 Julie 1833 is ds. William Robertson van Clanwilliam as konsulent aangestel en die eerste diens vir die nuwe gemeente is deur hom op Groenvlei gehou. Die eerste kerkraad is later op Deze Hoek ingeseën.\nOudl. Burger het aangebied om op eie koste ’n voorlopige kerk op Deze Hoek te bou en het reeds daarmee begin toe hy teen die einde van 1834 oorlede is. Ná herhaalde mislukte pogings om die waterryke plaas Klein Vogelvallei van die weduwee Gideon Rossouw vir dorps- en kerkgrond aan te koop, het goewerneur Cole die goewermentsplaas Grootfontein gratis aan die kerkraad afgestaan. Dr. Robertson, die stigter van die gemeente, is van Clanwilliam na Swellendam verplaas en ds. J.C. Moorrees van Swartland het konsulent van Piketberg geword (1834–’80).\nDie kerkgebou, waaraan reeds in 1833 begin is, is op 8 Oktober 1836 ingewy en die eerste huisbesoek in die Piketbergse Vlakte is in Oktober 1838 gehou deur die konsulent, wat in sy Ringsverslag gewys het op die grootheid van die bevolking in hierdie buurt. Op versoek van die kerkraad het die Ring aan die Goewerment ’n vertoog om ’n leraar gerig, maa",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q25614719",
+   "spec_id": "Q25614719",
+   "name": "Dutch Reformed Church, Riebeek Kasteel",
+   "name_af": "NG gemeente Riebeek-Kasteel",
+   "type": "religious",
+   "loc": {
+    "lng": 18.8974,
+    "lat": -33.3827
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Riebeek–Kasteel is a congregation in the Dutch Reformed Church's Synod of the Western and Southern Cape with its center on the Swartland village of Riebeek-Kasteel.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25614719",
+    "url": "https://www.wikidata.org/wiki/Q25614719",
+    "labels": {
+     "af": "NG gemeente Riebeek-Kasteel",
+     "en": "Dutch Reformed Church, Riebeek-Kasteel"
+    },
+    "description": "church in Riebeek Kasteel, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.3827,
+     "lng": 18.8974
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "NG kerk Riebeek-Kasteel, April 2016.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/NG_kerk_Riebeek-Kasteel%2C_April_2016.jpg/960px-NG_kerk_Riebeek-Kasteel%2C_April_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NG_kerk_Riebeek-Kasteel,_April_2016.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "CC BY-SA 4.0",
+     "date": "2016-04-24 15:07:53",
+     "description": "The Dutch Reformed church in Riebeek-Kasteel, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Riebeek Kasteel",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Riebeek_Kasteel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Riebeek–Kasteel is a congregation in the Dutch Reformed Church's Synod of the Western and Southern Cape with its center on the Swartland village of Riebeek-Kasteel.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Riebeek-Kasteel",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Riebeek-Kasteel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Riebeek-Kasteel is ’n gemeente in die Nederduitse Gereformeerde Kerk se Sinode van Wes-en-Suid-Kaapland met sy middelpunt op die Swartlandse dorpie Riebeek-Kasteel.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q65302792",
+   "spec_id": "Q65302792",
+   "name": "Moederkerk, Swellendam",
+   "name_af": "NG gemeente Swellendam",
+   "type": "religious",
+   "loc": {
+    "lng": 20.4464,
+    "lat": -34.0177
+   },
+   "atlas": {
+    "card_text": "The Moederkerk, in Swellendam, South Africa, is the only congregation of the NG Church in the historic Overbergse town of the same name.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q65302792",
+    "url": "https://www.wikidata.org/wiki/Q65302792",
+    "labels": {
+     "af": "NG gemeente Swellendam",
+     "en": "Moederkerk, Swellendam"
+    },
+    "description": "church in Swellendam, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -34.0177,
+     "lng": 20.4464
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Eglise de Swellendam.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Eglise_de_Swellendam.jpg/960px-Eglise_de_Swellendam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Eglise_de_Swellendam.jpg",
+     "credit": "User Georgio on fr.wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "date": "1998",
+     "description": "Church in Swellendam, Western Cape Province, South Africa \n\nThis media shows a South African Protected Site with SAHRA file reference 9/2/092/0029."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Moederkerk, Swellendam",
+     "url": "https://en.wikipedia.org/wiki/Moederkerk%2C_Swellendam",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Moederkerk (Mother Church), in Swellendam, South Africa, is the only congregation of the NG Church in the historic Overbergse town of the same name.\nThe congregation's church building was designed by Folkert Wilko Hesse and his son, Francois.\nOnly 53 years after the proclamation of the district of Swellendam and the establishment of the drosdy and the town at the foot of the Langeberg, the establishment of the municipality of Swellendam in 1798 by the order of the governor during the first English occupation of the Cape, lord George Macartney, took place.\nSwellendam, with its rich tradition and interesting past, is the seventh oldest congregation of the NG Church. Within the territory of the original congregation, more than 15 congregations were founded over the years. With the tricentenary celebration in 1952 of the people's planting at the Cape, the congregation geographically covered an area of 50 by 50 miles (80 x 80 km), within which lived 2,650 members and 4,100 souls, with regular church locations in halls and even a church building in the outskirts. Despite the incorporation of Swellendam-Wes into the mother congregation, its membership was 1,184 and its number of souls 1,451.\nThe first church building was in use from 1802 to 1910, when it was demolished and made way for the new one with its 1,200 seats. It's in 1911, during the service of Rev. A. G. du Toit, initiated. For the first 43 years of its existence, the congregation suffered under a heavy debt load caus",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Swellendam",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Swellendam",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Swellendam is die enigste gemeente van die NG Kerk op die geskiedkundige Overbergse dorp met dieselfde naam.\n\nEers 53 jaar ná die proklamering van die distrik Swellendam en die aanlê van die drosdy en die dorp aan die voet van die Langeberg, het die stigting van die gemeente Swellendam in 1798 deur die opdrag van die goewerneur tydens die eerste Engelse besetting van die Kaap, lord George Macartney, plaasgevind.\nSwellendam, met sy ryke tradisie en interessante verlede, is die sewende oudste gemeente van die NG Kerk. Binne die gebied van die oorspronklike gemeente is met die jare meer as 15 gemeentes gestig. Met die driehonderdjarige viering in 1952 van die volksplanting aan die Kaap het die gemeente geografies ’n gebied van 50 by 50 myl (80 x 80 km) beslaan, waarbinne sy 2 650 lidmate en 4 100 siele gewoon het, met gereelde kerkplekke in sale en selfs ’n kerkgebou in die buitewyke. Ondanks die inlywing van Swellendam-Wes by die moedergemeente, was dié se lidmaattal 1 184 en sy sieletal 1 451.\nDie eerste kerkgebou was in gebruik van 1802 tot 1910, toe hy afgebreek is en plek gemaak het vir die nuwe met sy 1 200 sitplekke. Dis in 1911, tydens die dienstyd van ds. A.G. du Toit, ingewy. Die eerste 43 jaar van sy bestaan het die gemeente gebuk gegaan onder ’n sware skuldelas wat deur die bou van die eerste kerk veroorsaak is.\nDs. J.H. von Manger was die eerste van die meer as 30 evangeliedienaars wat die gemeente benewens ’n hele paar hulppredikers bedien het. Vana",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q25612764",
+   "spec_id": "Q25612764",
+   "name": "Dutch Reformed Church, Robertson",
+   "name_af": "NG gemeente Robertson",
+   "type": "religious",
+   "loc": {
+    "lng": 19.88132,
+    "lat": -33.8032
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Robertson is a large rural congregation in Robertson, South Africa, in the province of the Western Cape and the NG Church's Synod of the Western and Southern Cape. It was founded in 1853 as the 52nd congregation in the entire Church, but is currently (2015) the 51st oldest congregation after the incorporation of the NG congregation Middelburg, Cape with its daughter congregation, Middelburg-Uitsig, in 2010.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25612764",
+    "url": "https://www.wikidata.org/wiki/Q25612764",
+    "labels": {
+     "af": "NG gemeente Robertson",
+     "en": "Dutch Reformed Church, Robertson"
+    },
+    "description": "church in Robertson, Western Cape",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.80319759051892,
+     "lng": 19.881322487385816
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "NG Kerk, Robertson. Founded in 1853. 04.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/NG_Kerk%2C_Robertson._Founded_in_1853._04.jpg/960px-NG_Kerk%2C_Robertson._Founded_in_1853._04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NG_Kerk,_Robertson._Founded_in_1853._04.jpg",
+     "credit": "A3alb",
+     "licence": "CC BY-SA 4.0",
+     "date": "2011-05-31 11:28:38",
+     "description": "39 Paul Kruger Street, Robertson, Western Cape."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Robertson",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Robertson",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Robertson is a large rural congregation in Robertson, South Africa, in the province of the Western Cape and the NG Church's Synod of the Western and Southern Cape. It was founded in 1853 as the 52nd congregation in the entire Church, but is currently (2015) the 51st oldest congregation after the incorporation of the NG congregation Middelburg, Cape with its daughter congregation, Middelburg-Uitsig, in 2010.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Robertson",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Robertson",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Robertson is 'n groot plattelandse gemeente in die provinsie Wes-Kaap en die NG Kerk se Sinode van Wes-en-Suid-Kaapland. Dit is in 1853 gestig as die 52ste gemeente in die hele Kerk, maar is tans (2015) die 51ste oudste gemeente ná die inlywing van die NG gemeente Middelburg, Kaap by haar dogtergemeente, Middelburg-Uitsig, in 2010.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13035579",
+   "spec_id": "Q13035579",
+   "name": "Strooidakkerk",
+   "name_af": "NG gemeente Paarl",
+   "type": "religious",
+   "loc": {
+    "lng": 18.96341,
+    "lat": -33.74564
+   },
+   "atlas": {
+    "card_text": "The Strooidakkerk is the third oldest congregation of the Dutch Reformed Church in South Africa. The congregation was formerly known as Drakenstein.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035579",
+    "url": "https://www.wikidata.org/wiki/Q13035579",
+    "labels": {
+     "af": "NG gemeente Paarl",
+     "en": "Dutch Reformed Church, Paarl"
+    },
+    "description": "church in Paarl, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.74564,
+     "lng": 18.96341
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Strooidakkerk.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Strooidakkerk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Strooidakkerk.jpg",
+     "credit": "",
+     "licence": "Public domain",
+     "date": "",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Strooidakkerk",
+     "url": "https://en.wikipedia.org/wiki/Strooidakkerk",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Strooidakkerk is the third oldest congregation of the Dutch Reformed Church in South Africa. The congregation was formerly known as Drakenstein. \nThe congregation's origins are a result of the arrival of the French Huguenots to South Africa in 1688. They initially belonged to the NG congregation of Stellenbosch, but in 1691 they were formed into a separate congregation, then Drakenstein.\nThe first place of meeting was located somewhere in the vicinity of Simondium in a small building of wood and clay that some described as a \"dirty hut\" or \"a giant\". Here the Rev. Pierre Simond, who came to the Cape with the Huguenots, preached in elegant French, until he preached his last sermon at the Cape in April 1702 and returned to Europe.\nUnder the leadership of Rev. Petrus van Aken, a proper church building was erected in 1717, partly with the help of a bequest from the well-known Henning Huising. It probably stood on the north side of the present church building, where the grave of Rev. R.N. Alting (minister from 1784 to 1800) is. In 1805, the present church building was erected in the old Cape Dutch style, which is still known today as the Strooidakkerk and is the oldest church building in South Africa still in use as such.\nThe Pentecostal vigil, which is today a custom throughout the Dutch Reformed Church, originated from a week of prayer between Ascension Day and Pentecost Sunday in 1861.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Paarl",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Paarl",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Paarl is die derde oudste gemeente van die Nederduitse Gereformeerde Kerk in Suid-Afrika. Die gemeente het vroeër as Drakenstein bekend gestaan en staan ook soms as Strooidakkerk bekend na aanleiding van sy kerkgebou.\nDie gemeente se ontstaan is 'n voortvloeisel van die koms van die Franse Hugenote na Suid-Afrika in 1688. Hulle het aanvanklik geressorteer onder die NG gemeente Stellenbosch, maar in 1691 is hulle tot 'n afsonderlike gemeente, destyds Drakenstein, gevorm. \nDie eerste plek van samekoms was iewers in die buurt van Simondium geleë in 'n geboutjie van hout en klei wat sommige beskryf het as 'n \"vuile hokje\" of \"'n gevaarte\". Hier het ds. Pierre Simond, wat saam met die Hugenote Kaap toe gekom het, in keurige Frans gepreek, tot hy in April 1702 sy laaste preek aan die Kaap gehou en na Europa teruggekeer het. \nOnder leiding van ds. Petrus van Aken is in 1717 tot die oprigting van 'n behoorlike kerkgebou oorgegaan, gedeeltelik met behulp van 'n legaat van die bekende Henning Huising. Dit het waarskynlik aan die noordekant van die teenswoordige kerkgebou, waar die graf van ds. R.N. Alting (predikant van 1784 tot 1800) is, gestaan. In 1805 is die huidige kerkgebou in ou Kaaps-Hollandse styl opgetrek, wat vandag nog as die Strooidakkerk bekend staan en die oudste kerkgebou in Suid-Afrika is wat steeds as sodanig gebruik word. \nDie Pinksterbidure, wat vandag 'n gebruik in die hele NG Kerk is, het ontstaan uit 'n gebedsweek tussen Hemelvaartdag en Pinksters",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13035604",
+   "spec_id": "Q13035604",
+   "name": "Dutch Reformed Church, Wellington",
+   "name_af": "NG gemeente Wellington",
+   "type": "religious",
+   "loc": {
+    "lng": 19.00389,
+    "lat": -33.64194
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Wellington is a congregation of the Dutch Reformed Church in the Western Cape province, with its centre of gravity in the historic Boland town of Wellington. It was only founded in 1840 as the 26th congregation of the Cape Church, although the town is one of the oldest in the Western Cape.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035604",
+    "url": "https://www.wikidata.org/wiki/Q13035604",
+    "labels": {
+     "af": "NG gemeente Wellington",
+     "en": "Dutch Reformed Church, Wellington"
+    },
+    "description": "church in Wellington, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.64194444444445,
+     "lng": 19.003888888888888
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Wellington"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church Complex in Wellington.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Dutch_Reformed_Church_Complex_in_Wellington.jpg/960px-Dutch_Reformed_Church_Complex_in_Wellington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church_Complex_in_Wellington.jpg",
+     "credit": "Skapie777",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-09-19 12:50:25",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/106/0004."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Wellington",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Wellington",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Wellington is a congregation of the Dutch Reformed Church in the Western Cape province, with its centre of gravity in the historic Boland town of Wellington. It was only founded in 1840 as the 26th congregation of the Cape Church, although the town is one of the oldest in the Western Cape.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Wellington",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Wellington",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Wellington is 'n gemeente van die Nederduitse Gereformeerde Kerk in die provinsie Wes-Kaap met sy swaartepunt op die geskiedkundige Bolandse dorp Wellington. Dit is eers in 1840 as die 26ste gemeente van die Kaapse Kerk gestig, hoewel die dorp van die oudste in die Wes-Kaap is.",
+     "sections": {
+      "Geskiedenis": "Die stigting van die gemeente in 1840 as dogter van die Paarl was die vrug van 40 jaar se strewe na 'n eie gemeente in die Wagenmakersvallei, waar veral die nasate van die Hugenote op hul plase gewoon het. Vanweë die leidende en volhardende aandeel van dr. John Addey in die verwesenliking van hierdie strewe was die begeerte algemeen om die nuwe gemeente Addeysdorp te noem, maar op aanbeveling van die destydse goewerneur, sir George Thomas Napier, is die naam van die Waterloo-held, Wellington, algemeen aanvaar. Die stigtingsjaar (1840) het saamgeval met die inwyding van die kerkgebou en die bevestiging van die eerste leraar, prop. A.F. du Toit, deur die goewerneur aangestel op versoek van al die inwoners van die Wagenmakersvallei. Met die aanbou van twee vleuels in 1861, die aanbring van galerye in 1874, die bou van die toring in 1891 volgens die plan van Charles Freeman en die hoër maak van die dak in 1928 is die oorspronklike kerkgebou uitgebou tot die groot en sierlike godshuis wat vandag Kerkstraat oorheers, met sy rykdom van herinneringe aan geseënde konferensies en tye van herlewing, vroom geslagte wat met die jare daar aanbid het en Godgewyde lewens wat die Evangelie daar verkondig het. \nReeds in 1952 het vyf van die gemeente se ontslape leraars in die skaduwee van die kerkgebou gerus. Gedurende die eerste 78 jaar van sy bestaan het die gemeente slegs vier leraars gehad en 'n enkele vakature van slegs sewe maande tussen die dood van sy eerste leraar en die bevestiging van ds. Andrew Murray (1871). Ds. A. Murray (35 jaar) en ds. P.K. Albertyn (18 jaar) het hul stempel onuitwisbaar in die gemeente nagelaat. Veral onder leiding van ds. Murray het Wellington op sending- en opvoedkundige gebied 'n unieke plek in die land se kerklike lewe ingeneem. Inrigtinge soos die Sendinginstituut, Friedenheim, die Hugenote-seminarie en ander skole en persoonlikhede soos mejj. Anna Bliss, Abbie Park Ferguson en Van Deemter, ds. Ferguson, eerw. J.C. Pauw en mnre. McCrone en Stucki bly onafskeidbaar van Wellington en van die groot getal van manne en vroue wat reeds in die vroeë jare vanuit Wellington oor die lengte en breedte van Suid-Afrika en tot ver in die buitelandse sendingvelde gegaan het. \nEn met die jare het die gemeente groot stoflike offers op die altaar gelê vir die uitbreiding van die hemelse Koninkryk. In 1952 berig Ons gemeentelike feesalbum: \"Met die Hugenote-kollege terug in die boesem van die NG Kerk (1950) vir die opleiding van maatskaplike en sendingwerksters onder die hoofskap van ds. E.J. du Toit, met die groot getal studente vandag aan die Sending-Instituut en die bloeiende Opleidingskollege vir onderwysers (esse), beklee Wellington opnuut 'n strategiese posisie in ons kerklike en opvoedkundige lewe. Dat sy verantwoordelikhede mag opweeg teenoor sy voorregte en geleenthede ten einde aan sy ryke verlede getrou te bly en vir die toekoms 'n kragbron te wees vir die koms van die Godsryk en die verheerliking van die Naam wat bo alle name is, is"
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q13036208",
+   "spec_id": "Q13036208",
+   "name": "Toringkerk",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 18.96321,
+    "lat": -33.73282
+   },
+   "atlas": {
+    "card_text": "The Toringkerk in the Paarl was separated in 1875 as the NG congregation Noorder-Paarl from the NG congregation Paarl, also known as the Strooidakkerk.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13036208",
+    "url": "https://www.wikidata.org/wiki/Q13036208",
+    "labels": {
+     "af": "Toringkerk",
+     "en": "Toringkerk, Paarl"
+    },
+    "description": "church in Paarl, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.73282,
+     "lng": 18.96321
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Toringkerk, Paarl 28.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Toringkerk%2C_Paarl_28.JPG/960px-Toringkerk%2C_Paarl_28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Toringkerk,_Paarl_28.JPG",
+     "credit": "ECSequeira",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-29 10:09:06",
+     "description": "Toringkerk, Paarl"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Toringkerk",
+     "url": "https://en.wikipedia.org/wiki/Toringkerk",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Toringkerk in the Paarl was separated in 1875 as the NG congregation Noorder-Paarl from the NG congregation Paarl, also known as the Strooidakkerk.\nLike many other congregations, this congregation also owed its origin to mutual struggle and division. In addition to the longing for better spiritual cultivation in a town that was already growing too large for just one NG congregation, the deeper-lying cause of division in the Paarl was the awakening of a national consciousness among the Afrikaners in the second half of the 19th century.\nFrom the struggle for the maintenance of the Paarl Gymnasium, the famous free church school for Christian and mother tongue education, founded in 1858 by Rev. G.W.A. van der Lingen, was established. What was described at the time as a \"small island in the sea of anglicization in the country\", the municipality of Noorder-Paarl was founded. The congregation was a strong supporter of the school from the outset and even accepted financial responsibility for the Paarl Gymnasium for the first 11 years of its existence.\nBecause the members of the congregation consisted of people who cherished the above-mentioned ideals for church and people and lived scattered all over Paarl, it is understandable why Dr. Andrew Murray and his fellow members of the ring commission at the time requested the church council of the Paarl to have the congregation separated without boundary lines. The church council agreed not to put any obstacles in the way of secession;",
+     "sections": {}
+    },
+    "af": {
+     "title": "Toringkerk",
+     "url": "https://af.wikipedia.org/wiki/Toringkerk",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Toringkerk in die Paarl is in 1875 as die NG gemeente Noorder-Paarl van die NG gemeente Paarl, ook bekend as die Strooidakkerk, afgestig.\nSoos baie ander gemeentes, het hierdie gemeente ook sy ontstaan te danke gehad aan onderlinge stryd en verdeeldheid. Naas die verlange na beter geestelike bearbeiding op 'n dorp wat toe al te groot vir net een NG gemeente begin raak het, was die dieper liggende oorsaak van verdeeldheid in die Paarl die ontwaking van 'n volksbesef onder die Afrikaners in die tweede helfte van die 19de eeu.\nUit die stryd om die instandhouding van die Paarl Gimnasium, die bekende vrye kerkskool vir Christelike en moedertaalonderwys wat in 1858 deur ds. G.W.A. van der Lingen gestig is, en wat destyds as 'n \"eilandjie in die see van verengelsing in die land\" beskryf is, is die gemeente Noorder-Paarl gestig. Die gemeente was uit die staanspoor 'n sterk ondersteuner van die skool en het selfs die eerste 11 jaar van sy bestaan geldelike verantwoordelikheid vir die Paarl Gimnasium aanvaar.\nOmdat die lidmate van die gemeente uit mense bestaan het wat bogenoemde ideale vir kerk en volk gekoester het en oor die hele Paarl verspreid gewoon het, is dit verklaarbaar waarom dr. Andrew Murray en sy mede-lede van die ringskommissie destyds die kerkraad van die Paarl versoek het om die gemeente sonder grenslyne te laat afstig. Die kerkraad het ingestem om geen hindernisse in die weg van afstigting te lê nie, anders sou daar beslis 'n skeuring in die plaaslike kerk ter wil",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q55621473",
+   "spec_id": "Q55621473",
+   "name": "Lutheran Church in Strand Street",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 18.41956,
+    "lat": -33.91894
+   },
+   "atlas": {
+    "card_text": "The Lutheran Church in Strand Street in Cape Town is one of the oldest church buildings in South Africa, dating back to 1792. It was declared a National Monument in 1949.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q55621473",
+    "url": "https://www.wikidata.org/wiki/Q55621473",
+    "labels": {
+     "en": "Lutheran Church in Strand Street"
+    },
+    "description": "church in Cape Town, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.918939,
+     "lng": 18.419561
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Anton Anreith"
+    ],
+    "commemorates": [],
+    "inception": "1792",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Lutheran Church, Strand Street.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lutheran_Church%2C_Strand_Street.JPG/960px-Lutheran_Church%2C_Strand_Street.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lutheran_Church,_Strand_Street.JPG",
+     "credit": "Zaian",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-01-19 15:31:32",
+     "description": "Lutheran Church, Strand Street, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lutheran Church in Strand Street",
+     "url": "https://en.wikipedia.org/wiki/Lutheran_Church_in_Strand_Street",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Lutheran Church in Strand Street in Cape Town is one of the oldest church buildings in South Africa, dating back to 1792. It was declared a National Monument in 1949.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q112228484",
+   "spec_id": "Q112228484",
+   "name": "Greek Orthodox Cathedral of St George",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 18.44959,
+    "lat": -33.9324
+   },
+   "atlas": {
+    "card_text": "The Greek Orthodox Cathedral of St George is the Greek Orthodox church of Cape Town, South Africa, located in the district of Woodstock, and the seat of the Metropolitan of the Orthodox Archdiocese of Good Hope, under the Patriarchate of Alexandria and All Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q112228484",
+    "url": "https://www.wikidata.org/wiki/Q112228484",
+    "labels": {
+     "en": "Greek Orthodox Cathedral of St George"
+    },
+    "description": "Greek Orthodox cathedral in Cape Town",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.932402777777774,
+     "lng": 18.44958611111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1904",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Greek Orthodox Cathedral of St. George 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Greek_Orthodox_Cathedral_of_St._George_1.jpg/960px-Greek_Orthodox_Cathedral_of_St._George_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Greek_Orthodox_Cathedral_of_St._George_1.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 4.0",
+     "date": "4 June 2022 (according to Exif data)",
+     "description": "Greek Orthodox Cathedral of St. George 1"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Greek Orthodox Cathedral of St George",
+     "url": "https://en.wikipedia.org/wiki/Greek_Orthodox_Cathedral_of_St_George",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Greek Orthodox Cathedral of St George is the Greek Orthodox church of Cape Town, South Africa, located in the district of Woodstock, and the seat of the Metropolitan of the Orthodox Archdiocese of Good Hope, under the Patriarchate of Alexandria and All Africa. \nThe cathedral, believed to be the oldest Greek Orthodox church in Africa, is a Neoclassical church built as St George's Church in 1903–1904 by the Greek community. The interior is noted for its frescoes in the Byzantine style. In 1968 the church was elevated to the status of cathedral.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28223154",
+   "spec_id": "Q28223154",
+   "name": "Boomplaas Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 22.15861,
+    "lat": -33.37056
+   },
+   "atlas": {
+    "card_text": "Boomplaas Cave is located in the Cango Valley in the foothills of the Swartberg mountain range, north of Oudtshoorn, Eden District Municipality in the Western Cape Province, South Africa. It has a 5 m (16 ft) deep stratified archaeological sequence that spans the past 60,000 to 80,000 years, representing discontinuous occupations and hunter-gatherer/herder acculturation. The cave has served multiple functions during its occupation, such as a kraal (enclosure) for animals, a place for the storage of oil rich fruits, and as a home-base for hunter-gatherers. The site's documentation contributed to the reconstruction of palaeo-environments in the context of changes in climate within periods of the Late Pleistocene and the Holocene. Faunal remains and plant material have also been used to reconstruct the diets of the sites occupants. Stone Age adzes have been found at the site, along with lit",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28223154",
+    "url": "https://www.wikidata.org/wiki/Q28223154",
+    "labels": {
+     "en": "Boomplaas Cave"
+    },
+    "description": "Archaeological site in South Africa",
+    "instance_of": [
+     "cave",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -33.37055556,
+     "lng": 22.15861111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Boomplaas Cave",
+     "url": "https://en.wikipedia.org/wiki/Boomplaas_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Boomplaas Cave is located in the Cango Valley in the foothills of the Swartberg mountain range, north of Oudtshoorn, Eden District Municipality in the Western Cape Province, South Africa. It has a 5 m (16 ft) deep stratified archaeological sequence that spans the past 60,000 to 80,000 years, representing discontinuous occupations and hunter-gatherer/herder acculturation. The cave has served multiple functions during its occupation, such as a kraal (enclosure) for animals, a place for the storage of oil rich fruits, and as a home-base for hunter-gatherers. The site's documentation contributed to the reconstruction of palaeo-environments in the context of changes in climate within periods of the Late Pleistocene and the Holocene. Faunal remains and plant material have also been used to reconstruct the diets of the sites occupants. Stone Age adzes have been found at the site, along with lithics from the Wilton, Albany, Robberg, Howiesons Poort industries. Other notable finds include painted marker stones and pottery.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7565757",
+   "spec_id": "Q7565757",
+   "name": "South African Naval Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.42806,
+    "lat": -34.19194
+   },
+   "atlas": {
+    "card_text": "The South African Naval Museum is a maritime museum in Simon's Town, South Africa. It contains collections and artefacts related to the maritime history of South Africa and the South African Navy.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7565757",
+    "url": "https://www.wikidata.org/wiki/Q7565757",
+    "labels": {
+     "en": "South African Naval Museum"
+    },
+    "description": "naval museum in Dockyard Magazine and Storehouse, Simon's Town South Africa",
+    "instance_of": [
+     "maritime museum",
+     "naval museum"
+    ],
+    "coordinates": {
+     "lat": -34.19194444444444,
+     "lng": 18.428055555555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Simon's Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "SA Naval Museum 2.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/SA_Naval_Museum_2.JPG/960px-SA_Naval_Museum_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:SA_Naval_Museum_2.JPG",
+     "credit": "Oupoot",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-29 12:07:40",
+     "description": "SA Naval Museum, West Dockyard, Simonstown - The SA Navy Museum is housed in, and around, the original Dockyard Magazine/Storehouse (1743/44) which, from 1810 when the Royal Navy moved its headquarters from Cape Town to Simon’s Town, was extended to become the three-storey building it is today.\nThro"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Naval Museum",
+     "url": "https://en.wikipedia.org/wiki/South_African_Naval_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Naval Museum is a maritime museum in Simon's Town, South Africa.  It contains collections and artefacts related to the maritime history of South Africa and the South African Navy.",
+     "sections": {
+      "History": "The South African Naval Museum at the South African Navy's base in Simon's Town dates back to 1966 when a naval historical collection was displayed at the Castle of Good Hope Military Museum in Cape Town.  In the mid 1970s this collection was transferred to the Martello Tower in Simon's Town and, thereafter, to Fort Wynyard where it was enlarged to include a much wider display of naval associated artifacts.  With the decentralisation of Museums from the former South African Defence Forces Director Military Museums to the various Arms of Service in June 1987, the South African Navy Museum (Martello Tower) was transferred to the functional control of the South African Navy, while Fort Wynyard was transferred to Western Province Command (Army).\nInvestigations into the establishment of a museum for the South African Navy in Simon's Town were launched during 1988 and it was eventually decided that the most appropriate location for the new museum would be the former Royal Navy Mast House that dates back to 1815 and the adjacent Dutch Store House that dates back to 1743.  Both buildings are located in the historic West Yard of Naval Base Simon's Town.\nThe new South African Naval Museum was opened by Chief of the Navy, Vice Admiral Robert Simpson-Anderson, on 1 April 1993.  The first phase of the new display comprised exhibitions of the historic clock tower and part of the sail loft.  The second phase of the development included the utilisation of two display areas on ground level with the history and functioning of the Submarine, Divers and Weapons branch suitably displayed.  The South African Navy (SAN) themselves were involved in the conversion of the building to that of a museum."
+     }
+    },
+    "af": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,2521 @@
+{
+ "batch": "models-016",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q138606103",
+   "spec_id": "Q138606103",
+   "name": "Basotho Hat Shop",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.48667,
+    "lat": -29.31361
+   },
+   "atlas": {
+    "card_text": "The Basotho Hat Shop is a landmark, craft shop, and tourist attraction located in Maseru, Lesotho.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q138606103",
+    "url": "https://www.wikidata.org/wiki/Q138606103",
+    "labels": {
+     "en": "Basotho Hat Shop"
+    },
+    "description": "landmark and crafts shop in Maseru, Lesotho",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.31361111111111,
+     "lng": 27.486666666666668
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Basotho Hat Shop",
+     "url": "https://en.wikipedia.org/wiki/Basotho_Hat_Shop",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Basotho Hat Shop is a landmark, craft shop, and tourist attraction located in Maseru, Lesotho. \nThe building is conical in shape, and was originally constructed with reinforced concrete and a thatched roof. It was designed by Colin Unsworth, then the Assistant Government Architect, and opened on April 28, 1962.\nThe building is an example of novelty architecture as it is built to resemble a Mokorotlo, a traditional type of straw hat and national symbol of Lesotho. The Mokorotlo was in turn inspired by the conical shape of Mount Qiloane.  The building operates as a craft shop, selling locally made, traditional handmade products, including Basotho hats, masks, pottery, and wood crafts and to tourists.\nIn 2000, the building belonged to Lesotho Cooperative Handicrafts and employed 11 Basotho crafters.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16890482",
+   "spec_id": "Q16890482",
+   "name": "Coega Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.4,
+    "lat": -33.45
+   },
+   "atlas": {
+    "card_text": "The Coega Wind Farm is a wind farm in Coega, an Industrial Development Zone (IDZ) covering 110 km2 (42 sq mi) of land, that is situated within the Nelson Mandela Metropolitan Municipality near Port Elizabeth, in the Eastern Cape province of South Africa. Installed by the Belgian company Electrawinds, it was the first commercial wind farm built in the country.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16890482",
+    "url": "https://www.wikidata.org/wiki/Q16890482",
+    "labels": {
+     "en": "Coega Wind Farm"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.45,
+     "lng": 25.4
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Coega wind turbine-001.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Coega_wind_turbine-001.JPG/960px-Coega_wind_turbine-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Coega_wind_turbine-001.JPG",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-04-04",
+     "description": "Wind turbine in the Coega Industrial Development Zone in the Eastern Cape, South Africa. Developed by Electrawinds of Belgium"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Coega Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Coega_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Coega Wind Farm is a wind farm in Coega, an Industrial Development Zone (IDZ) covering 110 km2 (42 sq mi) of land, that is situated within the Nelson Mandela Metropolitan Municipality near Port Elizabeth, in the Eastern Cape province of South Africa. Installed by the Belgian company Electrawinds, it was the first commercial wind farm built in the country.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113696435",
+   "spec_id": "Q113696435",
+   "name": "Jeffreys Bay Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.84,
+    "lat": -34
+   },
+   "atlas": {
+    "card_text": "The Jeffrey’s Bay Wind Energy Facility is a wind farm in the Kouga Local Municipality, built between Jeffrey’s Bay and Humansdorp, in the Eastern Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113696435",
+    "url": "https://www.wikidata.org/wiki/Q113696435",
+    "labels": {
+     "en": "Jeffreys Bay Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -34,
+     "lng": 24.84
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Jeffrey's Bay Wind Farm Construction.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Jeffrey%27s_Bay_Wind_Farm_Construction.jpg/960px-Jeffrey%27s_Bay_Wind_Farm_Construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Jeffrey%27s_Bay_Wind_Farm_Construction.jpg",
+     "credit": "Caracal Rooikat",
+     "licence": "CC BY-SA 4.0",
+     "date": "2013-11-12",
+     "description": "Jeffrey's Bay Wind Farm Construction"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Jeffreys Bay Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Jeffreys_Bay_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Jeffrey’s Bay Wind Energy Facility is a wind farm in the Kouga Local Municipality, built between Jeffrey’s Bay and Humansdorp, in the Eastern Cape province of South Africa.",
+     "sections": {
+      "History": "The 3,700-hectare (14 sq mi) site was chosen for its onshore wind conditions, flat topography and proximity to an existing 132 kV grid. A 20-year power purchase agreement was signed with Eskom as well as an implementation agreement with the Department of Energy. The project was authorized by the Department of Environmental Affairs in 2011. Placement of turbines began in September 2013, and was completed by March 2014.\nInitial operations started in April 2014. In 2014, it was the largest, and one of the first wind farms to reach commercial operation as part of Bid Window 1 of the South African government’s Renewable Energy Power Procurement Programme. wind farm supplies 460,000 MWh annually.\n\n\n== References =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q111401242",
+   "spec_id": "Q111401242",
+   "name": "Pumba Private Game Reserve",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.41113,
+    "lat": -33.38744
+   },
+   "atlas": {
+    "card_text": "Pumba Private Game Reserve (2004) is an ecotourism business and home to a pride of white lions. \n This 20 000 hectare private game reserve, located near to Makhanda, was established on farmland that Piet Retief once owned. The Pumba Foundation is committed to “responsible tourism, conservation, education, community and social upliftment.”",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q111401242",
+    "url": "https://www.wikidata.org/wiki/Q111401242",
+    "labels": {
+     "en": "Pumba Private Game Reserve"
+    },
+    "description": "hotel in Grahamstown, South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -33.38744,
+     "lng": 26.41113
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Eastern Cape"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pumba Private Game Reserve",
+     "url": "https://en.wikipedia.org/wiki/Pumba_Private_Game_Reserve",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pumba Private Game Reserve (2004) is an ecotourism business and home to a pride of white lions. \n This 20 000 hectare private game reserve, located near to Makhanda, was established on farmland that Piet Retief once owned.  The Pumba Foundation is committed to “responsible tourism, conservation, education, community and social upliftment.”\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q125988414",
+   "spec_id": "Q125988414",
+   "name": "Wolf Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.5536,
+    "lat": -33.1538
+   },
+   "atlas": {
+    "card_text": "The Wolf Wind Farm is a wind farm project being developed by Red Rocket and is located 5km north of Wolwefontein in the Eastern Cape, South Africa. It's currently under construction and is expected to be completed by Q4 2024. Once operational, the wind farm will generating an estimated 360GWh annually. It's anticipated to mitigate a substantial 384,000 tons of CO2 emissions each year.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q125988414",
+    "url": "https://www.wikidata.org/wiki/Q125988414",
+    "labels": {
+     "en": "Wolf Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.1538,
+     "lng": 25.5536
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Wolf Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Wolf_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Wolf Wind Farm is a wind farm project being developed by Red Rocket and is located 5km north of Wolwefontein in the Eastern Cape, South Africa. It's currently under construction and is expected to be completed by Q4 2024. Once operational, the wind farm will generating an estimated 360GWh annually. It's anticipated to mitigate a substantial 384,000 tons of CO2 emissions each year.\nThe wind farm will utilize seventeen turbines manufactured by Vestas. These include five powerful V162-6.2MW machines and twelve V163-4.5MW machines, with a combined capacity of 85MW.\nRed Rocket secured the project through the South African government's Renewable Energy Independent Power Producers Procurement Programme in Bid Window 5.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7864129",
+   "spec_id": "Q7864129",
+   "name": "UCS Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03977,
+    "lat": -26.19455
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7864129",
+    "url": "https://www.wikidata.org/wiki/Q7864129",
+    "labels": {
+     "en": "UCS Building"
+    },
+    "description": "skyscraper in Johannesburg, South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.194548,
+     "lng": 28.039773
+    },
+    "height": [
+     {
+      "amount": "128",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1976",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "UCS Building",
+     "url": "https://en.wikipedia.org/wiki/UCS_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Braamfontein Gate Building is a skyscraper in Braamfontein, Johannesburg, South Africa. It was built in 1976 to a height of 128 metres. The building was the headquarters of French oil company Total Elf Fina, and as such was known as Total House. When Total Elf Fina relocated to another building, it lost its naming rights.\nAs of 2011, it housed the Head Office of the JSE-listed UCS Group Limited and various subsidiaries (Argility, UKS)\nThe building was renovated in 2016 by its current owners and was converted to 390 highly desirable city apartments with amenities such as a business centre, cinema, fitness centre and an entertainment area with a luxurious swimming pool.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7594531",
+   "spec_id": "Q7594531",
+   "name": "St Mary's School, Waverley",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.078,
+    "lat": -26.1415
+   },
+   "atlas": {
+    "card_text": "St Mary's School, Waverly is a private English medium, Anglican and boarding school for girls. It is situated in the suburb of Waverley in Johannesburg in the Gauteng province of South Africa, it is one of the top and most academic schools in Gauteng.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7594531",
+    "url": "https://www.wikidata.org/wiki/Q7594531",
+    "labels": {
+     "en": "St Mary's School"
+    },
+    "description": "building in Johannesburg, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.1415,
+     "lng": 28.078
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1888-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Last week of Matric 2024 - 54061833806.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Last_week_of_Matric_2024_-_54061833806.jpg/960px-Last_week_of_Matric_2024_-_54061833806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Last_week_of_Matric_2024_-_54061833806.jpg",
+     "credit": "flowcomm",
+     "licence": "CC BY 2.0",
+     "date": "2024-10-06 19:37:49",
+     "description": "Last week of Matric at St. Mary's School"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Mary's School, Waverley",
+     "url": "https://en.wikipedia.org/wiki/St_Mary%27s_School%2C_Waverley",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Mary's School, Waverly is a private English medium, Anglican and boarding school for girls. It is situated in the suburb of Waverley in Johannesburg in the Gauteng province of South Africa, it is one of the top and most academic schools in Gauteng.\nEstablished in 1888, it is the oldest school in Johannesburg. It was founded by the Anglican clergyman the Rev. John T. Darragh, who also founded its brother school St John's College, Johannesburg in Houghton ten years later in 1898. \nSt Mary's School writes the Independent Examinations Board exams.\nAs of December 2023, the headmistress at St Mary's was Deanne King. In January 2025, the school introduced a no-cellphone policy during school hours.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7590026",
+   "spec_id": "Q7590026",
+   "name": "St. Martin's School (Rosettenville)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.06111,
+    "lat": -26.25056
+   },
+   "atlas": {
+    "card_text": "St Martin's School is an Anglican private co-educational school in The Hill, Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7590026",
+    "url": "https://www.wikidata.org/wiki/Q7590026",
+    "labels": {
+     "en": "St. Martin's School"
+    },
+    "description": "Anglican private co-educational school in Rosettenville, Johannesburg, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.2503,
+     "lng": 28.0606
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1908",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Rosettenville"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Martin's School (Rosettenville)",
+     "url": "https://en.wikipedia.org/wiki/St._Martin%27s_School_%28Rosettenville%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Martin's School is an Anglican private co-educational school in The Hill, Johannesburg, South Africa.",
+     "sections": {
+      "History": "St. Martin’s School traces its origins back to the foundation of St. Agnes School for the training of domestic helpers in 1908. A few years later in 1911, St. Peter’s Priory and College were added, offering a boarding-based high school education to the young men who came from all over South Africa. The College was run by the Anglican Order of the Community of the Resurrection. Trevor Huddleston, one of the priests of the community was based at St Peter's for a number of years, and it was he who gave Hugh Masekela his first trumpet, which he acquired from Louis Armstrong whilst on a trip to the USA.\nSt. Peter's College soon became known as the \"Black Eton\" where academic achievements were espoused. The list of the early alumni includes Oliver Tambo, Fikile Bam and Masekela.\nThe apartheid policies of the National Party regime, specifically the Bantu Education Act put pressure on the school and it was closed in 1956. However, the Anglican Church ensured that education continued and the school reopened in 1958 as St. Martin's School.\nFounded as a boys' school, St Martin's became the established Anglican Diocesan School for the south of Johannesburg. In 1978, the school became a co-educational institution.\nA Preparatory School was opened in 1971, and is situated on a picturesque campus in The Hill, overlooking Moffat Park. In December 2022, the High School was relocated from the Rosettenville campus to the Preparatory School campus at East Road in the Hill, which is now home to both the Preparatory School and High School.\nSince the multiplication of the Anglican Diocese of Johannesburg in 1990, the school has been the Diocesan School for the Diocese of Christ the King. The bishop of the diocese is the visitor to the School.\nThe school celebrated its Diamond Jubilee in 2018."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q136441088",
+   "spec_id": "Q136441088",
+   "name": "Florence Nightingale Maternity Hospital",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04431,
+    "lat": -26.19048
+   },
+   "atlas": {
+    "card_text": "The Florence Nightingale Maternity Hospital is a defunct hospital. This building was once a private maternity hospital located in Hillbrow, Johannesburg, South Africa. Designed by H. Battiscombe in 1937 and built in the 1950s, the former hospital building can be found on the corner of Hospital and Kotze Street. At one time, this hospital offered maternity care to white women who lived in Johannesburg's most densely populated urban area. As of December 2025, the building is abandoned and occupied by the city's poorest inhabitants.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q136441088",
+    "url": "https://www.wikidata.org/wiki/Q136441088",
+    "labels": {
+     "en": "Florence Nightingale Maternity Hospital"
+    },
+    "description": "defunct hospital in Johannesburg",
+    "instance_of": [
+     "maternity hospital",
+     "former hospital"
+    ],
+    "coordinates": {
+     "lat": -26.19048158243787,
+     "lng": 28.04431475759112
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Florence Nightingale Maternity Hospital.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Florence_Nightingale_Maternity_Hospital.jpg/960px-Florence_Nightingale_Maternity_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_Maternity_Hospital.jpg",
+     "credit": "Derek J Moore",
+     "licence": "CC BY 4.0",
+     "date": "2025-06-26",
+     "description": "Florence Nightingale Maternity Hospital June 2025"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Florence Nightingale Maternity Hospital",
+     "url": "https://en.wikipedia.org/wiki/Florence_Nightingale_Maternity_Hospital",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Florence Nightingale Maternity Hospital is a defunct hospital. This building was once a private maternity hospital located in Hillbrow, Johannesburg, South Africa. Designed by H. Battiscombe in 1937 and built in the 1950s, the former hospital building can be found on the corner of Hospital and Kotze Street. At one time, this hospital offered maternity care to white women who lived in Johannesburg's most densely populated urban area. As of December 2025, the building is abandoned and occupied by the city's poorest inhabitants.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q139852851",
+   "spec_id": "Q139852851",
+   "name": "Chris Seabrooke Music Hall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03243,
+    "lat": -26.19301
+   },
+   "atlas": {
+    "card_text": "The Wits Chris Seabrooke Music Hall is a concert venue located at the University of the Witwatersrand in Braamfontein, Johannesburg. The hall was opened on 3 March 2022 as part of the university's centenary celebrations. Students and staff from Wits Music performed including associate Professors Malcolm Nay, Carlo Mombelli and Chantal Willie-Petersen. The music venue was funded through support from businessman and Wits alumnus Chris Seabrooke, after whom the concert hall is named. Designed by Cohen and Garson architects, the approximately 180-seat venue is used for concerts, student recitals, chamber music, jazz performances, and festivals hosted by the Wits School of Arts. The venue combines acoustic design, a contemporary performance auditorium and a converted heritage building that is associated with early Johannesburg. \n",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q139852851",
+    "url": "https://www.wikidata.org/wiki/Q139852851",
+    "labels": {
+     "en": "Chris Seabrooke Music Hall"
+    },
+    "description": "Acoustically engineered music venue at Wits university",
+    "instance_of": [
+     "concert hall"
+    ],
+    "coordinates": {
+     "lat": -26.1930061,
+     "lng": 28.0324328
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2022",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Wits msic hall.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Wits_msic_hall.jpg/960px-Wits_msic_hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wits_msic_hall.jpg",
+     "credit": "@weblearning",
+     "licence": "CC BY 4.0",
+     "date": "2026-05-30",
+     "description": "Sign outside the Chris Seabrook Hall"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Chris Seabrooke Music Hall",
+     "url": "https://en.wikipedia.org/wiki/Chris_Seabrooke_Music_Hall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Wits Chris Seabrooke Music Hall is a concert venue located at the University of the Witwatersrand in Braamfontein, Johannesburg. The hall was opened on 3 March 2022 as part of the university's centenary celebrations. Students and staff from Wits Music performed including associate Professors Malcolm Nay, Carlo Mombelli and Chantal Willie-Petersen.  The music venue was funded through support from businessman and Wits alumnus Chris Seabrooke, after whom the concert hall is named. Designed by Cohen and Garson architects, the approximately 180-seat venue is used for concerts, student recitals, chamber music, jazz performances, and festivals hosted by the Wits School of Arts. The venue combines acoustic design, a contemporary performance auditorium and a converted heritage building that is associated with early Johannesburg. \n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q140156517",
+   "spec_id": "Q140156517",
+   "name": "Northwards House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03658,
+    "lat": -26.17699
+   },
+   "atlas": {
+    "card_text": "Northwards House is a South African mansion located on the Parktown Ridge, in Johannesburg. The building was designed by Sir Herbert Baker, Francis Massey and Ernest Sloper. Northwards has its origins in the world's largest Gold Rush and the Boer War. The mansion and its owners were a central part of Parktown, a residential suburb set apart from a mining town, with churches, schools, parks, a zoo and a forest. This beautiful building were part of the Secretary of State for the Colonies's efforts to rebuild South Africa and manufacture a set of European values that firmly established the empire in South African soil, with the intention of expanding this influence \"northwards\".",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q140156517",
+    "url": "https://www.wikidata.org/wiki/Q140156517",
+    "labels": {
+     "en": "Northwards House"
+    },
+    "description": null,
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.176991666666666,
+     "lng": 28.03657777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Herbert Baker",
+     "Ernest Willmot Sloper"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 228 0113-Northwards-Johannesburg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/9_2_228_0113-Northwards-Johannesburg-s.jpg/960px-9_2_228_0113-Northwards-Johannesburg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_228_0113-Northwards-Johannesburg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/228/0113."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Northwards House",
+     "url": "https://en.wikipedia.org/wiki/Northwards_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Northwards House is a South African mansion located on the Parktown Ridge, in Johannesburg. The building was designed by Sir Herbert Baker, Francis Massey and Ernest Sloper. Northwards has its origins in the world's largest Gold Rush and the Boer War. The mansion and its owners were a central part of Parktown,  a residential suburb set apart from a mining town, with churches, schools, parks, a zoo and a forest. This beautiful building (and the neighbouring houses) were part of the Secretary of State for the Colonies's efforts to rebuild South Africa and manufacture a set of European values that firmly established the empire in South African soil, with the intention of expanding this influence \"northwards\".",
+     "sections": {
+      "History": "This home on Rockridge Road was commissioned by John Dale Lace, the owner of the Lace Diamond Mine, in the same year that the Treaty of Vereeniging was signed. The house is built out of dressed mountain stone and brick. Bakers penchant for the arts and crafts movement is combined with Dutch and Flemish gables.\nJohannesburg's flamboyant socialite Josephine Dale Lace, who was known for her zebra-drawn carriage lived there from 1904 to 1911."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17053244",
+   "spec_id": "Q17053244",
+   "name": "Rio Casino Resort",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.01278,
+    "lat": -26.02389
+   },
+   "atlas": {
+    "card_text": "Rio Casino Resort is a casino and resort in Klerksdorp, Dr Kenneth Kaunda District Municipality in North West.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17053244",
+    "url": "https://www.wikidata.org/wiki/Q17053244",
+    "labels": {
+     "en": "Rio Casino Resort"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -26.023888888889,
+     "lng": 28.012777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rio Casino Resort",
+     "url": "https://en.wikipedia.org/wiki/Rio_Casino_Resort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rio Casino Resort (formerly known as Tusk Rio Casino Resort) is a casino and resort in Klerksdorp, Dr Kenneth Kaunda District Municipality in North West (South African province).",
+     "sections": {
+      "History": "Rio Casino Resort was opened in May 2002 as \"Tusk Rio Casino Resort\". In August 2006, Peermont Global acquired Tusk Resorts, renaming the property as \"Rio Casino Resort\". The acquisition of the property was made to realize a substantial increase in casino gaming and improve lodging on land where the company held gaming licenses. Shortly thereafter, a new Peermont Metcourt Rio Hotel was built adjacent to the resort along with a new convention center, Peermont's first in the area, with only one other lodging facility offering such conference facilities."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16916277",
+   "spec_id": "Q16916277",
+   "name": "Highpoint Hillbrow",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0486,
+    "lat": -26.18941
+   },
+   "atlas": {
+    "card_text": "Highpoint Hillbrow is a skyscraper in Hillbrow, Johannesburg, South Africa. It was built in 1972 to a height of 105 metres. The building is mostly apartments built on top of a large shopping centre and cinema.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16916277",
+    "url": "https://www.wikidata.org/wiki/Q16916277",
+    "labels": {
+     "en": "Highpoint Hillbrow"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.1894106,
+     "lng": 28.0486043
+    },
+    "height": [
+     {
+      "amount": "105",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1972-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Highpoint Hillbrow",
+     "url": "https://en.wikipedia.org/wiki/Highpoint_Hillbrow",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Highpoint Hillbrow is a skyscraper in Hillbrow, Johannesburg, South Africa. It was built in 1972 to a height of 105 metres. The building is mostly apartments built on top of a large shopping centre and cinema.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q131521518",
+   "spec_id": "Q131521518",
+   "name": "William Cullen Library",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.02948,
+    "lat": -26.19058
+   },
+   "atlas": {
+    "card_text": "The William Cullen Library is a library located on the East Campus of the University of the Witwatersrand, in Braamfontein, Johannesburg. Opened in March 1934, it stands as one of the university’s oldest and architecturally distinguished buildings, now serving as a research and special collections hub.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q131521518",
+    "url": "https://www.wikidata.org/wiki/Q131521518",
+    "labels": {
+     "en": "William Cullen Library"
+    },
+    "description": "library in University of the Witwatersrand",
+    "instance_of": [
+     "university building",
+     "academic library",
+     "library"
+    ],
+    "coordinates": {
+     "lat": -26.190581660178648,
+     "lng": 28.029484864357908
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "William Cullen Library.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/William_Cullen_Library.jpg/960px-William_Cullen_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:William_Cullen_Library.jpg",
+     "credit": "Heather Elke",
+     "licence": "CC BY-SA 4.0",
+     "date": "2016-06-26 10:27:36",
+     "description": "The William Cullen Library on the East Campus of the University of the Witwatersrand, Johannesburg. A cellphone photo, hence the low quality."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "William Cullen Library",
+     "url": "https://en.wikipedia.org/wiki/William_Cullen_Library",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The William Cullen Library is a library located on the East Campus of the University of the Witwatersrand, in Braamfontein, Johannesburg. Opened in March 1934, it stands as one of the university’s oldest and architecturally distinguished buildings, now serving as a research and special collections hub.",
+     "sections": {
+      "History": "The library was constructed to replace the university’s original library, which was destroyed in a fire in Central Block on 24 December 1931 along with the law library and half of the Gubbins Afrikana collection were also destroyed.\nThe new building was designed by the architectural firms Emley and Williamson in association with Cowin and Powers. The foundation stone was laid on 10 April 1933 and the building officially opened by Prince George, Duke of Kent, on 12 March 1934.\nIn March 1974, the university named the building in honor of Dr. William Cullen (1867–1948), a Scottish-born chemist and metallurgist who played a key role in fundraising and reconstruction efforts after the fire."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q116748747",
+   "spec_id": "Q116748747",
+   "name": "Heartfelt Arena",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.16701,
+    "lat": -25.77887
+   },
+   "atlas": {
+    "card_text": "The Heartfelt Arena is a private multipurpose arena for sporting and cultural events in Pretoria, South Africa. It was originally built for the South African Defence Force (SADF).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q116748747",
+    "url": "https://www.wikidata.org/wiki/Q116748747",
+    "labels": {
+     "en": "Heartfelt Arena"
+    },
+    "description": "private multifunctional arena for sporting and cultural events in Pretoria, South Africa",
+    "instance_of": [
+     "multi-purpose hall"
+    ],
+    "coordinates": {
+     "lat": -25.778867,
+     "lng": 28.167014
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Heartfelt Arena",
+     "url": "https://en.wikipedia.org/wiki/Heartfelt_Arena",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Heartfelt Arena (formerly Saambou Arena) is a private multipurpose arena for sporting and cultural events in Pretoria, South Africa. It was originally built for the South African Defence Force (SADF).\nThe Indoor Hockey World Cup competition took place in the arena in February 2023. The arena also hosted the Idols casting competition and is the venue for numerous netball league game. On 30 April - 2 May 2026 it hosted the African Rhythmic Gymnastics Championships.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q118875010",
+   "spec_id": "Q118875010",
+   "name": "Palazzo Hotel Montecasino",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.01037,
+    "lat": -26.02493
+   },
+   "atlas": {
+    "card_text": "Palazzo Hotel Montecasino is a hotel situated in Fourways, Johannesburg, South Africa, which is a part of the Montecasino Entertainment Complex.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q118875010",
+    "url": "https://www.wikidata.org/wiki/Q118875010",
+    "labels": {
+     "en": "Palazzo Hotel Montecasino"
+    },
+    "description": "building in Johannesburg, South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -26.024931081181755,
+     "lng": 28.010371739105597
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Palazzo Hotel Montecasino",
+     "url": "https://en.wikipedia.org/wiki/Palazzo_Hotel_Montecasino",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Palazzo Hotel Montecasino is a hotel situated in Fourways, Johannesburg, South Africa, which is a part of the Montecasino Entertainment Complex.\nThe nearby notable attractions to hotels are the Lion & Safari Park and the Cradle of Humankind. The Palazzo Hotel Montecasino has 246 rooms and suites. It has meeting and event facilities and can accommodate up to 500 guests. The hotel's location within the Montecasino Entertainment Complex offers access to entertainment and leisure activities.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q134893932",
+   "spec_id": "Q134893932",
+   "name": "22 Solomon Street",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.02084,
+    "lat": -26.19651
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q134893932",
+    "url": "https://www.wikidata.org/wiki/Q134893932",
+    "labels": {
+     "en": "22 Solomon Street"
+    },
+    "description": "Headquarters for COJ LIS and buildings that were once worker compounds",
+    "instance_of": [
+     "headquarters",
+     "library building"
+    ],
+    "coordinates": {
+     "lat": -26.19651072125009,
+     "lng": 28.020844264737278
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Entrance to 22 Solomon Street.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Entrance_to_22_Solomon_Street.jpg/960px-Entrance_to_22_Solomon_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_22_Solomon_Street.jpg",
+     "credit": "Derek J Moore",
+     "licence": "CC BY 4.0",
+     "date": "2025-06-24",
+     "description": "Entrance to 22 Solomon Street: COJ LIS HQ"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "22 Solomon Street",
+     "url": "https://en.wikipedia.org/wiki/22_Solomon_Street",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "22 Solomon Street in Braamfontein, Johannesburg, South Africa, is a historic building that is wedged between two loft complexes.  Currently, the building serves as premises for the City of Johannesburg Library and Information Services, and their head office. The yard outside serves as the location for their annual \"bumper book sale\" which Friends of the Library assist with.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18390487",
+   "spec_id": "Q18390487",
+   "name": "Rissik Street Post Office",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0422,
+    "lat": -26.2043
+   },
+   "atlas": {
+    "card_text": "The Rissik Street Post Office was built in 1897 during the time of Paul Kruger. Built and designed by President Paul Kruger's architect Sytze Wierda the Post Office was at one time the tallest building in Johannesburg, with a height of 102 metres.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18390487",
+    "url": "https://www.wikidata.org/wiki/Q18390487",
+    "labels": {
+     "en": "Rissik Street Post Office"
+    },
+    "description": "building in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.2043,
+     "lng": 28.0422
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Sytze Wierda"
+    ],
+    "commemorates": [],
+    "inception": "1897",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 228 0067-Post Office-Johannesburg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/9_2_228_0067-Post_Office-Johannesburg-s.jpg/960px-9_2_228_0067-Post_Office-Johannesburg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_228_0067-Post_Office-Johannesburg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/228/0067."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rissik Street Post Office",
+     "url": "https://en.wikipedia.org/wiki/Rissik_Street_Post_Office",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Rissik Street Post Office was built in 1897 during the time of Paul Kruger. Built and designed by President Paul Kruger's architect Sytze Wierda the Post Office was at one time the tallest building in Johannesburg, with a height of 31 meters (102 ft).\nThe Post Office became a national monument in 1978, and it remained in operation until 1996 when the South African Post Office vacated the building. The monument was gutted by a fire in 2009. The reconstruction with an estimated cost of R147-million began in 2016.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7759396",
+   "spec_id": "Q7759396",
+   "name": "The Ranch Resort",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.2745,
+    "lat": -24.0429
+   },
+   "atlas": {
+    "card_text": "The Ranch Resort is a leisure complex in the Capricorn District of the Limpopo Province, in South Africa. The site is located 25 km south of Polokwane, spans 1,000 hectares, and includes facilities for sports, exhibitions, conservation, accommodation, and conferencing, as well as a 12-hole golf course.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7759396",
+    "url": "https://www.wikidata.org/wiki/Q7759396",
+    "labels": {
+     "en": "The Ranch Resort"
+    },
+    "description": "resort in South Africa",
+    "instance_of": [
+     "hotel",
+     "convention center"
+    ],
+    "coordinates": {
+     "lat": -24.0429,
+     "lng": 29.2745
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1960-05",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "TheRanchResortPoolandLapaMay2010.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/TheRanchResortPoolandLapaMay2010.JPG/960px-TheRanchResortPoolandLapaMay2010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:TheRanchResortPoolandLapaMay2010.JPG",
+     "credit": "Quadtripplea",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-05-22",
+     "description": "The Ranch Resort The Ranch Resort swimming pools and lapas, aerial photograph by Mike Rumble. It is situated off the N1 route near the Kuschke Nature Reserve, southwest of Pietersburg/Polokwane, Limpopo, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Ranch Resort",
+     "url": "https://en.wikipedia.org/wiki/The_Ranch_Resort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Ranch Resort is a leisure complex in the Capricorn District of the Limpopo Province, in South Africa. The site is located 25 km south of Polokwane, spans 1,000 hectares, and includes facilities for sports, exhibitions, conservation, accommodation, and conferencing, as well as a 12-hole golf course.\nThe Protea Hotel Ranch Resort hosts the SkyDiving Boogie and Symposium, an annual sports skydiving and parachuting event.",
+     "sections": {
+      "History": "The Shearer family established the Ranch in May 1960, as a stopover for people travelling between Zimbabwe and South Africa. As the establishment became better known, it developed into a leisure and conference resort.\nIn 2003 it was estimated that the economic impact of golf and related spending in Limpopo amounted to R219 million per year. To capitalise on the growing demand for executive golf facilities, The Ranch Resort developed a 12-hole par 3 executive golf course and academy. The Golf Course development was designed to harmonise with the natural bushveld surroundings. The resident golf pro is Sean Pappas, one of the three Pappas brothers and five-time Sunshine Tour event winner.\nIn May 2010, The Ranch celebrated 50 years in hospitality at a function where Premier of Limpopo Cassel Mathale opened the resort's new golf course and golfing academy. The Ranch's role in attracting eco-tourism to Limpopo was recognized by members of the South African Government at the event.\nDuring the COVID-19 pandemic in South Africa, The Ranch Resort was selected by the South African government as the quarantine centre for 112 South African students, teachers and citizens being repatriated from Wuhan in China after the World Health Organization (WHO) declared COVID-19 a pandemic on 11 March 2020.\nThe self-contained hotel complex was selected for its remoteness, as there are no communities nearby, and because of its proximity to Polokwane International Airport, situated approximately 31km away. South African President Cyril Ramaphosa declared the Ranch Resort free of COVID-19 and a \"green zone\" in a speech delivered at the site in March 2020."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17058793",
+   "spec_id": "Q17058793",
+   "name": "Jasper Solar Energy Project",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.38,
+    "lat": -28.309
+   },
+   "atlas": {
+    "card_text": "The Jasper Solar Energy Project is a 96 megawatt (MW) photovoltaic power station, located 120 km west of Kimberley, in South Africa's Northern Cape. Construction of the project was completed in October 2014 and it is fully operational to power up to 80,000 homes.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17058793",
+    "url": "https://www.wikidata.org/wiki/Q17058793",
+    "labels": {
+     "en": "Jasper Solar Energy Project"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -28.309,
+     "lng": 23.38
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Jasper Solar Energy Project",
+     "url": "https://en.wikipedia.org/wiki/Jasper_Solar_Energy_Project",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Jasper Solar Energy Project (or Jasper PV Project) is a 96 megawatt (MW) photovoltaic power station, located 120 km west of Kimberley, in South Africa's Northern Cape. Construction of the project was completed in October 2014 and it is fully operational to power up to 80,000 homes.\nGoogle has a recent history of investing in wind and solar power, and since 2010 has committed to more than US$1 billion in renewable energy projects worldwide. Until 2013 little of this was spent on renewable energy in Africa. A new $12 million investment in the Jasper power project, at a project cost of approximately ZAR2.3 billion ($260 million) signals a change in policy. It is one of the largest solar installations in Africa, comprising over 325,000 PV modules.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q20981391",
+   "spec_id": "Q20981391",
+   "name": "Bokpoort CSP",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.99719,
+    "lat": -28.73775
+   },
+   "atlas": {
+    "card_text": "Bokpoort CSP is a concentrated solar power (CSP) thermal energy power plant, located near Groblershoop in the Northern Cape province of South Africa. The project was procured pursuant to the Renewable Energy Independent Power Producer Procurement Programme (REIPPPP) initiated by the South African Department of Energy.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981391",
+    "url": "https://www.wikidata.org/wiki/Q20981391",
+    "labels": {
+     "en": "Bokpoort CSP"
+    },
+    "description": "concentrated solar power (CSP) thermal energy",
+    "instance_of": [
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -28.73775,
+     "lng": 21.997193
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Bokpoort CSP Launch Group 16th March 2016.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bokpoort_CSP_Launch_Group_16th_March_2016.jpg/960px-Bokpoort_CSP_Launch_Group_16th_March_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bokpoort_CSP_Launch_Group_16th_March_2016.jpg",
+     "credit": "Wikieliuser",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-09-27",
+     "description": "50 MW Bokpoort CSP Launch on 16th March 2016 Group with SA Trade and Industry Minister, Mr. Rob Davies, Dr. Tawfig Fawzan Alrabiah, the Kingdom of Saudi Arabia’s Minister of Commerce &amp; Trade, ACWA Power Chairman, Mohammad Abunayyan, DoE IPP Office Head Karen Breytenbach, Northern Cape Premier Sy"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bokpoort CSP",
+     "url": "https://en.wikipedia.org/wiki/Bokpoort_CSP",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Bokpoort CSP is a concentrated solar power (CSP) thermal energy power plant, located near Groblershoop in the Northern Cape province of South Africa. The project was procured pursuant to the Renewable Energy Independent Power Producer Procurement Programme (REIPPPP) initiated by the South African Department of Energy.\nThe Bokpoort Plant has a thermal molten salt storage capacity of 1‚300 MWht equivalent to around 9.3 hours full load generation. The plant synchronised for the first time on the South African Grid in November 2015, after a construction period of 29 months.",
+     "sections": {
+      "History": "On 23 September 2013 the groundbreaking ceremony for the commencement of construction at the Bokpoort Concentrated Solar Power plant was held in the presence of ACWA Power Chairman Mohammad Abunayyan, Mayor Paul Vries and other dignitaries in Groblershoop, South Africa.\nPower developer ACWA Power Solafrica’s Bokpoort concentrated solar power (CSP) plant reached full operation capacity, ahead of schedule, in December 2015.\nOn 16 March 2016 Trade Ministers from South Africa and Saudi Arabia jointly inaugurated the Bokpoort Concentrated Solar Power (CSP) Project, marking the official launch of the R 5 billion ($339.93 million) project.\nThe South African solar power plant has set a new African record (25 March 2016) for the continuous, round the clock supply of renewable electricity for 161 hours.\nOn 29 April 2021 Revego Africa Energy Limited announced a 12 percent stake in the plant, for R 204 million ($14.8 million). Revego is buying the stake from Métier, a South Africa private equity firm, who manages the Lereko Metier Sustainable Capital fund."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7639045",
+   "spec_id": "Q7639045",
+   "name": "Suncoast Casino and Entertainment World",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.0325,
+    "lat": -29.83444
+   },
+   "atlas": {
+    "card_text": "Suncoast Casino, Hotels and Entertainment is an entertainment complex situated at the northern end of Durban's Golden Mile, adjacent to the Kings Park Sporting Precinct. Besides the casino, the complex houses many restaurants, a beach bar, cinemas and its own semi-private beach, which was rated as one of the top 3 beaches in South Africa. The design of the complex is aimed to complement the vast art deco heritage that is found across Durban. Suncoast houses the largest Casino complex in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7639045",
+    "url": "https://www.wikidata.org/wiki/Q7639045",
+    "labels": {
+     "en": "Suncoast Casino and Entertainment World"
+    },
+    "description": "entertainment complex in Durban, South Africa",
+    "instance_of": [
+     "casino"
+    ],
+    "coordinates": {
+     "lat": -29.834444,
+     "lng": 31.0325
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2002-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Suncoast Casino and Entertainment World",
+     "url": "https://en.wikipedia.org/wiki/Suncoast_Casino_and_Entertainment_World",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Suncoast Casino, Hotels and Entertainment is an entertainment complex situated at the northern end of Durban's Golden Mile, adjacent to the Kings Park Sporting Precinct. Besides the casino, the complex houses many restaurants, a beach bar, cinemas and its own semi-private beach, which was rated as one of the top 3 beaches in South Africa. The design of the complex is aimed to complement the vast art deco heritage that is found across Durban. Suncoast houses the largest Casino complex in South Africa.\nThe casino is used by many recreational cyclists as a base for their training rides up the North Coast, as well as  start of the Tour de Nandos cycle race in September, and the end of the Amashovashova National Classic in October. Furthermore, the A1 Grand Prix of Nations is held in the streets surrounding the casino during the end of January. This is the only street race in the entire A1 calendar.\nMany restaurants are located within the complex, and the casino offers both smoking and non-smoking sections. Suncoast is owned wholly by Tsogo Sun.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7756396",
+   "spec_id": "Q7756396",
+   "name": "The Pavilion (mall)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.93612,
+    "lat": -29.84961
+   },
+   "atlas": {
+    "card_text": "The Pavilion is a regional shopping centre located in Westville, west of Durban, South Africa and is the second largest shopping centre in the Greater Durban metropolitan area, and one of the largest in South Africa. The mall has gone through many phases of extensions.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7756396",
+    "url": "https://www.wikidata.org/wiki/Q7756396",
+    "labels": {
+     "en": "The Pavilion"
+    },
+    "description": "The Pavilion Shopping Centre in Westville, Durban",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.849612930162596,
+     "lng": 30.936120508168926
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1993",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Westville"
+    ],
+    "picture_for_reference_only": {
+     "file": "The Pavilion Shopping Centre.webp",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/The_Pavilion_Shopping_Centre.webp/960px-The_Pavilion_Shopping_Centre.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Pavilion_Shopping_Centre.webp",
+     "credit": "Pareto Limited",
+     "licence": "CC BY-SA 4.0",
+     "date": "2021-01-19",
+     "description": "Exterior shot of The Pavilion Shopping Centre"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Pavilion (mall)",
+     "url": "https://en.wikipedia.org/wiki/The_Pavilion_%28mall%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Pavilion is a regional shopping centre located in Westville, west of Durban, South Africa and is the second largest shopping centre in the Greater Durban metropolitan area, and one of the largest in South Africa. The mall has gone through many phases of extensions.",
+     "sections": {
+      "History": "The mall was developed in the early 90s and opened in October 1993 by Murray and Roberts, (now Concor), to initially provide 75,000 m2 (810,000 sq ft) of shopping space.  Subsequently, the centre has gone through six phases of expansion, the most recent of which was completed in 2014, bringing the floor space to just under 135,000 m2 (1,450,000 sq ft). An additional 35,000 m2 (380,000 sq ft) expansion is planned for 2018.\n\n\n== References =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q136325448",
+   "spec_id": "Q136325448",
+   "name": "Indian Market, Durban",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.01444,
+    "lat": -29.85639
+   },
+   "atlas": {
+    "card_text": "The Victoria Street Market is a South African market in Durban, dating back to 1890, which grew from traders who set up in the Grey Street Mosque. Today, \"the Vic\" has hundreds of stalls selling various foods, traditional artwork, and goods. The building is a two story bazaar located on Bertha Mkhize Street, colored bright pink, green, yellow and purple.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q136325448",
+    "url": "https://www.wikidata.org/wiki/Q136325448",
+    "labels": {
+     "en": "Victoria Street Market"
+    },
+    "description": "street market in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "building",
+     "marketplace",
+     "market"
+    ],
+    "coordinates": {
+     "lat": -29.85638888888889,
+     "lng": 31.014444444444443
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1910",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "eThekwini Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Downtown Durban (dennissylvesterhurd).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Downtown_Durban_%28dennissylvesterhurd%29.jpg/960px-Downtown_Durban_%28dennissylvesterhurd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Downtown_Durban_(dennissylvesterhurd).jpg",
+     "credit": "Dennis Sylvester Hurd",
+     "licence": "CC BY 2.0",
+     "date": "Taken on 17 February 2025, 10:21",
+     "description": "Downtown Durban"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Indian Market, Durban",
+     "url": "https://en.wikipedia.org/wiki/Indian_Market%2C_Durban",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Victoria Street Market is a South African market in Durban (EThekwini, KwaZulu-Natal), dating back to 1890, which grew from traders who set up in the Grey Street Mosque. Today, \"the Vic\" has hundreds of stalls selling various foods, traditional artwork, and goods. The building is a two story bazaar located on Bertha Mkhize Street, colored bright pink, green, yellow and purple.\nIts location is Durban's oldest retail space. The site, once colloquially known as the “Indian Market”, burnt down under suspicious circumstances in 1973. The undercover market was rebuilt in the 1980’s and officially opened by an Afrikaans businessman, Anton Rupert in 1990.\nThe market itself was probably not named after Queen Victoria, but after Victoria, Princess Royal, German Empress and Queen of Prussia, the eldest daughter of the queen, whose name is associated with the street where the original Indian Market was built.",
+     "sections": {
+      "History": "Following the abolition of the slave trade (1807), and the abolition of slavery (1833), over 1.3 million workers from British India were contracted under the Indian indenture system to European colonies."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16057771",
+   "spec_id": "Q16057771",
+   "name": "88 on Field",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.0221,
+    "lat": -29.858
+   },
+   "atlas": {
+    "card_text": "88 on Field is a skyscraper in Durban, KwaZulu-Natal, South Africa. It was built in 1985, has 25 floors and is 147 meters tall.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16057771",
+    "url": "https://www.wikidata.org/wiki/Q16057771",
+    "labels": {
+     "en": "88 on Field"
+    },
+    "description": "skyscraper in Durban, KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -29.858,
+     "lng": 31.0221
+    },
+    "height": [
+     {
+      "amount": "147",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1985",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "88 on Field",
+     "url": "https://en.wikipedia.org/wiki/88_on_Field",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "88 on Field is a skyscraper in Durban, KwaZulu-Natal, South Africa. It was built in 1985, has 25 floors and is 147 meters (482 feet) tall.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108934016",
+   "spec_id": "Q108934016",
+   "name": "Leisure Bay",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.23893,
+    "lat": -31.0187
+   },
+   "atlas": {
+    "card_text": "Leisure Bay is a small coastal village situated on the Lower South Coast of KwaZulu-Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108934016",
+    "url": "https://www.wikidata.org/wiki/Q108934016",
+    "labels": {
+     "en": "Leisure Bay"
+    },
+    "description": "seaside village in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "seaside resort",
+     "village",
+     "bay"
+    ],
+    "coordinates": {
+     "lat": -31.0187,
+     "lng": 30.23892777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Leisure Bay",
+     "url": "https://en.wikipedia.org/wiki/Leisure_Bay",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Leisure Bay is a small coastal village situated on the Lower South Coast of KwaZulu-Natal, South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q114968137",
+   "spec_id": "Q114968137",
+   "name": "Sastri College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.00885,
+    "lat": -29.85093
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q114968137",
+    "url": "https://www.wikidata.org/wiki/Q114968137",
+    "labels": {
+     "en": "Sastri College"
+    },
+    "description": "college in Durban, Kwazulu Natal",
+    "instance_of": [
+     "educational institution",
+     "high school",
+     "secondary school",
+     "school building"
+    ],
+    "coordinates": {
+     "lat": -29.850933539506663,
+     "lng": 31.008850090447048
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Hermann Kallenbach"
+    ],
+    "commemorates": [],
+    "inception": "1929",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Sastri College Main Building.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Sastri_College_Main_Building.jpg/960px-Sastri_College_Main_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sastri_College_Main_Building.jpg",
+     "credit": "Nicolette de Lange",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-09-30 16:15:11",
+     "description": "View of the original Sastri College main building."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sastri College",
+     "url": "https://en.wikipedia.org/wiki/Sastri_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sastri College is a co‑educational public secondary school located on the edge of Durban's central business district (Map). Originally founded in 1929 by V. S. Srinivasa Sastri, the school has played a pivotal role in increasing the number of Indian university students.  Today the school now serves a diverse student body and offers an environment that balances academics, culture, and sports.",
+     "sections": {
+      "History": "Sastri College was named after V. S. Srinivasa Sastri, Agent General for India, who held talks in South Africa on Indian repatriation in 1926 and spearheaded fundraising for the school. The building was designed by architect Hermann Kallenbach in a popular “Berea” colonial style. The school was officially opened on 14 October 1929 by the Earl of Athlone, then Governor-General of South Africa. The double-storey main building, reflecting Colonial-era architectural aesthetics, remains central to the campus. As a protected heritage site, the structure retains much of its 1920s design integrity. The building was declared a Provincial Heritage on 17 March 1989 under the National Monuments Act."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7559885",
+   "spec_id": "Q7559885",
+   "name": "Somerset Mall (South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.82342,
+    "lat": -34.08262
+   },
+   "atlas": {
+    "card_text": "Somerset Mall is a 69,000 m2 (740,000 sq ft) shopping mall in Somerset West, Cape Town. It is a major shopping destination within the Helderberg area.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7559885",
+    "url": "https://www.wikidata.org/wiki/Q7559885",
+    "labels": {
+     "en": "Somerset Mall"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -34.0826,
+     "lng": 18.8234
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Somerset West"
+    ],
+    "picture_for_reference_only": {
+     "file": "Somerset Mall 2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Somerset_Mall_2.jpg/960px-Somerset_Mall_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Somerset_Mall_2.jpg",
+     "credit": "HelenOnline",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-12-31 16:01:08",
+     "description": "Somerset Mall, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Somerset Mall (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/Somerset_Mall_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Somerset Mall is a 69,000 m2 (740,000 sq ft) shopping mall in Somerset West, Cape Town. It is a major shopping destination within the Helderberg area.\nThe mall is located in a mid-to-upper-income catchment area, and attracts around 10 million local and international visitors per year.",
+     "sections": {
+      "History": "Somerset West was opened in November 1993.\nIn 2025, the mall underwent major renovations, at a cost of R350 million. The revamp added 26 new stores, and approximately 5,500 sqm of retail space.\nSomerset Mall's GM, Nicholas Oliphant, stated that the revamp would contribute meaningfully to local economic development. The construction during renovations supported around 1,200 jobs, and the new retail space is expected to support around 400 jobs on an ongoing basis.\nThe renovations brought the first Lego, Skechers, Anta Sports, Bella Luna, New Balance, Old School, Colourbox, and Bootlegger stores to the Helderberg area, as well as the first Napapijri to the Western Cape, and the first Safari Collection to South Africa.\nPhase 1 of the renovations is set to open in late 2025, while Phase 2 (including entertainment area Freedom Interactive Park) will open in July 2026. An \"art mile\" featuring sculptures by Marco Olivier will also be added as part of the renovations.\nThe mall's upgrade also brought ticketless parking, extended operating hours, and EV charging.\nPhase 1 of the redevelopment finished on 3 December 2025."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7546675",
+   "spec_id": "Q7546675",
+   "name": "University of Cape Town",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46222,
+    "lat": -33.95694
+   },
+   "atlas": {
+    "card_text": "The University of Cape Town (UCT) is a public research university in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7546675",
+    "url": "https://www.wikidata.org/wiki/Q7546675",
+    "labels": {
+     "en": "Upper Campus Residence"
+    },
+    "description": "residence hall at University of Cape Town",
+    "instance_of": [
+     "university dormitory"
+    ],
+    "coordinates": {
+     "lat": -33.956944444444,
+     "lng": 18.462222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "UCT Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/UCT_Cape_Town.jpg/960px-UCT_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:UCT_Cape_Town.jpg",
+     "credit": "Danie van der Merwe\n\n\nCamera location33° 57′ 28.15″ S, 18° 27′ 41.71″ E View this and other nearby images on: OpenStreetMap-33.957819;   18.461586",
+     "licence": "CC BY 2.0",
+     "date": "2007-01-12 09:47:16",
+     "description": "University of Cape Town - Smuts Hall"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "University of Cape Town",
+     "url": "https://en.wikipedia.org/wiki/University_of_Cape_Town",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The University of Cape Town (UCT) (Afrikaans: Universiteit van Kaapstad, Xhosa: iYunivesithi yaseKapa) is a public research university in Cape Town, South Africa.\nEstablished in 1829 as the South African College, it was granted full university status in 1918, making it the oldest university in South Africa and the oldest university in Sub-Saharan Africa in continuous operation.\nUCT is organised in 57 departments across six faculties offering bachelor's (NQF 7) to doctoral degrees (NQF 10) solely in the English language. Home to 30,000 students, it encompasses six campuses in the Cape Town suburbs of Rondebosch, Cape Town CBD, Observatory, Mowbray, and V&A Waterfront. It is the only African member of the Global University Leaders Forum (GULF) within the World Economic Forum, which is made up of 26 of the world's top universities.\nFive alumni, staff members, or researchers associated with UCT have won the Nobel Prize. Eighty-eight staff members are part of the Academy of Sciences of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q136089127",
+   "spec_id": "Q136089127",
+   "name": "Vredehoek",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42697,
+    "lat": -33.93767
+   },
+   "atlas": {
+    "card_text": "Vredehoek is a residential suburb of Cape Town, South Africa, located at the foot of Table Mountain and Devil's Peak. It is sandwiched between the two neighbouring suburbs of Oranjezicht and Devil's Peak Estate, the latter of which is often considered a sub-suburb of Vredehoek as they both fall under the neighbourhood watch community called DPV - Devil's Peak & Vredehoek.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q136089127",
+    "url": "https://www.wikidata.org/wiki/Q136089127",
+    "labels": {
+     "en": "Vredehoek library"
+    },
+    "description": "public library in Vredehoek",
+    "instance_of": [
+     "library",
+     "public library",
+     "library building"
+    ],
+    "coordinates": {
+     "lat": -33.9376729,
+     "lng": 18.426968
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1963-04-25",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Vredehoek",
+     "url": "https://en.wikipedia.org/wiki/Vredehoek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Vredehoek (Afrikaans: [ˈfriədəɦuk], lit. 'peace corner') is a residential suburb of Cape Town, South Africa, located at the foot of Table Mountain and Devil's Peak. It is sandwiched between the two neighbouring suburbs of Oranjezicht and Devil's Peak Estate, the latter of which is often considered a sub-suburb of Vredehoek as they both fall under the neighbourhood watch community called DPV - Devil's Peak & Vredehoek.\nThe suburb is recognised by the three cylindrical Disa Park towers, many Art Deco-style buildings, and the area's public green spaces and parks. In 2011, the City of Cape Town census counted 5,415 people living in the area.\nIt is served by route 111 and 101 of the MyCiTi bus service.",
+     "sections": {
+      "History": "The suburb was proclaimed after the first world war, where immigrants from many European countries settled after peace was declared, hence the name of \"peace corner\". \nVredehoek Farm and Elba Farm were among the earliest settlements in the eighteenth and nineteenth centuries. The Jurgens family were the original owners of Vredehoek farm in this period and where they built Vredehoek homstead, c1800. They sold the farm to Edward H. F. Mellish in 1883, “a man of means, energy, ability and high standards” and he transformed the farm into Cape Town's first dairy farm. Coupled with Mellish' death in 1905 and the mismanagement of the property by his son, all farming on the property ceased in 1916. Over the following decades, portions of the original farm were subdivided into residential lots. The homestead and part of the farm was sold to the University of Cape Town in 1924 and the homestead was used as a hostel by South African College Schools. Cape Town municipality purchased the property from the university in 1930. They demolished the homestead and created public recreational fields on the land. Some remaining part of the original estate were transferred to the Poor Sisters of Nazareth in 1926 and 1929. Elba Farm (later Prospect Hill Farm) was developed as Devil's Peak Estate, a residential suburb for Europeans."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q135233601",
+   "spec_id": "Q135233601",
+   "name": "Werdmuller Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46583,
+    "lat": -33.98139
+   },
+   "atlas": {
+    "card_text": "The Werdmuller Centre was a mixed-use shopping centre and notable modernist building located in Claremont, Cape Town, South Africa. Named after former Old Mutual chairman George Werdmuller, the centre was designed in a brutalist architectural style by Cape Town-based architect Roelof Uytenbogaardt in 1969. It began construction in 1970 and was completed around 1975.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q135233601",
+    "url": "https://www.wikidata.org/wiki/Q135233601",
+    "labels": {},
+    "description": "Shopping mall in Cape Town",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -33.98138888888889,
+     "lng": 18.465833333333332
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q994776"
+    ],
+    "creator": [],
+    "architect": [
+     "R. S. Uytenbogaardt"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Werdmuller Centre",
+     "url": "https://en.wikipedia.org/wiki/Werdmuller_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Werdmuller Centre was a mixed-use shopping centre and notable modernist building located in Claremont, Cape Town, South Africa. Named after former Old Mutual chairman George Werdmuller, the centre was designed in a brutalist architectural style by Cape Town-based architect Roelof Uytenbogaardt in 1969. It began construction in 1970 and was completed around 1975. \nThe centre struggled commercially for years, and the then-owners of the building, Old Mutual Properties, applied for a demolition permit in 2006. The proposed demolition received opposition from the architectural and heritage communities. The centre's final tenant vacated in 2012, and the centre subsequently closed. \nThe building was sold to New Property Ventures by the mid-2010s, and the company has proposed redeveloping it. The building was used as a set for the film The Dark Tower in 2016 and for the Resident Evil television series in 2021. A redevelopment proposal was approved in 2023; the building will be partially demolished and become a mixed-use development named the Neo.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q111401360",
+   "spec_id": "Q111401360",
+   "name": "Lord Milner Hotel",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.58215,
+    "lat": -33.23114
+   },
+   "atlas": {
+    "card_text": "The Lord Milner Hotel is a historic Victorian landmark located in the railway village of Matjiesfontein, Western Cape, South Africa. The hotel was named for Lord Alfred Milner, who was the governor of the Cape during the Anglo-Boer War. Completed in 1899 by Scottish railway pioneer James Douglas Logan and situated roughly a 2.5 to 3-hour drive from Cape Town, it serves as the architectural heart of a preserved national heritage village.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q111401360",
+    "url": "https://www.wikidata.org/wiki/Q111401360",
+    "labels": {
+     "en": "Lord Milner Hotel"
+    },
+    "description": "hotel in Matjiesfontein, South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -33.23114,
+     "lng": 20.58215
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "9 2 058 0001-Lord Milner-Matjiesfontein-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/9_2_058_0001-Lord_Milner-Matjiesfontein-s.jpg/960px-9_2_058_0001-Lord_Milner-Matjiesfontein-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_058_0001-Lord_Milner-Matjiesfontein-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/058/0001."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lord Milner Hotel",
+     "url": "https://en.wikipedia.org/wiki/Lord_Milner_Hotel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Lord Milner Hotel is a historic Victorian landmark located in the railway village of Matjiesfontein, Western Cape, South Africa. The hotel was named for Lord Alfred Milner, who was the governor of the Cape during the Anglo-Boer War. Completed in 1899 by Scottish railway pioneer James Douglas Logan and situated roughly a 2.5 to 3-hour drive from Cape Town, it serves as the architectural heart of a preserved national heritage village.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113114958",
+   "spec_id": "Q113114958",
+   "name": "Steenbras Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.89833,
+    "lat": -34.15222
+   },
+   "atlas": {
+    "card_text": "The Steenbras Power Station, also Steenbras Hydro Pump Station, is a 180 MW pumped-storage hydroelectric power station commissioned in 1979 in South Africa. The power station sits between the Steenbras Upper Dam and a small lower reservoir on the mountainside below. It acts as an energy storage system, by storing water in the upper reservoir during off-peak hours and releasing that water to generate electricity during peak hours. The City of Cape Town uses the power station for load balancing and to mitigate against loadshedding caused by the South African energy crisis. This power station is reported to be the first pumped-storage hydroelectric power station to be built on the African continent.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113114958",
+    "url": "https://www.wikidata.org/wiki/Q113114958",
+    "labels": {
+     "en": "Steenbras Power Station"
+    },
+    "description": "power station in South Africa",
+    "instance_of": [
+     "pumped-storage power station"
+    ],
+    "coordinates": {
+     "lat": -34.15222222222222,
+     "lng": 18.898333333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Steenbras upper and lower dams.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Steenbras_upper_and_lower_dams.jpg/960px-Steenbras_upper_and_lower_dams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Steenbras_upper_and_lower_dams.jpg",
+     "credit": "Tadpolefarm",
+     "licence": "CC BY-SA 4.0",
+     "date": "2022-07-16 15:57:47",
+     "description": "Steenbras dams"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Steenbras Power Station",
+     "url": "https://en.wikipedia.org/wiki/Steenbras_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Steenbras Power Station, also Steenbras Hydro Pump Station, is a 180 MW pumped-storage hydroelectric power station commissioned in 1979 in South Africa. The power station sits between the Steenbras Upper Dam and a small lower reservoir on the mountainside below. It acts as an energy storage system, by storing water in the upper reservoir during off-peak hours and releasing that water to generate electricity during peak hours. The City of Cape Town uses the power station for load balancing and to mitigate against loadshedding caused by the South African energy crisis. This power station is reported to be the first pumped-storage hydroelectric power station to be built on the African continent.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113800595",
+   "spec_id": "Q113800595",
+   "name": "Excelsior Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.231,
+    "lat": -34.242
+   },
+   "atlas": {
+    "card_text": "The Excelsior Wind Energy Facility is a wind farm in the Swellendam Local Municipality, built 30km southwest of the town of Swellendam, in the Western Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113800595",
+    "url": "https://www.wikidata.org/wiki/Q113800595",
+    "labels": {
+     "en": "Excelsior Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -34.242,
+     "lng": 20.231
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Excelsior Wind Farm construction.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Excelsior_Wind_Farm_construction.jpg/960px-Excelsior_Wind_Farm_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Excelsior_Wind_Farm_construction.jpg",
+     "credit": "Caracal Rooikat",
+     "licence": "CC BY-SA 4.0",
+     "date": "2020-04-16",
+     "description": "Excelsior Wind Farm construction"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Excelsior Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Excelsior_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Excelsior Wind Energy Facility is a wind farm in the Swellendam Local Municipality, built 30km southwest of the town of Swellendam, in the Western Cape province of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q111401580",
+   "spec_id": "Q111401580",
+   "name": "The Vineyard Hotel (Cape Town)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.45856,
+    "lat": -33.97895
+   },
+   "atlas": {
+    "card_text": "The Vineyard is a 226 room hotel, restaurant and spa located in the suburb of Newlands, Cape Town in South Africa. The hotel is family owned by the Petousis family.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q111401580",
+    "url": "https://www.wikidata.org/wiki/Q111401580",
+    "labels": {
+     "en": "Vineyard Hotel"
+    },
+    "description": "hotel in Cape Town, South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -33.97928,
+     "lng": 18.45856
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Vineyard Hotel.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Vineyard_Hotel.jpg/960px-Vineyard_Hotel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vineyard_Hotel.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 4.0",
+     "date": "Taken on 23 December 2024, 13:54",
+     "description": "Vineyard Hotel (hotel in Cape Town, South Africa)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Vineyard Hotel (Cape Town)",
+     "url": "https://en.wikipedia.org/wiki/The_Vineyard_Hotel_%28Cape_Town%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Vineyard is a 226 room hotel, restaurant and spa located in the suburb of Newlands, Cape Town in South Africa. The hotel is family owned by the Petousis family.\nThe original build was constructed in February 1800 and was once the home of the Scottish writer and socialite Lady Anne Barnard and was the first English style house in the Cape Colony. Its gardens feature a notably wide selection of indigenous and exotic flora and forna. \nIt was acquired by the Scottish banker James Mitchell in 1894 and converted into a hotel. The English writer Rudyard Kipling stayed at the hotel for significant period during his 1898 visit to the Cape Colony and wrote about his stay noting its gardens and views of nearby Table Mountain. In 1948 the hotel was bought by the Turkstra family who installed its well known fountain and was sold on again in 1980 to the Petousis family. \nThe building and its grounds was declared a national monument on 18 February 1977.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q123383466",
+   "spec_id": "Q123383466",
+   "name": "Vredehoek Shul",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41903,
+    "lat": -33.93692
+   },
+   "atlas": {
+    "card_text": "The Vredehoek Shul, formally the Cape Town Hebrew Congregation, was a Modern Orthodox Jewish congregation and synagogue, located in Vredehoek in Cape Town, South Africa. The synagogue was completed in 1939 and closed in 1993. The Art Deco-style building is a protected South African Heritage Resources Agency site and currently operates as Private Collection, an antique furniture showroom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q123383466",
+    "url": "https://www.wikidata.org/wiki/Q123383466",
+    "labels": {
+     "en": "Vredehoek Shul"
+    },
+    "description": "Synagogue in Cape Town, South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -33.936919,
+     "lng": 18.419028
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Old Vredehoek Synagogue.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Old_Vredehoek_Synagogue.jpg/960px-Old_Vredehoek_Synagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Vredehoek_Synagogue.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 4.0",
+     "date": "8 September 2023 (according to Exif data",
+     "description": "Old Vredehoek Synagogue \n\nThis media shows a South African Protected Site with SAHRA file reference 9/2/018/0250.\n (Cape Town Orthodox Hebrew Congregation)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Vredehoek Shul",
+     "url": "https://en.wikipedia.org/wiki/Vredehoek_Shul",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Vredehoek Shul, formally the Cape Town Hebrew Congregation, was a Modern Orthodox Jewish congregation and synagogue, located in Vredehoek in Cape Town, South Africa. The synagogue was completed in 1939 and closed in 1993. The Art Deco-style building is a protected South African Heritage Resources Agency site and currently operates as Private Collection, an antique furniture showroom.\nThe Vredehoek Shul was one of a number of synagogues in the City Bowl, along with the country's oldest synagogue, the Gardens Shul in Gardens.",
+     "sections": {
+      "History": "During the first half of the twentieth century, many Jewish immigrants from Europe, especially Lithuania settled in Cape Town. Rabbi Moses Chaim Mirvish came from Lithuania in 1908 and was the first fully qualified rabbi in the Cape Colony, becoming minister of the Cape Town Orthodox Hebrew Congregation (Beth Hamedrach HaChodesh) on Constitution Street in District Six. A number of Jewish immigrants living in District Six began to buy and build homes in Vredehoek. As Mirvish' congregation moved, a decision was made to relocate and build a new Art Deco-style building designed by John Joseph Ingber in 1939. Mirvish also founded the Cape Beth Din. Mirvish died on the steps of the synagogue on 17 August 1946 after officiating at a wedding. Following his death, the Cape Town City Council renamed the street alongside the shul Rabbi Mirvish Avenue.\nIn 1951, its cantor, Jacob Lichterman assisted with a historic court hearing in Cape Town's Supreme Court. Jack Ryback requested an order declaring his wife and son dead. His family were last known to have been living in the Warsaw Ghetto in 1942. \n\n\"The description of the end of the ghetto was presented by Jacob Lichterman, who had himself lived in Warsaw until 1943 and who had witnessed the destruction by fire of the ghetto. In an affidavit presented by Mr. Ryback, Mr. Lichterman, cantor of the Vredehoek Synagogue, stated that during 1945 and 1946 he had assisted the Central Committee of Jews in Poland with the compilation of a list of the few survivors of the holocaust and that the name of Ryback had not appeared among the survivors. He added that he believed that the Rybacks had either died in the ghetto or had been removed earlier to be exterminated in a death camp.\"\nThe City Bowl was the hub of Jewish life, but in the second half of the twentieth century, many Jewish residents began to move to the Southern Suburbs and Sea Point."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q134895854",
+   "spec_id": "Q134895854",
+   "name": "Blue Route Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4541,
+    "lat": -34.06347
+   },
+   "atlas": {
+    "card_text": "Blue Route Mall is a shopping mall situated in the predominantly residential neighborhood of Dreyersdal, in the Southern Suburbs region of Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q134895854",
+    "url": "https://www.wikidata.org/wiki/Q134895854",
+    "labels": {
+     "en": "Blue Route Mall"
+    },
+    "description": "shopping mall in Cape Town, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -34.0634668,
+     "lng": 18.4540966
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Blue Route Mall",
+     "url": "https://en.wikipedia.org/wiki/Blue_Route_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Blue Route Mall (often referred to as simply Blue Route) is a shopping mall situated in the predominantly residential neighborhood of Dreyersdal, in the Southern Suburbs region of Cape Town, South Africa.\nBlue Route is one of Cape Town's oldest malls, having opened in the 1970s. It was completely rebuilt in 2012, to create a more modern, functional mall, based on community needs.\nThe mall features 137 stores, including a variety of restaurants and take-out chains, as well as both covered and uncovered parking totaling 3,000 bays. It is easily accessed by the nearby M3 freeway, and M4 road.",
+     "sections": {
+      "History": "Blue Route Mall was opened in the 1970s, and has served as a major retail destination in the Southern Suburbs of Cape Town ever since. The original mall featured 103 tenants.\nThe mall gets its name from the Malabari word for \"peacock\", because of the bird's blue tail.\nIn 2001, the mall's then-owner, Fountainhead Property Trust, decided that it was no longer serving the needs of its community, and began looking for a solution to this, which ended up being a full rebuild."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q134503409",
+   "spec_id": "Q134503409",
+   "name": "Constantia Emporium",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.44506,
+    "lat": -34.02937
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q134503409",
+    "url": "https://www.wikidata.org/wiki/Q134503409",
+    "labels": {
+     "en": "Constantia Emporium"
+    },
+    "description": "shopping center in Cape Town, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -34.02937198101983,
+     "lng": 18.445055786816923
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Constantia Emporium",
+     "url": "https://en.wikipedia.org/wiki/Constantia_Emporium",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Constantia Emporium is an upmarket shopping center located along Ladies Mile Road in Constantia, Cape Town, South Africa.\nThe land on which the center is located was taken from its original owners in the 1960s by the apartheid government, after which it was turned into a refuse disposal and recycling site. After around 50 years, the original owners (the Solomon family) won one of the most successful land claim cases in South Africa's history, and received their property back. The family then developed it into the shopping center.\nThe center, which has won numerous architectural awards, features 26 stores, including a variety of restaurants, a co-working space, and both surface level and underground parking.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18324588",
+   "spec_id": "Q18324588",
+   "name": "Ellerslie Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.3908,
+    "lat": -33.9159
+   },
+   "atlas": {
+    "card_text": "\nEllerslie Girls' High School was a girls' public high school at 355 Main Road, Sea Point, Cape Town, South Africa. The school was established in 1898. In 1989 the school merged with Sea Point High School, formerly Sea Point Boys' High School, which had become co-educational.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18324588",
+    "url": "https://www.wikidata.org/wiki/Q18324588",
+    "labels": {
+     "en": "Ellerslie Girls' High School"
+    },
+    "description": "girls' public high school in Sea Point, Cape Town, South Africa",
+    "instance_of": [
+     "secondary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.9159,
+     "lng": 18.3908
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1898-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Old Tafelberg School building, Main Road, Sea Point.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Old_Tafelberg_School_building%2C_Main_Road%2C_Sea_Point.JPG/960px-Old_Tafelberg_School_building%2C_Main_Road%2C_Sea_Point.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Tafelberg_School_building,_Main_Road,_Sea_Point.JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-09-07 15:17:42",
+     "description": "The Old Tafelberg School building, Main Road, Sea Point.  Prior to being Tafelberg the building was the site of the Ellerslie Girls' High School.  At the time of taking this picture the school building had been disused and boarded up for a number of years."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ellerslie Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Ellerslie_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ellerslie Girls' High School was a girls' public high school at 355 Main Road, Sea Point, Cape Town, South Africa. The school was established in 1898. In 1989 the school merged with Sea Point High School, formerly Sea Point Boys' High School, which had become co-educational.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24885882",
+   "spec_id": "Q24885882",
+   "name": "Bloemhof High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.85478,
+    "lat": -33.94351
+   },
+   "atlas": {
+    "card_text": "Hoër Meisieskool Bloemhof is a public Afrikaans medium high school for girls, located in Stellenbosch in the Western Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24885882",
+    "url": "https://www.wikidata.org/wiki/Q24885882",
+    "labels": {
+     "en": "Bloemhof High School"
+    },
+    "description": "girls school in South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.9435056,
+     "lng": 18.8547823
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bloemhof High School",
+     "url": "https://en.wikipedia.org/wiki/Bloemhof_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hoër Meisieskool Bloemhof is a public Afrikaans medium high school for girls, located in Stellenbosch in the Western Cape province of  South Africa.",
+     "sections": {
+      "History": "It was established in 1875 as an English girls' school. In 1903 three houses were acquired with the intention of accommodating more boarding and day students. In 1925 the school became an Afrikaans-medium girls school. As of 2017, the school principal is Wilna van Heerden. The school is located next to the Rhenish Girls' High School and opposite the Paul Roos Gymnasium for boys. It is further next to the Eerste River and Markotter sports grounds."
+     }
+    },
+    "af": null
+   }
+  }
+ ]
+}

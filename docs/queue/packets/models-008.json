@@ -1,0 +1,2677 @@
+{
+ "batch": "models-008",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q2498194",
+   "spec_id": "Q2498194",
+   "name": "Morija Museum & Archives",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 27.50879,
+    "lat": -29.62627
+   },
+   "atlas": {
+    "card_text": "Morija Museum & Archives, also known as Morija Museum, is located in Morija, a large village in the Maseru district of Lesotho. The museum was formally opened in 1956, and entered its present permanent facilities in 1989. The purpose of the museum is to carry on the tradition of Morija, as a centre of learning, innovation and excellence, in Lesotho. Morija Museum is home to many cultural treasures including, traditional Basotho artifacts as well as Lifaqane and Boer War memorabilia. The archives portion of the museum includes documents dated as far back as 1826. This collection is extremely rich in 19th century documentation related to Lesotho.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2498194",
+    "url": "https://www.wikidata.org/wiki/Q2498194",
+    "labels": {
+     "en": "Morija Museum & Archives"
+    },
+    "description": "muesum of Lesotho",
+    "instance_of": [
+     "museum",
+     "archives"
+    ],
+    "coordinates": {
+     "lat": -29.626268,
+     "lng": 27.508795
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1956",
+    "opened": "1956",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Mosiamo.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mosiamo.jpg/960px-Mosiamo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mosiamo.jpg",
+     "credit": "SANKOMOTA",
+     "licence": "CC0",
+     "date": "2025-12-01 08:05:32",
+     "description": "Mosiamo"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Morija Museum & Archives",
+     "url": "https://en.wikipedia.org/wiki/Morija_Museum_%26_Archives",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Morija Museum & Archives, also known as Morija Museum, is located in Morija, a large village in the Maseru district of Lesotho. The museum was formally opened in 1956, and entered its present permanent facilities in 1989. The purpose of the museum is to carry on the tradition of Morija, as a centre of learning, innovation and excellence, in Lesotho. Morija Museum is home to many cultural treasures including, traditional Basotho artifacts as well as Lifaqane and Boer War memorabilia. The archives portion of the museum includes documents dated as far back as 1826. This collection is extremely rich in 19th century documentation related to Lesotho.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24249539",
+   "spec_id": "Q24249539",
+   "name": "St. Patrick's Cathedral, Mohale's Hoek",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 27.47991,
+    "lat": -30.10044
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24249539",
+    "url": "https://www.wikidata.org/wiki/Q24249539",
+    "labels": {
+     "en": "St. Patrick's Cathedral, Mohale's Hoek"
+    },
+    "description": "building in Lesotho",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -30.100443993475206,
+     "lng": 27.479905279674632
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Maseru"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Patrick's Cathedral, Mohale's Hoek",
+     "url": "https://en.wikipedia.org/wiki/St._Patrick%27s_Cathedral%2C_Mohale%27s_Hoek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The St. Patrick's Cathedral or simply Cathedral of Mohale's Hoek, is a religious building in the town of Mohale's Hoek, part of the district of the same name in the African country of Lesotho.",
+     "sections": {
+      "History": "St. Patrick's Cathedral is one of the five Catholic cathedrals that exist in that nation. The cathedral follows the Roman Catholic or Latin rite and serves as the seat of the Diocese of Mohale's Hoek (Dioecesis Mohaleshoekensis created in 1977 by Pope Paul VI by bull Ut fert creditum) that is included in the ecclesiastical province of Maseru and depends on the congregation for the evangelization of peoples (Congregatio pro Gentium Evangelizatione).\nIt is under the pastoral responsibility of the Bishop John Joale Tlhomola."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6556310",
+   "spec_id": "Q6556310",
+   "name": "Liphofung Historical Site",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 28.23361,
+    "lat": -28.78444
+   },
+   "atlas": {
+    "card_text": "The Liphofung Historical Site includes a cave which occupies an important place in Lesothan history. It is the smallest of the Lesotho Highlands Development Authority (LHDA) reserves, at about 4.5 ha, but has been intensively developed. The cave is a large overhang in the Clarens sandstone, which is a typical feature of the Lesotho lowlands region. Originally used by the San people and other Neolithic people, the walls contain important rock art and a rich archaeological deposit of Stone Age implements lies beneath the floor. Later, King Moshoeshoe the Great used the cave as a stopover when visiting that part of the kingdom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6556310",
+    "url": "https://www.wikidata.org/wiki/Q6556310",
+    "labels": {
+     "en": "Liphofung Historical Site"
+    },
+    "description": "historical site in Lesotho",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -28.784444,
+     "lng": 28.233611
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Liphofung Historical Site",
+     "url": "https://en.wikipedia.org/wiki/Liphofung_Historical_Site",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Liphofung (“place of the eland”) Historical Site  includes a cave which occupies an important place in Lesothan history. It is the smallest of the Lesotho Highlands Development Authority (LHDA) reserves, at about 4.5 ha (11 acres), but has been intensively developed. The cave is a large overhang in the Clarens sandstone, which is a typical feature of the Lesotho lowlands region. Originally used by the San people and other Neolithic people, the walls contain important rock art and a rich archaeological deposit of Stone Age implements lies beneath the floor. Later, King Moshoeshoe the Great used the cave as a stopover when visiting that part of the kingdom.\nThe site is located in a tributary-stream valley of the Hololo River, off the main route from Butha-Buthe to Oxbow and Mokhotlong. Access is via a concrete road which is passable for all vehicles. A visitors' centre, featuring a display of Basotho culture and San rock art has been developed, along with restrooms and a small shop. The site is a popular destination of school groups and tourists traveling to Oxbow, and light refreshments are available.\nApart from the cultural and historical aspects of the site, there are also various geological features to be seen, both on-site and in the surrounding areas. Since the 'Moteng Valley is densely populated, it is a good opportunity to observe the traditional Basotho way of life.\nThe site was developed almost entirely by local labour and artisans; therefore, most of the developm",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q106371762",
+   "spec_id": "Q106371762",
+   "name": "Ezulwini Mosque",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.16956,
+    "lat": -26.39908
+   },
+   "atlas": {
+    "card_text": "The Ezulwini Mosque is a Sunni Islam mosque in Lobamba, Hhohho Region, Eswatini.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q106371762",
+    "url": "https://www.wikidata.org/wiki/Q106371762",
+    "labels": {
+     "en": "Ezulwini Mosque"
+    },
+    "description": "mosque in Lobamba, Hhohho, Eswatini",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -26.399083333333333,
+     "lng": 31.169555555555558
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Lobamba"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ezulwini Mosque",
+     "url": "https://en.wikipedia.org/wiki/Ezulwini_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Ezulwini Mosque is a Sunni Islam mosque in Lobamba, Hhohho Region, Eswatini.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1960575",
+   "spec_id": "Q1960575",
+   "name": "Ezulwini Handicrafts Centre",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 31.181,
+    "lat": -26.415
+   },
+   "atlas": {
+    "card_text": "Ezulwini Handicrafts Centre is a handicrafts centre of notable regional significance located in the Ezulwini Valley in northwestern Eswatini, off the MR3 road. The centre was opened following investment by Taiwanese entrepreneurs and features many locally made sculptures, jewelry, textiles and other crafts.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1960575",
+    "url": "https://www.wikidata.org/wiki/Q1960575",
+    "labels": {
+     "en": "Ezulwini Handicrafts Centre"
+    },
+    "description": "handicrafts centre for regional significance",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -26.415,
+     "lng": 31.181
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Eswatini"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ezulwini Handicrafts Centre",
+     "url": "https://en.wikipedia.org/wiki/Ezulwini_Handicrafts_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ezulwini Handicrafts Centre is a handicrafts centre of notable regional significance located in the Ezulwini Valley in northwestern Eswatini, off the MR3 road. The centre was opened following investment by Taiwanese entrepreneurs and features many locally made sculptures, jewelry, textiles and other crafts.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q455706",
+   "spec_id": "Q455706",
+   "name": "Amathole Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 27.39159,
+    "lat": -32.87719
+   },
+   "atlas": {
+    "card_text": "The Amathole Museum, formerly the Kaffrarian Museum is a natural and cultural history museum located in Qonce in the Eastern Cape province of South Africa. The museum houses a large collection of mammals and includes the taxidermied body of Huberta, the hippopotamus.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q455706",
+    "url": "https://www.wikidata.org/wiki/Q455706",
+    "labels": {
+     "en": "Amathole Museum"
+    },
+    "description": "South African museum",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -32.87718611,
+     "lng": 27.39159444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1898-10",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Qonce"
+    ],
+    "picture_for_reference_only": {
+     "file": "Amathole Museum King William's Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Amathole_Museum_King_William%27s_Town.jpg/960px-Amathole_Museum_King_William%27s_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Amathole_Museum_King_William%27s_Town.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "2012-06-18",
+     "description": "Die hoofgebou van die Amathole-museum op King William's Town, vroër die Kaffrarian Museum, die tuiste van die beroemde seekoei Huberta"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Amathole Museum",
+     "url": "https://en.wikipedia.org/wiki/Amathole_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Amathole Museum, formerly the Kaffrarian Museum is a natural and cultural history museum located in Qonce in the Eastern Cape province of South Africa. The museum houses a large collection of mammals and includes the taxidermied body of Huberta, the hippopotamus. \n\nThe Xhosa Gallery, housed in the old post office building, concentrates on the cultural history of all tribes of the Xhosa nation. The history section has artefacts, documents and photographs of local interest dating back to the 19th century. The Missionary Museum contains information on missionary endeavours in this area. The museum was founded in 1884 and was later opened to the public in October 1898. The name of the museum was changed from the Kaffrarian Museum to the Amathole Museum in 1999.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13035582",
+   "spec_id": "Q13035582",
+   "name": "Dutch Reformed Church, Pearston",
+   "name_af": "NG gemeente Pearston",
+   "type": "religious",
+   "loc": {
+    "lng": 25.13964,
+    "lat": -32.58105
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Pearston is a congregation of the Dutch Reformed Church in the Eastern Cape. At the time of its establishment, it was the 76th congregation in the Church and the 18th in what would later become the Eastern Cape Synod, but moved up one place in each case with the merger of the mother congregations of Middelburg and Middelburg-Uitsig in 2010. Because the village of Pearston was founded as a church town and the congregation is older than the settlement, Pearston owes its name to the congregation, and not the other way around as is usually the case.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035582",
+    "url": "https://www.wikidata.org/wiki/Q13035582",
+    "labels": {
+     "af": "NG gemeente Pearston",
+     "en": "Dutch Reformed Church, Pearston"
+    },
+    "description": "church building in Pearston, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -32.58105,
+     "lng": 25.139642
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pearston"
+    ],
+    "picture_for_reference_only": {
+     "file": "NG kerktoring Pearston.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/NG_kerktoring_Pearston.jpg/960px-NG_kerktoring_Pearston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NG_kerktoring_Pearston.jpg",
+     "credit": "Morné van Rooyen",
+     "licence": "Attribution",
+     "date": "Oktober 2013",
+     "description": "Toring van die af:NG gemeente Pearston se kerkgebou"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Pearston",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Pearston",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Pearston is a congregation of the Dutch Reformed Church in the Eastern Cape. At the time of its establishment, it was the 76th congregation in the Church and the 18th in what would later become the Eastern Cape Synod, but moved up one place in each case with the merger of the mother congregations of Middelburg and Middelburg-Uitsig in 2010. Because the village of Pearston was founded as a church town and the congregation is older than the settlement, Pearston owes its name to the congregation, and not the other way around as is usually the case.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Pearston",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Pearston",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Pearston is 'n gemeente van die Nederduitse Gereformeerde Kerk in die Oos-Kaap. Dit was ten tyde van sy stigting die 76ste gemeente in die Kerk en die 18de in wat later die Sinode van Oos-Kaapland se gebied sou word, maar het met die samesmelting van die moedergemeente Middelburg en Middelburg-Uitsig in 2010 een plek in elke geval opgeskuif. Omdat die dorpie Pearston as kerkdorp gestig het en die gemeente ouer is as die nedersetting, het Pearston sy naam te danke aan die gemeente, en nie andersom nie soos meestal die geval is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q4351914",
+   "spec_id": "Q4351914",
+   "name": "St Michael and St George Cathedral, Makhanda",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 26.5267,
+    "lat": -33.3101
+   },
+   "atlas": {
+    "card_text": "The Cathedral of St Michael and St George is the home of the Anglican Diocese of Grahamstown in Makhanda in the Eastern Cape Province of South Africa. It is the episcopal seat of the Bishop of Grahamstown. The cathedral is located on Church Square and has the tallest spire in South Africa 176 feet (54 m). The cathedral is dedicated to St Michael and St George and celebrates its patronal festival on the Sunday closest to Michaelmas.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4351914",
+    "url": "https://www.wikidata.org/wiki/Q4351914",
+    "labels": {
+     "en": "St. Michael and St. George Cathedral"
+    },
+    "description": "Cathedral in Makhanda, South Africa",
+    "instance_of": [
+     "Anglican or Episcopal cathedral"
+    ],
+    "coordinates": {
+     "lat": -33.3101,
+     "lng": 26.5267
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q565165"
+    ],
+    "creator": [],
+    "architect": [
+     "George Gilbert Scott"
+    ],
+    "commemorates": [],
+    "inception": "1824",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": {
+     "file": "Grahamstown Cathedral.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Grahamstown_Cathedral.JPG/960px-Grahamstown_Cathedral.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Grahamstown_Cathedral.JPG",
+     "credit": "Tim giddings at English Wikipedia\n\n(Original text: Tim Giddings Tim giddings)",
+     "licence": "Public domain",
+     "date": "14 July 2006 (original upload date)\n\n(Or",
+     "description": "Cathedral of St. Michael and St. George in Church Square."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Michael and St George Cathedral, Makhanda",
+     "url": "https://en.wikipedia.org/wiki/St_Michael_and_St_George_Cathedral%2C_Makhanda",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cathedral of St Michael and St George is the home of the Anglican Diocese of Grahamstown in Makhanda in the Eastern Cape Province of South Africa. It is the episcopal seat of the Bishop of Grahamstown. The cathedral is located on Church Square and has the tallest spire in South Africa 176 feet (54 m). The cathedral is dedicated to St Michael and St George and celebrates its patronal festival on the Sunday closest to Michaelmas (29 September).",
+     "sections": {
+      "History": "The first ring of bells to be installed in Africa was hung in the cathedral tower in 1879. The bells, an octave cast by John Warner and Sons in London, were supplied complete with fittings and with a frame of English oak. The chancel was consecrated by Bishop Webb on 1 November 1893 and was dedicated to both St George and St Michael to mark the healing of a historic breach in the diocese. In 1902 remedial work was undertaken on the bell frame and fittings in the tower.\nThe frame was assembled in the tower by local labour but not, apparently, in the way in which Warners had intended. Henry Carter Galpin, a local clockmaker, had been employed by the town council to install the town clock in the cathedral tower. He wished it to strike on bells other than those intended by Warners and modified the frame accordingly, placing one bell in a subsidiary frame raised above the other bells. As a result, seven of the eight bells swung in the same direction. This made the bells extremely difficult to ring and it is probable that they were only, initially, swung chimed. In 1887 it was reported that the joint of the bell frame \"require tightening up throughout\".\nIn 1902 remedial work was undertaken on the bell frame and fittings and a band was in training under the tuition of a \"Cape Town expert\", a Mr Stephens. In 1903 the ringers were \"Mr Lancaster (Captain), Dr Drury, Messrs G. Barnes, Charles Cory, Huntly and Walker\". The bell frame, however, still gave trouble and ringing ceased in 1913.\nIn 1959 \"Mr Eardley from Stoke-on-Trent ... fitted new ropes\" and undertook sufficient maintenance to enable four bells to be rung. In 1968 a change ringing band was formed under the tuition of Paul Spencer, who had learned to ring at Armitage Bridge in Yorkshire, and Bill Jackson, who had learned at Dalton-in-Furness in Lancashire.\nIn 1993, supported by Rhodes University, the bells were rehung in a new steel frame donated by Koch's Cut and Supply Steel Centre of Pinetown, Durban, with new headstocks provided by Eayre and Smith (Overseas) Ltd, now part of John Taylor & Co. The frame was designed by Dr Ray Ayres with pits for ten bells and was assembled in the tower by local labour guided by Dave Webster of Eayre and Smith and by Colin Lewis. The first peal on the bells was rung on 17 December 1995, conducted by Alan Regin in 3 hours and 12 minutes: Cambridge Surprise Major.\nIn 1997 two trebles, cast the previous year in London at the Whitechapel Bell Foundry, were added to the ring.   The first peal on the ten was rung on 4 April 1998, conducted by Timothy G. Pett in 3 hours 19 minutes: Cambridge Surprise Royal.\nBy the end of 2000, five peals and 27 quarter-peals had been rung on the bells."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6972462",
+   "spec_id": "Q6972462",
+   "name": "National English Literary Museum",
+   "name_af": "Suid-Afrikaanse Amazwi-letterkundemuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 26.52667,
+    "lat": -33.31
+   },
+   "atlas": {
+    "card_text": "Amazwi South African Museum of Literature, previously the National English Literary Museum (NELM), is a national museum that houses archival material relating to South Africa's literary heritage. It is located in Makhanda in the Eastern Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6972462",
+    "url": "https://www.wikidata.org/wiki/Q6972462",
+    "labels": {
+     "en": "Amazwi South African Museum of Literature",
+     "af": "Suid-Afrikaanse Amazwi-letterkundemuseum"
+    },
+    "description": "The principal custodian of literary heritage in South Africa",
+    "instance_of": [
+     "museum",
+     "library"
+    ],
+    "coordinates": {
+     "lat": -33.31,
+     "lng": 26.52666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1972",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": {
+     "file": "The Eastern Star Gallery, Grahamstown.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_Eastern_Star_Gallery%2C_Grahamstown.JPG/960px-The_Eastern_Star_Gallery%2C_Grahamstown.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Eastern_Star_Gallery,_Grahamstown.JPG",
+     "credit": "MissyMousy",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-18 15:04:49",
+     "description": "A museum which celebrates South Africa's printing heritage"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "National English Literary Museum",
+     "url": "https://en.wikipedia.org/wiki/National_English_Literary_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Amazwi South African Museum of Literature, previously the National English Literary Museum (NELM), is a national museum that houses archival material relating to South Africa's literary heritage.  It is located in Makhanda (formerly Grahamstown) in the Eastern Cape province of South Africa.\nAmazwi's primary functions are to collect and conserve material evidence pertaining to South African literature, to publicise and popularise it, and to provide all sections of the reading public, both locally and abroad, with the means of access to it.  The museum's principal collection is of manuscript materials, including authors' correspondence, drafts of works, publishers' archives, theatres' archives, and artworks with connections to literary heritage, including theatre posters. The museum conducts outreach programmes focused on school learners and university students, aimed at promoting and creating awareness of South Africa's rich literary heritage and supporting literacy projects.\nThe museum was founded in 1972, and was previously known as the National English Literary Museum. In 2019 the name was formally changed to Amazwi South African Museum of Literature at the order of Minister of Sport, Arts and Culture Nathi Mthethwa, aligned to a new organisational vision of linguistic and cultural inclusivity, and a new mandate to promote and preserve important South African literary works produced in all of South Africa's official languages.",
+     "sections": {
+      "History": "The museum was established by Professor Guy F. Butler, the Head of Department of the Rhodes University English Department and himself a poet. In the 1960s, many South African literary manuscripts were ending up in collections in foreign countries. Butler had a vision of a national repository for South African literary manuscripts. The Thomas Pringle Collection for English in Africa was founded in 1972. In 1974 this became the National Documentation Centre for English, and in 1980 was declared a cultural institution and renamed the National English Literary Museum and Documentation Centre, governed by the Cultural Institutions Act.\nAt present, the number of literary artefacts in the museum's collection stands at well over 100 000. These include authors’ manuscripts, printers’ proofs, diaries, correspondence, publishers’ archives, photographs, posters, play-scripts, theatre programmes and cultural artefacts. The museum's collection of published poems, short stories, novels, plays, autobiographies, travel writing and children's literature exceeds 30 000 catalogued items."
+     }
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Amazwi-letterkundemuseum",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Amazwi-letterkundemuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Amazwi-letterkundemuseum, beter bekend onder die Engelse naam, Amazwi South African Museum of Literature, en vroeër bekend as die National English Literary Museum (NELM), is 'n museum gemik op die berging van argiefmateriaal oor Suid-Afrika se letterkunde-erfenis. Die museum is geleë in Makhanda (vroeër Grahamstad) in die Oos-Kaap.\nDie Minister van Kultuur, Nathi Mthethwa, het die naam van die museum in Mei 2019 amptelik verander na die \"Amazwi South African Museum of Literature\" nadat die museum se mandaat aangepas is om die promosie en bewaring van alle belangrike Suid-Afrikaanse letterkundewerke in alle inheemse tale in te sluit, waar dit vroeër net op Engelse letterkunde gefokus was.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q48791266",
+   "spec_id": "Q48791266",
+   "name": "Reinet House",
+   "name_af": "Reinet-huis",
+   "type": "museum",
+   "loc": {
+    "lng": 24.53871,
+    "lat": -32.25108
+   },
+   "atlas": {
+    "card_text": "Reinet House, located in Graaf-Reinet, Eastern Cape, was built by the Cape Government between 1805 and 1812 as Dutch Reformed Church Parsonage, which is now a museum. Reinet House was built as a church house for a member of the clergy, built by slaves and members of the community.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q48791266",
+    "url": "https://www.wikidata.org/wiki/Q48791266",
+    "labels": {
+     "en": "Reinet House",
+     "af": "Reinet-huis"
+    },
+    "description": "House museum in South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -32.25108279446304,
+     "lng": 24.538709166313634
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Graaff-Reinet"
+    ],
+    "picture_for_reference_only": {
+     "file": "Graaff-Reinet House Museum ... (Photo JC PLE) (52652872839).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Graaff-Reinet_House_Museum_..._%28Photo_JC_PLE%29_%2852652872839%29.jpg/960px-Graaff-Reinet_House_Museum_..._%28Photo_JC_PLE%29_%2852652872839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Graaff-Reinet_House_Museum_..._(Photo_JC_PLE)_(52652872839).jpg",
+     "credit": "Bernard DUPONT from FRANCE",
+     "licence": "CC BY-SA 2.0",
+     "date": "2023-01-27 17:10",
+     "description": "Murray Street, Graaff-Reinet, Eastern Cape, SOUTH AFRICA"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Reinet House",
+     "url": "https://en.wikipedia.org/wiki/Reinet_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Reinet House, located in Graaf-Reinet (Sarah Baartman District Municipality), Eastern Cape, was built by the Cape Government between 1805 and 1812 as Dutch Reformed Church Parsonage, which is now a museum. Reinet House was built as a church house for a member of the clergy, built by slaves and members of the community.\nThe Rev. Kicherer was the first incumbent to occupy the fine new parsonage. In 1822, Reverend Andrew Murray from Aberdeenshire, Scotland, became the resident minister. He was the successor of Reverend Abraham Faure and served until his death in 1866\nLocated on Murray Street, it is a six-gabled, h-shaped Cape Dutch structure built with locally sourced materials. It may have been designed by Louis M. Thibault who also designed the Drostdy in Graaff-Reinet.\nAfter Reverend Andrew Murrays death in 1866 the parsonage was occupied by his son, Charles Murray. The shutters of his study window have remained closed since the day of Reverend Andrew Murray's death as a mark of respect. Reverend Murray married Maria Steegmann, a girl of sixteen at the time, and they had eleven children: John, Andrew, Maria, William, Charles, Jemima, Isabella, James, George, Helen and Eliza.\nAfter Charles death in 1904, his sister Helen Murray, used the building as a hostel to train girls as teachers from January 1906. The hostel was called and Midlands Seminary and she was the principal. In 1907, she named it Reinet House. It was later used as a boys' hostel for the college until 1943. In 19",
+     "sections": {}
+    },
+    "af": {
+     "title": "Reinet-huis",
+     "url": "https://af.wikipedia.org/wiki/Reinet-huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Reinet-huis, wat in Graaff-Reinet, Oos-Kaap geleë is, is tussen 1805 en 1812 deur die Kaapse regering as 'n NG-kerk pastorie gebou. Dit is nou 'n museum. Die Reinet-huis is as 'n tuiste vir die predikant en sy gesin gebou. Die gebou is deur slawe en lede van die gemeenskap gebou.\nEerwaarde Kicherer was die eerste predikant wat in die pragtige nuwe pastorie gewoon het. In 1822 het eerwaarde Andrew Murray sr., van Aberdeenshire, Skotland, die inwonende predikant geword. Hy was die opvolger van eerwaarde Abraham Faure en het tot met sy dood in 1866 die amp beklee.\nDie Reinet-huis is in Murraystraat geleë.  Die gebou het ses gewels en is volgens 'n H-vormige Kaaps-Hollandse styl van plaaslike materiale gebou.  Dit is moontlik dat Louis M. Thibault, wat die Drostdy in Graaff-Reinet ontwerp het, ook verantwoordelik was vir die ontwerp van die Reinet-huis.\nIn 1866, na die dood van eerwaarde Andrew Murray, het sy seun, Charles Murray in die huis gewoon. Die vensterhortjies van eerwaarde Andrew Murray se studeerkamer het, as 'n teken van respek, sedert sy dood toegemaak gebly.  Eerwaarde Murray het met Maria Steegmann, destyds 'n meisie van sestien, getrou en hulle het elf kinders gehad: John, Andrew, Maria, William, Charles, Jemima, Isabella, James, George, Helen en Eliza \nNa Charles Murray se dood in 1904, het sy suster, Helen Murray, vanaf Januarie 1906, die gebou as 'n koshuis en perseel vir die onderwysopleiding van meisies gebruik. Die huis het as die Middelandse Seminarie (",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7304546",
+   "spec_id": "Q7304546",
+   "name": "Red Location Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 25.60571,
+    "lat": -33.89813
+   },
+   "atlas": {
+    "card_text": "The Red Location Museum is a museum in the New Brighton township of Port Elizabeth, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7304546",
+    "url": "https://www.wikidata.org/wiki/Q7304546",
+    "labels": {
+     "en": "Red Location Museum"
+    },
+    "description": "museum in South Africa",
+    "instance_of": [
+     "history museum",
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.898134,
+     "lng": 25.605708
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Q3342672",
+     "Q135236944"
+    ],
+    "commemorates": [],
+    "inception": "2006",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Red Location Museum Exterior.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Red_Location_Museum_Exterior.jpg/960px-Red_Location_Museum_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Red_Location_Museum_Exterior.jpg",
+     "credit": "Joziboy at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "date": "31 August 2008 (original upload date)",
+     "description": "Red Location Museum Exterior"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Red Location Museum",
+     "url": "https://en.wikipedia.org/wiki/Red_Location_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Red Location Museum is a museum in the New Brighton township of Port Elizabeth, South Africa.\n\nThe museum was opened to the public on 10 November 2006 as a tribute to the struggle against Apartheid. It is situated in a shack settlement that is one of the oldest townships in Port Elizabeth.\nThe area once housed a Boer concentration camp, but the camp's residents were moved in 1900 when the site would become one of the first few urban settlements for Black people.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2942909",
+   "spec_id": "Q2942909",
+   "name": "Sacred Heart Cathedral, Bloemfontein",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 26.2169,
+    "lat": -29.1216
+   },
+   "atlas": {
+    "card_text": "The Sacred Heart Cathedral is a religious building that is affiliated with the Catholic Church and is located at 1 Green in the city of Bloemfontein in the Free State province, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2942909",
+    "url": "https://www.wikidata.org/wiki/Q2942909",
+    "labels": {
+     "en": "Sacred Heart Cathedral, Bloemfontein"
+    },
+    "description": "church in Bloemfontein, South Africa",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -29.1216,
+     "lng": 26.2169
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bloemfontein"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sacred Heart Cathedral, Bloemfontein",
+     "url": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral%2C_Bloemfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Sacred Heart Cathedral is a religious building that is affiliated with the Catholic Church and is located at 1 Green in the city of Bloemfontein in the Free State province, South Africa.\nIt serves as the main church and seat of the Catholic Archdiocese of Bloemfontein (Archidioecesis Bloemfonteinensis) which was created in 1951 with the bull Suprema Nobis of Pope Pius XII and depends on the ecclesiastical province of the same name. Its metropolitan archbishop since 2020 is Zolile Peter Mpambani.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233879",
+   "spec_id": "Q24233879",
+   "name": "Pionier Museum",
+   "name_af": "Pionier-opelugmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.30847,
+    "lat": -25.73472
+   },
+   "atlas": {
+    "card_text": "Pionier Opelug Museum is a cultural and \"living\" museum in the eastern suburbs of Pretoria that reflects the lifestyle of early pioneers or \"Voortrekkers\" of the early 19th century. It is housed in the oldest building in Pretoria, the 1848 House, and the museum is operated by Ditsong Museums of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233879",
+    "url": "https://www.wikidata.org/wiki/Q24233879",
+    "labels": {
+     "en": "Pionier Museum",
+     "af": "Pionier-opelugmuseum"
+    },
+    "description": "South African museum",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -25.734715,
+     "lng": 28.308467
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1975",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "RSA - Pinoneer Museum.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/RSA_-_Pinoneer_Museum.JPG/960px-RSA_-_Pinoneer_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:RSA_-_Pinoneer_Museum.JPG",
+     "credit": "Genet",
+     "licence": "CC BY-SA 3.0",
+     "date": "2005",
+     "description": "Gebäude im Pinoneer Museum in Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pionier Museum",
+     "url": "https://en.wikipedia.org/wiki/Pionier_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pionier Opelug Museum  (Afrikaans for the Pioneer Open-air Museum) is a cultural and \"living\" museum in the eastern suburbs of Pretoria that reflects the lifestyle of early pioneers or \"Voortrekkers\" of the early 19th century. It is housed in the oldest building in Pretoria, the 1848 House, and the museum is operated by Ditsong Museums of South Africa.",
+     "sections": {
+      "History": "The Cape Colony farmer David Botha, was the first to settle on the farm Hartebeespoort in 1846 and two years later he built the current main house. The property served the purpose of halfway station for many years with several coach-houses and stables catering to the needs of travelers. In 1961 the property was donated to the Municipality of Silverton and in 1975 it was made into a museum and named the \"Pionier Museum\" or \"Pioneer Museum\".\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Pionier-opelugmuseum",
+     "url": "https://af.wikipedia.org/wiki/Pionier-opelugmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Pionier-opelugmuseum is 'n kulturele museum by Silverton ('n oostelike voorstad van Pretoria) wat die lewenstyl van die vroeë pioniers of Voortrekkers van die vroeë 19de eeu weerspieël. Dit word gehuisves in die oudste gebou in Pretoria, die opstal wat in 1848 gebou is. Die museum behoort aan die staat, maar word deur Ditsong bestuur, 'n agentskap van die Departement van Kuns en Kultuur wat vir die bestuur van 8 museums in Gauteng verantwoordelik is.",
+     "sections": {
+      "Geskiedenis": "Dawid Botha, 'n boer uit die Kaapkolonie, en sy familie, was die eerste mense om hulself te vestig op die plaas Hartebeespoort in 1846. Twee jaar later, in 1848, het hy die bestaande opstal gebou. Die Bothafamilie het vir 5 jaar op die plaas gewoon, todat hulle die plaas in 1851 aan 'n ene Vermeulen verkoop het. In 1874 is die plaas aan die Duitse immigrant Hans Mundt verkoop. Mundt het dit gebruik vir 'n halfwegstasie vir reisigers, aangesien die plaas geleë was op die hoofvervoerroete na Pelgrimsrus, toe die goudstormloop daarheen begin het. In 1900 is silwer op die plaas ontdek, en 'n gedeelte van die plaas is opgekoop deur die Silver Mining Company. In 1961 is die eiendom aan die Munisipaliteit van Silverton geskenk en in 1975 is dit as 'n museum vir die publiek geopen."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q15284730",
+   "spec_id": "Q15284730",
+   "name": "Mapungubwe Collection",
+   "name_af": "Mapungubwe-museum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.23199,
+    "lat": -25.75508
+   },
+   "atlas": {
+    "card_text": "The Mapungubwe Collection, held by the University of Pretoria museums in its Old Arts Building, consists of archaeological materials excavated by the former University of Gauteng from the Mapungubwe archaeological site since its discovery in 1933. The collection includes ceramics, metals, trade glass beads, indigenous beads, clay figurines, and artifacts made from bone and ivory, alongside a research collection of potsherds, faunal remains, and other fragmentary materials. In June 2000, the University of Gauteng inaugurated the permanent museum. The collection is maintained on site, serving both educational and tourism purposes.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15284730",
+    "url": "https://www.wikidata.org/wiki/Q15284730",
+    "labels": {
+     "af": "Mapungubwe Museum",
+     "en": "Mapungubwe Museum"
+    },
+    "description": "archaeology museum in Pretoria, South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -25.75508,
+     "lng": 28.231988
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2000-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Old Arts Faculty Building, University of Pretoria.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Old_Arts_Faculty_Building%2C_University_of_Pretoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Arts_Faculty_Building,_University_of_Pretoria.jpg",
+     "credit": "Andrew Hall",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-10-10 13:22:49",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/258/0001."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mapungubwe Collection",
+     "url": "https://en.wikipedia.org/wiki/Mapungubwe_Collection",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Mapungubwe Collection, held by the University of Pretoria museums in its Old Arts Building, consists of archaeological materials excavated by the former University of Gauteng from the Mapungubwe archaeological site since its discovery in 1933. The collection includes ceramics, metals, trade glass beads, indigenous beads, clay figurines, and artifacts made from bone and ivory, alongside a research collection of potsherds, faunal remains, and other fragmentary materials. In June 2000, the University of Gauteng inaugurated the permanent museum. The collection is maintained on site, serving both educational and tourism purposes.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mapungubwe-museum",
+     "url": "https://af.wikipedia.org/wiki/Mapungubwe-museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Mapungubwe-museum by die Universiteit van Pretoria huisves die nasionale skatte van Mapungubwe, Suid-Afrika. Mapungubwe is ’n 13de-eeuse argeologiese terrein in die Limpopovallei en is as wêrelderfenisgebied verklaar. Goue ornamente, ivoor, been, Sjinese porseleinware, kleifiguurtjies, kralewerk, yster en koper is enkele van die 166 000 artefakte uit die Mapungubwe-argeologiese uitgrawings wat permanent hier uitgestal word.\nDie Universiteit van Pretoria is die bewaarder en eienaar van hierdie pragtige argeologiese versameling sedert sy ontdekking in 1933, en die museum is in Junie 2000 geopen. Hierdie unieke argeologiese museum dien as sentrum vir opvoedkundige, toerisme-, opleidings-, akademiese en navorsingdoeleindes. Dit weerspieël die kulturele betekenis en diversiteit van ’n vroeë Afrika-handelskoninkryk. Die Mapungubwe-versameling word al ses dekades lank hooggeag vir sy argeologiese uniekheid, kulturele rykdom en historiese belang.\n’n Deel van die versameling word tans aan die Mapungubwe Interpretation Center in Mapungubwe geleen.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7565751",
+   "spec_id": "Q7565751",
+   "name": "South African National Museum of Military History",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.042,
+    "lat": -26.1633
+   },
+   "atlas": {
+    "card_text": "The South African National Museum of Military History in Johannesburg was officially opened by Prime Minister Jan Smuts on 29 August 1947 to preserve the history of South Africa's involvement in the Second World War. In 1975, the museum was renamed from the South African National War Museum and its function changed to include all conflicts that South Africa has been involved in. In 1999 it was amalgamated with the Pretoria-based Transvaal Museum and National Cultural History Museum to form the Northern Flagship Institution. In April 2010 Ditsong was officially renamed Ditsong Museums of South Africa and the SANMMH was renamed the Ditsong National Museum of Military History.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7565751",
+    "url": "https://www.wikidata.org/wiki/Q7565751",
+    "labels": {
+     "en": "South African National Museum of Military History"
+    },
+    "description": "military museum in Johannesburg, South Africa",
+    "instance_of": [
+     "military history museum",
+     "national museum"
+    ],
+    "coordinates": {
+     "lat": -26.1633,
+     "lng": 28.042
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1947-08-29",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "South African G5 and G6 - 001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/South_African_G5_and_G6_-_001.jpg/960px-South_African_G5_and_G6_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_African_G5_and_G6_-_001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-03-10",
+     "description": "G5 and G6 Howitzers at the South African Museum of Military History, Johannesburg, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African National Museum of Military History",
+     "url": "https://en.wikipedia.org/wiki/South_African_National_Museum_of_Military_History",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African National Museum of Military History in Johannesburg was officially opened by Prime Minister Jan Smuts on 29 August 1947 to preserve the history of South Africa's involvement in the Second World War. In 1975, the museum was renamed from the South African National War Museum and its function changed to include all conflicts that South Africa has been involved in. In 1999 it was amalgamated with the Pretoria-based Transvaal Museum and National Cultural History Museum to form the Northern Flagship Institution. In April 2010 Ditsong was officially renamed Ditsong Museums of South Africa and the SANMMH was renamed the Ditsong National Museum of Military History.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17091747",
+   "spec_id": "Q17091747",
+   "name": "South African Airways Museum Society",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.15934,
+    "lat": -26.2418
+   },
+   "atlas": {
+    "card_text": "The South African Airways Museum Society is an aviation museum based at Rand Airport in Germiston, Gauteng, South Africa. The museum was founded in 1986 and houses a collection of South African Airways memorabilia such as photos and aircraft scale models. The museum also has a collection of static display aircraft including two Boeing 747s donated to them in 2004 and 2006. The museum is funded by entrance fees to the museum and by renting out the aircraft interiors for corporate functions. The flying aircraft of the museum are known as the South African Historic Flight collection, the aircraft are owned by the South African Airways Museum Society and are leased to the company Skyclass Aviation, who operate them for charter usage.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17091747",
+    "url": "https://www.wikidata.org/wiki/Q17091747",
+    "labels": {
+     "en": "South African Airways Museum Society"
+    },
+    "description": "aviation museum in Gauteng, South Africa",
+    "instance_of": [
+     "aviation museum"
+    ],
+    "coordinates": {
+     "lat": -26.241799,
+     "lng": 28.159343
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1986",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Germiston"
+    ],
+    "picture_for_reference_only": {
+     "file": "Rand Airport Museum aircraft.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rand_Airport_Museum_aircraft.JPG/960px-Rand_Airport_Museum_aircraft.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rand_Airport_Museum_aircraft.JPG",
+     "credit": "Nolween",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-09-22",
+     "description": "Boeing 747SP donated to the South African Airways Museum Society at Rand Airport, Germiston, South Africa. The aircraft is in the livery of South African Airways at the time of its retirement."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Airways Museum Society",
+     "url": "https://en.wikipedia.org/wiki/South_African_Airways_Museum_Society",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Airways Museum Society is an aviation museum based at Rand Airport in Germiston, Gauteng, South Africa. The museum was founded in 1986 and houses a collection of South African Airways memorabilia such as photos and aircraft scale models. The museum also has a collection of static display aircraft including two Boeing 747s donated to them in 2004 and 2006. The museum is funded by entrance fees to the museum and by renting out the aircraft interiors for corporate functions. The flying aircraft of the museum are known as the South African Historic Flight collection, the aircraft are owned by the South African Airways Museum Society and are leased to the company Skyclass Aviation, who operate them for charter usage.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17003939",
+   "spec_id": "Q17003939",
+   "name": "Cathedral of Sts. Constantine and Helen",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.0511,
+    "lat": -26.1942
+   },
+   "atlas": {
+    "card_text": "The Cathedral of Saints Constantine and Helen is a historical Greek Orthodox Church in Johannesburg, designed by architect Hermann Kallenbach and built in 1912. It is a SAHRA protected site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17003939",
+    "url": "https://www.wikidata.org/wiki/Q17003939",
+    "labels": {
+     "en": "Greek Orthodox Church, Joubert Park"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "Eastern Orthodox cathedral"
+    ],
+    "coordinates": {
+     "lat": -26.1942,
+     "lng": 28.0511
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Hermann Kallenbach"
+    ],
+    "commemorates": [],
+    "inception": "1912-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Greek Orthodox Church 1912 Kallenbach.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Greek_Orthodox_Church_1912_Kallenbach.jpg/960px-Greek_Orthodox_Church_1912_Kallenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Greek_Orthodox_Church_1912_Kallenbach.jpg",
+     "credit": "Jackie05",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-04-08 09:43:25",
+     "description": "This Greek Orthodox Church designed by architect Hermann Kallenbach, Hillbrow, Johannesburg."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cathedral of Sts. Constantine and Helen",
+     "url": "https://en.wikipedia.org/wiki/Cathedral_of_Sts._Constantine_and_Helen",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cathedral of Saints Constantine and Helen is a historical Greek Orthodox Church in Johannesburg, designed by architect Hermann Kallenbach and built in 1912. It is a SAHRA protected site.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7504070",
+   "spec_id": "Q7504070",
+   "name": "Shrine of Our Lady of the Cedars",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.0896,
+    "lat": -26.0661
+   },
+   "atlas": {
+    "card_text": "Shrine of Our Lady of the Cedars or Our Lady of Lebanon, is an Eastern Catholic shrine in Johannesburg, South Africa. The Shrine is on the grounds of the Our Lady of the Cedars Church, located in Woodmead. The Shrine, a monument to the Virgin Mary, is a replica of the original shrine in Lebanon.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7504070",
+    "url": "https://www.wikidata.org/wiki/Q7504070",
+    "labels": {
+     "en": "Our Lady of the Cedars"
+    },
+    "description": "church and shrine in the Woodlands, Johannesburg, South Africa",
+    "instance_of": [
+     "church building",
+     "shrine"
+    ],
+    "coordinates": {
+     "lat": -26.0661,
+     "lng": 28.0896
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1990",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Our Lady Of The Cedars.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Our_Lady_Of_The_Cedars.jpg/960px-Our_Lady_Of_The_Cedars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Our_Lady_Of_The_Cedars.jpg",
+     "credit": "Cksaad (Paul Saad)",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-03-10",
+     "description": "Our Lady of the Cedars (of Lebanon), Maronite shrine and church in the Woodlands (or greater Woodmead), Johannesburg, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Shrine of Our Lady of the Cedars",
+     "url": "https://en.wikipedia.org/wiki/Shrine_of_Our_Lady_of_the_Cedars",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Shrine of Our Lady of the Cedars or Our Lady of Lebanon, is an Eastern Catholic shrine in Johannesburg, South Africa. The Shrine is on the grounds of the Our Lady of the Cedars Church, located in Woodmead. The Shrine, a monument to the Virgin Mary, is a replica of the original shrine in Lebanon.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7308509",
+   "spec_id": "Q7308509",
+   "name": "Regina Mundi Catholic Church (Soweto)",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 27.8829,
+    "lat": -26.262
+   },
+   "atlas": {
+    "card_text": "Regina Mundi, designed by architect Anthony Noel Errol Slaven, is the largest Roman Catholic church in South Africa. It is located in Rockville, Soweto, a populous black urban residential area within the city of Johannesburg. Due to the role it played as a place of gathering for the people of Soweto in the years before, during, and after the anti-apartheid struggle, it is often referred to as \"the people's church\" or \"the people's cathedral\".",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7308509",
+    "url": "https://www.wikidata.org/wiki/Q7308509",
+    "labels": {
+     "en": "Regina Mundi"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.262,
+     "lng": 27.8829
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1962",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Soweto"
+    ],
+    "picture_for_reference_only": {
+     "file": "Regina mundi church, soweto.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Regina_mundi_church%2C_soweto.JPG/960px-Regina_mundi_church%2C_soweto.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Regina_mundi_church,_soweto.JPG",
+     "credit": "No machine-readable author provided. Moongateclimber assumed (based on copyright claims).",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": "The \"Regina Mundi\" catholic church in Soweto, Johannesburg. Used to be a place of gathering in the era of anti-apartheid fights."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Regina Mundi Catholic Church (Soweto)",
+     "url": "https://en.wikipedia.org/wiki/Regina_Mundi_Catholic_Church_%28Soweto%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Regina Mundi (Latin for \"Queen of the World\"), designed by architect Anthony Noel Errol Slaven, is the largest Roman Catholic church in South Africa. It is located in Rockville, Soweto, a populous black urban residential area within the city of Johannesburg. Due to the role it played as a place of gathering for the people of Soweto in the years before, during, and after the anti-apartheid struggle, it is often referred to as \"the people's church\" or \"the people's cathedral\".\nThe church is located in the middle of Soweto, in Rockville, in the neighbourhood of Moroka; it was built in 1964, replacing Moroka's former parish church. While the A-shaped exterior of the building is quite ordinary in design, its main feature is the vast interior, that can accommodate as many as 5000-7000 people. The stained-glass windows are decorated with scenes of Mary's life and were donated by Poland in 1998.\nOne of the most prominent artifacts in the church is the painting entitled \"The Madonna and Child of Soweto\", mostly referred to as \"The Black Madonna\", depicting a black Virgin Mary holding the Child Jesus (also black). The painting was created by artist Larry Scully in 1973, as a part of a campaign to raise funds for the education of black South Africans. The painting was then bought by a benefactor and donated to the church. A highly symbolic element of the painting is a large eye right under the Black Madonna. According to journalist Mpho Lukoto of newspaper The Star,  the pupil of the ey",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16892944",
+   "spec_id": "Q16892944",
+   "name": "St Mary's Cathedral, Johannesburg",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.0444,
+    "lat": -26.1994
+   },
+   "atlas": {
+    "card_text": "Saint Mary's Cathedral, officially the Cathedral Church of Saint Mary the Virgin, is the cathedral of the Anglican Diocese of Johannesburg, South Africa. In late 2015 Xolani Dlwati was appointed as the dean until 27th of November 2022. The Venerable LT Mariri was installed on the 7th of December 2024.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16892944",
+    "url": "https://www.wikidata.org/wiki/Q16892944",
+    "labels": {
+     "en": "St Mary's Cathedral"
+    },
+    "description": "cathedral in Johannesburg, South Africa",
+    "instance_of": [
+     "Anglican or Episcopal cathedral"
+    ],
+    "coordinates": {
+     "lat": -26.1994,
+     "lng": 28.0444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q46805"
+    ],
+    "creator": [],
+    "architect": [
+     "Herbert Baker"
+    ],
+    "commemorates": [],
+    "inception": "1929-09-29",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Mary's Cathedral, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Cathedral%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Saint Mary's Cathedral, officially the Cathedral Church of Saint Mary the Virgin, is the cathedral of the Anglican Diocese of Johannesburg, South Africa. In late 2015 Xolani Dlwati was appointed as the dean until 27th of November 2022. The Venerable LT Mariri was installed on the 7th of December 2024.",
+     "sections": {
+      "History": "In 1887, the Reverend John Darragh was appointed rector of the first Saint Mary's Church. A block of land was purchased near Plein, De Villiers, and Wanderers Streets in Johannesburg, where the Chapel of Saint John Chrysostom was built. The plans of the cathedral were commissioned from the firm of Sir Herbert Baker, with  Frank Fleming as architect in charge. In 1921 the Chapel of All Souls was completed and on 13 May 1926 the construction of the main body of the cathedral commenced. The cathedral was completed and was consecrated on the Feast of Saint Michael and All Angels, 29 September 1929. \nThe first bishop was Arthur Karney, whose name is to be found on the foundation stone.\nIn the 1950s, St Mary's was one of the few racially integrated churches in downtown Johannesburg.\nThe cathedral is famous for its strong ties to the struggle against apartheid.  The dean Gonville ffrench-Beytagh was convicted under South Africa's notorious anti-terrorism legislation. After his successful appeal against his conviction, he immediately left South Africa to go into permanent exile.\nIn 1975 Desmond Tutu was appointed as the cathedral's first black dean. \nOn 13 February 1982 the funeral of medical doctor and union organiser Neil Aggett, who had died at the hands of the South African Police Security Branch in Johannesburg, was held at the cathedral, attended by around 2,000 people. Around 15,000 mourners attended the funeral procession, including Bishop Tutu. \nIn April 1993 the body of Oliver Tambo lay in state in the cathedral before he was laid to rest in Benoni."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q110298421",
+   "spec_id": "Q110298421",
+   "name": "Willem Prinsloo Agricultural Museum",
+   "name_af": "Willem Prinsloo-landboumuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.54292,
+    "lat": -25.7789
+   },
+   "atlas": {
+    "card_text": "The Willem Prinsloo Agricultural Museum is an agricultural museum part of the Ditsong Museums of South Africa. The museum exhibits agricultural technology from the Stone Age through to the Second World War. It is located on the R104 in Rayton, near Cullinan, Gauteng, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q110298421",
+    "url": "https://www.wikidata.org/wiki/Q110298421",
+    "labels": {
+     "en": "Willem Prinsloo Agricultural Museum",
+     "af": "Willem Prinsloo-landboumuseum"
+    },
+    "description": "Agricultural museum in Pretoria, South Africa",
+    "instance_of": [
+     "museum",
+     "agricultural museum"
+    ],
+    "coordinates": {
+     "lat": -25.7789,
+     "lng": 28.54292
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Willem Prinsloo Agricultural Museum",
+     "url": "https://en.wikipedia.org/wiki/Willem_Prinsloo_Agricultural_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Willem Prinsloo Agricultural Museum is an agricultural museum part of the Ditsong Museums of South Africa. The museum exhibits agricultural technology from the Stone Age through to the Second World War. It is located on the R104 (Old Bronkhorstspruit Road) in Rayton, near Cullinan, Gauteng, South Africa.",
+     "sections": {
+      "History": "The Willem Prinsloo Agricultural Museum is located on the farm Kaalfontein; once owned by Willem Prinsloo (nicknamed Willem Wragtag). In 1976, his great-granddaughter Miertjie le Roux donated 16 hectares, a dwelling from 1860 and some outbuildings to the National Cultural History and Open-air Museum. Later the museum bought part of the adjacent farm. Development began in 1976, with the museum officially opening on 29 March 1980."
+     }
+    },
+    "af": {
+     "title": "Willem Prinsloo-landboumuseum",
+     "url": "https://af.wikipedia.org/wiki/Willem_Prinsloo-landboumuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Willem Prinsloo-landboumuseum gee 'n beeld van die ontwikkeling van die landbou en veeteelt in Suid-Afrika van die Steentydperk tot 1945. Dit is deel van die Ditsong Museums van Suid-Afrika.",
+     "sections": {
+      "Geskiedenis": "Die plaas was sedert 1888 die eiendom van Willem Prinsloo. In 1976 het sy nageslag die opstal en 16ha aan die Nasionale Kultuurhistoriese en Opelugmusuem geskenk en op 29 Maart 1980 is die plaasmuseum deur Hendrik Schoeman geopen."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q6135404",
+   "spec_id": "Q6135404",
+   "name": "James Hall Museum of Transport",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 28.05355,
+    "lat": -26.23406
+   },
+   "atlas": {
+    "card_text": "James Hall Museum of Transport is a transport museum that aims to preserve and promote the history of hundreds of years of transport in South Africa in particular, and Africa in general. It is the largest transport museum in Africa. It is located at Pioneers' Park beside the Wemmer Pan in La Rochelle, Johannesburg, South Africa. It was established in 1964 by Jimmie Hall and the City of Johannesburg.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6135404",
+    "url": "https://www.wikidata.org/wiki/Q6135404",
+    "labels": {
+     "en": "James Hall Transport Museum"
+    },
+    "description": "transport museum in Johannesburg, South Africa",
+    "instance_of": [
+     "transport museum"
+    ],
+    "coordinates": {
+     "lat": -26.23406,
+     "lng": 28.05355
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1964-01-01",
+    "opened": "1964-02",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Johannesburg-tram-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Johannesburg-tram-001.jpg/960px-Johannesburg-tram-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Johannesburg-tram-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-08-09",
+     "description": "One of the last trams that were in use in Johannesburg, South Africa. Now housed in the James Hall museum of Transport at Wemmerpan, Johannesburg."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "James Hall Museum of Transport",
+     "url": "https://en.wikipedia.org/wiki/James_Hall_Museum_of_Transport",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "James Hall Museum of Transport is a transport museum that aims to preserve and promote the history of hundreds of years of transport in South Africa in particular, and Africa in general. It is the largest transport museum in Africa. It is located at Pioneers' Park beside the Wemmer Pan in La Rochelle, Johannesburg, South Africa. It was established in 1964 by Jimmie Hall and the City of Johannesburg.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q66245605",
+   "spec_id": "Q66245605",
+   "name": "Letaba Rest Camp",
+   "name_af": "Olifantmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 31.575,
+    "lat": -23.85333
+   },
+   "atlas": {
+    "card_text": "Letaba is a main rest camp along the Letaba River in the north-central region of Kruger National Park in South Africa. It is situated at the junction of the H1-5 and the H9 road westward to Phalaborwa gate. The name comes from the Sesotho word for \"river of sand\", because of the wide, generally shallow river.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q66245605",
+    "url": "https://www.wikidata.org/wiki/Q66245605",
+    "labels": {
+     "en": "Letaba Elephant Hall",
+     "af": "Olifantmuseum"
+    },
+    "description": "museum in Letaba, Kruger National Park",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -23.853333333333,
+     "lng": 31.575
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Big Tusker - Shawu (6045236226).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Big_Tusker_-_Shawu_%286045236226%29.jpg/960px-Big_Tusker_-_Shawu_%286045236226%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Big_Tusker_-_Shawu_(6045236226).jpg",
+     "credit": "Bernard DUPONT from FRANCE",
+     "licence": "CC BY-SA 2.0",
+     "date": "2009-01-29 15:04",
+     "description": "Letaba Camp, Kruger NP, SOUTH AFRICA"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Letaba Rest Camp",
+     "url": "https://en.wikipedia.org/wiki/Letaba_Rest_Camp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Letaba is a main rest camp along the Letaba River in the north-central region of Kruger National Park in South Africa. It is situated at the junction of the H1-5 (the park's main north road) and the H9 road westward to Phalaborwa gate. The name comes from the Sesotho word for \"river of sand\", because of the wide, generally shallow river.",
+     "sections": {
+      "History": "The area around Letaba had been settled for millennia before the creation of Kruger Park. In the 1800s, the inhabitants of the land were the Ba-Phalaborwa people, a Sotho-speaking tribe who inhabited the area. They were primarily crop and cattle farmers, but had an extensive iron smithing expertise, trading their iron goods with Arab merchants along the east coast of southern Africa, in what is today Mozambique. The people of the area were removed during the creation of Kruger National Park, but most of their descendants live just outside the park's gates."
+     }
+    },
+    "af": {
+     "title": "Olifantmuseum",
+     "url": "https://af.wikipedia.org/wiki/Olifantmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Letaba Olifantmuseum, ook bekend as die Letaba Olifantsaal, is 'n museum in die Letabaruskamp van die Nasionale Krugerwildtuin  van Suid-Afrika. Die museum se grootste trekpleister is die skedels en ivoortande van die Manjifieke Sewe Olifante wat voorheen in die Krugerwildtuin geleef het.\nDie museum dek verskillende onderwerpe rakende olifante: evolusie, gewoontes, ekologie en navorsing. Die museum is sewe dae per week oop vir die publiek en toegang is gratis. \n23.85343°S 31.57498°O﻿ / -23.85343; 31.57498",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6377154",
+   "spec_id": "Q6377154",
+   "name": "Kathu Archaeological Complex",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 23.05,
+    "lat": -27.7
+   },
+   "atlas": {
+    "card_text": "The Kathu Archaeological Complex is a cluster of significant archaeological, principally Stone Age, exposures situated in and near Kathu, a mining town in the Northern Cape Province, South Africa. The sites include a suite of sinkhole exposures, the Kathu Pan sites, north west of the town, the immensely rich spread of artefacts at what is referred to as Kathu Townlands on the eastern side of Kathu, and surface and subsurface horizons including handaxes on farms further eastward. These are subject to on-going archaeological research.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6377154",
+    "url": "https://www.wikidata.org/wiki/Q6377154",
+    "labels": {
+     "en": "Kathu Pan"
+    },
+    "description": "ensemble of archaeological sites in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -27.7,
+     "lng": 23.05
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kathu Archaeological Complex",
+     "url": "https://en.wikipedia.org/wiki/Kathu_Archaeological_Complex",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Kathu Archaeological Complex is a cluster of significant archaeological, principally Stone Age, exposures situated in and near Kathu, a mining town in the Northern Cape Province, South Africa. The sites include a suite of sinkhole exposures, the Kathu Pan sites, north west of the town, the immensely rich spread of artefacts at what is referred to as Kathu Townlands on the eastern side of Kathu (now surrounded by urban development), and surface and subsurface horizons including handaxes on farms further eastward. These are subject to on-going archaeological research.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q23933256",
+   "spec_id": "Q23933256",
+   "name": "St. Patrick’s Cathedral, Kokstad",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 29.42153,
+    "lat": -30.54593
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q23933256",
+    "url": "https://www.wikidata.org/wiki/Q23933256",
+    "labels": {
+     "en": "St. Patrick’s Cathedral, Kokstad"
+    },
+    "description": "church in Kokstad, South Africa",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -30.54593,
+     "lng": 29.42153
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kokstad"
+    ],
+    "picture_for_reference_only": {
+     "file": "Catholic Church, Kokstad.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Catholic_Church%2C_Kokstad.jpg/960px-Catholic_Church%2C_Kokstad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Catholic_Church,_Kokstad.jpg",
+     "credit": "M3tt",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-29",
+     "description": "Image of the Catholic church Kokstad. KwaZulu-Natal, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Patrick's Cathedral, Kokstad",
+     "url": "https://en.wikipedia.org/wiki/St._Patrick%27s_Cathedral%2C_Kokstad",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Patrick's Cathedral, also known simply as Kokstad Cathedral, is a parish of the Roman Catholic Church in Kokstad, KwaZulu-Natal, South Africa and the cathedral of the Diocese of Kokstad. The cathedral church is located at 107 Hope Street.",
+     "sections": {
+      "History": "Fr. John Nicholas Meyer of the Missionary Oblates of Mary Immaculate was assigned as the first parish priest in Kokstad in 1884. In September of that year, soldiers of the Cape Mounted Riflemen built a small chapel, which served as the first church. The Sisters of the Holy Cross Menzingen arrived four years later and staffed a parochial school, St. Patrick's School, for the next 107 years. A succession of OMI priests served Kokstad and the surrounding region for the next four decades. In September 1921, the Apostolic Vicariate of Marianhill was erected from the Apostolic Vicariate of Natal, and the Missionary Order of Mariannhill formed to take over missionary activities in the region.\nThe town had grown considerably by then, and it was decide to build a new church. The Holy Cross sisters led the fundraising effort, with gifts coming from the local community as well as from Europe. The cornerstone was laid on 27 February 1924 by Adalbero Fleischer, then Apostolic Vicar of Mariannhill, and construction completed later that year. In 1935, the Mariannhill Fathers were in turn succeeded by Franciscans, who staffed the church until 2000. In 1951, Pope Pius XII issued the bull Suprema Nobis erecting the Diocese of Kokstad (Dioecesis Kokstadensis), and St. Patrick's was named the seat of the bishop."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q23938129",
+   "spec_id": "Q23938129",
+   "name": "Emmanuel Cathedral",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.0157,
+    "lat": -29.8575
+   },
+   "atlas": {
+    "card_text": "The Emmanuel Cathedral or simply Cathedral of Durban, is the name given to the Catholic Church which is located at 48 Cathedral Road in the heart of the city of Durban in KwaZulu-Natal in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q23938129",
+    "url": "https://www.wikidata.org/wiki/Q23938129",
+    "labels": {
+     "en": "Emmanuel Cathedral"
+    },
+    "description": "church in Durban, South Africa",
+    "instance_of": [
+     "Catholic cathedral"
+    ],
+    "coordinates": {
+     "lat": -29.8575,
+     "lng": 31.0157
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Emmanuel Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Emmanuel_Cathedral",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Emmanuel Cathedral or simply Cathedral of Durban, is the name given to the Catholic Church which is located at 48 Cathedral Road in the heart of the city of Durban in KwaZulu-Natal in South Africa.\nIt is a religious building that follows the Roman or Latin rite and functions as the headquarters of the Metropolitan Archdiocese of Durban (Archidioecesis Durbaniana) which was created in 1951 with the bull \"Suprema Nobis\" of Pope Pius XII.\nIt was built to replace an old church dedicated to Saint Joseph who had been in use since 1881. The first stone was laid by Bishop Charles Jolivet in January 1902 and the temple was officially dedicated in November 1904. Some parts of the old church were joined to the Emmanuel Cathedral. Beside the cathedral is the Juma Masjid Mosque. Across the road from the cathedral is the Victoria Street Market.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18083021",
+   "spec_id": "Q18083021",
+   "name": "South African Sendinggestig Museum",
+   "name_af": "Suid-Afrikaanse Sendinggestig Museum",
+   "type": "museum",
+   "loc": {
+    "lng": 18.42051,
+    "lat": -33.92133
+   },
+   "atlas": {
+    "card_text": "The South African Sendinggestig Museum was established in 1977 and is currently situated in the centre of Cape Town, Western Cape, South Africa, and housed in the oldest indigenous mission church in the country built by local Christians. It is a province-aided museum which receives financial support from the Government of the Western Cape Province.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18083021",
+    "url": "https://www.wikidata.org/wiki/Q18083021",
+    "labels": {
+     "en": "South African Sendinggestig Museum",
+     "af": "Suid-Afrikaanse Sendinggestig Museum"
+    },
+    "description": "church Museum in Long Street, Cape Town",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.921335,
+     "lng": 18.420509
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1977-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Museum Facade.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Museum_Facade.jpg/960px-Museum_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Museum_Facade.jpg",
+     "credit": "Jaline1632",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-14 13:38:13",
+     "description": "Museum Facade"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Sendinggestig Museum",
+     "url": "https://en.wikipedia.org/wiki/South_African_Sendinggestig_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Sendinggestig Museum (also known as the South African Slave Church Museum) was established in 1977 and is currently situated in the centre of Cape Town, Western Cape, South Africa, and housed in the oldest indigenous mission church in the country built by local Christians. It is a province-aided museum which receives financial support from the Government of the Western Cape Province.",
+     "sections": {
+      "History": "In 1801, the Board of Directors of the South African Society for the Advancement of Christ's Kingdom acquired a property in Long Street, Cape Town, for 50,000 guilders. The existing buildings were demolished and the Sendinggestig built. It was inaugurated on 15 March 1804 by Rev. J.P. Sеrumer of the Dutch Reformed Church's Groote Kerk, Cape Town congregation.\nThe Sendinggestig was not originally used for worship services. Instead people went there for prayer meetings, Bible studies or other religious and literacy classes. For this reason it was not called a church, but a \"gestig\" or \"oefeninghuis\", which is the Dutch equivalent of an American \"meeting house\".\nTwenty years later it did become a fully-fledged church. This congregation included the poor, Khoekhoen or Khoikhoi and Slaves who converted to Christianity.",
+      "History of the SA Gestig Congregation": "Slave-owners were not keen to have their slaves baptised, as Christian converts could not be sold. Mostly freed slaves were therefore baptised and could then become members of the Dutch Reformed Church in South Africa (NGK). This led to the directors of SA Mission Society establishing their own congregation. It was called the SA Gesticht congregation of the SA Missionary Society. In 1820 Jacobus Henricus Beck became its first minister.\nOn 24 December 1820 the first baptism was held at the Sendinggestig. Domingo, slave of Mr Hammes, Job, slave of Mr Stronck, Arend, slave of the widow Pauelsen and Durenda, slave of the widow Stegman, became the first members of the congregation.\n\nIn 1831 the stable-building behind the church was converted into a small double-storeyed home for the church's caretaker.\nThe congregation began using the store next to the church as a school in 1839. This school would operate until 1917. The building was also used as a venue for the congregation's church bazaars. In 1895 the school was moved to the second storey and different businesses rented the ground floor as extra income for the congregation. During the 1930s it served as the office of the African People's Organisation.\nBy 1901 the SA Gestig congregation had 1,153 members. The congregation had a brass band and choir. Its members actively participated in a variety of associations including the Christian Sisters Association (\"Christelijke Susterbond\"), the Christian Young Daughters Association (\"Christelijke Jongdogtersbond\"), the Children's Association (\"Kinderbond\") and Youth Brigade (\"Jeugbrigade\").\n\nFrom 1922 a well-known member of congregation, Anna Tempo (or Sister Nannie as she was commonly known), worked with women and girls living on Cape Town's streets. She established \"Nannie Girls' Rescue Home\" as a shelter for them.\nDuring the 1930s the SA Gestig church became the spiritual home for domestic workers who came to Cape Town from different rural areas.\nIn 1937 the SA Gestig congregation became part of the Dutch Reformed Mission Church and was supported by the South African Missionary Society until its dissolution in 1983.\nBy 1954 only 520 members remained as people moved away to the suburbs to find work and due to urban racial segregation. Distance and economic circumstances made it difficult for members of the congregation to keep attending church in Cape Town.\nBy the end of the 1960s the buildings fell into disrepair, there were misunderstandings between the church council and directors of the SA Mission Society and uncertainty about the Group Areas Act. The church, old school and care-taker's home were all sold to the Metropolitan Hotel in 1971 with the provision that the congregation could use the church for another 5 years.\n\nThe SA Gestig congregation had to find a suitable piece of land for building a church in a \"Coloured Group Area\". Until their new church was completed in Belhar the congregation shared Cape Town's St Stephens Church from 1975 to 1978."
+     }
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Sendinggestig Museum",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Sendinggestig_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Sendinggestig Museum in Kaapstad het as doel die bewaring van die geskiedenis van die vroeë Christelike sendelinge in die Kaapkolonie.\nHierdie museum is gevestig in die kerkgebou van die destydse Suid-Afrikaane Sendinggestig (oorspronklik Zuid-Afrikaansche Zendinggesticht). Dit is by 33° 55′ 16.8″ suid, 18° 25′ 13.8″ oos en Langstraat 40 in die middestad. Dit is naby die Koopmans-de Wet-huis.\nDie kerk met sy unieke fasade is in 1801 gebou en waarskynlik ook ontwerp deur meesterbouer J.G. Mocke bygestaan deur J. van Schalkhoven en op 15 Maart 1804 deur die predikant van die Groote Kerk, Johannes Petrus Serrurier (*Hanau, Hesse-Nassau, 5 Januarie 1735 - †Kaapstad, 3 Februarie 1819) ingewy. Bo die voordeur staan egter die datum 1799 wat die datum is van die stigting van die Suid-Afrikaanse Sendinggenootskap. In 1971 is die beoogde sloping van die gebou ter elfder ure verhoed, maar op 31 Augustus 1975 het die laaste kerkdiens hier plaasgevind. Die museum is in Maart 1979 na restourasiewerk deur argitek D. Visser geopen.\nDie sendingmuseum is gestig enersyds om te verhoed dat die historiese gebou met sy Korintiese gewel stedelike ontwikkeling ten prooi val, maar ook om die nalatenskap van die Christelike sendelinge in die Kaapkolonie te herdenk. Vir hierdie doel is die gebou deur die provinsiale owerheid met steun van die Stigting Simon van der Stel en die publiek aangekoop.\nBeide die gebou en die preekstoel is tot kultuurmonumente verklaar.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q15961639",
+   "spec_id": "Q15961639",
+   "name": "Drostdy Museum",
+   "name_af": "Drostdymuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 20.45334,
+    "lat": -34.01956
+   },
+   "atlas": {
+    "card_text": "Drostdy Museum is located in Swellendam, South Africa. The building was built in 1747 by the Dutch East India Company as a residence for the Magistrate. Soon afterwards, a jail, a house for the secretary, a mill and various outbuildings were erected.\nIt was bought by the South African Government and established as a Museum in 1939.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15961639",
+    "url": "https://www.wikidata.org/wiki/Q15961639",
+    "labels": {
+     "en": "Drostdy Museum",
+     "af": "Drostdymuseum"
+    },
+    "description": "museum in Swellendam, South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -34.01956,
+     "lng": 20.45334
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1939-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Swellendam"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Drostdy Museum",
+     "url": "https://en.wikipedia.org/wiki/Drostdy_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Drostdy Museum  is located in  Swellendam, South Africa. The building was built in 1747 by the Dutch East India Company as a residence for the Magistrate. Soon afterwards, a jail, a house for the secretary, a mill and various outbuildings were erected.\nIt was bought by the South African Government and established as a Museum in 1939.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Drostdymuseum",
+     "url": "https://af.wikipedia.org/wiki/Drostdymuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Drostdymuseum in Swellendam is ‘n kultuurhistoriese museum vir die Overberg.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q19798563",
+   "spec_id": "Q19798563",
+   "name": "Iziko Museums of South Africa",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.415,
+    "lat": -33.9289
+   },
+   "atlas": {
+    "card_text": "Iziko Museums of South Africa, formerly Southern Flagship Institution (SFI) and then Iziko Museums of Cape Town, is an organisation governing national museums in greater Cape Town, in the Western Cape province of South Africa. As of 2024 there are 11 museums in the group.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19798563",
+    "url": "https://www.wikidata.org/wiki/Q19798563",
+    "labels": {
+     "en": "Iziko Museums of South Africa"
+    },
+    "description": "museum complex in Cape Town",
+    "instance_of": [
+     "museum",
+     "organization",
+     "museum alliance"
+    ],
+    "coordinates": {
+     "lat": -33.9289,
+     "lng": 18.415
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cape Town (ZA), Iziko Old Town House Museum -- 2024 -- 3519.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cape_Town_%28ZA%29%2C_Iziko_Old_Town_House_Museum_--_2024_--_3519.jpg/960px-Cape_Town_%28ZA%29%2C_Iziko_Old_Town_House_Museum_--_2024_--_3519.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Iziko_Old_Town_House_Museum_--_2024_--_3519.jpg",
+     "credit": "Dietmar Rabich",
+     "licence": "CC BY-SA 4.0",
+     "date": "Taken on 2 March 2024, 09:49",
+     "description": "Iziko Old Town House Museum, Cape Town, Western Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Iziko Museums of South Africa",
+     "url": "https://en.wikipedia.org/wiki/Iziko_Museums_of_South_Africa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Iziko Museums of South Africa, formerly Southern Flagship Institution (SFI) and then Iziko Museums of Cape Town, is an organisation governing national museums in greater Cape Town, in the Western Cape province of South Africa. As of 2024 there are 11 museums in the group.",
+     "sections": {
+      "History": "In 1998, five national museums in the Western Cape (the South African Cultural History Museum, South African Museum, South African National Gallery, the William Fehr Collection (at the Castle of Good Hope), and the Michaelis Collection) were amalgamated as the Southern Flagship Institution (SFI).\nIn July 2001, the SFI was officially renamed Iziko Museums of Cape Town, and in September 2012, renamed Iziko Museums of South Africa. Iziko Museums of South Africa (known as Iziko) is an agency of the national Department of Arts and Culture, which governs the national museums of the Western Cape. Iziko is a Xhosa word meaning \"hearth\".\nThe duties of the Iziko Council, a body consisting of eight members which is appointed by the minister every three years, is laid out in the Cultural Institutions Act, 1998 (Act No. 119 of 1998). As of 2024, the chair of the 8th Iziko Council is Dennis Jabulani Sithole.\nThe name is derived from the isiXhosa word iziko, meaning \"hearth\" — \"traditionally and symbolically the social centre of the home; a place associated with warmth, kinship and the spirit of the ancestors\".\nThe 11 museums are:\n\nBertram House\nBo-Kaap Museum\nGroot Constantia Manor House\nKoopmans-de Wet House\nMichaelis Collection at the Old Town House\nRust en Vreugd\nSlave Lodge and Social History Centre\nIziko South African Museum and Iziko Planetarium\nIziko South African National Gallery and Annexe\nWilliam Fehr Collection at the Castle of Good Hope\nThe Maritime Centre was located in the decommissioned World War II vessel SAS Somerset  at the V&A Waterfront, but in April 2024 the decision was made to scrap the ship, after it had fallen into disrepair."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15243271",
+   "spec_id": "Q15243271",
+   "name": "Cape Town Science Centre",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.46386,
+    "lat": -33.93848
+   },
+   "atlas": {
+    "card_text": "The Cape Town Science Centre is a not-for-profit science centre in Cape Town, South Africa. It forms part of a wide range of non-classroom initiatives to improve the quality of science understanding and science literacy in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15243271",
+    "url": "https://www.wikidata.org/wiki/Q15243271",
+    "labels": {
+     "en": "MTN Sciencentre"
+    },
+    "description": "science museum in Observatory, Cape Town",
+    "instance_of": [
+     "science museum"
+    ],
+    "coordinates": {
+     "lat": -33.938483,
+     "lng": 18.463858
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Observatory"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cape Town Science Centre.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cape_Town_Science_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_Science_Centre.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-05 15:26:11",
+     "description": "Cape Town Science Centre, Main Rd, Observatory"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cape Town Science Centre",
+     "url": "https://en.wikipedia.org/wiki/Cape_Town_Science_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cape Town Science Centre is a not-for-profit science centre in Cape Town, South Africa.  It forms part of a wide range of non-classroom initiatives to improve the quality of science understanding and science literacy in South Africa.\nUntil early 2010, the MTN Sciencentre was located in the Canal Walk shopping mall.  It reopened in Observatory in 2011.\nThe MTN Sciencentre's Ericsson cell phone is in the Guinness Book of World Records as the world's largest working cell phone.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q25613244",
+   "spec_id": "Q25613244",
+   "name": "Dutch Reformed Church, Swartland",
+   "name_af": "NG gemeente Swartland",
+   "type": "religious",
+   "loc": {
+    "lng": 18.73104,
+    "lat": -33.46307
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Swartland, with its center in the Swartland town of Malmesbury, is the fifth oldest congregation of the Dutch Reformed Church.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25613244",
+    "url": "https://www.wikidata.org/wiki/Q25613244",
+    "labels": {
+     "af": "NG gemeente Swartland",
+     "en": "Dutch Reformed Church, Swartland"
+    },
+    "description": "church in Malmesbury, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.463073,
+     "lng": 18.73104036
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Malmesbury"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church 30.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Dutch_Reformed_Church_30.JPG/960px-Dutch_Reformed_Church_30.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church_30.JPG",
+     "credit": "ECSequeira",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-08-17 11:51:51",
+     "description": "Dutch Reformed Church, Church street, Malmesbury"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Swartland",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Swartland",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Swartland, with its center in the Swartland town of Malmesbury, is the fifth oldest congregation of the Dutch Reformed Church.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Swartland",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Swartland",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Swartland, met sy middelpunt op die Swartlandse dorp Malmesbury, is die vyfde oudste gemeente van die Nederduitse Gereformeerde Kerk.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q25613699",
+   "spec_id": "Q25613699",
+   "name": "Dutch Reformed Church, Montagu",
+   "name_af": "NG gemeente Montagu",
+   "type": "religious",
+   "loc": {
+    "lng": 20.11901,
+    "lat": -33.78674
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Montagu is a congregation of the Dutch Reformed Church in the Synod of the Western Cape. When it was founded in 1854, it was the 60th congregation of the church, but due to the merger of the congregations of Middelburg, Cape, and Middelburg-Uitsig, it is now (2015) the 59th oldest still existing congregation.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25613699",
+    "url": "https://www.wikidata.org/wiki/Q25613699",
+    "labels": {
+     "af": "NG gemeente Montagu",
+     "en": "Dutch Reformed Church, Montagu"
+    },
+    "description": "church in Montagu, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.78673823888889,
+     "lng": 20.11901233888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Montagu"
+    ],
+    "picture_for_reference_only": {
+     "file": "Montagu church.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Montagu_church.JPG/960px-Montagu_church.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Montagu_church.JPG",
+     "credit": "Zaian",
+     "licence": "Public domain",
+     "date": "2008",
+     "description": "Church in Montagu, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Montagu",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Montagu",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Montagu is a congregation of the Dutch Reformed Church in the Synod of the Western Cape. When it was founded in 1854, it was the 60th congregation of the church, but due to the merger of the congregations of Middelburg, Cape, and Middelburg-Uitsig, it is now (2015) the 59th oldest still existing congregation.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Montagu",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Montagu",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Montagu is ’n gemeente van die Nederduitse Gereformeerde Kerk in die Sinode van Wes-en-Suid-Kaapland. Met sy stigting in 1854 was dit die 60ste gemeente van die Kerk, maar weens die samesmelting van die gemeentes Middelburg, Kaap, en Middelburg-Uitsig, is dit nou (2015) die 59ste oudste steeds bestaande gemeente.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17552833",
+   "spec_id": "Q17552833",
+   "name": "Dutch Reformed Church, Durbanville",
+   "name_af": "NG gemeente Durbanville",
+   "type": "religious",
+   "loc": {
+    "lng": 18.64664,
+    "lat": -33.83664
+   },
+   "atlas": {
+    "card_text": "The Dutch Reformed Church in Durbanville is a church building of the Dutch Reformed Church in Durbanville, South Africa, built in 1825 in the Cape Dutch style. The village was then still called Pompoenkraal. A separate bell tower has been built near the church with a bell visible from the outside. The church was enlarged in 1891. The building was restored and rededicated in 1957. The community of Durbanville has grown rapidly, especially in the 20th century.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17552833",
+    "url": "https://www.wikidata.org/wiki/Q17552833",
+    "labels": {
+     "af": "NG gemeente Durbanville",
+     "en": "Dutch Reformed Church, Durbanville"
+    },
+    "description": "church in Durbanville, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -33.836641666667,
+     "lng": 18.646638888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durbanville"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church, Durbanville (4).JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dutch_Reformed_Church%2C_Durbanville_%284%29.JPG/960px-Dutch_Reformed_Church%2C_Durbanville_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church,_Durbanville_(4).JPG",
+     "credit": "Kari Kruger",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-26",
+     "description": "9/2/012/0014"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Reformed Church, Durbanville",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Reformed_Church%2C_Durbanville",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Reformed Church in Durbanville is a church building of the Dutch Reformed Church in Durbanville, South Africa, built in 1825 in the Cape Dutch style. The village was then still called Pompoenkraal. A separate bell tower has been built near the church with a bell visible from the outside. The church was enlarged in 1891. The building was restored and rededicated in 1957. The community of Durbanville has grown rapidly, especially in the 20th century.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Durbanville",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Durbanville",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Durbanville is die sewentiende oudste gemeente van die NG Kerk in Suid-Afrika en is in die gelyknamige noordelike stadsgebied van Kaapstad geleë.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q16738800",
+   "spec_id": "Q16738800",
+   "name": "Beaufort West Reformed Church",
+   "name_af": "NG gemeente Beaufort-Wes",
+   "type": "religious",
+   "loc": {
+    "lng": 22.58305,
+    "lat": -32.34997
+   },
+   "atlas": {
+    "card_text": "The Beaufort West Reformed Church is a church in South Africa, founded on 16 May 1820. It is the ninth oldest congregation of the Dutch Reformed Church in the Synod of Western and Southern Cape and the 12th oldest in the entire Church.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16738800",
+    "url": "https://www.wikidata.org/wiki/Q16738800",
+    "labels": {
+     "af": "NG gemeente Beaufort-Wes",
+     "en": "Beaufort West Reformed Church"
+    },
+    "description": "church in Beaufort-Wes, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -32.349967,
+     "lng": 22.58305
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Beaufort West"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church Beaufort West 2.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Dutch_Reformed_Church_Beaufort_West_2.JPG/960px-Dutch_Reformed_Church_Beaufort_West_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church_Beaufort_West_2.JPG",
+     "credit": "Lugerda",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-22 11:52:21",
+     "description": "Dutch Reformed Church, 85 Donkin Street, Beaufort West"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Beaufort West Reformed Church",
+     "url": "https://en.wikipedia.org/wiki/Beaufort_West_Reformed_Church",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Beaufort West Reformed Church is a church in South Africa, founded on 16 May 1820. It is the ninth oldest congregation of the Dutch Reformed Church in the Synod of Western and Southern Cape and the 12th oldest in the entire Church.\nFrom Beaufort West, six daughter congregations seceded: Prince Albert (1842), Victoria West (1843), Fraserburg (1851), Carnarvon (1874),  and Gamka Valley and Gamka-Oos on Beaufort-West itself (1949).",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Beaufort-Wes",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Beaufort-Wes",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Beaufort-Wes, gestig op 16 Mei 1820, is die negende oudste gemeente van die Nederduitse Gereformeerde Kerk in die Sinode van Wes-en-Suid-Kaapland en die 12de oudste in die hele Kerk. Hoewel die NG gemeente Somerset-Wes reeds in 1819 gestig is, word Beaufort-Wes se stigtingsdatum tradisioneel as 1819 aangegee en was die gemeente, toe gemeentes tot die middel jare 70 chronologies volgens stigtingsdatum in die Jaarboek van die NG Kerke gelys is, altyd die negende gemeente van die Kaapse Sinode met Somerset-Wes in die tiende plek.\nVan Beaufort-Wes, wat vanweë sy ouderdom die moedergemeente van al die NG gemeentes in die Wes- en Noord-Kaapse Karoo is, het ses dogtergemeentes afgestig: Prins Albert (1842), Victoria-Wes (1843), Fraserburg (1851), Carnarvon (1874) (waarvan afgestig is: Prieska, Williston, Kenhardt, Upington (hoewel dit buite Sinodale verband gestig is en eers later by die Kaapse Kerk ingelyf is) en gedeeltes van Vosburg, Loxton en Brandvlei en laastens op 22 Junie 1949 op Beaufort-Wes self sowel Gamkavallei as Gamka-Oos op Beaufort-Wes self.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q48727508",
+   "spec_id": "Q48727508",
+   "name": "Queen Victoria Mosque",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 18.41215,
+    "lat": -33.92282
+   },
+   "atlas": {
+    "card_text": "The Queen Victoria Mosque, also called the Jamia Mosque, is a mosque, situated at the corner of Chiappini and Castle street, in Cape Town, South Africa. Completed in the 1850s, it is considered to be the first and oldest mosque in Cape Town, and the largest in the Bo-Kaap area of Cape Town. The mosque is a National heritage site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q48727508",
+    "url": "https://www.wikidata.org/wiki/Q48727508",
+    "labels": {
+     "en": "Queen Victoria Mosque"
+    },
+    "description": "mosque in Cape Town, South Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -33.9228164,
+     "lng": 18.4121525
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Jameah Mosque Bo-Kaap CT.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Jameah_Mosque_Bo-Kaap_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Jameah_Mosque_Bo-Kaap_CT.jpg",
+     "credit": "KNewman1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-10-26 11:28:34",
+     "description": "This media shows a South African Protected Site with SAHRA file reference [1]."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Queen Victoria Mosque",
+     "url": "https://en.wikipedia.org/wiki/Queen_Victoria_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Queen Victoria Mosque, also called the Jamia Mosque, is a mosque, situated at the corner of Chiappini and Castle street, in Cape Town, South Africa. Completed in the 1850s, it is considered to be the first and oldest mosque in Cape Town, and the largest in the Bo-Kaap area of Cape Town. The mosque is a National heritage site.",
+     "sections": {
+      "History": "While some sources mention that the mosque was built in 1850, others mention that the land for building the mosque was granted in 1851. Affiliated with the Shafi'i school it was the first mosque built on land that was specifically given for a mosque site by the British Crown. This may have been one reason it was referred to as Queen Victoria Mosque. Another reason it was referred to thus could have been the involvement of the British Crown in resolving disputes within the Muslim community. The Jamia mosque site was granted to the Cape Muslims with the expressed assurance that it be utilised by all Muslims regardless of their differences. The land grant resulted out of conditions in the Colony in 1846."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1609376",
+   "spec_id": "Q1609376",
+   "name": "St Mark's Cathedral, George, Western Cape",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 22.45844,
+    "lat": -33.95775
+   },
+   "atlas": {
+    "card_text": "The Cathedral of St Mark in George, South Africa is the seat of the Diocese of George of the Anglican Church of Southern Africa. The present bishop is Edwin Desmond Pockpass.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1609376",
+    "url": "https://www.wikidata.org/wiki/Q1609376",
+    "labels": {
+     "en": "St Mark's Cathedral, George, Western Cape"
+    },
+    "description": "church",
+    "instance_of": [
+     "Anglican or Episcopal cathedral"
+    ],
+    "coordinates": {
+     "lat": -33.95775,
+     "lng": 22.45844444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q186363"
+    ],
+    "creator": [],
+    "architect": [
+     "Sophy Gray"
+    ],
+    "commemorates": [],
+    "inception": "1850",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "George"
+    ],
+    "picture_for_reference_only": {
+     "file": "St Mark's Anglican Cathedral, George, South Africa.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/St_Mark%27s_Anglican_Cathedral%2C_George%2C_South_Africa.jpg/960px-St_Mark%27s_Anglican_Cathedral%2C_George%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:St_Mark%27s_Anglican_Cathedral,_George,_South_Africa.jpg",
+     "credit": "Stmarksgeorge",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-04-18",
+     "description": "Thanks to Elizabeth Benn for the photo."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Mark's Cathedral, George, Western Cape",
+     "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Cathedral%2C_George%2C_Western_Cape",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cathedral of St Mark in George, South Africa is the seat of the Diocese of George of the Anglican Church of Southern Africa. The present bishop is Edwin Desmond Pockpass.",
+     "sections": {
+      "History": "On April 23, 1811, a portion of the District of Swellendam, east of the Gouritz River, was proclaimed a separate district and named George Town after the reigning British monarch, King George III. In the following year, the Dutch Reformed Church appointed its first minister, and soon after that the London Missionary Society established a mission station at Hooge Kraal (1813). The town which developed around the mission later became known as Pacaltsdorp, named after their long serving minister, the Reverend Charles Pacalt.\nGeorge Town was one of the few villages in which the government had placed a colonial chaplain to serve the English community. He was permitted to use the Dutch church for Anglican services, and in 1848 a meeting was held to discuss ways and means of establishing a church of their own, so subscription lists were opened to collect funds. In February 1848 Bishop Robert Gray, father of the Church of the Province of Southern Africa, arrived in the Cape. It was most opportune that his wife Sophy, who designed the George church, should have accompanied him on his first visitation. This gave her the singular honor of laying the foundation stone on October 23rd, 1849 and this little church was consecrated as St. Marks Church by Bishop Gray on December 7th, 1850.\nThe south and north transepts were both donated by Dr. R A St Leger: the former in memory of his first wife Annie Brett in 1934 and the latter some 20 years later in memory of his father, Frederick York St Leger. The north transept was built simultaneously with the Chapel of St Mary, commonly known as the Lady Chapel, and these were consecrated on the 15 June 1954. The chapel was in memory of Bishop Sidwell, the first Bishop of George, and the men from this area who fell in the two World Wars.\nThe first columbarium was built in the Graveyard in 1963 and the second in 1971 from stone donated by one of the parishioners. New choir stalls were installed in the Chancel in 1964 only to be moved to their present position in more recent times. Pew heating in alternate pews was installed in 1968 and the old flooring needed to be replaced with treated timber in 1984. The few remaining yellow wood pews were by then very fragile and a St Leger Memorial Bequest enabled the Church to replace them with matching meranti pews.\nThe actual date of the building of the porch cannot be determined with accuracy, but it would seem that the only meaningful renovations between 1861 and 1924 were in 1906, and from other evidence this would appear to be a very likely date.\nThe cathedral was re-roofed in 1964 and the roof tiles above the Lady Chapel and the two transepts were replaced in 1988. The cornerstone of the chapter house was laid in September 1978.\nTHE CATHEDRAL TIMELINE\n1848\nDecision taken to raise money for church building. Bishop Gray and his wife Sophy arrived in Cape Town. The Bishop's wife designed the church and the foundation stone was laid on 23 October 1849\n1850\nThe church was consecrated"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q22704072",
+   "spec_id": "Q22704072",
+   "name": "Byneskranskop",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 19.4375,
+    "lat": -34.61028
+   },
+   "atlas": {
+    "card_text": "Byneskranskop is an archaeological site in present-day South Africa where the coastal plain meets the southern Cape Fold Belt. Neolithic human remains have been discovered in caves at the site. Carbon dating of the remains indicates the bodies date from 3,000 to 2,000 years BCE.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q22704072",
+    "url": "https://www.wikidata.org/wiki/Q22704072",
+    "labels": {
+     "en": "Byneskranskop"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -34.610278,
+     "lng": 19.4375
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Byneskranskop",
+     "url": "https://en.wikipedia.org/wiki/Byneskranskop",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Byneskranskop is an archaeological site in present-day South Africa where the coastal plain meets the southern Cape Fold Belt. Neolithic human remains have been discovered in caves at the site. Carbon dating of the remains indicates the bodies date from 3,000 to 2,000 years BCE.\nRemains of tortoises at this site and a dig at Die Kelders, have been used to assess a correlation between tortoise size and human population, with a decrease in tortoise sizes as the human population grows.\n166,000 stone artefacts were recovered from the site during the first dig. These were dated as far back as 12,000 years BCE. Pottery sherds were limited to the period of 250 years BCE or later.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q26733323",
+   "spec_id": "Q26733323",
+   "name": "Franschhoek Motor Museum",
+   "name_af": "Franschhoek-motormuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 19.00299,
+    "lat": -33.87986
+   },
+   "atlas": {
+    "card_text": "The Franschhoek Motor Museum is an automotive museum that maintains a rotating collection of vehicles, motorcycles, and bicycles dating back over 100 years. Opened in 2007, it is owned by South African billionaire Johann Rupert.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q26733323",
+    "url": "https://www.wikidata.org/wiki/Q26733323",
+    "labels": {
+     "en": "Franschhoek Motor Museum",
+     "af": "Franschhoek-motormuseum"
+    },
+    "description": "automobile museum in Franschhoek, South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.87986,
+     "lng": 19.00299
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Franschhoek"
+    ],
+    "picture_for_reference_only": {
+     "file": "Franschhoek Motor Museum (29893308474).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Franschhoek_Motor_Museum_%2829893308474%29.jpg/960px-Franschhoek_Motor_Museum_%2829893308474%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Franschhoek_Motor_Museum_(29893308474).jpg",
+     "credit": "naeem mayet",
+     "licence": "CC BY 2.0",
+     "date": "2016-10-23 12:55",
+     "description": "IMG_0589.jpg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Franschhoek Motor Museum",
+     "url": "https://en.wikipedia.org/wiki/Franschhoek_Motor_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Franschhoek Motor Museum is an automotive museum that maintains a rotating collection of vehicles, motorcycles, and bicycles dating back over 100 years. Opened in 2007, it is owned by South African billionaire Johann Rupert.\nThe Motor Museum is situated on the L’Ormarins Estate, a wine estate in Franschhoek, in the Western Cape province of South Africa, which is also home to Rupert Wines.\nThe museum is located roughly 70 kilometers from Cape Town, a city which has been ranked as one of the top three globally for its car culture.",
+     "sections": {
+      "History": "The Franschhoek Motor Museum has its origins in the Heidelberg Museum, which was opened by Anton Rupert in 1974. In 1999, the museum was bought by British American Tobacco, and was closed by the company in 2003.\nIn 2004, Johann Rupert, Anton's son, bought his father's car collection and moved it to the L’Ormarins Estate, a wine estate in Franschhoek.\nThe Franschhoek Motor Museum opened to the public in May 2007."
+     }
+    },
+    "af": {
+     "title": "Franschhoek-motormuseum",
+     "url": "https://af.wikipedia.org/wiki/Franschhoek-motormuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Franschhoek-motormuseum beskik oor ‘n buitengewone versameling historiese vervoermiddels.\nDie motors, motorfietse, antieke fietse en ‘n groot aantal ander items (soos petrolpompe) wat verband hou met vervoermiddels verteenwoordig die Suid-Afrikaanse ontwikkelingsgeskiedenis van vervoer oor meer as die afgelope 100 jaar. Een van die seldsaamste voertuie is die Aston Martin DB2/4 MkII Touring Spyder, 'n sportmotor waarvan daar slegs drie sulke modelle in die wêreld is. ‘n Motorfiets uit 1898 is te sien en onder die 80 motors wat afwisselend uitgestal word uit die versamling van 320, is ‘n Ford Model A uit 1903. Unieke Suid-Afrikaanse motors soos die Protea uit 1957, die GSM Dart uit 1963 en die Flamingo uit 1962 is te sien. Al hierdie artikels word gehuisves in vier ruim sale.\nDie museum is geleë op die wingerd- en perdeplaas L'Ormarins, tussen Drakenstein en Wemmershoek, langs die R45-pad en by 33° 52′ 53.33″ suid en 18° 59′ 12.94″ oos. Dit is die eiendom van Johann Rupert.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q15961417",
+   "spec_id": "Q15961417",
+   "name": "Stellenbosch Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.8629,
+    "lat": -33.9374
+   },
+   "atlas": {
+    "card_text": "Stellenbosch Museum is a cultural history museum in the centre of Stellenbosch, South Africa. It was proclaimed a museum on 23 March 1962 and is a province-aided museum which receives support from the Government of the Western Cape. The museum includes four period houses, which depict the way people lived and the difference in architectural styles over the periods illustrated. It also includes a historical powder magazine and a toy museum.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15961417",
+    "url": "https://www.wikidata.org/wiki/Q15961417",
+    "labels": {
+     "en": "Stellenbosch Museum",
+     "af": "Stellenbosch Museum"
+    },
+    "description": "cultural history museum in Stellenbosch, South Africa",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -33.9374,
+     "lng": 18.8629
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1962-03-23",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Stellenbosch"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dorp Museum 50.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Dorp_Museum_50.JPG/960px-Dorp_Museum_50.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dorp_Museum_50.JPG",
+     "credit": "ECSequeira",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-22 14:33:15",
+     "description": "Dorp Museum, Stellenbosch"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Stellenbosch Museum",
+     "url": "https://en.wikipedia.org/wiki/Stellenbosch_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Stellenbosch Museum is a cultural history museum in the centre of Stellenbosch, South Africa.  It was proclaimed a museum on 23 March 1962 and is a province-aided museum which receives support from the Government of the Western Cape. The museum includes four period houses, which depict the way people lived and the difference in architectural styles over the periods illustrated (the Village Museum). It also includes a historical powder magazine and a toy museum.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Stellenbosch Museum",
+     "url": "https://af.wikipedia.org/wiki/Stellenbosch_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Stellenbosch Museum is 'n kultuurhistoriese museum in die middedorp van Stellenbosch, Suid-Afrika. Dit is op 23 Maart 1962 tot 'n museum verklaar en is 'n provinsie-gesteunde museum wat steun van die Wes-Kaapse regering ontvang. Die museum het vier periode-huise wat die manier waarop mense geleef het en die verskil in argitektoniese style gedurende die geïllustreerde periodes (die Dorpsmuseum) uitbeeld. Dit het ook 'n historiese kruithuis en 'n speelgoedmuseum.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7111957",
+   "spec_id": "Q7111957",
+   "name": "Outeniqua Transport Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 22.4744,
+    "lat": -33.9632
+   },
+   "atlas": {
+    "card_text": "The Transnet Transport Museum is a railway museum located in George, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7111957",
+    "url": "https://www.wikidata.org/wiki/Q7111957",
+    "labels": {
+     "en": "Outeniqua Transport Museum"
+    },
+    "description": "transport and railway museum in George, South Africa",
+    "instance_of": [
+     "railway museum"
+    ],
+    "coordinates": {
+     "lat": -33.9632,
+     "lng": 22.4744
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "George"
+    ],
+    "picture_for_reference_only": {
+     "file": "Outeniqua Transport Museum.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Outeniqua_Transport_Museum.JPG/960px-Outeniqua_Transport_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Outeniqua_Transport_Museum.JPG",
+     "credit": "Nils Öberg",
+     "licence": "CC BY-SA 3.0",
+     "date": "2005-02-16",
+     "description": "Outeniqua Transport Museum in George, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Outeniqua Transport Museum",
+     "url": "https://en.wikipedia.org/wiki/Outeniqua_Transport_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Transnet Transport Museum (previously known as the Outeniqua Transport Museum) is a railway museum located in George, South Africa.\nThe Transnet Transport Museum is one of the Transnet Heritage Assets and Preservation Portfolio's Transport Museums (the second is located in Kimberley). Situated in the former PX-goods shed in George, the museum opened on 24 September 1998.\nThe museum collection consists of a 21 steam locomotives and 22 coaches among other vehicles.",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

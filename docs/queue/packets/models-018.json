@@ -1,0 +1,2278 @@
+{
+ "batch": "models-018",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q138011201",
+   "spec_id": "Q138011201",
+   "name": "Feather Market Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.62333,
+    "lat": -33.96306
+   },
+   "atlas": {
+    "card_text": "The Feather Market Centre, formerly known as the Feathermarket Hall is a historic public building in Gqeberha, formerly Port Elizabeth, in the Eastern Cape, South Africa. It stands near the harbour and the Baakens River and remains one of the city's most significant heritage structures.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q138011201",
+    "url": "https://www.wikidata.org/wiki/Q138011201",
+    "labels": {
+     "en": "Feather Market Centre"
+    },
+    "description": "building in Gqeberha, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.963055555555556,
+     "lng": 25.623333333333335
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Feather Market Centre",
+     "url": "https://en.wikipedia.org/wiki/Feather_Market_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Feather Market Centre, formerly known as the Feathermarket Hall is a historic public building in Gqeberha, formerly Port Elizabeth, in the Eastern Cape, South Africa. It stands near the harbour and the Baakens River and remains one of the city's most significant heritage structures.",
+     "sections": {
+      "History": "The site was originally used as a wool market from 1863. With the rapid growth of the ostrich feather industry in the late nineteenth century, the municipality required a dedicated auction and storage facility close to the harbour. Planning for a new market building began in the 1870s.\nIn 1878 a design competition was held for new market buildings, including a feather market, restaurant, and offices for the Chamber of Commerce. Although the original plans were abandoned due to cost, the roof design by the British civil engineer Sir John Wolfe Barry was already commissioned and constructed in England. The roof was shipped to Port Elizabeth in 1882.\nWilliam Henry Miles was appointed consulting engineer in 1881 and tasked with designing a building to fit the completed roof. Construction used local stone with Coega stone facings. The roof structure was erected in 1883, with the largest principal weighing approximately eight tons.\nThe Feathermarket Hall officially opened on 10 December 1885. The opening coincided with the South African Exhibition and was conducted by the Governor of the Cape Colony, Sir Hercules Robinson. The first ostrich feather sale in the new hall took place on 2 February 1885.\n\nDue to financial constraints, Miles's proposed front building facing Baakens Street was postponed for more than two decades.\nIn 1908 a new frontage and extension were completed along Baakens Street. This work was designed by the municipal engineer Arthur Shaw Butterworth and became known as the Market Buildings. The extension provided additional market space and office accommodation. A verandah was added in 1917."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q8033140",
+   "spec_id": "Q8033140",
+   "name": "Woodridge College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.203,
+    "lat": -33.9178
+   },
+   "atlas": {
+    "card_text": "Woodridge College and Preparatory School is a private, co-educational school in the Eastern Cape, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q8033140",
+    "url": "https://www.wikidata.org/wiki/Q8033140",
+    "labels": {
+     "en": "Woodridge College"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -33.9178,
+     "lng": 25.203
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1936",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Eastern Cape"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Woodridge College",
+     "url": "https://en.wikipedia.org/wiki/Woodridge_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Woodridge College and Preparatory School is a  private, co-educational school in the Eastern Cape, South Africa.\nWoodridge is situated near the small town of Thornhill, Kouga, halfway between Jeffrey's Bay and Gqeberha (formerly Port Elizabeth). The school offers education to both boys and girls and accommodates both boarders and day scholars.",
+     "sections": {
+      "History": "The school was started by the Carter family in 1936, all of whose descendants have attended the school. Originally the school was only a preparatory school, and the college was started during the 1960s.\nOn June 10, 2017, Woodridge experienced a fire that engulfed at least half of the campus."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108101890",
+   "spec_id": "Q108101890",
+   "name": "Oyster Bay Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.62972,
+    "lat": -34.11111
+   },
+   "atlas": {
+    "card_text": "The Oyster Bay Wind Power Station is an operational 140 MW (190,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel Green Power, a subsidiary of the Italian energy conglomerate, Enel, headquartered in Rome. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108101890",
+    "url": "https://www.wikidata.org/wiki/Q108101890",
+    "labels": {
+     "en": "Oyster Bay Wind Power Station"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -34.111111111111114,
+     "lng": 24.629722222222224
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oyster Bay Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Oyster_Bay_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Oyster Bay Wind Power Station is an operational 140 MW (190,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel Green Power, a subsidiary of the Italian energy conglomerate, Enel, headquartered in Rome. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7586896",
+   "spec_id": "Q7586896",
+   "name": "St. Andrew's School, Bloemfontein",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.2039,
+    "lat": -29.1036
+   },
+   "atlas": {
+    "card_text": "St Andrew's School, established in 1863 is a public school for boys located in Bloemfontein, Free State, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7586896",
+    "url": "https://www.wikidata.org/wiki/Q7586896",
+    "labels": {
+     "en": "St. Andrew's School, Bloemfontein"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.1036,
+     "lng": 26.2039
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1863",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bloemfontein"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Andrew's School, Bloemfontein",
+     "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_School%2C_Bloemfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Andrew's School, established in 1863 is a public school for boys located in Bloemfontein, Free State, South Africa.\nThe years of study are from pre-primary Grade 000 to grade 12. Boarders are accommodated in four boarding hostels: Dunn House for junior boarders, Storey House for junior secondary boarders, and Twells and Chandler Houses for senior boarders.\nDay students are associated with Mckenzie (Red), Clegg (Blue) and Champion (Yellow)\n\nIts sister school is St. Michael's School, a girls' school which is located nearby in Bloemfontein.\nThe school is the second oldest in Bloemfontein, behind Grey College and is amongst the oldest in the country.The St Andrew's Chapel celebrates its 70th anniversary on 26 February 2026, having been consecrated on the 26th February 1956.",
+     "sections": {
+      "History": "St Andrew's was founded on 16 November 1863 by Bishop Edward Twells as the Diocesan Grammar School, and was located in a building now known as the Old Raadsaal in St George's Street, Bloemfontein. The first headmaster was George Clegg.\nIn 1874 the school was renamed St Andrew's School when it moved to new buildings on the corner of St George's Street and Church Street. The headmaster at this time was the Reverend Douglas McKenzie. The foundation stone of the first St Andrew's is preserved alongside the current chapel.\nIn March 1899 new buildings were built for the school; these were however only occupied for a few months before being requisitioned by the British Army during the South African War and the school closed.\nAt the conclusion of hostilities in 1902, the facilities were appropriated for use by the new Oranje Meisiesskool/Orange Girls School, which still occupies the premises.\nBishop Arthur Chandler worked for a number of years to reinstate the school, and the school reopened in January 1916 on its present site on General Dan Pienaar Drive. Canon E. Ford served as headmaster until the end of 1916.\nFrancis Storey served as headmaster from 1917 until 1946."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7590718",
+   "spec_id": "Q7590718",
+   "name": "St. Michael's School, Bloemfontein",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.20148,
+    "lat": -29.10306
+   },
+   "atlas": {
+    "card_text": "St. Michael's School, established in 1874 by the Community of St Michael and All Angels, is a public school with a boarding option for girls located in Bloemfontein, Free State, South Africa. It is the third oldest girls school in South Africa. Its brother school is St. Andrew's School, which is located nearby in the suburb of Westdene. Originally a private school, St. Michael's later become a government-aided school, but still retains its Anglican foundation. The current principal is Mrs. Noèline Stumpfe.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7590718",
+    "url": "https://www.wikidata.org/wiki/Q7590718",
+    "labels": {
+     "en": "St. Michael's School, Bloemfontein"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.103063,
+     "lng": 26.201481
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1874-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Michael's School, Bloemfontein",
+     "url": "https://en.wikipedia.org/wiki/St._Michael%27s_School%2C_Bloemfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Michael's School, established in 1874 by the Community of St Michael and All Angels, is a public school with a boarding option for girls located in Bloemfontein, Free State, South Africa. It is the third oldest girls school in South Africa. Its brother school is St. Andrew's School, which is located nearby in the suburb of Westdene. Originally a private school, St. Michael's later become a government-aided school, but still retains its Anglican foundation. The current principal is Mrs. Noèline Stumpfe.",
+     "sections": {
+      "History": "St Michael's is the oldest girls' school North of the Orange River. It was founded by Bishop Webb in 1874, and in the same year, the first Mother Superior, Sister Emma, and five volunteers arrived in Bloemfontein to become the Community of Saint Michael and All Angels. Henrietta Stockdale, who became a famous member of the nursing fraternity in this country, was among these. Her statue stands in the grounds of St Cyprian's Cathedral in Kimberley. The school was originally built on the western boundary of Bloemfontein, where the Sand du Plessis Theatre now stands, in Markgraaff Street.\nThe school moved to its present site in Brandwag in 1970. The foundation stone was laid by Bishop Frederick Amoore. Many precious relics were also transferred and can be seen in the archives, in the chapel and in and around the school complex. In 1975, the Rev. Mother Mary Ruth and the sisters retired from their administrative, academic and hostel duties in the school. Currently, governance is vested in the school parent community represented by an elected board of governors as a school governing body.\nSt Michael's has an Anglican tradition with an Anglican chaplain and a chapel where worship services are conducted regularly. The bishop of the Diocese of the Free State is also the school visitor and serves on the school board of governors."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7570816",
+   "spec_id": "Q7570816",
+   "name": "Southgate Shopping Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.97944,
+    "lat": -26.26778
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7570816",
+    "url": "https://www.wikidata.org/wiki/Q7570816",
+    "labels": {
+     "en": "Southgate Shopping Centre"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.267777777777777,
+     "lng": 27.979444444444443
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1990",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Southgate Shopping Centre",
+     "url": "https://en.wikipedia.org/wiki/Southgate_Shopping_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Southgate Shopping Centre is a large shopping centre in Johannesburg, South Africa. It is located in Southgate (just west of Mondeor) and is one of the ten largest shopping centres in South Africa, with over 160 commercial tenants. The centre has long served the nearby township of Soweto. It was opened in late 1990.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7907806",
+   "spec_id": "Q7907806",
+   "name": "Vaal Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.8224,
+    "lat": -26.7094
+   },
+   "atlas": {
+    "card_text": "The Vaal Mall is a large shopping centre in Vanderbijlpark, Gauteng, South Africa. It is the largest shopping centre in the region and serves patrons from Vanderbijlpark, Vereeniging, Sasolburg, Sebokeng, Bophelong and Parys.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7907806",
+    "url": "https://www.wikidata.org/wiki/Q7907806",
+    "labels": {
+     "en": "Vaal Mall"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.7094,
+     "lng": 27.8224
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2006",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Vaal Mall",
+     "url": "https://en.wikipedia.org/wiki/Vaal_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Vaal Mall is a large shopping centre in Vanderbijlpark, Gauteng, South Africa.  It is the largest shopping centre in the region and serves patrons from Vanderbijlpark, Vereeniging, Sasolburg, Sebokeng, Bophelong and Parys.\nThe entire centre is built on one level with an extra 15 000sqm level added in (2014-2016) which contains a Ster-Kinekor with 7 movie cinemas, with one main passageway in the form of a winding river. Elements of the river theme can be found throughout the centre.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7975420",
+   "spec_id": "Q7975420",
+   "name": "Waverley Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.08,
+    "lat": -26.1403
+   },
+   "atlas": {
+    "card_text": "Waverley Girls' High School is a public school for girls located in the suburb of Waverley in Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7975420",
+    "url": "https://www.wikidata.org/wiki/Q7975420",
+    "labels": {
+     "en": "Waverley Girls' High School"
+    },
+    "description": "public high school in South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -26.1403,
+     "lng": 28.08
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1951",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Waverley Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Waverley_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Waverley Girls' High School is a public school for girls located in the suburb of Waverley in Johannesburg, South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7759245",
+   "spec_id": "Q7759245",
+   "name": "The Radium Beerhall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.08425,
+    "lat": -26.16264
+   },
+   "atlas": {
+    "card_text": "The Radium Beerhall is the oldest surviving bar and grill house in Johannesburg. It is located on the corner of Louis Botha Avenue and 9th Street in Orange Grove. It regularly hosts live music.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7759245",
+    "url": "https://www.wikidata.org/wiki/Q7759245",
+    "labels": {
+     "en": "The Radium Beerhall"
+    },
+    "description": "Bar in South Africa",
+    "instance_of": [
+     "pub"
+    ],
+    "coordinates": {
+     "lat": -26.16263888888889,
+     "lng": 28.08425
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Radium Beerhall",
+     "url": "https://en.wikipedia.org/wiki/The_Radium_Beerhall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Radium Beerhall is the oldest surviving bar and grill house in Johannesburg. It is located on the corner of Louis Botha Avenue and 9th Street in Orange Grove. It regularly hosts live music.\nOriginally The Radium, as it is also known, was a tea room owned by the Kalil family, when it opened in 1929. Thirteen years later, it acquired a Malt and liquor license and became a beerhall. During the first few years, it was notorious for illegally selling alcohol to black patrons in a white district.\nToday, it is still a popular destination and arguably the only attraction to Orange Grove since its decline post 1994. It is regularly used as a filming destination for programs as well as advertisements.\nThe bar itself is over 100 years old and was the original bar from the Ferreirasdorp Hotel, in the city centre. The bar was relocated to the radium during the Second World War when the hotel was demolished to build the magistrates court's .",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q136349542",
+   "spec_id": "Q136349542",
+   "name": "Joburg Centre for Software Engineering",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03387,
+    "lat": -26.19425
+   },
+   "atlas": {
+    "card_text": "The Joburg Centre for Software Engineering (JCSE) is an official Centre at based at the University of the Witwatersrand, Johannesburg. The JCSE was established in 2005 as a partnership between academia, government, and industry to promote skills development, research, innovation, and best practices in software engineering, software development, and related ICT fields. This partnership between three major sectors, the City of Johannesburg, the University of the Witwatersrand and ICT and financial services was supposed to lead to a growing infrastructure base, better governance and investments in Gauteng.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q136349542",
+    "url": "https://www.wikidata.org/wiki/Q136349542",
+    "labels": {
+     "en": "Joburg Centre for Software Engineering"
+    },
+    "description": "Tech hub in Braamfontein",
+    "instance_of": [
+     "software engineering",
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.194253269460695,
+     "lng": 28.033873742353798
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2005",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Joburg Centre for Software Engineering",
+     "url": "https://en.wikipedia.org/wiki/Joburg_Centre_for_Software_Engineering",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Joburg Centre for Software Engineering (JCSE) is an official Centre at based at the University of the Witwatersrand (Wits University), Johannesburg. The JCSE was established in 2005 as a partnership between academia, government, and industry to promote skills development, research, innovation, and best practices in software engineering, software development, and related ICT fields. This partnership between three major sectors, the City of Johannesburg, the University of the Witwatersrand and ICT and financial services was supposed to lead to a growing infrastructure base, better governance and investments in Gauteng.\nThe JCSE initiated a digital innovation hub known as Wits University’s Tshimologong Digital Innovation Precinct. This precinct was launched in 2016, with the intention of reaching greater heights of industrialisation. \n\nA year later, the 2017 Tshimologong Precinct was spun off by Adam Habib as The Wits Incubator (Pty) Ltd\ncompany (Tshimologong).\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15227312",
+   "spec_id": "Q15227312",
+   "name": "Hyde Park Corner (shopping centre)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0333,
+    "lat": -26.125
+   },
+   "atlas": {
+    "card_text": "Hyde Park Corner is a shopping centre in Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15227312",
+    "url": "https://www.wikidata.org/wiki/Q15227312",
+    "labels": {
+     "en": "Hyde Park Corner (shopping centre)"
+    },
+    "description": "shopping centre in Johannesburg, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.125,
+     "lng": 28.0333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hyde Park Corner (shopping centre)",
+     "url": "https://en.wikipedia.org/wiki/Hyde_Park_Corner_%28shopping_centre%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hyde Park Corner is a shopping centre in Johannesburg, South Africa.\nIt is located in Hyde Park at the major intersection of Jan Smuts Avenue and William Nicol Drive. It was completed in November 1969 and built by Murray & Roberts Construction, now renamed Concor.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16252051",
+   "spec_id": "Q16252051",
+   "name": "Astor Mansions",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04415,
+    "lat": -26.2015
+   },
+   "atlas": {
+    "card_text": "Astor Mansions is an Art Deco style building that was designed by architects Obel & Obel in 1931 and completed in 1932. The building was residential with street level retail and first floor professional office space. It was built to the maximum height of 140 feet permitted by the City Council. The building had a short lived stint as the tallest building in Johannesburg until the completion of the Ansteys Building in 1935.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16252051",
+    "url": "https://www.wikidata.org/wiki/Q16252051",
+    "labels": {
+     "en": "Astor Mansions"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.201496862676233,
+     "lng": 28.04414914156842
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1932",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Astor Mansions , JHF cnr Jeppe and Von brandis 004.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Astor_Mansions_%2C_JHF_cnr_Jeppe_and_Von_brandis_004.jpg/960px-Astor_Mansions_%2C_JHF_cnr_Jeppe_and_Von_brandis_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Astor_Mansions_,_JHF_cnr_Jeppe_and_Von_brandis_004.jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-03 18:16:46",
+     "description": "The Astor Mansions in cnr Jeppe and Von brandis street Johannesburg. This is part of the Joburgpedia project from the the Johannesburg Heritage foundation given to Wikimedia and its other projects."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Astor Mansions",
+     "url": "https://en.wikipedia.org/wiki/Astor_Mansions",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Astor Mansions is an Art Deco style building that was designed by architects Obel & Obel in 1931 and completed in 1932. The building was residential with street level retail and first floor professional office space. It was built to the maximum height of 140 feet permitted by the City Council. The building had a short lived stint as the tallest building in Johannesburg until the completion of the Ansteys Building in 1935.\nIt is situated on stand 1094 on the corner of Jeppe and von Brandis Streets in Johannesburg. It is probably one of the city’s finest examples of New York Art Deco architecture. The building forms part of a collection of notable Art Deco corner buildings found along Jeppe Street, namely, Castle Mansions, Manner’s Mansions, and Anstey’s. Astor Mansions displays clear references to the Chrysler Building in New York, particularly the iconic curved zigzag. The name was inspired by the Waldorf Astoria New York, named for the \"Astors\", a wealthy American family who made their fortune through real estate, which was completed in the same year.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15637580",
+   "spec_id": "Q15637580",
+   "name": "Protea Glen Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.81161,
+    "lat": -26.27519
+   },
+   "atlas": {
+    "card_text": "The Protea Glen Mall is a shopping mall in Protea Glen, in Soweto, Gauteng, South Africa, which opened in September 2012.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15637580",
+    "url": "https://www.wikidata.org/wiki/Q15637580",
+    "labels": {
+     "en": "Protea Glen Mall"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.275194444444,
+     "lng": 27.811611111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Protea Glen Mall",
+     "url": "https://en.wikipedia.org/wiki/Protea_Glen_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Protea Glen Mall is a shopping mall in Protea Glen, in Soweto, Gauteng, South Africa, which opened in September 2012.\nBuilt at a cost of approximately R360-380 million, the mall is located at the intersection of R558 and Protea Boulevard in the centre of Protea Glen, and has over 90 tenants.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q14979148",
+   "spec_id": "Q14979148",
+   "name": "St. Mary's Diocesan School for Girls, Pretoria",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.2429,
+    "lat": -25.7563
+   },
+   "atlas": {
+    "card_text": "St. Mary's Diocesan School for Girls is an Anglican private boarding school for girls situated in Hillcrest, Pretoria in the Gauteng province of South Africa, St Mary's DSG was founded in 1879 by the Rt Revd Henry Bousfield, the first Bishop of Pretoria. For 75 years of its existence the school was run by the nuns of the Community of St Mary the Virgin. The brother school is St. Alban's College.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q14979148",
+    "url": "https://www.wikidata.org/wiki/Q14979148",
+    "labels": {
+     "en": "St. Mary's Diocesan School for Girls, Pretoria"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -25.7563,
+     "lng": 28.2429
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1879-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Mary's Diocesan School for Girls, Pretoria",
+     "url": "https://en.wikipedia.org/wiki/St._Mary%27s_Diocesan_School_for_Girls%2C_Pretoria",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Mary's Diocesan School for Girls is an Anglican private boarding school for girls situated in Hillcrest, Pretoria in the Gauteng province of South Africa, St Mary's DSG was founded in 1879 by the Rt Revd Henry Bousfield, the first Bishop of Pretoria. For 75 years of its existence the school was run by the nuns of the Community of St Mary the Virgin. The brother school is St. Alban's College.\nThe school was established in 1871 by Henry Bousfield known as St Etheldreda's but it became St Mary's DSG later on. It is known as one of the oldest schools in Pretoria. It is one of the most prestigious schools in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15252725",
+   "spec_id": "Q15252725",
+   "name": "Megawatt Park",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.08528,
+    "lat": -26.0375
+   },
+   "atlas": {
+    "card_text": "\nMegawatt Park is the South African site of the electricity public utility Eskom's head office in Sunninghill, Sandton. The complex includes the Megawatt Park Conference Centre.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15252725",
+    "url": "https://www.wikidata.org/wiki/Q15252725",
+    "labels": {
+     "en": "Megawatt Park"
+    },
+    "description": "public electricity utility in south Africa",
+    "instance_of": [
+     "headquarters"
+    ],
+    "coordinates": {
+     "lat": -26.0375,
+     "lng": 28.08527778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1977",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Megawatt Park",
+     "url": "https://en.wikipedia.org/wiki/Megawatt_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Megawatt Park is the South African site of the electricity public utility Eskom's head office in Sunninghill, Sandton (City of Johannesburg Metropolitan Municipality). The complex includes the Megawatt Park Conference Centre.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16957071",
+   "spec_id": "Q16957071",
+   "name": "St. Dunstan's College (South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.3232,
+    "lat": -26.1463
+   },
+   "atlas": {
+    "card_text": "St. Dunstan's College is an Anglican private school in the Diocese of the Highveld in Benoni, Gauteng.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16957071",
+    "url": "https://www.wikidata.org/wiki/Q16957071",
+    "labels": {
+     "en": "St. Dunstan's College"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.1463,
+     "lng": 28.3232
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1918",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Benoni"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Dunstan's College (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/St._Dunstan%27s_College_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Dunstan's College is an Anglican private school in the Diocese of the Highveld in Benoni, Gauteng.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7598766",
+   "spec_id": "Q7598766",
+   "name": "Stanford Lake College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.9723,
+    "lat": -23.9108
+   },
+   "atlas": {
+    "card_text": "Stanford Lake College is an independent, co-educational, day and boarding high school located in the Magoebaskloof area of the Limpopo Province of South Africa. The college is situated at the edge of Troutbeck Lake and Stanford Lake, and across from the Ebenezer Dam in the mountains of the Wolkberg, part of the northern Drakensberg range. The slopes are covered with indigenous forest as well as large tracts of pine forests, the most important feature of the Magoebaskloof.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7598766",
+    "url": "https://www.wikidata.org/wiki/Q7598766",
+    "labels": {
+     "en": "Stanford Lake College"
+    },
+    "description": "independent day/boarding co-ed school",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -23.9108,
+     "lng": 29.9723
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1998",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Stanford Lake College",
+     "url": "https://en.wikipedia.org/wiki/Stanford_Lake_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Stanford Lake College is an independent, co-educational, day and boarding high school located in the Magoebaskloof area of the Limpopo Province of South Africa. The college is situated at the edge of Troutbeck Lake and Stanford Lake, and across from the Ebenezer Dam in the mountains of the Wolkberg, part of the northern Drakensberg range. The slopes are covered with indigenous forest as well as large tracts of pine forests, the most important feature of the Magoebaskloof.\nStanford Lake College is a full member of the Independent Schools Association of Southern Africa (ISASA) and of the International Round Square Organisation.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q109171230",
+   "spec_id": "Q109171230",
+   "name": "Mogalakwena Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.94,
+    "lat": -23.97556
+   },
+   "atlas": {
+    "card_text": "The Mogalakwena Solar Power Station is a planned 100 MW (130,000 hp) solar power plant in South Africa. The solar farm is under development by a consortium comprising Pele Green Energy, a South African independent power producer (IPP) and EDF Renewables, a subsidiary of the French energy multinational Électricité de France (EDF). The energy generated here will be used to supply the Mogalakwena platinum mine of Anglo American Platinum, in Limpopo Province.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q109171230",
+    "url": "https://www.wikidata.org/wiki/Q109171230",
+    "labels": {
+     "en": "Mogalakwena Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -23.975555555555555,
+     "lng": 28.94
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mogalakwena Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Mogalakwena_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Mogalakwena Solar Power Station is a planned 100 MW (130,000 hp) solar power plant in South Africa. The solar farm is under development by a consortium comprising Pele Green Energy, a South African independent power producer (IPP) and EDF Renewables, a subsidiary of the French energy multinational Électricité de France (EDF). The energy generated here will be used to supply the Mogalakwena platinum mine of Anglo American Platinum, in Limpopo Province.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108913642",
+   "spec_id": "Q108913642",
+   "name": "Exxaro Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.57306,
+    "lat": -23.68389
+   },
+   "atlas": {
+    "card_text": "The Exxaro Solar Power Station, also Lephalale Solar Power Station, is a planned 80 MW (110,000 hp) solar power plant in South Africa. The solar farm is under development by Cennergi, a subsidiary of Exxaro Resources Limited, a South African multinational mining group, active in Africa, Asia, Australia and Europe. The power generated here will be sold to Exxaro Coal Plc, for use in their coal mine at Grootegeluk, under a long-term power purchase agreement (PPA), between the two Exxaro subsidiaries. The expected benefits to the group include (a) reduction of the group's carbon footprint (b) financial savings on energy acquisition and utilization and (c) to provide green, secure and sustainable electricity for mine operations at Grootegeluk Coal Mine.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108913642",
+    "url": "https://www.wikidata.org/wiki/Q108913642",
+    "labels": {
+     "en": "Exxaro Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -23.683888888888887,
+     "lng": 27.573055555555555
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Exxaro Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Exxaro_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Exxaro Solar Power Station, also Lephalale Solar Power Station, is a planned 80 MW (110,000 hp) solar power plant in South Africa. The solar farm is under development by Cennergi, a subsidiary of Exxaro Resources Limited, a South African multinational mining group, active in Africa, Asia, Australia and Europe. The power generated here will be sold to Exxaro Coal Plc, for use in their coal mine at Grootegeluk, under a long-term power purchase agreement (PPA), between the two Exxaro subsidiaries. The expected benefits to the group include (a) reduction of the group's carbon footprint (b) financial savings on energy acquisition and utilization and (c) to provide green, secure and sustainable electricity for mine operations at Grootegeluk Coal Mine.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q107241996",
+   "spec_id": "Q107241996",
+   "name": "Ngodwana Biomass Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.66472,
+    "lat": -25.57556
+   },
+   "atlas": {
+    "card_text": "Ngodwana Biomass Power Station, also Sappi Ngodwana Biomass Power Station, is a 25 MW (34,000 hp) biomass-fired thermal power plant under development in South Africa. Ngodwana Energy Limited, a South African independent power producer was awarded the concession to design, finance, construct, operate and maintain the power station.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q107241996",
+    "url": "https://www.wikidata.org/wiki/Q107241996",
+    "labels": {
+     "en": "Ngodwana Biomass Power Station"
+    },
+    "description": "biomass power station in South Africa",
+    "instance_of": [
+     "biomass-fired power station"
+    ],
+    "coordinates": {
+     "lat": -25.575555555555557,
+     "lng": 30.66472222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ngodwana Biomass Power Station",
+     "url": "https://en.wikipedia.org/wiki/Ngodwana_Biomass_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ngodwana Biomass Power Station, also Sappi Ngodwana Biomass Power Station, is a 25 MW (34,000 hp) biomass-fired thermal power plant under development in South Africa. Ngodwana Energy Limited, a South African independent power producer was awarded the concession to design, finance, construct, operate and maintain the power station.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108366002",
+   "spec_id": "Q108366002",
+   "name": "Boikanyo Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 23.31365,
+    "lat": -29.38359
+   },
+   "atlas": {
+    "card_text": "The Boikanyo Solar Power Station is a 50 MW (67,000 hp) solar power plant in South Africa. It is a grid-connected, privately owned and privately funded solar power station. The power station, which took about one year to construct, reached \"grid code compliance\" on 9 April 2021 and provided 450 construction jobs.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108366002",
+    "url": "https://www.wikidata.org/wiki/Q108366002",
+    "labels": {
+     "en": "Boikanyo Solar Power Station"
+    },
+    "description": "South African solar farm",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -29.3835894,
+     "lng": 23.3136539
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Boikanyo Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Boikanyo_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Boikanyo Solar Power Station is a 50 MW (67,000 hp) solar power plant in South Africa. It is a grid-connected, privately owned and privately funded solar power station. The power station, which took about one year to construct, reached \"grid code compliance\" on 9 April 2021 and provided 450 construction jobs.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108830710",
+   "spec_id": "Q108830710",
+   "name": "Kangnas Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.36647,
+    "lat": -29.62289
+   },
+   "atlas": {
+    "card_text": "The Kangnas Wind Power Station is an operational 140 MW (190,000 hp) wind power plant in South Africa. The power station was developed and is owned by a consortium of international IPPs and financiers. Commercial operations started in November 2020. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108830710",
+    "url": "https://www.wikidata.org/wiki/Q108830710",
+    "labels": {
+     "en": "Kangnas Wind Power Station"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -29.6228906,
+     "lng": 18.3664691
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kangnas Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Kangnas_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Kangnas Wind Power Station is an operational 140 MW (190,000 hp) wind power plant in South Africa. The power station was developed and is owned by a consortium of international IPPs and financiers. Commercial operations started in November 2020. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113696346",
+   "spec_id": "Q113696346",
+   "name": "Noupoort Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.045,
+    "lat": -31.18
+   },
+   "atlas": {
+    "card_text": "The Noupoort Wind Energy Facility is a wind farm in the Umsobomvu Local Municipality, built 10 km east of Noupoort in the Northern Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113696346",
+    "url": "https://www.wikidata.org/wiki/Q113696346",
+    "labels": {
+     "en": "Noupoort Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -31.18,
+     "lng": 25.045
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Noupoort Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Noupoort_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Noupoort Wind Energy Facility is a wind farm in the Umsobomvu Local Municipality, built 10 km east of Noupoort in the Northern Cape province of South Africa. \nConstruction commenced May 2015. Delivery of turbines commenced April 2016. Construction was completed mid-2016. It has the capacity to provide power for 91 835 South African homes.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q112428684",
+   "spec_id": "Q112428684",
+   "name": "Dyason's Klip 1 Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.06444,
+    "lat": -28.57083
+   },
+   "atlas": {
+    "card_text": "The Dyason's Klip 1 Power Station,, is an 86 megawatts solar power plant in South Africa. The power station was developed and is owned and operated by a consortium comprising an international independent power producer (IPP), South African and European investors and a local charitable trust. Commercially commissioned in February 2020, the solar farm's 217 GWh of energy production annually is sold to Eskom, the national electricity utility company, under a long-term power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q112428684",
+    "url": "https://www.wikidata.org/wiki/Q112428684",
+    "labels": {
+     "en": "Dyason's Klip 1 Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -28.570833333333333,
+     "lng": 21.064444444444444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dyason's Klip 1 Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Dyason%27s_Klip_1_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dyason's Klip 1 Power Station, (also Dyasons Klip 1 Power Station), is an 86 megawatts solar power plant in South Africa. The power station was developed and is owned and operated by a consortium comprising an international independent power producer (IPP), South African and European investors and a local charitable trust. Commercially commissioned in February 2020, the solar farm's 217 GWh of energy production annually is sold to Eskom, the national electricity utility company, under a long-term power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113158900",
+   "spec_id": "Q113158900",
+   "name": "Karusa Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.65639,
+    "lat": -32.88583
+   },
+   "atlas": {
+    "card_text": "The Karusa Wind Power Station, is a 147 MW wind-power plant in South Africa. The wind farm which achieved commercial commissioning in June 2022 was developed by Enel Green Power, a subsidiary of Enel, the Italian energy conglomerate. Under a 20-year power purchase agreement, the power station sells the energy generated here to Eskom Holdings, the national electricity utility parastatal company.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113158900",
+    "url": "https://www.wikidata.org/wiki/Q113158900",
+    "labels": {
+     "en": "Karusa Wind Power Station"
+    },
+    "description": "power station in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -32.88583333333333,
+     "lng": 20.656388888888888
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Karusa Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Karusa_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Karusa Wind Power Station, is a 147 MW wind-power plant in South Africa. The wind farm which achieved commercial commissioning in June 2022 was developed by Enel Green Power, a subsidiary of Enel, the Italian energy conglomerate. Under a 20-year power purchase agreement, the power station sells the energy generated here to Eskom Holdings, the national electricity utility parastatal company.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q111169497",
+   "spec_id": "Q111169497",
+   "name": "Garob Wind Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 22.41222,
+    "lat": -29.96194
+   },
+   "atlas": {
+    "card_text": "The Garob Wind Power Station is an operational 145 MW (194,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel, the Italian manufacturer and distributor of electricity and gas infrastructure, through its subsidiary Enel Green Power of South Africa (EGPRSA). Construction of this wind farm started in April 2019 and achieved commercial operation in December 2021. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q111169497",
+    "url": "https://www.wikidata.org/wiki/Q111169497",
+    "labels": {
+     "en": "Garob Wind Power Station"
+    },
+    "description": "Wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -29.961944444444445,
+     "lng": 22.41222222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Garob Wind Power Station",
+     "url": "https://en.wikipedia.org/wiki/Garob_Wind_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Garob Wind Power Station is an operational 145 MW (194,000 hp) wind power plant in South Africa. The power station was developed and is owned by Enel, the Italian manufacturer and distributor of electricity and gas infrastructure, through its subsidiary Enel Green Power of South Africa (EGPRSA). Construction of this wind farm started in April 2019 and achieved commercial operation in December 2021. The energy generated at this wind farm is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q112136644",
+   "spec_id": "Q112136644",
+   "name": "Karoshoek Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.54583,
+    "lat": -28.48056
+   },
+   "atlas": {
+    "card_text": "The Karoshoek Solar One Power Station, also Karoshoek Concentrated Solar Power Station, is a 100 megawatts concentrated solar power plant in South Africa. The solar component of this power station comprises curved mirrors that heat a fluid to a high temperature. The hot fluid is used to heat water, creating steam. The steam then \"drives a steam turbine to convert the energy into electricity\". That part of the power station is complemented by molten salt thermal storage technology, which \"allows five hours of energy storage, enabling the plant to continue producing electricity in the absence of sunlight\", supplying energy during South African peak hours.\nThe consortium that owns the solar farm comprises foreign and domestic independent power producers (IPPs) and local and international financiers and other investors. A 20-year power purchase agreement (PPA), between the owners and Eskom, ",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q112136644",
+    "url": "https://www.wikidata.org/wiki/Q112136644",
+    "labels": {
+     "en": "Karoshoek Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -28.480555555555554,
+     "lng": 21.545833333333334
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Karoshoek Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Karoshoek_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Karoshoek Solar One Power Station, also Karoshoek Concentrated Solar Power Station, is a 100 megawatts concentrated solar power plant in South Africa. The solar component of this power station comprises curved mirrors that heat a fluid to a high temperature. The hot fluid is used to heat water, creating steam. The steam then \"drives a steam turbine to convert the energy into electricity\". That part of the power station is complemented by molten salt thermal storage technology, which \"allows five hours of energy storage, enabling the plant to continue producing electricity in the absence of sunlight\", supplying energy during South African peak hours.\nThe consortium that owns the solar farm comprises foreign and domestic independent power producers (IPPs) and local and international financiers and other investors. A 20-year power purchase agreement (PPA), between the owners and Eskom, the South African electric utility company, governs the sale of the generated energy to Eskom, the off-taker. The power station achieved commercial commissioning in November 2018.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113168919",
+   "spec_id": "Q113168919",
+   "name": "Sirius 1 Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.10444,
+    "lat": -28.54583
+   },
+   "atlas": {
+    "card_text": "The Sirius 1 Solar Power Station, is an 86 MW solar power station in South Africa. The power station was developed by a joint venture between Aurora Power Solutions and Sirius Solar PV Project One. The off-taker of the energy generated here is Eskom Holdings, the South African national electricity utility parastatal company. A 20-year power purchase agreement between Eskom and the owners of the power station, governs the purchase and sale of electricity between the two. Commercial commissioning was achieved in February 2020.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113168919",
+    "url": "https://www.wikidata.org/wiki/Q113168919",
+    "labels": {
+     "en": "Sirius 1 Solar Power Station"
+    },
+    "description": "solar power station in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -28.545833333333334,
+     "lng": 21.104444444444447
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sirius 1 Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Sirius_1_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Sirius 1 Solar Power Station, is an 86 MW solar power station in South Africa. The power station was developed by a joint venture between Aurora Power Solutions and Sirius Solar PV Project One. The off-taker of the energy generated here is  Eskom Holdings, the South African national electricity utility parastatal company. A 20-year power purchase agreement between Eskom and the owners of the power station, governs the purchase and sale of electricity between the two. Commercial commissioning was achieved in February 2020.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7590264",
+   "spec_id": "Q7590264",
+   "name": "St. Mary's Diocesan School for Girls, Kloof",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.8427,
+    "lat": -29.7996
+   },
+   "atlas": {
+    "card_text": "St Mary's Diocesan School for Girls is a private boarding and day school for girls situated on St Marys Road in the suburb of Kloof, near Durban, in KwaZulu-Natal, South Africa. It runs a primary school and high school on the same property, however the two mostly keep to separate sections, and take turns using certain facilities like the school hall.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7590264",
+    "url": "https://www.wikidata.org/wiki/Q7590264",
+    "labels": {},
+    "description": "school in Kloof, Durban, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.7996,
+     "lng": 30.8427
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1906",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kloof"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Mary's Diocesan School for Girls, Kloof",
+     "url": "https://en.wikipedia.org/wiki/St._Mary%27s_Diocesan_School_for_Girls%2C_Kloof",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Mary's Diocesan School for Girls is a private boarding and day school for girls situated on St Marys Road in the suburb of Kloof (eThekwini Metropolitan Municipality), near Durban, in KwaZulu-Natal, South Africa. It runs a primary school and high school on the same property, however the two mostly keep to separate sections, and take turns using certain facilities like the school hall.\nThe school was founded in 1906 on Field's Hill in the small town of Kloof and was called St Elizabeth's Diocesan School for Girls. It relocated to its present site in 1909 and was renamed St Mary's Diocesan School for Girls in 1919 at the stipulation of a benefactor. The school has an Anglican foundation, and students attend chapel a few mornings a week.\nThe school ground covers 12 hectares (30 acres).\nDay scholars are accommodated throughout the school, with boarding available in high school. Students wear blue-and-white uniforms, with one uniform for winter and a different one for summer.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7587508",
+   "spec_id": "Q7587508",
+   "name": "St. Charles College, Pietermaritzburg",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.4086,
+    "lat": -29.6084
+   },
+   "atlas": {
+    "card_text": "St Charles College, founded in 1875, is a Christian, independent boys college situated in Pietermaritzburg, South Africa, catering for day boys from Grade 000 to Matric, with boarders from Grade 4 upwards.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7587508",
+    "url": "https://www.wikidata.org/wiki/Q7587508",
+    "labels": {
+     "en": "St Charles College"
+    },
+    "description": "private boys' high school in KwaZulu-Natal province, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.6084,
+     "lng": 30.4086
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1875-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Charles College, Pietermaritzburg",
+     "url": "https://en.wikipedia.org/wiki/St._Charles_College%2C_Pietermaritzburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Charles College, founded in 1875, is a Christian, independent boys college situated in Pietermaritzburg, South Africa, catering for day boys from Grade 000 to Matric, with boarders from Grade 4 upwards.",
+     "sections": {
+      "History": "St Charles Grammar School for Boys was established on 26 July 1875 by Bishop Charles Jolivet of the Order of Mary Immaculate (OMI), in Loop Street, Pietermaritzburg. The school was later sold to the Marist Brothers in 1912 who renamed it St Charles College. Growth was so substantial that 14 years later it was necessary to move the college out of its cramped buildings in the city to the suburb of Scottsville, also in Pietermaritzburg. Undergoing rapid expansion, particularly in the 1950s, the future of St Charles was seemingly assured until, with declining interest in vocations in the Catholic Church, the college almost closed its doors in 1978. It was saved by the eleventh-hour intervention of a small group of Old Boys who worked to re-establish the college, resulting in a non-denominational school with a secular Headmaster."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7838964",
+   "spec_id": "Q7838964",
+   "name": "Treverton Preparatory School and College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.0078,
+    "lat": -29.1996
+   },
+   "atlas": {
+    "card_text": "Treverton Preparatory School and College is a private school and college situated in Mooi River, South Africa, catering to boys and girls of all faiths from Grades 0 to 12 and Post-Matric. As a member of the Independent Schools Association of Southern Africa (ISASA), Treverton is an inter-denominational Christian school founded on a Baptist heritage.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7838964",
+    "url": "https://www.wikidata.org/wiki/Q7838964",
+    "labels": {
+     "en": "Treverton Preparatory School and College"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.1996,
+     "lng": 30.0078
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1964-01-01",
+    "opened": "1964",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mooi River"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Treverton Preparatory School and College",
+     "url": "https://en.wikipedia.org/wiki/Treverton_Preparatory_School_and_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Treverton Preparatory School and College is a private school and college situated in Mooi River (Umgungundlovu District Municipality), South Africa, catering to boys and girls of all faiths from Grades 0 to 12 and Post-Matric. As a member of the Independent Schools Association of Southern Africa (ISASA), Treverton is an inter-denominational Christian school founded on a Baptist heritage.",
+     "sections": {
+      "History": "Peter Binns (grandson of Sir Henry Binns, third prime minister of Natal) opened the Treverton Preparatory School for Boys on the present Prep School site in 1939, serving as Headmaster until his death in 1957. It had been his wish that Treverton continue in perpetuity, but it was \"with great sadness and utmost reluctance\" that his successor, Douglas Pennington, and the administrators decided to close the school and put the property up for sale in 1961. The Rev Sydney Hudson-Reed, then President of the Baptist Union of South Africa, cherished the idea of establishing a school embracing the Baptist ethos. He visited the derelict Treverton in 1963, shared his enthusiasm with friends and encouraged his brother Derek Hudson-Reed, a teacher at St Stithians College, Johannesburg, to visit the school site.\nThe five Founders of the Treverton Trust who re-established the school, were the Rev Dr. Syd Hudson-Reed (RIP 2010), Prof John Jonsson (RIP 2011), Dr. Derek Hudson-Reed (RIP 2003), Mr. Wilfred Harland (RIP 1998) and the Rev Rae Trew (RIP 2014).\nThe Preparatory School opened in 1964 with 51 pupils under the headmastership of Derek Hudson-Reed, who took the school through to the first Matric class in 1970. Girls were first admitted in 1978 and the Post-Matric course started in 1987."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7776378",
+   "spec_id": "Q7776378",
+   "name": "The Wykeham Collegiate",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.35,
+    "lat": -29.6
+   },
+   "atlas": {
+    "card_text": "The Wykeham Collegiate (TWC) is a private girls' school situated in Clarendon, Pietermaritzburg, KwaZulu-Natal, South Africa. The name is a combination of the two schools from which it was amalgamated. The first, Wykeham School, was founded in 1905 by Mary Moore and the second, Girls’ Collegiate School, founded by Mary Campbell in 1878. The new school opened on 1 January 1990.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7776378",
+    "url": "https://www.wikidata.org/wiki/Q7776378",
+    "labels": {
+     "en": "The Wykeham Collegiate"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.6,
+     "lng": 30.35
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1990",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Wykeham Collegiate",
+     "url": "https://en.wikipedia.org/wiki/The_Wykeham_Collegiate",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Wykeham Collegiate (TWC) is a private girls' school situated in Clarendon, Pietermaritzburg, KwaZulu-Natal, South Africa. The name is a combination of the two schools from which it was amalgamated. The first, Wykeham School, was founded in 1905 by Mary Moore and the second, Girls’ Collegiate School, founded by Mary Campbell in 1878.  The new school opened on 1 January 1990.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7989783",
+   "spec_id": "Q7989783",
+   "name": "Westville Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.91669,
+    "lat": -29.83714
+   },
+   "atlas": {
+    "card_text": "Westville Girls' High School,(or WGHS), is a state school for girls in Westville, KwaZulu-Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7989783",
+    "url": "https://www.wikidata.org/wiki/Q7989783",
+    "labels": {
+     "en": "Westville Girls' High School"
+    },
+    "description": "public school in Westville, KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "secondary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -29.83713889,
+     "lng": 30.91669444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1964-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Westville"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Westville Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Westville_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Westville Girls' High School,(or WGHS), is a state school for girls in Westville, KwaZulu-Natal, South Africa.\nClasses are split based on the students’ academic ability, in order to help all students achieve their maximum potential. Teaching styles are adapted to learners' needs, and auxiliary lessons (and workshops for grades 10 to 12) are offered in both Mathematics and Physical Science after school. The school offers a variety of subjects to learners when they make their subject choices in Grade 9, and assists with guidance from a career guidance counsellor as well as optional aptitude tests. \nElective subjects that are offered include: Business Studies, Physical Science, Life Science, History, Geography, Visual Arts, Dramatic Arts and Accounting. Lessons are taught in English Home Language, but isiZulu and Afrikaans are offered as second languages.\nThe school has an extensive awards policy and recognises certain pupils who exceed in academics, sports and cultural activities. One of the school's mottos is \"dignity in diversity,\" which refers not only to different cultures, but to different talents that students might have. Students receive merit certificates, scrolls, half colours or full colours in all three activities based in their performance. Sports Union Awards, as well as the new Arts Academy awards, are put in place to ensure that students who excel in activities outside of school are recognised for their achievements. The school tries its best to recognise learner",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q106867131",
+   "spec_id": "Q106867131",
+   "name": "Shelly Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.4095,
+    "lat": -30.8104
+   },
+   "atlas": {
+    "card_text": "Shelly Centre is a South African shopping centre located in Shelly Beach, KwaZulu-Natal. It serves the Lower South Coast and has 70 stores.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q106867131",
+    "url": "https://www.wikidata.org/wiki/Q106867131",
+    "labels": {
+     "en": "Shelly Centre"
+    },
+    "description": "shopping centre in Shelly Beach, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -30.8104,
+     "lng": 30.4095
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Shelly Centre",
+     "url": "https://en.wikipedia.org/wiki/Shelly_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Shelly Centre is a South African shopping centre located in Shelly Beach, KwaZulu-Natal. It serves the Lower South Coast (from Hibberdene to Port Edward) and has 70 stores.",
+     "sections": {
+      "History": "On 23 August 1985, Shelly Centre was opened by residents of the South Coast due to the fact that it was the South Coast's first major shopping mall. It also made Shelly Centre the first place on the Lower South Coast to boast an escalator.\nIn 2015, a multi-million rand upgrade took place at Shelly Centre to modernise the shopping centre as the last upgrade took place in 2003. The upgrade was aimed at creating a consistent look and modern feel using wood and natural elements. In 2018, a new logo for the shopping centre was introduced.\nPreviously owned by Sanlam, Shelly Centre was recently sold to Trident, a property investment holding company, in August 2025 after receiving approval from the Competition Commission."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113144508",
+   "spec_id": "Q113144508",
+   "name": "De Wildt Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.93172,
+    "lat": -25.63777
+   },
+   "atlas": {
+    "card_text": "The De Wildt Solar Power Station, is a 50 MW solar power station in South Africa. The power station was developed as is owned by a consortium of five South African independent power producers (IPPs) and investment firms. The energy generated here is sold directly to Eskom, the national electricity utility parastatal company, for integration into the South African grid. A 20-year power purchase agreement (PPA) between the solar farm owners and Eskom governs the sale and purchase of electricity between the two.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113144508",
+    "url": "https://www.wikidata.org/wiki/Q113144508",
+    "labels": {
+     "en": "De Wildt Solar Power Station"
+    },
+    "description": "solar power station in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -25.6377674,
+     "lng": 27.9317226
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "De Wildt Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/De_Wildt_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The De Wildt Solar Power Station, is a  50 MW solar power station in South Africa. The power station was developed as is owned by a consortium of five South African independent power producers (IPPs) and investment firms. The energy generated here is sold directly to Eskom, the national electricity utility parastatal company, for integration into the South African grid. A 20-year power purchase agreement (PPA) between the solar farm owners and Eskom governs the sale and purchase of electricity between the two.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q141407085",
+   "spec_id": "Q141407085",
+   "name": "Astron Energy Refinery",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.52547,
+    "lat": -33.83515
+   },
+   "atlas": {
+    "card_text": "The Astron Energy Refinery, also referred to as the Astron Refinery is a major oil refinery located in Cape Town, South Africa. It is owned and operated by South African petroleum company Astron Energy, which is the country's second-largest consumer gas retailer by number of outlets.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q141407085",
+    "url": "https://www.wikidata.org/wiki/Q141407085",
+    "labels": {
+     "en": "Astron Energy Refinery"
+    },
+    "description": "factory complex in Cape Town, South Africa",
+    "instance_of": [
+     "building complex",
+     "refinery"
+    ],
+    "coordinates": {
+     "lat": -33.8351501,
+     "lng": 18.5254745
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1966",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Astron Energy Refinery in Montague Gardens, Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Astron_Energy_Refinery_in_Montague_Gardens%2C_Cape_Town.jpg/960px-Astron_Energy_Refinery_in_Montague_Gardens%2C_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Astron_Energy_Refinery_in_Montague_Gardens,_Cape_Town.jpg",
+     "credit": "Husskeyy",
+     "licence": "CC BY-SA 4.0",
+     "date": "2025-09-01",
+     "description": "Astron Energy Refinery in Montague Gardens, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Astron Energy Refinery",
+     "url": "https://en.wikipedia.org/wiki/Astron_Energy_Refinery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Astron Energy Refinery, also referred to as the Astron Refinery is a major oil refinery located in Cape Town, South Africa. It is owned and operated by South African petroleum company Astron Energy, which is the country's second-largest consumer gas retailer by number of outlets. \nThe site is situated on a plot of just over 208 hectares alongside the N7 freeway, in Milnerton Rural, in a part of Cape Town zoned for industrial and commercial buildings.\nAs of 2026, the refinery is one of two active crude oil refineries in South Africa, and the only one in the Western Cape. It has a crude oil processing capacity of 100,000 barrels per day.",
+     "sections": {
+      "History": "The refinery was commissioned in 1966, and constructed by US oil and gas company Caltex. It was the first major oil refinery built in the Western Cape, and formed part of Caltex's expansion of its local refining operations.\nThe Caltex Refinery was upgraded in 1970, with the addition of its first vacuum distillation unit, while a second crude distillation unit and associated processing facilities were added as part of the construction of the North Refinery, commissioned in 1978.\nIn 1996, US oil and gas company Chevron acquired Texaco's interest in Caltex, making Chevron the sole owner of the refinery, which continued to operate under the Caltex brand.\nIn 2016, Chevron announced it would exit the South African and Botswanan downstream oil markets. A sale agreement was reached in March 2017.\nSwiss commodity trading and mining company Glencore announced an agreement with Off The Shelf Investments Fifty Six (OTS), under which OTS would acquire a 75% shareholding in Chevron SA from Chevron, with Glencore acting as the technical and financial partner. The transaction included the Caltex Refinery, a lubricants plant in Durban, storage and distribution facilities, and the Caltex-branded gas station network.\nThe acquisition was completed in September 2018, and Chevron SA was subsequently renamed Astron Energy. The latter retained the right to operate the Caltex brand in South Africa and Botswana under a licensing agreement with Chevron, while forecourts were rebranded to Astron Energy over multiple years.\nIn 2019, following regulatory approval, Glencore converted its financing of OTS's acquisition into a 75% controlling interest in Astron Energy. The remaining ownership was held by OTS and its employees. The South African Competition Tribunal's approval of the transaction required, among other commitments, substantial investment in the Astron Energy Refinery."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q135971525",
+   "spec_id": "Q135971525",
+   "name": "One on Bree",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42274,
+    "lat": -33.91749
+   },
+   "atlas": {
+    "card_text": "One on Bree is a 131-metre-tall (430 ft) mixed-use building under construction in Cape Town, South Africa. The building, which is being developed at a cost of R1.1 billion and has an estimated completion date of 2028, is set to feature 279 condos and a 500-room hotel.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q135971525",
+    "url": "https://www.wikidata.org/wiki/Q135971525",
+    "labels": {
+     "en": "One on Bree"
+    },
+    "description": "high rise building in Cape Town",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.917489,
+     "lng": 18.422739
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "One on Bree",
+     "url": "https://en.wikipedia.org/wiki/One_on_Bree",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "One on Bree is a 131-metre-tall (430 ft) mixed-use building under construction in Cape Town, South Africa. The building, which is being developed at a cost of R1.1 billion and has an estimated completion date of 2028, is set to feature 279 condos and a 500-room hotel.\nSituated in Cape Town CBD - the city's economic hub - the tower is set to become Cape Town's second-tallest building, just behind Portside Tower. The two buildings are located next to one another. One on Bree will also become the city's 11th skyscraper.",
+     "sections": {
+      "History": "In the 2000s, South African real estate companies, Redefine and SA Reit, intended to build an 18-storey office tower on the site, at a cost of R600 million. Paragon Architects designed the building. Construction was scheduled to begin in 2008, and be completed by 2010. However, the building never materialized.\nIn 2010, a new render was revealed, with an entirely redesigned building, featuring more adaptable spaces and enhanced integration with the local environment. The final design, chosen for construction, was a mixture of all previous renders.\nIn 2025, after the site had stood almost empty for over a decade, One on Bree received Building Development Management (BDM) approval, and preparation for its construction began."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q8040081",
+   "spec_id": "Q8040081",
+   "name": "Wynberg Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4639,
+    "lat": -34.0028
+   },
+   "atlas": {
+    "card_text": "Wynberg Girls' High School is a public high school for girls situated in Wynberg, Cape Town in the Western Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q8040081",
+    "url": "https://www.wikidata.org/wiki/Q8040081",
+    "labels": {
+     "en": "Wynberg Girls' High School"
+    },
+    "description": "school in Cape Town, South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -34.0028,
+     "lng": 18.4639
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1884-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Wynberg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Wynberg Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Wynberg_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Wynberg Girls' High School is a public high school for girls situated in Wynberg, Cape Town in the Western Cape province of South Africa.\nFounded in 1886, Wynberg Girls' High School is one of the oldest all-girls schools in South Africa. The first headmistress, Miss Margaret Stewart, was supported by two teachers and catered to 27 pupils. Initially a co-educational school, WGHS soon became an all-girls school and was known as Ladies' Seminary.\nWGHS is part of the Wynberg Campus of schools, along with Wynberg Girls' Junior School, Wynberg Boys' Junior School, and Wynberg Boys' High School. The school is located in Aliwal Road in the suburb of Wynberg.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q113757580",
+   "spec_id": "Q113757580",
+   "name": "Perdekraal Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 20.109,
+    "lat": -33.056
+   },
+   "atlas": {
+    "card_text": "The Perdekraal Wind Farm is a wind farm in the Witzenberg Municipality, built in the Western Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q113757580",
+    "url": "https://www.wikidata.org/wiki/Q113757580",
+    "labels": {
+     "en": "Perdekraal East Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.056,
+     "lng": 20.109
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Perdekraal Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Perdekraal_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Perdekraal Wind Farm  is a wind farm in the Witzenberg Municipality, built in the Western Cape province of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q108443735",
+   "spec_id": "Q108443735",
+   "name": "Tyger Valley Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.634,
+    "lat": -33.8737
+   },
+   "atlas": {
+    "card_text": "Tyger Valley Centre is a large shopping mall located in Tyger Valley, a suburb of the City of Cape Town. It is majority owned by South African property investment company Pareto.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q108443735",
+    "url": "https://www.wikidata.org/wiki/Q108443735",
+    "labels": {
+     "en": "Tyger Valley Shopping Centre"
+    },
+    "description": "shopping mall in Cape Town, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -33.8737,
+     "lng": 18.634
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Tyger Valley Centre",
+     "url": "https://en.wikipedia.org/wiki/Tyger_Valley_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tyger Valley Centre is a large shopping mall located in Tyger Valley, a suburb of the City of Cape Town. It is majority owned by South African property investment company Pareto.\nHaving opened in 1985, Tyger Valley has undergone multiple refurbishments and expansions, with the most recent being done in 2012.\nThe mall has a retail area of 90,382m², with over 230 stores across four floors, and a total of 6,000 parking bays. Its anchor tenants are Pick n Pay, Woolworths, and Game. The mall serves as a popular shopping destination for those in Cape Town's Northern Suburbs region.",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

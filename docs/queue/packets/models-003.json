@@ -1,0 +1,1954 @@
+{
+ "batch": "models-003",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "site:site-middelburg-ec-burgher-monument",
+   "spec_id": "site-middelburg-ec-burgher-monument",
+   "name": "Burgher Monument, Middelburg, Eastern Cape",
+   "name_af": "Burgermonument, Middelburg, Oos-Kaap",
+   "type": "memorial",
+   "date": "2013-09-01",
+   "loc": {
+    "lat": -31.49389,
+    "lng": 25.01722,
+    "precision": "town"
+   },
+   "atlas": {
+    "summary": "The Mayor's Garden on Meintjies Street contains the monument to local people who died in the South African War. A 2013 report documents it in the garden; its erection year is not established. The coordinate is the town centre, not a surveyed monument location.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2013-09-01",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-post-middelburg-monuments-2013",
+      "title": "No middle of the road town",
+      "url": "https://thepost.co.za/travel/south-africa/eastern-cape/2013-09-01-no-middle-of-the-road-town/"
+     },
+     {
+      "id": "src-karoo-middelburg-garden",
+      "title": "Middelburg Mayor's Garden monuments",
+      "url": "https://www.karooheartland.com/listings/middelburg-monuments/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-robert-sobukwe-grave",
+   "spec_id": "site-robert-sobukwe-grave",
+   "name": "Robert Mangaliso Sobukwe's grave, Graaff-Reinet",
+   "name_af": "Robert Mangaliso Sobukwe se graf, Graaff-Reinet",
+   "type": "cemetery",
+   "date": "1978-03-11",
+   "loc": {
+    "lat": -32.272222,
+    "lng": 24.561111,
+    "precision": "town"
+   },
+   "atlas": {
+    "summary": "The PAC founding president was buried in Graaff-Reinet on 11 March 1978. A 2013 government notice identifies the grave in Santaville Township Cemetery. The approximate pin represents the Santaville locality. The planned museum is not treated as completed.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "1978-03-11",
+      "note": "Documented milestone; not an inferred construction date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-saho-sobukwe-biography",
+      "title": "Robert Sobukwe",
+      "url": "https://sahistory.org.za/people/robert-sobukwe"
+     },
+     {
+      "id": "src-gazette-sobukwe-grave-2013",
+      "title": "Government Gazette 36777, notice 633, 23 August 2013",
+      "url": "https://www.gov.za/sites/default/files/gcis_document/201409/36777gon633.pdf"
+     },
+     {
+      "id": "src-sanparks-santaville-locality",
+      "title": "Graaff-Reinet locality coordinates, tender document",
+      "url": "https://www.sanparks.org/wp-content/uploads/2021/09/tender-document-6.pdf#page=75"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-middelburg-cape-rebel-grave-memorial",
+   "spec_id": "site-middelburg-cape-rebel-grave-memorial",
+   "name": "Marais, Lötter and Wolfaardt communal grave memorial, Middelburg (EC)",
+   "name_af": "Marais, Lötter en Wolfaardt se gemeenskaplike grafgedenkteken, Middelburg (OK)",
+   "type": "memorial",
+   "date": "1908",
+   "loc": {
+    "lat": -31.50005,
+    "lng": 25.016933,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The 1908 monument in the main cemetery, Station Street, commemorates Cape rebels Frederik Marais, Johannes Lötter and Petrus Wolfaardt, whose remains were reinterred together in 1907. The eGGSA coordinate identifies the cemetery rather than the exact grave.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1908",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-heritageportal-cape-rebels",
+      "title": "Tracing Cape Rebels from Colesberg to Uniondale",
+      "url": "https://www.theheritageportal.co.za/article/tracing-cape-rebels-colesberg-uniondale"
+     },
+     {
+      "id": "src-eggsa-middelburg-main",
+      "title": "Middelburg main cemetery, GPS and monument photographs",
+      "url": "https://graveseastcape.eggsa.org/Middelburg_urban/Main_cem/"
+     },
+     {
+      "id": "src-eggsa-middelburg-rebel-monument",
+      "title": "Anglo-Boere Oorlog Monument 1899–1902",
+      "url": "https://graveseastcape.eggsa.org/Middelburg_urban/Main_cem/Monument/"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-graaff-reinet-centenary",
+   "spec_id": "site-graaff-reinet-centenary",
+   "name": "Graaff-Reinet Voortrekker Centenary Monument",
+   "name_af": "Graaff-Reinet se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1938",
+   "loc": {
+    "lat": -32.237533,
+    "lng": 24.536225,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A conical stone memorial erected for the Great Trek centenary in Graaff-Reinet.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938",
+      "note": "Catalogue date; exact completion day not established."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-18525",
+      "title": "Graaff-Reinet Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=18525"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-bible-monument-makhanda",
+   "spec_id": "site-bible-monument-makhanda",
+   "name": "Bible Monument, Makhanda",
+   "name_af": "Bybelmonument, Makhanda",
+   "type": "memorial",
+   "date": "1962-12-17",
+   "loc": {
+    "lat": -33.298544,
+    "lng": 26.497669,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "An open-Bible monument commemorating the presentation of a Dutch Bible to the Uys trek party by British settlers in 1837. Unveiled by C.R. Swart in 1962.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1962-12-17",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-10197",
+      "title": "Bible Monument, Makhanda",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=10197"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-peddie-great-war-memorial",
+   "spec_id": "site-peddie-great-war-memorial",
+   "name": "Great War Memorial, Peddie",
+   "name_af": "Groot Oorlog-gedenkteken, Peddie",
+   "type": "memorial",
+   "date": "1933",
+   "loc": {
+    "lat": -33.198542,
+    "lng": 27.116164,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The memorial by Farrow and Stocks commemorates local First World War dead; a later plaque records those who died in the Second World War.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1933",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-13291",
+      "title": "Great War Memorial, Peddie",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=13291"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-kroonstad-burgher-monument",
+   "spec_id": "site-kroonstad-burgher-monument",
+   "name": "Burgher Monument, Kroonstad",
+   "name_af": "Burgermonument, Kroonstad",
+   "type": "memorial",
+   "date": "2013",
+   "loc": {
+    "lat": -27.66687,
+    "lng": 27.23419,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The regional heritage inventory lists the burgher monument at the NG Moederkerk complex, distinct from the Sarel Cilliers memorial. The coordinate represents the church precinct from the existing geographic layer. Its original unveiling date has not been verified.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2013",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-aroundus-kroonstad-moederkerk",
+      "title": "Moederkerk, Kroonstad — two monuments",
+      "url": "https://nl.aroundus.com/p/4374956-moederkerk"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-senekal-burgher-monument",
+   "spec_id": "site-senekal-burgher-monument",
+   "name": "Burgher Monument, Senekal",
+   "name_af": "Burgermonument, Senekal",
+   "type": "memorial",
+   "date": "2018",
+   "loc": {
+    "lat": -28.322289,
+    "lng": 27.622347,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The monument in the NG church grounds honours members of the congregation who died in the South African War. Artefacts documents its coordinates and photographs from 2018 but explicitly lists its date as unknown. The church square also contains a separate F.P. Senekal memorial.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2018",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-senekal-burgher-14501",
+      "title": "Anglo-Boer War Memorial, Senekal",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=14501"
+     },
+     {
+      "id": "src-senekal-attractions-burgher",
+      "title": "Senekal attractions",
+      "url": "https://www.senekal.biz/attractions.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-bethlehem-abo-church-plaque",
+   "spec_id": "site-bethlehem-abo-church-plaque",
+   "name": "Anglo-Boer War commemorative plaque, Bethlehem NG Moedergemeente",
+   "name_af": "Anglo-Boereoorlog-gedenkplaat, Bethlehem NG Moedergemeente",
+   "type": "memorial",
+   "date": "2013",
+   "loc": {
+    "lat": -28.23361,
+    "lng": 28.31083,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "A commemorative plaque is documented in the NG Moedergemeente church. The date records photographic evidence, not the unveiling. It is not established that a separate 1906 burgher monument existed at this site.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2013",
+      "note": "Documented milestone; not an inferred construction date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-eggsa-bethlehem-abo-plaque",
+      "title": "Bethlehem NG Kerk Moedergemeente Anglo-Boereoorlog gedenkplaat",
+      "url": "https://gravesfreestate.eggsa.org/Bethlehem_Urban/ABO%20Gedenkplaat%20in%20NG%20Kerk%20Bethlehem%20Moederkerk_%20Peet%20Schabort/"
+     },
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-smithfield-centenary",
+   "spec_id": "site-smithfield-centenary",
+   "name": "Smithfield Voortrekker Centenary Monument",
+   "name_af": "Smithfield se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1938-10-15",
+   "loc": {
+    "lat": -30.211689,
+    "lng": 26.53045,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Unveiled during the symbolic ox-wagon trek; residents contributed stones and the memorial incorporates a millstone from the Beersheba mission station.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1938-10-15",
+      "note": "Unveiling date recorded in the inscription."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-14159",
+      "title": "Smithfield Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=14159"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-reddersburg-centenary",
+   "spec_id": "site-reddersburg-centenary",
+   "name": "Reddersburg Voortrekker Centenary Monument",
+   "name_af": "Reddersburg se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1938",
+   "loc": {
+    "lat": -29.652411,
+    "lng": 26.173039,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A monument attributed to Gerard Moerdyk, with a plaque commemorating the symbolic ox-wagon passage through Reddersburg on 5 October 1938.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938",
+      "note": "Catalogue date; exact completion day not established."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-14150",
+      "title": "Reddersburg Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=14150"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-rouxville-centenary",
+   "spec_id": "site-rouxville-centenary",
+   "name": "Rouxville Voortrekker Centenary Monument",
+   "name_af": "Rouxville se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1938",
+   "loc": {
+    "lat": -30.416569,
+    "lng": 26.834608,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A local monument catalogued as dating from the 1938 Great Trek centenary.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938",
+      "note": "Catalogue date; exact completion day not established."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-16898",
+      "title": "Rouxville Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=16898"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-christiaan-de-wet-statue",
+   "spec_id": "site-christiaan-de-wet-statue",
+   "name": "Christiaan de Wet statue, Bloemfontein",
+   "name_af": "Christiaan de Wet-standbeeld, Bloemfontein",
+   "type": "statue",
+   "date": "1954-10-07",
+   "loc": {
+    "lat": -29.115331,
+    "lng": 26.217489,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Coert Steynberg's statue of the Boer general was unveiled by his son Izak on the centenary of De Wet's birth.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1954-10-07",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-14476",
+      "title": "Christiaan de Wet statue, Bloemfontein",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=14476"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-heidelberg-kloof-burgher-memorial",
+   "spec_id": "site-heidelberg-kloof-burgher-memorial",
+   "name": "Heidelberg Anglo-Boer War Burgher Memorial",
+   "name_af": "Heidelbergse Anglo-Boereoorlog-burgergedenkteken",
+   "type": "memorial",
+   "date": "1938-01",
+   "loc": {
+    "lat": -26.49515,
+    "lng": 28.346697,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "An engraved memorial in Kloof Cemetery, Fenter Street, commemorates Heidelberg burghers who died in the South African War. Its inscription dates erection to January 1938 and reinterment of several burghers to 17 October 1903. Coordinates identify the cemetery.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938-01",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-samh-heidelberg-burgher",
+      "title": "Heidelberg Anglo-Boer War Burger Memorial, inscription and GPS",
+      "url": "https://www.samilitaryhistory.org/memorial/heidelabw.html"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-jopie-fourie-memorial",
+   "spec_id": "site-jopie-fourie-memorial",
+   "name": "Jopie Fourie memorial and commemoration ground",
+   "name_af": "Jopie Fourie-gedenkteken en feesterrein",
+   "type": "memorial",
+   "date": "1964",
+   "loc": {
+    "lat": -25.65,
+    "lng": 28.01667,
+    "precision": "approx",
+    "note": "Farm Wildebeesthoek 310 JR at the foot of the Magaliesberg, beside the R513 between Pretoria North and Brits/Hartbeespoort; position of the farm, approximate"
+   },
+   "atlas": {
+    "summary": "A five-metre granite column on a pedestal, carved with the old arms of the South African Republic, an account of the events and the names of the men captured with him, stands in honour of Commandant Jopie Fourie on the farm Wildebeesthoek where he was born, at the foot of the Magaliesberg between Pretoria North and Hartbeespoort. It was unveiled on 16 December 1934, twenty years after his capture, at Nooitgedacht where he was taken, and moved to his birthplace in 1964, fifty years after his death. The ground around it, the Jopie Fourie feesterrein, is a place for gatherings and commemorations.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "opened",
+      "date": "1964",
+      "note": "Moved here, to Wildebeesthoek, his birthplace, fifty years after his death; first unveiled at Nooitgedacht (Rustenburg district) on 16 December 1934, where he was captured"
+     }
+    ],
+    "status_today": {
+     "state": "standing",
+     "note": "Recorded and photographed by eGGSA",
+     "note_af": "Deur eGGSA aangeteken en gefotografeer",
+     "src": [
+      "src-eggsa-jopie-fourie-memorial"
+     ]
+    },
+    "sources": [
+     {
+      "id": "src-eggsa-jopie-fourie-memorial",
+      "title": "Jopie Fourie Feesterrein, monument (Wildebeesthoek 310 JR, Pretoria district)",
+      "url": "https://www.gravesgauteng.eggsa.org/Pretoria_Rural/0718011%20Jopie%20Fourie/IMG_0735.jpg"
+     },
+     {
+      "id": "src-wiki-jopie-fourie",
+      "title": "Jopie Fourie",
+      "url": "https://en.wikipedia.org/wiki/Jopie_Fourie"
+     },
+     {
+      "id": "src-wiki-r513",
+      "title": "R513 (South Africa)",
+      "url": "https://en.wikipedia.org/wiki/R513_(South_Africa)"
+     },
+     {
+      "id": "src-wiki-r514",
+      "title": "R514 (South Africa)",
+      "url": "https://en.wikipedia.org/wiki/R514_(South_Africa)"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-linden-centenary",
+   "spec_id": "site-linden-centenary",
+   "name": "Linden Voortrekker Centenary Monument",
+   "name_af": "Linden se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1939-12-16",
+   "loc": {
+    "lat": -26.138869,
+    "lng": 27.983619,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The Emma Park memorial commemorates the arrival of the Johanna van der Merwe wagon on 10 December 1938; its inscription dates the unveiling to 16 December 1939.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1939-12-16",
+      "note": "Unveiling date recorded in the inscription."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-15382",
+      "title": "Linden Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=15382"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-solomon-mahlangu-statue",
+   "spec_id": "site-solomon-mahlangu-statue",
+   "name": "Solomon Mahlangu statue, Mamelodi",
+   "name_af": "Solomon Mahlangu-standbeeld, Mamelodi",
+   "type": "statue",
+   "date": "2005-09-17",
+   "loc": {
+    "lat": -25.716186,
+    "lng": 28.334514,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "Angus Taylor's bronze statue in Solomon Mahlangu Freedom Square commemorates the anti-apartheid activist executed in 1979. Unveiled on 17 September 2005.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "2005-09-17",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-10357",
+      "title": "Solomon Mahlangu statue, Mamelodi",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=10357"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-standerton-burgher-monument",
+   "spec_id": "site-standerton-burgher-monument",
+   "name": "Burgher Monument, Standerton",
+   "name_af": "Burgermonument, Standerton",
+   "type": "memorial",
+   "date": "2006-09-19",
+   "loc": {
+    "lat": -26.95,
+    "lng": 29.25,
+    "precision": "town"
+   },
+   "atlas": {
+    "summary": "The burgher memorial commemorates local burghers, women and children who died in the South African War. Historian Jackie Grobler recorded its inscription during a visit on 19 September 2006. The regional inventory places it on the NG church grounds; the pin is a town-level coordinate, not the exact churchyard. The supplied 1907 erection year remains unverified.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2006-09-19",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-grobler-standerton-inscription",
+      "title": "The impact of politics on heritage and cultural tourism in South Africa",
+      "url": "https://scispace.com/pdf/the-impact-of-politics-on-heritage-and-cultural-tourism-in-4tt1c876vx.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-nzasm-eastern-line-monument",
+   "spec_id": "site-nzasm-eastern-line-monument",
+   "name": "NZASM Eastern Line monument, Waterval Boven",
+   "name_af": "NZASM-Oosterlynmonument, Waterval Boven",
+   "type": "memorial",
+   "date": "1934",
+   "loc": {
+    "lat": -25.64095,
+    "lng": 30.330594,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A 1934 monument associated with the historic NZASM Eastern railway line at present-day Emgwenya.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1934",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-8732",
+      "title": "NZASM Eastern Line monument, Waterval Boven",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=8732"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-middelburg-centenary",
+   "spec_id": "site-middelburg-centenary",
+   "name": "Middelburg Voortrekker Centenary Monument",
+   "name_af": "Middelburg se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1939",
+   "loc": {
+    "lat": -25.762675,
+    "lng": 29.456833,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A centenary monument designed by Gerard Moerdyk and catalogued under 1939 in Middelburg, Mpumalanga.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1939",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-8877",
+      "title": "Middelburg Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=8877"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-griekwastad-centenary",
+   "spec_id": "site-griekwastad-centenary",
+   "name": "Griekwastad Voortrekker Centenary Monument",
+   "name_af": "Griekwastad se Voortrekker-eeufeesmonument",
+   "type": "memorial",
+   "date": "1938",
+   "loc": {
+    "lat": -28.848842,
+    "lng": 23.255528,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A local centenary monument with a plaque recording the visit of the Johanna van der Merwe ox-wagon on 3 November 1938.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1938",
+      "note": "Catalogue date; exact completion day not established."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-13854",
+      "title": "Griekwastad Voortrekker Centenary Monument",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=13854"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-vryheid-burgher-monument",
+   "spec_id": "site-vryheid-burgher-monument",
+   "name": "Burgher Monument, Vryheid",
+   "name_af": "Burgermonument, Vryheid",
+   "type": "memorial",
+   "date": "2012",
+   "loc": {
+    "lat": -27.76754,
+    "lng": 30.79182,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "The South African War burgher memorial stands in front of the NG Moedergemeente church on Church Street. A 2012 photograph and regional inventory document it separately from the nearby Holkrans monument. The position denotes the church precinct. No reliable erection date was established.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2012",
+      "note": "Earliest documentation used in this record; not a claimed construction or unveiling date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-afrikanergedenktekens-catalogue-2013",
+      "title": "Afrikanergedenktekens in Suid-Afrika, regional inventory",
+      "url": "https://www.boererepublieke.co.za/wp-content/uploads/2013/09/Gedenktekens-in-Suid-Afrika.pdf"
+     },
+     {
+      "id": "src-commons-vryheid-church-burgher",
+      "title": "Kerkgebou, NG Moedergemeente, Vryheid, photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Kerkgebou,_NG_Moedergemeente,_Vryheid.jpg"
+     },
+     {
+      "id": "src-amafa-heritage-schedule-2018",
+      "title": "KwaZulu-Natal Amafa and Research Institute Act, 2018, heritage schedule",
+      "url": "https://lawlibrary.org.za/akn/za-kzn/act/2018/5/eng@2018-12-14"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-tongaat-indenture-peace-memorial",
+   "spec_id": "site-tongaat-indenture-peace-memorial",
+   "name": "Indentured labourers Peace Memorial, Belvedere, Tongaat",
+   "name_af": "Vredesgedenkteken vir kontrakarbeiders, Belvedere, Tongaat",
+   "type": "memorial",
+   "date": "2010-11-27",
+   "loc": {
+    "lat": -29.57857,
+    "lng": 31.08934,
+    "precision": "town"
+   },
+   "atlas": {
+    "summary": "The legacy memorial project commemorating Indian indentured labourers was launched in Belvedere on 27 November 2010. Two further commemorative peace slabs were unveiled on 27 November 2011. The coordinate represents the suburb, not a surveyed monument. This is distinct from the proposed Durban waterfront memorial.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2010-11-27",
+      "note": "Documented milestone; not an inferred construction date."
+     },
+     {
+      "type": "unveiled",
+      "date": "2011-11-27",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-gov-tongaat-peace-2010",
+      "title": "South Africa to launch stamp to commemorate arrival of indentured Indian labourers",
+      "url": "https://www.gov.za/news/media-advisories/south-africa-launch-stamp-commemorate-arrival-indentured-indian-labourers"
+     },
+     {
+      "id": "src-gov-tongaat-slabs-2011",
+      "title": "Minister launches stamps to commemorate indentured labourers, 27 November 2011",
+      "url": "https://www.gov.za/news/media-statements/minister-public-service-and-administration-mr-roy-padayachie-launches-stamps"
+     },
+     {
+      "id": "src-mapcarta-belvedere",
+      "title": "Belvedere locality coordinates",
+      "url": "https://mapcarta.com/N7258444680"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-utrecht-war-memorial-wall",
+   "spec_id": "site-utrecht-war-memorial-wall",
+   "name": "Utrecht Anglo-Boer War memorial wall",
+   "name_af": "Utrechtse Anglo-Boereoorlog-gedenkmuur",
+   "type": "memorial",
+   "date": "2023",
+   "loc": {
+    "lat": -27.6544,
+    "lng": 30.3196,
+    "precision": "town"
+   },
+   "atlas": {
+    "summary": "A report from 2023 documents an Anglo-Boer War memorial wall near Utrecht's museum, distinct from the Uys obelisk. The original unveiling date is unknown; the point identifies the historic town precinct, not the wall's exact position.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "documented",
+      "date": "2023",
+      "note": "Documented milestone; not an inferred construction date."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-stsergius-utrecht-2023",
+      "title": "Memorial service in Utrecht",
+      "url": "https://www.st-sergius.info/en/panihida-v-gorode-utreht/"
+     },
+     {
+      "id": "src-saho-utrecht-place",
+      "title": "Utrecht",
+      "url": "https://sahistory.org.za/place/utrecht"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-anglo-zulu-war-memorial-pmb",
+   "spec_id": "site-anglo-zulu-war-memorial-pmb",
+   "name": "Anglo-Zulu War Memorial, Pietermaritzburg",
+   "name_af": "Anglo-Zoeloe-oorlogsgedenkteken, Pietermaritzburg",
+   "type": "memorial",
+   "date": "1883-10",
+   "loc": {
+    "lat": -29.59905,
+    "lng": 30.382019,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A publicly funded memorial unveiled in October 1883 commemorating Natal colonists who died during the Anglo-Zulu War.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1883-10",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-8836",
+      "title": "Anglo-Zulu War Memorial, Pietermaritzburg",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=8836"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-gandhi-rustenburg",
+   "spec_id": "site-gandhi-rustenburg",
+   "name": "Gandhi Memorial, Rustenburg district",
+   "name_af": "Gandhi-gedenkteken, Rustenburg-distrik",
+   "type": "memorial",
+   "date": "2015",
+   "loc": {
+    "lat": -25.550203,
+    "lng": 27.124625,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A memorial designed by Nico Wessels with sculpture by Adam Madebe, marking the centenary of Gandhi’s return to India and commemorating Indian service during the South African War.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "2015",
+      "note": "Catalogue date; exact completion day not established."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-17633",
+      "title": "Gandhi Memorial, Rustenburg district",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17633"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-knysna-war-memorial",
+   "spec_id": "site-knysna-war-memorial",
+   "name": "Knysna War Memorial",
+   "name_af": "Knysna-oorlogsgedenkteken",
+   "type": "memorial",
+   "date": "1922-12-17",
+   "loc": {
+    "lat": -34.035181,
+    "lng": 23.048114,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "A war memorial with later additions for subsequent wars. Its historical society plaque records an unveiling on 17 December 1922, while the architectural catalogue dates the structure to 1926; the chronology requires independent confirmation.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "unveiled",
+      "date": "1922-12-17",
+      "note": "Unveiling date reported on the historical society plaque; catalogue year 1926 differs."
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-2842",
+      "title": "Knysna War Memorial",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=2842"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-just-nuisance-statue",
+   "spec_id": "site-just-nuisance-statue",
+   "name": "Just Nuisance bronze statue, Simon's Town",
+   "name_af": "Just Nuisance-bronsbeeld, Simonstad",
+   "type": "statue",
+   "date": "1985",
+   "loc": {
+    "lat": -34.191583,
+    "lng": 18.429483,
+    "precision": "approx"
+   },
+   "atlas": {
+    "summary": "Jean Doyle's bronze Great Dane in Jubilee Square commemorates Just Nuisance, who served with the Royal Navy from 1939 until 1944.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1985",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-doyle-just-nuisance",
+      "title": "Just Nuisance sculpture",
+      "url": "https://monumentsforafrica.co.za/justnuisance.html"
+     },
+     {
+      "id": "src-simons-town-nuisance",
+      "title": "Just Nuisance",
+      "url": "https://www.simonstown.com/just-nuisance/"
+     },
+     {
+      "id": "src-waymark-just-nuisance",
+      "title": "Just Nuisance statue coordinates",
+      "url": "https://www.waymarking.com/waymarks/WM6WXC_Just_Nuisance_Simons_Town_South_Africa"
+     }
+    ]
+   }
+  },
+  {
+   "key": "site:site-louis-botha-memorial-cape-town",
+   "spec_id": "site-louis-botha-memorial-cape-town",
+   "name": "Louis Botha Memorial, Cape Town",
+   "name_af": "Louis Botha-gedenkteken, Kaapstad",
+   "type": "memorial",
+   "date": "1930",
+   "loc": {
+    "lat": -33.927758,
+    "lng": 18.419353,
+    "precision": "exact"
+   },
+   "atlas": {
+    "summary": "The memorial at Stal Plein in Cape Town is catalogued as a 1930 work by Kendall and Mans­ergh.",
+    "dimensions": null,
+    "builders": null,
+    "heritage": null,
+    "phases": [
+     {
+      "type": "completed",
+      "date": "1930",
+      "note": null
+     }
+    ],
+    "status_today": null,
+    "sources": [
+     {
+      "id": "src-artefacts-monument-1680",
+      "title": "Louis Botha Memorial, Cape Town",
+      "url": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=1680"
+     }
+    ]
+   }
+  },
+  {
+   "key": "poi:Q885469",
+   "spec_id": "Q885469",
+   "name": "Bloukrans Bridge",
+   "name_af": "Bloukransrivierbrug",
+   "type": "bridge",
+   "loc": {
+    "lng": 23.64517,
+    "lat": -33.96725
+   },
+   "atlas": {
+    "card_text": "The Bloukrans Bridge is an arch bridge located near Nature's Valley, Western Cape, South Africa. Designed by Liebenberg and Stander and constructed by Concor between February 1980 and June 1983, the bridge is 216 m above the Bloukrans River. The central span is 272 m and the bridge is 451 m in length. Its primary use is carrying national route N2.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q885469",
+    "url": "https://www.wikidata.org/wiki/Q885469",
+    "labels": {
+     "en": "Bloukrans Bridge",
+     "af": "Bloukransrivierbrug"
+    },
+    "description": "bridge on the N2 highway in South Africa",
+    "instance_of": [
+     "deck arch bridge",
+     "road bridge",
+     "reinforced concrete bridge"
+    ],
+    "coordinates": {
+     "lat": -33.966944444444444,
+     "lng": 23.64527777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [
+     {
+      "amount": "451",
+      "unit": "Q11573"
+     }
+    ],
+    "elevation": [],
+    "material": [
+     "stone",
+     "concrete"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1983-06-10",
+    "opened": "1983-06-10",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Bloukrans Bridge-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Bloukrans_Bridge-001.jpg/960px-Bloukrans_Bridge-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bloukrans_Bridge-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "Public domain",
+     "date": "2007-09-18",
+     "description": "Bloukrans Bridge, Eastern Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bloukrans Bridge",
+     "url": "https://en.wikipedia.org/wiki/Bloukrans_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Bloukrans Bridge is an arch bridge located near Nature's Valley, Western Cape, South Africa. Designed by Liebenberg and Stander (Bergstan SA) and constructed by Concor between February 1980 and June 1983, the bridge is 216 m above the Bloukrans River. The central span is 272 m and the bridge is 451 m in length. Its primary use is carrying national route N2.\nBloukrans Bridge is the site of the world's highest commercial bridge bungee jumping, Bloukrans Bridge Bungy, operated by Face Adrenalin since 1997. The Bloukrans River below forms the border between the Eastern Cape and Western Cape provinces and is located in the Tsitsikamma region of the Garden Route.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Bloukransrivierbrug",
+     "url": "https://af.wikipedia.org/wiki/Bloukransrivierbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Bloukransrivierbrug is 'n boogbrug langs die Tuinroete met 'n lengte van 451 meter en 'n horisontale span van 272 m. Die brug troon 216 m oor die bedding van die Bloukransrivier uit. Dit is 'n enkelboog-betonbrug wat tussen Februarie 1980 en Junie 1983 gebou is. Bloukransrivierbrug is die langste betonboogbrug in Afrika.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q493341",
+   "spec_id": "Q493341",
+   "name": "Maputaland–Pondoland bushland and thickets",
+   "name_af": "Rivierklowe van Maputa- tot Pondoland",
+   "type": "heritage",
+   "loc": {
+    "lng": 29.4,
+    "lat": -30.66667
+   },
+   "atlas": {
+    "card_text": "The Maputaland–Pondoland bushland and thickets is one of the ecoregions of South Africa. It consists of the montane shrubland biome.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q493341",
+    "url": "https://www.wikidata.org/wiki/Q493341",
+    "labels": {
+     "en": "Maputaland-Pondoland",
+     "af": "Pondoland"
+    },
+    "description": "ecoregion",
+    "instance_of": [
+     "WWF ecoregion"
+    ],
+    "coordinates": {
+     "lat": -30.666666666667,
+     "lng": 29.4
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "WWF ecoregion",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "KwaZulu-Natal",
+     "Eastern Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Oribi gorge.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Oribi_gorge.jpg/960px-Oribi_gorge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oribi_gorge.jpg",
+     "credit": "Rachel White",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-07-10",
+     "description": "Near Baboon's Castle, Oribi gorge, in KwaZulu-Natal, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Maputaland–Pondoland bushland and thickets",
+     "url": "https://en.wikipedia.org/wiki/Maputaland%E2%80%93Pondoland_bushland_and_thickets",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Maputaland–Pondoland bushland and thickets is one of the ecoregions of South Africa. It consists of the montane shrubland biome.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Rivierklowe van Maputa- tot Pondoland",
+     "url": "https://af.wikipedia.org/wiki/Rivierklowe_van_Maputa-_tot_Pondoland",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die rivierklowe van Maputa- tot Pondoland is 'n WWF-ekostreek van Suid-Afrika wat veral die riviere van KwaZulu-Natal en die Oos-Kaap omsoom. In die rigting van die kus grens dit aan die ekostreek AT0116, die kusreënwoud van Suid-Afrika se ooskus.\nKenmerkend aan hierdie streek is houtagtige spesies soos Diospyros dichrophylla, Euphorbia triangularis, Rhus dentata en Senecio deltoideus. Van die meer wydverspreide spesies is Putterlickia pyracantha, Rhoicissus tridentata, Grewia occidentalis, Phyllanthus verrucosus en die grasspesie Panicum maximum.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2655033",
+   "spec_id": "Q2655033",
+   "name": "Succulent Karoo",
+   "name_af": "Sukkulente Karoo",
+   "type": "heritage",
+   "loc": {
+    "lng": 16.70681,
+    "lat": -28.7927
+   },
+   "atlas": {
+    "card_text": "The Succulent Karoo is an ecoregion defined by the World Wide Fund for Nature to include regions of desert in South Africa and Namibia, and a biodiversity hotspot. The geographic area chosen by the WWF for what they call 'Succulent Karoo' does not correspond to the actual Karoo.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2655033",
+    "url": "https://www.wikidata.org/wiki/Q2655033",
+    "labels": {
+     "en": "Succulent Karoo",
+     "af": "Sukkulente Karoo"
+    },
+    "description": "desert ecoregion of South Africa and Namibia",
+    "instance_of": [
+     "WWF ecoregion"
+    ],
+    "coordinates": {
+     "lat": -28.792702,
+     "lng": 16.706806
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "Tentative World Heritage Site",
+      "from": "2016-03-18"
+     },
+     {
+      "label": "Tentative World Heritage Site",
+      "from": "2009-08-07"
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Namaqualand, Goegap 0035.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Namaqualand%2C_Goegap_0035.jpg/960px-Namaqualand%2C_Goegap_0035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Namaqualand,_Goegap_0035.jpg",
+     "credit": "Winfried Bruenken (Amrum)",
+     "licence": "CC BY-SA 2.5",
+     "date": "2001-09-28",
+     "description": "Hester Malan Wild Flower Garden, flowering Desert, Landscape Namaqualand, Goegap Nature Reserve, Northern Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Succulent Karoo",
+     "url": "https://en.wikipedia.org/wiki/Succulent_Karoo",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Succulent Karoo is an ecoregion defined by the World Wide Fund for Nature to include regions of desert in South Africa and Namibia, and a biodiversity hotspot. The geographic area chosen by the WWF for what they call 'Succulent Karoo' does not correspond to the actual Karoo.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Sukkulente Karoo",
+     "url": "https://af.wikipedia.org/wiki/Sukkulente_Karoo",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Sukkulente Karoo is ’n WWF-ekostreek wat behoort tot 'n woestynagtige bioom in Suid-Afrika en Namibië. Dit strek al met die kuslyn van Suidwes-Namibië en die Noord-Kaap in Suid-Afrika langs, waar die koue Benguelastroom dikwels mis veroorsaak. Die streek strek verder na die binneland van Suid-Afrika se Wes-Kaap. Dit word in die suide begrens deur die fynbosbioom, in die ooste deur die Nama-Karoo, met sy meer uiteenlopende temperature en wisselvallige reënval, en in die noorde deur die Namibwoestyn.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6744547",
+   "spec_id": "Q6744547",
+   "name": "Maloti-Drakensberg Park",
+   "name_af": "Maloti-Drakensberg-oorgrenspark",
+   "type": "heritage",
+   "loc": {
+    "lng": 29.3939,
+    "lat": -29.4665
+   },
+   "atlas": {
+    "card_text": "The Maloti-Drakensberg Park is a World Heritage Site, established on 11 June 2001 by linking the Sehlabathebe National Park in the Kingdom of Lesotho and the uKhahlamba Drakensberg Park in KwaZulu-Natal, South Africa. The highest peak is Thaba Ntlenyana rising to 3,482 metres.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6744547",
+    "url": "https://www.wikidata.org/wiki/Q6744547",
+    "labels": {
+     "en": "Maloti-Drakensberg Park",
+     "af": "Maloti-Drakensberg-oorgrenspark"
+    },
+    "description": "international park in Lesotho and South Africa",
+    "instance_of": [
+     "cultural heritage",
+     "natural heritage"
+    ],
+    "coordinates": {
+     "lat": -29.4665,
+     "lng": 29.3939
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2013",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "World Heritage Site",
+      "from": "2000"
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Maloti-Drakensberg Park-113926.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Maloti-Drakensberg_Park-113926.jpg/960px-Maloti-Drakensberg_Park-113926.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Maloti-Drakensberg_Park-113926.jpg",
+     "credit": "Francesco Bandarin",
+     "licence": "CC BY-SA 3.0 igo",
+     "date": "2005-02-18",
+     "description": "Sehlabathebe National Park"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Maloti-Drakensberg Park",
+     "url": "https://en.wikipedia.org/wiki/Maloti-Drakensberg_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Maloti-Drakensberg Park is a World Heritage Site, established on 11 June 2001 by linking the Sehlabathebe National Park in the Kingdom of Lesotho and the uKhahlamba Drakensberg Park in KwaZulu-Natal, South Africa. The highest peak is Thaba Ntlenyana rising to 3,482 metres.\nProposed extensions to the main park include the Golden Gate Highlands National Park, Sterkfontein Dam Nature Reserve (Free State) and Royal Natal National Park (KwaZulu-Natal) in South Africa; and the Bokong Nature Reserve and Ts'ehlanyane National Park in Lesotho.\nThe park is situated in the Drakensberg Mountains which form the highest areas in the sub-region, and support montane and sub-alpine ecosystems. These ecosystems have significant plant and animal biodiversity, with unique habitats and high levels of endemism. The park is also home to a gallery of rock art, with hundreds of sites and thousands of images painted by the Bushmen (San people).\nThe Maloti-Drakensberg Transfrontier Conservation and Development Area was conceived as a Peace park, covering about 8 113 km2, consisting of 5 170 km2 (64%) in Lesotho and 2 943 km2 (36%) in KwaZulu-Natal.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Maloti-Drakensberg-oorgrenspark",
+     "url": "https://af.wikipedia.org/wiki/Maloti-Drakensberg-oorgrenspark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Maloti-Drakensbergpark is 'n oorgrenspark en 'n Wêrelderfenisgebied wat bestaan uit die uKhahlamba-Drakensberg Nasionale Park in Suid-Afrika en die Sehlathebe Nasionale Park in Lesotho en word gesamentlik deur die twee lande bestuur. Die park het uitsonderlike natuurskoon met basaltiese en sandsteen kranse, boë, grotte en pilare. Daar is 'n verskeidenheid van habitatte met 'n biodiversiteit wat endemiese plante en diere insluit, soos die baardaasvoël (Gypaetus barbatus) en die bedreigde kransaasvoël (Gyps coprotheres). Lesotho se Sehlabathebe Nasionale Park huisves ook die Maloti-rooivlerkie (Pseudobarbus quathlambae), ’n krities bedreigde visspesie wat slegs in hierdie park voorkom. Hierdie gebied het grotte en bakkranse met die grootste en mees gekonsentreerde versameling rotskuns in Afrika suid van die Sahara, met duisende beelde geskilder deur die San, wat vroeërjare hier gewoon het.",
+     "sections": {
+      "Geskiedenis": "Die park het op 11 Junie 2001 tot stand gekom deur die Sehlabathebe Nasionale Park in die Koninkryk van Lesotho en die uKhahlamba Drakensbergpark in KwaZulu-Natal, Suid-Afrika, te verbind. Die Drakensberge is die hoogste gebied in die substreek met berg- en sub-Alpynse ekosisteme. Die hoogste piek is Thabana Ntlenyana, wat 3 482 meter hoog is. \nDaar is in 2008 voorgestel dat die Golden Gate-hoogland- Nasionale Park, Sterkfonteindam Natuurreservaat en Royal Natal- Nasionale Park (KwaZulu-Natal) in Suid-Afrika; en die Bokong Natuurreservaat en Ts'ehlanyane Nasionale Park in Lesotho tot die Maloti-Drakensberg-oorgrenspark gevoeg word. \nDie Maloti-Drakensberg Oorgrensbewarings- en Ontwikkelingsgebied is as 'n Vredespark bedoel en beslaan ongeveer 8 113 km², waarvan 5 170 km² (64%) in Lesotho is en 2 943 km² (36%) in KwaZulu-Natal."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q2744060",
+   "spec_id": "Q2744060",
+   "name": "UKhahlamba-Drakensberg Park",
+   "name_af": "UKhahlamba-Drakensbergpark",
+   "type": "heritage",
+   "loc": {
+    "lng": 29.52,
+    "lat": -29.4
+   },
+   "atlas": {
+    "card_text": "The uKhahlamba-Drakensberg Park is a protected area in the KwaZulu-Natal province of South Africa, covering 2,428.13 km2 (938 sq mi), and is part of the Maloti-Drakensberg Park, a UNESCO World Heritage Site. The park includes Royal Natal National Park, a Provincial park, and covers part of the Drakensberg, an escarpment formation with the highest elevations in southern Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2744060",
+    "url": "https://www.wikidata.org/wiki/Q2744060",
+    "labels": {
+     "en": "UKhahlamba / Drakensberg Park",
+     "af": "natal dragensberg park"
+    },
+    "description": "part of a world heritage site in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "protected area"
+    ],
+    "coordinates": {
+     "lat": -29.4,
+     "lng": 29.52
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1993",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "Ramsar site",
+      "from": "1997-01-21"
+     },
+     {
+      "label": "part of UNESCO World Heritage Site",
+      "from": "2013"
+     }
+    ],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Drakensburgmountains.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Drakensburgmountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Drakensburgmountains.jpg",
+     "credit": "",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "UKhahlamba-Drakensberg Park",
+     "url": "https://en.wikipedia.org/wiki/UKhahlamba-Drakensberg_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The uKhahlamba-Drakensberg Park is a protected area in the KwaZulu-Natal province of South Africa, covering 2,428.13 km2 (938 sq mi), and is part of the Maloti-Drakensberg Park, a UNESCO World Heritage Site. The park includes Royal Natal National Park, a Provincial park, and covers part of the Drakensberg, an escarpment formation with the highest elevations in southern Africa.\nThe park and the adjoining Sehlabathebe National Park in the Kingdom of Lesotho are part of the Maloti-Drakensberg Park, which was first declared a World Heritage Site on 30 November 2000. It is described by UNESCO as having \"exceptional natural beauty in its soaring basaltic buttresses, incisive dramatic cutbacks, and golden sandstone ramparts... the site’s diversity of habitats protects a high level of endemic and globally threatened species, especially birds and plants... [and it] also contains many caves and rock-shelters with the largest and most concentrated group of paintings in Africa south of the Sahara\". The paintings mentioned are parietal art, some of which may date to 40,000 to 100,000 years ago. \nPlans to boost tourism in the area include a cable car project by the KZN Economic Development, Tourism, and Environmental Affairs Department.",
+     "sections": {}
+    },
+    "af": {
+     "title": "UKhahlamba-Drakensbergpark",
+     "url": "https://af.wikipedia.org/wiki/UKhahlamba-Drakensbergpark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die uKhahlamba-Drakensbergpark is in die Drakensberge op die grens tussen Suid-Afrika en Lesotho geleë.\nHierdie park van 242 800 ha sluit die Suid-Afrikaanse Royal Natal- Nasionale Park in en vorm saam met die Sehlabathebe Park in Lesotho die Maloti-Drakensberg-oorgrenspark.\nDit is in 'n uiters ruie en bergagtige gebied geleë en is een van die belangrikste bergopvangsgebiede in die land. Die drie grootse riviere van KwaZulu-Natal ontspring hier. Die hele vleiland is nog in sy oorspronklike staat. Verskeie inheemse en bedreigde plant- en dierspesies kom hier voor. 'n Aantal rotstekeninge uit prehistoriese tye is al hier waargeneem. In 1997 is die gebied tot Ramsar-vleiland en in 2000 tot wêrelderfenisgebied verklaar.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1453557",
+   "spec_id": "Q1453557",
+   "name": "Lake Sibaya",
+   "name_af": "Sibayameer",
+   "type": "heritage",
+   "loc": {
+    "lng": 32.69139,
+    "lat": -27.3525
+   },
+   "atlas": {
+    "card_text": "Lake Sibaya, also known as Lake Sibhayi, a freshwater lake in South Africa, with a surface area of 64 km2 (25 sq mi). The lake is also known as Sibaya or Sibhaya.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1453557",
+    "url": "https://www.wikidata.org/wiki/Q1453557",
+    "labels": {
+     "af": "Sibayameer",
+     "en": "Lake Sibhayi"
+    },
+    "description": "lake in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "lake",
+     "lagoon"
+    ],
+    "coordinates": {
+     "lat": -27.3525,
+     "lng": 32.691388888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "Ramsar site",
+      "from": "1991-06-28"
+     }
+    ],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Lake Sibhayi.PNG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lake_Sibhayi.PNG/960px-Lake_Sibhayi.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lake_Sibhayi.PNG",
+     "credit": "Nasa",
+     "licence": "Public domain",
+     "date": "2020-07-24",
+     "description": "Lake Sibhayi from spac"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lake Sibaya",
+     "url": "https://en.wikipedia.org/wiki/Lake_Sibaya",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lake Sibaya, also known as Lake Sibhayi, a freshwater lake in South Africa, with a surface area of 64 km2 (25 sq mi). The lake is also known as Sibaya or Sibhaya.\nThe lake is located in the Maputaland, or Umhlabuyalingana, area of KwaZulu-Natal, on the east coast of South Africa.\nIt is part of the Greater St. Lucia Wetland Park and is recognised under the Ramsar Convention as a \"Wetland of International Importance\" on 28 June 1991. In December 1999, the Greater St. Lucia Wetland Park was declared a UNESCO World Heritage Site, and it was renamed the iSimangaliso Wetland Park in 2009.\n279 bird species have been identified at Lake Sibaya.\nThe Mseleni Water Project and Mbazwana Water Supply Scheme both get their water from Lake Sibaya.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Sibayameer",
+     "url": "https://af.wikipedia.org/wiki/Sibayameer",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sibayameer is ongeveer 35 km suid van Kosibaai in KwaZulu-Natal, Suid-Afrika. Die meer is langs die Indiese Oseaan maar mond glad nie uit in die oseaan nie. Daar loop strome van die weste en noorde die meer in maar dit het geen sigbare uitgang nie. Die oostelike oewer is op een plek 'n sandduin wat net 800 m breed is. Die Zoeloenaam Tsibayi beskryf die meer perfek: 'n ingeslote plek met geen sigbare uitgang nie.\nDie totale oppervlak van die meer is 45 km² en die omtrek is 35 km. Die meer is op plekke 25 m diep. Behalwe vis is hier ook seekoeie en krokodille. Die Sibayi-dikkop is endemies aan die meer wat deel uitmaak van die kuswoud van Maputaland-ekostreek. Dit is in 1991 tot Ramsar-vleiland verklaar.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q385577",
+   "spec_id": "Q385577",
+   "name": "Afrikaans Language Monument",
+   "name_af": "Afrikaanse Taalmonument",
+   "type": "monument",
+   "loc": {
+    "lng": 18.9425,
+    "lat": -33.76556
+   },
+   "atlas": {
+    "card_text": "The Afrikaans Language Monument is located on a hill overlooking Paarl, Western Cape Province, South Africa. Officially opened on 10 October 1975, it commemorates the semicentenary of Afrikaans being declared an official language of South Africa separate from Dutch. In addition, it was erected on the 100th anniversary of the founding of Genootskap van Regte Afrikaners in Paarl, the organisation that helped strengthen Afrikaners' identity and pride in their language.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q385577",
+    "url": "https://www.wikidata.org/wiki/Q385577",
+    "labels": {
+     "en": "Afrikaans Language Monument",
+     "af": "Afrikaanse Taalmonument"
+    },
+    "description": "architectural structure",
+    "instance_of": [
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -33.76555556,
+     "lng": 18.9425
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1975",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Paarl"
+    ],
+    "picture_for_reference_only": {
+     "file": "Taalmonument 2.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Taalmonument_2.JPG/960px-Taalmonument_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taalmonument_2.JPG",
+     "credit": "C. Hill",
+     "licence": "CC BY 2.5",
+     "date": "2008-01-21",
+     "description": "Obelisks of the Afrikaans Language Monument, near Paarl, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Afrikaans Language Monument",
+     "url": "https://en.wikipedia.org/wiki/Afrikaans_Language_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Afrikaans Language Monument (Afrikaans: Afrikaanse Taalmonument) is located on a hill overlooking Paarl, Western Cape Province, South Africa. Officially opened on 10 October 1975, it commemorates the semicentenary of Afrikaans being declared an official language of South Africa separate from Dutch. In addition, it was erected on the 100th anniversary of the founding of Genootskap van Regte Afrikaners (the Society of Real Afrikaners) in Paarl, the organisation that helped strengthen Afrikaners' identity and pride in their language.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Afrikaanse Taalmonument",
+     "url": "https://af.wikipedia.org/wiki/Afrikaanse_Taalmonument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Afrikaanse Taalmonument is 'n monument wat aan die Afrikaanse taal gewy is. Hierdie monument is deur Jan van Wijk ontwerp en in 1975 onthul. Dit staan ook as die Tweede Taalmonument bekend.\nDie Eerste Taalmonument is opgerig te Burgersdorp in 1893. Die Tweede Taalmonument is gebou op 'n heuwel bokant die Paarl in die Wes-Kaapprovinsie in Suid-Afrika. Die monument is in 1975 voltooi om die halfeeu te gedenk van die amptelike erkenning van Afrikaans as 'n selfstandige taal afsonderlik van Nederlands. Die monument bestaan uit verskillende groter wordende strukture van 'n konvekse en konkawe aard, wat die invloede van verskillende ander tale en kulture, asook politieke ontwikkelings in Suid-Afrika, op Afrikaans simboliseer:\n\nWeste – die Europese invloede op die taal\nAfrika – Afrika-invloede op die taal\nBrug – Suidoos-Asiatiese invloede op die taal\nAfrikaans – die taal self\nRepubliek – uitgeroep in 1961\nDie Maleise taal en kultuur\nOp 'n groot inskripsie by die ingang, is twee sitate van vooraanstaande digters/skrywers in die Afrikaanse taal gebeitel:\n\nAfrikaans is die taal wat vir Wes-Europa en Afrika verbind... Dit vorm 'n brug tussen die groot helder Weste en die magiese Afrika... En wat daar groots aan hulle vereniging kan ontspruit – dit is miskien wat vir Afrikaans voorlê om te ontdek. Maar wat ons nooit moet vergeet nie, is dat hierdie verandering van land en landskap as't ware aan die nuwe wordende taal geslyp, geknee, gebrei het... En so het Afrikaans in staat geword o",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q211497",
+   "spec_id": "Q211497",
+   "name": "National Library of South Africa",
+   "name_af": "Nasionale Biblioteek van Suid-Afrika",
+   "type": "heritage",
+   "loc": {
+    "lng": 18.4187,
+    "lat": -33.9253
+   },
+   "atlas": {
+    "card_text": "The National Library of South Africa (NLSA) is the agency of the government of South Africa which maintains a national library of all published materials relating to the country.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q211497",
+    "url": "https://www.wikidata.org/wiki/Q211497",
+    "labels": {
+     "en": "National Library of South Africa",
+     "af": "Nasionale Biblioteek van Suid-Afrika"
+    },
+    "description": "South African government agency",
+    "instance_of": [
+     "national library"
+    ],
+    "coordinates": {
+     "lat": -33.9253,
+     "lng": 18.4187
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1998-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1974-10-25"
+     }
+    ],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "National Library of South Africa, 1900.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/National_Library_of_South_Africa%2C_1900.jpg/960px-National_Library_of_South_Africa%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:National_Library_of_South_Africa,_1900.jpg",
+     "credit": "Unknown photographer",
+     "licence": "Public domain",
+     "date": "1900",
+     "description": "South African Library, Capetown, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "National Library of South Africa",
+     "url": "https://en.wikipedia.org/wiki/National_Library_of_South_Africa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The National Library of South Africa (NLSA) is the agency of the government of South Africa which maintains a national library of all published materials relating to the country.",
+     "sections": {
+      "History": "In 1818, Lord Charles Somerset, the Cape Colony's first civil Governor, issued a proclamation to control the wine trade, imposing a tax on wine brought into Cape Town for sale. The net proceeds would be used to form a Public Library which should \"lay the foundation of a system, which shall place the means of knowledge within reach of the youth of this remote corner of the Globe,\" (presuming a globe hath corners) \"and bring within their reach what the most eloquent of ancient writers has considered to be one of the first blessings of life, 'Home Education'.\" Since that time, South Africa's library development was bifurcated although the library in Cape Town was the original establishment. The most likely model for Cape Town's \"Public Library\" was the London Institution (established in 1805 in the style of an Athenaeum).\nThe Library's first significant acquisition was the collection of Joachim Nikolaus von Dessin, who bequeathed his books to the Dutch Reformed Church in 1761 to serve as the foundation of a public library. In 1820 the board of trustees decided to donate the Dessinian Collection to the new library. Other notable donations followed over the years, among others Sir George Grey who when he left South Africa in 1861 presented the Library with his remarkable personal collection of medieval and Renaissance manuscripts and rare books. In 1873 the South African Public Library became a legal deposit library for the Cape Colony, and from 1916 it received all printed items published throughout the country. The Library continued as a legal deposit library until 1954, when this function was taken over by the City of Cape Town. From then on it began to develop its unique character as a national reference library devoted to research based on its extensive stock, with a concurrent name change in 1967 to the South African Library.\nDiplomat Edmund Roberts visited the library, then called the South African Library around 1833 and described it as \"once the pride and boast of the colony.\" He noted that the library had approximately 10,000 volumes and called it a \"highly creditable place.\""
+     }
+    },
+    "af": {
+     "title": "Nasionale Biblioteek van Suid-Afrika",
+     "url": "https://af.wikipedia.org/wiki/Nasionale_Biblioteek_van_Suid-Afrika",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Nasionale Biblioteek van Suid-Afrika is die agentskap van die Suid-Afrikaanse regering wat die nasionale biblioteek onderhou met alle gepubliseerde materiaal oor die land.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7225734",
+   "spec_id": "Q7225734",
+   "name": "Pollsmoor Prison",
+   "name_af": "Pollsmoor-gevangenis",
+   "type": "prison",
+   "loc": {
+    "lng": 18.43222,
+    "lat": -34.06861
+   },
+   "atlas": {
+    "card_text": "Pollsmoor Prison, officially known as Pollsmoor Maximum Security Prison, is located in the Cape Town suburb of Tokai in South Africa. Pollsmoor is a maximum security penal facility that continues to hold some of South Africa's most dangerous criminals. Although the prison was designed with a maximum capacity of 4,336 offenders attended by a staff of 1,278, the current inmate population is over 7,000.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7225734",
+    "url": "https://www.wikidata.org/wiki/Q7225734",
+    "labels": {
+     "en": "Pollsmoor prison",
+     "af": "Pollsmoor-gevangenis"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -34.06861111,
+     "lng": 18.43222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1964-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pollsmoor Prison",
+     "url": "https://en.wikipedia.org/wiki/Pollsmoor_Prison",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pollsmoor Prison, officially known as Pollsmoor Maximum Security Prison, is located in the Cape Town suburb of Tokai in South Africa. Pollsmoor is a maximum security penal facility that continues to hold some of South Africa's most dangerous criminals. Although the prison was designed with a maximum capacity of 4,336 offenders attended by a staff of 1,278, the current inmate population is over 7,000 (a figure which fluctuates daily).",
+     "sections": {}
+    },
+    "af": {
+     "title": "Pollsmoor-gevangenis",
+     "url": "https://af.wikipedia.org/wiki/Pollsmoor-gevangenis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pollsmoor-gevangenis is 'n tronk in Tokai, 'n woonbuurt van Kaapstad, Suid-Afrika. Dit word deur die Suid-Afrikaanse Departement van Korrektiewe Dienste bestuur. \nPollsmoor is 'n maksimum-sekuriteitstronk waaruit gevangenis weinig kans het om te ontsnap. Van Suid-Afrika se gevaarlikste misdadigers word hier aangehou. Die gevangenis het 1 278 personeellede en kan 4 336 aangehoudendes akkommodeer. Hoewel die aantal gevangenes daagliks wissel, huisves die tronk tans meer as 7 000.\nNelson Mandela was die bekendste gevangene wat hier aangehou is. Marlene Lehnberg, die sogenaamde Skêrmoordenares, het haar vonnis hier uitgedien, maar is in 1986 op parool vrygelaat. Walter Sisulu en Ahmed Kathrada, albei anti-apartheid-aktiviste, was hier opgesluit. Allan Boesak het sy tronkstraf hier uitgedien nadat hy in 2000 aan bedrog skuldig bevind is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3429602",
+   "spec_id": "Q3429602",
+   "name": "Rhodes Memorial",
+   "name_af": "Rhodes-gedenkteken",
+   "type": "monument",
+   "loc": {
+    "lng": 18.45908,
+    "lat": -33.95236
+   },
+   "atlas": {
+    "card_text": "The Rhodes Memorial is a large monument in the style of an ancient Greek temple on Devil's Peak in Cape Town, South Africa, situated close to Table Mountain. It is a memorial to the English-born South African politician Cecil John Rhodes. Designed by architect Herbert Baker, it was finished in 1912.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3429602",
+    "url": "https://www.wikidata.org/wiki/Q3429602",
+    "labels": {
+     "en": "Rhodes Memorial",
+     "af": "Rhodes-gedenkteken"
+    },
+    "description": "memorial to English-born, South African politician Cecil John Rhodes",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -33.95236111111111,
+     "lng": 18.459083333333332
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Herbert Baker"
+    ],
+    "commemorates": [],
+    "inception": "1912-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Rhodes memorial.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Rhodes_memorial.jpg/960px-Rhodes_memorial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rhodes_memorial.jpg",
+     "credit": "Glassbottle at English Wikipedia",
+     "licence": "Public domain",
+     "date": "28 February 2006 (original upload date)",
+     "description": "Rhodes Memorial, Cape Town, South Africa. Picture taken by me, Don Bayley, on 28 November 2005. Donated to public domain."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rhodes Memorial",
+     "url": "https://en.wikipedia.org/wiki/Rhodes_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Rhodes Memorial is a large monument in the style of an ancient Greek temple on Devil's Peak in Cape Town, South Africa, situated close to Table Mountain. It is a memorial to the English-born South African politician Cecil John Rhodes (1853 – 1902). Designed by architect Herbert Baker, it was finished in 1912. \nRhodes was a mining magnate, founder of the monopolistic De Beers diamond company, influential politician and later prime minister (1890 to 1896) of the British Cape Colony, today a part of the state of South Africa. He had an important and undisputedly partly questionable role in the British imperial policies towards whole southern Africa at the end of the 19th century, a period of colonialism called the Scramble for Africa. Therefore, the existence of the extensive monument has been subject to controversy in present-day South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Rhodes-gedenkteken",
+     "url": "https://af.wikipedia.org/wiki/Rhodes-gedenkteken",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Rhodes-gedenkteken in Kaapstad herdenk die Britse imperialis en Suider-Afrikaanse sakeman en politikus Cecil John Rhodes.\nDit lê baie opvallend aan die voet van Duiwelspiek, in die Groote Schuur-landgoed in Rondebosch en langs die Upper Campus van die Universiteit van Kaapstad. Teenswoordig is dit deel van die Tafelberg Nasionale Park. Die De Waalrylaan, die M3, loop langs die monument verby. Op die besondere prominente ligging is besluit is deur sir Herbert Baker en sir Rudyard Kipling. Dit het 'n noordoostelike uitsig oor die stad en op 'n helder dag kan tot die Helderberg en die Hottentots-Hollandberge gesien word.\nDie doel van die ontwerp deur Francis Edward Masey en sir Herbert Baker was dat die monument Rhodes se ambisie, rustelose energie en dinamiese krag moes uitbeeld en dat die monument soos 'n Griekse tempel sal lyk. Onder op die halfsirkelvormige terras staan 'n brons ruiterstandbeeld genaamd Physical energy deur die beeldhouer George Frederic Watts. Nege-en-veertig trappe (een vir elke jaar van Rhodes se lewe) lei na die rostrum. Langs die trappe is granietmure met op elke muur vier leeus in brons wat oor die stad uitkyk deur John Macallen Swan. Die U-vormige monument bestaan uit Doriese suile met 'n borsbeeld van Rhodes, ook deur J.M. Swan. In die breedte bo die pilare staan geskryf: \"To the spirit and life work of Cecil John Rhodes who loved and served South Africa 1853–1902\". Uitgekerf in die klip onder die borsbeeld is die bewoording \"The immense and broo",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q390505",
+   "spec_id": "Q390505",
+   "name": "Boschendal",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 18.97583,
+    "lat": -33.87417
+   },
+   "atlas": {
+    "card_text": "Boschendal is one of the oldest wine estates in South Africa and is located between Franschhoek and Stellenbosch in South Africa's Western Cape.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q390505",
+    "url": "https://www.wikidata.org/wiki/Q390505",
+    "labels": {
+     "en": "Boschendal",
+     "af": "Boschendal"
+    },
+    "description": "wine estate in South Africa",
+    "instance_of": [
+     "vineyard"
+    ],
+    "coordinates": {
+     "lat": -33.87416667,
+     "lng": 18.97583333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1976-05-11"
+     },
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2009-02-13"
+     }
+    ],
+    "located_in": [
+     "Stellenbosch",
+     "Franschhoek"
+    ],
+    "picture_for_reference_only": {
+     "file": "Boschendal voorzijde.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Boschendal_voorzijde.JPG/960px-Boschendal_voorzijde.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Boschendal_voorzijde.JPG",
+     "credit": "Vincent Steenberg at Dutch Wikipedia\n\n(Original text: Vincent Steenberg)",
+     "licence": "CC BY-SA 2.5",
+     "date": "13 December 2007 (original upload date)\n",
+     "description": "Vooraanzicht Huis Boschendal, Franschhoek, Zuid-Afrika."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Boschendal",
+     "url": "https://en.wikipedia.org/wiki/Boschendal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Boschendal (Dutch: bush and dale) is one of the oldest wine estates in South Africa and is located between Franschhoek and Stellenbosch in South Africa's Western Cape.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Boschendal",
+     "url": "https://af.wikipedia.org/wiki/Boschendal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Boschendal is wynplaas met ‘n museum en restaurant, in die Groot-Drakenstein gebied in Suid-Afrika. Dit is van besondere kultuur-historiese belang.",
+     "sections": {
+      "Geskiedenis": "Die plaas Bossendaal is oorspronklik deur die VOC in 1685 aan die Hugenoot Jean le Long toegeken. Hy plant die eerste wingerd aan. Sedert 1717 is dit die eiendom en tuiste van Jacques de Villiers en sy vrou Marguerite Gardiol. Hul kleinseun Paul het die bestaande herehuis in 1812 gebou en die plaas het tot 1879 in die besit van die familie gebly. Daarna was dit agtereenvolgens die eiendom van C.J. Rhodes, die firma Rhodes-vrugteplase (RFF) en die Anglo American-korporasie."
+     }
+    }
+   }
+  }
+ ]
+}

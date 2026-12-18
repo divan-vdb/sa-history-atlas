@@ -1,0 +1,2262 @@
+{
+ "batch": "models-006",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:light-deal-light",
+   "spec_id": "light-deal-light",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-the-hill-donkin-reserve",
+   "spec_id": "light-the-hill-donkin-reserve",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-south-sand-bluff",
+   "spec_id": "light-south-sand-bluff",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-groenriviermond",
+   "spec_id": "light-groenriviermond",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-port-nolloth",
+   "spec_id": "light-port-nolloth",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-cape-vidal",
+   "spec_id": "light-cape-vidal",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-cooper-light",
+   "spec_id": "light-cooper-light",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-jesser-point",
+   "spec_id": "light-jesser-point",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-cape-seal",
+   "spec_id": "light-cape-seal",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:light-simon-s-town-dockyard",
+   "spec_id": "light-simon-s-town-dockyard",
+   "error": "not found in the atlas"
+  },
+  {
+   "key": "poi:Q11145519",
+   "spec_id": "Q11145519",
+   "name": "Groote Kerk, Graaff-Reinet",
+   "name_af": "NG gemeente Graaff-Reinet",
+   "type": "religious",
+   "loc": {
+    "lng": 24.535,
+    "lat": -32.24974
+   },
+   "atlas": {
+    "card_text": "The Groote Kerk is a Dutch Reformed church in Graaff-Reinet, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q11145519",
+    "url": "https://www.wikidata.org/wiki/Q11145519",
+    "labels": {
+     "af": "NG gemeente Graaff-Reinet",
+     "en": "Groote Kerk, Graaff-Reinet"
+    },
+    "description": "church in Graaff-Reinet, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -32.249738888889,
+     "lng": 24.535002777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Camdeboo Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dutch Reformed Church Graaff Reinet-003.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dutch_Reformed_Church_Graaff_Reinet-003.jpg/960px-Dutch_Reformed_Church_Graaff_Reinet-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dutch_Reformed_Church_Graaff_Reinet-003.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-03-26",
+     "description": "Dutch Reformed Church in Graaff Reinet"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Groote Kerk, Graaff-Reinet",
+     "url": "https://en.wikipedia.org/wiki/Groote_Kerk%2C_Graaff-Reinet",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Groote Kerk (Afrikaans and Dutch for \"Great Church\") is a Dutch Reformed church in Graaff-Reinet, South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "NG gemeente Graaff-Reinet",
+     "url": "https://af.wikipedia.org/wiki/NG_gemeente_Graaff-Reinet",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die NG gemeente Graaff-Reinet, vroeër bekend as die NG Grootkerk, is op 11 November 1792 gestig as sesde gemeente van die Nederduitse Gereformeerde Kerk aan die Kaap en is vandag die oudste gemeente in die Sinode van Oos-Kaapland asook die provinsie Oos-Kaap. In 2016 het die gemeente 835 belydende en 218 dooplidmate gehad. Op 1 Januarie 2018 het die eenwording van Nuwekerk en NG Grootkerk 'n werklikheid geword. Cradock met sy drie gemeentes is nou die enigste dorp op die Oos-Kaapse platteland met meer as een NG gemeente.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q14320138",
+   "spec_id": "Q14320138",
+   "name": "Satyagraha House",
+   "name_af": "Satyagraha Huis",
+   "type": "museum",
+   "loc": {
+    "lng": 28.08364,
+    "lat": -26.1555
+   },
+   "atlas": {
+    "card_text": "Satyagraha House, commonly known as Gandhi House, is a museum and guest house located in Johannesburg. The house belonged to Mahatma Gandhi: he lived and worked there between 1908 and 1909. It is registered as part of Johannesburg's historical heritage. Satyagraha means insistence on truth. The house was designed by the architect Hermann Kallenbach for Gandhi and himself.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q14320138",
+    "url": "https://www.wikidata.org/wiki/Q14320138",
+    "labels": {
+     "en": "Satyagraha House",
+     "af": "Satyagraha Huis"
+    },
+    "description": "historical house in Johannesburg - previous residence of Mahatma Gandhi",
+    "instance_of": [
+     "museum",
+     "guest house"
+    ],
+    "coordinates": {
+     "lat": -26.155500930272,
+     "lng": 28.083643609445
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Hermann Kallenbach"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Satyagraha House 4.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Satyagraha_House_4.jpg/960px-Satyagraha_House_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Satyagraha_House_4.jpg",
+     "credit": "James Ball",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-10-08 14:06:53",
+     "description": "Originally known as the The Kraal, this home was built by the architect Herman Kallenbach. From 1908-1909, Kallenbach lived here with his friend, Mohandas Ghandi."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Satyagraha House",
+     "url": "https://en.wikipedia.org/wiki/Satyagraha_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Satyagraha House, commonly known as Gandhi House, is a museum and guest house located in Johannesburg. The house belonged to Mahatma Gandhi: he lived and worked there between 1908 and 1909. It is registered as part of Johannesburg's historical heritage. Satyagraha means insistence on truth. The house was designed by the architect Hermann Kallenbach for Gandhi and himself.",
+     "sections": {
+      "History": "Gandhi spent 21 years in South Africa, from 1893 until 1914, although he made visits to India and the UK during that time. It is said that Gandhi first learnt about racial discrimination when he was arrested at Pietermaritzburg railway station for travelling in a whites only wagon.\nIn 1904, Gandhi met Hermann Kallenbach, a Lithuanian-Jewish architect who had arrived in the country in 1896. In 1907, Kallenbach designed a house that was based on the shape of two local huts (rondavels) but made with European building methods. It was named the Kraal (barn in Afrikaans). \nThe house had stables and a tennis court, but both of them led a life of meditation and chastity. Gandhi slept in an attic room which he entered via a ladder, but he and Kallenbach shared the same kitchen and entertained their guests in the living room. The houses did not have connecting doors, and it was necessary to leave one house in order to enter the other. Kallenbach's life was transformed by their life together and the money that he spent on himself was cut to a tenth of its initial figure. They left in 1909, and the house had several owners before being bought in 2009 by the French travel company Voyageurs du Monde to the chagrin of the Government of India who wanted to acquire it as an Indian national monument. The French company had it restored and opened it to the public as a museum and guest house in 2011.\nThe museum is managed by Lauren Segal, who also manages other museums, including the Apartheid Museum. Satyagraha means \"truth force\", a reference to the concept of non-violent resistance developed by Gandhi when he lived in South Africa.\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Satyagraha Huis",
+     "url": "https://af.wikipedia.org/wiki/Satyagraha_Huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Satyagraha Huis, algemeen bekend as die Gandhi Huis, is 'n museum en gastehuis in Johannesburg. Die huis, waar hy tussen 1908 en 1909 gewoon het, het aan Mahatma Gandhi behoort. Dit word beskou as deel van Johannesburg se kultuurhistoriese erfenis. Satyagraha beteken \"volhouding by die waarheid\". Die huis is deur argitek Hermann Kallenbach vir homself en Gandhi ontwerp.",
+     "sections": {
+      "Geskiedenis": "Gandhi het 21 jaar in Suid-Afrika gewoon – van 1893 tot 1914, en het daartydens Indië en Groot-Brittanje besoek. Gandhi het volgens seker bronne die eerste keer bewus geword van rasse-diskriminasie in Suid-Afrika toe hy by Pietermaritzburg se spoorwegstasie gearresteer is omdat hy in 'n treinwa gery het wat vir blankes gereserveer was.\nIn 1904 het Gandhi Hermann Kallenbach, 'n Duitse Joodse argitek, ontmoet, wat in 1896 in die land aangekom het. In 1907 het Kallenbach 'n huis ontwerp, op twee plaaslike rondawels gebaseer, maar gebou volgens Europese boumetodes. Dit word die Kraal genoem.\nDie huis het stalle en 'n tennisbaan gehad, maar Gandhi en Kallenbach het 'n lewe van meditasie en onthouding gelei. Gandhi het in 'n solderkamer gebly, wat hy met 'n leer bereik het, maar hy en Kallenbach het 'n kombuis gedeel en hulle gaste in die woonkamer onthaal. Die huise het nie deure tussen hulle gehad nie, sodat dit nodig was om een huis te verlaat om die ander binne te gaan. Kallenbach se lewe is ingrypend verander deur die tyd wat hulle saam deurgebring het, en hy het sy persoonlike uitgawes gesny tot 'n tiende van wat dit was. Nadat hulle die huis in 1909 verlaat het, het dit verskeie eienaars gehad voordat dit in 2009 deur die Franse reismaatskappy Voyageurs du Monde bekom is, ten spyte van die feit dat die Indiese regering dit wou koop om dit as 'n Indiese nasionale monument te bedryf. Die Franse maatskappy het dit gerestoureer, en dit in 2011 as 'n gastehuis aan die publiek oopgestel.\nDie museum word deur Lauren Segal bedryf; sy bestuur ook ander museums, insluitende die Apartheidsmuseum."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1167179",
+   "spec_id": "Q1167179",
+   "name": "Malapa Fossil Site, Cradle of Humankind",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.80132,
+    "lat": -25.89515
+   },
+   "atlas": {
+    "card_text": "Malapa is a fossil-bearing cave located about 15 kilometres (9.3 mi) northeast of the well known South African hominid-bearing sites of Sterkfontein and Swartkrans and about 45 kilometres (28 mi) north-northwest of Johannesburg, South Africa. It is situated within the Cradle of Humankind World Heritage Site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1167179",
+    "url": "https://www.wikidata.org/wiki/Q1167179",
+    "labels": {
+     "en": "Malapa Fossil Site, Cradle of Humankind"
+    },
+    "description": "cave",
+    "instance_of": [
+     "cave",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -25.895147,
+     "lng": 27.801324
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "1442",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Malapa fossil site, August 2011 site of discovery of Australopithecus sediba - view North.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Malapa_fossil_site%2C_August_2011_site_of_discovery_of_Australopithecus_sediba_-_view_North.jpg/960px-Malapa_fossil_site%2C_August_2011_site_of_discovery_of_Australopithecus_sediba_-_view_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Malapa_fossil_site,_August_2011_site_of_discovery_of_Australopithecus_sediba_-_view_North.jpg",
+     "credit": "Profberger",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-07-15",
+     "description": "The Malapa site, August 2011 site of discovery of australopithecus sediba. Photo by Lee R. Berger"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Malapa Fossil Site, Cradle of Humankind",
+     "url": "https://en.wikipedia.org/wiki/Malapa_Fossil_Site%2C_Cradle_of_Humankind",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Malapa is a fossil-bearing cave located about 15 kilometres (9.3 mi) northeast of the well known South African hominid-bearing sites of Sterkfontein and Swartkrans and about 45 kilometres (28 mi) north-northwest of Johannesburg, South Africa. It is situated within the Cradle of Humankind World Heritage Site.",
+     "sections": {
+      "History of investigations": "In March 2008, Lee Berger of the University of the Witwatersrand, South Africa, undertook an exploration project in the Cradle of Humankind World Heritage site outside of Johannesburg, in order to map the known caves identified by him and his colleagues over the past several decades, and to place known fossil sites onto Google Earth so that information could be shared with colleagues. The area is important as nearly a third of the entire evidence for human origins in Africa comes from just a few sites in this region, and the region is arguably one of the most explored areas in Africa for evidence of human origins, having been investigated continuously since the first discoveries were made there in 1935.\nAt the beginning of this project, there were approximately 130 known cave sites in the region and around twenty fossil deposits. By July 2008, the pattern of cave distribution seen on Google Earth by Berger as well as the recognition of what these deposits looked like from satellites and significant amounts of searching on the ground had led Berger to discover almost 500 caves that scientists had not plotted or identified previously. Included in this were more than 25 fossil sites that had been unknown to science, all in probably the most explored region in Africa. Berger brought in geologist Paul Dirks, at that time Head of the School of GeoSciences at the University of the Witwatersrand, to lead the geological aspects of this exploratory project.\nIn late July 2008, Berger noted in Google Earth a series of caves running along a fault that pointed to a blank area in the region, an area that appeared to have clusters of trees that typically marked cave deposits. On 1 August he dropped off Dirks to map the recognized cave system and proceeded into the uninvestigated area with his dog Tau, a Rhodesian Ridgeback who accompanied him on almost all his explorations. Almost immediately he discovered a rich fossil site that was unknown to science, in the vicinity of more than three dozen caves that had been apparently unrecognized by previous researchers.\n\nOn 15 August, Berger returned to the site with his post-doctoral student, Dr. Job Kibii, and Berger's 9-year-old son Matthew. Within minutes, Matthew Berger had discovered the first remains of early human ancestors - a clavicle, or collar bone.  On the opposite side of the block, Berger quickly discovered a jawbone with a canine tooth of a hominid. The find was later identified as part of a partial skeleton of a juvenile hominid, around 9 – 13 years of age.\nOn 4 September 2008, Berger returned to the site with more than a dozen colleagues, where Berger discovered a second partial skeleton of an adult female."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q617810",
+   "spec_id": "Q617810",
+   "name": "Apartheid Museum",
+   "name_af": "Apartheidsmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.00889,
+    "lat": -26.23806
+   },
+   "atlas": {
+    "card_text": "The Apartheid Museum is a museum illustrating apartheid and the 20th-century history of South Africa. The museum, part of the Gold Reef City complex located in the south of Johannesburg, was opened in November 2001. It was established by an independent non-profit organisation, Akani Egoli, and built as an offshoot of the development of the Gold Reef City Casino.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q617810",
+    "url": "https://www.wikidata.org/wiki/Q617810",
+    "labels": {
+     "en": "Apartheid Museum",
+     "af": "Apartheidsmuseum"
+    },
+    "description": "Museum on the history of Apartheid in South Africa",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -26.23805556,
+     "lng": 28.00888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2001-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "South Africa-Johannesburg-Apartheid Museum001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/South_Africa-Johannesburg-Apartheid_Museum001.jpg/960px-South_Africa-Johannesburg-Apartheid_Museum001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_Africa-Johannesburg-Apartheid_Museum001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-05-31",
+     "description": "Apartheid Museum"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Apartheid Museum",
+     "url": "https://en.wikipedia.org/wiki/Apartheid_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Apartheid Museum is a museum illustrating apartheid and the 20th-century history of South Africa. The museum, part of the Gold Reef City complex located in the south of Johannesburg, was opened in November 2001. It was established by an independent non-profit organisation, Akani Egoli, and built as an offshoot of the development of the Gold Reef City Casino.\nAt least five times a year, events are held at the museum to celebrate the end of apartheid and the start of multiracial democracy for the people of South Africa.\nOn entry, visitors are randomly classified as either \"white\" or \"non-white\", and are directed \"to enter the museum through the designated entrance\".",
+     "sections": {}
+    },
+    "af": {
+     "title": "Apartheidsmuseum",
+     "url": "https://af.wikipedia.org/wiki/Apartheidsmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Apartheidsmuseum is 'n museumkompleks in Johannesburg wat aan die uitbeelding van apartheid en die 20ste-eeuse geskiedenis van Suid-Afrika gewy is. Dit is opgerig as deel van Akani eGoli se bod om die Gold Reef City-casino te bou en is deur die argiteksfirmas GAPP en BannieBritz ontwerp. Die museum is in November 2001 geopen.\nNá 1994 is dobbelary in Suid-Afrika gewettig en het die regering 'n dobbelraad daargestel om casino's te lisensieer. Ontwikkelaars is verplig om aan te dui hoe hul voornemende casino toeriste sal lok en die skepping van werkgeleenthede sal stimuleer.\n'n Konsortium genaamd Akani eGoli het 'n bod ingesit om die Gold Reef City-casino met 'n aanliggende museum-kompleks, genaamd Vryheidspark (Engels: Freedom Park), op te rig. Die bod was suksesvol en ruimte vir die museum is langs die casino geskep. Die naam Vryheidspark is later na \"Die Apartheidsmuseum by Vryheidspark\" verander, wat tot omstredenheid en regstappe gelei het.\nDie boukoste van die Apartheidsmuseum het sowat R80 miljoen beloop en is deur Akani eGoli betaal. Die museum is as 'n artikel 21-maatskappy geregistreer, wat beteken dat dit as 'n nie-winsgewende organisasie bedryf word en 'n onafhanklike raad van trustees het.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2583379",
+   "spec_id": "Q2583379",
+   "name": "Ditsong National Museum of Natural History",
+   "name_af": "Ditsong Nasionale Natuurhistoriese Museum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.19,
+    "lat": -25.75
+   },
+   "atlas": {
+    "card_text": "The Ditsong National Museum of Natural History, formerly the Transvaal Museum, is a natural history museum situated in Pretoria, South Africa. It is located on Paul Kruger Street, between Visagie and Minnaar Streets, opposite the Pretoria City Hall. The museum was established in 1895 by the former South African Republic, also known as the Transvaal. In 2010 it was one of the founding museums of Ditsong Museums of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2583379",
+    "url": "https://www.wikidata.org/wiki/Q2583379",
+    "labels": {
+     "en": "Ditsong National Museum of Natural History",
+     "af": "Ditsong Nasionale Natuurhistoriese Museum"
+    },
+    "description": "museum in Pretoria, South Africa",
+    "instance_of": [
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -25.75,
+     "lng": 28.19
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1892",
+    "opened": "1892",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Transvaal Museum.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Transvaal_Museum.jpg/960px-Transvaal_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Transvaal_Museum.jpg",
+     "credit": "Luckymelon",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-10",
+     "description": "Transvaal Museum"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ditsong National Museum of Natural History",
+     "url": "https://en.wikipedia.org/wiki/Ditsong_National_Museum_of_Natural_History",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Ditsong National Museum of Natural History, formerly the Transvaal Museum, is a natural history museum situated in Pretoria, South Africa. It is located on Paul Kruger Street, between Visagie and Minnaar Streets, opposite the Pretoria City Hall. The museum was established in 1895 by the former South African Republic, also known as the Transvaal. In 2010 it was one of the founding museums of Ditsong Museums of South Africa.",
+     "sections": {
+      "History": "It was founded as the Staatsmuseum (Afrikaans for \"State Museum\") of the ZAR on 1 December 1892, and J. W. B. Gunning was appointed as its first director. For the first two years after it was founded, the museum was located in the Ou Raadsaal parliament building.\nThe Transvaal Museum was amalgamated with the Pretoria-based National Cultural History Museum (also called the African Window) and the South African National Museum of Military History (situated in Johannesburg) on 1 April 1999 to form the Northern Flagship Institution. The NFI was officially renamed Ditsong Museums of South Africa in April 2010. The Transvaal Museum was renamed Ditsong National Museum of Natural History on the same date. Ditsong is managed by a chief executive officer and a board, which replaced the three separate previous museum boards."
+     }
+    },
+    "af": {
+     "title": "Ditsong Nasionale Natuurhistoriese Museum",
+     "url": "https://af.wikipedia.org/wiki/Ditsong_Nasionale_Natuurhistoriese_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Ditsong Nasionale Natuurhistoriese Museum, in Paul Krugerstraat, Pretoria, was voorheen bekend as die Transvaal Museum.\nDie museum is gestig as die Staatsmuseum van die ZAR op 1 Desember 1892 en is sedertdien die bewaarder en dokumentasiesentrum van Suid-Afrika se natuurlike erfenis. Die museum is die enigste natuurhistoriese museum in Gauteng en een van die grootste in Suid-Afrika.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1529117",
+   "spec_id": "Q1529117",
+   "name": "Gladysvale Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.75,
+    "lat": -25.9
+   },
+   "atlas": {
+    "card_text": "Gladysvale Cave is a fossil-bearing breccia filled cave located about 13 kilometres (8.1 mi) northeast of the well-known South African hominid-bearing sites of Sterkfontein and Swartkrans and about 45 kilometres (28 mi) north-northwest of Johannesburg, South Africa. It is situated within the Cradle of Humankind World Heritage Site and is itself a South African National Heritage Site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1529117",
+    "url": "https://www.wikidata.org/wiki/Q1529117",
+    "labels": {
+     "en": "Gladysvale Cave"
+    },
+    "description": "protected area",
+    "instance_of": [
+     "protected area",
+     "archaeological site",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -25.9,
+     "lng": 27.75
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Gladysvale1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gladysvale1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Gladysvale1.jpg",
+     "credit": "Profberger",
+     "licence": "CC BY-SA 3.0",
+     "date": "2 July 2007 (original upload date)",
+     "description": "Field School Students Excavating at Gladysvale cave External Deposits"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gladysvale Cave",
+     "url": "https://en.wikipedia.org/wiki/Gladysvale_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Gladysvale Cave is a fossil-bearing breccia filled cave located about 13 kilometres (8.1 mi) northeast of the well-known South African hominid-bearing sites of Sterkfontein and Swartkrans and about 45 kilometres (28 mi) north-northwest of Johannesburg, South Africa. It is situated within the Cradle of Humankind World Heritage Site and is itself a South African National Heritage Site.",
+     "sections": {
+      "History of investigations": "Gladysvale is the first cave that Robert Broom visited in the Transvaal in his mid-1930s search for a hominid-bearing cave nearer to Johannesburg than Taung. He visited Gladysvale after a butterfly collector from the Transvaal Museum reported a \"human mandible\" in the wall of the cave. When Broom arrived at the cave the mandible was gone. Sterkfontein soon lured Broom away from the site. In 1946 Phillip Tobias led a student expedition to the site where a fine baboon fossil was recovered. In 1948 Frank Peabody of the Camp-Peabody expedition from the United States spent several weeks at Gladysvale but failed to find any hominid remains. The site was lost from scientific memory until it was re-opened by Lee Berger and Andre Keyser in 1991. Within a few weeks of excavation the first hominid remains were discovered – two teeth of Australopithecus africanus. This discovery made Gladysvale the first new early hominid site to be discovered in South Africa since 1948 (when the last site – Swartkrans – was discovered by Robert Broom).\nSince the discovery of these teeth more than a quarter of a million fossils have been recovered from Gladysvale during excavations conducted by joint teams from the University of the Witwatersrand, the University of Zurich and Duke University."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q10956303",
+   "spec_id": "Q10956303",
+   "name": "Freedom Park (South Africa)",
+   "name_af": "Vryheidspark",
+   "type": "museum",
+   "loc": {
+    "lng": 28.1888,
+    "lat": -25.767
+   },
+   "atlas": {
+    "card_text": "Freedom Park is a park situated on Salvokop in Pretoria. It includes a memorial with a list of the names of those killed in the South African Wars, World War I, World War II as well as during the apartheid era.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q10956303",
+    "url": "https://www.wikidata.org/wiki/Q10956303",
+    "labels": {
+     "en": "Freedom Park",
+     "af": "Vryheidspark"
+    },
+    "description": "museum in Pretoria, South Africa",
+    "instance_of": [
+     "history museum",
+     "military museum"
+    ],
+    "coordinates": {
+     "lat": -25.767,
+     "lng": 28.1888
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2004",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Freedom Park-333.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Freedom_Park-333.jpg/960px-Freedom_Park-333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Freedom_Park-333.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-05-24 15:54:13",
+     "description": "Freedom Park, Salvokop, Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Freedom Park (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/Freedom_Park_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Freedom Park is a park situated on Salvokop in Pretoria. It includes a memorial with a list of the names of those killed in the South African Wars, World War I, World War II as well as during the apartheid era.\n\n  \nIn March 2009, twenty-four deceased liberation struggle heroes were proposed for inclusion on the memorial. Some of the national leaders chosen include Steve Biko, Oliver Tambo, Helen Joseph, Chris Hani, Albert Lutuli, and Bram Fischer. International and continental leaders were also among those considered for their contribution to the liberation of South Africa or the repressed in general. The continental leaders named include Mozambican President Samora Machel and Amílcar Cabral. Amongst the international heroes are Che Guevara, a revolutionary who fought alongside former Cuban President Fidel Castro, and Toussaint Louverture, who fought during Haiti's war for independence.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Vryheidspark",
+     "url": "https://af.wikipedia.org/wiki/Vryheidspark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Vryheidspark is 'n nasionale monument by Salvokop aan die buitewyke van Pretoria wat daarop gemik is om Suid-Afrika se onlangse geskiedenis op 'n visuele en interaktiewe wyse te vertel, en 'n visie vir die toekoms wat in die Afrika-renaissance ingebed is, te gee.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6217142",
+   "spec_id": "Q6217142",
+   "name": "Johannesburg Art Gallery",
+   "name_af": "Johannesburgse Kunsmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 28.0471,
+    "lat": -26.197
+   },
+   "atlas": {
+    "card_text": "The Johannesburg Art Gallery (JAG) is an art gallery in Joubert Park in the city centre of Johannesburg, South Africa. It was once the largest gallery on the continent with a collection of more than 9000 artworks. The gallery collection is larger than that of the Iziko South African National Gallery in Cape Town.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6217142",
+    "url": "https://www.wikidata.org/wiki/Q6217142",
+    "labels": {
+     "en": "Johannesburg Art Gallery",
+     "af": "Johannesburgse Kunsmuseum"
+    },
+    "description": "art museum in Joubert Park, Johannesburg",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -26.197,
+     "lng": 28.0471
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1915-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Joubert Park"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 228 0069-Art Gallery2-Johannesburg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/9_2_228_0069-Art_Gallery2-Johannesburg-s.jpg/960px-9_2_228_0069-Art_Gallery2-Johannesburg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_228_0069-Art_Gallery2-Johannesburg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "The portico and main entrance of the Johannesburg Art Gallery"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Johannesburg Art Gallery",
+     "url": "https://en.wikipedia.org/wiki/Johannesburg_Art_Gallery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Johannesburg Art Gallery  (JAG) is an art gallery in Joubert Park in the city centre of Johannesburg, South Africa. It was once the largest gallery on the continent with a collection of more than 9000 artworks. The gallery collection is larger than that of the Iziko South African National Gallery in Cape Town.\nThe building, which was completed in 1915, was designed by Sir Edwin Lutyens, with Robert Howden working as supervising architect, and consists of 15 exhibition halls and sculpture gardens. It houses collections of 17th-century Dutch paintings, 18th- and 19th-century British and European art, 19th-century South African works, a large contemporary collection of 20th-century local and international art, and a print cabinet containing works from the 15th century to the present.\nRecent reports indicate that the Gallery is potentially facing a spiral of rapid decline or institutional destruction. A civil society group and volunteer organisation called Friends of JAG has been formed to help ensure \"the Johannesburg Art Gallery can maintain its collection of Picassos and Rodins, Sekotos and Pierneefs.\" This deterioration has continued unabated since the collapse of a roofing section in 2017 due to poor maintenance. According to various media reports, the accelerated decline is due to 'inaction, corruption and theft' in the City of Johannesburg Metropolitan Municipality.",
+     "sections": {
+      "History": "The Johannesburg Art Gallery collection was opened to the public in 1910, before the gallery itself had been built, and was housed at the University of the Witwatersrand. The architect, Sir Edwin Lutyens, came to South Africa in 1910 to examine the site and begin the designs, after Lady Florence Phillips had secured funding from the city for a purpose-built museum. The building was built with a south-facing entrance, but was not completed according to the architect's designs—no part of the museum was broken down to let in the light. It was opened to the public, without ceremony, in 1915, just after the start of the First World War. The gallery was extended during the 1940s with east–west wings along the south galleries according to the Lutyens' design. The present north facade and galleries, constructed during the 1986–87 extension were designed by Meyer Pienaar and Associates.\nIn recent years the building has been poorly maintained, with many gallery halls closed and notable artworks removed from display. In 2023, the Oppenheimer family moved their collection from the deteriorating gallery to the Brenthurst Library."
+     }
+    },
+    "af": {
+     "title": "Johannesburgse Kunsmuseum",
+     "url": "https://af.wikipedia.org/wiki/Johannesburgse_Kunsmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Johannesburgse Kunsmuseum is die stad Johannesburg se munisipale kunsmuseum. Dit is in die sentrale stadsdeel in Joubertpark op die hoek van Klein- en Koning Georgestraat geleë en is die grootste van sy soort in Suider-Afrika, met kunswerke van wêreldfaam en versamelings wat omvangryker is as dié van die Suid-Afrikaanse Nasionale Kunsmuseum in Kaapstad, so omvangryk dat slegs sowat 'n tiende daarvan tegelykertyd in die galery se 15 vertoonsale en beeldhoutuine vertoon kan word.\nNaas die geskenk van die Dieretuin-terrein aan die inwoners van die stad, is die Kunsmuseum seker die belangrikste monument van die wyse waarop die welvarende mynmagnate 'n deel van hul rykdom in die stad teruggeploeg het. Tog het Gerard-Mark van der Waal in 1986 geskryf: “ 'n Mens wonder . . . of dit blyke van hul verantwoordelikheidsgevoel en sin vir gemeenskapswaardes was of van hulle gewete wat (hulle) gepla het terwyl hulle die arbeiders (swartes) uitgebuit het.”\nTen spyte van terugslae was die oprigting van hierdie \"kultuurmonument\" 'n belangrike mylpaal in die kunslewe en kulturele opvoeding van die Johannesburgse publiek. Die museumgebou is deur die befaamde Britse argitek en boumeester van Nieu-Delhi in Indië, Edwin Lutyens, ontwerp. In 1934 is dit beskryf as \". . . one of the finest architectural conceptions south of the equator\".\nTans huisves die kunsmuseum meer as 9 000 werke deur onder andere Auguste Rodin, Dante Gabriel Rossetti, Pablo Picasso, Camille Pissarro, Claude Monet, Edgar De",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q96410042",
+   "spec_id": "Q96410042",
+   "name": "Tolstoy Farm",
+   "name_af": "Tolstoi Plaas",
+   "type": "religious",
+   "loc": {
+    "lng": 27.81593,
+    "lat": -26.36401
+   },
+   "atlas": {
+    "card_text": "Tolstoy Farm was an ashram initiated and organised by Mohandas Gandhi during his South African movement. At its creation in 1910 the ashram served as the headquarters of the campaign of satyagraha against discrimination against Indians in Transvaal, where it was located.\nThe ashram, Gandhi's second in South Africa was named after Russian writer and philosopher Leo Tolstoy, whose 1894 book, The Kingdom of God Is Within You, greatly influenced Gandhi's philosophy of nonviolence.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q96410042",
+    "url": "https://www.wikidata.org/wiki/Q96410042",
+    "labels": {
+     "en": "Tolstoy Farm",
+     "af": "Tolstoi Plaas"
+    },
+    "description": "first ashram initiated and organized by Mohandas Gandhi",
+    "instance_of": [
+     "ashram",
+     "building complex"
+    ],
+    "coordinates": {
+     "lat": -26.364014,
+     "lng": 27.8159265
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1910",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Transvaal Province"
+    ],
+    "picture_for_reference_only": {
+     "file": "Gandhi Tolstoy Farm.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Gandhi_Tolstoy_Farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Gandhi_Tolstoy_Farm.jpg",
+     "credit": "Unknown authorUnknown author",
+     "licence": "Public domain",
+     "date": "1910",
+     "description": "Members of the Tolstoy Farm created by Gandhi in South-Africa, 1910. Standing from right: L. Ramsamy, Ponsamy, L.M. Morgan, Venugopal Naidoo, C.K.T. Coopoo Naidoo and K. Devar. Sitting: Pragjee Desai, Rajee Naidoo, Joseph Roypen, Dr. Hermann Kallenbach, M.K. Gandhi, Mrs. P.K. Naidoo, Mrs. Lazarus, M"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Tolstoy Farm",
+     "url": "https://en.wikipedia.org/wiki/Tolstoy_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tolstoy Farm was an ashram initiated and organised by Mohandas Gandhi during his South African movement. At its creation in 1910 the ashram served as the headquarters of the campaign of satyagraha against discrimination against Indians in Transvaal, where it was located.\nThe ashram, Gandhi's second in South Africa (the first was Phoenix Farm, Natal, in 1904) was named after Russian writer and philosopher Leo Tolstoy, whose 1894 book, The Kingdom of God Is Within You, greatly influenced Gandhi's philosophy of nonviolence.\n\nHermann Kallenbach, a Gandhi supporter, allowed Gandhi and seventy to eighty other people to live there as long as their local movement was in effect. Kallenbach suggested the name for the community, which soon constructed three new buildings to serve as living quarters, workshops, and a school. Sjt. Pragji Desai also helped in this programme. There were no servants on the farm, and all the work, from cooking down to scavenging, was done by the inmates.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Tolstoi Plaas",
+     "url": "https://af.wikipedia.org/wiki/Tolstoi_Plaas",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tolstoi Plaas was 'n ashram wat deur Mahatma Gandhi tydens sy Suid-Afrikaanse beweging geïnisieer en georganiseer is. By sy skepping in 1910 het die ashram gedien as die hoofkwartier van die veldtog van satyagraha teen diskriminasie teen Indiërs in Transvaal, waar dit geleë was.\nDie ashram, Gandhi se tweede in Suid-Afrika (die eerste was Phoenix Farm, Natal, in 1904) is vernoem na die Russiese skrywer en filosoof, wie se boek uit 1894, 'The Kingdom of God Is Within You, Gandhi se filosofie van geweldloosheid grootliks beïnvloed het.\n\nHermann Kallenbach, 'n Gandhi-ondersteuner, het Gandhi en sewentig tot tagtig ander mense toegelaat om daar te woon solank hul plaaslike beweging van krag was. Kallenbach het die naam vir die gemeenskap voorgestel, wat gou drie nuwe geboue gebou het om as woonkwartiere, werkswinkels en 'n skool te dien. Sjt. Pragji Desai het ook met hierdie program gehelp. Daar was geen bediendes op die plaas nie, en al die werk, van kook tot aas, is deur die gevangenes gedoen.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5167942",
+   "spec_id": "Q5167942",
+   "name": "Cooper's Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.74694,
+    "lat": -26.01278
+   },
+   "atlas": {
+    "card_text": "Cooper's Cave is a series of fossil-bearing breccia filled cavities. The cave is located almost exactly between the well known South African hominid-bearing sites of Sterkfontein and Kromdraai and about 40 kilometres (25 mi) northwest of Johannesburg, South Africa and has been declared a South African National Heritage Site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5167942",
+    "url": "https://www.wikidata.org/wiki/Q5167942",
+    "labels": {
+     "en": "Coopers Cave"
+    },
+    "description": "cave in South Africa",
+    "instance_of": [
+     "cave",
+     "archaeological site",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -26.012777777777778,
+     "lng": 27.746944444444445
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004-05-11"
+     }
+    ],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Coopers D.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Coopers_D.jpg/960px-Coopers_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Coopers_D.jpg",
+     "credit": "Profberger at English Wikipedia",
+     "licence": "CC BY 2.5",
+     "date": "4 August 2007 (original upload date)",
+     "description": "Coopers D fossil site, South Africa. Photo by Lee R. Berger."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cooper's Cave",
+     "url": "https://en.wikipedia.org/wiki/Cooper%27s_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Cooper's Cave is a series of fossil-bearing breccia filled cavities. The cave is located almost exactly between the well known South African hominid-bearing sites of Sterkfontein and Kromdraai and about 40 kilometres (25 mi) northwest of Johannesburg, South Africa and has been declared a South African National Heritage Site.",
+     "sections": {
+      "History of investigations": "Cooper's Cave is now recognised as the fifth richest hominid site in the Cradle of Humankind World Heritage Site (behind Sterkfontein, Swartkrans, Drimolen and Kromdraai) and one of the richest sites for early hominid stone tools of the Developed Olduwan culture. Excavations are still underway at Cooper's and are currently being directed by Christine Steininger and Lee Berger of the Institute for Human Evolution and the Bernard Price Institute for Palaeontological Research at the University of the Witwatersrand."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1919737",
+   "spec_id": "Q1919737",
+   "name": "Melrose House",
+   "name_af": "Melrose-huis",
+   "type": "museum",
+   "loc": {
+    "lng": 28.1925,
+    "lat": -25.7555
+   },
+   "atlas": {
+    "card_text": "Melrose House is a stately mansion and museum located opposite Burgers Park in Pretoria, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1919737",
+    "url": "https://www.wikidata.org/wiki/Q1919737",
+    "labels": {
+     "en": "Melrose House",
+     "af": "Melrose-Huis"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "historic house museum"
+    ],
+    "coordinates": {
+     "lat": -25.7555,
+     "lng": 28.1925
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q565165"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1886",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1971-05-17"
+     }
+    ],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Melrose house SA.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Melrose_house_SA.jpg/960px-Melrose_house_SA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Melrose_house_SA.jpg",
+     "credit": "Stephantom at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "date": "6 March 2006 (original upload date)",
+     "description": "Melrose House in Pretoria / South Africa. I have taken this myself in January 2005."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Melrose House",
+     "url": "https://en.wikipedia.org/wiki/Melrose_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Melrose House is a stately mansion and museum located opposite Burgers Park in Pretoria, South Africa.",
+     "sections": {
+      "History": "Built in 1886 by the prosperous Pretoria businessman George Jesse Heys, it was named after the famous Melrose Abbey in Scotland. Melrose House gained fame during the Second Boer War (1899–1902) when Lord Roberts requisitioned it as the headquarters for the British forces after Pretoria was invaded in June 1900. For more than 18 months, instructions for the British forces in the field were issued from here. The use of the house as a military headquarters ended when the Treaty of Vereeniging, which ended the war, was signed there on 31 May 1902.\nThe Pretoria City Council purchased the house and its contents in 1967 for R300,000 for restoration, culminating in State President of South Africa Charles Robberts Swart opening it as a museum and declaring it a national heritage site on May 17, 1971."
+     }
+    },
+    "af": {
+     "title": "Melrose-huis",
+     "url": "https://af.wikipedia.org/wiki/Melrose-huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Melrose-huis is 'n statige Victoriaanse herehuis in Jeff Masemolastraat (voorheen Jacob Marestraat), Pretoria, Suid-Afrika. Die huis is in 1886 deur die welgestelde Pretoria sakeman George Jesse Heys laat bou.\nDit is vernoem na die beroemde Melrose-abdy in Skotland. Melrose-huis het bekendheid verwerf toe dit tydens die Tweede Vryheidsoorlog (1899–1902) deur lord Roberts gekommandeer is as die hoofkwartier van die Britse magte nadat Pretoria in Junie 1900 binnegeval is.\nInstruksies aan Britse magte in die veld is meer as agtien maande lank uit die huis gegee. Dié hoofstuk in die huis se geskiedenis het tot 'n einde gekom toe die Vrede van Vereeniging, wat die oorlog beëindig het, op 31 Mei 1902 daar geteken is.\nMelrose-huis in Pretoria is ŉ nasionale gedenkwaardigheid, onder meer omdat die Vrede van Vereeniging, ingevolge waarvan die Anglo-Boereoorlog beëindig is in 1902 daarin onderteken is.\nDie groot eetkamer waarin die ondertekening plaasgevind het, is sedertdien feitlik onveranderd gelaat. Melrose-huis staan in Jacob Marestraat oorkant die Burgerspark in Pretoria. Dit is in 1886 in die Victoriaanse styl gebou en in die negentigerjare van die vorige eeu deur sy eienaar, George Heys, aansienlik laat vergroot. Nadat die Britse magte Pretoria in 1900 tydens die Anglo-Boereoorlog beset het, het eers lord Roberts en later lord Kitchener Melrose-huis sy hoofkwartier gemaak.\nDie Vrede van Vereeniging, wat die oorlog beëindig het, is hier onderteken. Die volgende leiers het op 31 ",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6918597",
+   "spec_id": "Q6918597",
+   "name": "Motsetsi",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.83294,
+    "lat": -25.90861
+   },
+   "atlas": {
+    "card_text": "Motsetsi Cave is a fossil-bearing breccia filled cavity located about 14 kilometres (8.7 mi) east of the well known South African hominid-bearing sites of Sterkfontein and Kromdraai and about 45 kilometres (28 mi) north-northwest of Johannesburg, South Africa. Motsetsi has been declared a South African National Heritage Site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6918597",
+    "url": "https://www.wikidata.org/wiki/Q6918597",
+    "labels": {
+     "en": "Motsetsi"
+    },
+    "description": "find spot in South Africa",
+    "instance_of": [
+     "protected area",
+     "archaeological site",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -25.908612,
+     "lng": 27.832945
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Students at Motsetse.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Students_at_Motsetse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Students_at_Motsetse.jpg",
+     "credit": "Profberger at English Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "date": "3 July 2007 (original upload date)",
+     "description": "Students digging at the Motsetse Cave fossil site, Gauteng South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Motsetsi",
+     "url": "https://en.wikipedia.org/wiki/Motsetsi",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Motsetsi Cave (also known as Motsetse) is a fossil-bearing breccia filled cavity located about 14 kilometres (8.7 mi) east of the well known South African hominid-bearing sites of Sterkfontein and Kromdraai and about 45 kilometres (28 mi) north-northwest of Johannesburg, South Africa. Motsetsi has been declared a South African National Heritage Site.",
+     "sections": {
+      "History of investigations": "Motsetsi has been investigated since its discovery by Lee Berger in 1999. Since then a series of part-time excavations have recovered tens of thousands of fossils. Excavations have been conducted at Motsetse by the University of the Witwatersrand and at times in conjunction with Peter Schmid of the University of Zurich. Only a very small part of this site has been excavated."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1259042",
+   "spec_id": "Q1259042",
+   "name": "Drimolen",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.75583,
+    "lat": -25.96889
+   },
+   "atlas": {
+    "card_text": "The Drimolen Palaeocave System consists of a series of terminal Pliocene to early Pleistocene hominin-bearing palaeocave fills located around 40 kilometres (25 mi) north of Johannesburg, South Africa, and about 6 kilometres (3.7 mi) north of Sterkfontein in the UNESCO World Heritage Site Cradle of Humankind.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1259042",
+    "url": "https://www.wikidata.org/wiki/Q1259042",
+    "labels": {
+     "en": "Drimolen"
+    },
+    "description": "cave near Johannesburg with prehistoric human remains",
+    "instance_of": [
+     "archaeological site",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -25.96888889,
+     "lng": 27.75583333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Drimolen Main Quarry.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Drimolen_Main_Quarry.jpg/960px-Drimolen_Main_Quarry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Drimolen_Main_Quarry.jpg",
+     "credit": "Andy Herries",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-06-24 17:26:15",
+     "description": "The Drimolen Main Quarry fossil bearing palaeocavern where the DNH 7 Paranthropus robustus cranium was discovered."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Drimolen",
+     "url": "https://en.wikipedia.org/wiki/Drimolen",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Drimolen Palaeocave System consists of a series of terminal Pliocene to early Pleistocene hominin-bearing palaeocave fills located around 40 kilometres (25 mi) north of Johannesburg, South Africa, and about 6 kilometres (3.7 mi) north of Sterkfontein in the UNESCO World Heritage Site Cradle of Humankind.",
+     "sections": {
+      "History of Research": "Conventionally it is considered that the site was discovered on 9 July 1992 by Andre Keyser, however Murray Obbes, who was conducting field survey as part of his masters projects at the Rand Afrikaans University (now the University of Johannesburg) claims to have found the site and showed it and the fossils to Keyser. Either way Andre Keyser directed excavations at the site until his death in 2010.\n\nOn 21 October 1994, Keyser discovered the DNH 7 (Eurydice) skull, the most complete Paranthropus robustus skull found. It is also considered a rare female skull of P. robustus. DNH 8, a male mandible called \"Orpheus\" was also discovered at the same time and adjacent to DNH 7.\nColin Menter directed research and excavations at the site from 2010 until 2016. Excavations at the site were conducted by technical assistants in the early years and by a number of field schools in the latter years. \nThese include the University of Florence, Italy (2006–2012), the University of Victoria, Canada (2011, 2012, 2014), and La Trobe University, Australia (2013–present).\nThe permit and excavations at the site were taken over by Stephanie Baker of the Palaeo-Research Institute University of Johannesburg in 2017 in collaboration with Prof. Andy I.R. Herries of La Trobe University (& the University of Johannesburg) as part of an Australian Research Council Discovery Project (2017–21). \nThis also involves collaborations with David Strait of Washington University in St Louis, who runs a US based field school at Drimolen every June, as well as researchers from South Africa, Australia, the US and Italy."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1432044",
+   "spec_id": "Q1432044",
+   "name": "Hector Pieterson Museum",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 27.90806,
+    "lat": -26.23528
+   },
+   "atlas": {
+    "card_text": "The Hector Pieterson Museum is a museum located in Orlando West, Soweto, South Africa. Located two blocks away from where student protester Hector Pieterson was shot and killed on 16 June 1976, the museum is named in his honour and covers the events of the anti-Apartheid Soweto Uprising and Massacre, where more than 170 protesting school children were killed.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1432044",
+    "url": "https://www.wikidata.org/wiki/Q1432044",
+    "labels": {
+     "en": "Hector Pieterson Museum"
+    },
+    "description": "history museum",
+    "instance_of": [
+     "history museum"
+    ],
+    "coordinates": {
+     "lat": -26.23527833,
+     "lng": 27.908055
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [
+     "Soweto uprising"
+    ],
+    "inception": "2002-06-16",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Soweto"
+    ],
+    "picture_for_reference_only": {
+     "file": "Hector Pieterson museum.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hector_Pieterson_museum.jpg/960px-Hector_Pieterson_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hector_Pieterson_museum.jpg",
+     "credit": "Babak Fakhamzadeh from Chiang Mai, Thailand",
+     "licence": "CC BY 2.0",
+     "date": "2007-04-03 14:52",
+     "description": "Hector Pieterson museum"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hector Pieterson Museum",
+     "url": "https://en.wikipedia.org/wiki/Hector_Pieterson_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Hector Pieterson Museum is a museum located in Orlando West, Soweto, South Africa. Located two blocks away from where student protester Hector Pieterson was shot and killed on 16 June 1976, the museum is named in his honour and covers the events of the anti-Apartheid Soweto Uprising and Massacre, where more than 170 protesting school children were killed.\nThe museum features films, newspapers, personal accounts and photographs, the most famous being the iconic photo by Sam Nzima.\nThe Hector Pieterson Museum became one of the first museums in Soweto when it opened on 16 June 2002. A companion museum nearby is Mandela House, the former home of Nelson Mandela and his family, which has been run as a museum since 1997. The total cost of the Hector Pieterson Museum project was Rand 23.2 million, which was covered by a 16 million rand donation by the Department of Environmental Affairs and Tourism and a 7.2 million rand donation from the Johannesburg City Council.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7205179",
+   "spec_id": "Q7205179",
+   "name": "Plovers Lake",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.77667,
+    "lat": -25.9775
+   },
+   "atlas": {
+    "card_text": "Plovers Lake Cave is a fossil-bearing breccia-filled cavity in South Africa. The cave is located about 4 km southeast of the well-known South African hominid-bearing sites of Sterkfontein and Kromdraai and about 36 km northwest of Johannesburg. Plovers Lake has been declared a South African National Heritage Site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7205179",
+    "url": "https://www.wikidata.org/wiki/Q7205179",
+    "labels": {
+     "en": "Plovers Lake"
+    },
+    "description": "find spot in South Africa",
+    "instance_of": [
+     "protected area",
+     "paleontological site",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -25.9775,
+     "lng": 27.776666666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Plovers lake external 2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Plovers_lake_external_2.jpg/960px-Plovers_lake_external_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Plovers_lake_external_2.jpg",
+     "credit": "ProfbergerLee R. Berger",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": "Plovers lake external view, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Plovers Lake",
+     "url": "https://en.wikipedia.org/wiki/Plovers_Lake",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Plovers Lake Cave is a fossil-bearing breccia-filled cavity in South Africa. The cave is located about 4 km southeast of the well-known South African hominid-bearing sites of Sterkfontein and Kromdraai and about 36 km northwest of Johannesburg. Plovers Lake has been declared a South African National Heritage Site.",
+     "sections": {
+      "History of investigations": "Plovers Lake had two periods of excavation: one in the late 1980s and early 1990s by C.K. \"Bob\" Brain and Francis Thackeray of the Transvaal Museum (now known as the Northern Flagship Institute) in the \"Outer Deposits\", and the second by Lee Berger of the University of the Witwatersrand and Steve Churchill of Duke University between 2000 and 2004 in the \"Inner Deposits\"."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2071706",
+   "spec_id": "Q2071706",
+   "name": "Makapansgat",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 29.17694,
+    "lat": -24.15861
+   },
+   "atlas": {
+    "card_text": "Makapansgat is an archaeological location within the Makapansgat and Zwartkrans Valleys, northeast of Mokopane in Limpopo province, South Africa. It is an important palaeontological site, with the local limeworks containing Australopithecus-bearing deposits dating to between 3.0 and 2.6 million years BP. The whole Makapan Valley has been declared a South African Heritage Site. Makapansgat belongs to the Cradle of Humankind.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2071706",
+    "url": "https://www.wikidata.org/wiki/Q2071706",
+    "labels": {
+     "en": "Makapansgat",
+     "af": "Makapansgat"
+    },
+    "description": "archaeological and paleontological site in South Africa",
+    "instance_of": [
+     "archaeological site",
+     "paleontological site"
+    ],
+    "coordinates": {
+     "lat": -24.158611111111,
+     "lng": 29.176944444444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "part of UNESCO World Heritage Site",
+      "from": "2005"
+     },
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2002"
+     }
+    ],
+    "located_in": [
+     "Limpopo"
+    ],
+    "picture_for_reference_only": {
+     "file": "Potgietersrus, South Africa - panoramio (7).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Potgietersrus%2C_South_Africa_-_panoramio_%287%29.jpg/960px-Potgietersrus%2C_South_Africa_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Potgietersrus,_South_Africa_-_panoramio_(7).jpg",
+     "credit": "hermansmit",
+     "licence": "CC BY-SA 3.0",
+     "date": "Taken on 10 May 2014",
+     "description": "Potgietersrus, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Makapansgat",
+     "url": "https://en.wikipedia.org/wiki/Makapansgat",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Makapansgat () (or Makapan Valley World Heritage Site) is an archaeological location within the Makapansgat and Zwartkrans Valleys, northeast of Mokopane in Limpopo province, South Africa. It is an important palaeontological site, with the local limeworks containing Australopithecus-bearing deposits dating to between 3.0 and 2.6 million years BP. The whole Makapan Valley has been declared a South African Heritage Site. Makapansgat belongs to the Cradle of Humankind.",
+     "sections": {
+      "History of discoveries in Makapansgat Valley": "Makapansgat Valley has been described as having one of the greatest palaeontological records of human evolution in the world. Collecting at the site began in 1925, when a local school teacher, Wilfred Eitzman, was attracted by the activities of limeworkers. Some fossil material was sent to Raymond Dart, who initiated a systematic investigation in 1947. Eitzman also discovered the so-called \"Makapansgat pebble\" associated with the bones. About 3,000,000 years ago, the pebble is shaped naturally to resemble a human face, it is thought to have been found by an Australopithecus and carried from its source into the Makapansgat cave. It has been suggested that this pebble represents the earliest known example of symbolic thinking of early hominids.\nThe rocks that Professor Dart received from Mr Eitzman turned out to contain, amongst others, blackened fossil bones which led him to believe that they had been burnt. Although no hominid remains or stone tools were found at first, he concluded that these were the remains of bones burnt in fireplaces and therefore that Makapansgat was a site of early hominid occupation. Dart named the first hominids discovered at the site Australopithecus prometheus after the mythological Greek hero who stole fire from the Gods. Afterwards the black markings turned out to be manganese stains and Australopithecus prometheus were recognised as specimens of Australopithecus africanus. After analysing 7,159 fossil bones, Dart concluded that these creatures, in an era before stone tools were discovered, used tools made from bone, teeth and horn, naming it the Osteodontokeratic Culture.\nIn 1936, the Historical Monuments Commission was asked to declare Makapan's Cave a National Monument and Professor Clarence van Riet Lowe, Secretary of the commission and Director of the Archaeological Survey of the Union of South Africa, visited the site in 1937. He inspected the Historic Cave and discovered, close by, an abandoned limeworker's adit that cut through a calcified cave infill. In this infill he saw fossil bones, stone tools, and what he took to be ash horizons representing ancient hearths. At first he referred to it as part of Makapan's Cave, but he later renamed it \"The Cave of Hearths\".\nFurther research during June and October 1937 revealed the Rainbow Cave. The site was visited by Clarence Van Riet Lowe, Raymond Dart, and Robert Broom. H. B. S. Cooke of the Geology Department of the University of the Witwatersrand conducted a geological survey of the area (1941) followed by L. C. King in 1951.\nIn July 1945, Philip Tobias led a group of students to the valley, where they discovered the \"Hyaena Cave\" next to Van Riet Lowe's site. Further down the valley, from a cave next to the limeworks, they collected a large fossil horse's lower jaw, which supplied a name for the \"Cave of the Horse's Mandible\".\nAfter these discoveries, Dr Bernard Price made a research grant available for systematic excavations, which started at the Cave of Hearth"
+     }
+    },
+    "af": {
+     "title": "Makapansgat",
+     "url": "https://af.wikipedia.org/wiki/Makapansgat",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Makapansgat is kalksteengrotte sowat 25 km noordoos van Potgietersrus in die Limpopoprovinsie van Suid-Afrika. Die grotte het 'n dubbele ingang wat aaneen loop en lei na reusagtige grotte. Die grotte het bekend geraak met die beleg van Makapan in 1854.\nIn November 1854 het hoofman Mokopane (Makapan) die grotte as wegkruipplek gebruik nadat hy 'n groep Boere onder kommandant Hermanus Portgieter vermoor het. 'n Strafekspedisie is teen hom geloods waartydens bykans die hele stam na 'n beleg van 25 dae uitgewis is. Kommandant-generaal Piet Potgieter is tydens die beleg deur 'n skoot uit die grotte gedood. Sy lyk is deur sy vriend, die latere pres. Paul Kruger uit die ingang van die grot gered.\nDie grot het groot argeologiese en paleontologiese waarde. Die aapmens Australopithecus africanus is onder andere hier gevind.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2803449",
+   "spec_id": "Q2803449",
+   "name": "Thulamela",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 31.1975,
+    "lat": -22.43333
+   },
+   "atlas": {
+    "card_text": "Thulamela is the most dramatic of around 300 archaeological sites identified in Kruger National Park. It is located on heights south of the Levubu River offering a panoramic view. Sidney Miller led excavations from December 1993 to July 1995, and the site has also been partially reconstructed.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2803449",
+    "url": "https://www.wikidata.org/wiki/Q2803449",
+    "labels": {
+     "en": "Thulamela",
+     "af": "Thulamela"
+    },
+    "description": "archaeological site in northern South Africa",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -22.43333333,
+     "lng": 31.1975
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Thulamela",
+     "url": "https://en.wikipedia.org/wiki/Thulamela",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Thulamela is the most dramatic of around 300 archaeological sites identified in Kruger National Park. It is located on heights south of the Levubu River offering a panoramic view. Sidney Miller led excavations from December 1993 to July 1995, and the site has also been partially reconstructed.\nThe opening of the rebuilt Thulamela was attended by a hundred guests, including then Minister of Environmental Affairs and Tourism Pallo Jordan and then SANParks chairman, the late Dr. Enos John Mabuza. The name Thulamela comes from a portmanteau of thulwi (\"mound\") and mela (\"growing\") in references to the tall anthills in the area.\nA kingdom was formed at Thulamela in the 13th century, near the confluence of the Limpopo and Levubu rivers, which specialised in fashioning objects out of smelted copper, gold, and iron, such as gold jewellery, hoes, harpoons and blades. It coexisted and interacted with the Mapungubwe, Great Zimbabwe, and Khami states. It had close relations with the Kingdom of Butua, and Butua's collapse in the 17th century into civil war likely led to Thulamela's isolation from regional networks, and its abandonment soon after.\nThe graves of a 16th-century king and queen were unearthed in the 1990s excavations. Archaeologists named them King Ingwe and Queen Losha, and their castle was estimated to house 1,000 people. Dwellings along the ruined walls on the hillsides beyond could regularly have housed 2,000.\nSimilar village ruins can be found in the Mateke Hills on the o",
+     "sections": {}
+    },
+    "af": {
+     "title": "Thulamela",
+     "url": "https://af.wikipedia.org/wiki/Thulamela",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Thulamela is die mees indrukwekkende van sowat 300 argeologiese terreine wat in die onlangse geskiedenis in die Nasionale Krugerwildtuin geïdentifiseer is. Dit is op 'n landhoogte suid van die Luvuvhurivier geleë, en bied uitsigte in alle rigtings. Tussen Desember 1993 en Julie 1995 is daar opgrawings onder leiding van Sidney Miller gedoen, en die terrein is ook deels herbou. \nDie opening van die herboude Thulamela is deur honderde gaste bygewoon, insluitend die destydse Minister van Omgewingsake, Pallo Jordan, en die voorsitter van SANParke, wyle Dr Enos Mabuza. Die naam Thulamela is afgelei van thulwi, 'n hoop grond, en mela, groei, wat sou verwys na die talle miershope in die omgewing.\nDie Thulamela-klipvesting is vanaf 1250 n.C. tot 1700 n.C. deur die Makahane- (of Makhahani)-faksie van die Vhalembethu bewoon. Die teenwoordigheid van glaskrale, Chinese porselein, ingevoerde tekstiel, ivoorarmbande, goud, brons en ander juweliersware getuig van lewendige handel met verafgeleë streke. Die inwoners was vaardige goudsmede, en goud was hul handelsvaluta. Hulle het ook vir ystererts gemyn, wat in yster omskep is vir handel. Hierdie metale het hulle in staat gestel om ivoor, glaskrale en graan te bekom van handelaars nader aan die ooskus. Waarskynlik was daar ook handelskontak met Wes-Afrika.\nDie grafte van die koning en koningin wat in die 16de eeu hier geheers het is in die 1990s opgegrawe. Argeoloë het die koningin Losha genoem, en die koning Ingwe. Die koningsvesting by Thul",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2543042",
+   "spec_id": "Q2543042",
+   "name": "Wonderwerk Cave",
+   "name_af": "Wonderwerkgrot",
+   "type": "archaeology",
+   "loc": {
+    "lng": 23.55389,
+    "lat": -27.845
+   },
+   "atlas": {
+    "card_text": "Wonderwerk Cave is an archaeological site, formed originally as an ancient solution cavity in dolomite rocks of the Kuruman Hills, situated between Danielskuil and Kuruman in the Northern Cape Province, South Africa. It is a National Heritage Site, managed as a satellite of the McGregor Museum in Kimberley. Geologically, hillside erosion exposed the northern end of the cavity, which extends horizontally for about 140 m (460 ft) into the base of a hill. Accumulated deposits inside the cave, up to 7 m (23 ft) in-depth, reflect natural sedimentation processes such as water and wind deposition as well as the activities of animals, birds, and human ancestors over some 2 million years. The site has been studied and excavated by archaeologists since the 1940s and research here generates important insights into human history in the subcontinent of Southern Africa. Evidence within Wonderwerk cave",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2543042",
+    "url": "https://www.wikidata.org/wiki/Q2543042",
+    "labels": {
+     "en": "Wonderwerk Cave",
+     "af": "Wonderwerkgrot"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "cave",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -27.845,
+     "lng": 23.553888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Wonderwerk Cave",
+     "url": "https://en.wikipedia.org/wiki/Wonderwerk_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Wonderwerk Cave is an archaeological site, formed originally as an ancient solution cavity in dolomite rocks of the Kuruman Hills, situated between Danielskuil and Kuruman in the Northern Cape Province, South Africa. It is a National Heritage Site, managed as a satellite of the McGregor Museum in Kimberley. Geologically, hillside erosion exposed the northern end of the cavity, which extends horizontally for about 140 m (460 ft) into the base of a hill. Accumulated deposits inside the cave, up to 7 m (23 ft) in-depth, reflect natural sedimentation processes such as water and wind deposition as well as the activities of animals, birds, and human ancestors over some 2 million years. The site has been studied and excavated by archaeologists since the 1940s and research here generates important insights into human history in the subcontinent of Southern Africa. Evidence within Wonderwerk cave has been called the oldest controlled fire. A 2026 study revealed evidence that early humans used fire in South Africa's Wonderwerk Cave between 1.07 and 1.79 million years ago, pushing back the known timeline by hundreds of thousands of years, indicating that early hominins likely harvested and maintained natural wildfires within the cave rather than creating fire on demand.\nWonderwerk means \"miracle\" in the Afrikaans language.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Wonderwerkgrot",
+     "url": "https://af.wikipedia.org/wiki/Wonderwerkgrot",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Wonderwerkgrot op die rant van die Kalahari is van besondere argeologiese belang omdat dit lig werp op die lewe van die mense in Suider-Afrika gedurende die Steentydperk.",
+     "sections": {
+      "Geskiedenis": "In 1844 is die grot besoek deur die handelaar en jagter Henry H. Methuen en in 1903 het die Rhodesiese spoorweë die plaas Wonderwerk aan N.J. Bosman verkoop. Bosman en sy gesin het daarna enkele jare in die grot gewoon. In die Tweede Wêreldoorlog was daar in Suid-Afrika 'n ernstige tekort aan bemestingstowwe en daarom is toe die meeste vlermuismis (guano) uit die grot verwyder. Hierdeur het helaas ook baie argeologiese oorblyfsels verlore geraak."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1322486",
+   "spec_id": "Q1322486",
+   "name": "Sibudu Cave",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 31.08589,
+    "lat": -29.52263
+   },
+   "atlas": {
+    "card_text": "Sibudu Cave is a rock shelter in a sandstone cliff in northern KwaZulu-Natal, South Africa. It is an important Middle Stone Age site occupied, with some gaps, from 77,000 years ago to 38,000 years ago.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1322486",
+    "url": "https://www.wikidata.org/wiki/Q1322486",
+    "labels": {
+     "en": "Sibudu Cave"
+    },
+    "description": "geographical object",
+    "instance_of": [
+     "cave",
+     "rock shelter",
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -29.522627777778,
+     "lng": 31.085894444444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "10.1371.journal.pone.0098359.g002.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/10.1371.journal.pone.0098359.g002.jpg/960px-10.1371.journal.pone.0098359.g002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:10.1371.journal.pone.0098359.g002.jpg",
+     "credit": "M. Ecker",
+     "licence": "CC BY 4.0",
+     "date": "2014-05-30",
+     "description": "The archaeological site of Sibudu, KwaZulu-Natal, South Africa. View on the excavation area within the rock shelter."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sibudu Cave",
+     "url": "https://en.wikipedia.org/wiki/Sibudu_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sibudu Cave is a rock shelter in a sandstone cliff in northern KwaZulu-Natal, South Africa. It is an important Middle Stone Age site occupied, with some gaps, from 77,000 years ago to 38,000 years ago.\nEvidence of some of the earliest examples of modern human technology has been found in the shelter (although the earliest known spears date back 400,000 years). The evidence in the shelter includes the earliest bone arrow (61,000 years old), and the earliest stone arrows (64,000 years old), the earliest needle (61,000 years old), the earliest use of heat-treated mixed compound gluing (61,000 years ago), and an example of the use of bedding (77,000 years ago) which for a while was the oldest known example (an older example from 200,000 years ago was recently discovered at Border Cave, South Africa).\nThe use of glues and bedding are of particular interest, because the complexity of their creation and processing has been presented as evidence of continuity between early human cognition and that of modern humans.\nIn 2024, the Sibudu Cave became a part of the World Heritage Site of Pleistocene Occupation Sites of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2910728",
+   "spec_id": "Q2910728",
+   "name": "Border Cave",
+   "name_af": "Grensgrot",
+   "type": "archaeology",
+   "loc": {
+    "lng": 31.98889,
+    "lat": -27.02583
+   },
+   "atlas": {
+    "card_text": "Border Cave is an archaeological site located in the western Lebombo Mountains in Kwazulu-Natal. The rock shelter has one of the longest archaeological records in southern Africa, which spans from the Middle Stone Age to the Iron Age.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2910728",
+    "url": "https://www.wikidata.org/wiki/Q2910728",
+    "labels": {
+     "en": "Border Cave",
+     "af": "Border Cave"
+    },
+    "description": "rock shelter in South Africa",
+    "instance_of": [
+     "archaeological site",
+     "rock shelter",
+     "cave"
+    ],
+    "coordinates": {
+     "lat": -27.025833,
+     "lng": 31.988889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Border Cave00.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Border_Cave00.jpg/960px-Border_Cave00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Border_Cave00.jpg",
+     "credit": "Androstachys",
+     "licence": "Public domain",
+     "date": "1971-01-02",
+     "description": "Sifting of deposits at mouth of Border Cave, near Ingwavuma"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Border Cave",
+     "url": "https://en.wikipedia.org/wiki/Border_Cave",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Border Cave is an archaeological site located in the western Lebombo Mountains in Kwazulu-Natal. The rock shelter has one of the longest archaeological records in southern Africa, which spans from the Middle Stone Age to the Iron Age.\n\nThe west-facing cave is located about 100 m below the crest of the Lebombo mountain range. The variable rates of weathering of the Lebombo's Jurassic rocks led to the cave's formation.\nResearchers have excavated at Border Cave since 1934.  In chronological order, excavations occurred in 1934 (Raymond Dart), 1940 (W.E. Horton, non-scientific), 1941–1942 (Cooke, Malan and Wells), 1970–1975, and 1987 (Peter Beaumont). Lucinda Backwell and colleagues reopened the site in 2015, and are currently excavating and analyzing more archaeological materials. Researchers have used a combination of carbon-14 dating, amino acid racemisation, luminescence, and electron spin resonance to date the site's oldest deposits to ~250,000 years before present. Border Cave's remains include human remains, lithics, bone tools, botanical remains (i.e. grass bedding) and animal bones.\nBorder Cave's long occupational sequence makes the site an important location for studying prehistoric hunter-gatherer behavior and the causes and timing of the Middle to Later Stone Age transition. The site's human remains have led to debates on the timing of modern human origins in southern Africa. Some of the cave's other artifacts (i.e. bone points) have also played into researchers' debat",
+     "sections": {}
+    },
+    "af": {
+     "title": "Grensgrot",
+     "url": "https://af.wikipedia.org/wiki/Grensgrot",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Opgrawings in die Grensgrot (EngelsːBorder Cave) in Zoeloeland het daartoe gelei dat Afrika daarop aanspraak maak om die bakermat van die mensdom te wees.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3200564",
+   "spec_id": "Q3200564",
+   "name": "Kaditshwene",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 26.2,
+    "lat": -25.3833
+   },
+   "atlas": {
+    "card_text": "Kaditshwene aka Gaditshweni or Karechuenya, was a South African Iron Age settlement some 25 kilometres (16 mi) northeast of the town of Zeerust, North West province.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3200564",
+    "url": "https://www.wikidata.org/wiki/Q3200564",
+    "labels": {
+     "en": "Kaditshwene",
+     "af": "Kaditshwene"
+    },
+    "description": "South African Iron Age settlement",
+    "instance_of": [
+     "archaeological site"
+    ],
+    "coordinates": {
+     "lat": -25.3833,
+     "lng": 26.2
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Pre-colonial indigenous South African rondavel.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Pre-colonial_indigenous_South_African_rondavel.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Pre-colonial_indigenous_South_African_rondavel.png",
+     "credit": "John Campbell (b 1766 - d 1840)",
+     "licence": "Public domain",
+     "date": "1822",
+     "description": "Pre-colonial South African rondavel.Homestead in the ancient City of Kaditshwene circa early 1400s - abandoned in 1820s"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kaditshwene",
+     "url": "https://en.wikipedia.org/wiki/Kaditshwene",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kaditshwene aka Gaditshweni or Karechuenya, was a South African Iron Age settlement some 25 kilometres (16 mi) northeast of the town of Zeerust, North West province.\nIt was the cultural capital of the Bahurutshe people, one of the principal Tswana tribes and a centre of manufacturing and trading. The missionary John Campbell came across this settlement in the Tshwenyane hills of the Marico area in 1820, at which time its population of 20,000 exceeded that of Cape Town. Archaeologists estimate that it had been founded in the late 1400s on the site of iron and copper ore deposits.\nIn 1821, during the Mfecane, the town was sacked by the Batlokwa under the warrior queen Mantatisi. The attack was followed round 1823 by another under Sebetwane and the Bafokeng tribe. The survivors fled west and sought sanctuary among the Bakwena and other Tswana tribes. Crumbling stone walls, foundations, ash middens and remains of a metal working industry are the only evidence of the settlement's previous existence. In 2011 the ruins were declared a National Heritage Site by the Government.\nThe name is thought to be based on a Tswana expression, \"Ga se ka ditshwene!\", which means \"What an incredible number of baboons\". John Campbell referred to the town as \"Kurreechane\", a rendition which has survived in Kurrichane thrush and Kurrichane buttonquail, species that were described from there by Andrew Smith.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kaditshwene",
+     "url": "https://af.wikipedia.org/wiki/Kaditshwene",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kaditshwene klipmuurdorp, oftewel Gaditshweni of Karechuenya, was 'n Suid-Afrikaanse Ystertydperk- nedersetting ongeveer noordoos van die hedendaagse dorp Zeerust, in die Noordwes provinsie.\n\nDit was die kulturele hoofstad van die Bahurutshe-bevolking, een van die belangrikste Tswana- stamme en 'n sentrum van vervaardiging en handel. Die sendeling John Campbell het in 1820 hierdie nedersetting in die Tshwenyane-heuwels van die Marico teëgekom, toe die bevolking van 20 000 die inwoners van Kaapstad oorskry het. Argeoloë skat dat dit in die laat 1400's op die terrein van yster- en koperertsneerslae gestig is.\nIn 1821, tydens die Mfecane, is die stad deur die Batlokwa onder die vegterkoningin, Mantatisi verower. In 1823 het die Bafokeng -stam onder Sebetwane die Batlokwa aangeval en die stad ingeneem. Die oorlewendes het wes gevlug en skuiling by die Bakwena- en ander Tswana-stamme gesoek. Krummelende klipmure, fondamente, ashope en oorblyfsels van 'n metaalbewerkingsbedryf is die enigste oorblywende bewyse van die nedersetting se bestaan. In 2011 is die ruïnes deur die regering tot nasionale erfenisterrein verklaar.\nJohn Campbell het na die stad verwys as “Kurreechane”, na aanleiding van die Kurrichane-voëlspesie wat Andrew Smith daar teëgekom en beskryf het .\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1033211",
+   "spec_id": "Q1033211",
+   "name": "Cango Caves",
+   "name_af": "Kangogrotte",
+   "type": "archaeology",
+   "loc": {
+    "lng": 22.215,
+    "lat": -33.393
+   },
+   "atlas": {
+    "card_text": "The Cango Caves are located in Precambrian limestones at the foothills of the Swartberg range near the town of Oudtshoorn, in the Western Cape Province of South Africa. The principal cave is one of the country's finest, best known, and most popular tourist caves and attracts many visitors from overseas. Although the extensive system of tunnels and chambers go on for over 4 km, only about a quarter of this is open to visitors, who may proceed into the cave only in groups supervised by a guide.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1033211",
+    "url": "https://www.wikidata.org/wiki/Q1033211",
+    "labels": {
+     "en": "Cango Caves",
+     "af": "Kangogrotte"
+    },
+    "description": "geographical object",
+    "instance_of": [
+     "archaeological site",
+     "show cave"
+    ],
+    "coordinates": {
+     "lat": -33.393,
+     "lng": 22.215
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "660",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Oudtshoorn"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cango Caves-001.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cango_Caves-001.JPG/960px-Cango_Caves-001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cango_Caves-001.JPG",
+     "credit": "Rute Martins of Leoa's Photography (www.leoa.co.za)",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-04-27",
+     "description": "Stalagmites and stalactites Van Zyl hall of the Cango Caves, in the Swartberg, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cango Caves",
+     "url": "https://en.wikipedia.org/wiki/Cango_Caves",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cango Caves are located in Precambrian limestones at the foothills of the Swartberg range near the town of Oudtshoorn, in the Western Cape Province of South Africa. The principal cave is one of the country's finest, best known, and most popular tourist caves and attracts many visitors from overseas. Although the extensive system of tunnels and chambers go on for over 4 km (2+1⁄2 mi), only about a quarter of this is open to visitors, who may proceed into the cave only in groups supervised by a guide.",
+     "sections": {
+      "History": "Cave paintings and artifacts indicate that the caves were in use throughout prehistory over a long period during the Middle and Later Stone Ages.\nThe caves were rediscovered in modern times in 1780 by a local farmer named Jacobus Van Zyl. The chamber he first was lowered down into was found to be as long as a football field, and is named Van Zyl Hall in his honor. Further exploration was done and a second chamber discovered in 1792. The caves soon became a popular place to visit.\nIn 1829 Dr Andrew Smith visited the Cango Caves, which contained much to tempt his scientific curiosity.\nA.J.H. Goodwin, an archaeologist at the University of Cape Town, carried out a test excavation in the Cango Caves in 1930 which found stone artefacts and other cultural material.\nThe Cango Caves Ordinance of 1999 gave certain legal powers over the caves to what was then the Administrator of the Cape; legally, these same powers now devolve to the local government members of the executive. However, day-to-day management of the caves is the responsibility of the municipality of Oudtshoorn."
+     }
+    },
+    "af": {
+     "title": "Kangogrotte",
+     "url": "https://af.wikipedia.org/wiki/Kangogrotte",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kangogrotte is in die Swartberge geleë, naby Oudtshoorn in die Wes-Kaap, Suid-Afrika. Die ketting van grotte is 'n na raming 'n 20 miljoen jaar oue stelsel wat in Prekambriese kalkstene in die suidelike voetheuwels van die bergreeks gevorm het. Dit word as een van Suid-Afrika se grootste natuurwonders beskou, en is sedert die vroeë 19de eeu 'n gewilde toeriste-attraksie. Die deel wat vir die publiek toegangklik is, ontvang tans 250 000 of meer besoekers per jaar. Voorheen onbekende dele van die grotte is tot in die 1970's ontdek.",
+     "sections": {
+      "Geskiedenis": "Die grotte was bekend aan die San. Hulle het dit as skuilplek gebruik, 'n afleiding wat gemaak kan word weens die groot hoeveelheid tekeninge op die ingangsmure. Die ingang is in 1780 deur 'n veewagter van Doornrivier (huidige Herold), ene Jacobus van Zijl, ontdek toe hy na afgedwaalde vee op soek was. Later het Van Zijl 'n tou en agt slawe geneem om die grot te ondersoek. Hy is ongeveer 10 meter diep in die eerste groot saal (98 m lank, 49 m breed en 15 m hoog) laat sak. Die saal staan ter ere van hom as die Van Zijlsaal bekend.\nDie grotte is bekend daarvoor dat van die vroegste omgewingsbewaringswette in Suid-Afrika hier toegepas is. Lord Charles Somerset het naamlik in 1820 die eerste regulasies vir die grotte uitgevaardig om te verhoed dat besoekers stalaktiete afbreek of op die mure skryf. Die grond is in 1828 aan P. van der Westhuizen toegeken, wat die grotte beskerm het. Die veldkornet van die Kangovallei het begin om toegangsgeld te vra en boetes vir oortreders op te lê. Johnny van Wassenaar was die eerste gids toe hy in 1891 'n hek by die grotte se ingang aangebring het. Die beheer van die grotte is in 1921 na die munisipaliteit van Oudtshoorn oorgedra. Daardie jaar was daar 129 besoekers. Die grotte is in 1938 tot 'n nasionale monument verklaar. Slegs die eerste 760 m is vir die publiek toeganklik."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q2666120",
+   "spec_id": "Q2666120",
+   "name": "Diepkloof Rock Shelter",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 18.45278,
+    "lat": -32.38667
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2666120",
+    "url": "https://www.wikidata.org/wiki/Q2666120",
+    "labels": {
+     "en": "Diepkloof Rock Shelter"
+    },
+    "description": "rock shelter in South Africa",
+    "instance_of": [
+     "cave",
+     "archaeological site",
+     "rock shelter"
+    ],
+    "coordinates": {
+     "lat": -32.386666666667,
+     "lng": 18.452777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Western Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Diepkloof-general-view.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Diepkloof-general-view.JPG/960px-Diepkloof-general-view.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Diepkloof-general-view.JPG",
+     "credit": "Vincent Mourre / Inrap",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-11-21",
+     "description": "general view of Diepkloof Rock Shelter site, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Diepkloof Rock Shelter",
+     "url": "https://en.wikipedia.org/wiki/Diepkloof_Rock_Shelter",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Diepkloof Rock Shelter is a rock shelter in Western Cape, South Africa in which has been found some of the earliest evidence of the human use of symbols, in the form of patterns engraved upon ostrich eggshell water containers. These date around 60,000 years ago.\nThe symbolic patterns consist of lines crossed at right angles or oblique angles by hatching. It has been suggested that \"by the repetition of this motif, early humans were trying to communicate something. Perhaps they were trying to express the identity of the individual or the group.\"\nIn 2024, the Diepkloof Rock Shelter became a part of the World Heritage Site of Pleistocene Occupation Sites of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6102031",
+   "spec_id": "Q6102031",
+   "name": "Iziko South African Museum",
+   "name_af": "Suid-Afrikaanse Museum",
+   "type": "museum",
+   "loc": {
+    "lng": 18.41522,
+    "lat": -33.92864
+   },
+   "atlas": {
+    "card_text": "The Iziko South African Museum, formerly the South African Museum, is a South African national museum located in Cape Town. The museum was founded in 1825, the first in the country. It has been on its present site in the Company's Garden since 1897. The museum houses important African zoology, palaeontology, and archaeology collections.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6102031",
+    "url": "https://www.wikidata.org/wiki/Q6102031",
+    "labels": {
+     "en": "Iziko South African Museum",
+     "af": "Suid-Afrikaanse Museum"
+    },
+    "description": "museum in Cape Town, South Africa",
+    "instance_of": [
+     "national museum"
+    ],
+    "coordinates": {
+     "lat": -33.928641,
+     "lng": 18.415218
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1825-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Iziko South Africa Museum petrified wood.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Iziko_South_Africa_Museum_petrified_wood.JPG/960px-Iziko_South_Africa_Museum_petrified_wood.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Iziko_South_Africa_Museum_petrified_wood.JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-08 18:06:45",
+     "description": "The petrified wood column at the Iziko South Africa Museum front entrance at the Company Gardens\nA 245 million-year-old fossilized tree trunk from the Senekal district in the northern Free State of South Africa. One of many trees that originally grew along the river banks of the ancient Karoo plains"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Iziko South African Museum",
+     "url": "https://en.wikipedia.org/wiki/Iziko_South_African_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Iziko South African Museum, formerly the South African Museum (Afrikaans: Suid-Afrikaanse Museum), is a South African national museum located in Cape Town. The museum was founded in 1825, the first in the country. It has been on its present site in the Company's Garden since 1897. The museum houses important African zoology, palaeontology, and archaeology collections.\nIn 2012, the South African Museum was renamed to its present name. It is governed by the national museums' governing body, Iziko Museums of South Africa. Iziko is a Xhosa word meaning \"hearth\".",
+     "sections": {
+      "History": "The South African Museum was founded in 1825 by Lord Charles Somerset (1767–1831), who was Governor of the Cape Colony from 1814 to 1826.\nThe museum has been on its present site in the Company's Garden since 1897. It began as a general museum comprising natural history and material culture from local and other groups further afield. In time, it developed greater systematic organization and classification similar to the evolutionary models that were prominent in European and American museums in the late nineteenth and early twentieth centuries.\nFrank Talbot was appointed as marine biologist at the museum in 1958, being promoted to assistant director in 1962. In 1964 he emigrated to Australia to take up a position at the Australian Museum, where he was later director for 10 years. He was an eminent ichthyologist, who had two fish species named after him, one of which (Stanulus talboti) was collected during his time at the South African museum.  \nThis continued until the 1990s, with the reservation of cultural history museums for the display of settler histories and the relegation of material culture from other cultures to natural history and anthropology museums. \nIn September 2012 the South African Museum was renamed Iziko South African Museum (See #Governance below),"
+     }
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Museum",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Museum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Museum (Engels: Iziko South African Museum) is 'n natuurhistoriese museum in Kaapstad, Suid-Afrika. Die museum is in 1825 gestig en het in 1897 na sy huidige ligging in Koningin Victoriastraat verhuis. Afkortings vir die museum is: SAM, SAMC en SAMCT.\nDie versamelings bestaan uit fossiele van byna 700 miljoen jaar oud tot insekte en visse. Een van die groot versamelings is van vlinders.\nAlbert John Hesse was die kurator van die museum vir 51 jaar vanaf 1924 tot 1974.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1419469",
+   "spec_id": "Q1419469",
+   "name": "Iziko South African National Gallery",
+   "name_af": "Suid-Afrikaanse Nasionale Kunsmuseum",
+   "type": "museum",
+   "loc": {
+    "lng": 18.41717,
+    "lat": -33.92898
+   },
+   "atlas": {
+    "card_text": "The Iziko South African National Gallery is the national art gallery of South Africa located in Cape Town. It became part of the Iziko collection of museums – as managed by the Department of Arts and Culture – in 2001. It then became an agency of the Department of Arts and Culture. Its collection consists largely of Dutch, French and British works from the 17th to the 19th century. This includes lithographs, etchings and some early 20th-century British paintings. Contemporary art work displayed in the gallery is selected from many of South Africa's communities and the gallery houses an authoritative collection of sculpture and beadwork.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1419469",
+    "url": "https://www.wikidata.org/wiki/Q1419469",
+    "labels": {
+     "af": "Suid-Afrikaanse Nasionale Kunsmuseum",
+     "en": "South African National Gallery"
+    },
+    "description": "art museum spread over several locations",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -33.928984,
+     "lng": 18.417174
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1930-11-03",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "South Africa National Gallery.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/South_Africa_National_Gallery.jpg/960px-South_Africa_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_Africa_National_Gallery.jpg",
+     "credit": "PhilippN",
+     "licence": "CC BY-SA 3.0",
+     "date": "2006-09",
+     "description": "South African National Gallery, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Iziko South African National Gallery",
+     "url": "https://en.wikipedia.org/wiki/Iziko_South_African_National_Gallery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Iziko South African National Gallery is the national art gallery of South Africa located in Cape Town. It became part of the Iziko collection of museums – as managed by the Department of Arts and Culture – in 2001. It then became an agency of the Department of Arts and Culture. Its collection consists largely of Dutch, French and British works from the 17th to the 19th century. This includes lithographs, etchings and some early 20th-century British paintings. Contemporary art work displayed in the gallery is selected from many of South Africa's communities and the gallery houses an authoritative collection of sculpture and beadwork.",
+     "sections": {
+      "History": "At a meeting in the Cape Town Public Library, convened on 12 October 1850, proposals were discussed to erect a building in the Company's Garden for the purpose of exhibiting art. This occasion was the inaugural meeting of the South African Fine Arts Association, founded by Thomas Butterworth Bayley and Abraham de Smidt.  The Association went on to arrange the first ever exhibition of fine art in South Africa. This took place on 10 May 1851 in the school rooms in the Company's Garden in Cape Town. Its primary raison d'être remained the establishing of a permanent home for a National collection.\nThe National collection was founded in 1872 with a bequest of paintings from the estate of Thomas Butterworth Bayley. In 1875, the Association was able to purchase premises in the current Queen Victoria Street where the nucleus of the Art Gallery was exhibited. By the South African Art Gallery Act of 1895 the South African Government took over the collection in trust and purchased the premises from the Association for R12 000. A board of five trustees were elected in 1896 to manage the collection.\nThe National Gallery Act made provision for the building of new premises, but foundations were only laid in 1914. The collection was kept in a wing of the South African Museum from 1900 and the current building only officially opened to the public on 3 November 1930, by the Earl of Athlone.\n\nNotable contributions by Dr Alfred de Pass, Hyman Liberman, Sir Abe Bailey, Sir Edmund and Lady Davis and Lady Michaelis expanded the scope of the collection over the years. In 1937, the building was expanded to accommodate purchases that included South African artists. The first pieces by South African artists, by Anton van Wouw (African Head) and Neville Lewis (Adderley Street Flower-sellers), had been purchased in 1926.\nOne of Dean Hutton's most well-known works is the performance and installation piece Fuck White People, which was exhibited at the Iziko South African National Gallery in Cape Town in 2017. The work was vandalized at the gallery by members of the Cape Independence Party. It also became the subject of a legal challenge under South Africa's Equality Act; however, the Western Cape Equality Court ruled that the work constituted protected artistic expression and did not amount to hate speech."
+     }
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Nasionale Kunsmuseum",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Nasionale_Kunsmuseum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Nasionale Kunsmuseum (Engels: Iziko South African National Gallery) is die nasionale kunsmuseum van Suid-Afrika wat in Kaapstad geleë is. Die museum se versameling is in 1872 met die skenking van Butterworth Bayley se persoonlike galery begin.\nDie hoofgebou, wat deur Clelland & Mullins en F K Kendall ontwerp is, is in 1930 voltooi. Die bouwerk is befonds deur die Unie van Suid-Afrikaregering, die Stadsraad van Kaapstad en die Hyman Liberman Nalatenskap. Verskeie verbeteringe is sedertdien aangebring soos byvoorbeeld klimaatbeheer en verbeterde beligting in 1991.\nVerskeie ander kunsbeskermers het oor die jare bydraes aan die museum gemaak. Een van die belangrikste skenkings is die meer as 400 items insluitend skilderye, afdrukke en tekeninge wat deel vorm van die Sir Abe Bailey skenking. Die skenking deur die Suid-Afrikaanse mynmagnaat, politikus en finansier verteenwoordig een van die grootste Britse sportkunsversamelings wat deur enige openbare museum ter wêreld gehou word. Die Sir Abe Bailey Trust het ook by die instandhouding van die museum betrokke gebly en in die onlangse verlede aansienlike bydraes gemaak tot die bewaring van die versameling.\nVandag sluit die museum se permanente versameling hoë gehalte voorbeelde van Suid-Afrikaanse, Nederlandse, Vlaamse, Franse en Britse werke in. Verskeie 20ste eeuse kunstenaars word verteenwoordig insluitend lede van die New English Art Club en die Bloomsbury Groep. 'n Aantal werke van belangrike kunstenaars soos",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q28003638",
+   "spec_id": "Q28003638",
+   "name": "Zeitz Museum of Contemporary Art Africa",
+   "name_af": "Zeitz Museum van Kontemporêre Kuns Afrika",
+   "type": "museum",
+   "loc": {
+    "lng": 18.42278,
+    "lat": -33.90833
+   },
+   "atlas": {
+    "card_text": "Zeitz Museum of Contemporary Art Africa is a public non-profit museum in Cape Town, South Africa. Zeitz MOCAA opened on September 22, 2017 as the largest museum of contemporary art from Africa and its diaspora. The museum is located in the Silo District at the Victoria & Alfred Waterfront in Cape Town. A retail and hospitality property, the Waterfront receives around 24 million local and international visitors per year.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28003638",
+    "url": "https://www.wikidata.org/wiki/Q28003638",
+    "labels": {
+     "en": "Zeitz Museum of Contemporary Art Africa",
+     "af": "Zeitz Museum van Kontemporêre Kuns Afrika"
+    },
+    "description": "museum of contemporary art in South Africa",
+    "instance_of": [
+     "art museum"
+    ],
+    "coordinates": {
+     "lat": -33.908333333333,
+     "lng": 18.422777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2017-09-22",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Zeitz Museum of Contemporary Art Africa, Cape Town ( 1050775).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Zeitz_Museum_of_Contemporary_Art_Africa%2C_Cape_Town_%28_1050775%29.jpg/960px-Zeitz_Museum_of_Contemporary_Art_Africa%2C_Cape_Town_%28_1050775%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Zeitz_Museum_of_Contemporary_Art_Africa,_Cape_Town_(_1050775).jpg",
+     "credit": "Matti Blume",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-07-21 11:47:54",
+     "description": "Zeitz Museum of Contemporary Art Africa, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Zeitz Museum of Contemporary Art Africa",
+     "url": "https://en.wikipedia.org/wiki/Zeitz_Museum_of_Contemporary_Art_Africa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Zeitz Museum of Contemporary Art Africa (Zeitz MOCAA) is a public non-profit museum in Cape Town, South Africa. Zeitz MOCAA opened on September 22, 2017 as the largest museum of contemporary art from Africa and its diaspora. The museum is located in the Silo District at the Victoria & Alfred Waterfront in Cape Town. A retail and hospitality property, the Waterfront receives around 24 million local and international visitors per year.\nThe museum’s galleries feature temporary exhibitions and a permanent collection. The institution also includes the Centre for Art Education, a fellowship programme, an atelier artist residency, a retail shop, a rooftop restaurant, and a coffee shop.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Zeitz Museum van Kontemporêre Kuns Afrika",
+     "url": "https://af.wikipedia.org/wiki/Zeitz_Museum_van_Kontempor%C3%AAre_Kuns_Afrika",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Zeitz Museum van Kontemporêre Kuns Afrika (Zeitz MOCAA) is 'n kontemporêre kunsmuseum geleë by die V&A Waterfront in Kaapstad, Suid-Afrika. Dit is die grootste museum van kontemporêre Afrikakuns in die wêreld.\nDie museum is op 22 September 2017 geopen.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7128085",
+   "spec_id": "Q7128085",
+   "name": "Palm Tree Mosque",
+   "name_af": "Palmboom-moskee",
+   "type": "religious",
+   "loc": {
+    "lng": 18.41679,
+    "lat": -33.92477
+   },
+   "atlas": {
+    "card_text": "The Palm Tree Mosque, or the Church of Jan van Bougies, or the Dadelboom Mosque, is a former residence and current mosque in Long Street, Cape Town, South Africa. It is the oldest substantially unaltered building in Long Street.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7128085",
+    "url": "https://www.wikidata.org/wiki/Q7128085",
+    "labels": {
+     "en": "Palm Tree Mosque",
+     "af": "Palmboom-moskee"
+    },
+    "description": "mosque in South Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -33.92477,
+     "lng": 18.416793
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1820",
+    "opened": "1807",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Palm Tree Mosque.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Palm_Tree_Mosque.JPG/960px-Palm_Tree_Mosque.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Palm_Tree_Mosque.JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-15 18:11:21",
+     "description": "The Palm Tree Mosque, 185 Long Street, Cape Town.  Founded in 1807"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Palm Tree Mosque",
+     "url": "https://en.wikipedia.org/wiki/Palm_Tree_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Palm Tree Mosque, or the Church of Jan van Bougies, or the Dadelboom Mosque (Afrikaans: Dadelboom Mosque), is a former residence and current mosque in Long Street, Cape Town, South Africa. It is the oldest substantially unaltered building in Long Street.",
+     "sections": {
+      "History": "The building stands on land once owned by Hermanus Smuts, south-west of a block of land granted to him in 1751. The grant was bounded by Long, Leeuwen and Keerom Streets. After his wife died in 1754, portions of the property were sold off. At the time the property had stables on it. It was purchased by one J. M. Vogel and again, after Vogel's death in 1777, by Baron Willem Ferdinand van Reede van Oudtshoorn. In 1782 it was transferred to one of his sons. Successive owners were Daniel Hugo (1785), Daniel Krynauw (1786) and Carel Lodewijk Schot (1787).\nSchot went bankrupt, but is probably responsible for building the first residence in about 1788. The property was bought by J. P. Roux in 1790. Freed slaves Jan van Bougies and Frans van Bengalen bought the property in 1807 and Jan van Bougies became the sole owner in 1811. Jan and Frans, along with some followers, broke away from the Auwal Mosque, when the former failed to succeed as imam. When Jan van Bougies died in 1846, aged 112, he left the property to his wife Samida of the Cape, but specified that it continue to operate as a mosque, the second-oldest in Cape Town.\nThe second storey was presumable added after the house had been turned into a mosque some time between 1811 and 1821. There was once a garden in front of the house, in which two palm trees grew. Today there is one of the remaining trees, with a new tree planted on the 8 November 1965, to replace the one that was blown over by a strong wind. The low sash window and shortened door are not by design; Long Street was raised over the years."
+     }
+    },
+    "af": {
+     "title": "Palmboom-moskee",
+     "url": "https://af.wikipedia.org/wiki/Palmboom-moskee",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Palmboom-moskee (soms Dadelboom-moskee) in die Bo-Kaap is op een na die oudste moskee in Suid-Afrika.",
+     "sections": {
+      "Geskiedenis": "Die huis is gebou tussen 1787 en 1790 en is die oudste oorspronklike en hoofsaaklik onveranderde gebou in die straat. Jan van Broekies, ‘n Moslem en vrygstelde slaaf, trou met die dogter van sy imam. Omdat die VOC nie die Moslem-geloof aangemoedig het nie, het die gelowiges in privaat wonings vergader. Van Broekies koop die huis as woonhuis vir sy skoonouers en as moskee. In 1807 is dit die eiendom van die Moslems Frans van Bengalen en Jan van Bougies en omskep een kamer tot gebedsruimte. Vanaf 1811 is Van Bougies die alleeneienaar en word tussen 1811 en 1821 die boverdieping, een groot ruimte, aangebou."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q4026797",
+   "spec_id": "Q4026797",
+   "name": "Auwal Mosque",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 18.41492,
+    "lat": -33.92228
+   },
+   "atlas": {
+    "card_text": "The Auwal Mosque, alternatively spelled Awwal, Owal or Owwal, is a mosque in the Bo-Kaap neighbourhood of Cape Town, South Africa. It was completed in 1794 and was the first mosque established in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4026797",
+    "url": "https://www.wikidata.org/wiki/Q4026797",
+    "labels": {
+     "en": "Auwal Mosque"
+    },
+    "description": "mosque in Cape Town, South Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -33.92227777777778,
+     "lng": 18.414916666666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1794",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Auwal Mosque in Bo-Kaap.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Auwal_Mosque_in_Bo-Kaap.jpg/960px-Auwal_Mosque_in_Bo-Kaap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Auwal_Mosque_in_Bo-Kaap.jpg",
+     "credit": "LiebeB",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-09-05 10:28:47",
+     "description": "Auwal Mosque in Bo-Kaap is the oldest Mosque in Cape Town, Bo-Kaap area."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Auwal Mosque",
+     "url": "https://en.wikipedia.org/wiki/Auwal_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Auwal Mosque, alternatively spelled Awwal, Owal or Owwal, is a mosque in the Bo-Kaap neighbourhood of Cape Town, South Africa. It was completed in 1794 and was the first mosque established in South Africa.",
+     "sections": {
+      "History": "It was constructed in 1794 during the first British occupation of the Cape on land belonging to Coridon van Ceylon, a Vryezwarten (freed Black Muslim slave). Coridon's daughter, Saartjie van de Kaap, inherited the property that was being used as a warehouse, and donated it for the use as South Africa's first mosque. The mosque was constructed in 1794 with renovations completed in 1907 and extensive renovations done in 1936. It is the first mosque to observe public prayers and is where Cape Muslim traditions and the Arabic-Afrikaans language were first taught. It remains a symbol for Muslims of the recognition of Islam and the freedom of slaves to worship.\nQadi Abdussalam, affectionately known as Tuan Guru, was appointed the first imam. Tuan Guru was a religious leader and political prisoner. While in prison, he wrote the entire Quran from memory. This Quran is on display at the Auwal Mosque. Tuan Guru also used the mosque as a madrasa, or \"religious\" school, where he instructed both children and adults in matters of Islam. After Guru's death, Saartjie van de Kaap's husband, Achmad of Bengal, assumed the position of imam. This position was to be held by members of his family until the last imam from this family, Gasan Achmat, died in 1980. The position has since been filled by many imams, including the likes of Sheikh Salih Abadi. Currently, Moulana Mugammad Carr and Sheikh Ismail Londt are joint imams.\nDue to a dispute as to who was to be the next imam of the congregation, a portion of the Auwal congregation split off in 1807 and formed Cape Town's second mosque, the Palm Tree Mosque on Long Street."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q3643657",
+   "spec_id": "Q3643657",
+   "name": "Groote Schuur",
+   "name_af": null,
+   "type": "museum",
+   "loc": {
+    "lng": 18.464,
+    "lat": -33.96378
+   },
+   "atlas": {
+    "card_text": "Groote Schuur is an estate in Cape Town, South Africa. In 1657, the estate was owned by the Dutch East India Company which used it partly as a granary. Later, the farm and farmhouse was sold into private hands. Groote Schuur was later acquired by William De Smidt, and remained in the family's possession until it was sold by Abraham De Smidt, Surveyor General of the Cape Colony, in 1878, and was bought by Hester Anna van der Byl of the prominent Van Der Byl / Coetsee family. In 1891 Cecil Rhodes leased it from her. He later bought it from her in 1893 for £60,000, and had it converted and refurbished by the architect Sir Herbert Baker. The Cape Dutch building, located in Rondebosch, on the slopes of Devil's Peak, the outlying shoulder of Table Mountain, was originally part of the Dutch East India Company's granary constructed in the seventeenth century.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3643657",
+    "url": "https://www.wikidata.org/wiki/Q3643657",
+    "labels": {
+     "en": "Groote Schuur",
+     "af": "Groote Schuur"
+    },
+    "description": "estate: Dutch East India Company granary → Hester Anna van der Byl / Coetsee → Cecil Rhodes / Sir Herbert Baker → South African President official residence → museum",
+    "instance_of": [
+     "estate",
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.96378056,
+     "lng": 18.464
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Herbert Baker"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 111 0072 001-Groote Schuur-Wynberg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/9_2_111_0072_001-Groote_Schuur-Wynberg-s.jpg/960px-9_2_111_0072_001-Groote_Schuur-Wynberg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_111_0072_001-Groote_Schuur-Wynberg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/111/0072/001."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Groote Schuur",
+     "url": "https://en.wikipedia.org/wiki/Groote_Schuur",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groote Schuur (pronounced [ˈɣroːtə ˈsxyːr]; Dutch for 'big shed') is an estate in Cape Town, South Africa. In 1657, the estate was owned by the Dutch East India Company which used it partly as a granary. Later, the farm and farmhouse was sold into private hands. Groote Schuur was later acquired by William De Smidt, and remained in the family's possession until it was sold by Abraham De Smidt, Surveyor General of the Cape Colony, in 1878, and was bought by Hester Anna van der Byl of the prominent Van Der Byl / Coetsee family. In 1891 Cecil Rhodes leased it from her. He later bought it from her in 1893 for £60,000, and had it converted and refurbished by the architect Sir Herbert Baker. The Cape Dutch building, located in Rondebosch, on the slopes of Devil's Peak, the outlying shoulder of Table Mountain, was originally part of the Dutch East India Company's granary constructed in the seventeenth century.\nLittle of the original house remained after a fire in 1896. The traditional thatched roof was replaced by sturdier Welsh slates. Rhodes gave no strict instructions as to what he wanted from Baker. Rhodes abhorred any mechanically made items (such as hinges for windows) in the house and set out to remove them and have them replaced with brass and bronze items that would be cast. Baker replaced the front of the house, added a long stoep in the back and constructed a new wing. The wing contained a billiard room and master bedroom above on the second floor that contained a large ba",
+     "sections": {}
+    },
+    "af": {
+     "title": "Groote Schuur",
+     "url": "https://af.wikipedia.org/wiki/Groote_Schuur",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groote Schuur is die ampswoning van Suid-Afrika se Eerste Ministers of Staaspresidente gedurende parlementsittings in Kaapstad. Die opstal was aanvanklik 'n graanskuur van die Vereenigde Oost-Indische Compagnie, en is later deur D.G. Anosi in 'n woonhuis omgeskep. In 1893 is die opstal deur Cecil John Rhodes gekoop en sir Herbert Baker het opdrag ontvang om die huis volgens die tradisionele Kaaps-Hollandse boustyl te restoureer.\nDie huis is 3 jaar later gedeeltelik deur 'n brand verwoes, maar dit is weer deur sir Herbert herbou en vergroot. Rhodes het Groote Schuur in sy testament as ampswoning aan die toekomstige Eerste Ministers van Suid-Afrika bemaak. In 1657 het kommandeur Jan van Riebeeck beveel dat 'n groot graanskuur opgerig word. Die gebou, wat op 'n landgoed teen die hange van Duiwelspiek opgerig is, het later as De Schuur bekend gestaan. In November 1791 was die Vereenigde Oost-lndische Compagnie (VOC) weens moeilike omstandighede verplig om die hele landgoed van ongeveer 41 ha te verkoop.\nDit is toe vir 53 000 gulde (ongeveer R7 500) aan Christiaan Herholdt verkoop. De Schuur het daarna verskeie kere van eienaar verwissel. In 1812 het D.G. Anosi die eienaar geword, en hy het die naam van De Schuur na De Groote Schuur verander. Hy het terselfdertyd 'n ander skuur op die landgoed in 'n woonhuis omgeskep wat as De Onder Schuur bekend sou staan. ln 1822 het hy 'n deel van De Groote Schuur aan Jan Hoets verkoop, en in 1831 het hy De Onder Schuur aan regter William West ",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7070309",
+   "spec_id": "Q7070309",
+   "name": "Nurul Islam Mosque",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 18.41556,
+    "lat": -33.92194
+   },
+   "atlas": {
+    "card_text": "The Nurul Islam Mosque is a Sunni Islam mosque in the Bo-Kaap area of Cape Town, South Africa. When it was founded in 1834, the structure could hold 150 worshipers. Renovated in 2001, it can now hold 700 worshipers.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7070309",
+    "url": "https://www.wikidata.org/wiki/Q7070309",
+    "labels": {
+     "en": "Nurul Islam Mosque"
+    },
+    "description": "mosque in South Africa",
+    "instance_of": [
+     "mosque"
+    ],
+    "coordinates": {
+     "lat": -33.92194444,
+     "lng": 18.41555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1844",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Wikimania 2018 - Bo-Kaap 03.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Wikimania_2018_-_Bo-Kaap_03.jpg/960px-Wikimania_2018_-_Bo-Kaap_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wikimania_2018_-_Bo-Kaap_03.jpg",
+     "credit": "Liridon",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-07-17 14:43:42",
+     "description": "Bo-Kaap"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nurul Islam Mosque",
+     "url": "https://en.wikipedia.org/wiki/Nurul_Islam_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Nurul Islam Mosque is a Sunni Islam mosque in the Bo-Kaap area of Cape Town, South Africa. When it was founded in 1834, the structure could hold 150 worshipers. Renovated in 2001, it can now hold 700 worshipers.",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

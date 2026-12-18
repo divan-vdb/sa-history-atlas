@@ -1,0 +1,2430 @@
+{
+ "batch": "models-017",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q5471258",
+   "spec_id": "Q5471258",
+   "name": "Fort Grey TB Hospital",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.8269,
+    "lat": -33.02569
+   },
+   "atlas": {
+    "card_text": "Fort Grey TB Hospital is a specialised Provincial government-funded Tuberculosis and Chest hospital situated in East London, Eastern Cape in South Africa. It was established in 1955 and used to be a SANTA TB hospital.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5471258",
+    "url": "https://www.wikidata.org/wiki/Q5471258",
+    "labels": {
+     "en": "Fort Grey TB Hospital"
+    },
+    "description": "hospital in South Africa",
+    "instance_of": [
+     "hospital",
+     "tuberculosis sanatorium"
+    ],
+    "coordinates": {
+     "lat": -33.02569,
+     "lng": 27.8269
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1955",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "East London"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Grey TB Hospital",
+     "url": "https://en.wikipedia.org/wiki/Fort_Grey_TB_Hospital",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Grey TB Hospital is a specialised Provincial government-funded Tuberculosis and Chest hospital situated in East London, Eastern Cape in South Africa. It was established in 1955 and used to be a SANTA TB hospital.\nThe hospital departments include an Out Patients Department, Pharmacy, Anti-Retroviral (ARV) treatment for HIV/AIDS, X-ray Services, Laundry Services, Kitchen Services and Mortuary.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5278785",
+   "spec_id": "Q5278785",
+   "name": "Diocesan School for Girls, Grahamstown",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.5156,
+    "lat": -33.309
+   },
+   "atlas": {
+    "card_text": "The Diocesan School for Girls or DSG is a private boarding school for girls, situated in Makhanda (Grahamstown) in the Eastern Cape province of South Africa. It is one of the most expensive private girls' schools in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5278785",
+    "url": "https://www.wikidata.org/wiki/Q5278785",
+    "labels": {
+     "en": "Diocesan School for Girls"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "boarding school",
+     "educational institution",
+     "educational organization",
+     "academic institution",
+     "girls' school",
+     "religious school"
+    ],
+    "coordinates": {
+     "lat": -33.309,
+     "lng": 26.5156
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1874",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Diocesan School for Girls, Grahamstown",
+     "url": "https://en.wikipedia.org/wiki/Diocesan_School_for_Girls%2C_Grahamstown",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Diocesan School for Girls or DSG is a private boarding school for girls, situated in Makhanda (Grahamstown) in the Eastern Cape province of South Africa. It is one of the most expensive private girls' schools in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5126864",
+   "spec_id": "Q5126864",
+   "name": "Clarendon High School for Girls",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.89556,
+    "lat": -32.99472
+   },
+   "atlas": {
+    "card_text": "Clarendon High School for Girls is a public English medium high school for girls situated in the suburb of Selborne of KuGompo City in the Eastern Cape province of South Africa. It was founded in 1903 as East London Girls' High School; the brother school is Selborne College. It is one of the oldest schools for girls in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5126864",
+    "url": "https://www.wikidata.org/wiki/Q5126864",
+    "labels": {
+     "en": "Clarendon High School for Girls"
+    },
+    "description": "all-girls public school in East London, Eastern Cape, South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -32.99472222,
+     "lng": 27.89555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1903",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Clarendon High School for Girls",
+     "url": "https://en.wikipedia.org/wiki/Clarendon_High_School_for_Girls",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Clarendon High School for Girls is a public English medium high school for girls situated in the suburb of Selborne of KuGompo City in the Eastern Cape province of South Africa. It was founded in 1903 as East London Girls' High School; the brother school is Selborne College. It is one of the oldest schools for girls in South Africa.",
+     "sections": {
+      "History": "In 1872, Panmure Public School, a co-educational school, was founded by the German immigrant, Heinrich Muller. The boys' section became Selborne College in 1907, whereas the girls' section moved to Park Avenue in 1886 before becoming a separate school for girls from grades 1 to 10 in 1903. It was originally between Muir Street and Oxford Street, on the site currently occupied by Grens Primary but having then just been vacated by an Uitlander Refugee camp. In 1905, a new uniform was introduced, consisting of a navy gym with green and white colours on the blazers and hats. A school hostel was also established that year. In 1937, the upper grades were moved to new premises on the corner of Connaught Avenue and Oxford Street, and the lower grades remained as a separate school. The name \"Clarendon\" was given to both schools in 1957, after the former Governor-General of South Africa and his wife, the Lord and Lady Clarendon. In 1959, a \"Clarendon green\" uniform was introduced. In 1964 the school hostel, Connaught House, was destroyed by fire. The new hostel was opened in 1967. The school adopted a non-racial admissions policy in 1991."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7447530",
+   "spec_id": "Q7447530",
+   "name": "Selborne College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.89972,
+    "lat": -32.99444
+   },
+   "atlas": {
+    "card_text": "Selborne College is a semi-private English medium male-only school situated in the suburb of Selborne and Belgravia of KuGompo City in the Eastern Cape province of South Africa; it is one of the few colleges in the Eastern Cape province. It is one of the oldest schools in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7447530",
+    "url": "https://www.wikidata.org/wiki/Q7447530",
+    "labels": {
+     "en": "Selborne College"
+    },
+    "description": "boarding school in East London, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -32.99444444,
+     "lng": 27.89972222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1872",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "East London"
+    ],
+    "picture_for_reference_only": {
+     "file": "Selborne College.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Selborne_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Selborne_College.jpg",
+     "credit": "Kbluebulls",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-08-03",
+     "description": "Selborne College Crest"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Selborne College",
+     "url": "https://en.wikipedia.org/wiki/Selborne_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Selborne College is a public English medium male-only school situated in the suburb of Selborne and Belgravia (the suburb was named after the school) of KuGompo City in the Eastern Cape province of South Africa; it is one of the few colleges in the Eastern Cape province. It is one of the oldest schools in South Africa.",
+     "sections": {
+      "History": "Selborne College was founded in 8 October 1872 by Pastor Heinrich Muller, a German settler, and at that stage was known as the Panmure Public School. In 1880 the first recorded sporting engagement involving the school took place: a cricket match against Dale College in King William's Town.\nIn 1892 another sporting milestone was reached when this school played its first rugby match. Again the opponents were Dale College.\nAfter Pastor Muller's resignation in 1896, John Young piloted the school through an eventful seven-year period that encompassed the Anglo-Boer War and saw the school move premises to Muir Street. It was under headmaster George Rattray, in 1907, that the school was named Selborne College in honour of the Second Earl of Selborne, High Commissioner from 1905 to 1910, whose Selborne Memorandum became the blueprint for the Union of South Africa.\nThe Selborne family coat of arms and motto were adopted as the College badge and motto: Palma Virtuti ('Reward is to the Brave') underpins the approach to both the academic and extra-curricular activities of the school. By 1920 it became evident that the school was once again outgrowing its premises and in May 1922 the foundation stone was laid by Sir Frederic de Waal, Administrator of the Cape, on the present site of Selborne College.\nDr Rattray, when he handed over the reins to George Floyd at the beginning of 1931, had forged the character of Selborne. Under Floyd emphasis was laid on sporting as well as academic achievement and in the post-war years Selborne continued to maintain an impressive record of progress. Floyd was succeeded by John Perry (1949–1958), after whom came Alan Barker (1959–1968).\nJohn Stonier took over the reins of the school in 1969, and was succeeded by Tim Gordon (1981–1992), in whose final year the East London City Council presented the College with an illuminated address in recognition of the school's 120 years of service to the community. 1993 saw Alan (Sam) Gunn take over as headmaster until his retirement in November 2014. The current headmaster Andrew Dewar was appointed in 2015 and is the first Old Selbornian to fill the post having matriculated from Selborne College in 1988.\nSelborne College is still heavily reliant on traditions; one of these is the Ceremony of the Key, instituted in 1924 at the unveiling of the War Memorial statue of the young soldier that stands in front of the school, and takes place on Founders' Day. With this ceremony, boys reaffirm their recognition of the achievements and sacrifices of the past and of their responsibilities to the future."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7913671",
+   "spec_id": "Q7913671",
+   "name": "Van Stadens Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.2465,
+    "lat": -33.9615
+   },
+   "atlas": {
+    "card_text": "Construction on Van Stadens Wind Farm outside Port Elizabeth in the Eastern Cape, was started in September 2012. This project was part of Bid Window 1 of the South African government’s Renewable Energy Independent Power Producer Procurement Programme (REIPPPP).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7913671",
+    "url": "https://www.wikidata.org/wiki/Q7913671",
+    "labels": {
+     "en": "Van Stadens Wind Farm"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.9615,
+     "lng": 25.2465
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Van Stadens Wind Farm-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Van_Stadens_Wind_Farm-001.jpg/960px-Van_Stadens_Wind_Farm-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Van_Stadens_Wind_Farm-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-12-21 16:36:51",
+     "description": "Van Stadens Wind Farm, Easten Cape, South Africa, seen from Aston Bay"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Van Stadens Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Van_Stadens_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Construction on Van Stadens Wind Farm outside Port Elizabeth in the Eastern Cape, was started in September 2012. This project was part of Bid Window 1 of the South African government’s Renewable Energy Independent Power Producer Procurement Programme (REIPPPP).\nThe South African renewable energy company, MetroWind, is proceeding with the R550-million project which will provide power to the Nelson Mandela Bay municipality. The company will construct nine 3-megawatt wind turbines, boosting the local electricity grid, accounting for nearly half the 10 percent renewable energy target planned for Nelson Mandela Bay, and providing power for around 5 000 homes.\nIn March 2012 South Africa released The Wind Atlas for South Africa, helping to identify other suitable wind energy sites in the Eastern, Western and Northern Cape provinces, and collating some 30 years' of wind data. A website displays wind speed, frequency, direction and estimated power output, and will be regularly updated as new measurements become available. South Africa has excellent wind energy sites located along its coast and in several inland areas. The country plans to produce 42% of all new electricity generation over the next 20 years from renewable sources. At the moment 90% of its energy is from coal, leaving an enormous carbon footprint.\nAlso participating in the project are the South African Weather Service, the University of Cape Town's Climate System Analysis Group, and the Council for Scientific and Indust",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7586886",
+   "spec_id": "Q7586886",
+   "name": "St. Andrew's Preparatory School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.51247,
+    "lat": -33.30659
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7586886",
+    "url": "https://www.wikidata.org/wiki/Q7586886",
+    "labels": {
+     "en": "St. Andrew's Preparatory School"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -33.30659,
+     "lng": 26.51247
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1885-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Andrew's Preparatory School",
+     "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_Preparatory_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Andrew's Preparatory School is a private, co-educational boarding school in Makhanda (Grahamstown), Eastern Cape, South Africa.",
+     "sections": {
+      "History": "The school was founded in 1885 and has an Anglican foundation."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18359016",
+   "spec_id": "Q18359016",
+   "name": "Victory House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04074,
+    "lat": -26.20577
+   },
+   "atlas": {
+    "card_text": "Victory House, originally known as Permanent Buildings, is located on the corner of Harrison and Fox Streets in Marshalltown. The building is of great historical and architectural significance and is famous for having Johannesburg's first lift.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18359016",
+    "url": "https://www.wikidata.org/wiki/Q18359016",
+    "labels": {
+     "en": "Victory House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.205767747490604,
+     "lng": 28.040744085217153
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1897",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "JHFMARS Victory house 187 p2+009 cropped.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JHFMARS_Victory_house_187_p2%2B009_cropped.jpg/960px-JHFMARS_Victory_house_187_p2%2B009_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JHFMARS_Victory_house_187_p2%2B009_cropped.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-06-13 09:36:30",
+     "description": "This is the Victory house in Marshallstown Johannesburg South Africa, it is part of the archived works from the Johannesburg Heritage Foundation given to Joburgpedia and other Wikimedia projects."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Victory House",
+     "url": "https://en.wikipedia.org/wiki/Victory_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Victory House, originally known as Permanent Buildings, is located on the corner of Harrison and Fox Streets in Marshalltown. The building is of great historical and architectural significance and is famous for having Johannesburg's first lift.",
+     "sections": {
+      "History": "The building was originally built and named  Permanent Building by the South African Permanent Mutual and Investment Society which was founded in Kimberley in November 1883, the objective being to assist people of small means to acquire their own property, and to provide facilities for the deposit of savings where they could earn interest. The first branch opened in Johannesburg in 1889 and moved into the new five storey building, now called Victory House, in 1897."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18128533",
+   "spec_id": "Q18128533",
+   "name": "National Bank Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03986,
+    "lat": -26.20508
+   },
+   "atlas": {
+    "card_text": "The National Bank Building also known as the Corner House is situated on the corner of Market and Simmonds Streets in Johannesburg. The address 38-40 Simmonds Street corresponds to Stand 205 F.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18128533",
+    "url": "https://www.wikidata.org/wiki/Q18128533",
+    "labels": {
+     "en": "National Bank Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.205083333333334,
+     "lng": 28.03986111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1904",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "JHB CBD National Bank Building st no 205 f 001 - Copy.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/JHB_CBD_National_Bank_Building_st_no_205_f_001_-_Copy.jpg/960px-JHB_CBD_National_Bank_Building_st_no_205_f_001_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JHB_CBD_National_Bank_Building_st_no_205_f_001_-_Copy.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-06-28 02:28:23",
+     "description": "This is the National Bank Building in Simmonds street Johannesburg. These are works from the Johannesburg Heritage Foundation donated to be used in Wikimedia and its other projects"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "National Bank Building",
+     "url": "https://en.wikipedia.org/wiki/National_Bank_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The National Bank Building also known as the Corner House is situated on the corner of Market and Simmonds Streets in Johannesburg. The address 38-40 Simmonds Street corresponds to Stand 205 F.\nIt was designed by renowned architects Leck and Emley in 1903, and construction was completed in 1904. Leck and Emley also designed the neighbouring Corner House building in 1902, which was finished in 1904 on the corner of Simmonds and Commissioner Streets. The facade of the new National Bank Building blended well with that of the Corner House, and it is believed that J.B.Taylor, chairman of Corner House as well as a director of the National Bank, proposed the plan of combining the two.\nFifty years later, in 1953, the bank (now Barclays) duplicated Taylor's thinking, and Gordon Leith was commissioned to design the third part of the building – the Market Street extension – in keeping with the two existing structures to form a cohesive unit.\nIt was refurbished by the current owners, Barclays Bank.",
+     "sections": {
+      "History": "Before the National Bank Building was built, the site on Simmonds Street had been owned by several different organisations, including the Beaconsfield Hotel in 1889, Baldwin Chambers in 1890, National Bank of the Z.A.R. in 1892, Chamber of Mines in 1894, and in 1899 the New Court Building.\nThe building was altered by architects G. Leith & Partners in 1953-56, to gain two further storeys and additions were created on Stands 750 and 751. The additional floors were designed in such a way as to respect the original building and to create a harmonious facade. In 2004, the National Bank House was purchased from First Rand (or First National Bank) by Urban Ocean Property Developers (PTY)LTD. This privately owned company took a long term view on the history of Johannesburg inner city as the financial capital of the African continent (or the \"City of Gold\"), and undertook to start a rejuvenation process in the 'Financial District' of Johannesburg. They secured the filming of Trump's \"The Apprentice\" and created a luxury penthouse apartment of over 8000 sq.ft on the top floor of the National Bank House, thereby creating renewed interest in the old city. Today the National Bank House is once again fully tenanted with high-end colleges, law firms, accountants and other professionals. The old Banking Mall on the ground floor of the building is a popular venue for high-end functions from nearby banks, government and product launches."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18110398",
+   "spec_id": "Q18110398",
+   "name": "Berea Fire Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0472,
+    "lat": -26.1824
+   },
+   "atlas": {
+    "card_text": "The Berea Fire station was constructed to serve the northern district of Johannesburg in 1910. It is situated in stand 927/8 on Mitchell Street in Berea. It is sometimes known as the Doll's House and it is the oldest functioning fire station in Johannesburg. The station was built in a time when Johannesburg had electricity but paraffin lamps were still providing lighting, which added to serious fire threats.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18110398",
+    "url": "https://www.wikidata.org/wiki/Q18110398",
+    "labels": {
+     "en": "Berea Fire Station"
+    },
+    "description": "fire station in Berea, Johannesburg, South Africa",
+    "instance_of": [
+     "fire station"
+    ],
+    "coordinates": {
+     "lat": -26.1824,
+     "lng": 28.0472
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1910",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Berea"
+    ],
+    "picture_for_reference_only": {
+     "file": "Berea fire station jhf 3.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Berea_fire_station_jhf_3.jpg/960px-Berea_fire_station_jhf_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Berea_fire_station_jhf_3.jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-09-10 19:48:46",
+     "description": "These are works from the Johannesburg Heritage Foundation with the  Joburgpedia project which I'm the Wikipedian in Residence. This picture depicts the Berea fire station which was built in 1910. The building is found in Johannesburg Berea."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Berea Fire Station",
+     "url": "https://en.wikipedia.org/wiki/Berea_Fire_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Berea Fire station was constructed to serve the northern district of Johannesburg in 1910. It is situated in stand 927/8 on Mitchell Street in Berea. It is sometimes known as the Doll's House and it is the oldest functioning fire station in Johannesburg. The station was built in a time when Johannesburg had electricity but paraffin lamps were still providing lighting, which added to serious fire threats.",
+     "sections": {
+      "History": "The need for a fire brigade in Johannesburg began prior to 1900 when gold was discovered and the town became a mining town. Prospective gold miners constructed a wide range of dwellings using thatched timber, corrugated iron and canvas which were highly flammable. Johannesburg grew rapidly and increased building developments led to many fire outbreaks and the Johannesburg Consolidated Investment Company led by Barney Barnato donated stands to build the fire station.\n\nThe foundation stone was laid on 15 October 1910 by Mrs D.W.Sims, mayoress of Johannesburg. She was the sister of Harry Graumann who was the mayor at that time, and the first Jewish mayor of Johannesburg.\nThe first fire engines were horse drawn and were later motorized. After World War I petrol driven engines were used. The fireman's quarters were rebuilt around 1960.  The dormer windows and garages were later additions."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q30604109",
+   "spec_id": "Q30604109",
+   "name": "Shell House (Johannesburg)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04641,
+    "lat": -26.1992
+   },
+   "atlas": {
+    "card_text": "Shell House is an office building located at 51 Plein Street, Johannesburg. It was donated to South Africa's African National Congress (ANC) by the oil company Shell. The ANC has governed the country since 1994. The ANC is now located in Luthuli House. It was the scene of the Shell House massacre on 28 March 1994, when ANC security guards opened fire on a crowd of about 20,000 supporters of the rival Inkatha Freedom Party (IFP), killing nineteen people.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q30604109",
+    "url": "https://www.wikidata.org/wiki/Q30604109",
+    "labels": {
+     "en": "Shell House"
+    },
+    "description": "former ANC headquarters in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1992,
+     "lng": 28.04641
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Shell House (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Shell_House_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Shell House is an office building located at 51 Plein Street, Johannesburg. It was donated to South Africa's African National Congress (ANC) by the oil company Shell. The ANC has governed the country since 1994. The ANC is now located in Luthuli House. It was the scene of the Shell House massacre on 28 March 1994, when ANC security guards opened fire on a crowd of about 20,000 supporters of the rival Inkatha Freedom Party (IFP), killing nineteen people.  \nThe ANC relocated its head office from Shell House to Luthuli House in 1997. \n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q90682834",
+   "spec_id": "Q90682834",
+   "name": "Hilton Sandton",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05981,
+    "lat": -26.10166
+   },
+   "atlas": {
+    "card_text": "The Hilton Sandton, also known as the Sandton Hilton, is a hotel on Rivonia Road in Sandton, South Africa, that has traded since 2024 as NH Sandton and later as NH Johannesburg Sandton. The 329-room building was developed by the Cavaleros Group, which still owns it, and was opened on 1 November 1997 by Charles, Prince of Wales. Hilton managed the hotel until Minor Hotels took over on 1 July 2024, and a phased renovation began in 2026. The Netherlands national football team was based at the hotel for the 2010 FIFA World Cup.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q90682834",
+    "url": "https://www.wikidata.org/wiki/Q90682834",
+    "labels": {
+     "en": "Hilton Sandton"
+    },
+    "description": "hotel in Sandton, South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -26.101657,
+     "lng": 28.059807
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1997",
+    "opened": "1997",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hilton Sandton",
+     "url": "https://en.wikipedia.org/wiki/Hilton_Sandton",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Hilton Sandton, also known as the Sandton Hilton, is a hotel on Rivonia Road in Sandton, South Africa, that has traded since 2024 as NH Sandton and later as NH Johannesburg Sandton. The 329-room building was developed by the Cavaleros Group, which still owns it, and was opened on 1 November 1997 by Charles, Prince of Wales. Hilton managed the hotel until Minor Hotels took over on 1 July 2024, and a phased renovation began in 2026. The Netherlands national football team was based at the hotel for the 2010 FIFA World Cup.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q104466194",
+   "spec_id": "Q104466194",
+   "name": "Oriental Plaza",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0246,
+    "lat": -26.2045
+   },
+   "atlas": {
+    "card_text": "The Oriental Plaza, known locally as the Plaza is a large shopping centre and tourist attraction in Fordsburg, a suburb of Johannesburg, South Africa. Consisting of multiple connected malls, it was created for Indian traders who were forcibly removed from nearby Fietas by the apartheid government.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q104466194",
+    "url": "https://www.wikidata.org/wiki/Q104466194",
+    "labels": {
+     "en": "Oriental Plaza"
+    },
+    "description": "Shopping centre and tourist attraction in Fordsburg, a suburb of Johannesburg, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.2045,
+     "lng": 28.0246
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Oriental Plaza Minaret.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Oriental_Plaza_Minaret.jpg/960px-Oriental_Plaza_Minaret.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oriental_Plaza_Minaret.jpg",
+     "credit": "fiverlocker",
+     "licence": "CC BY-SA 2.0",
+     "date": "2009-03-18",
+     "description": "Oriental Plaza Minaret"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oriental Plaza",
+     "url": "https://en.wikipedia.org/wiki/Oriental_Plaza",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Oriental Plaza, known locally as the Plaza is a large shopping centre and tourist attraction in Fordsburg, a suburb of Johannesburg, South Africa. Consisting of multiple connected malls, it was created for Indian traders who were forcibly removed from nearby Fietas by the apartheid government.",
+     "sections": {
+      "History": "Fourteenth Street in Fietas was a thriving business node, with shops owned by Indian businessmen. However, the apartheid government insisted, against objections by officials of the Johannesburg City Council, that the area would be \"white\" under the Group Areas Act. Initially all traders were to be removed to Lenasia, however, a plan was devised by the government's Department of Community Development, and the council, resulted in the development of the Oriental Plaza as a large shopping centre in Fordsburg. Development began in 1971, and it was completed in 1975, with the earliest merchants taking occupation in 1974. The compensation paid to Indian merchants who were evicted from businesses throughout Johannesburg was inadequate, however they were pressured into moving into the plaza. Café (convenience store) owners and general dealers were forced to create shops that sold goods which appealed to white customers, and to compete with merchants who were more experienced in selling those lines. Business was initially tightly controlled by the department, and shops were not allowed to merge. By the 1980s, restrictions eased, and owners were able to buy their premises.\nRed Square, a political meeting place in the 1940s and 1950s is now covered by Car Park 4 and the South Mall of the Oriental Plaza."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6667652",
+   "spec_id": "Q6667652",
+   "name": "Logistics House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0404,
+    "lat": -26.19506
+   },
+   "atlas": {
+    "card_text": "Logistics House is an office tower in Braamfontein, Johannesburg, South Africa. It was built in 1974 to a height of 95 metres (312 ft). It has 25 floors. The building is the former headquarters of South African Airways.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6667652",
+    "url": "https://www.wikidata.org/wiki/Q6667652",
+    "labels": {
+     "en": "Logistics House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.195059,
+     "lng": 28.0403951
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Logistics House",
+     "url": "https://en.wikipedia.org/wiki/Logistics_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Logistics House is an office tower in Braamfontein, Johannesburg, South Africa. It was built in 1974 to a height of 95 metres (312 ft). It has 25 floors. The building is the former headquarters of South African Airways.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6754139",
+   "spec_id": "Q6754139",
+   "name": "Maponya Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.90205,
+    "lat": -26.25871
+   },
+   "atlas": {
+    "card_text": "\nMaponya Mall is a shopping centre in Soweto, South Africa. The 65,000 square-metre development cost R650m to build and officially opened in September 2007. The mall was owned by South African entrepreneur and property developer Richard Maponya until his death in early January 2020 under The Maponya group in partnership with Investec and ZenProp property holdings.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6754139",
+    "url": "https://www.wikidata.org/wiki/Q6754139",
+    "labels": {
+     "en": "Maponya Mall"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.258715,
+     "lng": 27.902045
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Maponya Mall",
+     "url": "https://en.wikipedia.org/wiki/Maponya_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Maponya Mall is a shopping centre in Soweto, South Africa. The 65,000 square-metre development cost R650m to build and officially opened in September 2007. The mall was owned by South African entrepreneur and property developer Richard Maponya until his death in early January 2020 under The Maponya group in partnership with Investec and ZenProp property holdings.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5701352",
+   "spec_id": "Q5701352",
+   "name": "Hekro Towers",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04347,
+    "lat": -26.19951
+   },
+   "atlas": {
+    "card_text": "Hekro Towers is a skyscraper in the Central Business District of Johannesburg, South Africa. Standing at an estimated 384.47 feet, it is 30 storeys tall.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5701352",
+    "url": "https://www.wikidata.org/wiki/Q5701352",
+    "labels": {
+     "en": "Hekro Towers"
+    },
+    "description": "South African skyscraper",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.199508,
+     "lng": 28.043466
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg CBD"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hekro Towers",
+     "url": "https://en.wikipedia.org/wiki/Hekro_Towers",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hekro Towers is a skyscraper in the Central Business District of Johannesburg, South Africa. Standing at an estimated 384.47 feet (117.19 metres), it is 30 storeys tall.\nThe building was constructed in 1969 as the President Hotel, and later operated as a Holiday Inn, before being converted to offices. It is owned by the Universal Church of the Kingdom of God, which also owns a church located next door.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5286977",
+   "spec_id": "Q5286977",
+   "name": "Dobsonville Shopping Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.87251,
+    "lat": -26.22376
+   },
+   "atlas": {
+    "card_text": "Dobsonville Mall is a shopping centre in Johannesburg, South Africa. Located in Dobsonville, it was the first shopping centre to be built in Soweto and was seen as an early symbol of economic development in the area.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5286977",
+    "url": "https://www.wikidata.org/wiki/Q5286977",
+    "labels": {
+     "en": "Dobsonville Shopping Centre"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.22376,
+     "lng": 27.87251
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1994",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dobsonville Shopping Centre",
+     "url": "https://en.wikipedia.org/wiki/Dobsonville_Shopping_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Dobsonville Mall is a shopping centre in Johannesburg, South Africa. Located in Dobsonville, it was the first shopping centre to be built in Soweto and was seen as an early symbol of economic development in the area.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5184565",
+   "spec_id": "Q5184565",
+   "name": "Cresta Shopping Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.9737,
+    "lat": -26.1305
+   },
+   "atlas": {
+    "card_text": "Cresta Shopping Centre is a shopping centre in Randburg, South Africa. It is located on the border of Northcliff and Cresta. It has gone through multiple extensions and refurbishments. The mall is owned by Pareto, a unit of the Public Investment Corporation.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5184565",
+    "url": "https://www.wikidata.org/wiki/Q5184565",
+    "labels": {
+     "en": "Cresta Shopping Centre"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.1305,
+     "lng": 27.9737
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1977",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cresta Shopping Centre",
+     "url": "https://en.wikipedia.org/wiki/Cresta_Shopping_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Cresta Shopping Centre is a shopping centre in Randburg, South Africa. It is located on the border of Northcliff and Cresta. It has gone through multiple extensions and refurbishments.  The mall is owned by Pareto, a unit of the Public Investment Corporation.\nThe original design of the shopping centre had a model train which would run through the centre of the shopping centre stopping at various places around the inner mall to allow passengers off. The train would then come out one of the entrances and around a loop. Turning the train around inside the centre was done on a giant turntable, which became more popular to watch than the train itself. The train was removed in approximately 1992.\nCresta was built in 1977. The first refurbishment finished in 1987 for the tenth anniversary adding the section from present day Showbiz ending just past Edgars. It was during this refurbishment that the train was added with the outside fun park with castle and pirate ship with water cannons. The transformation to family shopping mall is probably the recipe for its success. In 1990 the second refurbishment was completed bridging the road and adding an ice skating rink. The ice skating rink was subsequently changed into a cinema complex. In 2002 more additions were added including a third floor near CNA, an extension and parking lot at Stuttafords where the original Checkers stood, and an extension past the cinemas including a theatre and restaurant complex.\nFurther remodeling and expansion",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5330679",
+   "spec_id": "Q5330679",
+   "name": "Eastgate Shopping Centre, Johannesburg",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.11639,
+    "lat": -26.17972
+   },
+   "atlas": {
+    "card_text": "Eastgate Shopping Centre is a super-regional shopping centre in Bedfordview, near Bedford Gardens and the Johannesburg city centre in Gauteng. It remains one of the largest centres in the country and is the fourth largest shopping centre in Gauteng, after Mall of Africa, Sandton City and Menlyn Park. The centre lies next to the R24 airport freeway, between the Johannesburg CBD to the west and O. R. Tambo International Airport to the east.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5330679",
+    "url": "https://www.wikidata.org/wiki/Q5330679",
+    "labels": {
+     "en": "Eastgate shopping centre, Johannesburg"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.179722222222,
+     "lng": 28.116388888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1979",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Eastgate Shopping Centre, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Eastgate_Shopping_Centre%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Eastgate Shopping Centre is a super-regional shopping centre in Bedfordview, near Bedford Gardens and the Johannesburg city centre in Gauteng. It remains one of the largest centres in the country and is the fourth largest shopping centre in Gauteng, after Mall of Africa, Sandton City and Menlyn Park. The centre lies next to the R24 airport freeway, between the Johannesburg CBD to the west and O. R. Tambo International Airport to the east.",
+     "sections": {
+      "History": "Eastgate was Johannesburg's first 'super-regional' shopping centre. The decision to build Eastgate was taken in 1974 by Rapp & Maister. It was to be built on an 18 ha site with 5 ha inside the Johannesburg municipality while the other 13 ha was in Bedfordview. It was planned to be opened in 1978 and would have 90,000sqm of retail space with major tenants being OK Bazaars, Edgars, Woolworths, Greatermans and John Orrs. There would be another 180 smaller stores, four cinemas and 5,000 parking bays. When it opened in 1979, it was the largest shopping centre in the Southern Hemisphere."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5182841",
+   "spec_id": "Q5182841",
+   "name": "Crawford College, Pretoria",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.21585,
+    "lat": -25.76633
+   },
+   "atlas": {
+    "card_text": "Crawford International Pretoria is a private school in Pretoria, Gauteng, South Africa. It has active sporting and cultural programs.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5182841",
+    "url": "https://www.wikidata.org/wiki/Q5182841",
+    "labels": {
+     "en": "Crawford College, Pretoria"
+    },
+    "description": "private & boarding school in Pretoria, Gauteng, South Africa",
+    "instance_of": [
+     "private school",
+     "boarding school",
+     "high school"
+    ],
+    "coordinates": {
+     "lat": -25.76633,
+     "lng": 28.21585
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1996",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Crawford College, Pretoria",
+     "url": "https://en.wikipedia.org/wiki/Crawford_College%2C_Pretoria",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Crawford International Pretoria is a private school in Pretoria, Gauteng, South Africa. It has active sporting and cultural programs.",
+     "sections": {
+      "History": "Crawford International Pretoria, the Pretoria campus of the Crawford schools, a network of private schools has its roots in the Carmel school to educate the large local Jewish community. After being acquired by Graeme Crawford, it underwent expansion and transformation. The buildings were extended and renovated. A new media center, art studio, technology and design studio, and drama classrooms were built.\nThe school has basketball courts, a cricket field, a swimming pool, and the Harlequins Field adjacent to the campus. The school has won the Co-ed Inter-High Gala, a swimming event in 2005, 2006, and 2007. Numerous South African Olympic Team swimmers, including Cameron van der Burgh, Jarred Crous, Michael Meyer, Michelle Weber and Dylan Bosch, were students at Crawford College Pretoria."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7059468",
+   "spec_id": "Q7059468",
+   "name": "Northgate Shopping Centre, Johannesburg",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.94658,
+    "lat": -26.06081
+   },
+   "atlas": {
+    "card_text": "Northgate Shopping Centre is a regional shopping centre located in Northgate, Randburg, in northern Johannesburg, Gauteng, South Africa. The centre opened in the 1991, and it serves the surrounding residential suburbs along with being notable for housing one of the remaining public ice rinks in the Johannesburg area, as well as the WeBuyCars Dome, an indoor car showroom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7059468",
+    "url": "https://www.wikidata.org/wiki/Q7059468",
+    "labels": {
+     "en": "Northgate Shopping Centre, Johannesburg"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.060807420820428,
+     "lng": 27.946575117194914
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Northgate Shopping Centre, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Northgate_Shopping_Centre%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Northgate Shopping Centre is a regional shopping centre located in Northgate, Randburg, in northern Johannesburg, Gauteng, South Africa. The centre opened in the 1991, and it serves the surrounding residential suburbs along with being notable for housing one of the remaining public ice rinks in the Johannesburg area, as well as the WeBuyCars Dome, an indoor car showroom.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7715781",
+   "spec_id": "Q7715781",
+   "name": "The Bassline (club)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03082,
+    "lat": -26.20472
+   },
+   "atlas": {
+    "card_text": "The Bassline live music venue and club was established in 1994 in the Melville neighborhood of Johannesburg, South Africa. The venue closed in 2003 and reopened the following year in the downtown Newtown Cultural Precinct, featuring a concert venue with a capacity of 1000 and a performing space with 150 seats. In its 24-year history, Bassline hosted over 3200 concerts featuring many emerging music acts and well-known South African, African, and global music icons.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7715781",
+    "url": "https://www.wikidata.org/wiki/Q7715781",
+    "labels": {
+     "en": "The Bassline"
+    },
+    "description": "music venue in Johannesburg",
+    "instance_of": [
+     "nightclub"
+    ],
+    "coordinates": {
+     "lat": -26.20471921611754,
+     "lng": 28.03081643877052
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1994",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Bassline (club)",
+     "url": "https://en.wikipedia.org/wiki/The_Bassline_%28club%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Bassline live music venue and club was established in 1994 in the Melville neighborhood of Johannesburg, South Africa. The venue closed in 2003 and reopened the following year in the downtown Newtown Cultural Precinct, featuring a concert venue with a capacity of 1000 and a performing space with 150 seats. In its 24-year history, Bassline hosted over 3200 concerts featuring many emerging music acts and well-known South African, African, and global music icons. \nMusicians who have played at Bassline include Hugh Masekela, Miriam Makeba, Johnny Clegg, Vusi Mahlasela, Zim Ngqawana, Moses Molelekwa, Paul Hanmer, Marcus Wyatt, Tumi and the Volume and Jimmy Dludlu, among others.\nMany popular albums were recorded live at the Bassline, and the record company of the same name became a fixture in the Johannesburg music scene. Vusi Mahlasela and Louis Mhlanga recorded their live album Live at the Bassline in 1999.\nFrom 2017, Bassline evolved into Bassline Live, producing and promoting live concerts for broadcast and live audiences. Bassline Live hosts regular performances at Johannesburg's Lyric Theatre at Gold Reef City, as well as annual festivals - Bassline Festival held on the Saturday closest to the Africa Union's official Africa Day on 25 May, Bassline Summer Fest in December, and the Fete de la Musique Festival for the French Institute of South Africa.\nBassline's history is chronicled in Last Night at the Bassline, by David B. Coplan & Oscar Gutierrez.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6382263",
+   "spec_id": "Q6382263",
+   "name": "Kearsney College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.74781,
+    "lat": -29.76555
+   },
+   "atlas": {
+    "card_text": "Kearsney College is a private boarding, English medium high school for boys in Botha's Hill, a small town between the provincial capital of Pietermaritzburg and Durban, in the KwaZulu-Natal province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6382263",
+    "url": "https://www.wikidata.org/wiki/Q6382263",
+    "labels": {
+     "en": "Kearsney College"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.765548,
+     "lng": 30.74781
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1921",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Botha's Hill"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kearsney College",
+     "url": "https://en.wikipedia.org/wiki/Kearsney_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kearsney College is a private boarding, English medium high school for boys in Botha's Hill, a small town between the provincial capital of Pietermaritzburg and Durban, in the KwaZulu-Natal province of South Africa.",
+     "sections": {
+      "History": "Kearsney College was founded by Sir Liege Hulett in 1921. Hulett founded what would become Tongaat Hulett Sugar. Sir Liege Hulett cherished the idea of establishing a boys' school for Methodist ministers and their sons and those of the families of the free churches. Kearsney took its name from Kearsney, Kent where Sir Liege Hulett had moved to where his father established St Martin's Academy.\nHe considered Kearsney House, the house he originally built for his family, ideally suited for this purpose. On 29 November 1920, a contract was signed with the Wesleyan Church to use Kearsney House as a school. This was the birth of Kearsney College and remains a living memorial to Sir Liege. The school opened with 11 boys. Kearsney College remained at the Kearsney Estate until June 1939, when it moved to its present site at Botha's Hill between Pietermaritzburg and Durban. The decision to move the school was based on the reluctance of parents to send their sons to a school on the north coast that suffered many cases of malaria in the 1930s. However, none were reported at Kearsney.  On hearing of this, Mr Clement Stott of Botha’s Hill donated 25 acres (10 ha) of land. At the same time, Mr JJ Crookes offered to build a boarding house. The move was completed a month before the beginning of World War II. The new Kearsney College opened with 196 boys.\nKearsney's badge was designed by the then-headmaster, Mr RH Matterson, and the chaplain, the Rev. WH Irving, in about 1923. The greyhound is taken from the arms of the founder, Sir James Liege Hulett The scallop shells and the dividing chevron are from the arms of the founder of Methodism, John Wesley. The pheon, or arrowhead, is taken from the badge of Sidney Sussex College, Cambridge, where Matterson studied. The motto Carpe Diem, traditionally at Kearsney translated \"Seize the Day,\" comes from the Roman poet Horace."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6255707",
+   "spec_id": "Q6255707",
+   "name": "John Ross House (Durban, South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.03011,
+    "lat": -29.86082
+   },
+   "atlas": {
+    "card_text": "\nThe John Ross House in Durban, South Africa is a 33-storey skyscraper on Victoria Embankment.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6255707",
+    "url": "https://www.wikidata.org/wiki/Q6255707",
+    "labels": {
+     "en": "John Ross House"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.86082,
+     "lng": 31.03011
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": {
+     "file": "John Ross Statue, Durban.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/John_Ross_Statue%2C_Durban.JPG/960px-John_Ross_Statue%2C_Durban.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:John_Ross_Statue,_Durban.JPG",
+     "credit": "Daemonic Kangaroo",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-04-06 15:38:58",
+     "description": "Statue of \"John Ross\" outside John Ross House, Durban"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "John Ross House (Durban, South Africa)",
+     "url": "https://en.wikipedia.org/wiki/John_Ross_House_%28Durban%2C_South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The John Ross House in Durban, South Africa is a 33-storey skyscraper on Victoria Embankment.\nIt is named after \"John Ross\" (real name, Charles Rawden Maclean), who at the age of 15 walked from Port Natal to Delagoa Bay and back to procure medicine and supplies. His statue stands outside the building.\nOn top of the tower is the Roma Revolving Restaurant. The building is 109 metres (358 feet) high and was renovated in 2009.\nThis skyscraper on Durban’s infamous Victoria Embankment is now  home to many residents and is used for commercial and lifestyle purposes as well.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5384064",
+   "spec_id": "Q5384064",
+   "name": "Epworth School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.40167,
+    "lat": -29.63056
+   },
+   "atlas": {
+    "card_text": "Epworth School is a private Christian School with a Methodist ethos, located on a 15 hectares campus in Scottsville in Pietermaritzburg in the KwaZulu-Natal province of South Africa. Epworth is an independent school catering for boys and girls in Grades RRR to 7 and girls from Grades 8 to 12.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5384064",
+    "url": "https://www.wikidata.org/wiki/Q5384064",
+    "labels": {
+     "en": "Epworth School"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school",
+     "educational institution",
+     "educational organization"
+    ],
+    "coordinates": {
+     "lat": -29.63055556,
+     "lng": 30.40166667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1898-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Epworth School",
+     "url": "https://en.wikipedia.org/wiki/Epworth_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Epworth School is a private Christian School with a Methodist ethos, located on a 15 hectares (37 acres) campus in Scottsville in  Pietermaritzburg in the  KwaZulu-Natal province of South Africa. Epworth is an independent school (and a member of the Independent Schools Association of Southern Africa) catering for boys and girls in Grades RRR to 7 and girls from Grades 8 to 12.\nThe boarding establishment caters for girls-only boarding from Grades 8 to 12, on a termly, weekly or overnight boarding basis.",
+     "sections": {
+      "History": "Epworth School was founded in 1898 by Miss Emily Lowe and Miss Emma Mason. It was named after the birthplace in Lincolnshire of John Wesley, the founder of Methodism, the alternative suggestion of the name, \"Victoria\", after the reigning Queen Victoria having been rejected. The doors opened on 3 August 1898, with an enrolment of children of the early Natal settlers, in all, 45 pupils, 26 seniors and 19 kindergarten pupils."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5748758",
+   "spec_id": "Q5748758",
+   "name": "Hexagon Theatre (KwaZulu-Natal)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.3957,
+    "lat": -29.6247
+   },
+   "atlas": {
+    "card_text": "The Hexagon Theatre is a theatre complex that is part of the University of KwaZulu-Natal, Pietermaritzburg campus.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5748758",
+    "url": "https://www.wikidata.org/wiki/Q5748758",
+    "labels": {
+     "en": "Hexagon Theatre"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -29.6247,
+     "lng": 30.3957
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hexagon Theatre (KwaZulu-Natal)",
+     "url": "https://en.wikipedia.org/wiki/Hexagon_Theatre_%28KwaZulu-Natal%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Hexagon Theatre is a theatre complex that is part of the University of KwaZulu-Natal, Pietermaritzburg campus.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5182840",
+   "spec_id": "Q5182840",
+   "name": "Crawford International North Coast",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.15503,
+    "lat": -29.59204
+   },
+   "atlas": {
+    "card_text": "Cra\nCrawford International North Coast is an alternative, independent school in Westbrook, between oThongathi, Ballito and eMdloti on the North Coast of KwaZulu-Natal, South Africa. The school is owned by the ADvTECH Group and is run as a for-profit business enterprise.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5182840",
+    "url": "https://www.wikidata.org/wiki/Q5182840",
+    "labels": {
+     "en": "Crawford College, North Coast"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.592037,
+     "lng": 31.155029
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1997",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Crawford International North Coast",
+     "url": "https://en.wikipedia.org/wiki/Crawford_International_North_Coast",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Cra\nCrawford International North Coast is an alternative, independent school in Westbrook, between oThongathi, Ballito and eMdloti on the North Coast of KwaZulu-Natal, South Africa. The school is owned by the ADvTECH Group and is run as a for-profit business enterprise.",
+     "sections": {
+      "History": "wford International North Coast was founded in 1997 on the campus of uThongathi School by Graeme Crawford. The school comprises pre-primary, preparatory and a college."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5170082",
+   "spec_id": "Q5170082",
+   "name": "Cordwalles Preparatory School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.36194,
+    "lat": -29.59444
+   },
+   "atlas": {
+    "card_text": "Cordwalles is a private, boarding preparatory school for boys founded in 1912. It is located in Pietermaritzburg, the capital city of KwaZulu-Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5170082",
+    "url": "https://www.wikidata.org/wiki/Q5170082",
+    "labels": {
+     "en": "Cordwalles Preparatory School"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.59444444,
+     "lng": 30.36194444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1912-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cordwalles Preparatory School",
+     "url": "https://en.wikipedia.org/wiki/Cordwalles_Preparatory_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Cordwalles is a private, boarding preparatory school for boys founded in 1912. It is located in Pietermaritzburg, the capital city of KwaZulu-Natal, South Africa.",
+     "sections": {
+      "History": "Cordwalles Preparatory School was founded by Bishop Samuel Baines in 1912 when Michaelhouse moved from Pietermaritzburg to Balgowan and needing a preparatory school of its own to ensure its future enrolment.\nCordwalles consisted of 5 acres (2.0 ha) of land, a house and twelve boys. By 1917 the school encompassed 19 acres (7.7 ha) of land, classrooms and dormitories. In the 1930s the chapel, gymnasium, swimming pool as well as additional classrooms, dormitories and land were added. During the Second World War numbers rose to one hundred and forty seven boys. From the 1950s further dormitories together with a Kitchen block, Sanatorium, and enlarged Dining Hall, Science Laboratory, Library and Staff Houses were constructed. The 1960s saw the development of the double storey block, the five sports fields and the four tennis courts."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5143054",
+   "spec_id": "Q5143054",
+   "name": "Colenso Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.82667,
+    "lat": -28.73083
+   },
+   "atlas": {
+    "card_text": "Colenso Power Station was a South African coal-fired power station, located in Colenso, KwaZulu-Natal on the banks of the Tugela River. It was built in the 1920s by the South African Railways to supply electricity for the railways, and was subsequently sold to the Electricity Supply Commission (Eskom).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5143054",
+    "url": "https://www.wikidata.org/wiki/Q5143054",
+    "labels": {
+     "en": "Colenso Power Station"
+    },
+    "description": "South African power station that was operational between 1926 and 1985",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -28.73083333,
+     "lng": 29.82666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Colenso Power Station.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Colenso_Power_Station.jpg/960px-Colenso_Power_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Colenso_Power_Station.jpg",
+     "credit": "Martinvl",
+     "licence": "CC BY-SA 3.0",
+     "date": "27 March 2014, 10:19:57 (original upload",
+     "description": "View of Colenso Power Station taken from the railway bridge over the Tugela River in the 1970's. The power station was built in the 1920s and decommissioned in 1985. This photo was digitised in 2014 after the power station had been demolished. \nThe river bank is on the left of the picture, the cooli"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Colenso Power Station",
+     "url": "https://en.wikipedia.org/wiki/Colenso_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Colenso Power Station was a South African coal-fired power station, located in Colenso, KwaZulu-Natal (Uthukela District Municipality) on the banks of the Tugela River.  It was built in the 1920s by the South African Railways to supply electricity for the railways, and was subsequently sold to the Electricity Supply Commission (Eskom).",
+     "sections": {
+      "History": "Steep gradients on the Natal section of South African Railways, particularly in the Natal Midlands meant that electrification could be beneficial, particularly if regenerative braking was employed. In 1921 the estimated cost of the electrification project, inclusive of the Power Station was £2,033,000.\nBuilding started in 1921 and the power station was opened in 1926 with a capacity of 60 MW. Initially it only provided power for the 274 km section of the Glencoe – Pietermaritzburg part of the Durban-Johannesburg railway – the area that had the greatest gradients, and also the area that was closest to the coalfields of the Glencoe region. Power generated at Colenso was distributed at 88,000 volts to twelve substations where it was converted to 6,600 volts and then to 3,000 volts DC current by synchronous motor generators for use by the railways.\nThe power station was sold to the Electricity Supply Commission (Eskom) in January 1927.  It used coal that was brought in by rail from the coalfields of North Natal and water from the Tugela. It continued to be the provider of electrical power for the railways which by 1937 consisted of the whole of the Natal section of the Durban – Johannesburg line (516 route km) and the 229 km spur to Bethlehem in the Orange Free State. Between 1944 and 1959 a series of new generators were commissioned, resulting in the power station's capacity being increased to 160 MW.  However, in the 1960s, changes in technology led to a change in the economics of power production.  New power stations such as Ingagane  were built at the coal fields themselves and the use 400 kVA power lines from 1972 onwards reduced the cost of transporting electricity. In the early 1980s Eskom initiated a major development programme: in 1980 new large power stations at Kriel (3,000 MW), Hendrina (2,000 MW) and Camden (1,600 MW) had been commissioned and in the next few years a number of other new power stations gave South Africa a surplus of generating capacity and many of the 1960s vintage power stations (including Colenso's refurbishment) had become uneconomic.\nThis meant that the continued use of the Colenso power station was no longer economically viable. The original part of the power station was decommissioned in 1970 and the 1944-1959 extensions in 1985."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5133297",
+   "spec_id": "Q5133297",
+   "name": "Clifton Preparatory School, Nottingham Road",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.97929,
+    "lat": -29.35722
+   },
+   "atlas": {
+    "card_text": "Clifton Preparatory School, Nottingham Road is a private, co-educational day and boarding primary school located in the Nottingham Road area of the KwaZulu-Natal Midlands in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5133297",
+    "url": "https://www.wikidata.org/wiki/Q5133297",
+    "labels": {
+     "en": "Clifton Preparatory School, Nottingham Road"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -29.35722,
+     "lng": 29.97929
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1942",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Nottingham Road"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Clifton Preparatory School, Nottingham Road",
+     "url": "https://en.wikipedia.org/wiki/Clifton_Preparatory_School%2C_Nottingham_Road",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Clifton Preparatory School, Nottingham Road is a private, co-educational day and boarding primary school located in the Nottingham Road area of the KwaZulu-Natal Midlands in South Africa.",
+     "sections": {
+      "History": "The school was founded in 1942 when a number of Clifton Durban boys moved to the KwaZulu-Natal Midlands over fears of danger during World War II.\nClifton has added Grade 000 and phased out Grade 8 which traditionally was a boys-only grade."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5316282",
+   "spec_id": "Q5316282",
+   "name": "Durban Girls' College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.00732,
+    "lat": -29.83504
+   },
+   "atlas": {
+    "card_text": "Durban Girls' College, founded in 1877, is a Christian, independent boarding and day school for girls, with weekly boarding facilities for high school pupils, located on the Berea, overlooking the city of Durban in KwaZulu-Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5316282",
+    "url": "https://www.wikidata.org/wiki/Q5316282",
+    "labels": {
+     "en": "Durban Girls' College"
+    },
+    "description": "boarding and day school for girls in Durbanm South Africa",
+    "instance_of": [
+     "boarding school",
+     "educational institution",
+     "educational organization",
+     "academic institution",
+     "girls' school",
+     "Christian school"
+    ],
+    "coordinates": {
+     "lat": -29.835041,
+     "lng": 31.007323
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1877-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Durban Girls' College",
+     "url": "https://en.wikipedia.org/wiki/Durban_Girls%27_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Durban Girls' College, founded in 1877, is a Christian, independent boarding and day school for girls, with weekly boarding facilities for high school pupils, located on the Berea, overlooking the city of Durban in KwaZulu-Natal, South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18348512",
+   "spec_id": "Q18348512",
+   "name": "Community House (Salt River, Cape Town)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4576,
+    "lat": -33.93
+   },
+   "atlas": {
+    "card_text": "Community House situated in Salt River, Cape Town is a unique and historic site of living heritage. It has always been known as a site of activism from around the mid-1980s which has shaped and continues to shape the socio-political landscape of its extended communities. The building itself houses NGO's and Trade Unions as well as a labour and community history museum centered on the Trade Union Library and its archive. It presently houses twenty-four organizations that focus on labour research, popular education, gender advocacy, HIV/AIDS education, environmental issues, youth development, media production and union organization.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18348512",
+    "url": "https://www.wikidata.org/wiki/Q18348512",
+    "labels": {
+     "en": "Salt River, Cape Town Community House"
+    },
+    "description": "historic site of living heritage",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.93,
+     "lng": 18.4576
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Salt River"
+    ],
+    "picture_for_reference_only": {
+     "file": "Community House - Salt River.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Community_House_-_Salt_River.jpg/960px-Community_House_-_Salt_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Community_House_-_Salt_River.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 3.0",
+     "date": "5 February 2015 (according to Exif data)",
+     "description": "Community House - Salt River, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Community House (Salt River, Cape Town)",
+     "url": "https://en.wikipedia.org/wiki/Community_House_%28Salt_River%2C_Cape_Town%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Community House situated in Salt River, Cape Town is a unique and historic site of living heritage. It has always been known as a site of activism from around the mid-1980s which has shaped and continues to shape the socio-political landscape of its extended communities. The building itself houses NGO's and Trade Unions as well as a labour and community history museum centered on the Trade Union Library and its archive. It presently houses twenty-four organizations that focus on labour research, popular education, gender advocacy, HIV/AIDS education, environmental issues, youth development, media production and union organization.",
+     "sections": {
+      "History": "In the mid-1980s, anti-apartheid trade unions and civic and service organizations began searching for a new headquarters for their resistance campaign. The Western Province Council of Churches (WPCC) and an NGO, the Social Change Assistance Trust (SCAT) met this need. They purchased a dilapidated auto workshop in Salt River, an area known for its textile and light metal factories and which marks the origins of industrial unions in the province."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q20981573",
+   "spec_id": "Q20981573",
+   "name": "Gouda Wind Facility",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.03052,
+    "lat": -33.25806
+   },
+   "atlas": {
+    "card_text": "Gouda Wind Farm is a wind farm just outside the town of Gouda in the Western Cape province of South Africa that at 138 MW is one of the largest wind-farms in Southern Africa. The project cost R2.7 billion and was brought online in early September 2015. At the time of its completion it was the largest wind-farm in the Western Cape. It is capable of powering 200,000 households per year or 400-gigawatt hours of electricity. It is estimated that power generated from Gouda Wind Farm will avoid the emission of 406 million metric tons of CO2 per year of equivalent power produced from a coal-fired power plant. It is owned in partnership between the South African renewable energy and engineering firm Aveng and Spanish renewable energy company Acciona Energia.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981573",
+    "url": "https://www.wikidata.org/wiki/Q20981573",
+    "labels": {
+     "en": "Gouda Wind Facility"
+    },
+    "description": "wind farm just outside the town of Gouda in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -33.2580615,
+     "lng": 19.0305184
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Gouda Wind Farm 2015.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Gouda_Wind_Farm_2015.JPG/960px-Gouda_Wind_Farm_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Gouda_Wind_Farm_2015.JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-09-12 15:31:13",
+     "description": "The Gouda Wind Farm just outside of the town of Gouda in the Western Cape, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gouda Wind Facility",
+     "url": "https://en.wikipedia.org/wiki/Gouda_Wind_Facility",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Gouda Wind Farm is a wind farm just outside the town of Gouda in the Western Cape province of South Africa that at 138 MW is one of the largest wind-farms in Southern Africa.  The project cost R2.7 billion (US$199 million) and was brought online in early September 2015.  At the time of its completion it was the largest wind-farm in the Western Cape.  It is capable of powering 200,000 households per year or 400-gigawatt hours of electricity.   It is estimated that power generated from Gouda Wind Farm will avoid the emission of 406 million metric tons of CO2 per year of equivalent power produced from a coal-fired power plant.   It is owned in partnership between the South African renewable energy and engineering firm Aveng and Spanish renewable energy company Acciona Energia.\nIt is located along the R44 34 km from the town of Porterville or 115 km north east of Cape Town, just outside of Gouda.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q22927242",
+   "spec_id": "Q22927242",
+   "name": "Stellenbosch Synagogue",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.86283,
+    "lat": -33.93586
+   },
+   "atlas": {
+    "card_text": "The Stellenbosch Synagogue, formally the Stellenbosch Hebrew Congregation, is an Orthodox Jewish congregation and synagogue, located at 44 Ryneveld Street, in Stellenbosch, in the Western Cape region of South Africa. The congregation was established in 1900 and moved into its current building in 1923.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q22927242",
+    "url": "https://www.wikidata.org/wiki/Q22927242",
+    "labels": {
+     "en": "Skuinshuis"
+    },
+    "description": "protected building in Stellenbosch, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.935862,
+     "lng": 18.862829
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1782",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1980-08-22"
+     }
+    ],
+    "located_in": [
+     "Stellenbosch"
+    ],
+    "picture_for_reference_only": {
+     "file": "Skuinshuis 3.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Skuinshuis_3.JPG/960px-Skuinshuis_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Skuinshuis_3.JPG",
+     "credit": "HelenOnline",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-22 16:12:38",
+     "description": "The Skuinshuis Jewish complex is located at 44 Ryneveld Street, Stellenbosch. Skuinshuis (\"skew house\") next to the Synagogue was originally built next to the old wagon trail that no longer exists, and is positioned diagonally relative to the new street built when the street plan was changed to the "
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Stellenbosch Synagogue",
+     "url": "https://en.wikipedia.org/wiki/Stellenbosch_Synagogue",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Stellenbosch Synagogue, formally the Stellenbosch Hebrew Congregation, is an Orthodox Jewish congregation and synagogue, located at 44 Ryneveld Street, in Stellenbosch, in the Western Cape region of South Africa. The congregation was established in 1900 and moved into its current building in 1923.",
+     "sections": {
+      "History": "The congregation dates from 1900 and was then known as the Agudat Achim Hebrew Congregation, with Rev Zeidel as its first lay leader. Membership numbered 40 at its inception, yet increased as Jewish refugees arrived during the Second Boer War. Services were held at a private home before a house in Bird Street was rented exclusively for the congregation and a mikvah built on-site. Rev A. P. Bender, spiritual leader of Gardens Shul, consecrated the house as a synagogue in 1903. In 1905, the president of the synagogue and other senior members addressed the congregation to lament the pogroms in the Russian Empire and appealed to the mayor of Stellenbosch to garner local support for the victims.\nThe congregation decided to build its own purpose-built synagogue and purchased a stand. Rev Bender lay the foundation station in 1923 in a ceremony attended by the town's mayor, Dutch Reformed Church minister and a local magistrate. The new building served the spiritual needs of the 23 Jewish families living in the town at the time. In 1932 the congregation built a communal hall. The congregation also operated a Hebrew School. In 1950, Israel Brodie, Chief Rabbi of Great Britain and the Commonwealth attended a special jubilee celebration at the synagogue.\nThe synagogue is operational, with Friday night shabbat and other Jewish holiday services being held. As well as serving resident Jewish families, it serves Jewish students at Stellenbosch University. Students are also served by Chabad on Campus. Between 2019 and 2024, the number of Jewish students has increased from 40 to more than 150. In response, Rabbi Chananyah Duthie became the Stellenbosch University Chabad on Campus rabbi in 2024.\nSince inception, the congregation has been led by lay clergy."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q97174212",
+   "spec_id": "Q97174212",
+   "name": "Cavendish Square (shopping centre)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46333,
+    "lat": -33.98028
+   },
+   "atlas": {
+    "card_text": "Cavendish Square, sometimes referred to as Cavendish, is a multi-story shopping mall located in the mixed-use suburb of Claremont, in the Southern Suburbs of Cape Town. Built in 1972, the center comprises 190 stores, and multiple floors of indoor parking.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q97174212",
+    "url": "https://www.wikidata.org/wiki/Q97174212",
+    "labels": {
+     "en": "Cavendish Square"
+    },
+    "description": "shopping center in Claremont, Cape Town",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -33.98027777777778,
+     "lng": 18.46333333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cavendis Square aerial view.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cavendis_Square_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Cavendis_Square_aerial_view.jpg",
+     "credit": "Damien du Toit",
+     "licence": "CC BY 2.5",
+     "date": "2007-11-26",
+     "description": "Aerial view of Cavendish Square, Cape Town as seen from Table Mountain."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cavendish Square (shopping centre)",
+     "url": "https://en.wikipedia.org/wiki/Cavendish_Square_%28shopping_centre%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Cavendish Square, sometimes referred to as Cavendish, is a multi-story shopping mall located in the mixed-use suburb of Claremont, in the Southern Suburbs of Cape Town. Built in 1972, the center comprises 190 stores, and multiple floors of indoor parking.\nAs of December 2025, the mall receives an average of 1.2 million shoppers per month.\nMajor South African financial institution Old Mutual is the current owner of Cavendish Square, through its subsidiary, Old Mutual Property.",
+     "sections": {
+      "History": "The center was, at the time of being built, the largest upscale shopping center to open in Cape Town, and was a project of the now-shuttered Stuttafords department store chain.\nOriginal Cavendish Square tenants included a full-line Stuttaford's store, a Greatermans department store, whose space was later taken by Garlicks. The centre opened September 7, 1972. It is a popular retail destination in the area, offering a wide range of shops, boutiques, restaurants, and entertainment options.\nIn 2023, the mall built a new pedestrianized trading area in Dreyer Street, situated between Cavendish Square and the Cavendish Connect building on the opposite side. The street, which was previously used by cars, had turned into an informal trading area over the years.\nThe new, formalized, modern pedestrian shopping area was part of broader mall renovations, and added roofing, built-in stores, utility links, and official signage, being called Dreyer Street Market."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5744282",
+   "spec_id": "Q5744282",
+   "name": "Herschel Girls' School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46393,
+    "lat": -33.98589
+   },
+   "atlas": {
+    "card_text": "Herschel Girls School is a private day school for girls, located in Claremont, a southern suburb of Cape Town, Western Cape, South Africa. The school has pre-nursery through to grade 12 and is affiliated with the Anglican church, which owns the school buildings.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5744282",
+    "url": "https://www.wikidata.org/wiki/Q5744282",
+    "labels": {
+     "en": "Herschel Girls' School"
+    },
+    "description": "school in South Africa",
+    "instance_of": [
+     "boarding school",
+     "high school",
+     "secondary school"
+    ],
+    "coordinates": {
+     "lat": -33.98589,
+     "lng": 18.463934
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1922-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Herschel Girls' School",
+     "url": "https://en.wikipedia.org/wiki/Herschel_Girls%27_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Herschel Girls School is a private day school for girls, located in Claremont, a southern suburb of Cape Town, Western Cape, South Africa. The school has pre-nursery through to grade 12 and is affiliated with the Anglican church, which owns the school buildings.\nHerschel Girls School is an independent Anglican girls’ school in Cape Town, South Africa. The school has been described as “one of the country's best-known schools for girls”.[1] In 2019, it achieved the highest academic results in the country in the National Senior Certificate examinations.[2] Effective 1 January 2022, Herschel adopted the Independent Examinations Board (IEB) as its assessment body for the National Senior Certificate qualification.[3] The school’s stated purpose is to provide an empowering education for girls and to advance girls’ education and advocacy for women in South Africa. There are waiting lists for every grade, including pre-nursery.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6764354",
+   "spec_id": "Q6764354",
+   "name": "Mariner's Wharf",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.3482,
+    "lat": -34.0475
+   },
+   "atlas": {
+    "card_text": "Mariner's Wharf is a prominent landmark and attraction in Hout Bay, South Africa. Situated between the beach and harbour entrance, it was built in 1979 by Stanley Dorman, its Managing Director, for his fishing operations. Following a serious decline in the fishing industry during the 1980s he decided to repurpose the building, converting it into Africa’s first harbourfront emporium. Initially comprising a fresh fish market, take-away bistro, sea-shanty restaurant and small shop specialising in seashells and souvenirs.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6764354",
+    "url": "https://www.wikidata.org/wiki/Q6764354",
+    "labels": {
+     "en": "Mariner's Wharf"
+    },
+    "description": "building in the harbour of Hout Bay, Cape Town, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -34.0475,
+     "lng": 18.3482
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Western Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Mariner's Wharf.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mariner%27s_Wharf.jpg/960px-Mariner%27s_Wharf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mariner%27s_Wharf.jpg",
+     "credit": "Hilton1949 at English Wikipedia",
+     "licence": "CC BY 2.5",
+     "date": "20 April 2007 (original upload date)",
+     "description": "Photo by Hilton Teper"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mariner's Wharf",
+     "url": "https://en.wikipedia.org/wiki/Mariner%27s_Wharf",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mariner's Wharf is a prominent landmark and attraction in Hout Bay, South Africa. Situated between the beach and harbour entrance, it was built in 1979 by Stanley Dorman, its Managing Director, for his fishing operations. Following a serious decline in the fishing industry during the 1980s he decided to repurpose the building, converting it into Africa’s first harbourfront emporium. Initially comprising a fresh fish market, take-away bistro, sea-shanty restaurant and small shop specialising in seashells and souvenirs.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5034561",
+   "spec_id": "Q5034561",
+   "name": "Cape Academy of Mathematics, Science and Technology",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42913,
+    "lat": -34.04836
+   },
+   "atlas": {
+    "card_text": "The Cape Academy of Mathematics, Science and Technology, often abbreviated to \"Cape Academy\" or \"CAMST\", is a co-educational public boarding school, situated in the Constantia Valley of Cape Town, South Africa. The Cape Academy was founded in 2004 by the Western Cape Education Department to offer quality instruction in the sciences to students from previously disadvantaged backgrounds, as part of the government's strategy to fill the skills gap present in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5034561",
+    "url": "https://www.wikidata.org/wiki/Q5034561",
+    "labels": {
+     "en": "Cape Academy of Mathematics, Science and Technology"
+    },
+    "description": "STEM high school in Cape Town, South Africa",
+    "instance_of": [
+     "boarding school",
+     "high school",
+     "secondary school"
+    ],
+    "coordinates": {
+     "lat": -34.04835852,
+     "lng": 18.42913187
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2004-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cape Academy of Mathematics, Science and Technology",
+     "url": "https://en.wikipedia.org/wiki/Cape_Academy_of_Mathematics%2C_Science_and_Technology",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cape Academy of Mathematics, Science and Technology, often abbreviated to \"Cape Academy\" or \"CAMST\", is a co-educational public boarding school, situated in the Constantia Valley of Cape Town, South Africa. The Cape Academy was founded in 2004 by the Western Cape Education Department to offer quality instruction in the sciences to students from previously disadvantaged backgrounds, as part of the government's strategy to fill the skills gap present in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7320395",
+   "spec_id": "Q7320395",
+   "name": "Rhenish Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.85864,
+    "lat": -33.94583
+   },
+   "atlas": {
+    "card_text": "Rhenish Girls' High School is a public English medium high school for girls situated in Stellenbosch in the province of Western Cape in South Africa. It was founded in 1860, thus making it the oldest girls' school in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7320395",
+    "url": "https://www.wikidata.org/wiki/Q7320395",
+    "labels": {
+     "en": "Rhenish Girls' High School"
+    },
+    "description": "High School in South Africa",
+    "instance_of": [
+     "secondary school",
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.945833,
+     "lng": 18.858639
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1860-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Stellenbosch Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rhenish Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Rhenish_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rhenish Girls' High School is a public English medium high school for girls situated in Stellenbosch in the province of Western Cape in South Africa. It was founded in 1860, thus making it the oldest girls' school in South Africa (tied with La Rochelle Girls' High School in Paarl).",
+     "sections": {
+      "History": "The school was founded by a German mission on 1 May 1860 for the education of the daughters of the missionaries, and had 8 pupils in its first year.  The school grew rapidly, as girls from the wider Stellenbosch community joined the missionaries' daughters (by 1866 47 pupils attended the school)\n.\nAfter a new site had been developed on farmland next to Krigeville, the high school moved there in 1958, whilst the primary school continued in the old premises on the Braak. The two sites with their separate age groups remained a single school, and celebrated the centenary in 1960.\nThe primary school moved to the Doornbosch estate in 1984 and turned coeducational in 1985, coinciding with the 125th anniversary of the school.\nIn 1991, the school became one of the first government schools open to all races.\nIn 2006, a committee called Rhenish 150 was founded to coordinate the 150th anniversary celebrations of the high school.\nIn 2010 they celebrated their 150th Birthday."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7453052",
+   "spec_id": "Q7453052",
+   "name": "Sere Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.06333,
+    "lat": -31.49694
+   },
+   "atlas": {
+    "card_text": "Sere Wind Farm is a windfarm in the Western Cape province of South Africa that is one of the largest windfarms in Southern Africa with a production capacity of 100 MW. The project is estimated to have cost R2.689 billion. Eskom stated that the plant was fully commissioned on 31 March 2015.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7453052",
+    "url": "https://www.wikidata.org/wiki/Q7453052",
+    "labels": {
+     "en": "Sere Wind Farm"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -31.49694444,
+     "lng": 18.06333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sere Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Sere_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sere Wind Farm is a windfarm in the Western Cape province of South Africa that is one of the largest windfarms in Southern Africa with a production capacity of 100 MW.  The project is estimated to have cost R2.689 billion ($375 million).  Eskom stated that the plant was fully commissioned on 31 March 2015.\nIt is located north-west of Vredendal, approximately 300 km (190 mi) north of Cape Town. It occupies a 16 km2 (6.2 mi2) area on Gravewaterkop farm in Skaapvlei north of the mouth of the Olifants River near the town of Koekenaap on the west coast of South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7073919",
+   "spec_id": "Q7073919",
+   "name": "Oakhurst Primary School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.47778,
+    "lat": -33.96667
+   },
+   "atlas": {
+    "card_text": "Oakhurst Primary School is situated in Oakhurst Avenue, Rondebosch, Cape Town, South Africa. In 2006 the school celebrated its 100th anniversary.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7073919",
+    "url": "https://www.wikidata.org/wiki/Q7073919",
+    "labels": {
+     "en": "Oakhurst Primary School"
+    },
+    "description": "all girls state school in South Africa",
+    "instance_of": [
+     "primary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.96666667,
+     "lng": 18.47777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1906",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oakhurst Primary School",
+     "url": "https://en.wikipedia.org/wiki/Oakhurst_Primary_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oakhurst Primary School is situated in Oakhurst Avenue, Rondebosch, Cape Town, South Africa. In 2006 the school celebrated its 100th anniversary.",
+     "sections": {
+      "History": "Oakhurst was opened on 8 October 1906 as the Camp Ground School for Girls under the leadership of Mrs M. Garcia. It became an independent branch of Rustenburg School for Girls. It changed its name to Oakhurst Primary School in 1927 after one of the old houses on the Canigou Estate. Until 1930, boys too were admitted to the kindergarten grades."
+     }
+    },
+    "af": null
+   }
+  }
+ ]
+}

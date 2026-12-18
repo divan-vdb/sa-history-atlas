@@ -1,0 +1,2771 @@
+{
+ "batch": "models-012",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q7755764",
+   "spec_id": "Q7755764",
+   "name": "The Owl House (museum)",
+   "name_af": "Uilhuis",
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.5528,
+    "lat": -31.8675
+   },
+   "atlas": {
+    "card_text": "The Owl House is a museum in Nieu-Bethesda, Eastern Cape, South Africa. The owner, Helen Martins, turned her house and the area around it into a visionary environment, elaborately decorated with ground glass and containing more than 300 concrete sculptures including owls, camels, peacocks, pyramids, and people. She inherited the house from her parents and began its transformation after they died.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7755764",
+    "url": "https://www.wikidata.org/wiki/Q7755764",
+    "labels": {
+     "en": "The Owl House",
+     "af": "als in afrikaans"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "home"
+    ],
+    "coordinates": {
+     "lat": -31.8675,
+     "lng": 24.5528
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2017-09-29"
+     }
+    ],
+    "located_in": [
+     "Dr Beyers Naudé Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Owl house 2003 18.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Owl_house_2003_18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Owl_house_2003_18.JPG",
+     "credit": "Robin Tweedie",
+     "licence": "CC BY 2.5",
+     "date": "2003",
+     "description": "Sculptures at The Owl House, a national monument in Nieu Bethesda, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Owl House (museum)",
+     "url": "https://en.wikipedia.org/wiki/The_Owl_House_%28museum%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Owl House is a museum in Nieu-Bethesda, Eastern Cape, South Africa. The owner, Helen Martins, turned her house and the area around it into a visionary environment, elaborately decorated with ground glass and containing more than 300 concrete sculptures including owls, camels, peacocks, pyramids, and people. She inherited the house from her parents and began its transformation after they died.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Uilhuis",
+     "url": "https://af.wikipedia.org/wiki/Uilhuis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Uilhuis is 'n museum in Nieu-Bethesda, Oos-Kaap, Suid-Afrika. Die eienaar, Helen Martins, het haar huis en die area om dit in 'n denkbeeldige omgewing omskep, wat oorvloedig versier is met fyngemaakte glas en met meer as 300 standbeelde wat uile, kamele, piramides, poue en mense insluit. Sy het die huis van haar ouers geërf en het met die transformasie begin nadat haar ouers dood is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q27584626",
+   "spec_id": "Q27584626",
+   "name": "Dorper Wind Farm",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.44056,
+    "lat": -31.48028
+   },
+   "atlas": {
+    "card_text": "The Dorper Wind Power Station is an operational 100 MW (130,000 hp) wind power plant located in the Eastern Cape province in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q27584626",
+    "url": "https://www.wikidata.org/wiki/Q27584626",
+    "labels": {
+     "en": "Dorper Wind Farm"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -31.480277777777776,
+     "lng": 26.440555555555555
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Dorper Wind Farm Project - Molteno - panoramio.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dorper_Wind_Farm_Project_-_Molteno_-_panoramio.jpg/960px-Dorper_Wind_Farm_Project_-_Molteno_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dorper_Wind_Farm_Project_-_Molteno_-_panoramio.jpg",
+     "credit": "Hendrik van den Berg",
+     "licence": "CC BY 3.0",
+     "date": "Taken on 28 April 2014",
+     "description": "Dorper Wind Farm Project - Molteno"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dorper Wind Farm",
+     "url": "https://en.wikipedia.org/wiki/Dorper_Wind_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dorper Wind Power Station is an operational 100 MW (130,000 hp) wind power plant located in the Eastern Cape province in South Africa.\nCommercial operations of the power station has started in 2014, and the energy generated is sold to the South African national electricity utility company Eskom, under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2944677",
+   "spec_id": "Q2944677",
+   "name": "Lethabo Power Station",
+   "name_af": "Lethabo-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.9775,
+    "lat": -26.74194
+   },
+   "atlas": {
+    "card_text": "Lethabo Power Station in the Free State, South Africa, is a large coal fired power station owned and operated by Eskom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2944677",
+    "url": "https://www.wikidata.org/wiki/Q2944677",
+    "labels": {
+     "en": "Lethabo Power Station",
+     "af": "Lethabo-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.74194444,
+     "lng": 27.9775
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1980",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Free State"
+    ],
+    "picture_for_reference_only": {
+     "file": "Lethabo Powerstation 01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lethabo_Powerstation_01.jpg/960px-Lethabo_Powerstation_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lethabo_Powerstation_01.jpg",
+     "credit": "Simisa",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-08-18",
+     "description": "South Africa, Lethabo Powerstation near Vereeniging from overhead Boipatong"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lethabo Power Station",
+     "url": "https://en.wikipedia.org/wiki/Lethabo_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lethabo Power Station in the Free State, South Africa, is a large coal fired power station owned and operated by Eskom.",
+     "sections": {
+      "History": "Construction of Lethabo started in 1980 and by December 1990, the station was fully operational. The station has been built on 11 000 concrete piles which were sunk 25 metres deep. The reason being to alleviate the heaving clay problem after some 190 000 bluegum trees were removed during site clearing. At the time, it was the largest piling contract ever awarded to a South African contractor."
+     }
+    },
+    "af": {
+     "title": "Lethabo-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Lethabo-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lethabo-kragstasie (of Lethabo-kragsentrale) is geleë in die Vaaldriehoek, en is deur Evkom (later Eskom) opgerig en bedryf. Dit is die grootste kragstasie wat ooit in die Vrystaat gebou was, en is naby Viljoensdrif.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q23090654",
+   "spec_id": "Q23090654",
+   "name": "Old Presidency",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.2155,
+    "lat": -29.1196
+   },
+   "atlas": {
+    "card_text": "The Old Presidency or Ou Presidensie (Afrikaans) is a museum, art gallery and theatre in the city of Bloemfontein, South Africa, located on President Brand Street in the heart of the city. The former residence of the President of the Republic of the Orange Free State from 1886 until 1899 when the city fell to the British Empire during the Second Anglo-Boer War.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q23090654",
+    "url": "https://www.wikidata.org/wiki/Q23090654",
+    "labels": {
+     "en": "Old Presidency"
+    },
+    "description": "military museum in Bloemfontein, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.1196,
+     "lng": 26.2155
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bloemfontein"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 302 0007-Old Presidency-Bloemfontein-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/9_2_302_0007-Old_Presidency-Bloemfontein-s.jpg/960px-9_2_302_0007-Old_Presidency-Bloemfontein-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_302_0007-Old_Presidency-Bloemfontein-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/302/0007."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Presidency",
+     "url": "https://en.wikipedia.org/wiki/Old_Presidency",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Old Presidency or Ou Presidensie (Afrikaans) is a museum, art gallery and theatre in the city of Bloemfontein, South Africa, located on President Brand Street in the heart of the city. The former residence of the President of the Republic of the Orange Free State from 1886 until 1899 when the city fell to the British Empire during the Second Anglo-Boer War.",
+     "sections": {
+      "History": "A trekboer family with the surname of Brits settled on the site in the 1820s and built a thatched A-frame dwelling for themselves.  Major Henry Douglas Warden (then the British resident for the area north of the Orange River) purchased it from the Brits family in 1846. The thatched-house built by the Brits family was demolished and the house he (Warden) erected began as a small farm building which was made out of sun-dried bricks. It is referred to as a 'nederige kleihuis' (Afrikaans for humble clay-house). In 1854, The British Government abandoned the Orange River Sovereignty and the Boer Republic then took over the residence. This independence saw the new presidents of the republic take up quarters in the \"Residency\", reportedly Presidents Josias Philip Hoffman, Jacobus Nicolaas Boshoff and Marthinus Wessel Pretorius. They all lived in the dwelling during their terms in office. In 1860, the Volksraad (The parliament of the former Orange Free State Republic, which existed from 1857 to 1902) approved plans for a new Presidency house. At that time, the Volksraad could only afford £800 for the restoration of the old residency. Additional repairs were carried out in 1864 and 1874. \nIn the early 1880s the Volksraad decided that the cost of maintenance was unfeasible and that the building was no longer suitable as the official residence of the head of state of an independent country. Thus in 1882 President Johannes Brand submitted plans for a competition to design the 'new' Presidency to the Volksraad. There were in total 27 proposals submitted in 1884 for the prize money of £100. An international architectural competition was held and won by English architects – Lennox Canning and F Goad of Canning & Goad Architects. The construction of the building was budgeted at £10,000, but the design submitted by Canning was too sophisticated and even after being asked to simplify their design, it still amounted to £12, 200. With some reluctance, this was accepted. The excavation of new foundations for the new building was deemed too costly, subsequently it was decided to build the new building on the foundation of the old one. .  \nConstruction started on 22 May 1885, when the foundation stone was laid, and the building was completed in 1886 with President Brand taking up quarters until his death in 1888. Presidents F.W. Reitz (1888–95) and M.T. Steyn (1896-1900) also resided in the building until the British occupation of Bloemfontein on 13 March 1900 when the building served as the headquarters of Field-Marshal Lord Roberts during the Second Anglo-Boer War."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6755229",
+   "spec_id": "Q6755229",
+   "name": "Marble Towers",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0475,
+    "lat": -26.20183
+   },
+   "atlas": {
+    "card_text": "The Marble Towers is a skyscraper in the Central Business District of Johannesburg, South Africa. It was built in 1973 and is 32 storeys tall. The building has an eight-storey parking garage attached to it. The structure is made out of a mixture of concrete and marble.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6755229",
+    "url": "https://www.wikidata.org/wiki/Q6755229",
+    "labels": {
+     "en": "Marble Towers",
+     "af": "Marble Towers"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.201827,
+     "lng": 28.047495
+    },
+    "height": [
+     {
+      "amount": "152",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1973-01-01",
+    "opened": "1973",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Johannesburg view topofCC 03 cropped.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Johannesburg_view_topofCC_03_cropped.jpg/960px-Johannesburg_view_topofCC_03_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Johannesburg_view_topofCC_03_cropped.jpg",
+     "credit": "Adamina",
+     "licence": "Public domain",
+     "date": "2016-03-12 03:43:41",
+     "description": "Veduta del Marble Towers di Johannesburg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Marble Towers",
+     "url": "https://en.wikipedia.org/wiki/Marble_Towers",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Marble Towers is a skyscraper in the Central Business District of Johannesburg, South Africa. It was built in 1973 and is 32 storeys tall. The building has an eight-storey parking garage attached to it. The structure is made out of a mixture of concrete and marble.\nThe tower is in use as commercial offices. The building was originally known as the Sanlam Centre. It is located on the corner of Jeppe and Von Wielligh Streets.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Marble Towers",
+     "url": "https://af.wikipedia.org/wiki/Marble_Towers",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Marble Towers is 'n wolkekrabber in die Sentrale sakegebied van Johannesburg, Suid-Afrika. Dit is gebou in 1973 en is 32 verdiepings hoog. Die gebou het 'n agt-verdieping parkering aangeheg. Die struktuur is gemaak van 'n mengsel van beton en marmer. \nDie toring is in gebruik as kommersiële kantore. Die gebou was oorspronklik bekend as die Sanlam-Sentrum. Dit is geleë op die hoek van Jeppe en Von Wielligh strate.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1900656",
+   "spec_id": "Q1900656",
+   "name": "Market Theatre (Johannesburg)",
+   "name_af": "Markteater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03239,
+    "lat": -26.20165
+   },
+   "atlas": {
+    "card_text": "The Market Theatre, based in the downtown bohemian suburb of Newtown in Johannesburg, South Africa, was opened in 1976, operating as an independent, anti-racist theatre during the country's apartheid regime. It was named after a fruit and vegetable market that was previously located there. It was also known as the Old Indian Market or the Newtown Market, which closed after 60 years. \nThe Market Theatre was founded by \nBarney Simon, Mannie Manim, Aletta Bezuidenhout, Vanessa Cooke, Judith Cornell, David Eppel, Leoni Hofmeyer, Janice Honeyman, Danny\nKeogh, Sue Kiel, Lindsay Reardon, and John Oakley Smith.\nTwo of the theatres are named after the two founders Barney Simon and Mannie Mannim. Main Theatre at the Market Theatre was renamed as The John Kani Theatre in 2014 after the renowned South African stage actor John Kani.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1900656",
+    "url": "https://www.wikidata.org/wiki/Q1900656",
+    "labels": {
+     "en": "Market Theatre",
+     "af": "Markteater"
+    },
+    "description": "theatre in Johannesburg, South Africa",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -26.201654,
+     "lng": 28.032389
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1976-06-21",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "The Markert Theatre ( John Kani Theatre) 3.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Markert_Theatre_%28_John_Kani_Theatre%29_3.jpg/960px-The_Markert_Theatre_%28_John_Kani_Theatre%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Markert_Theatre_(_John_Kani_Theatre)_3.jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-03-22 12:15:05",
+     "description": "This is the picture of the Market Theatre which eventually changed its name to John Kani Theatre."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Market Theatre (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Market_Theatre_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Market Theatre, based in the downtown bohemian suburb of Newtown in Johannesburg, South Africa, was opened in 1976, operating as an independent, anti-racist theatre during the country's apartheid regime. It was named after a fruit and vegetable market that was previously located there. It was also known as the Old Indian Market or the Newtown Market, which closed after 60 years. \nThe Market Theatre was founded by \nBarney Simon (Artistic Director), Mannie Manim (Administrative Director), Aletta Bezuidenhout, Vanessa Cooke, Judith Cornell, David Eppel, Leoni Hofmeyer, Janice Honeyman, Danny\nKeogh, Sue Kiel, Lindsay Reardon, and John Oakley Smith.\nTwo of the theatres are named after the two founders Barney Simon and Mannie Mannim. Main Theatre at the Market Theatre was renamed as The John Kani Theatre in 2014 after the renowned South African stage actor John Kani.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Markteater",
+     "url": "https://af.wikipedia.org/wiki/Markteater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Markteater is geleë in Newtown, Johannesburg. Dit is in 1976 geopen as ’n onafhanklike, nierassige teater tydens die apartheidsjare. Dit is genoem na die mark wat voorheen op die plek gestaan het, ook bekend as die Ou Indiërmark of die Newtownse Mark, wat ná 60 jare na ’n ander deel van die stad verskuif het.",
+     "sections": {
+      "Geskiedenis": "In 1974 het ’n groep teaterkunstenaars, onder andere die regisseur Barney Simon en vervaardiger Mannie Manim, The Company gestig. Hulle het geld begin insamel om die verwaarloosde kompleks waar die mark voorheen geleë was, op te knap. Die staalkonstruksie wat daar gestaan het, is in 1913 opgerig en is beskou as een van die belangrikste voorbeelde van organiese argitektuur in Suid-Afrika. Op Sondae is die hoofsaal gebruik vir simfoniekonserte.\nBaie van die opknapping is deur die kunstenaars self gedoen. Die grootste deel van die Eduardiaanse argitektuur het behoue gebly, asook ’n klompie van die oorspronklike tekens.\nDie Markteater het sy deure geopen tydens die hoogtepunt van apartheid, op 21 Junie 1976, met Barney Simon as artistieke hoof. Die eerste produksie, wat Simon geregisseer het, was The Seagull deur Anton Tsjechof. Die nierassige teater het gou bekend geword as die \"Teater van die Stryd\" en was in die 1980's, nes Die Ruimte in Kaapstad, een van die min plekke waar mense van alle rasse kon meng. Deur die verskeie toneelstukke, musiek en kunsuitstallings het die teater ’n stem gegee aan ’n mengsel kunstenaars wat toe nie amptelik in Suid-Afrikaanse teater mag opgetree het nie.\nOok die Afrikaanse protesstem is in die teater gehoor, van die vroeë Pieter-Dirk Uys-werke (soos Die Van Aardes van Grootoor, die eerste produksie in die Laager in 1978), Wieretuin (Johan van Wyk en Chris Pretorius) in 1980, die verwerking vir die verhoog van Poppie Nongena (1980) en David Kramer se optredes tot die waaghalsige kabarette van Hennie Aucamp in die laat 1980's."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q24234051",
+   "spec_id": "Q24234051",
+   "name": "Mall of Africa",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.10653,
+    "lat": -26.01481
+   },
+   "atlas": {
+    "card_text": "Mall of Africa is a shopping mall located in Waterfall City, Midrand, Gauteng. It is the third largest single-phase shopping mall to be built in Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24234051",
+    "url": "https://www.wikidata.org/wiki/Q24234051",
+    "labels": {
+     "en": "Mall of Africa"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.01480556,
+     "lng": 28.10652778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "2016-04-28",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mall of Africa",
+     "url": "https://en.wikipedia.org/wiki/Mall_of_Africa",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mall of Africa is a shopping mall located in Waterfall City, Midrand, Gauteng. It is the third largest single-phase shopping mall to be built in Africa.\nThe mall has 130,000 square meters of total retail area. Mall of Africa has two main levels for retail, as well as an outdoor restaurant plaza that connects directly to the Waterfall City Park.",
+     "sections": {
+      "History": "Mall of Africa was incepted to be the centrepiece of Waterfall City, an upcoming mixed-use development located in Midrand, Gauteng. Located between Johannesburg and Pretoria the Mall and Waterfall is easily accessible to most of Gauteng. Construction began in 2012 and was originally planned to open in March 2016, but was later slated to April 2016."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6773867",
+   "spec_id": "Q6773867",
+   "name": "Marshalltown",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04611,
+    "lat": -26.20861
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6773867",
+    "url": "https://www.wikidata.org/wiki/Q6773867",
+    "labels": {
+     "en": "Marshalltown",
+     "af": "Marshalltown"
+    },
+    "description": "place in Gauteng, South Africa",
+    "instance_of": [
+     "town",
+     "house",
+     "suburb"
+    ],
+    "coordinates": {
+     "lat": -26.208611111111,
+     "lng": 28.046111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Johannesburg.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Johannesburg.jpg/960px-Johannesburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Johannesburg.jpg",
+     "credit": "",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Marshalltown, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Marshalltown%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Marshalltown is a suburb of Johannesburg, South Africa. It is located in Region F of the City of Johannesburg Metropolitan Municipality.\nThe area, together with Ferreirasdorp was previously home to a large concentration of Eastern European Jewish immigrants. As the community's economic position improved, they mostly migrated to more middle-class Jewish areas such as Doornfontein, Hillbrow and Yeoville.",
+     "sections": {
+      "History": "The suburb has its origin as farmland owned by Frederick Bezuidenhout Junior. This small strip of land on the farm Turffontein, was adjacent to the South African Republic-owned land of Randjeslaagte, which was to be proclaimed as the township of Johannesburg on 8 November 1886. The land was purchased by two businessmen, Henry Brown Marshall and his brother-in-law William M'Laren, in September 1886. The land would eventually be quickly surveyed with 553 stands and one market square which would later be known as Marshall Square. At the time, the township's name was known as Marshall's Dorp. By 26 November 1887, the township's boundaries were incorporated into Johannesburg. They would establish a brewery on eight stands in Marshalltown but sold it in 1894. The brewery's logo consisted of three castles and would eventually become part of South African Breweries.\nIn August 2023 the 2023 Johannesburg building fire took place."
+     }
+    },
+    "af": {
+     "title": "Marshalltown",
+     "url": "https://af.wikipedia.org/wiki/Marshalltown",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Marshalltown is 'n voorstad van Johannesburg, Suid-Afrika. Dit is in Johannesburg se F-streek geleë.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7431694",
+   "spec_id": "Q7431694",
+   "name": "Schlesinger Building",
+   "name_af": "Schlesinger-gebou",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04108,
+    "lat": -26.19493
+   },
+   "atlas": {
+    "card_text": "The Schlesinger Building, also known as WesBank Centre or Sanlam Centre, is a skyscraper in Braamfontein, Johannesburg, South Africa. It was built in 1965 to a height of 110 metres (360 ft), and has 21 floors. The building is named for John Schlesinger, a Johannesburg businessman who was also one of the first major art collectors in the city.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7431694",
+    "url": "https://www.wikidata.org/wiki/Q7431694",
+    "labels": {
+     "en": "Schlesinger Building",
+     "af": "Schlesinger-gebou"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.1949341,
+     "lng": 28.0410794
+    },
+    "height": [
+     {
+      "amount": "110",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q162324"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1965",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Schlesinger Building",
+     "url": "https://en.wikipedia.org/wiki/Schlesinger_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Schlesinger Building, also known as WesBank Centre or Sanlam Centre, is a skyscraper in Braamfontein, Johannesburg, South Africa. It was built in 1965 to a height of 110 metres (360 ft), and has 21 floors. The building is named for John Schlesinger, a Johannesburg businessman who was also one of the first major art collectors in the city.\nDoreen E. Greig, who was the first female president-in-chief of the South African Institute of Architects, described the building in her book as 'an immense building' with a 'sombre and monumental' aspect, which derived from the reflection of grey-green glass sheathing. Its facade are swollen and its vertical aluminium mullions are balanced by the horizontal glass spandrels, which also less obscure than the fenestration.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Schlesinger-gebou",
+     "url": "https://af.wikipedia.org/wiki/Schlesinger-gebou",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Schlesinger-gebou is 'n wolkekrabber in Braamfontein, Johannesburg, Suid-Afrika. Die gebou is in 1965 voltooi en het 'n hoogte van 110 meter.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2885436",
+   "spec_id": "Q2885436",
+   "name": "Old Netherlands Bank building",
+   "name_af": "Ou Nederlandsche Bank",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.18718,
+    "lat": -25.74704
+   },
+   "atlas": {
+    "card_text": "The Old Netherlands Bank building is a building on Church Square in the South African administrative capital of Pretoria. The building carries the name of the former Nederlandsche Bank voor Suid-Afrika and is one of the protected buildings on the western side of the Square.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2885436",
+    "url": "https://www.wikidata.org/wiki/Q2885436",
+    "labels": {
+     "af": "Ou Nederlandsche Bank",
+     "en": "Old Netherlands Bank building"
+    },
+    "description": "building in Pretoria, South Africa",
+    "instance_of": [
+     "bank building"
+    ],
+    "coordinates": {
+     "lat": -25.747039,
+     "lng": 28.187183
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Nederlandsche Bank in Pretoria.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Nederlandsche_Bank_in_Pretoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Nederlandsche_Bank_in_Pretoria.jpg",
+     "credit": "i90Christian",
+     "licence": "CC BY-SA 3.0",
+     "date": "2010-08-17",
+     "description": "The old Nederlandsche Bank building on Church Square in Pretoria, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Netherlands Bank building",
+     "url": "https://en.wikipedia.org/wiki/Old_Netherlands_Bank_building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Old Netherlands Bank building (Afrikaans: Ou Nederlandse Bankgebou, Dutch: Oude Nederlandsche Bankgebouw) is a building on Church Square in the South African administrative capital of Pretoria. The building carries the name of the former Nederlandsche Bank voor Suid-Afrika (now Nedbank) and is one of the protected buildings on the western side of the Square.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Ou Nederlandsche Bank",
+     "url": "https://af.wikipedia.org/wiki/Ou_Nederlandsche_Bank",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Ou Nederlandsche Bank, langs Kerkplein, Pretoria, is ontwerp deur die Nederlandse argitek Willem de Zwaan. Die gebou is op 2 Desember 1897 in gebruik geneem. Die grondvloer is gebruik deur die Nederlandsche Bank en Crediet Vereeniging terwyl die eerste vloer beset was deur die 'Zuid-Afrikaansche Fabrieken voor Ontplofbare Stoffen'. Die ontwerp is in die Vlaamse Neorenaissance-styl gedoen, met 'n tipiese trapgewel en verchroomde omsoming ('speklaag').\nDie Ou Nederlandsche Bank is as 'n Provinsiale Erfenisterrein verklaar en word ingevolge Artikel 34 van die Wet op Nasionale Erfenishulpbronne (Wet 25 van 1999) beskerm, aangesien dit ouer as 60 jaar is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1702028",
+   "spec_id": "Q1702028",
+   "name": "Lukasrand Tower",
+   "name_af": "Lukasrandtoring",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.20569,
+    "lat": -25.76616
+   },
+   "atlas": {
+    "card_text": "The Lukasrand Tower is located on Muckleneuk Hill in the Lukasrand suburb of Pretoria, Gauteng, South Africa. The tower was built in 1978 and its primary purpose is wireless telecommunications. It also features an observation deck. The tower is dressed with branding signs for Telkom SA. For a time, the tower also sported a 24-metre, eight storey high, fibreglass soccer ball, for the 2010 World Cup.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1702028",
+    "url": "https://www.wikidata.org/wiki/Q1702028",
+    "labels": {
+     "en": "Lukasrand Tower",
+     "af": "Lukasrandtoring"
+    },
+    "description": "Communications tower in Pretoria, South Africa",
+    "instance_of": [
+     "television tower"
+    ],
+    "coordinates": {
+     "lat": -25.766158,
+     "lng": 28.205689
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "South Africa-Pretoria University of Pretoria-Groenkloof010.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/South_Africa-Pretoria_University_of_Pretoria-Groenkloof010.jpg/960px-South_Africa-Pretoria_University_of_Pretoria-Groenkloof010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_Africa-Pretoria_University_of_Pretoria-Groenkloof010.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-06-28",
+     "description": "University of Pretoria, Groenkloof Campus, photo taken from Klapperkop"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lukasrand Tower",
+     "url": "https://en.wikipedia.org/wiki/Lukasrand_Tower",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Lukasrand Tower (formerly known as the John Vorster Tower) is located on Muckleneuk Hill in the Lukasrand suburb of Pretoria, Gauteng, South Africa. The tower was built in 1978 and its primary purpose is wireless telecommunications (e.g., microwave transmission, mobile phone, etc.). It also features an observation deck.  The tower is dressed with branding signs for Telkom SA. For a time (September 2009 to prior to August 2012), the tower also sported a 24-metre, eight storey high, fibreglass soccer ball, for the 2010 World Cup.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Lukasrandtoring",
+     "url": "https://af.wikipedia.org/wiki/Lukasrandtoring",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Lukasrandtoring (voorheen bekend as die John Vorster-toring) is 'n toring in Lukasrand, Pretoria, Suid-Afrika.  Dit is 'n mikrogolftoring wat aan Telkom behoort, en is opgerig om Pretoria en Johannesburg telefonies met die res van die land te verbind. Die toring, ontwerp deur mev. Helmtraud Lendorp, is 187 m hoog en is in 1978 voltooi. Dit betaan uit 'n 30 m staalmas gemonteer op 'n 157 m betonstruktuur. \nIn 2009 is 'n 24 m, agt verdieping hoë veselglas sokkerbal vir die 2010 FIFA Sokker-Wêreldbekertoernooi tydelik op die toring aangebring.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6449868",
+   "spec_id": "Q6449868",
+   "name": "Johannesburg Sun Hotel",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04666,
+    "lat": -26.20183
+   },
+   "atlas": {
+    "card_text": "The Johannesburg Sun Hotel is an abandoned twin-tower skyscraper hotel in the Central Business District of Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6449868",
+    "url": "https://www.wikidata.org/wiki/Q6449868",
+    "labels": {
+     "en": "KwaDukuza eGoli Hotel"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "hotel"
+    ],
+    "coordinates": {
+     "lat": -26.20183,
+     "lng": 28.04666
+    },
+    "height": [
+     {
+      "amount": "140",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1970-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Johannesburg Sun Hotel",
+     "url": "https://en.wikipedia.org/wiki/Johannesburg_Sun_Hotel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Johannesburg Sun Hotel is an abandoned twin-tower skyscraper hotel in the Central Business District of Johannesburg, South Africa.",
+     "sections": {
+      "History": "The smaller 22-storey rear tower was built in 1970 as The Tollman Towers hotel, owned by the prominent hotelier Stanley Tollman.\nThe property was purchased by Sol Kerzner's Southern Sun Hotels in the early 1980s and totally rebuilt at a cost of R100 million, with the addition of the 40-storey main tower, linked to the older building by a four-story podium with a pool deck and a running track. The complex re-opened in 1985 as the 672-room Johannesburg Sun and Towers.\nAs the neighbourhood decayed, the luxury hotel was converted to a Holiday Inn Garden Court, with only 270 rooms remaining in use, but the lack of demand for hotels in the CBD eventually caused the hotel to close completely, in September 1998. It reopened very briefly for the Earth Summit 2002 on sustainable development as the KwaDukuza eGoli Hotel, a name meaning Gathering Place in the City of Gold. The hotel was owned by Mark Whitehead of Whitehead Enterprises. It hosted 2,000 police officers, but their stay was marred by a murder in the hotel and severe problems with the physical systems of the building. The hotel soon went out of business again. The building remained empty as of November 2024.\n\n\n== References =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6386725",
+   "spec_id": "Q6386725",
+   "name": "Kelvin Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.19453,
+    "lat": -26.11567
+   },
+   "atlas": {
+    "card_text": "Kelvin Power Station is a coal-fired power station, located in Gauteng near OR Tambo International Airport.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6386725",
+    "url": "https://www.wikidata.org/wiki/Q6386725",
+    "labels": {
+     "en": "Kelvin Power Station"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.115666666667,
+     "lng": 28.194527777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Kelvin Power Station 001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kelvin_Power_Station_001.jpg/960px-Kelvin_Power_Station_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kelvin_Power_Station_001.jpg",
+     "credit": "Rute Martins of Leoa's Photography (www.leoa.co.za)",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-03-18",
+     "description": "Kelvin Power Station - Gauteng, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kelvin Power Station",
+     "url": "https://en.wikipedia.org/wiki/Kelvin_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kelvin Power Station is a coal-fired power station, located in Gauteng near OR Tambo International Airport.\nKelvin is one of only a few power stations in South Africa not owned by Eskom. Until 2001 the power station was the property of the City of Johannesburg, but it has since been privatised, resold a number of times, and is currently owned by Investec and Nedbank Capital.\nKelvin consist of two independent stations. The A station (shut down in 2012) has six 30 MW generators and 11 chain grate boilers. The newer B station has seven 60 MW generators and seven PF type boilers.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2807094",
+   "spec_id": "Q2807094",
+   "name": "11 Diagonal Street",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03583,
+    "lat": -26.20417
+   },
+   "atlas": {
+    "card_text": "11 Diagonal Street is an iconic office tower in downtown Johannesburg, South Africa, that was built by Anglo American Property Services. The 22 floor building is the 15th tallest in the city.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2807094",
+    "url": "https://www.wikidata.org/wiki/Q2807094",
+    "labels": {
+     "en": "11 Diagonal Street"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "tower block"
+    ],
+    "coordinates": {
+     "lat": -26.204166666667,
+     "lng": 28.035833333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Helmut Jahn"
+    ],
+    "commemorates": [],
+    "inception": "1983",
+    "opened": "1984",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "11 Diagonal Building.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/11_Diagonal_Building.jpg/960px-11_Diagonal_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:11_Diagonal_Building.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-10-05 09:57:24",
+     "description": "11 Diagonal building in newtown, Johannesburg."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "11 Diagonal Street",
+     "url": "https://en.wikipedia.org/wiki/11_Diagonal_Street",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "11 Diagonal Street (also known as the diamond building) is an iconic office tower in downtown Johannesburg, South Africa, that was built by Anglo American Property Services.  The 22 floor building is the 15th tallest in the city.\nThe building's architect was Helmut Jahn. It was conceptualized in 1981 and excavations began in December that year. Construction ended in 1983 and the building was tenanted in 1984. The building is designed to look like a diamond as it reflects different views of the Central Business District from each angle of the building. Apart from its unique exterior, the structure was built with concrete instead of steel, demonstrating that concrete could be used instead of steel in both speed and cost.\nThe building is shown on the album cover for The Very Best of Level 42.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7565734",
+   "spec_id": "Q7565734",
+   "name": "South African Mint",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.15611,
+    "lat": -25.9075
+   },
+   "atlas": {
+    "card_text": "The South African Mint is responsible for minting all coins of the South African rand on behalf of its owner, the South African Reserve Bank. Located in Centurion, Gauteng near South Africa's administrative capital Pretoria, the mint manufactures coins and planchets for both domestic and international markets.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7565734",
+    "url": "https://www.wikidata.org/wiki/Q7565734",
+    "labels": {
+     "en": "South African Mint"
+    },
+    "description": "mint",
+    "instance_of": [
+     "mint"
+    ],
+    "coordinates": {
+     "lat": -25.9075,
+     "lng": 28.15611111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1890",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Mint",
+     "url": "https://en.wikipedia.org/wiki/South_African_Mint",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Mint is responsible for minting all coins of the South African rand on behalf of its owner, the South African Reserve Bank. Located in Centurion, Gauteng near South Africa's administrative capital Pretoria, the mint manufactures coins and planchets for both domestic and international markets.",
+     "sections": {
+      "History": "Following the discovery of gold in the South African Republic (causing the 1886 Witwatersrand Gold Rush), the country's President Paul Kruger decided to establish a national mint. This was established in 1890 and opened on 6 July 1892 in Pretoria. After the end of the Second Boer War in 1902, the country was annexed into the British Empire and became the Transvaal Colony, leading to the closure of the mint after the pound sterling became the legal tender of the new colony. Under the Mint Act of 1919, the British established a branch of the Royal Mint on 1 January 1923, which produced £83,114,575 worth of sovereigns during its lifetime. As South Africa began cutting ties with Britain, the mint closed on 30 June 1941 only to be later reopened as the South African Mint."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7570086",
+   "spec_id": "Q7570086",
+   "name": "Southern Life Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0366,
+    "lat": -26.2058
+   },
+   "atlas": {
+    "card_text": "The Southern Life Centre is an international style skyscraper in the Central Business District of Johannesburg, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7570086",
+    "url": "https://www.wikidata.org/wiki/Q7570086",
+    "labels": {
+     "en": "Southern Life Centre"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.2058,
+     "lng": 28.0366
+    },
+    "height": [
+     {
+      "amount": "138",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1973-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Southern Life Center, Johannesburg, South Africa.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Southern_Life_Center%2C_Johannesburg%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Southern_Life_Center,_Johannesburg,_South_Africa.jpg",
+     "credit": "",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Southern Life Centre",
+     "url": "https://en.wikipedia.org/wiki/Southern_Life_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Southern Life Centre is an international style skyscraper in the Central Business District of Johannesburg, South Africa.",
+     "sections": {
+      "History": "Construction started in 1970 and was completed in 1973. The  architects were  Monty, Sack, Nurcombe, Summerley, Ringrose and Partners, while the structural engineeriners were Ove Arup and Partners."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q59159622",
+   "spec_id": "Q59159622",
+   "name": "South African Reserve Bank Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.19601,
+    "lat": -25.74531
+   },
+   "atlas": {
+    "card_text": "The South African Reserve Bank Building is a skyscraper in Pretoria, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q59159622",
+    "url": "https://www.wikidata.org/wiki/Q59159622",
+    "labels": {
+     "en": "South African Reserve Bank Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -25.74530671852458,
+     "lng": 28.196007116338144
+    },
+    "height": [
+     {
+      "amount": "150",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1988-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "South African Reserve Bank Building in Pretoria.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/South_African_Reserve_Bank_Building_in_Pretoria.jpg/960px-South_African_Reserve_Bank_Building_in_Pretoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_African_Reserve_Bank_Building_in_Pretoria.jpg",
+     "credit": "Raw stuff",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-03-22",
+     "description": "The South African Reserve Bank in Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Reserve Bank Building",
+     "url": "https://en.wikipedia.org/wiki/South_African_Reserve_Bank_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Reserve Bank Building is a skyscraper in Pretoria, South Africa.",
+     "sections": {
+      "History": "Construction of the building, designed by the architecture firm Burg Doherty Bryant + Partners to serve as the new headquarters of the South African Reserve Bank, began in 1986 and was completed in 1988.\nThe tower's design received the Merit Award from the South African Institute of Architects in 1989 and the Building Merit Award from the South African Property Owners Association in 1988."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q130179",
+   "spec_id": "Q130179",
+   "name": "Ster-Kinekor",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.32646,
+    "lat": -25.76676
+   },
+   "atlas": {
+    "card_text": "Ster-Kinekor is a South African-based cinema company, and the country's largest movie exhibitor. Its head office is at the Ster-Kinekor Office Park in Sandton, Johannesburg.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q130179",
+    "url": "https://www.wikidata.org/wiki/Q130179",
+    "labels": {
+     "en": "Ster-Kinekor",
+     "af": "Ster-Kinekor"
+    },
+    "description": "cinema chain in South Africa",
+    "instance_of": [
+     "movie theater"
+    ],
+    "coordinates": {
+     "lat": -25.766758,
+     "lng": 28.326464
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Tshwane Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ster-Kinekor",
+     "url": "https://en.wikipedia.org/wiki/Ster-Kinekor",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ster-Kinekor is a South African-based cinema company, and the country's largest movie exhibitor. Its head office is at the Ster-Kinekor Office Park in Sandton, Johannesburg.",
+     "sections": {
+      "History": "Ster-Kinekor was founded following the sale of 20th Century Fox's South African cinema business to Sanlam in 1969. However the company's origins stretch back to the first showing of some of the first movies in South Africa at the Herwoods Arcade in 1895 and the Empire Palace of Varieties in Johannesburg in 1896. In the 1930s the African Theatres Trust merged with Kinemas to form African Consolidated Theatres Ltd, which in turn was acquired by 20th Century Fox in 1955."
+     }
+    },
+    "af": {
+     "title": "Ster-Kinekor",
+     "url": "https://af.wikipedia.org/wiki/Ster-Kinekor",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ster-Kinekor is 'n Suid-Afrikaanse rolprentmaatskappy. Die maatskappy is gestig in 1969 toe 20th Century Fox besluit het om hulle Suid-Afrikaanse teaters aan Sanlam, 'n versekeringsmaatskappy, te verkoop.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5025804",
+   "spec_id": "Q5025804",
+   "name": "Camden Power Station",
+   "name_af": "Camden-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.09389,
+    "lat": -26.62028
+   },
+   "atlas": {
+    "card_text": "Camden Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5025804",
+    "url": "https://www.wikidata.org/wiki/Q5025804",
+    "labels": {
+     "en": "Camden Power Station",
+     "af": "Camden-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.62027778,
+     "lng": 30.09388889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": {
+     "file": "Camdenkragstasie, Ermelo, Mpumalanga, b.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Camdenkragstasie%2C_Ermelo%2C_Mpumalanga%2C_b.jpg/960px-Camdenkragstasie%2C_Ermelo%2C_Mpumalanga%2C_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Camdenkragstasie,_Ermelo,_Mpumalanga,_b.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-07-02 15:35",
+     "description": "Camden power station near Ermelo, Mpumalanga"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Camden Power Station",
+     "url": "https://en.wikipedia.org/wiki/Camden_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Camden Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom.",
+     "sections": {
+      "History": "Camden was commissioned in 1967. Between 1990 and 2006 the station was mothballed, but South Africa's energy crisis in the early 21st century prompted Eskom to recommission the station, starting with unit 6 in July 2005 and completing with unit 1 in July 2008.\nCamden was bombed in 1981 as part of UMkhonto weSizwe's campaign against Apartheid and the South African government's nuclear weapons program."
+     }
+    },
+    "af": {
+     "title": "Camden-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Camden-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Camden-kragstasie in Mpumalanga, Suid-Afrika, is 'n steenkoolkragstasie wat deur Eskom bedryf word.",
+     "sections": {
+      "Geskiedenis": "Camden is in 1967 in gebruik geneem. Tussen 1990 en 2006 was die aanleg tydelik uit bedryf gestel, maar Suid-Afrika se energiekrisis in die vroeë 21ste eeu het Eskom aangespoor om die stasie weer in gebruik te neem. Daar is begin met eenheid 6 in Julie 2005 en voltooi met eenheid 1 in Julie 2008."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q2944684",
+   "spec_id": "Q2944684",
+   "name": "Matla Power Station",
+   "name_af": "Matla-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.14083,
+    "lat": -26.2825
+   },
+   "atlas": {
+    "card_text": "Matla Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom and consuming the output from the Matla coal mine.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2944684",
+    "url": "https://www.wikidata.org/wiki/Q2944684",
+    "labels": {
+     "en": "Matla Power Station",
+     "af": "Matla-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.2825,
+     "lng": 29.14083333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Matla Power Station",
+     "url": "https://en.wikipedia.org/wiki/Matla_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Matla Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom and consuming the output from the Matla coal mine.",
+     "sections": {
+      "History": "Construction started in 1974, and the last unit was commissioned in July 1983. In 1981, the southernmost smokestack measuring 276 metres (906 ft) in height was demolished after it partially collapsed during construction, killing 4 workers. It held the world record for the tallest free standing structure to be explosively demolished  for 24 years until the 2006 demolition of the 300 metres (980 ft) Westerholt Power Station chimney.\nThe actual explosion was also used in a gag in Jamie Uys' Funny People 2, where an electrician is instructed to do some wiring and is warned that improper connection will cause the stack to explode."
+     }
+    },
+    "af": {
+     "title": "Matla-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Matla-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Matla-kragstasie in Mpumalanga, Suid-Afrika, is 'n steenkoolkragstasie wat deur Eskom bedryf word en wat die produksie van die Matla-steenkoolmyn verbruik.",
+     "sections": {
+      "Geskiedenis": "Konstruksie aan die stasie het in 1974 begin, en die laaste eenheid is in Julie 1983 in gebruik geneem. In 1981 is die suidelikste rookskoorsteen van 276 meter (906 voet) in hoogte gesloop nadat dit gedeeltelik in duie gestort het tydens konstruksie, en 4 werkers dood is. Dit het vir 24 jaar die wêreldrekord gehou vir die hoogste vrystaande struktuur wat eksplosief gesloop is tot die sloping van die 300 m (980 vt) skoorsteen van die Westerholt-kragstasie."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q2944680",
+   "spec_id": "Q2944680",
+   "name": "Majuba Power Station",
+   "name_af": "Majuba-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.77139,
+    "lat": -27.10056
+   },
+   "atlas": {
+    "card_text": "Majuba Power Station between Volksrust and Amersfoort in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. Majuba is Eskom's only power station that is not linked to a specific mine and it receives its coal from various sources. This was due to an error in geotechnical engineering core drilling which did not identify that the proposed local coal mine was under solid bedrock.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2944680",
+    "url": "https://www.wikidata.org/wiki/Q2944680",
+    "labels": {
+     "en": "Majuba Power Station",
+     "af": "Majuba-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -27.10055556,
+     "lng": 29.77138889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Majuba Power Station",
+     "url": "https://en.wikipedia.org/wiki/Majuba_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Majuba Power Station between Volksrust and Amersfoort in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. Majuba is Eskom's only power station that is not linked to a specific mine and it receives its coal from various sources. This was due to an error in geotechnical engineering core drilling which did not identify that the proposed local coal mine was under solid bedrock.",
+     "sections": {
+      "History": "Construction started in September 1983 and by April 1996 the first unit was connected to the grid. The last unit was commissioned in April 2001."
+     }
+    },
+    "af": {
+     "title": "Majuba-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Majuba-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Majuba-kragstasie is 'n kragsentrale tussen Volksrust en Amersfoort in Mpumalanga, Suid-Afrika. Die kragsentrale is steenkool-aangedrewe en word deur Eskom bedryf. Dit is Eskom se enigste kragstasie wat nie aan 'n spesifieke myn gekoppel is nie en sy steenkool vanuit verskillende bronne ontvang.\nKonstruksie aan die sentrale het in September 1983 begin. Die eerste eenheid is in April 1996 aan die netwerk gekoppel. Die laaste eenheid is teen April 2001 in werking gestel. Die Zaaihoekdam voorsien die sentrale van water.\nMajuba het drie 665 MW droë-verkoelde eenhede en drie 716 MW nat-afgekoelde eenhede met 'n totale geïnstalleerde kapasiteit van 4 110 MW en 'n turbine Maksimum Deurlopende Waardering van 35,3% op die droë-verkoelde turbines en 37,7% op die nat-afgekoelde eenhede.\nBenewens steenkool word Majuba deur syngas aangedryf wat deur ondergrondse vergassing by 'n nabygeleë proefaanleg verkry word. Die proefaanleg lewer 3 000 tot 5 000 kubieke meter gas per uur. Die gas word met 'n 7-kilometer pyplyn met 'n deursnee van 600 mm na die kragstasie vervoer.\nDie kragstasie was in November 2014 in die nuus nadat 'n steenkoolsilo in duie gestort het. Dit het tot die toepassing van landswye beurtkrag gelei. Na bewering is toenemende vibrasie sedert Januarie 2014 in die silo waargeneem, wat tot die verswakking van die struktuur gelei het.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2944716",
+   "spec_id": "Q2944716",
+   "name": "Tutuka Power Station",
+   "name_af": "Tutuka-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.35031,
+    "lat": -26.77594
+   },
+   "atlas": {
+    "card_text": "Tutuka Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. It is a twin sister to Duvha Power Station.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2944716",
+    "url": "https://www.wikidata.org/wiki/Q2944716",
+    "labels": {
+     "en": "Tutuka Power Station",
+     "af": "Tutuka-kragstasie"
+    },
+    "description": "Power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.775944444444,
+     "lng": 29.350305555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Tutuka Power Station",
+     "url": "https://en.wikipedia.org/wiki/Tutuka_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tutuka Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. It is a twin sister to Duvha Power Station.",
+     "sections": {
+      "History": "The first unit at Tutuka was commissioned in June 1985 and the last went online in June 1990."
+     }
+    },
+    "af": {
+     "title": "Tutuka-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Tutuka-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tutuka-kragstasie in Mpumalanga, Suid-Afrika, is 'n steenkoolkragsentrale wat deur Eskom bedryf word. Dit is 'n tweelingsuster van Duvha-kragstasie.",
+     "sections": {
+      "Geskiedenis": "Die eerste eenheid by Tutuka is in Junie 1985 in gebruik geneem en die laaste eenheid het in Junie 1990 krag begin lewer aan die nasionale netwerk."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q15240889",
+   "spec_id": "Q15240889",
+   "name": "Kusile Power Station",
+   "name_af": "Kusile-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.91722,
+    "lat": -25.91639
+   },
+   "atlas": {
+    "card_text": "Kusile Power Station in South Africa is a coal-fired power plant owned and operated by the country's state-owned power utility Eskom and is located in the province of Mpumalanga. The station consists of 6 generating units with a nameplate capacity of 800 MW each, bringing the total installed capacity to 4,800 MW.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15240889",
+    "url": "https://www.wikidata.org/wiki/Q15240889",
+    "labels": {
+     "en": "Kusile Power Station",
+     "af": "Kusile-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -25.91638889,
+     "lng": 28.91722222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Victor Khanye Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Kusilekragsentrale, Mpumalanga, 2019, a.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kusilekragsentrale%2C_Mpumalanga%2C_2019%2C_a.jpg/960px-Kusilekragsentrale%2C_Mpumalanga%2C_2019%2C_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kusilekragsentrale,_Mpumalanga,_2019,_a.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 4.0",
+     "date": "2019-06-17",
+     "description": "Kusile Power Station in western Mpumalanga, seen from the N4 freeway"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kusile Power Station",
+     "url": "https://en.wikipedia.org/wiki/Kusile_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kusile Power Station (previously known as Project Bravo) in South Africa is a coal-fired power plant owned and operated by the country's state-owned power utility Eskom and is located in the province of Mpumalanga. The station consists of 6 generating units with a nameplate capacity of 800 MW each, bringing the total installed capacity to 4,800 MW.\nAs of 23 March 2025, all 6 units of Kusile are operational (6 × 800MW).\nFollowing the addition of Unit 6 to the grid, Kusile Power Station was described as \"the most expensive coal power plant in the history of mankind\" due to the fact that the project went way over budget and was completed way later than its expected date of completion.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kusile-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Kusile-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kusile-kragsentrale (voorheen bekend as die Bravo-kragsentrale) is 'n kragsentrale 15 km noord van die Kendal-kragsentrale naby Witbank in Mpumalanga, Suid-Afrika. Die kragsentrale is steenkool-aangedrewe en word deur Eskom bedryf. Wanneer die stasie voltooi is, sal dit na verwagting uit ses 800 megawatt eenhede bestaan met 'n totale kapasiteit van 4 800 megawatt.\nKonstruksie het in Augustus 2008 begin. Die eerste eenheid sou in September 2012 aanlyn kom, en die laaste een in Oktober 2014. Die projek is egter vertraag en na verwagting sal die eerste eenheid eers in Julie 2016 en die laaste sou in Junie 2019 in werking gestel word. In Maart 2020 is in die parlement onthul dat die konstruksiebegroting van Kusile na verwagting tot R161,4 miljard sou styg en die voltooiingsdatum sal teruggeskuif word na 2023.\nDie eerste eenheid het op 30 Augustus 2017 en die tweede eenheid op 29 Oktober 2020 begin om krag aan die nasionale netwerk te lewer. Elke eenheid kan tot 800MW tot die netwerk toevoeg.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5610295",
+   "spec_id": "Q5610295",
+   "name": "Grootvlei Power Station",
+   "name_af": "Grootvlei-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.49711,
+    "lat": -26.76967
+   },
+   "atlas": {
+    "card_text": "Grootvlei Power Station is a coal-fired power station located in Grootvlei, Mpumalanga, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5610295",
+    "url": "https://www.wikidata.org/wiki/Q5610295",
+    "labels": {
+     "en": "Grootvlei Power Station",
+     "af": "Grootvlei-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.769666666667,
+     "lng": 28.497111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Dipaleseng Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Grootvlei Power Station",
+     "url": "https://en.wikipedia.org/wiki/Grootvlei_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Grootvlei Power Station is a coal-fired power station located in Grootvlei, Mpumalanga, South Africa.",
+     "sections": {
+      "History": "The first of Grootvlei's six units was commissioned in 1969. In 1989 three units were mothballed and in 1990 the other three followed. Due to the power crisis being experienced in South Africa, Eskom decided to return the station to service. By 2008 three of Grootvlei's units were back online, providing 585 MW to the national grid.\nGrootvlei's units 5 and 6 were the first test facilities for dry cooling in South Africa. Unit 6 has an indirect dry cooling system.\nOn 22 July 2022, Unit 2 suffered a fire caused by a leaking fuel oil supply/return pipeline."
+     }
+    },
+    "af": {
+     "title": "Grootvlei-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Grootvlei-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Grootvlei-kragstasie is een van Eskom se steenkoolkragsentrales, geleë te Grootvlei, Mpumalanga, Suid-Afrika.",
+     "sections": {
+      "Geskiedenis": "Die eerste van Grootvlei se ses eenhede is in 1969 in gebruik geneem. In 1989 is drie eenhede tydelik gestaak en in 1990 het die ander drie gevolg. Weens die kragkrisis wat in Suid-Afrika ondervind is, het Eskom besluit om die stasie weer in diens te stel. Teen 2008 was drie van Grootvlei se eenhede weer aanlyn, wat 585 MW aan die nasionale netwerk voorsien het. \nGrootvlei se eenhede 5 en 6 was die eerste toetsfasiliteite vir droëverkoeling in Suid-Afrika. Eenheid 6 het 'n indirekte droëverkoelingstelsel."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q6437002",
+   "spec_id": "Q6437002",
+   "name": "Kriel Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.17944,
+    "lat": -26.25417
+   },
+   "atlas": {
+    "card_text": "Kriel Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. It is located about 4 km from Matla Power Station just outside the town of Kriel.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6437002",
+    "url": "https://www.wikidata.org/wiki/Q6437002",
+    "labels": {
+     "en": "Kriel Power Station"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.25416667,
+     "lng": 29.17944444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kriel Power Station",
+     "url": "https://en.wikipedia.org/wiki/Kriel_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kriel Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. It is located about 4 km from Matla Power Station just outside the town of Kriel (Emalahleni Local Municipality, Mpumalanga).\nIn contrast with most other Eskom power stations, the turbine generators at Kriel are each housed in a separate building rather than the more common single turbine hall.\nWhen Kriel was completed in 1979 it was the largest coal-fired power station in the Southern Hemisphere. It was also one of the first stations to be supplied with coal from a fully mechanised coal mine.",
+     "sections": {
+      "History": "On 25 July 2022, the entire power station tripped. Eskom said the first fault caused units 1, 2 and 3 of the power station to trip, while the second fault tripped units 4 and 5. Unit 6 was already offline."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6428195",
+   "spec_id": "Q6428195",
+   "name": "Komati Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.47194,
+    "lat": -26.09
+   },
+   "atlas": {
+    "card_text": "Komati Power Station, is a coal-fired power plant operated by Eskom. Its 300-metre-tall (980 ft) chimney was built in 1979, and is one of the tallest structures in the country. Komati is one of power stations with a common steam range, meaning that its nine boilers jointly feed the nine generators. Other stations are Tutuka Power Station and Matimba Power Station.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6428195",
+    "url": "https://www.wikidata.org/wiki/Q6428195",
+    "labels": {
+     "en": "Komati Power Station"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.09,
+     "lng": 29.47194444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1958-04",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Komati Power Station",
+     "url": "https://en.wikipedia.org/wiki/Komati_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Komati Power Station, is a coal-fired power plant operated by Eskom. Its 300-metre-tall (980 ft) chimney was built in 1979, and is one of the tallest structures in the country. Komati is one of power stations with a common steam range, meaning that its nine boilers jointly feed the nine generators. Other stations are Tutuka Power Station and Matimba Power Station.",
+     "sections": {
+      "History": "The first unit was commissioned in 1961 and the last in 1966. In 1988, three units at Komati were mothballed, one was kept in reserve and the other five were only operated during peak hours. In 1990, the complete station was mothballed until 2008 when the unit 9 was the first to be recommissioned under Eskom's return-to-service project. The full station was put online in 2011. \nIt was finally decommissioned on 31 October 2022. The decommissioning was supported by the World Bank as part of the Eskom Just Energy Transition Project, alongside a package of international support for decarbonization in South Africa known as the South Africa Just Energy Transition Investment Plan."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15237479",
+   "spec_id": "Q15237479",
+   "name": "Khi Solar One",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 21.0775,
+    "lat": -28.53722
+   },
+   "atlas": {
+    "card_text": "Khi Solar One (KSO) is a solar power tower solar thermal power plant, located in the Northern Cape Region of South Africa. Khi Solar One is 50 megawatts (MW), and is the first solar tower plant in Africa. It covers an area of 140 hectares.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15237479",
+    "url": "https://www.wikidata.org/wiki/Q15237479",
+    "labels": {
+     "en": "Khi Solar One"
+    },
+    "description": "Solar power tower plant in the Northern Cape, South Africa",
+    "instance_of": [
+     "solar power tower",
+     "thermal solar power station"
+    ],
+    "coordinates": {
+     "lat": -28.53722222,
+     "lng": 21.0775
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Upington"
+    ],
+    "picture_for_reference_only": {
+     "file": "Khi Solar One 1200.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Khi_Solar_One_1200.jpg/960px-Khi_Solar_One_1200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Khi_Solar_One_1200.jpg",
+     "credit": "Franz Reinisch",
+     "licence": "CC BY-SA 3.0",
+     "date": "2016-01-08 10:21:44",
+     "description": "Solar One seen from outside the plant (Kanoneiland)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Khi Solar One",
+     "url": "https://en.wikipedia.org/wiki/Khi_Solar_One",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Khi Solar One (KSO) is a solar power tower solar thermal power plant, located in the Northern Cape Region of South Africa.  Khi Solar One is 50 megawatts (MW), and is the first solar tower plant in Africa. It covers an area of 140 hectares (346 acres).\nAbengoa claims that Khi Solar One is the first thermal solar tower plant in Africa and the first to achieve 24 hours of operation using only solar energy. This is made possible by reduced electricity demand at night, as the plant's storage system can provide full output for only two hours.\nThe KSO is an evolution of the PS10 and PS20 projects, operating since 2007 and 2009 respectively in Spain. KSO solar field is made of more than 4,000 heliostats, totaling up to 576,800 m2 (6,209,000 ft2) of mirror surface, focusing solar energy on a boiler located on top a centralized 205-metre-high (673 ft) tower. KSO uses a superheated steam cycle that should be able to reach a maximum operating temperature of 530 °C. Accumulated saturated steam is also used to provide up to two hours of thermal storage at the plant. KSO condenser is cooled with a dry cooling system, a natural draft condenser that uses towers to distribute air across fin blades in order to dissipate heat.\nThe project has been developed by the Spanish company Abengoa, and the project was financed with help from Industrial Development Corporation (IDC) and community group, Khi Community Trust.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5305652",
+   "spec_id": "Q5305652",
+   "name": "Drakensberg Pumped Storage Scheme",
+   "name_af": "Drakensberg-pompopgaarskema",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.0869,
+    "lat": -28.5731
+   },
+   "atlas": {
+    "card_text": "The Drakensberg Pumped Storage Scheme is an energy storage facility built in the South African provinces of Free State and KwaZulu-Natal starting in 1974 and completed by 1981.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5305652",
+    "url": "https://www.wikidata.org/wiki/Q5305652",
+    "labels": {
+     "en": "Drakensberg Pumped Storage Scheme",
+     "af": "Drakensberg pomp-opgaarskema"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "pumped-storage power station"
+    ],
+    "coordinates": {
+     "lat": -28.5731,
+     "lng": 29.0869
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1981-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Drakensberg Pumped Storage.svg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Drakensberg_Pumped_Storage.svg/960px-Drakensberg_Pumped_Storage.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Drakensberg_Pumped_Storage.svg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-12-17",
+     "description": "Diagram of the Drakensberg Pumped Storage Scheme in South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Drakensberg Pumped Storage Scheme",
+     "url": "https://en.wikipedia.org/wiki/Drakensberg_Pumped_Storage_Scheme",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The  Drakensberg Pumped Storage Scheme is an energy storage facility built in the South African provinces of Free State and KwaZulu-Natal starting in 1974 and completed by 1981.\nFour dams are involved in the scheme; the Driekloof Dam (joined to the Sterkfontein Dam), the Kilburn Dam, the Woodstock Dam and the Driel Barrage. Electricity generation equipment is located between Driekloof Dam and Kilburn Dam. Since the Driekloof Dam/Sterkfontein Dam also forms part of the Tugela-Vaal Water Project some of the water pumped to Driekloof Dam might end up flowing to the Vaal Dam and not be available for return to the Kilburn Dam. The Woodstock Dam and Driel Barrage are used to supply this additional water to Kilburn Dam when required.\nThe scheme provides for up to 27.6 gigawatt-hours (99 TJ) of electricity storage in the form of 27,000,000 cubic metres (950,000,000 cu ft) of water. The water is pumped to Driekloof during times of low national power consumption (generally over weekends) and released back into Kilburn through four 250 megawatts (340,000 hp) turbine generators in times of high electricity demand.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Drakensberg-pompopgaarskema",
+     "url": "https://af.wikipedia.org/wiki/Drakensberg-pompopgaarskema",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Drakensberg-pompopgaarskema is 'n energiesbergingsfasiliteit geleë op die grens tussen die Suid-Afrikaanse provinsies die Vrystaat en KwaZulu-Natal. Bouwerk het in 1974 begin en is in 1981 voltooi.\n\nVier damme is betrokke by die skema: die Driekloofdam (verbind aan die Sterkfonteindam), die Kilburndam, die Woodstockdam en die Drielkeerwal. Die toerusting vir kragopwekking is geleë tussen Driekloof- en Kilburndam. Aangesien die Driekloofdam / Sterkfonteindam ook deel is van die Tugela-Vaal-waterprojek vloei sommige van die water wat na Driekloofdam gepomp word, uiteindelik na die Vaaldam en is dus nie weer beskikbaar vir terugvloei na die Kilburndam nie. Die Woodstockdam en Drielkeerwal word as reservoir gebruik om hierdie bykomende water te voorsien aan Kilburndam wanneer nodig.\nDie skema maak voorsiening om tot 27,6 GWh elektrisiteit te berg in die vorm van 27 000 000 kub. meter ((950 000 000 kub. vt.) water. Die water word in tye van lae nasionale kragverbruik (gewoonlik oor naweke) na Driekloof gepomp en weer vrygestel terug na Kilburn via vier 250 MW (340 000 pk) in tye van hoë aanvraag na elektrisiteit.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q628483",
+   "spec_id": "Q628483",
+   "name": "Llandaff Oratory",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.3786,
+    "lat": -28.3767
+   },
+   "atlas": {
+    "card_text": "Llandaff Oratory is an oratory in Van Reenen, KwaZulu-Natal, South Africa. The oratory was built by Maynard Mathew in memory of his son Llandaff Mathew who died as a result of injuries received while saving the life of a colleague at the Burnside Colliery on 19 March 1925.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q628483",
+    "url": "https://www.wikidata.org/wiki/Q628483",
+    "labels": {
+     "en": "Llandaff Oratory"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "oratory"
+    ],
+    "coordinates": {
+     "lat": -28.3767,
+     "lng": 29.3786
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Van Reenen"
+    ],
+    "picture_for_reference_only": {
+     "file": "LLandaff Oratory-003.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/LLandaff_Oratory-003.jpg/960px-LLandaff_Oratory-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LLandaff_Oratory-003.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-09-02",
+     "description": "The Llandaff Oratory, a small church (declared national monument) seating only 8 people. Located in Van Reenen, KwaZulu-Natal, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Llandaff Oratory",
+     "url": "https://en.wikipedia.org/wiki/Llandaff_Oratory",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Llandaff Oratory is an oratory in Van Reenen, KwaZulu-Natal, South Africa. The oratory was built by Maynard Mathew in memory of his son Llandaff Mathew who died as a result of injuries received while saving the life of a colleague at the Burnside Colliery on 19 March 1925.",
+     "sections": {
+      "History": "It is possible that Maynard Mathew wanted to erect a plaque in honour of his son at the Roman Catholic Church in Ladysmith, but could not secure permission to do so, but there is no evidence to support this. Determined that a memorial to his son should be placed in a church, Maynard decided to build his own, have it consecrated a Catholic church and he became a Tertiary in the Dominicans on 7 May 1926 in order to serve in the church himself."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2330023",
+   "spec_id": "Q2330023",
+   "name": "Athlone Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.51361,
+    "lat": -33.94889
+   },
+   "atlas": {
+    "card_text": "Athlone Power Station is a decommissioned coal-fired power station in Athlone, Cape Town, South Africa. The site stopped generating power in 2003 and was decommissioned. However, in 2021 plans were announced to re-use the site.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2330023",
+    "url": "https://www.wikidata.org/wiki/Q2330023",
+    "labels": {
+     "en": "Athlone Power Station"
+    },
+    "description": "defunct power station in Cape Town, South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -33.94888889,
+     "lng": 18.51361111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1962-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Greater Cape Town 12.02.2007 16-41-31.2007 16-41-33.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Greater_Cape_Town_12.02.2007_16-41-31.2007_16-41-33.JPG/960px-Greater_Cape_Town_12.02.2007_16-41-31.2007_16-41-33.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Greater_Cape_Town_12.02.2007_16-41-31.2007_16-41-33.JPG",
+     "credit": "Simisa",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-02-12",
+     "description": "South Africa, Aerial views around Cape Town. For exact location see geocode."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Athlone Power Station",
+     "url": "https://en.wikipedia.org/wiki/Athlone_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Athlone Power Station is a decommissioned coal-fired power station in Athlone, Cape Town, South Africa. The site stopped generating power in 2003 and was decommissioned. However, in 2021 plans were announced to re-use the site.\nAthlone Power Station was situated on the N2 freeway into the city, consisted of a large brick generation building, two 99m brick chimneys, and two cooling towers, fed by reclaimed water from a nearby sewage plant.  It was commissioned in 1962 with 6 turbines with a nominal capacity of 180 megawatts, and operated by the City of Cape Town. Between 1985 and 1994 the station was held on standby, but it resumed generating in 1995 with a reduced capacity of 120 MW. Between 1995 and 2003 it was used to generate power during peak demand periods or power failures of the national grid. By 2003, significant investment was required due to the age of the power station, so generation ended.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q106545856",
+   "spec_id": "Q106545856",
+   "name": "Jagger Library",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46083,
+    "lat": -33.95806
+   },
+   "atlas": {
+    "card_text": "The Jagger Library was the main reading room of the University of Cape Town Libraries.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q106545856",
+    "url": "https://www.wikidata.org/wiki/Q106545856",
+    "labels": {
+     "en": "Jagger Library"
+    },
+    "description": "library in Cape Town, South Africa",
+    "instance_of": [
+     "academic library",
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.95805555555555,
+     "lng": 18.460833333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "FeesMustFall protests at UCT - the second day of protests 01 (cropped).JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/FeesMustFall_protests_at_UCT_-_the_second_day_of_protests_01_%28cropped%29.JPG/960px-FeesMustFall_protests_at_UCT_-_the_second_day_of_protests_01_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:FeesMustFall_protests_at_UCT_-_the_second_day_of_protests_01_(cropped).JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-10-20 13:23:31",
+     "description": "The second day of protests at the University of Cape Town calling for student fees and debts to be lowered.  Was one of a number of such protests across South Africa on the day."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Jagger Library",
+     "url": "https://en.wikipedia.org/wiki/Jagger_Library",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Jagger Library (also known as the Jagger Reading Room, previously known as the J. W. Jagger Linear Library) was the main reading room of the University of Cape Town Libraries.\nThe building was constructed in the 1930s, named after John William Jagger, a major benefactor of the University of Cape Town Libraries. It served initially as the main library, then as a temporary lending center, and more recently, between 2000 and 2011, as the reading room for the African Studies Library.\n\nBy 1980, the library was part of an eight-library complex at the University of Cape Town, and was the headquarters of the university's library service. It then contained 518,000 of the 741,000 volumes available in the library network, and could house 1280 readers in its reading rooms.\nIn 2011, the university began a project aimed at restoring the Jagger Library to its original condition. The walkways and balconies installed in the 1960s and 1970s were removed, and it was subsequently painted, refurnished, and had its original elements restored, becoming once again the main library of the University of Cape Town.\n\nIt was partially destroyed by the April 2021 Table Mountain fire. However, the library's fire detection systems stopped the destruction of the entire collection. The salvage operation ended on 18 May. The collections are currently housed in temporary off-site storage.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q3331005",
+   "spec_id": "Q3331005",
+   "name": "Mutual Heights",
+   "name_af": "Mutual Gebou",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42229,
+    "lat": -33.92429
+   },
+   "atlas": {
+    "card_text": "Mutual Heights, formerly called the Mutual Building, is a skyscraper in Cape Town CBD, in the city of Cape Town, South Africa. It was built as the headquarters of the South African Mutual Life Assurance Society, and currently serves as a residential tower.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3331005",
+    "url": "https://www.wikidata.org/wiki/Q3331005",
+    "labels": {
+     "en": "Mutual Building",
+     "af": "Mutual Gebou"
+    },
+    "description": "building in Cape Town, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.92429167,
+     "lng": 18.42229167
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q173782"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1939",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Mutual Building Cape Town 000r.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Mutual_Building_Cape_Town_000r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Mutual_Building_Cape_Town_000r.jpg",
+     "credit": "AndyB",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": "Edited version of Mutual_Building_Cape_Town_000.jpg with extraneous detail removed"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mutual Heights",
+     "url": "https://en.wikipedia.org/wiki/Mutual_Heights",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mutual Heights, formerly called the Mutual Building (Afrikaans: Mutual Gebou), is a skyscraper in Cape Town CBD, in the city of Cape Town, South Africa. It was built as the headquarters of the South African Mutual Life Assurance Society (now Old Mutual), and currently serves as a residential tower.\nThe building opened in 1940, but before the end of the 1950s, Old Mutual's operations were already moving to a new office at Mutual Park in Pinelands.\nThe building is a fine example of art deco architecture and design, and it has many interesting internal features such as the banking hall, assembly room, directors' board room; external features include a dramatic ziggurat structure, prismoid (triangular) windows, and one of the longest carved stone friezes in the world. It has been said that it provides evidence of the colonial attitudes of the time, and the \"ideals of colonial government promulgated by Rhodes in the late nineteenth century\".\nThe Mutual Building is now converted to residential use, although some parts of the building are used commercially.  For example, the Banking Hall (which is now an events venue) and the retail shops that operate outside on the ground level.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mutual Gebou",
+     "url": "https://af.wikipedia.org/wiki/Mutual_Gebou",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Mutual Gebou in Kaapstad, Suid-Afrika, is gebou as die hoofkwartier van die Suid-Afrikaanse Onderlinge Lewensversekeringsgenootskap, nou die versekerings- en finansiëledienstemaatskappy Old Mutual (vroeër Ou Mutual in Afrikaans). Dit is in 1940 ingewy, maar voor die einde van die 1950's – minder as 20 jaar later – het sakebedrywighede reeds na ’n nuwe kantoorgebou by Mutual Park in Pinelands (noordoos van die middestad) geskuif; Old Mutual het sedertdien ’n internasionale maatskappy geword en sy huidige hoofkwartier is in Londen.\nDie gebou is ’n goeie voorbeeld van Art Deco-argitektuur en -ontwerp. Dit het baie interessante interne eienskappe soos die banksaal, vergadersaal en direksiekamer, asook eksterne eienskappe soos ’n dramatiese ziggoerat-struktuur, driehoekige vensters en een van die langste gesnede klipfriese in die wêreld. \nDie Mutual Gebou is nou in ’n residensiële kompleks omskep, hoewel sommige dele steeds vir kommersiële doeleindes gebruik word.",
+     "sections": {
+      "Geskiedenis": "In die 1930's het dit duidelik geword die Suid-Afrikaanse Onderlinge Lewensversekeringsgenootskap het ’n nuwe hoofkwartier nodig en baie ambisieuse doelwitte is vir die nuwe gebou gestel: Dit moes die hoogste gebou in Suid-Afrika wees (of dalk in die hele Afrika, met die uitsondering van die Egiptiese piramides); dit moes die vinnigste hysers hê, en die grootste vensters. Terselfdertyd moes dit die waardes van die onderneming weerspieël: \"krag, veiligheid en ’n vertroue in die toekoms\"; dit het ’n kombinasie van tradisionele en kontemporêre ontwerp geverg."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q7232412",
+   "spec_id": "Q7232412",
+   "name": "Portside Tower",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42194,
+    "lat": -33.91667
+   },
+   "atlas": {
+    "card_text": "Portside is a 139-metre-tall (456 ft) building in Cape Town, South Africa. Completed in 2014, it is the city's tallest building and, at the time of completion, was Cape Town's first significant skyscraper developed in Cape Town CBD in 15 years.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7232412",
+    "url": "https://www.wikidata.org/wiki/Q7232412",
+    "labels": {
+     "en": "Portside Tower",
+     "af": "Portside Tower"
+    },
+    "description": "skyscraper in Cape Town",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -33.916666666667,
+     "lng": 18.421944444444
+    },
+    "height": [
+     {
+      "amount": "136",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Louis Karol"
+    ],
+    "commemorates": [],
+    "inception": "2014",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Construction of Portside Building Cape Town 2012-2014.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Construction_of_Portside_Building_Cape_Town_2012-2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Construction_of_Portside_Building_Cape_Town_2012-2014.jpg",
+     "credit": "Caracal Rooikat",
+     "licence": "CC BY-SA 4.0",
+     "date": "2013-08-10",
+     "description": "Construction of Portside Building Cape Town 2012-2014"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Portside Tower",
+     "url": "https://en.wikipedia.org/wiki/Portside_Tower",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Portside is a 139-metre-tall (456 ft) building in Cape Town, South Africa. Completed in 2014, it is the city's tallest building and, at the time of completion, was Cape Town's first significant skyscraper developed in Cape Town CBD in 15 years.\nIt was developed by two of SA's largest financial services firms, FirstRand and Old Mutual, through Eris Property Group and Old Mutual Property.\nThe property is jointly owned by major South African financial services holding company FirstRand, and Accelerate Property Fund (APF). The bank self-occupies its share of the property, while AcPF leases office and retail space to tenants. AcPF appointed the Cape Town-based commercial brokerage firm Baker Street Properties to manage and market the property.\nThe Green Building Council of South Africa (GBCSA) awarded the property a 5 star Green Star rating, making it the tallest green building in South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Portside Tower",
+     "url": "https://af.wikipedia.org/wiki/Portside_Tower",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Portside Tower is 'n 139 m hoë wolkekrabber in die Kaapse middestad. Dit is in 2014 voltooi en is die stad se hoogste gebou. Dis die eerste noemenswaardige toringgebou wat in 15 jaar in die middestad gebou is. Die gesamentlike eienaars was aanvanklik FirstRand Bank (FNB, RMB, Wesbank en Ashburton) en Old Mutual, maar in Junie 2016 het Accelerate Property Fund sowat die helfte van die gebou by Old Mutual gekoop. FirstRand Bank het aangebly as eienaar van die boonste verdiepings.\nDie bank benut self van die gebou se kantoor- en kleinhandelsruimte terwyl Old Mutual kantoorruimte aan prima-kliënte verhuur het. Die gebou het 32 verdiepings en sy vloeroppervlak beslaan meer as 50 000 m2. Die argitekte was Louis Karol se firma.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6967251",
+   "spec_id": "Q6967251",
+   "name": "Media24 Centre",
+   "name_af": "Media24-sentrum",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42883,
+    "lat": -33.91803
+   },
+   "atlas": {
+    "card_text": "The Media24 Centre is a 26-storey, 93-metre (305 ft) skyscraper located at 40 Heerengracht Street in the Foreshore area of Cape Town, South Africa. As of 2026, it is the 14th-tallest building in Cape Town, and forms a prominent part of the Cape Town CBD skyline.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6967251",
+    "url": "https://www.wikidata.org/wiki/Q6967251",
+    "labels": {
+     "en": "Naspers Centre",
+     "af": "Naspers Sentrum"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.91802778,
+     "lng": 18.42883333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Naspers Building, Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Naspers_Building%2C_Cape_Town.jpg/960px-Naspers_Building%2C_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Naspers_Building,_Cape_Town.jpg",
+     "credit": "Self",
+     "licence": "CC BY-SA 2.5",
+     "date": "2006-05-30",
+     "description": "Naspers building in Cape Town, South Africa."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Media24 Centre",
+     "url": "https://en.wikipedia.org/wiki/Media24_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Media24 Centre is a 26-storey, 93-metre (305 ft) skyscraper located at 40 Heerengracht Street in the Foreshore area of Cape Town, South Africa. As of 2026, it is the 14th-tallest building in Cape Town, and forms a prominent part of the Cape Town CBD skyline.\nThe building serves as the headquarters of one of South Africa's largest mass media and news media companies, Media24, after which the building is named. Media24 is a subsidiary of one of SA's largest companies by annual revenue; multinational media company Naspers. The building serves as Naspers' headquarters as well, and was for many years named the Naspers Centre.",
+     "sections": {
+      "History": "The building was designed by architecture firm Meiring, Naudé, Papendorf, and Van Der Merwe in 1961.\nAt its completion in 1962, it was known as the Sanlam Centre, after major South African financial services corporation Sanlam, who was the building's main tenant. At the time, it was the tallest building in South Africa, and the fourth tallest in Africa. An electronic news feed used to be displayed on the exterior of the building at night."
+     }
+    },
+    "af": {
+     "title": "Media24-sentrum",
+     "url": "https://af.wikipedia.org/wiki/Media24-sentrum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Media24-sentrum (tot 25 Julie 2015 die Naspers Sentrum) (Engels: Media24 Centre) is 'n 26 verdieping hoë wolkekrabber in Kaapstad, Suid-Afrika. Die gebou is tussen Heerengracht en D.F. Malan-straat geleë.\nMet 'n hoogte van 93 meter is dit tans (2015) die vierde hoogste gebou in die stad. Die gebou is in 1962 voltooi en was destyds die hoogste gebou in die land, asook die vierde hoogste in Afrika. 'n Elektroniese nuusvoer is in 'n stadium teen die gebou vertoon, wat prominent in die nag sigbaar was.\nBekende publikasies wat in die gebou gehuisves word, is onder meer Huisgenoot, Die Son, Die Burger en Landbouweekblad.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6824178",
+   "spec_id": "Q6824178",
+   "name": "Metlife Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42611,
+    "lat": -33.91639
+   },
+   "atlas": {
+    "card_text": "The Metlife Centre is a 28-floor, 120 meter skyscraper in Cape Town, South Africa. Construction work on the skyscraper was completed in 1993. The building will be converted into a residential complex which will be named The Sky Hotel 3. Work to renovate the building began at the beginning of 2020.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6824178",
+    "url": "https://www.wikidata.org/wiki/Q6824178",
+    "labels": {
+     "en": "Metlife Centre"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.916388888889,
+     "lng": 18.426111111111
+    },
+    "height": [
+     {
+      "amount": "118",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q245188"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1993",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Metlife Centre",
+     "url": "https://en.wikipedia.org/wiki/Metlife_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Metlife Centre is a 28-floor, 120 meter skyscraper in Cape Town, South Africa. Construction work on the skyscraper was completed in 1993. The building will be converted into a residential complex which will be named The Sky Hotel 3. Work to renovate the building began at the beginning of 2020.\nAt 120 meters high and 28 levels, the Metlife Centre is the third tallest building in Cape Town. Its summit antenna was installed with the help of a helicopter by uniting the three parts into which it was divided.\nThe skyscraper has been defined by Emporis as one of the most famous and distinctive in Cape Town.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7128394",
+   "spec_id": "Q7128394",
+   "name": "Palmiet Pumped Storage Scheme",
+   "name_af": "Palmiet-pompopgaarskema",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.9741,
+    "lat": -34.1978
+   },
+   "atlas": {
+    "card_text": "The Palmiet Pumped Storage Scheme consists of two 200 megawatts (270,000 hp) turbine units located 2 kilometres (1.2 mi) upstream of the Kogelberg Dam on the Palmiet River near Cape Town, South Africa. The pumped-storage hydroelectricity plant is capable of responding to a surge in peak power demand in minutes. At night, excess power on the grid generated by conventional coal and nuclear plants is used to pump water to the upper Rockview Dam overlooking Gordon's Bay.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7128394",
+    "url": "https://www.wikidata.org/wiki/Q7128394",
+    "labels": {
+     "en": "Palmiet Pumped Storage Scheme",
+     "af": "Palmiet pomp-opgaarskema"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "pumped-storage power station"
+    ],
+    "coordinates": {
+     "lat": -34.1978,
+     "lng": 18.9741
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1983",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Western Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Palmiet Pumped Storage.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Palmiet_Pumped_Storage.JPG/960px-Palmiet_Pumped_Storage.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Palmiet_Pumped_Storage.JPG",
+     "credit": "Zaian",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-04-19 08:18:49",
+     "description": "Dam and tower of the Palmiet Pumped Storage Scheme seen from the Palmiet River"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Palmiet Pumped Storage Scheme",
+     "url": "https://en.wikipedia.org/wiki/Palmiet_Pumped_Storage_Scheme",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Palmiet Pumped Storage Scheme consists of two 200 megawatts (270,000 hp) turbine units located 2 kilometres (1.2 mi) upstream of the Kogelberg Dam on the Palmiet River near Cape Town, South Africa. The pumped-storage hydroelectricity plant is capable of responding to a surge in peak power demand in minutes. At night, excess power on the grid generated by conventional coal and nuclear plants is used to pump water to the upper Rockview Dam overlooking Gordon's Bay.\nIt is regarded as a forerunner in environmental engineering. The whole Palmiet site is a conservation area and in December 1998 the area was declared a Biosphere Reserve by UNESCO - the first in South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Palmiet-pompopgaarskema",
+     "url": "https://af.wikipedia.org/wiki/Palmiet-pompopgaarskema",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Palmiet-pompopgaarskema is naby Grabouw en verskaf 400 MW krag aan die nasionale transmissienetwerk by Worcester. Dit bestaan uit twee damme, die laerliggende Kogelbergdam in die Palmietrivier, suid van Grabouw, en die hoërliggende Rockviewdam op die waterskeiding tussen die Palmiet- en die Steenbrasrivier. 'n Tonnel tussen die twee damme voer water na die omstelbare pompturbines in die stasie (met 'n opwekkingsvermoë van 400 MW) in die wal van die Kogelbergdam. Buite die spitstyd word water van die Kogelberg- na die Rockviewdam gepomp. Van daar vloei water wat spesifiek aan die Departement van Waterwese toegeken is, vir lewering aan verbruikers langs 'n afsonderlike tonnel deur swaartekrag na die Steenbrasreservoir.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q557245",
+   "spec_id": "Q557245",
+   "name": "Baxter Theatre Centre",
+   "name_af": "Baxter-teatersentrum",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4706,
+    "lat": -33.9572
+   },
+   "atlas": {
+    "card_text": "The Baxter Theatre Centre is a performing arts complex in Rondebosch, Cape Town, South Africa. The Baxter, as it is often referred to, is part of the University of Cape Town (UCT). It is a popular venue for theatre performers and artists in the Western Cape.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q557245",
+    "url": "https://www.wikidata.org/wiki/Q557245",
+    "labels": {
+     "en": "Baxter Theatre Centre",
+     "af": "Baxter-teatersentrum"
+    },
+    "description": "performing arts centre in Cape Town, South Africa",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -33.9572,
+     "lng": 18.4706
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Q114399277"
+    ],
+    "commemorates": [],
+    "inception": "1977-08-01",
+    "opened": "1977-08-01",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Baxter Theatre.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baxter_Theatre.JPG/960px-Baxter_Theatre.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Baxter_Theatre.JPG",
+     "credit": "Zaian",
+     "licence": "CC0",
+     "date": "2012-01-10",
+     "description": "The Baxter Theatre in Cape Town, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Baxter Theatre Centre",
+     "url": "https://en.wikipedia.org/wiki/Baxter_Theatre_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Baxter Theatre Centre is a performing arts complex in Rondebosch, Cape Town, South Africa. The Baxter, as it is often referred to, is part of the University of Cape Town (UCT). It is a popular venue for theatre performers and artists in the Western Cape.",
+     "sections": {
+      "History": "The theatre was established through a bequest of R553,866 in 1960 by Dr. William Duncan Baxter, who was a former Mayor of Cape Town and UCT council chairman, that was intended for the creation of a theatre to \"develop and cultivate the arts in Cape Town and the adjacent districts for all artists\". The theatre officially opened on 1 August 1977."
+     }
+    },
+    "af": {
+     "title": "Baxter-teatersentrum",
+     "url": "https://af.wikipedia.org/wiki/Baxter-teatersentrum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Baxter-teatersentrum, algemeen bekend as die Baxter, is ’n kompleks vir uitvoerende kunste in Rondebosch, Kaapstad. Dit is deel van die Universiteit van Kaapstad en is naas die Kunstekaap die grootste sodanige kompleks in die stad.",
+     "sections": {
+      "Geskiedenis": "Die Baxter het sy deure op 1 Augustus 1977 geopen. Dit is genoem na die voormalige burgemeester van Kaapstad William Duncan Baxter, wat geld aan die universiteit nagelaat het om die kompleks te bou. Dit het nie net die dramadepartement se geriewe verbeter nie, maar ook ’n alternatief geskep vir die regeringsbeheerde Nico Malan-teatersentrum (nou die Kunstekaap). Dit was veral in die apartheidsera belangrik omdat die Nasionale Party-regering kon keer dat die Nico Malan produksies aanbied wat met hul sienings bots, terwyl die Baxter beskerm is deur die universiteit se akademiese vryheid."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5522475",
+   "spec_id": "Q5522475",
+   "name": "Gardens Shul",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41663,
+    "lat": -33.92977
+   },
+   "atlas": {
+    "card_text": "The Gardens Shul, formally the Cape Town Hebrew Congregation (CTHC), also called the Great Synagogue, is a Modern Orthodox Jewish congregation and synagogue, located in the Company's Garden, in the Gardens neighborhood of Cape Town, South Africa. The congregation was established in 1841, making it the oldest Jewish congregation in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5522475",
+    "url": "https://www.wikidata.org/wiki/Q5522475",
+    "labels": {
+     "en": "Gardens Shul"
+    },
+    "description": "Synagogue in Cape Town, South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -33.929769,
+     "lng": 18.41663
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "John Parker"
+    ],
+    "commemorates": [],
+    "inception": "1905",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cape Town Hebrew Congregation.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Cape_Town_Hebrew_Congregation.jpg/960px-Cape_Town_Hebrew_Congregation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_Hebrew_Congregation.jpg",
+     "credit": "Axxter99",
+     "licence": "CC BY-SA 3.0",
+     "date": "30 December 2014 (according to Exif data",
+     "description": "Cape Town Hebrew Congregation"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Gardens Shul",
+     "url": "https://en.wikipedia.org/wiki/Gardens_Shul",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Gardens Shul, formally the Cape Town Hebrew Congregation (CTHC), also called the Great Synagogue, is a Modern Orthodox Jewish congregation and synagogue, located in the Company's Garden, in the Gardens neighborhood of Cape Town, South Africa. The congregation was established in 1841, making it the oldest Jewish congregation in South Africa.\nThe congregation, known as \"The Mother Synagogue of South Africa,\" possesses two historic structures, the 1863 synagogue known as the Old Shul and the 1905 synagogue. The South African Jewish Museum, located in its grounds, also occupies the Old Shul and is responsible for its upkeep. The 1905 building is an example of Edwardian architecture and has been called \"one of the most magnificent synagogues in the world.\"",
+     "sections": {
+      "History": "The congregation first met in 1841 on Erev Yom Kippur in a private home. The next week it established the Society of the Jewish Community of Cape Town, Cape of Good Hope or Tikvath Israel (tikvath meaning \"hope\").\nIn 1842 it purchased land on Albert Road in Woodstock to establish a cemetery for the congregation, after the Municipality of Cape Town refused a request for a customary free grant of land for a cemetery and demanded the congregation pay £10 (equivalent to R2,000 in 2018). for a plot on Somerset Road. The congregation was upset by the refusal and the plot's proximity to a slave cemetery, which it understood as a reference by the Municipality to Jews being descended from slaves in Egypt, so it withdrew the application and raised funds for the Woodstock plot.\nThe congregation moved into a purpose-built synagogue in 1848, next to the Houses of Parliament. Rabbi Isaac Pulver, the first rabbi at this location, left for Australia after two years because, he said  \"first, that I cannot get kosher meat, secondly that I cannot, as a Jewish parent, bring up my children in a place where so little regard is paid to the principles of our Holy Religion; and thirdly, that, notwithstanding nearly two years’ trial to live as economically as possible, I could not make my income meet my expenses.\"\nPulver was replaced by Joel Rabinowitz, who formed the Jewish Philanthropic Society (now the Board of Guardians). In 1863 the congregation moved into a larger building, now known as the Old Shul. The architect, James Hogg, is believed to have made a careful analysis of Solomon’s Temple in the Books of Kings and Chronicles, and incorporated features derived from this study in the final plan.\nIn 1896, the congregation formed its own school on Hope Hill, the Cape Town Hebrew Congregational Public School. It was supported by Cecil Rhodes and Jan Hendrik Hofmeyr and by 1902 had 500 pupils in its high school and separate junior school. It was eventually taken over by the Cape School Board, but lost its character as a Jewish school and closed in 1920.\nThe previously Anglo-German character of the congregants began to change as significant numbers of more religiously observant Jewish migrants arrived from Eastern Europe between 1880 and 1948. In 1899, 25,000 refugees from the South African War arrived in Cape Town, 3,000 of whom were Jewish and mostly from Eastern Europe. Many of the Jewish refugees' English was not sufficient to easily follow Bender's  sermons, and were uncomfortable with the less strict religious observance of the Anglo-German Jewish establishment, and with Bender's antipathy towards Zionism. The monopoly of the CTHC was broken and The New Hebrew Congregation was formed, with its Roeland Street Shul opened in 1902, accommodating the less affluent, more religiously observant Jewish migrants from Eastern Europe.\nThe CTHC began a building fund for a larger, more ornate synagogue. It was designed by architects Parker and Forsythe and built at a price of £2"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24036196",
+   "spec_id": "Q24036196",
+   "name": "Triangle House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42236,
+    "lat": -33.91894
+   },
+   "atlas": {
+    "card_text": "Triangle House, originally known as Safmarine House, is a 104-metre-tall (341-foot) building in Cape Town, South Africa. Construction work began in 1991 and it was completed in 1993 by Murray & Roberts Construction, now known as Concor at a cost of US$6,000,000. it was the last skyscraper built in Cape Town until the completion of the Portside Tower 21 years later in 2014. The building was originally named after its first occupant, the South African shipping company Safmarine. The building was originally owned by Old Mutual Investment Group Property Investments. At the end of August 2023, the hotel component within the building was sold to the real estate private equity firm Kasada. The hotel is now operated by Accor under the Pullman brand.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24036196",
+    "url": "https://www.wikidata.org/wiki/Q24036196",
+    "labels": {
+     "en": "Triangle House"
+    },
+    "description": "Skyscraper in Cape Town, South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -33.918942,
+     "lng": 18.422356
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1993",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Triangle House",
+     "url": "https://en.wikipedia.org/wiki/Triangle_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Triangle House, originally known as Safmarine House, is a 104-metre-tall (341-foot) building in Cape Town, South Africa. Construction work began in 1991 and it was completed in 1993 by Murray & Roberts Construction, now known as Concor at a cost of US$6,000,000 (equivalent to US$9,610,000 in 2018). it was the last skyscraper built in Cape Town until the completion of the Portside Tower 21 years later in 2014. The building was originally named after its first occupant, the South African shipping company Safmarine. The building was originally owned by Old Mutual Investment Group Property Investments. At the end of August 2023, the hotel component within the building was sold to the real estate private equity firm Kasada. The hotel is now operated by Accor (the French-listed hotel group) under the Pullman brand.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6467028",
+   "spec_id": "Q6467028",
+   "name": "Labia Theatre",
+   "name_af": "Labia (teater)",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41222,
+    "lat": -33.93
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6467028",
+    "url": "https://www.wikidata.org/wiki/Q6467028",
+    "labels": {
+     "en": "Labia Theatre",
+     "af": "Labia"
+    },
+    "description": "cinema in Cape Town, South Africa",
+    "instance_of": [
+     "movie theater"
+    ],
+    "coordinates": {
+     "lat": -33.93,
+     "lng": 18.41222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1949-05-16",
+    "opened": "1949",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Labia Theatre, Cape Town (8490360519).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Labia_Theatre%2C_Cape_Town_%288490360519%29.jpg/960px-Labia_Theatre%2C_Cape_Town_%288490360519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Labia_Theatre,_Cape_Town_(8490360519).jpg",
+     "credit": "Ben Sutherland from Crystal Palace, London, UK",
+     "licence": "CC BY 2.0",
+     "date": "2013-02-14 10:10",
+     "description": "Labia Theatre, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Labia Theatre",
+     "url": "https://en.wikipedia.org/wiki/Labia_Theatre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Labia Theatre is one of the oldest independent movie theatres in Cape Town, South Africa. It is situated in Gardens, an inner-city suburb in the City Bowl.",
+     "sections": {
+      "History": "The original building was an Italian Embassy ballroom opened by Princess Labia on 16 May 1949 as a theatre for the staging of live performance arts. Renowned playwrights such as Robert Kirby staged productions at the theatre. A consortium consisting of the public broadcaster, the SABC and the Department of Sea Fisheries owned the theatre.  Films were screened during the periods when no live performances were presented.\nFrom the early 1970s, the cinema was owned by Polish emigrant, Wolf Miknowski. It was facing significant challenges to its survival with the opening of the Nico Malan Theatre (now the Artscape Theatre Centre) in the CBD. Miknowski allowed Eric Liknaitzky to rent the theatre to screen independent arthouse films. Liknaitzky, Trevor Taylor and Tony Velks were among the chief distributors.Apartheid legislation such as the Reservation of Separate Amenities Act, 1953 was largely ignored. Mario Veo and Ingrid Burnett then owned the cinema from 1979 to 1989.\nThe actor, Richard E. Grant was studying nearby at the University of Cape Town and he was a frequent patron of the cinema. For Grant it acted as a \"second university\", providing him an opening into the world of cinema. \nLudi Kraus has owned the cinema since September 1989. Kraus had previously imported foreign-language films from Europe and arranged their screenings at the Baxter Theatre Centre and the Nico Malan Theatre Centre. Kraus left behind his legal career to concentrate on running the Labia full-time. It has continued to mainly screen cult, classic and art movies, but included more commercial fare too. Much of the original features of the old building have been maintained, such as the ticket booth, sweets counter, and even the seats.\nChanges to the theatre, since its inception, have included three more cinemas, a bar and food area, and a terrace. For several years, there was an annex location with two modern screens in the Lifestyle Centre at 50 Kloof Street, but this location was closed in 2013."
+     }
+    },
+    "af": {
+     "title": "Labia (teater)",
+     "url": "https://af.wikipedia.org/wiki/Labia_%28teater%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Labia in Tuine, Kaapstad, is ’n rolprentteater waar veral kunsrolprente vertoon word. Dit was voorheen ’n verhoogteater.",
+     "sections": {
+      "Geskiedenis": "Die gebou was oorspronklik ’n danssaal wat aan die Italiaanse ambassade langsaan behoort het. In Mei 1949 is dit deur prinses Ida Labia geopen as ’n teater. Dit is deur die Cape Town Repertory Theatre Society (Reps) en die Kaapstadse Afrikaanse Toneelvereniging (KAT) gebruik.\nDie bykomende finansiële las wat die teater op die toneelgeselskappe geplaas het, het daartoe bygedra dat die KAT in 1962 tot niet gegaan het en die Reps hul aandeel verkoop het.  Dit het in 1981 ’n gewilde onafhanklike rolprentteater geword. Veral kunsrolprente word vertoon."
+     }
+    }
+   }
+  }
+ ]
+}

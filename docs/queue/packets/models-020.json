@@ -1,0 +1,1872 @@
+{
+ "batch": "models-020",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q105044166",
+   "spec_id": "Q105044166",
+   "name": "Golden Valley Wind Energy Facility",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.94187,
+    "lat": -32.88741
+   },
+   "atlas": {
+    "card_text": "The Golden Valley Wind Energy Facility is a wind farm in the Amathole District Municipality, built within the wind energy generation zone located in the centre of Bedford, Cookhouse and Somerset East, in the Eastern Cape province of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q105044166",
+    "url": "https://www.wikidata.org/wiki/Q105044166",
+    "labels": {
+     "en": "Golden Valley Wind Energy Facility"
+    },
+    "description": "wind farm in South Africa",
+    "instance_of": [
+     "onshore wind farm"
+    ],
+    "coordinates": {
+     "lat": -32.88740999351805,
+     "lng": 25.941866022893215
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Golden Valley Wind Farm.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Golden_Valley_Wind_Farm.jpg/960px-Golden_Valley_Wind_Farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Golden_Valley_Wind_Farm.jpg",
+     "credit": "JBrinkZA",
+     "licence": "CC BY-SA 4.0",
+     "date": "2020-08-06",
+     "description": "View of Golden Valley Wind Energy Facility"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Golden Valley Wind Energy Facility",
+     "url": "https://en.wikipedia.org/wiki/Golden_Valley_Wind_Energy_Facility",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Golden Valley Wind Energy Facility (or \"Golden Valley Wind Farm\") is a wind farm in the Amathole District Municipality, built within the wind energy generation zone located in the centre of Bedford, Cookhouse and Somerset East, in the Eastern Cape province of South Africa. \nThe Golden Valley Wind Energy Facility forms part of a cluster of wind generating plants within the wind energy generation zone, and is neighbored by the Nxuba Wind Power Station, Cookhouse Wind Farm and Amathole Wind Farm. The wind farm is owned by BioTherm Energy (wholly owned by Actis), Letsatsi Trust and the Golden Valley Wind Facility Community Trust - jointly Amstilite (Pty) Ltd - who appointed Goldwind as the EPC contractor for the project. In turn, the EPC contractor appointed Concor to build the civil balance of plant, OptiPower, a division of Murray & Roberts for the electrical balance of plant, and Vanguard for specialized lifting.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q56279364",
+   "spec_id": "Q56279364",
+   "name": "Old Gaol Building (Grahamstown)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.5229,
+    "lat": -33.3131
+   },
+   "atlas": {
+    "card_text": "The Old Gaol Building is a historic building built in 1824 in Makhanda, also known as Grahamstown, Eastern Cape, South Africa, and is the second-oldest building in Grahamstown. After the prison was closed in 1975, the building was renovated in 1984 and served as a backpackers' hostel.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q56279364",
+    "url": "https://www.wikidata.org/wiki/Q56279364",
+    "labels": {
+     "en": "Old Gaol Building"
+    },
+    "description": "Heritage building in Grahamstown, Eastern Cape, South Africa",
+    "instance_of": [
+     "historic building"
+    ],
+    "coordinates": {
+     "lat": -33.3131,
+     "lng": 26.5229
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Gaol Building (Grahamstown)",
+     "url": "https://en.wikipedia.org/wiki/Old_Gaol_Building_%28Grahamstown%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Old Gaol Building is a historic building built in 1824 in Makhanda, also known as Grahamstown, Eastern Cape, South Africa, and is the second-oldest building in Grahamstown. After the prison was closed in 1975, the building was renovated in 1984 and served as a backpackers' hostel.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q55635035",
+   "spec_id": "Q55635035",
+   "name": "The Athenaeum (South Africa)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.62014,
+    "lat": -33.96421
+   },
+   "atlas": {
+    "card_text": "The Athenaeum building is at the heart of a burgeoning creative industry in Port Elizabeth. It is situated at the corner of Castle Hill and Belmont Terrace in Nelson Mandela Bay. The building aims to cultivate, develop and promote the culture, heritage and arts of the Eastern Cape. It was opened on 26 July 1896 and was designed by George William Smith. It was declared a national monument in 1980 and is listed as one of the provincial heritage sites of Port Elizabeth.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q55635035",
+    "url": "https://www.wikidata.org/wiki/Q55635035",
+    "labels": {
+     "en": "The Athenaeum"
+    },
+    "description": "building in Nelson Mandela Bay, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.96421388888889,
+     "lng": 25.620136111111112
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Nelson Mandela Bay Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Port Elizabeth Athenaeum during exhibition opening.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Port_Elizabeth_Athenaeum_during_exhibition_opening.JPG/960px-Port_Elizabeth_Athenaeum_during_exhibition_opening.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Port_Elizabeth_Athenaeum_during_exhibition_opening.JPG",
+     "credit": "Suzi-k",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-04-17 19:26:52",
+     "description": "photo by Max Hoppe, used with permission. Atheneum Club, Belmont Terrace, Port Elizabeth"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Athenaeum (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/The_Athenaeum_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Athenaeum (an institution for the promotion of literary or scientific learning) building is at the heart of a burgeoning creative industry in Port Elizabeth. It is situated at the corner of Castle Hill and Belmont Terrace in Nelson Mandela Bay. The building aims to cultivate, develop and promote the culture, heritage and arts of the Eastern Cape. It was opened on 26 July 1896 and was designed by George William Smith. It was declared a national monument in 1980 and is listed as one of the provincial heritage sites of Port Elizabeth.",
+     "sections": {
+      "History": "In the 1850s, a group of intellectuals and willing citizens in the area of Algoa Bay came together to form the Athenaeum Society with the aim of promoting cultural, artistic and scientific activities within the town. The formation of this society was largely motivated by the lack of public entertainment within their region.\nCommittee members from the local library, the Athenaeum Society and the municipality held a meeting on 20 October 1856 to appeal to the colonial government to accord land to erect a Town Hall, which would accommodate municipal offices, a library, a museum and an athenaeum (place of further learning). A Town Hall was erected in 1858, which secured a home for the Athenaeum Society. Thus the society initially operated out of a space in the Town Hall but, as the library and museum grew and expanded into the space which the Athenaeum Society occupied, the society was forced to cease all activities in that space.\nIn 1882 an Art School was founded in Port Elizabeth. The number of its members grew exponentially so new premises were sought after. In 1891 Dr Hewitt, the founder of the Young Men's Institute, was also looking for premises for his society. In that very year the Photographic Society and Naturalist Society were founded and also sought premises in which to operate. The four societies thus came together to reinvigorate the Athenaeum.\nThe Town Council subsequently granted the new Athenaeum some council land and offered to erect a building if each society contributed the equivalent of €1000, which they did. An agreement was signed that stated that the building would remain the property of the Town Council, but would be made available to the societies, rate free. It also stipulated that the Athenaeum Council was responsible for the interior maintenance of the building whilst the municipality was responsible for the exterior. The Athenaeum Council, together with further funding from the Town Council, erected The Athenaeum in 1896.  Since its opening in 1896, the Athenaeum has been home to numerous creative societies and leveraged off partnerships with the Mandela Bay Development Agency (MBDA), the Arts Journey, the National Arts Festival, Nelson Mandela Metropolitan University and Nelson Mandela Bay Tourism."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q46996826",
+   "spec_id": "Q46996826",
+   "name": "Zanempilo Community Health Care Centre",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.416,
+    "lat": -32.812
+   },
+   "atlas": {
+    "card_text": "Zanempilo Community Health Care Centre (ZCHC), also known as the \"Biko Clinic\", was the first primary health care centre initiative outside of the public sector in South Africa. It is located in Zinyoka Village, near King William's Town in the Eastern Cape. The clinic was established as one of the Black Community Programmes (BCPs) spearheaded by Steve Biko and Mamphela Ramphele.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q46996826",
+    "url": "https://www.wikidata.org/wiki/Q46996826",
+    "labels": {
+     "en": "Zanempilo Community Health Care Centre"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -32.812,
+     "lng": 27.416
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Zanempilo Community Health Care Centre",
+     "url": "https://en.wikipedia.org/wiki/Zanempilo_Community_Health_Care_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Zanempilo Community Health Care Centre (ZCHC), also known as the \"Biko Clinic\", was the first primary health care centre initiative outside of the public sector in South Africa. It is located in Zinyoka Village, near King William's Town in the Eastern Cape. The clinic was established as one of the Black Community Programmes (BCPs) spearheaded by Steve Biko and Mamphela Ramphele.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q48798932",
+   "spec_id": "Q48798932",
+   "name": "Ramkraal Prison",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.22944,
+    "lat": -29.12694
+   },
+   "atlas": {
+    "card_text": "Ramkraal was a prison in Bloemfontein which was built as a response to the growing crime rate after the introduction of the railway line. This prison was built in 1893 and continued to be used until the end of apartheid.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q48798932",
+    "url": "https://www.wikidata.org/wiki/Q48798932",
+    "labels": {
+     "en": "Ramkraal Prison"
+    },
+    "description": "prison",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -29.126944444444444,
+     "lng": 26.229444444444443
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1895",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bloemfontein"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ramkraal Prison",
+     "url": "https://en.wikipedia.org/wiki/Ramkraal_Prison",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ramkraal was a prison in Bloemfontein which was built as a response to the growing crime rate after the introduction of the railway line. This prison was built in 1893 and continued to be used until the end of apartheid.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q54621527",
+   "spec_id": "Q54621527",
+   "name": "Emerald Resort & Casino",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.85771,
+    "lat": -26.74274
+   },
+   "atlas": {
+    "card_text": "Emerald Resort & Casino is a hotel and casino located at a private estate on the banks of the Vaal River in Vanderbijlpark, South Africa. The casino opened in 1997.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q54621527",
+    "url": "https://www.wikidata.org/wiki/Q54621527",
+    "labels": {
+     "en": "Emerald Resort & Casino"
+    },
+    "description": "South African hotel and casino",
+    "instance_of": [
+     "hotel",
+     "casino"
+    ],
+    "coordinates": {
+     "lat": -26.74274,
+     "lng": 27.85771
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1997-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Emerald Resort & Casino",
+     "url": "https://en.wikipedia.org/wiki/Emerald_Resort_%26_Casino",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Emerald Resort & Casino is a hotel and casino located at a private estate on the banks of the Vaal River in Vanderbijlpark, South Africa. The casino opened in 1997.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q25352600",
+   "spec_id": "Q25352600",
+   "name": "Endstead",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.02422,
+    "lat": -26.17794
+   },
+   "atlas": {
+    "card_text": "Endstead is a historic house in Parktown, Johannesburg, South Africa built in 1903 by Ernest Willmot Sloper for his own use.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25352600",
+    "url": "https://www.wikidata.org/wiki/Q25352600",
+    "labels": {
+     "en": "Endstead"
+    },
+    "description": "building in Johannesburg, South Africa",
+    "instance_of": [
+     "historic house"
+    ],
+    "coordinates": {
+     "lat": -26.177944444444446,
+     "lng": 28.02422222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Endstead",
+     "url": "https://en.wikipedia.org/wiki/Endstead",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Endstead is a historic house in Parktown, Johannesburg, South Africa built in 1903 by Ernest Willmot Sloper for his own use.\nThe original property has been sub-divided; the only major changes to the house have been the addition of a double garage by Tony Bentel, an enlarged kitchen 1920 by Solomon and Marshall, a garage by Marshall and Fleming that replaced the stables in 1923 and a swimming pool plus pool change rooms.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18393438",
+   "spec_id": "Q18393438",
+   "name": "Rand Water Board Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.035,
+    "lat": -26.2031
+   },
+   "atlas": {
+    "card_text": "The Rand Water Board was established in 1903, tasked with supplying the water needed to support mining activities and sanitary living conditions for those living in the developing urban area of Johannesburg.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18393438",
+    "url": "https://www.wikidata.org/wiki/Q18393438",
+    "labels": {
+     "en": "Rand Water Board Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.2031,
+     "lng": 28.035
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Rand Water Board Building JHF, fraser str002 (copy).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Rand_Water_Board_Building_JHF%2C_fraser_str002_%28copy%29.jpg/960px-Rand_Water_Board_Building_JHF%2C_fraser_str002_%28copy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rand_Water_Board_Building_JHF,_fraser_str002_(copy).jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-23 18:21:43",
+     "description": "The Rand Water Building was constructed in 1940s.  It is located just south of Beyers Naude Square at the historic heart of the City. This is one of the pictures form the Joburgpedia and JHF project."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rand Water Board Building",
+     "url": "https://en.wikipedia.org/wiki/Rand_Water_Board_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Rand Water Board was established in 1903, tasked with supplying the water needed to support mining activities and sanitary living conditions for those living in the developing urban area of Johannesburg.\nThe Rand Water Board Building extension to the Fraser Street offices was the third in a series of buildings owned and occupied by the Rand Water Board (RWB) of Johannesburg before the relocation to large purpose built modern premises in Rietvlei.\nFor clarity, this entry details the history and development of each successive building in chronological order. The original Rand Water Board Building of 1925 has been demolished.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q23680058",
+   "spec_id": "Q23680058",
+   "name": "Johannesburg Gas Works",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.01924,
+    "lat": -26.1898
+   },
+   "atlas": {
+    "card_text": "The Johannesburg Gas Works, also known as Egoli Gas Works, is a defunct gas production facility in Johannesburg, South Africa. Established in 1892, it is one of the most historically and architecturally significant industrial sites in the city.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q23680058",
+    "url": "https://www.wikidata.org/wiki/Q23680058",
+    "labels": {
+     "en": "Johannesburg Gas Works"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building",
+     "industrial location"
+    ],
+    "coordinates": {
+     "lat": -26.1897972,
+     "lng": 28.0192385
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Johannesburg Gas Works",
+     "url": "https://en.wikipedia.org/wiki/Johannesburg_Gas_Works",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Johannesburg Gas Works, also known as Egoli Gas Works, is a defunct gas production facility in Johannesburg, South Africa. Established in 1892, it is one of the most historically and architecturally significant industrial sites in the city.\nNot only does it have intact machinery to show the production of gas but it also has structurally sound buildings, which in their entirety, show the process from how gas was produced out of coal, to how it was distributed to the public.\nGas production is now extinct, but the buildings remain as a reminder of what used to be on the site. The gas tanks are a major landmark in Johannesburg. The Gas Works have a rich workers history, which exemplifies the way in which workers were segregated during apartheid.",
+     "sections": {
+      "History": "It was decided at the turn of the 20th century that Cottesloe site was the most suitable to establish the Gas Works. There was not only ample space for the site but at that time the site was also on the outskirts of the town. Statements made by the Consulting Engineer at that time indicated that they needed an obscure site where the Gas Works would be within reach of consumers but also be unimposing in terms of the structures. The Council was congratulated for finding a suitable area so well tucked away as to render the works largely invisible from the residential areas.\nThe gas tanks which are the most prominent features of any Gas Works, were to be of the ‘disappearing type’ that is only visible to the extent to which they are inflated and moreover they were to be placed upon the lower level of the site, which would be planted to almost completely screen the structures. The idea to make the gas tanks as inconspicuous as possible seems to have been abandoned later as the other three gas tanks were added and, though they were also, ‘of the disappearing kind’, they were much higher than the first two and were more visible from the road. The gas tanks have become part of the skyline of the city and, rather than be an eyesore as the city anticipated in 1927, they are now regarded as a heritage landmark.\nAnother reason why the Council decided to choose that particular site for the new Gas Works was that the area gently sloped. The Engineers thought this was advantageous as this could assist in the gravity flow of the various liquids that were involved in the gas making process. Construction on the site began sometime in 1926 and operation on 23 December 1928. The President Street Gas Works was shut down on the same day after 36 years of operation.\nThe 1940s and 50s were years of expansion for the Gas Works. The future for gas was bright as gas users had increased over the years. When the Gas Works started operating in 1929, statistics quoted at that time estimated that there were 1 265 consumers of gas. By 1949 there were as many as 15 000 consumers excluding the sub-consumers in apartments. While the domestic consumers outnumbered the industrial consumers, 300 industries were dependent on the Works for the bulk of their power. It was no wonder then that the Works expanded during this time. A number of buildings were erected including a second retort house as testament to the growing demand. Buildings were planned in 1942 and were completed and commissioned on 22 April 1943 and 8 April 1948 (for the retorts). A total of 78 retorts were under operation by 1948. Construction continued into the 50s with the carbureted water gas being completed in 1951.\nOne of the marketing strategies which they used at the time was branding. Mr Therm was introduced as the company's mascot in the 1940s and still remains today. Mr Therm was introduced to the British public in 1933 as they were looking, ‘for a symbol to popularize the word ‘therm’ and the usage of gas’ (Ga"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24233890",
+   "spec_id": "Q24233890",
+   "name": "Lauriston Court",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0735,
+    "lat": -26.1692
+   },
+   "atlas": {
+    "card_text": "Lauriston Court is a residential building in Houghton Estate, Johannesburg. The building was designed by the prominent architecture firm, Emley and Williamson and completed in 1936.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233890",
+    "url": "https://www.wikidata.org/wiki/Q24233890",
+    "labels": {
+     "en": "Lauriston Court"
+    },
+    "description": "residential in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1692,
+     "lng": 28.0735
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1936",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lauriston Court",
+     "url": "https://en.wikipedia.org/wiki/Lauriston_Court",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lauriston Court is a residential building in Houghton Estate, Johannesburg. The building was designed by the prominent architecture firm, Emley and Williamson and completed in 1936.",
+     "sections": {
+      "History": "The Suburb of Orange Grove sits in a historically important location on Louis Botha Avenue, or The Old Pretoria Road as it was once known. It was the site of a Boer War blockhouse that is said to have had uninterrupted views North, towards Pretoria. Before that, The Orange Grove Hotel had also been important, as Paul Kruger, the president of the Zuid Afrikaanse Republiek had met various delegations there. By the 1930s, Art Deco had become the most fashionable style of architecture in Johannesburg and a number of Art Deco buildings were erected in Orange Grove and neighbouring Houghton, including Houghton Heights and Roxdale Mansions."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18109794",
+   "spec_id": "Q18109794",
+   "name": "Arop House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.044,
+    "lat": -26.202
+   },
+   "atlas": {
+    "card_text": "The Arop House is a building in Von Brandis & Kerk Street, Johannesburg, South Africa. Construction commenced in 1931 and completed in 1932 by Hermann Kallenbach, a close friend of Mahatma Gandhi, along with his partners Kennedy and Furner. The building is characterized by balconies with steel balusterades and its name was inspired by a Soviet petroleum company with the same name As of 2014, the building is in a dilapidated state.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18109794",
+    "url": "https://www.wikidata.org/wiki/Q18109794",
+    "labels": {
+     "en": "Arop House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.202,
+     "lng": 28.044
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1932-03-04",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Arop House , Von brandis str JHF001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Arop_House_%2C_Von_brandis_str_JHF001.jpg/960px-Arop_House_%2C_Von_brandis_str_JHF001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Arop_House_,_Von_brandis_str_JHF001.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-07-21 01:49:34",
+     "description": "The Arop House in Von brandis str Johannesburg. This building was erected in 1934 but is now in a delibilated state. It is tagged as one of the buildings with historical and heritage significance by the city of council and JHF"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Arop House",
+     "url": "https://en.wikipedia.org/wiki/Arop_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Arop House is a building in Von Brandis & Kerk Street, Johannesburg, South Africa. Construction commenced in 1931 and completed in 1932 by Hermann Kallenbach, a close friend of Mahatma Gandhi, along with his partners Kennedy and Furner. The building is characterized by balconies with steel balusterades and its name was inspired by a Soviet petroleum company with the same name As of 2014, the building is in a dilapidated state.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q17747141",
+   "spec_id": "Q17747141",
+   "name": "Kirchoff's Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04066,
+    "lat": -26.2016
+   },
+   "atlas": {
+    "card_text": "The  Kirchoff's Building is an Edwardian building on the corner of Jeppe and Loveday street in the city of Johannesburg. It was home to one of the oldest seed wholesalers in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17747141",
+    "url": "https://www.wikidata.org/wiki/Q17747141",
+    "labels": {
+     "en": "Kirchoff's Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.201596297284514,
+     "lng": 28.040661927172525
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1929",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Kirchoff's building, cnr Jeppe and Loveday 003.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kirchoff%27s_building%2C_cnr_Jeppe_and_Loveday_003.jpg/960px-Kirchoff%27s_building%2C_cnr_Jeppe_and_Loveday_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kirchoff%27s_building,_cnr_Jeppe_and_Loveday_003.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-13 02:19:36",
+     "description": "Kirchoff's building, cnr Jeppe and Loveday 001, it's a building in the city of Johannesburg. It is part of the works donated by the JHF to the Joburgpedia project."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kirchoff's Building",
+     "url": "https://en.wikipedia.org/wiki/Kirchoff%27s_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The  Kirchoff's Building is an Edwardian building on the corner of Jeppe and Loveday street in the city of Johannesburg. It was home to one of the oldest seed wholesalers in South Africa.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q22082381",
+   "spec_id": "Q22082381",
+   "name": "Ke-Ditselana Tourism and Multi-Cultural Village",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.17764,
+    "lat": -26.37583
+   },
+   "atlas": {
+    "card_text": "Ke-ditselana tourism and multi-cultural village is built in vosloorus extension 20 Ekurhuleni in 2004. Its main purpose is to teach tourists and local people about the South Africa culture.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q22082381",
+    "url": "https://www.wikidata.org/wiki/Q22082381",
+    "labels": {
+     "en": "Ke-Ditselana Tourism and Multi-Cultural Village"
+    },
+    "description": "cultural site in Vosloorus Extension Ekurhuleni Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.375833333333333,
+     "lng": 28.17763888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Vosloorus"
+    ],
+    "picture_for_reference_only": {
+     "file": "Ke-Ditselana-1.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ke-Ditselana-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ke-Ditselana-1.jpg",
+     "credit": "Thuvack",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-07-26",
+     "description": "Ke-Ditselana Cultural Village entrance"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ke-Ditselana Tourism and Multi-Cultural Village",
+     "url": "https://en.wikipedia.org/wiki/Ke-Ditselana_Tourism_and_Multi-Cultural_Village",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ke-ditselana tourism and multi-cultural village is built in vosloorus extension 20 Ekurhuleni in 2004. Its main purpose is to teach tourists and local people about the South Africa culture.",
+     "sections": {
+      "History": "Ke-Ditselana tourism and multi-cultural village was originally built in 2004 in Vosloorus extension 20 and it was leased to the community for a period of 20 years. Mr Mashinini, the manager of Ke-Ditselana said that the aim of building this village is to teach tourists and the people in the community about the different types of cultures of South Africa and how people celebrate their own cultures. The village contains information and buildings of all of nine different cultures namely IsiZulu, SeSotho, Swati, IsiNdebele, IsiXhosa, SePedi, TshiVenda, SeTswana and Tsonga."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18350213",
+   "spec_id": "Q18350213",
+   "name": "London House (Johannesburg)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.035,
+    "lat": -26.2031
+   },
+   "atlas": {
+    "card_text": "London House is a building in the city of Johannesburg constructed by the firm of Emily and Williamson. The Application for Approval of Plans was received by the City Engineer's Department on 18 March 1935 and approved ten months later 20 January 1936. The building was completed on 6 March 1936 as entered on the valuation roll, meaning it took two months to complete the building or construction to the building was started without approval of plans.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18350213",
+    "url": "https://www.wikidata.org/wiki/Q18350213",
+    "labels": {
+     "en": "London House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.2031,
+     "lng": 28.035
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1936-03-06",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "London House.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/London_House.jpg/960px-London_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:London_House.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-10-19 11:32:54",
+     "description": "London House, 21 Loveday Street, Cnr. Main Street."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "London House (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/London_House_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "London House is a building in the city of Johannesburg constructed by the firm of Emily and Williamson. The Application for Approval of Plans was received by the City Engineer's Department on 18 March 1935 and approved ten months later 20 January 1936. The building was completed on 6 March 1936 as entered on the valuation roll, meaning it took two months to complete the building or construction to the building was started without approval of plans.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q85746396",
+   "spec_id": "Q85746396",
+   "name": "Beit Emanuel, Johannesburg",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04513,
+    "lat": -26.16892
+   },
+   "atlas": {
+    "card_text": "Beit Emanuel, formally the Temple Emamuel, is a Progressive Jewish congregation and synagogue, located in Parktown, a suburb of Johannesburg, in the district of Gauteng, South Africa. The synagogue was established in 1954 and is one of the largest Progressive Jewish congregations in South Africa. It is an affiliate of the South African Union for Progressive Judaism (SAUPJ), which is part of the World Union for Progressive Judaism (WUPJ).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q85746396",
+    "url": "https://www.wikidata.org/wiki/Q85746396",
+    "labels": {
+     "en": "Beit Emanuel Progressive Synagogue"
+    },
+    "description": "Reform Jewish synagogue in South Africa",
+    "instance_of": [
+     "synagogue"
+    ],
+    "coordinates": {
+     "lat": -26.16891911255478,
+     "lng": 28.045129180472834
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Beit Emanuel, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Beit_Emanuel%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Beit Emanuel, formally the Temple Emamuel, is a Progressive Jewish congregation and synagogue, located in Parktown, a suburb of Johannesburg, in the district of Gauteng, South Africa. The synagogue was established in 1954 and is one of the largest Progressive Jewish congregations in South Africa. It is an affiliate of the South African Union for Progressive Judaism (SAUPJ), which is part of the World Union for Progressive Judaism (WUPJ).",
+     "sections": {
+      "History": "There had been advanced plans for a progressive synagogue in Parktown since the early 1930s. After the arrival of Rabbi Moses Cyrus Weiler in South Africa in 1933, a plot was purchased on Empire Road, Parktown and Weiler hired Herman Kallenbach to build a grand synagogue with lush gardens and where Weiler would serve as rabbi. However, just as building work was set to commence, a neighbourhood petition circulated against plans for a synagogue in a residential area. Eventually a decision was made to sell the plot and buy a smaller 3/4 of an acre plot on Paul Nel Street in Hillbrow, where there were already synagogues such as the Great Synagogue and Poswohl Synagogue. Kallenbach used the same Art Deco design that he and his partners A.M. Kennedy and A.S. Furner had prepared for the Parktown site, but scaled it down according to the smaller plot size. Twenty years later, Beit Emanuel, was established in Parktown in 1954. The architect, Harold Le Roith delivered a modernist and minimalist design.\nIn 1993 there were divisions in Johannesburg's Progressive community when Beit Emanuel's congregational rabbi, Ady Asabi declared that it and the Imanu-Shalom congregations would become independent and Masorti synagogues, breaking with the SAUPJ and Progressive Judaism. A court case ensued to retain both of the congregations under the SAUPJ. Beit Emanuel returned to the SAUPJ following an agreement and Shalom became independent and Masorti. Today the synagogue has moved away from the formality of conventional Reform Judaism and instead concentrates on prayers (ancient and modern) that encourage greater congregant participation.\nIn 1995, president Nelson Mandela addressed 2,000 people at the synagogue and made appeals against white emigration; \"Don't leave, don't let us down. You have nothing to fear... My duty is to unite the people of South Africa. I have no time to indulge in party politics\""
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28868490",
+   "spec_id": "Q28868490",
+   "name": "36 Houghton Drive",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0554,
+    "lat": -26.1718
+   },
+   "atlas": {
+    "card_text": " 36 Houghton Drive is one of a pair of buildings situated in the suburb of Houghton, Johannesburg with fine craftsmanship in the Arts and Crafts manner. The buildings were designed in 1919 by the architect Piercy Patrick Eagle and commissioned by the original owner P.W. McKie. Eagle was a Transvaal Government Architect from 1904 to 1920, and he designed public buildings including Jeppe High School for Boys and King Edward VII High School.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28868490",
+    "url": "https://www.wikidata.org/wiki/Q28868490",
+    "labels": {
+     "en": "36 Houghton Drive"
+    },
+    "description": "business-use in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1718,
+     "lng": 28.0554
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1908-11-10",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "36 houghton drive in Sandton Johannesburg 1.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/36_houghton_drive_in_Sandton_Johannesburg_1.jpg/960px-36_houghton_drive_in_Sandton_Johannesburg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:36_houghton_drive_in_Sandton_Johannesburg_1.jpg",
+     "credit": "Bobbyshabangu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2016-07-14",
+     "description": "36 Houghton Drive in Sandton, Johannesburg, which was built in the early 20th century."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "36 Houghton Drive",
+     "url": "https://en.wikipedia.org/wiki/36_Houghton_Drive",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "36 Houghton Drive is one of a pair of buildings (Stands 1123 and 1125) situated in the suburb of Houghton, Johannesburg with fine craftsmanship in the Arts and Crafts manner. The buildings were designed in 1919 by the architect Piercy Patrick Eagle and commissioned by the original owner P.W. McKie. Eagle was a Transvaal Government Architect from 1904 to 1920, and he designed public buildings including Jeppe High School for Boys and King Edward VII High School.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q65052689",
+   "spec_id": "Q65052689",
+   "name": "Corner House (Johannesburg)",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03995,
+    "lat": -26.20549
+   },
+   "atlas": {
+    "card_text": "Corner House in the central business district of Johannesburg was the headquarters of one of the largest mining conglomerates in South Africa. This building's unique history earned it a declaration as a national heritage monument in 1999.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q65052689",
+    "url": "https://www.wikidata.org/wiki/Q65052689",
+    "labels": {
+     "en": "Corner House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.20549,
+     "lng": 28.03995
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Corner House (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Corner_House_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Corner House (also known as Old Corner House) in the central business district of Johannesburg was the headquarters of one of the largest mining conglomerates in South Africa. This building's unique history earned it a declaration as a national heritage monument in 1999.",
+     "sections": {
+      "History": "The first building on the site dated to 1886 and was made of corrugated iron and wood. It was known as \"Beit's house\" In 1893, a two-story edifice was built with luxury finishes such as balconies, cast iron bars, and a copper and green-tiled cupola. The Jameson Raid was said to have been planned here. Hermann Eckstein, Jr., hired the South African architectural firm Leck & Emley to build Johannesburg's first skyscraper of 10 stories.\nUpon the buildings completion in 1903 it was the largest and tallest commercial building in South Africa.\nIt had an elevator and marble floors, and the offices were built with oak and African teak wood. In the basement were two large safes for the gold bars. Bullet holes in the front gable date to the 1922 Rand Rebellion. Rand Mines sold the building to Barclays Bank in 1964. The mining company then built a new headquarters nearby on the corner of Commissioner and Sauer Streets. At first, the new building was also known as Corner House.",
+      "Name": "The name Corner House comes not only from the location of the building but also from the founder of Rand Mines, namely Hermann Eckstein. Eckstein means \"cornerstone\" in German, reflecting the younger Eckstein's perception of himself as a cornerstone of the mining industry."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q30640473",
+   "spec_id": "Q30640473",
+   "name": "Shlom Native Eating House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03261,
+    "lat": -26.20256
+   },
+   "atlas": {
+    "card_text": "The Shlom Native Eating House was constructed in 1914 as an eatery for African natives who were involved in trading. The house operated under segregation policies to divide whites from blacks. It is the only remaining example of its type in Johannesburg. Most eating houses catered for mine workers and poorest no mining urban Africans. The Shlom was a symbol of success for the African native, it catered for the black middle class.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q30640473",
+    "url": "https://www.wikidata.org/wiki/Q30640473",
+    "labels": {
+     "en": "Shlom Native Eating House"
+    },
+    "description": "building in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.202555555555556,
+     "lng": 28.032611111111112
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1914",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Shlom Native Eating House",
+     "url": "https://en.wikipedia.org/wiki/Shlom_Native_Eating_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Shlom Native Eating House was constructed in 1914 as an eatery for African natives who were involved in trading. The house operated under segregation policies to divide whites from blacks. It is the only remaining example of its type in Johannesburg. Most eating houses catered for mine workers and poorest no mining urban Africans. The Shlom was a symbol of success for the African native, it catered for the black middle class.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q65937258",
+   "spec_id": "Q65937258",
+   "name": "Nelson Mandela Centre of Memory",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0582,
+    "lat": -26.1485
+   },
+   "atlas": {
+    "card_text": "The Nelson Mandela Centre of Memory is a place dedicated to keeping the memory and the legacy of Nelson Mandela alive. The centre is run by The Nelson Mandela Foundation (NMF), and is located in Houghton. The NMF was set up in 1999, the Centre of Memory was constructed in 2002, dedicated by Nelson Mandela in 2004, worked with Google to launch a $1.25 million (€940,000) digital archive in 2012, and launched a physical exhibition spaces for the general public in 2013/2014. The NMF foundation aims to create a living legacy to Madiba with this Centre of Memory.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q65937258",
+    "url": "https://www.wikidata.org/wiki/Q65937258",
+    "labels": {
+     "en": "Nelson Mandela Centre for Memory"
+    },
+    "description": "building in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1485,
+     "lng": 28.0582
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1999",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Travel diary from the Rivonia Trial (State v. Nelson Mandela and Others).pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Travel_diary_from_the_Rivonia_Trial_%28State_v._Nelson_Mandela_and_Others%29.pdf/page1-500px-Travel_diary_from_the_Rivonia_Trial_%28State_v._Nelson_Mandela_and_Others%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Travel_diary_from_the_Rivonia_Trial_(State_v._Nelson_Mandela_and_Others).pdf",
+     "credit": "Nelson Mandela",
+     "licence": "CC0",
+     "date": "",
+     "description": "This material has been uploaded to WikiCommons by the Nelson Mandela Foundation. It is part of the Rivonia Trial Prosecution Papers - we offer the Wikipedia community an opportunity to explore, through Mandela’s own hand, the journey he took to several African countries and to London before he was a"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nelson Mandela Centre of Memory",
+     "url": "https://en.wikipedia.org/wiki/Nelson_Mandela_Centre_of_Memory",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Nelson Mandela Centre of Memory is a place dedicated to keeping the memory and the legacy of Nelson Mandela alive. The centre is run by The Nelson Mandela Foundation (NMF), and is located in Houghton. The NMF was set up in 1999, the  Centre of Memory was constructed in 2002, dedicated by Nelson Mandela in 2004, worked with Google to launch a $1.25 million (€940,000) digital archive in 2012, and launched a physical exhibition spaces for the general public in 2013/2014. The NMF foundation aims to create a living legacy to Madiba with this Centre of Memory.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q97276091",
+   "spec_id": "Q97276091",
+   "name": "Fourways Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.00423,
+    "lat": -26.01886
+   },
+   "atlas": {
+    "card_text": "Fourways Mall is a large shopping mall in South Africa located in the Fourways area of Sandton, in suburban Johannesburg. It is the largest shopping mall in South Africa by floorspace, with a total of 178,000 square meters.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q97276091",
+    "url": "https://www.wikidata.org/wiki/Q97276091",
+    "labels": {
+     "en": "Fourways Mall"
+    },
+    "description": "shopping mall in Johannesburg, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -26.0188596,
+     "lng": 28.0042335
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fourways Mall",
+     "url": "https://en.wikipedia.org/wiki/Fourways_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fourways Mall is a large shopping mall in South Africa located in the Fourways area of Sandton, in suburban Johannesburg. It is the largest shopping mall in South Africa by floorspace, with a total of 178,000 square meters.\nOriginally constructed in 1994, the mall more than doubled its size and relaunched in 2019.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28223455",
+   "spec_id": "Q28223455",
+   "name": "Consolidated Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0382,
+    "lat": -26.2064
+   },
+   "atlas": {
+    "card_text": "The Consolidated Building, or ‘Johnnies’ as it became affectionately known, is an office building situated in the Marshalltown district of Johannesburg, on stands 149, 150 and 152 at 84/86 Fox Street and 29/31 Harrison Street. In 1895, before the Consolidated Building was built, these stands were home to the Jewish Social Club and in 1897, Johannesburg Waterworks had its offices there.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28223455",
+    "url": "https://www.wikidata.org/wiki/Q28223455",
+    "labels": {
+     "en": "Consolidated Building"
+    },
+    "description": "office in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.2064,
+     "lng": 28.0382
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1906",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "JHFMARS Consolidatd Building 86 STNO 149 150 152 001 - Copy.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/JHFMARS_Consolidatd_Building_86_STNO_149_150_152_001_-_Copy.jpg/960px-JHFMARS_Consolidatd_Building_86_STNO_149_150_152_001_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JHFMARS_Consolidatd_Building_86_STNO_149_150_152_001_-_Copy.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-06-27 18:55:50",
+     "description": "these files belongs to the Johannesburg Heritage Foundation and are given to Wikimedia and its other projects to be used for free"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Consolidated Building",
+     "url": "https://en.wikipedia.org/wiki/Consolidated_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Consolidated Building, or ‘Johnnies’ as it became affectionately known, is an office building situated in the Marshalltown district of Johannesburg, on stands 149, 150 and 152 at 84/86 Fox Street and 29/31 Harrison Street. In 1895, before the Consolidated Building was built, these stands were home to the Jewish Social Club and in 1897, Johannesburg Waterworks had its offices there.\nThe Consolidated Building was originally owned by Johannesburg Consolidated Investment Corporation Ltd. The Johannesburg Consolidated Investment Corporation was started as a family business by Barnett (Barney) Isaacs and his older brother Harry who later changed their surname to Barnato. Barney Barnato subsequently became a household name in South Africa and in international financial circles. The Corporation was responsible for the investments of many mining firms and collieries in South Africa.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q30632928",
+   "spec_id": "Q30632928",
+   "name": "Brooklyn Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.2323,
+    "lat": -25.7717
+   },
+   "atlas": {
+    "card_text": "Brooklyn Mall is a shopping mall in Brooklyn, Pretoria, South Africa, owned by development company Growthpoint Properties. Brooklyn is designed around two spaces – the Mall itself, hosting the retail area, and Brooklyn Square, an outside dining area.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q30632928",
+    "url": "https://www.wikidata.org/wiki/Q30632928",
+    "labels": {
+     "en": "Brooklyn Mall"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -25.7717,
+     "lng": 28.2323
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Brooklyn Mall",
+     "url": "https://en.wikipedia.org/wiki/Brooklyn_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Brooklyn Mall is a shopping mall in Brooklyn, Pretoria, South Africa, owned by development company Growthpoint Properties. Brooklyn is designed around two spaces – the Mall itself, hosting the retail area, and Brooklyn Square, an outside dining area.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q55615945",
+   "spec_id": "Q55615945",
+   "name": "Kholvad House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03481,
+    "lat": -26.20537
+   },
+   "atlas": {
+    "card_text": "Kholvad House, which includes Flat 13, is a Johannesburg, South Africa building and landmark known for its role in the South African struggle for civil rights. Its Flat 13 was the home of Robben Island prisoner Ahmed Kathrada for more than 16 years, including 1952 when he planned the Defiance Campaign, and Nelson Mandela used the home to see clients in 1960 when his law firm was shut down.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q55615945",
+    "url": "https://www.wikidata.org/wiki/Q55615945",
+    "labels": {
+     "en": "Kholvad House"
+    },
+    "description": "landmark in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.20537,
+     "lng": 28.03481
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kholvad House",
+     "url": "https://en.wikipedia.org/wiki/Kholvad_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kholvad House, which includes Flat 13, is a Johannesburg, South Africa building and landmark known for its role in the South African struggle for civil rights. Its Flat 13 was the home of Robben Island prisoner Ahmed Kathrada for more than 16 years, including 1952 when he planned the Defiance Campaign, and Nelson Mandela used the home to see clients in 1960 when his law firm was shut down.",
+     "sections": {
+      "History": "Nelson Mandela described the building as a place where \"the first seeds of non-racialism were sown and a wider concept of the nation came into being\". The block of flats was designed by Lionel 'Rusty' Bernstein, a Communist Party leader and Hilton College old boy In 1942, the flats were constructed by a group of Indians from the peasant community of Kholvad. The buildings would also be used to raise funds to educate poor children in Kholvad and in South Africa. Dr. Yusuf Dadoo was one of the early Chairpersons of the Board of Trustees.\nFlat 13 in Kholvad house earned a reputation for its ongoing contribution to the struggle. The flat acted as the headquarters for freedom fighters. When Ahmed Kathrada took over Flat 13 it remained a hive of political activity. After Oliver Tambo left for exile in 1960, Mandela moved his legal practice to flat 13. In his book Long Walk to Freedom, Mandela wrote:\n\n\"At Wits I met and became friends with Ismail Meer, J. N. Singh, Ahmed Bhoola and Ramlal Bhoolia. The centre of this tight-knit community was Ismail's apartment, Flat 13, Kholvad House. ... There we studied, talked ... and it became a kind of headquarters for young freedom fighters. I sometimes slept here.\" (Long Walk to Freedom, p. 105)\nFlat 13 is also the name of a documentary about Ahmed Kathrada. The film recounts the hopes and tales of anti-apartheid activists, that used this flat as a sanctuary Kholvad House  is another historical landmark in South Africa's liberation struggle.\n\n\n== References =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28223120",
+   "spec_id": "Q28223120",
+   "name": "De Aar Solar Power",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 24.02944,
+    "lat": -30.625
+   },
+   "atlas": {
+    "card_text": "De Aar Solar Power is located 6 km outside the town of De Aar in the Northern Cape Province of South Africa. The facility is based on over 100 hectares of Emathanjeni Municipal land, and comprises 167,580 solar (PV) panels. De Aar Solar Power supplies Eskom with 85,458 MWh of renewable electrical energy per year; enough to power more than 19 000 average South African households.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28223120",
+    "url": "https://www.wikidata.org/wiki/Q28223120",
+    "labels": {
+     "en": "De Aar Solar Power"
+    },
+    "description": "Photovoltaic power station in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -30.625,
+     "lng": 24.02944444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "De Aar Solar Power",
+     "url": "https://en.wikipedia.org/wiki/De_Aar_Solar_Power",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "De Aar Solar Power is located 6 km outside the town of De Aar in the Northern Cape Province of South Africa. The facility is based on over 100 hectares of Emathanjeni Municipal land, and comprises 167,580 solar (PV) panels. De Aar Solar Power supplies Eskom with 85,458 MWh of renewable electrical energy per year; enough to power more than 19 000 average South African households.\nDe Aar Solar Power signed a 20-year power purchase agreement with Eskom as part of the South African Government's Renewable Energy Independent Power Producer Procurement Programme (REIPPP) and was one of the first solar power projects in South Africa. The project also has an Implementation Agreement with the South African Department of Energy.\nThe project received full Environmental Authorisation from the Department of Environmental Affairs in 2011.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q39053517",
+   "spec_id": "Q39053517",
+   "name": "Galleria Shopping Mall",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.8198,
+    "lat": -29.9273
+   },
+   "atlas": {
+    "card_text": "Galleria Mall is a regional shopping centre located in Amanzimtoti, KwaZulu-Natal and serves Amanzimtoti and nearby towns within the Sapphire Coast region. As the largest shopping centre on the South Coast of KwaZulu-Natal, the mall hosts retail giants as well as exclusive boutiques, entertainment, fashion, dining and more.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q39053517",
+    "url": "https://www.wikidata.org/wiki/Q39053517",
+    "labels": {
+     "en": "Galleria Shopping Mall"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -29.9273,
+     "lng": 30.8198
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2008",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Amanzimtoti"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Galleria Shopping Mall",
+     "url": "https://en.wikipedia.org/wiki/Galleria_Shopping_Mall",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Galleria Mall is a regional shopping centre located in Amanzimtoti, KwaZulu-Natal and serves Amanzimtoti and nearby towns within the Sapphire Coast region (Amanzimtoti- Umkomaas region). As the largest shopping centre on the South Coast of KwaZulu-Natal, the mall hosts retail giants as well as exclusive boutiques, entertainment, fashion, dining and more.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q105561865",
+   "spec_id": "Q105561865",
+   "name": "Zeerust Solar Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.07222,
+    "lat": -25.57111
+   },
+   "atlas": {
+    "card_text": "The Zeerust Solar Power Station is a 75 MW (101,000 hp) solar power plant in South Africa. It is a grid-connected, privately owned and privately funded solar power station.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q105561865",
+    "url": "https://www.wikidata.org/wiki/Q105561865",
+    "labels": {
+     "en": "Zeerust Solar Power Station"
+    },
+    "description": "solar farm in South Africa",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -25.57111111111111,
+     "lng": 26.072222222222223
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Zeerust Solar Power Station",
+     "url": "https://en.wikipedia.org/wiki/Zeerust_Solar_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Zeerust Solar Power Station is a 75 MW (101,000 hp) solar power plant in South Africa. It is a grid-connected, privately owned and privately funded solar power station.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q19599851",
+   "spec_id": "Q19599851",
+   "name": "Sans Souci Girls' High School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46292,
+    "lat": -33.97591
+   },
+   "atlas": {
+    "card_text": "Sans Souci Girls' High School is a Public English medium high school for girls situated in the suburb of Newlands in Cape Town in the Western Cape province of South Africa. The school was established in 1960 and was decreed by the apartheid-era South African government as whites only school. In 1991 the school opened enrollment to all races as a model B school.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19599851",
+    "url": "https://www.wikidata.org/wiki/Q19599851",
+    "labels": {
+     "en": "Sans Souci Girls' High School"
+    },
+    "description": "High School in South Africa",
+    "instance_of": [
+     "high school",
+     "secondary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.97591,
+     "lng": 18.462921
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sans Souci Girls' High School",
+     "url": "https://en.wikipedia.org/wiki/Sans_Souci_Girls%27_High_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sans Souci Girls' High School is a Public English medium high school for girls situated in the suburb of Newlands in Cape Town in the Western Cape province of South Africa. The school was established in 1960 and was decreed by the apartheid-era South African government as whites only school. In 1991 the school opened enrollment to all races as a model B school.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q19462423",
+   "spec_id": "Q19462423",
+   "name": "Houw Hoek Hotel",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.1509,
+    "lat": -34.2052
+   },
+   "atlas": {
+    "card_text": "The Houw Hoek Hotel, previously called the Houw Hoek Inn, is a hotel on the N2 national road between Grabouw and Botrivier in South Africa, close to the summit of the Houwhoek Pass, on the Overberg branch line. It is one of the oldest licensed hotels in the country, with a ground floor dating from 1779.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19462423",
+    "url": "https://www.wikidata.org/wiki/Q19462423",
+    "labels": {
+     "en": "Houw Hoek Inn"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -34.2052,
+     "lng": 19.1509
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Houwhoek Inn.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Houwhoek_Inn.jpg/960px-Houwhoek_Inn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Houwhoek_Inn.jpg",
+     "credit": "Zaian",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-12-29 18:42:59",
+     "description": "Houwhoek Inn on the N2 between Grabouw and Bot River in the Western Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Houw Hoek Hotel",
+     "url": "https://en.wikipedia.org/wiki/Houw_Hoek_Hotel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Houw Hoek Hotel, previously called the Houw Hoek Inn, is a hotel on the N2 national road between Grabouw and Botrivier in South Africa, close to the summit of the Houwhoek Pass, on the Overberg branch line. It is one of the oldest licensed hotels in the country, with a ground floor dating from 1779.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q97933242",
+   "spec_id": "Q97933242",
+   "name": "Perseverance Tavern",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4209,
+    "lat": -33.93052
+   },
+   "atlas": {
+    "card_text": "The Perseverance Tavern, also known as The Percy or Persies, is a public house established in 1808 by Johannes Blesser in Cape Town. At the time of its temporary closure due to the Covid-19 crisis, it was notable for being the oldest pub in South Africa. It was established during a period when Cape Town was a major port supporting sea going trade between Europe and Asia during which the city was known as \"The Tavern of the Seas\". The tavern was owned by Ohlsson’s Breweries for the first half of the 20th century until being sold in 1956.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q97933242",
+    "url": "https://www.wikidata.org/wiki/Q97933242",
+    "labels": {
+     "en": "Perseverance Tavern"
+    },
+    "description": "public house in Cape Town, South Africa",
+    "instance_of": [
+     "pub"
+    ],
+    "coordinates": {
+     "lat": -33.930524,
+     "lng": 18.4209
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1808",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Perseverance Tavern, 83 Buitenkant Street, Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Perseverance_Tavern%2C_83_Buitenkant_Street%2C_Cape_Town.jpg/960px-Perseverance_Tavern%2C_83_Buitenkant_Street%2C_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Perseverance_Tavern,_83_Buitenkant_Street,_Cape_Town.jpg",
+     "credit": "Discott",
+     "licence": "CC BY-SA 4.0",
+     "date": "2020-03-08 11:29:09",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/018/0246.\n\nPerseverance Tavern, 83 Buitenkant Street, Cape Town. Taken a few months before its closure on 22 July 2020. At the time of its closure it was notable for being the oldest pub in South Africa having opened in 18"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Perseverance Tavern",
+     "url": "https://en.wikipedia.org/wiki/Perseverance_Tavern",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Perseverance Tavern, also known as The Percy or Persies, is a public house established in 1808 by Johannes Blesser in Cape Town. At the time of its temporary closure due to the Covid-19 crisis, it was notable for being the oldest pub in South Africa. It was established during a period when Cape Town was a major port supporting sea going trade between Europe and Asia during which the city was known as \"The Tavern of the Seas\". The tavern was owned by Ohlsson’s Breweries for the first half of the 20th century until being sold in 1956.\nIt closed on 22 July 2020 due to the COVID-19 pandemic and resulting lockdown and alcohol sales ban. The tavern was re-opened under new ownership on 26 February 2021 following the easing of COVID-19 lockdown measures.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q66361133",
+   "spec_id": "Q66361133",
+   "name": "Greenfield Girls' Primary School",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46986,
+    "lat": -33.98875
+   },
+   "atlas": {
+    "card_text": "Greenfield Girls' Primary School is a public English medium primary school for girls in Cape Town, Western Cape, South Africa. Founded in 1956, the school was originally known as Claremont Girls’ Primary School but the name was changed later in the same year. Greenfield Girls' Primary School is located in the suburb of Kenilworth and is a quintile 5 fee paying school within the Western Cape Education Department's school system.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q66361133",
+    "url": "https://www.wikidata.org/wiki/Q66361133",
+    "labels": {
+     "en": "Greenfield Girls' Primary School"
+    },
+    "description": "Junior school in South Africa",
+    "instance_of": [
+     "junior school",
+     "primary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.988611111111,
+     "lng": 18.469166666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1956",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Kenilworth",
+     "Western Cape",
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Greenfield Girls' Primary School",
+     "url": "https://en.wikipedia.org/wiki/Greenfield_Girls%27_Primary_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Greenfield Girls' Primary School is a  public English medium primary school for girls in Cape Town, Western Cape, South Africa. Founded in 1956, the school was originally known as Claremont Girls’ Primary School but the name was changed later in the same year. Greenfield Girls' Primary School is located in the suburb of Kenilworth and is a quintile 5 fee paying school within the  Western Cape Education Department's school system.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q60764491",
+   "spec_id": "Q60764491",
+   "name": "Touwsrivier CPV Solar Project",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 19.92639,
+    "lat": -33.41056
+   },
+   "atlas": {
+    "card_text": "Touwsrivier CPV Solar Project is a 44 MWp (36 MWAC) concentrator photovoltaics (CPV) power station located 13 km outside the town of Touwsrivier in the Western Cape of South Africa. The installation reached full capacity in December 2014 and is the second largest operating CPV facility in the world. Electricity produced by the plant is fed into the national grid operated by Eskom under a 20-year power purchase agreement (PPA).",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q60764491",
+    "url": "https://www.wikidata.org/wiki/Q60764491",
+    "labels": {
+     "en": "Touwsrivier CPV Solar Project"
+    },
+    "description": "Concentrator photovoltaic power station in Western Cape, South Africa.",
+    "instance_of": [
+     "photovoltaic power station"
+    ],
+    "coordinates": {
+     "lat": -33.41055556,
+     "lng": 19.92638889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Touwsrivier CPV Solar Project",
+     "url": "https://en.wikipedia.org/wiki/Touwsrivier_CPV_Solar_Project",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Touwsrivier CPV Solar Project is a 44 MWp (36 MWAC) concentrator photovoltaics (CPV) power station located 13 km outside the town of Touwsrivier in the Western Cape of South Africa. The installation reached full capacity in December 2014 and is the second largest operating CPV facility in the world. Electricity produced by the plant is fed into the national grid operated by Eskom under a 20-year power purchase agreement (PPA).",
+     "sections": {}
+    },
+    "af": null
+   }
+  }
+ ]
+}

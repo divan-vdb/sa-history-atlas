@@ -1,0 +1,2876 @@
+{
+ "batch": "models-004",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q7569580",
+   "spec_id": "Q7569580",
+   "name": "Southern Africa mangroves",
+   "name_af": "Wortelboommoerasse van Suid-Afrika en Mosambiek",
+   "type": "heritage",
+   "loc": {
+    "lng": 29.65311,
+    "lat": -31.482
+   },
+   "atlas": {
+    "card_text": "The Southern Africa mangroves are mangrove ecoregion on the Mozambique's southernmost coast and the eastern coast of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7569580",
+    "url": "https://www.wikidata.org/wiki/Q7569580",
+    "labels": {
+     "en": "Southern Africa mangroves",
+     "af": "Wortelboommoerasse van Suid-Afrika en Mosambiek"
+    },
+    "description": "ecoregion of mangrove swamps in rivers and estuaries on the eastern coast of South Africa",
+    "instance_of": [
+     "WWF ecoregion"
+    ],
+    "coordinates": {
+     "lat": -31.482,
+     "lng": 29.653111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "WWF ecoregion",
+      "from": null
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Avicennia marina - white mangrove (8697515733).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Avicennia_marina_-_white_mangrove_%288697515733%29.jpg/960px-Avicennia_marina_-_white_mangrove_%288697515733%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Avicennia_marina_-_white_mangrove_(8697515733).jpg",
+     "credit": "Ton Rulkens from Mozambique",
+     "licence": "CC BY-SA 2.0",
+     "date": "2013-04-27 15:14",
+     "description": "Avicennia marina - white mangrove"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Southern Africa mangroves",
+     "url": "https://en.wikipedia.org/wiki/Southern_Africa_mangroves",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Southern Africa mangroves are mangroves ecoregion on the Mozambique's southernmost coast and the eastern coast of South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Wortelboommoerasse van Suid-Afrika en Mosambiek",
+     "url": "https://af.wikipedia.org/wiki/Wortelboommoerasse_van_Suid-Afrika_en_Mosambiek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Wortelboommoerasse van Suid-Afrika en Mosambiek vorm 'n klein ekostreek van die Afrotropiese gebied. Die streek bestaan uit party klein wortelboomgebiedjies in suidelike Mosambiek en die Suid-Afrikaanse provinsies KwaZulu-Natal en Oos-Kaap.\nVerder noordwaarts, langs die kus van Mosambiek en Oos-Afrika lê die ekostreek wortelboommoerasse van Oos-Afrika (AT1402), wat groter en beter ontwikkel is. Die verskil is hoofsaaklik dat die suidelike wortelboommoerasse die enigste subtropiese wortelboommoerasse van Afrika vorm. Hulle is op hoër breedte geleë, maar die Agulhasstroom, wat kuslangs vloei, verwarm hul habitat.\nOp die voormalige Transkei se kus kom wortelbome in 17 riviermondings voor, maar hul totale oppervlakte beslaan slegs  0,17 km². Spesies soos Avicennia marina, Bruguiera gymnorrhiza en Rhizophora mucronata word daar aangetref. In die Mkozi-monding word ook die manglietvaring Acrostichum aureum L. aangetref.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q4554132",
+   "spec_id": "Q4554132",
+   "name": "1820 Settlers National Monument",
+   "name_af": "1820-Setlaarsmonument",
+   "type": "monument",
+   "loc": {
+    "lng": 26.5193,
+    "lat": -33.3195
+   },
+   "atlas": {
+    "card_text": "The 1820 Settlers National Monument, which honours the contribution to South African society made by the British 1820 Settlers, overlooks Grahamstown (Makhanda) in the Eastern Cape. It commemorates the Anglo-South Africans, as well as the English language, as much as the settlers themselves. The building was designed by John Sturrock, who was inspired by the work of Louis Kahn. The building was built by Murray and Stewart (EP) Pty Ltd",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4554132",
+    "url": "https://www.wikidata.org/wiki/Q4554132",
+    "labels": {
+     "en": "1820 Settlers National Monument"
+    },
+    "description": "monument in South Africa",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -33.3195,
+     "lng": 26.5193
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [
+     "1820 Settlers"
+    ],
+    "inception": "1974",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": {
+     "file": "1820 Settlers National Monument.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/1820_Settlers_National_Monument.jpg/960px-1820_Settlers_National_Monument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:1820_Settlers_National_Monument.jpg",
+     "credit": "Witstinkhout",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-06-28 15:35:00",
+     "description": "Grahamstown"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "1820 Settlers National Monument",
+     "url": "https://en.wikipedia.org/wiki/1820_Settlers_National_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The 1820 Settlers National Monument, which honours the contribution to South African society made by the British 1820 Settlers, overlooks Grahamstown (Makhanda) in the Eastern Cape. It commemorates the Anglo-South Africans, as well as the English language, as much as the settlers themselves. The building was designed by John Sturrock, who was inspired by the work of Louis Kahn. The building was built by Murray and Stewart (EP) Pty Ltd",
+     "sections": {}
+    },
+    "af": {
+     "title": "1820-Setlaarsmonument",
+     "url": "https://af.wikipedia.org/wiki/1820-Setlaarsmonument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die 1820-Setlaarsmonument in Makhanda is een van Suid-Afrika se grootste en belangrikste kultuursentrums.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6421837",
+   "spec_id": "Q6421837",
+   "name": "Paul Sauer Bridge",
+   "name_af": "Groot Stormsrivierbrug",
+   "type": "bridge",
+   "loc": {
+    "lng": 23.93155,
+    "lat": -33.96849
+   },
+   "atlas": {
+    "card_text": "The Paul Sauer Bridge, also known as the Storms River Bridge, is a deck arch bridge over the Storms River in the Eastern Cape of South Africa. The bridge is located on the Garden Route section of National Route 2, between Cape Town and Port Elizabeth. At a maximum height of 120 metres (394 ft) above the Storms River, it was the highest concrete arch in Africa until the Bloukrans Bridge, 216 metres (709 ft), opened on the same road in 1984.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6421837",
+    "url": "https://www.wikidata.org/wiki/Q6421837",
+    "labels": {
+     "en": "Paul Sauer Bridge",
+     "af": "Groot Stormsrivierbrug"
+    },
+    "description": "highway bridge in South Africa",
+    "instance_of": [
+     "arch bridge",
+     "deck arch bridge"
+    ],
+    "coordinates": {
+     "lat": -33.96848889,
+     "lng": 23.93154722
+    },
+    "height": [
+     {
+      "amount": "123",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [
+     {
+      "amount": "192",
+      "unit": "Q11573"
+     }
+    ],
+    "elevation": [],
+    "material": [
+     "concrete"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1956",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Storms River Bridge (N2)-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Storms_River_Bridge_%28N2%29-001.jpg/960px-Storms_River_Bridge_%28N2%29-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Storms_River_Bridge_(N2)-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-01-12",
+     "description": "The N2 bridge over the Storms River, Easter Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Paul Sauer Bridge",
+     "url": "https://en.wikipedia.org/wiki/Paul_Sauer_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Paul Sauer Bridge, also known as the Storms River Bridge, is a deck arch bridge over the Storms River in the Eastern Cape of South Africa. The bridge is located on the Garden Route section of National Route 2, between Cape Town and Port Elizabeth. At a maximum height of 120 metres (394 ft) above the Storms River, it was the highest concrete arch in Africa until the Bloukrans Bridge, 216 metres (709 ft), opened on the same road in 1984.\nIt is named after Paul Sauer.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Groot Stormsrivierbrug",
+     "url": "https://af.wikipedia.org/wiki/Groot_Stormsrivierbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Groot Stormsrivierbrug (voorheen die Paul Sauer-brug) is 'n motorbrug in die Oos-Kaap, Suid-Afrika.",
+     "sections": {
+      "Geskiedenis": "Hierdie brug oor die Stormsrivier is in 1958 voltooi om 'n belangrike skakel in die N2 ('n nasionale pad) tussen George en Gqeberha te vorm. Dit is 'n geribde boogbrug van beton en lê na-aan die kus, met die gevolg dat dit in 'n klam en verwerende seeklimaat staande moet bly. Hierdie brug aan die oostelike kant van die Tuinroete is 190 meter lank en oorspan die Stormsrivier op 'n hoogte van 130 m. Dit het die Stormsrivierpas uitgesny."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5905499",
+   "spec_id": "Q5905499",
+   "name": "Horse Memorial",
+   "name_af": "Perdstandbeeld",
+   "type": "monument",
+   "loc": {
+    "lng": 25.6094,
+    "lat": -33.9622
+   },
+   "atlas": {
+    "card_text": "The Horse Memorial is a provincial heritage site in Gqeberha in the Eastern Cape province of South Africa, in memory of the horses that served and died during the Second Boer War, where Britain brought a large number of horses to South Africa. Designed by Joseph Whitehead, the life-sized bronze memorial features a kneeling soldier presenting a bucket of water to a service horse.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5905499",
+    "url": "https://www.wikidata.org/wiki/Q5905499",
+    "labels": {
+     "en": "Horse Memorial",
+     "af": "Perdstandbeeld"
+    },
+    "description": "provincial heritage site in Port Elizabeth, Eastern Cape, South Africa",
+    "instance_of": [
+     "memorial",
+     "sculpture",
+     "war memorial"
+    ],
+    "coordinates": {
+     "lat": -33.9622,
+     "lng": 25.6094
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [
+     "Joseph Whitehead"
+    ],
+    "architect": [],
+    "commemorates": [
+     "Second Boer War",
+     "horse",
+     "horses in warfare"
+    ],
+    "inception": "1905",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1983-07-15"
+     }
+    ],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Horse Memorial-002.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Horse_Memorial-002.jpg/960px-Horse_Memorial-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Horse_Memorial-002.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-08-05",
+     "description": "Second Boer War Horse Memorial, Port Elizabeth, Eastern Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Horse Memorial",
+     "url": "https://en.wikipedia.org/wiki/Horse_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Horse Memorial (Afrikaans: Perdstandbeeld) is a provincial heritage site in Gqeberha in the Eastern Cape province of South Africa, in memory of the horses that served and died during the Second Boer War, where Britain brought a large number of horses to South Africa. Designed by Joseph Whitehead, the life-sized bronze memorial features a kneeling soldier presenting a bucket of water to a service horse.",
+     "sections": {
+      "History": "During the Second Boer War, Britain brought a large number of horses to South Africa; it is estimated that the total cost of all the horses acquired for the war was around £7,000,000. More than 300,000 horses died in British service in South Africa.\nOne of the principal reasons for Port Elizabeth taking such an interest in the movement, which started in 1901, was that most of the horses brought to this country were landed there. The horses were shipped from all over the world, including 50,000 from the United States and 35,000 from Australia.\n\nA ladies committee was formed with Mrs Harriet Meyer as president and £800 was collected for Messrs Whitehead and Sons, of Kennington and Westminster, to erect the statue. The statue was originally located close to the junction of Park Drive and Rink Street, next to St George's Park, but was moved to its present position in Cape Road in the 1950s. The Mayor said in his unveiling speech:The unveiling of this monument marks the completion of what has been an arduous undertaking on the part of those ladies with whom the idea of raising a monument to the horses originated.To raise a monument to the \"brutes\" that perish is considered by many to be misplaced sentiment, while some are inclined to think with Louis Wain \"that all animals have their season of happiness in a hereafter before their final effacement, as a reward for the trials they undergo in life, while under the dominion of man.\""
+     }
+    },
+    "af": {
+     "title": "Perdstandbeeld",
+     "url": "https://af.wikipedia.org/wiki/Perdstandbeeld",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Op 'n verkeerseiland op die kruising van Rinkstraat, Kaap- en Russellweg in Port Elizabeth staan 'n standbeeld van 'n lewensgroot perd. Dit herdenk die duisende perde wat tydens die Tweede Vryheidsoorlog vermink is en gesterf het. Alleen al aan Britse kant het meer as 300 000 perde in die oorlog omgekom. Hierdie is die enigste beeld in Suid-Afrika wat uitsluitlik aan 'n perd gewy is.\nDie beeld toon 'n Tommie wat voor sy perd kniel om hom uit 'n emmer te laat drink. Aan die voorkant bestaan die voetstuk uit 'n suipbak vir verbygaande perde. Op die voetstuk is die inskripsie:\n\nHarriet Meyer het die inisiatief geneem vir die oprigting van die standbeeld en geld in Suid-Afrika en Engeland daarvoor ingesamel. Jospeh Whitehead was die beeldhouer. Dit is op 11 Januarie 1905 deur die burgemeester, A. Fettes, onthul. Vroeg in April 2015 is die beeld ernstig gevandaliseer.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7913672",
+   "spec_id": "Q7913672",
+   "name": "Van Stadens Bridge",
+   "name_af": "Van Stadensrivierbrug",
+   "type": "bridge",
+   "loc": {
+    "lng": 25.19703,
+    "lat": -33.90907
+   },
+   "atlas": {
+    "card_text": "The Van Stadens Bridge is a concrete arch bridge over the Van Stadens River in the Eastern Cape of South Africa. It carries road traffic for the N2 national highway.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7913672",
+    "url": "https://www.wikidata.org/wiki/Q7913672",
+    "labels": {
+     "en": "Van Stadens Bridge",
+     "af": "Van Stadensrivierbrug"
+    },
+    "description": "bridge in Eastern Cape",
+    "instance_of": [
+     "deck arch bridge"
+    ],
+    "coordinates": {
+     "lat": -33.90906667,
+     "lng": 25.19703333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "stone",
+     "concrete"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "VanStadensRiverBridges.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/VanStadensRiverBridges.JPG/960px-VanStadensRiverBridges.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:VanStadensRiverBridges.JPG",
+     "credit": "Rute Martins of Leoa's Photography (www.leoa.co.za)",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-12-28",
+     "description": "R102 and N2 Van Staden's River bridges"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Van Stadens Bridge",
+     "url": "https://en.wikipedia.org/wiki/Van_Stadens_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Van Stadens Bridge is a concrete arch bridge over the Van Stadens River in the Eastern Cape of South Africa. It carries road traffic for the N2 national highway.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Van Stadensrivierbrug",
+     "url": "https://af.wikipedia.org/wiki/Van_Stadensrivierbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Van Stadensrivierbrug is die tweede oudste van die boogbrûe op die N2. Die brug span oor die Van Stadensrivier in die Oos-Kaap, Suid-Afrika. Die brug is tussen Jeffreysbaai en Port Elizabeth. Die brug is 350 m lank en 125 m hoog terwyl die pad oor die brug vier bane het. Die brug is in 1971 geopen. Die indiensstelling van die brug het verseker dat die ou Van Stadensrivierpas in onbruik raak en die pas het vandag hoofsaaklik toerismewaarde.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q24233875",
+   "spec_id": "Q24233875",
+   "name": "Fort Frederick, Eastern Cape",
+   "name_af": "Fort Frederick",
+   "type": "fort",
+   "loc": {
+    "lng": 25.62144,
+    "lat": -33.96659
+   },
+   "atlas": {
+    "card_text": "Fort Frederick in Gqeberha, South Africa, was built in 1799 in order to stop the French from conquering the Cape Colony during the Napoleonic Wars and played a vital role in establishing British rule in South Africa in combination with the Battle of Blaauwberg. The fort has never fired a shot from its guns.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233875",
+    "url": "https://www.wikidata.org/wiki/Q24233875",
+    "labels": {
+     "en": "Fort Frederick",
+     "af": "Fort Frederick"
+    },
+    "description": "fort in Eastern Cape, South Africa",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -33.966588,
+     "lng": 25.621436
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Nelson Mandela Bay Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 073 0006-Fort Frederick-Port Elizabeth-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/9_2_073_0006-Fort_Frederick-Port_Elizabeth-s.jpg/960px-9_2_073_0006-Fort_Frederick-Port_Elizabeth-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_073_0006-Fort_Frederick-Port_Elizabeth-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/073/0006."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Frederick, Eastern Cape",
+     "url": "https://en.wikipedia.org/wiki/Fort_Frederick%2C_Eastern_Cape",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Frederick in Gqeberha, South Africa, was built in 1799 in order to stop the French from conquering the Cape Colony during the Napoleonic Wars and played a vital role in establishing British rule in South Africa in combination with the Battle of Blaauwberg. The fort has never fired a shot from its guns.",
+     "sections": {
+      "History": "Fort Frederick was built in 1799 on a natural vantage point overlooking the strategic Algoa Bay. Named after Frederick, Duke of York and Albany, commander-in-chief of the British Army, it was built by troops sent to Algoa Bay to prevent a possible landing of French troops, under Napoleon to assist the Graaff-Reinet rebels during the Napoleonic Wars, which event is often regarded to be the beginning of the British rule in the Cape Colony.\nThe \"landing with fresh water\", as Algoa Bay was referred to, sits at the mouth of the Baakens River, the bay stretches from the Baakens River to the outskirts of modern-day Gqeberha. When the 1820 Settlers arrived in Port Elizabeth, the fort was already well-established.\nThe fort consists of the powder magazine and the blockhouse, which has lost its timber upper storey. Its original armaments consisted of two 8-pounder guns and one 5.5 inch Howitzer. The museum collection now also contains a varied selection of muzzle-loaders dating from the later part of the eighteenth century.\nCaptain Francis Evatt, Commandant of Fort Frederick between 1817 and 1847 is buried next to the fort. Captain Evatt played an important role in overseeing the arrivals of the Settlers in 1820.\nPort Elizabeth sprang up around the fort."
+     }
+    },
+    "af": {
+     "title": "Fort Frederick",
+     "url": "https://af.wikipedia.org/wiki/Fort_Frederick",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Frederick in Port Elizabeth was die eerste permanente militêre basis aan die oosgrens van die Kaapkolonie. Waarskynlik is dit die oudste nog bestaande gebou uit die Britse koloniale geskiedenis in Suider-Afrika. Die stad Port Elizabeth het rondom die fort ontwikkel.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q14544529",
+   "spec_id": "Q14544529",
+   "name": "Ntaba kaNdoda",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 27.1298,
+    "lat": -32.8008
+   },
+   "atlas": {
+    "card_text": "The National Monument of the Republic of Ciskei: Ntaba kaNdoda is located in Dimbaza, South Africa. It was commissioned by President of Ciskei Lennox Sebe, and was opened by him on August 14, 1981. The memorial was created with the intention of commemorating those Xhosa chiefs who died in the dispute with the white colonizers over land use rights.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q14544529",
+    "url": "https://www.wikidata.org/wiki/Q14544529",
+    "labels": {
+     "en": "Ntaba kaNdoda"
+    },
+    "description": "monument in Dimbaza, South Africa",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -32.8008,
+     "lng": 27.1298
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1981",
+    "opened": "1981-08-14",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Dimbaza"
+    ],
+    "picture_for_reference_only": {
+     "file": "Ntaba Kandora National Monument 01.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ntaba_Kandora_National_Monument_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Ntaba_Kandora_National_Monument_01.JPG",
+     "credit": "Lollies",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-06-17 15:28:41",
+     "description": "This media shows a South African Protected Site with SAHRA file reference [1]."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ntaba kaNdoda",
+     "url": "https://en.wikipedia.org/wiki/Ntaba_kaNdoda",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The National Monument of the Republic of Ciskei: Ntaba kaNdoda is located in Dimbaza, South Africa. It was commissioned by President of Ciskei Lennox Sebe, and was opened by him on August 14, 1981. The memorial was created with the intention of commemorating those Xhosa chiefs who died in the dispute with the white colonizers over land use rights.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q19898490",
+   "spec_id": "Q19898490",
+   "name": "Statue of Mahatma Gandhi, Johannesburg",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.04316,
+    "lat": -26.20648
+   },
+   "atlas": {
+    "card_text": "M. K. Gandhi is a bronze statue of Mahatma Gandhi in Gandhi Square, Johannesburg, which depicts the Indian independence campaigner and nonviolent pacifist as a young man.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19898490",
+    "url": "https://www.wikidata.org/wiki/Q19898490",
+    "labels": {
+     "en": "Statue of Mahatma Gandhi"
+    },
+    "description": "statue in Johannesburg",
+    "instance_of": [
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -26.20648,
+     "lng": 28.043157
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2003-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statue of Mahatma Gandhi, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Statue_of_Mahatma_Gandhi%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "M. K. Gandhi is a bronze statue of Mahatma Gandhi in Gandhi Square, Johannesburg, which depicts the Indian independence campaigner and nonviolent pacifist as a young man.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2507848",
+   "spec_id": "Q2507848",
+   "name": "Statue of Paul Kruger, Church Square",
+   "name_af": "Krugerstandbeeld",
+   "type": "monument",
+   "loc": {
+    "lng": 28.1881,
+    "lat": -25.7465
+   },
+   "atlas": {
+    "card_text": "The Statue of Paul Kruger is a bronze sculpture located in Church Square in Pretoria, South Africa. The statue depicts Paul Kruger, the Boer political and military leader and President of the South African Republic from 1883 to 1900, and four unnamed Boer soldiers. The Statue of Paul Kruger was sculpted in 1896 and was installed in its current location in Church Square in 1954.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2507848",
+    "url": "https://www.wikidata.org/wiki/Q2507848",
+    "labels": {
+     "af": "Krugerstandbeeld",
+     "en": "Statue of Paul Kruger"
+    },
+    "description": "statue in Pretoria, South Africa",
+    "instance_of": [
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -25.7465,
+     "lng": 28.1881
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [
+     "Anton van Wouw"
+    ],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1896",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Krugermonument.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Krugermonument.jpg/960px-Krugermonument.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Krugermonument.jpg",
+     "credit": "Picman",
+     "licence": "Public domain",
+     "date": "2006-09",
+     "description": "Monument of Paul Kruger in Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statue of Paul Kruger, Church Square",
+     "url": "https://en.wikipedia.org/wiki/Statue_of_Paul_Kruger%2C_Church_Square",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Statue of Paul Kruger (Afrikaans: Krugerstandbeeld) is a bronze sculpture located in Church Square in Pretoria, South Africa. The statue depicts Paul Kruger, the Boer political and military leader and President of the South African Republic from 1883 to 1900, and four unnamed Boer soldiers. The Statue of Paul Kruger was sculpted in 1896 and was installed in its current location in Church Square in 1954.",
+     "sections": {
+      "History": "The statue was first sculpted in 1896 by Anton Van Wouw following a commission by Sammy Marks, an industrialist who made his fortune in the South African Republic, who was an enthusiastic supporter of President Paul Kruger. The statue was first installed at Prince's Park and was then moved to a location outside Pretoria railway station. The statue portrays Paul Kruger wearing a top hat and presidential sash with a cane on a plinth. Along with Paul Kruger, the sculpture has four unnamed Boer soldiers at the corners below the main plinth. In 1956, the statue was moved to its current location at Church Square with a new pedestal and was unveiled there by Daniel François Malan."
+     }
+    },
+    "af": {
+     "title": "Krugerstandbeeld",
+     "url": "https://af.wikipedia.org/wiki/Krugerstandbeeld",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Krugerstandbeeld is 'n standbeeld op die middelpunt van Kerkplein, Pretoria, ter ere van die oud-president Paul Kruger. Die standbeeld is deur Anton van Wouw ontwerp en die projek is oorspronklik deur Sammy Marks gefinansier. Alhoewel die beplanning vir die standbeeld reeds in 1895 begin is, is die beeld as gevolg van die Tweede Vryheidsoorlog en ander ontwikkelinge eers in 1913 opgerig, in Prinsepark in Pretoria. Dit is in 1925 na die plein voor Pretoria se hoofstasie verskuif en in 1954 na sy huidige staanplek op Kerkplein. Die fonteine wat voorheen in die posisie gestaan het is na die Pretoria Dieretuin verskuif.\nIn 2025 is 'n replika van die Krugerstandbeeld in Orania onthul.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q22919806",
+   "spec_id": "Q22919806",
+   "name": "Anglo-Boer War Memorial (Johannesburg)",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.041,
+    "lat": -26.164
+   },
+   "atlas": {
+    "card_text": "The Anglo-Boer War Memorial was originally called the Rand Regiments Memorial and dedicated to the men of the Witwatersrand who joined as British soldiers in the Rand Regiments and who had lost their lives during the Second Boer War (1899–1902). The memorial is now next door to the South African National Museum of Military History. It was rededicated on 10 October 1999 to all people who died during the Second Boer War and renamed the Anglo-Boer War Memorial.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q22919806",
+    "url": "https://www.wikidata.org/wiki/Q22919806",
+    "labels": {
+     "en": "Anglo-Boer War Memorial"
+    },
+    "description": "memorial in Johannesburg, South Africa",
+    "instance_of": [
+     "war memorial"
+    ],
+    "coordinates": {
+     "lat": -26.164,
+     "lng": 28.041
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1914",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "South Africa - Anglo-Boer War Memorial-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/South_Africa_-_Anglo-Boer_War_Memorial-001.jpg/960px-South_Africa_-_Anglo-Boer_War_Memorial-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_Africa_-_Anglo-Boer_War_Memorial-001.jpg",
+     "credit": "Edwin Lutyens",
+     "licence": "Public domain",
+     "date": "2008-08-25",
+     "description": "The Anglo-Boer War Memorial at the South African National Museum of Military History in Johannesburg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Anglo-Boer War Memorial (Johannesburg)",
+     "url": "https://en.wikipedia.org/wiki/Anglo-Boer_War_Memorial_%28Johannesburg%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Anglo-Boer War Memorial was originally called the Rand Regiments Memorial and dedicated to the men of the Witwatersrand who joined as British soldiers in the Rand Regiments and who had lost their lives during the Second Boer War (1899–1902). The memorial is now next door to the South African National Museum of Military History. It was rededicated on 10 October 1999 to all people who died during the Second Boer War and renamed the Anglo-Boer War Memorial.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18608793",
+   "spec_id": "Q18608793",
+   "name": "Grand Central Water Tower Midrand",
+   "name_af": "Grand Central-watertoring",
+   "type": "monument",
+   "loc": {
+    "lng": 28.13875,
+    "lat": -25.99372
+   },
+   "atlas": {
+    "card_text": "The Grand Central Water Tower Midrand near Johannesburg in South Africa is an exceptional water tower, both considering its design as a concrete container in the shape of an inverted cone, and also considering the volume of the tower: 6500 m³. It was built in 1997 and is located near Grand Central Airport in Midrand.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18608793",
+    "url": "https://www.wikidata.org/wiki/Q18608793",
+    "labels": {
+     "en": "Grand Central Water Tower Midrand",
+     "af": "Grand Central Watertoring"
+    },
+    "description": "water tower in Midrand, Gauteng",
+    "instance_of": [
+     "water tower"
+    ],
+    "coordinates": {
+     "lat": -25.99372222,
+     "lng": 28.13875
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "concrete"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Midrand"
+    ],
+    "picture_for_reference_only": {
+     "file": "Johhanesburg Water-Midrand Tower-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Johhanesburg_Water-Midrand_Tower-001.jpg/960px-Johhanesburg_Water-Midrand_Tower-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Johhanesburg_Water-Midrand_Tower-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-06-24",
+     "description": "One of the most notable features of Midrand, Johannesburg, the Joburg Water water tower next to Grand central airport.\nDon't be deceived by the open spaces in front of it, by 2008-12-01 Gautrain tracks were being laid down there for the Sandton/Pretoria link."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Grand Central Water Tower Midrand",
+     "url": "https://en.wikipedia.org/wiki/Grand_Central_Water_Tower_Midrand",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Grand Central Water Tower Midrand near Johannesburg in South Africa is an exceptional water tower, both considering its design as a concrete container in the shape of an inverted cone, and also considering the volume of the tower: 6500 m³. It was built in 1997 and is located near Grand Central Airport in Midrand.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Grand Central-watertoring",
+     "url": "https://af.wikipedia.org/wiki/Grand_Central-watertoring",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Grand Central-watertoring in Midrand naby Johannesburg in Suid-Afrika is 'n uitsonderlike watertoring, gedeeltelik weens sy ontwerp as 'n betonhouer in die vorm van 'n omgekeerde keël, en ook met inagneming van die volume van die toring: 6 500 m³. Dit is in 1997 gebou, en is naby die Grand Central Lughawe in Midrand geleë.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q16677910",
+   "spec_id": "Q16677910",
+   "name": "Statue of Nelson Mandela, Johannesburg",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.05465,
+    "lat": -26.10724
+   },
+   "atlas": {
+    "card_text": "The statue of Nelson Mandela is a large bronze sculpture of the former President of South Africa and anti-apartheid activist Nelson Mandela, located in Nelson Mandela Square in Sandton, Gauteng.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16677910",
+    "url": "https://www.wikidata.org/wiki/Q16677910",
+    "labels": {
+     "en": "Statue of Nelson Mandela"
+    },
+    "description": "statue in Johannesburg, South Africa",
+    "instance_of": [
+     "sculpture",
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -26.107244,
+     "lng": 28.054647
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [
+     "Kobus Hattingh"
+    ],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2004",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Sandton",
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Nelson Mandela Square at night-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Nelson_Mandela_Square_at_night-001.jpg/960px-Nelson_Mandela_Square_at_night-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_Square_at_night-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-09-12",
+     "description": "Nelson Mandela Square in Sandton, Johannesburg at night"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statue of Nelson Mandela, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Statue_of_Nelson_Mandela%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The statue of Nelson Mandela is a large bronze sculpture of the former President of South Africa and anti-apartheid activist Nelson Mandela, located in Nelson Mandela Square in Sandton, Gauteng.",
+     "sections": {
+      "History": "The statue was commissioned in July 2002 and completed in February 2004. It was unveiled in the square on 31 March 2004. It was sculpted by Kobus Hattingh and Jacob Maponyane.\nThe statue was erected in conjunction with the 10th anniversary of South Africa's first democratic elections. It was the first-ever public statue of Mandela and was unveiled by his eldest granddaughter, Ndileka Mandela, who said of the statue that \"While we honour Nelson Mandela in this statue, we are also honouring South Africa. He's not just a grandfather to us, but to the whole nation\". A box for donations for the Nelson Mandela Foundation was placed beside the statue."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7242170",
+   "spec_id": "Q7242170",
+   "name": "Kgosi Mampuru prison",
+   "name_af": "Kgoši Mampuru II-bestuursgebied",
+   "type": "prison",
+   "loc": {
+    "lng": 28.1881,
+    "lat": -25.7461
+   },
+   "atlas": {
+    "card_text": "Pretoria Central Prison, renamed Kgosi Mampuru II Management Area by former President Jacob Zuma on 13 April 2013 and sometimes referred to as Kgosi Mampuru II Correctional Services, is a large prison in central Pretoria, within the City of Tshwane in South Africa. It is operated by the South African Department of Correctional Services.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7242170",
+    "url": "https://www.wikidata.org/wiki/Q7242170",
+    "labels": {
+     "en": "Pretoria Central Prison",
+     "af": "Kgosi Mampuru II-beheergebied"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "prison"
+    ],
+    "coordinates": {
+     "lat": -25.7461,
+     "lng": 28.1881
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kgosi Mampuru prison",
+     "url": "https://en.wikipedia.org/wiki/Kgosi_Mampuru_prison",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pretoria Central Prison, renamed Kgosi Mampuru II Management Area by former President Jacob Zuma on 13 April 2013 and sometimes referred to as Kgosi Mampuru II Correctional Services, is a large prison in central Pretoria, within the City of Tshwane in South Africa. It is operated by the South African Department of Correctional Services.\nThe complex comprises six correctional centres, including the notorious C Max, Pretoria Local Prison, and a women's prison. The new name is the same as the street name (renamed in the previous year), with both now bearing the name of Kgosi Mampuru, a 19th-century local chief who resisted Boer rule and was subsequently hanged in 1883.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kgoši Mampuru II-bestuursgebied",
+     "url": "https://af.wikipedia.org/wiki/Kgo%C5%A1i_Mampuru_II-bestuursgebied",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kgoši Mampuru II-bestuursgebied, voorheen die Pretoria Sentraal-gevangenis, is 'n tronk in Pretoria, Suid-Afrika. Dit word deur die Suid-Afrikaanse Departement van Korrektiewe Dienste bestuur. Die tronk is in April 2013 deur pres. Jacob Zuma na die huidige naam hernoem ter herdenking aan kgosi Mampuru, wat op 22 November 1883 weens openbare geweld en die moord op sy halfbroer Sekhukhune in die tronk gehang is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7565421",
+   "spec_id": "Q7565421",
+   "name": "South African Air Force Memorial",
+   "name_af": "Suid-Afrikaanse Lugmag-gedenkteken",
+   "type": "monument",
+   "loc": {
+    "lng": 28.16936,
+    "lat": -25.79942
+   },
+   "atlas": {
+    "card_text": "The South African Air Force Memorial is a memorial to South African Air Force (SAAF) members who have died whilst in service of the South African Air Corps and its successor, the South African Air Force from 1915 to the present during times of war and times of peace. The memorial is located on Bays Hill in Swartkop outside Pretoria and overlooks Air Force Base Swartkop, the first air force base of the SAAF. An annual memorial service is traditionally held here in May.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7565421",
+    "url": "https://www.wikidata.org/wiki/Q7565421",
+    "labels": {
+     "en": "South African Air Force Memorial",
+     "af": "Suid-Afrikaanse Lugmag-gedenkteken"
+    },
+    "description": "memorial to South African Air Force (SAAF) members",
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -25.79941667,
+     "lng": 28.16936111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "SAAF-Memorial-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/SAAF-Memorial-001.jpg/960px-SAAF-Memorial-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:SAAF-Memorial-001.jpg",
+     "credit": "NJR ZA",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-08-02",
+     "description": "South African Air Force Memorial, Swartkop, Tshwane"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African Air Force Memorial",
+     "url": "https://en.wikipedia.org/wiki/South_African_Air_Force_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African Air Force Memorial is a memorial to South African Air Force (SAAF) members who have died whilst in service of the South African Air Corps and its successor, the South African Air Force from 1915 to the present during times of war and times of peace. The memorial is located on Bays Hill in Swartkop outside Pretoria and overlooks Air Force Base Swartkop, the first air force base of the SAAF. An annual memorial service is traditionally held here in May.\nThe memorial was unveiled 1 September 1963 by State President of South Africa, Charles Robberts Swart. The unveiling ceremony was attended by 5000 people.",
+     "sections": {
+      "History": "During 1945, the SAAF Association undertook to bear all costs for the erection and maintenance of the Memorial. The National Executive Committee of the SAAF Association decided in April 1949 to proceed with fund-raising. The total projected budget for the erection was R3,000. The NEC recorded its requirements at a resolution taken on 7 December 1949. The Pretoria Branch of the Association was then approached to have the Memorial erected and inaugurated on May 31, 1950. A sub-committee consisting of Col HB George, Jock Reid and RF Bell (convener) was appointed. Other members who became closely involved in various capacities were Normie MacRobert, Dr John Leppan, Reg Dennett, and Dave Hastie.\nAn architectural design competition, run by the Institute of South African Architects, attracted 38 entries and one of these was selected as the design for the SAAF memorial.  The architectural design competition was won by a small firm of architects called Taylor and Taylor, with the head of design John Taylor. Construction of the Memorial started in May 1962 and Transvaal Construction, of which Mr Henk Muuren was the principal director, achieved a good standard of work, in spite of the complexities of the reinforced concrete structure. Great care was taken to use as much local material such as Granite from Namaqualand and Stinkwood from Knysna. Construction was completed within 11 months at a cost of R16,000 for the reinforced foundation and R57,000 for the memorial itself. The construction costs were partially funded by donations from British Aerospace Limited and the Society of British Aircraft Constructions Limited.\nThe shape of the memorial, consisting of three wings that cross over one another, is intended to symbolise flight.  The wings each cover separate rooms that house a chapel, a caretakers office and a machine room.  The hall between the wings houses a cenotaph as the centrepiece of the memorial and the rolls of honour.\nThe SAAF Memorial was not the first memorial dedicated to members of the South African Air Force. A smaller one was located outside Waterkloof Air Station from 1950 to 1962."
+     }
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Lugmag-gedenkteken",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Lugmag-gedenkteken",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Lugmag-gedenkteken herdenk almal wat hulle lewe in oorlogs-, sowel as vredestyd, in diens van die lugmag verloor het.\nHierdie monument is 5 km suid van Pretoria, by 25°47′57.9″S 28°10′9.7″O, dus net suid van die Voortrekkermonument en Fort Schanskop. Dit lê op Bay’s Hill en bied 'n mooi uitsig oor die Lugmagbasis Swartkop.\nDie hoë konstruksie bestaan uit drie vleuels wat op verskillende hoeke teenoormekaar staan en mekaar gedeeltelik oorvleuel. So skep dit die indruk van 'n vliegtuig. Dit staan op 'n driehoekige sterpatroon. Tussen die vleuels is 'n saal  met  ererolle en 'n senotaaf op 'n skarlakenrooi ster. Op die drie sye van die senotaaf staan onderskeidelik “Per adua ad astra”, “They shall mount up with wings as eagles” en “Vinniger as arende was hulle, sterker as leeus”. In een van die vleuels is 'n klein kapel en om die monument is 'n park met 'n amfiteater, gedenkstene en 'n gedenkmuur met nisse vir urne. Twee vlae wapper by die monument, naamlik die landsvlag en die vlag van die lugmag.\nDie gedenkteken is op 1 September 1963 deur staatspresident C.R. Swart onthul.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3654694",
+   "spec_id": "Q3654694",
+   "name": "Zonderwater POW camp",
+   "name_af": "Zonderwater-krygsgevangenekamp",
+   "type": "prison",
+   "loc": {
+    "lng": 28.55439,
+    "lat": -25.69766
+   },
+   "atlas": {
+    "card_text": "The Zonderwater concentration camp was a prisoners of war (POW) camp that was established in 1941 during World War II in South Africa. Consisting initially of tents, in the Cullinan area, this internment camp became the biggest Allied concentration camp, with almost 100,000 POW. Still a member of the Commonwealth, Jan Smuts wanted to show that South Africa could meet its existing obligations to protect the security of the Empire. He had refused German POW because of German sympathies among the Ossewabrandwag and the Stormjaers, and instead housed Italian POW, far away from the theatre of war and their homes, as it would be unlikely that these opponents could return home",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3654694",
+    "url": "https://www.wikidata.org/wiki/Q3654694",
+    "labels": {
+     "af": "Zonderwater krygsgevangenekamp",
+     "en": "Zonderwater POW camp"
+    },
+    "description": null,
+    "instance_of": [
+     "prisoner-of-war camp"
+    ],
+    "coordinates": {
+     "lat": -25.69766,
+     "lng": 28.55439
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Zonderwater POW camp",
+     "url": "https://en.wikipedia.org/wiki/Zonderwater_POW_camp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Zonderwater concentration camp was a prisoners of war (POW) camp that was established in 1941 during World War II in South Africa. Consisting initially of tents, in the Cullinan area, this internment camp became the biggest Allied concentration camp, with almost 100,000 POW. Still a member of the Commonwealth, Jan Smuts wanted to show that South Africa could meet its existing obligations to protect the security of the Empire. He had refused German POW because of German sympathies among the Ossewabrandwag and the Stormjaers, and instead housed Italian POW, far away from the theatre of war and their homes, as it would be unlikely that these opponents could return home\n\nIn March 1941, Italian war prisoners from East Africa were transported by ship to Durban harbour, then by train to Pietermaritzburg on livestock wagons, to be deloused and inspected after which they were transported up to the waterless place (Zonderwater) near Pretoria. There, they met with inadequate facilities, accommodation and clothing against the highveld winter.\n\"South Africa were not ready, we were not organised for, we were not expecting, such large numbers so suddenly\" The camp and its commonders were not ready to receive prisoners nor could they house them according to the standards laid out in the Geneva Convention.\nZonderwater's first camp commander was Col Rennie, who found duties challenging. He was replaced by Colonel Dawid de Wet and then Colonel Hendrik Prinsloo. These commanders encountered ",
+     "sections": {}
+    },
+    "af": {
+     "title": "Zonderwater-krygsgevangenekamp",
+     "url": "https://af.wikipedia.org/wiki/Zonderwater-krygsgevangenekamp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Zonderwater krygsgevangenekamp was 'n kryggevangenekamp naby Cullinan waar 'n groot aantal Italiaanse krygsgevangenes tussen 1941 en 1947 aangehou is. Die krygsgevangenes is tydens die Tweede Wêreldoorlog uit Noord-Afrika na Suid-Afrika gestuur.  \n\nDie eerste bevelvoerder van die kamp was Kolonel Rennie. Hy is egter deur Kolonel De Wet vervang. De Wet het te staan gekom teen verveelde en desperate gevangenes wat probeer ontsnap het deur tonnels te grawe. Die langste van die tonnels was 11 voet diep en 90 voet onder die grond. Hoewel gevangenes in terme van die Geneefse Konvensie betaal moes word is dit met sigarette gedoen. \nIn 1942 het ene Dr. Diogo uit Brasilië die kamp inspekteer. Sy bevindinge was nie gunstig nie en moraal in die kamp was laag. De Wet is deur Kolonel HF Prinsloo vervang wat uiteindelik van 1943 tot 1947 in bevel gebly het en in Suid-Afrika en in die buiteland, insluitend in Italië, geloof sou word vir die manier waarop hy die kamp bestuur het. Prinsloo het die gevangenes se moraal en selfbeeld opgebou deur pieknieks te reël, die gevangenes soos volwasse mans te behandel, verbeteringe aan geboue aan te rig, besoek deur die Aartsbiskop toe te laat en daaglikse oefeninge te reël. Onder Prinsloo se bevel het daar selfs 'n orkes ontstaan en is kunsvlytuitstallings en kunsklasse gereël. 'n Biblioteek met 10 000 boeke is opgerig en 11 500 gevangenes het vrywillig skool gegaan. Ongeletterdheid onder die gevangenes wat talle kleinboere ingesluit het is verminder v",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7989544",
+   "spec_id": "Q7989544",
+   "name": "Westpark Cemetery",
+   "name_af": "Wespark-begraafplaas",
+   "type": "cemetery",
+   "loc": {
+    "lng": 27.9897,
+    "lat": -26.1636
+   },
+   "atlas": {
+    "card_text": "Westpark Cemetery is a large cemetery in Johannesburg, South Africa, and is the resting place of some of the country's well-known citizens. It is a non-denomination designated burial ground, and thus has Christian, Jewish, Muslim and Chinese burial areas. The Jewish section contains a Holocaust Memorial, erected in 1995.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7989544",
+    "url": "https://www.wikidata.org/wiki/Q7989544",
+    "labels": {
+     "en": "Westpark Cemetery",
+     "af": "Wespark-begraafplaas"
+    },
+    "description": "cemetery in Africa",
+    "instance_of": [
+     "cemetery"
+    ],
+    "coordinates": {
+     "lat": -26.1636,
+     "lng": 27.9897
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1942",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Hashoah Wespark1.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Hashoah_Wespark1.JPG/960px-Hashoah_Wespark1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hashoah_Wespark1.JPG",
+     "credit": "Hentie Joubert",
+     "licence": "CC BY-SA 4.0",
+     "date": "2016-03-26 16:54:23",
+     "description": "Herman Wald: Holocast memorial in Jewish section of West Park Cemetery Johannesburg"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Westpark Cemetery",
+     "url": "https://en.wikipedia.org/wiki/Westpark_Cemetery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Westpark Cemetery is a large cemetery in Johannesburg, South Africa, and is the resting place of some of the country's well-known citizens.  It is a non-denomination designated burial ground, and thus has Christian, Jewish, Muslim and Chinese burial areas. The Jewish section contains a Holocaust Memorial, erected in 1995.\nIt was opened in 1942, and historically was part of one of Johannesburg's original farms, Farm Waterval, which was purchased in 1887 by two Geldenhuys brothers in the hope of finding gold. While they did not find gold, Louw Geldenhuys employed Boer War veterans to build the Emmarentia Dam, and leased smallholdings with fruit trees.\nIn 1993, 13 hectares were donated to the city for public recreation and, eventually with the other sections, became the Johannesburg Botanic Gardens, Marks Parks Sports Club and the Westpark Cemetery. Today, the sprawling cemetery is the resting place of thousands of Johannesburg residents, and has separate Chinese, Muslim, Jewish, Christian and SANDF burial areas.  Many ornate gravestones and mausoleums can be found throughout the park.\nWestpark is an active cemetery, as burials are still allowed and performed.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Wespark-begraafplaas",
+     "url": "https://af.wikipedia.org/wiki/Wespark-begraafplaas",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Wespark-begraafplaas is 'n groot begraafplaas in Johannesburg, Suid-Afrika. Talle van die land se bekende burgers is hier begrawe. Die begraafplaas is nie aan enige kerklike denominasie verbonde nie en het gebiede waar Christelike, Joodse, Moslem- en Chinese persone begrawe is. Die Joodse afdeling bevat 'n Holocaust-gedenkteken wat in 1959 opgerig is.\nDie begraafplaas is in 1942 geopen en was histories deel van een van Johannesburg se oorspronklike plase, genaamd Waterval, wat in 1887 deur twee Geldenhuys-broers gekoop is in die hoop om goud te vind. Ongeag dat hulle nie goud gekry het nie, het Louw Geldenhuys 'n aantal Boereoorlog-veterane in diens geneem om die Emmarentiadam te bou en het hy kleinhoewes vir die verbou van groente en vrugte verhuur.\nIn 1933 is 13 hektaar aan die Stad Johannesburg geskenk vir parke en ontspanningsgeriewe, wat nadat verdere land aangekoop is, ontwikkel is tot die Johannesburgse Botaniese Tuin, Marks Park Sportklub en die Wespark-begraafplaas. Vandag is hierdie uitgestrekte begraafplaas die finale rusplek van duisende Johannesburgse inwoners, en bied dit aparte gebiede vir Chinese, Moslem, Joodse, Christelike en SANW-begrafnisse. Talle versierde grafstene en mausoleums kan dwarsdeur die park gevind word.\nWespark is 'n aktiewe begraafplaas en begrafnisse word steeds hier uitgevoer.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q28223177",
+   "spec_id": "Q28223177",
+   "name": "National Heritage Monument",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.19528,
+    "lat": -25.78444
+   },
+   "atlas": {
+    "card_text": "The National Heritage Monument is a group of copper statues representing anti-apartheid activists, Zulu chiefs and missionaries in Groenkloof Nature Reserve, south of Pretoria, South Africa. The monument is meant to reflect the struggle for liberation going back to the 1600s. The project was started in 2010, but as of 2015, only has 55 statues. A total of 400 to 500 statues are planned. When complete, the monument will be called \"The Long March to Freedom\".",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28223177",
+    "url": "https://www.wikidata.org/wiki/Q28223177",
+    "labels": {
+     "en": "National Heritage Monument"
+    },
+    "description": "monument in South Africa",
+    "instance_of": [
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -25.784444444444446,
+     "lng": 28.19527777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "National Heritage Monument",
+     "url": "https://en.wikipedia.org/wiki/National_Heritage_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The National Heritage Monument is a group of copper statues representing anti-apartheid activists, Zulu chiefs and missionaries in Groenkloof Nature Reserve, south of Pretoria, South Africa. The monument is meant to reflect the struggle for liberation going back to the 1600s. The project was started in 2010, but as of 2015, only has 55 statues. A total of 400 to 500 statues are planned. When complete, the monument will be called \"The Long March to Freedom\".",
+     "sections": {
+      "History": "The idea for the project came from Dali Tambo in 2010, who is also the CEO of the National Heritage Project Company. The first of the statues was unveiled in September 2015 by Nathi Mthethwa, the South African Minister of Arts and Culture."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q117323618",
+   "spec_id": "Q117323618",
+   "name": "The Cenotaph, Johannesburg",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 28.0401,
+    "lat": -26.20455
+   },
+   "atlas": {
+    "card_text": "The Cenotaph is a war memorial located in Beyers Naudé Square in Johannesburg CBD. It was dedicated in 1926 as a memorial to men from Johannesburg who were killed during the First World War. Since 2002 it has commemorated all people killed fighting for freedom and democracy in South Africa. The Cenotaph was the venue for the annual national Remembrance Sunday ceremony between 1926 and 2022 and has been used for other services and events.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q117323618",
+    "url": "https://www.wikidata.org/wiki/Q117323618",
+    "labels": {
+     "en": "The Cenotaph"
+    },
+    "description": "Beyers Naude Square, Johannesburg",
+    "instance_of": [
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -26.204547,
+     "lng": 28.040095
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [
+     "World War I",
+     "World War II"
+    ],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cenotaph in Johannesburg CBD June 2026.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Cenotaph_in_Johannesburg_CBD_June_2026.jpg/960px-Cenotaph_in_Johannesburg_CBD_June_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cenotaph_in_Johannesburg_CBD_June_2026.jpg",
+     "credit": "Nick-D",
+     "licence": "CC BY-SA 4.0",
+     "date": "2026-06-15 10:28:04",
+     "description": "The cenotaph in Johannesburg CBD"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Cenotaph, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/The_Cenotaph%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cenotaph is a war memorial located in Beyers Naudé Square in Johannesburg CBD. It was dedicated in 1926 as a memorial to men from Johannesburg who were killed during the First World War. Since 2002 it has commemorated all people killed fighting for freedom and democracy in South Africa. The Cenotaph was the venue for the annual national Remembrance Sunday ceremony between 1926 and 2022 and has been used for other services and events.",
+     "sections": {
+      "History": "The Cenotaph was dedicated by the-then Governor-General of South Africa, Alexander Cambridge, 1st Earl of Athlone, on 10 October 1926. This ceremony was attended by a large crowd and took place at the same time as the Delville Wood South African National Memorial in France was being dedicated by a delegation led by Prime Minister J. B. M. Hertzog.\nThe memorial was originally dedicated to \"the memory of the men of Johannesburg who laid down their lives in the Great War\". In 1947 another inscription was added in memory of \"Our glorious dead 1939-1945\". In 2002 the City of Johannesburg added an inscription dedicating the Cenotaph to \"all those who made the supreme sacrifice in all wars, battles and armed struggles for freedom, democracy and peace in South Africa\", with this being dedicated on 10 November that year.\nThe Mail & Guardian reported in 2005 that there were calls to move the Cenotaph to a location near the Anglo-Boer War Memorial in the suburb of Saxonwold."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4722312",
+   "spec_id": "Q4722312",
+   "name": "Alfred Beit Road Bridge",
+   "name_af": "Beitbrug",
+   "type": "bridge",
+   "loc": {
+    "lng": 29.9865,
+    "lat": -22.2244
+   },
+   "atlas": {
+    "card_text": "The Alfred Beit Road Bridge is a road bridge crossing the Limpopo River between Musina in South Africa and Beitbridge in Zimbabwe.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4722312",
+    "url": "https://www.wikidata.org/wiki/Q4722312",
+    "labels": {
+     "en": "Alfred Beit Road Bridge",
+     "af": "Beitbrug"
+    },
+    "description": "bridge crossing the Limpopo River between Musina in South Africa and Beitbridge in Zimbabwe",
+    "instance_of": [
+     "road bridge",
+     "international bridge"
+    ],
+    "coordinates": {
+     "lat": -22.2244,
+     "lng": 29.9865
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1995",
+    "opened": "1995",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "NewBeitBridge.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/NewBeitBridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:NewBeitBridge.jpg",
+     "credit": "The original uploader was Radozw at Serbian Wikipedia.",
+     "licence": "CC BY-SA 3.0",
+     "date": "9 March 2006 (original upload date)",
+     "description": "Аутор Радован Корда, 18. јануар 2006, нови мост преко реке Лимпопо код Беитбриџа."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Alfred Beit Road Bridge",
+     "url": "https://en.wikipedia.org/wiki/Alfred_Beit_Road_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Alfred Beit Road Bridge is a road bridge crossing the Limpopo River between Musina in South Africa and Beitbridge in Zimbabwe.",
+     "sections": {
+      "History": "The original Alfred Beit Bridge, which now only carries rail traffic, was completed in 1929 by Dorman Long. Named after Alfred Beit, the gold and diamond magnate, it cost $600,000 and was opened by the Earl of Athlone on 31 August 1929.\nThe new road bridge, constructed in 1995 parallel to the old bridge, accommodates far heavier traffic than the old bridge could take. It was built by Murray & Roberts on behalf of New Limpopo Bridge Ltd, which now operates the bridge."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q122442131",
+   "spec_id": "Q122442131",
+   "name": "Witkruis Monument",
+   "name_af": "Witkruismonument",
+   "type": "monument",
+   "loc": {
+    "lng": 29.20111,
+    "lat": -24.08056
+   },
+   "atlas": {
+    "card_text": "The Witkruis Monument or Plaasmoorde Monument is a monument complex along the N1 route between Mokopane and Polokwane, South Africa, conspicuously located on the slope of Ysterberg, on private property of the Harmse family. Since June 16, 2004, symbolic white-painted metal crosses have been planted on the area of about 5 ha for each death during a South African farm attack. The attacks have targeted both white and black farmers. 925 of the approximately 3,000 white metal crosses on the slope are arranged in a striking central cross shape to emphasize the Christian nature of the monument. About 20 red crosses at the top of the monument represent local casualties. In 2020 and 2022, further monuments were placed at the foot of the cross field.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q122442131",
+    "url": "https://www.wikidata.org/wiki/Q122442131",
+    "labels": {
+     "en": "Witkruis Monument",
+     "af": "Witkruismonument"
+    },
+    "description": "monument complex in Limpopo, South Africa",
+    "instance_of": [
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -24.080555555555556,
+     "lng": 29.20111111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2004-06-16",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Polokwane Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Plaasmoorde.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Plaasmoorde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Plaasmoorde.jpg",
+     "credit": "Johnnyhurst",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-06-12 14:25:24",
+     "description": "Witkruis Monument, a monument complex that commemorates lives lost in South African farm attacks. Bill Gobey was shot in the face (and according to court documents died shortly afterwards from an unrelated cause) and his wife killed at Hekpoort, North West, when robbers tried to steal a safe from th"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Witkruis Monument",
+     "url": "https://en.wikipedia.org/wiki/Witkruis_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Witkruis Monument or Plaasmoorde Monument is a monument complex along the N1 route between Mokopane and Polokwane, South Africa, conspicuously located on the slope of Ysterberg, on private property of the Harmse family. Since June 16, 2004, symbolic white-painted metal crosses have been planted on the area of about 5 ha (12 acres) for each death during a South African farm attack. The attacks have targeted both white and black farmers. 925 of the approximately 3,000 white metal crosses on the slope are arranged in a striking central cross shape to emphasize the Christian nature of the monument. About 20 red crosses at the top of the monument represent local casualties. In 2020 and 2022, further monuments were placed at the foot of the cross field.",
+     "sections": {
+      "History": "In 2004, farmers erected white crosses along the N1 to raise awareness of farm murders. SANRAL and the road authority however objected to this so that the crosses had to be moved further up the ridge. 300 members of the community met on 16 June 2004 and the first crosses were planted on the farm of the then owner, Stephan van der Walt. Neels Roelofse, criminologist at the University of Limpopo, and his wife Rina, were the initial organizers. There were initially 1,200 identical crosses, each weighing 7 kg. In 2010 there was a surge in interest in the monument, upon which the local vow festival company made arrangements with the new landowner regarding visits, restorations, additions and a tribute day.\nThe number of crosses grew to 2,506 by 2020, 2,575 in 2022, and to just under 3,000 in 2023. One of them commemorates the well-known white supremacist and neo-Nazi, Eugène Terre'Blanche, who was murdered on his Ventersdorp farm by two of his employees after an altercation over unpaid wages.\nIn 2025, Elon Musk posted a clip that claimed that the crosses were “graves of white farmers in South Africa”, which attracted considerable media attention to the monument."
+     }
+    },
+    "af": {
+     "title": "Witkruismonument",
+     "url": "https://af.wikipedia.org/wiki/Witkruismonument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Witkruismonument of Plaasmoordemonument is 'n monumentkompleks langs die N1-roete tussen Potgietersrus en Pietersburg, wat opsigtelik teen die helling van Ysterberg geleë is, op privaat eiendom van die Harmse-familie. Op die area van sowat 5 hektaar word sedert 16 Junie 2004 simboliese witgeverfde metaalkruise geplant vir elke sterfte tydens 'n Suid-Afrikaanse plaasaanval. 925 van die sowat 3 000 wit metaalkruise teen die randjie is in 'n opvallende sentrale kruisvorm gerangskik om die Christelike aard van die monument te beklemtoon. Sowat 20 rooi kruise aan die bokant van die monument verteenwoordig plaaslike ongevalle. In 2020 en 2022 is verdere monumente aan die voet van die kruisveld aangebring.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q4920004",
+   "spec_id": "Q4920004",
+   "name": "Blaauboschkraal stone ruins",
+   "name_af": "Blaauboschkraal-klipruïnes",
+   "type": "heritage",
+   "loc": {
+    "lng": 30.2888,
+    "lat": -25.5947
+   },
+   "atlas": {
+    "card_text": "The Blaauboschkraal / Bokoni stone ruins are a provincial heritage site in the Mpumalanga province of South Africa. Its neighbouring town, Emgwenya, is 10 kilometres away. The site was declared a national monument on 18 April 1975 and is a heritage site recognised by the South African Heritage Resources Agency.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4920004",
+    "url": "https://www.wikidata.org/wiki/Q4920004",
+    "labels": {
+     "en": "Blaauboschkraal stone ruins",
+     "af": "Blaauboschkraal klipruïnes"
+    },
+    "description": "Archaeological site in South Africa",
+    "instance_of": [
+     "ruins"
+    ],
+    "coordinates": {
+     "lat": -25.5947,
+     "lng": 30.2888
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Waterval Boven"
+    ],
+    "picture_for_reference_only": {
+     "file": "Bauwboschkraal Stone Ruins 30-April 2023.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bauwboschkraal_Stone_Ruins_30-April_2023.jpg/960px-Bauwboschkraal_Stone_Ruins_30-April_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bauwboschkraal_Stone_Ruins_30-April_2023.jpg",
+     "credit": "Sháron Viljoen",
+     "licence": "CC BY-SA 4.0",
+     "date": "2023-04-30",
+     "description": "This is a photo taken at the Blaauboshckraal Stone Ruins showing the outside wall of the upper portoin of the ruins."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Blaauboschkraal stone ruins",
+     "url": "https://en.wikipedia.org/wiki/Blaauboschkraal_stone_ruins",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Blaauboschkraal / Bokoni stone ruins are a provincial heritage site in the Mpumalanga province of South Africa.  Its neighbouring town, Emgwenya, is 10 kilometres away. The site was declared a national monument on 18 April 1975 and is a heritage site recognised by the South African Heritage Resources Agency.\n\nThe Blaauboschkraal stone ruins make up what was part of a large, complex stone walling system built by the Bokoni people. While the exact age of the Blaauboschkraal stone sites is unknown the Bokoni people are estimated to have built stone walled settlements around the early 16th century. The site is assumed to have been used for cattle enclosures, agricultural terracing, and housing for the Bokoni people. This has been hypothesised due to the circular shaping of stone walling that characterises this site.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Blaauboschkraal-klipruïnes",
+     "url": "https://af.wikipedia.org/wiki/Blaauboschkraal-klipru%C3%AFnes",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Blaauboschkraal klipruïnes ook bekend as Adam se Kalender is 'n provinsiale erfenisterrein in Waterval-Boven naby Kaapsehoop, in die Mpumalangaprovinsie van Suid-Afrika. Die terrein is oorspronklik as 'n nasionale monument verklaar op 18 April 1975.\nDie ruïnes is die oorblyfsels van strukture geskep deur mense wat in die 16de eeu in die streek gevestig het en wat die landskap verander het om landbou-opbrengs in die hoogliggende graslande te verhoog. Die klip ringe is glo gebruik  as 'n kraal.\nDie Blaauboschkraal klipruïnes is een van 'n aantal van die klipsirkelruïnes geleë op die Mpumalangaplatorand oor 'n gebied van ongeveer 150 km2. Die bewaring van sommige van hierdie ruïnes is bedreig.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5897215",
+   "spec_id": "Q5897215",
+   "name": "Honoured Dead Memorial",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 24.76944,
+    "lat": -28.75111
+   },
+   "atlas": {
+    "card_text": "The Honoured Dead Memorial is a provincial heritage site in Kimberley in the Northern Cape province of South Africa. It is situated at the meeting point of five roads, and commemorates those who died defending the city during the Siege of Kimberley in the Anglo-Boer War.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5897215",
+    "url": "https://www.wikidata.org/wiki/Q5897215",
+    "labels": {
+     "en": "Honoured Dead Memorial"
+    },
+    "description": "Provincial heritage site in South Africa",
+    "instance_of": [
+     "war memorial"
+    ],
+    "coordinates": {
+     "lat": -28.75111111,
+     "lng": 24.76944444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1986-03-07"
+     }
+    ],
+    "located_in": [
+     "Sol Plaatje Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dead Memorial, Kimberley.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Dead_Memorial%2C_Kimberley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Dead_Memorial,_Kimberley.jpg",
+     "credit": "flowcomm",
+     "licence": "CC BY 2.0",
+     "date": "2009-04-26",
+     "description": "Honoured Dead Memorial in Kimberley"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Honoured Dead Memorial",
+     "url": "https://en.wikipedia.org/wiki/Honoured_Dead_Memorial",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Honoured Dead Memorial is a provincial heritage site in Kimberley in the Northern Cape province of South Africa. It is situated at the meeting point of five roads, and commemorates those who died defending the city during the Siege of Kimberley in the Anglo-Boer War.\nIn 1986, it was described in the Government Gazette as\n\nCecil John Rhodes commissioned Sir Herbert Baker to design a memorial...which commemorates those who fell during the Kimberley Siege.\nRhodes sent Baker to Greece to study ancient memorials - the Nereid Monument at Xanthus greatly influenced his design.\nThe monument is built of sandstone quarried in the Matopo Hills in Zimbabwe and is the tomb of 27 soldiers. It features an inscription that Rhodes commissioned Rudyard Kipling to write.\nThe Long Cecil gun that was designed and manufactured by George Labram in the workshops of De Beers during the siege is mounted on its stylobate (facing the Free State).  It is surrounded by shells from the Boer Long Tom.  The memorial was dedicated on 28 November 1904. It was vandalised in 2010 when brass fittings were broken off parts of the gun.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6754248",
+   "spec_id": "Q6754248",
+   "name": "Maputaland coastal forest mosaic",
+   "name_af": "Kuswoud van Maputaland",
+   "type": "heritage",
+   "loc": {
+    "lng": 32.72578,
+    "lat": -26.95081
+   },
+   "atlas": {
+    "card_text": "The Maputaland coastal forest mosaic is a subtropical moist broadleaf forest ecoregion on the Indian Ocean coast of Southern Africa. It covers an area of 29,961 square kilometres (11,568 sq mi) in southern Mozambique, Eswatini, and the KwaZulu-Natal Province of South Africa. Mozambique's capital Maputo lies within the ecoregion.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6754248",
+    "url": "https://www.wikidata.org/wiki/Q6754248",
+    "labels": {
+     "en": "Maputaland coastal forest mosaic",
+     "af": "Kuswoud van Maputaland"
+    },
+    "description": null,
+    "instance_of": [
+     "WWF ecoregion"
+    ],
+    "coordinates": {
+     "lat": -26.950805555556,
+     "lng": 32.725777777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "WWF ecoregion",
+      "from": null
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Maputaland coastal forest mosaic",
+     "url": "https://en.wikipedia.org/wiki/Maputaland_coastal_forest_mosaic",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Maputaland coastal forest mosaic is a subtropical moist broadleaf forest ecoregion on the Indian Ocean coast of Southern Africa. It covers an area of 29,961 square kilometres (11,568 sq mi) in southern Mozambique, Eswatini, and the KwaZulu-Natal Province of South Africa. Mozambique's capital Maputo lies within the ecoregion.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kuswoud van Maputaland",
+     "url": "https://af.wikipedia.org/wiki/Kuswoud_van_Maputaland",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kuswoud van Maputaland is 'n WWF-ekostreek wat die kusstreke tussen die Mosambiekse stad Xai-Xai en Kaap St. Lucia in KwaZulu-Natal omvat.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q115794833",
+   "spec_id": "Q115794833",
+   "name": "Fort Pearson",
+   "name_af": null,
+   "type": "fort",
+   "loc": {
+    "lng": 31.43303,
+    "lat": -29.21372
+   },
+   "atlas": {
+    "card_text": "Fort Pearson was a fortification constructed by the British on the Natal side of the border with Zululand in the lead up to the 1879 Anglo-Zulu War. An earthen redoubt on a 300-foot (100 m) high cliff overlooking the Tugela River, the fort and its two external redoubts commanded an important river crossing. The crossing was used by one of the columns of the first invasion of January 1879, that was then besieged at Eshowe in Zululand. The crossing was used again by the Eshowe relief column in March and the second invasion in April. The fort was strengthened in April 1879 and connected to Pietermaritzburg by telegraph by June. The war was won by the British in July but the fort was briefly occupied again by British troops in 1883 during the Third Zulu Civil War.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q115794833",
+    "url": "https://www.wikidata.org/wiki/Q115794833",
+    "labels": {
+     "en": "Fort Pearson",
+     "af": "Fort Pearson"
+    },
+    "description": "fort in modern-day South Africa",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -29.21372222222222,
+     "lng": 31.433027777777777
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Gezicht op Isandlwana en Fort Pearson te Zoeloeland Zululand-Isandwahla (titel op object) Zululand-Fort Pearson (titel op object), RP-F-2001-7-425-13 (cropped).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gezicht_op_Isandlwana_en_Fort_Pearson_te_Zoeloeland_Zululand-Isandwahla_%28titel_op_object%29_Zululand-Fort_Pearson_%28titel_op_object%29%2C_RP-F-2001-7-425-13_%28cropped%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Isandlwana_en_Fort_Pearson_te_Zoeloeland_Zululand-Isandwahla_(titel_op_object)_Zululand-Fort_Pearson_(titel_op_object),_RP-F-2001-7-425-13_(cropped).jpg",
+     "credit": "Rijksmuseum",
+     "licence": "CC0",
+     "date": "ca. 1870 - in of voor 1880",
+     "description": "IdentificatieTitel(s): Gezicht op Isandlwana en Fort Pearson te ZoeloelandZululand-Isandwahla (titel op object)Zululand-Fort Pearson (titel op object)Objecttype: bladzijde fotomechanische afdruk Objectnummer: RP-F-2001-7-425-13Opschriften / Merken: opschrift, recto, gedrukt: ‘SA’ (Verwijst vermoedel"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Pearson",
+     "url": "https://en.wikipedia.org/wiki/Fort_Pearson",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Pearson was a fortification constructed by the British on the Natal side of the border with Zululand in the lead up to the 1879 Anglo-Zulu War.  An earthen redoubt on a 300-foot (100 m) high cliff overlooking the Tugela River, the fort and its two external redoubts commanded an important river crossing.  The crossing was used by one of the columns of the first invasion of January 1879, that was then besieged at Eshowe in Zululand.  The crossing was used again by the Eshowe relief column in March and the second invasion in April.  The fort was strengthened in April 1879 and connected to Pietermaritzburg by telegraph by June.  The war was won by the British in July but the fort was briefly occupied again by British troops in 1883 during the Third Zulu Civil War.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Fort Pearson",
+     "url": "https://af.wikipedia.org/wiki/Fort_Pearson",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Pearson was ‘n Britse fort aan die Tugelarivier wat ‘n rol gespeel het in die Anglo-Zoeloe-oorlog van 1879.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13036249",
+   "spec_id": "Q13036249",
+   "name": "Umhlanga Rocks Lighthouse",
+   "name_af": "Umhlanga Rocks-vuurtoring",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 31.08839,
+    "lat": -29.72821
+   },
+   "atlas": {
+    "card_text": "The uMhlanga Rocks Lighthouse was completed in 1954 and stands on the beach in uMhlanga, KwaZulu-Natal. It is unmanned and active. The round concrete tower is white below and red above. The lighthouse is 21 m high and has a focal plane of 25 m above the high water mark.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13036249",
+    "url": "https://www.wikidata.org/wiki/Q13036249",
+    "labels": {
+     "af": "Umhlanga Rocksvuurtoring",
+     "en": "Umhlanga Rocks Lighthouse"
+    },
+    "description": "lighthouse in South Africa",
+    "instance_of": [
+     "lighthouse"
+    ],
+    "coordinates": {
+     "lat": -29.728213888889,
+     "lng": 31.088388888889
+    },
+    "height": [
+     {
+      "amount": "21",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "concrete"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "eThekwini Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Umhlanga Rocks-vuurtoring.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Umhlanga_Rocks-vuurtoring.jpg/960px-Umhlanga_Rocks-vuurtoring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Umhlanga_Rocks-vuurtoring.jpg",
+     "credit": "Ossewa",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-05-15",
+     "description": "Umhlanga Rocks-vuurtoring"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Umhlanga Rocks Lighthouse",
+     "url": "https://en.wikipedia.org/wiki/Umhlanga_Rocks_Lighthouse",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The uMhlanga Rocks Lighthouse was completed in 1954 and stands on the beach in uMhlanga, KwaZulu-Natal. It is unmanned and active. The round concrete tower is white below and red above. The lighthouse is 21 m high and has a focal plane of 25 m above the high water mark.\nThe tower has a 600,000 CD electric light, which is mounted on a rotating system and can be seen 24 nautical miles away, as well as a fixed red light. The red light enables ships outside Durban Harbor to monitor their position. If the red light can be seen, the ship is too close to shore.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Umhlanga Rocks-vuurtoring",
+     "url": "https://af.wikipedia.org/wiki/Umhlanga_Rocks-vuurtoring",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Umhlanga Rocks-vuurtoring is in 1954 voltooi en staan op die strand by Umhlanga. Dit is onbeman en aktief. Die ronde betontoring is wit onder en rooi bo. Die vuurtoring is 21 m hoog en het 'n fokale vlak van 25 m bo die hoogwatermerk. \nDie toring het 'n elektriese lig van 600 000 CD, wat op 'n roterende stelsel gemonteer is en wat 24 seemyl ver gesien kan word, asook 'n vaste rooi lig. Die rooi lig stel skepe buite die Durbanhawe in staat om hul posisie te monitor. As die rooi lig gesien kan word, is die skip te naby aan die kus.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q56477159",
+   "spec_id": "Q56477159",
+   "name": "Statue of Mahatma Gandhi, Pietermaritzburg",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 30.37836,
+    "lat": -29.60202
+   },
+   "atlas": {
+    "card_text": "Mahatma Gandhi is a bronze statue of Mahatma Gandhi in Church Street, Pietermaritzburg, depicting the Indian independence campaigner and nonviolent pacifist as a young man.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q56477159",
+    "url": "https://www.wikidata.org/wiki/Q56477159",
+    "labels": {
+     "en": "Statue of Mahatma Gandhi"
+    },
+    "description": "statue in Pietermaritzburg, South Africa",
+    "instance_of": [
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -29.60202,
+     "lng": 30.378363
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "bronze"
+    ],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1993",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pietermaritzburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Estatua de Mahatma Gandhi.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Estatua_de_Mahatma_Gandhi.jpg/960px-Estatua_de_Mahatma_Gandhi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Estatua_de_Mahatma_Gandhi.jpg",
+     "credit": "Vanbasten 23",
+     "licence": "CC BY-SA 3.0",
+     "date": "2018-07-30",
+     "description": "Estatua de Mahatma Gandhi"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statue of Mahatma Gandhi, Pietermaritzburg",
+     "url": "https://en.wikipedia.org/wiki/Statue_of_Mahatma_Gandhi%2C_Pietermaritzburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mahatma Gandhi is a bronze statue of Mahatma Gandhi in  Church Street, Pietermaritzburg, depicting the Indian independence campaigner and nonviolent pacifist as a young man.\nThe statue was unveiled in 1993 by Archbishop Desmond Tutu, marking the centenary since Gandhi was thrown from a train at Pietermaritzburg railway station.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q13035665",
+   "spec_id": "Q13035665",
+   "name": "Old Fort (Durban)",
+   "name_af": "Old Fort, Durban",
+   "type": "fort",
+   "loc": {
+    "lng": 31.02611,
+    "lat": -29.85083
+   },
+   "atlas": {
+    "card_text": "The Old Fort is a fort built in Durban, South Africa by Captain Thomas Charlton Smith's troops in 1842 as part of a visibility campaign by the British Empire to prevent Boers from establishing a republic in Natal. The facility was equipped with an arsenal and barracks in 1858, and troops were stationed there until the end of the century.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035665",
+    "url": "https://www.wikidata.org/wiki/Q13035665",
+    "labels": {
+     "af": "Old Fort, Durban",
+     "en": "Old Fort"
+    },
+    "description": "fort in Durban, South Africa",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -29.85083,
+     "lng": 31.02611
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1936-04-17"
+     }
+    ],
+    "located_in": [
+     "eThekwini Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Old Fort, Durban, IXVII 9 2 407 0028.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Old_Fort%2C_Durban%2C_IXVII_9_2_407_0028.jpg/960px-Old_Fort%2C_Durban%2C_IXVII_9_2_407_0028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Fort,_Durban,_IXVII_9_2_407_0028.jpg",
+     "credit": "Mariannebritsstrodl",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-23 13:50:06",
+     "description": "Old Fort, Durban"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Fort (Durban)",
+     "url": "https://en.wikipedia.org/wiki/Old_Fort_%28Durban%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Old Fort is a fort built in Durban, South Africa by Captain Thomas Charlton Smith's troops in 1842 as part of a visibility campaign by the British Empire to prevent Boers from establishing a republic in Natal. The facility was equipped with an arsenal and barracks in 1858, and troops were stationed there until the end of the century.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Old Fort, Durban",
+     "url": "https://af.wikipedia.org/wiki/Old_Fort%2C_Durban",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Old Fort is 'n fort in Durban wat in 1842 deur kaptein Thomas Smith se troepe opgerig is as deel van 'n sigbaarheidsveldtog deur die Britte wat wou keer dat die Nederlandse boere 'n republiek in Natal stig. Die fasiliteite is in 1858 uitgebrei om 'n arsenaal en 'n barakke in te sluit, en troepe het die fort beset tot en met die einde van daardie eeu.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5317263",
+   "spec_id": "Q5317263",
+   "name": "Dutch Corps Monument",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 29.9532,
+    "lat": -28.4066
+   },
+   "atlas": {
+    "card_text": "The Dutch Corps Monument is a provincial heritage site in Kliprivier in the KwaZulu-Natal, South Africa. It was designed by Gerard Moerdijk. The monument was vandalised in 2014.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5317263",
+    "url": "https://www.wikidata.org/wiki/Q5317263",
+    "labels": {
+     "en": "Dutch Corps Monument"
+    },
+    "description": null,
+    "instance_of": [
+     "memorial"
+    ],
+    "coordinates": {
+     "lat": -28.4066,
+     "lng": 29.9532
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "stone"
+    ],
+    "architectural_style": [],
+    "creator": [
+     "Gerard Moerdijk"
+    ],
+    "architect": [],
+    "commemorates": [
+     "Battle of Elandslaagte"
+    ],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Kliprivier"
+    ],
+    "picture_for_reference_only": {
+     "file": "Hollanderkorps Memorial at Elandslaagte.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Hollanderkorps_Memorial_at_Elandslaagte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Hollanderkorps_Memorial_at_Elandslaagte.jpg",
+     "credit": "David Biggins",
+     "licence": "Attribution",
+     "date": "2014-10-21",
+     "description": "Hollanderkorps Memorial at Elandslaagte before its destruction. Design by Gerard Moerdijk."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Dutch Corps Monument",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Corps_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Dutch Corps Monument is a provincial heritage site in Kliprivier in the KwaZulu-Natal, South Africa. It was designed by Gerard Moerdijk. The monument was vandalised in 2014.\nIn 1982, it was described in the Government Gazette as\n\nThis memorial, which was designed by G. Moerdyk of Pretoria, was built by the firm Barker and Nel of Volksrust and was erected by the citizens of The Netherlands in memory of members of the Dutch Corps who died during the battle of Elandslaagte on 21 October 1899.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q19623483",
+   "spec_id": "Q19623483",
+   "name": "Fort Nottingham",
+   "name_af": null,
+   "type": "fort",
+   "loc": {
+    "lng": 29.90614,
+    "lat": -29.41779
+   },
+   "atlas": {
+    "card_text": "Fort Nottingham is a fort in the KwaZulu-Natal Midlands of South Africa, established in 1856. The garrison was originally developed as a post to protect British settlers in the foothills of the Drakensberg Mountains from livestock theft by the local San people.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q19623483",
+    "url": "https://www.wikidata.org/wiki/Q19623483",
+    "labels": {
+     "af": "Fort Nottingham",
+     "en": "Fort Nottingham"
+    },
+    "description": "fort in the Kwa-Zulu Natal Midlands, South Africa",
+    "instance_of": [
+     "fort"
+    ],
+    "coordinates": {
+     "lat": -29.417788,
+     "lng": 29.906136
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Fort Nottingham",
+     "url": "https://en.wikipedia.org/wiki/Fort_Nottingham",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Nottingham is a fort in the KwaZulu-Natal Midlands of South Africa, established in 1856. The garrison was originally developed as a post to protect British settlers in the foothills of the Drakensberg Mountains from livestock theft by the local San people.\nThe first recorded white hunter / traders arrived at the Bay at Port Natal in 1824. 20 years later, an English settler elite had formed in Durban  Natal had been annexed by the British in 1843. Most of the Boers in the Natal Midlands had sold all their farms or terminated their leases and moved north to avoid British rule in the Crown Colony of Natal. Land grants had been offered to English migrants to form an agricultural population. These new settlers loyalty to the British Empire assisted with propping up the colonial state.\nLivestock raiding and restitution activities have often shaped relations at the colonial frontier, and the midlands was no exception. Lieutenant-Governor, Col. H Cooper, requested in 1856 that a military outpost be established in the Midlands to protect these British migrants. The 45th Regiment erected a small fort and a cottage for the sergeant-major of the garrison. Soldiers pursued cattle thieves, recaptured livestock and took punitive actions. A small village was established and a buffer zone of 13,000 acres was demarcated between the Drakensberg and the Natal Midlands.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Fort Nottingham",
+     "url": "https://af.wikipedia.org/wiki/Fort_Nottingham",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fort Nottingham is 'n uitgediende fort in die KwaZulu-Natal Middeland in Suid-Afrika. Die fort is vernoem na die Nottinghamshire Regiment, 45ste Sherwood Foresters, wat die fort in 1856 gestig het. Die fort is oorspronklik ontwikkel as 'n voorsieningspos om Britse setlaars aan die voetheuwels van die Drakensberge te beskerm teen veediefstal deur die plaaslike Sanbevolking. Die nabygeleë dorpie Nottingham Road is na die fort vernoem.\nTeen 1848 het meeste van die Boere in die Middeland van Natal al hulle plase verkoop of die huur daarvan opgesê en noord getrek om Britse heerskappy in die Kroonkolonie van Natal te vermy. Britse setlaars, meestal uit Skotland het hulle op die plase gevestig. Die nuwe setlaars het spoedig dieselfde probleme as die boere ondervind – gereelde strooptogte deur die San wat Natal deur die Drakensberge binnegekom het. Sedert daar begin is om rekord te hou, is daar tussen 1845 en 1872 2 287 stuks beeste en 400 perde deur die San gesteel. Setlaarboere het gedreig om hulle plase te verlaat wat daartoe gelei het dat die waarnemende Lt-Goewerneur, kol. H Cooper, in 1856 versoek het dat 'n militêre buitepos in die Middelande opgerig word. Die 45ste Regiment het 'n klein fort en 'n kothuis vir die bevelvoerende sersant van die garnisoen opgerig. Dié het uit ses manskappe van die Cape Mounted Riflemen onder bevel van sersant John Quick gestaan. 'n Klein dorpie is aangelê en 'n buffersone van 13 000 akker tussen die Drakensberge en die Natal Middeland afgebaken.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2487774",
+   "spec_id": "Q2487774",
+   "name": "Groot Constantia",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 18.41889,
+    "lat": -34.03111
+   },
+   "atlas": {
+    "card_text": "Groot Constantia is the oldest wine estate in South Africa and provincial heritage site in the suburb of Constantia in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2487774",
+    "url": "https://www.wikidata.org/wiki/Q2487774",
+    "labels": {
+     "af": "Groot Constantia",
+     "en": "Groot Constantia"
+    },
+    "description": "wine estate in Cape Town, South Africa",
+    "instance_of": [
+     "estate",
+     "winery"
+    ],
+    "coordinates": {
+     "lat": -34.03111111,
+     "lng": 18.41888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "GrootConstantiaHomestead.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/GrootConstantiaHomestead.jpg/960px-GrootConstantiaHomestead.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:GrootConstantiaHomestead.jpg",
+     "credit": "Martinvl",
+     "licence": "CC BY-SA 4.0",
+     "date": "2015-10-28 10:25:22",
+     "description": "The main house of the Groot Constantia vineyard near Town. In 1685 Simon van der Stel, then governor of the Cape received a 763 hecare grant of land and built the main dwelling in the Cape Dutch architectural style. The house was burnt down in 1925 but was subsequently restored."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Groot Constantia",
+     "url": "https://en.wikipedia.org/wiki/Groot_Constantia",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groot Constantia is the oldest wine estate in South Africa and provincial heritage site in the suburb of Constantia in Cape Town, South Africa.\n\"Groot\" in Dutch and Afrikaans translates as \"great\" (as in large) in English.",
+     "sections": {
+      "History": "In 1685, during an annual visit to the Cape, Hendrik Adriaan van Rheede tot Drakenstein granted the grounds of Groot Constantia to Simon van der Stel the VOC Governor of the Cape of Good Hope.\nVan der Stel built the house and used the land to produce wine as well as other fruit and vegetables, and for cattle farming. Following Van der Stel's death in 1712 the estate was broken up and sold in three parts: Groot Constantia; Klein Constantia; and Bergvliet.\nIn 1779 the portion of the estate including Van der Stel's Cape Dutch-style manor house was sold to the Cloete family, who planted extensive vineyards and extended and improved the mansion by commissioning the architect Louis Michel Thibault. The wine cellar was added by Cloete in 1791. The house remained in the possession of the Cloete family until 1885, during which period the estate became famous for its production of Constantia dessert wine.\nIn 1885 Groot Constantia was purchased by the government of the Cape of Good Hope and was used as an experimental wine and agricultural estate. Following a disastrous fire in 1925 the house was extensively restored.\n\nIn the year 1925 the manor house completely burnt down. Funds were raised to reconstruct it to its original Cape Dutch splendour.\nIn 1969 the manor house became part of the South African Cultural History Museum, and in 1993 the estate passed into the ownership of the Groot Constantia Trust. The exhibition in the house is managed by Iziko South African Museum, and is particularly focused on rural slavery and the life of slaves during the early Cape colonial period.\nToday, other estates have joined Groot Constantia to form the scenic Constantia wine route. These estates include Klein Constantia, Buitenverwachting, Constantia Uitsig, Steenberg, Constantia Glen, Eagles Nest and High Constantia."
+     }
+    },
+    "af": {
+     "title": "Groot Constantia",
+     "url": "https://af.wikipedia.org/wiki/Groot_Constantia",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groot Constantia is 'n wynlandgoed in die Constantiavallei in Kaapstad, Suid-Afrika. Dit is een van die bes bewaarde voorbeelde van die Kaaps-Hollandse boustyl en is 'n hoogsaangeskrewe wynmakery.\nDie landgoed dateer uit 1685 toe grond aan Simon van der Stel, kommandeur van die Kaap, toegeken is vir 'n plaas wat hy Constantia gedoop het. Nadat hy in 1712 oorlede is, is die plaas verdeel en is 'n kleiner plaas om die plaashuis en buitegeboue geskep. Die nuwe landgoed is in 1716 deur kapt. Olof Bergh gekoop wat dit aan sy vrou, Anna de Koningh, nagelaat het. Ná haar afsterwe het die eienaarskap oorgegaan na Carl George Wieser, Wieser se stiefseun Jacobus van der Spuij, en Jan Serrurier, die eienaar van die naburige plaas Alphen. Serrurier is egter gedwing om die plaas ná net 12 maande in 1778 aan Hendrik Cloete te verkoop, oënskynlik ná haelskade en 'n misoes.\nDie landgoed het vyf geslagte die eiendom van die Cloetes gebly totdat dit in 1885 vir £5 275 op 'n openbare veiling aan die Kaapse regering verkoop is. Die Cloetes was verantwoordelik vir die verfraaiing van die landgoed en het die gehalte van die wyn verbeter en het veral bygedra dat die Constantia-dessertwyn internasionale bekendheid verwerf. Die wyn het gesog geword by koningshuise van Europa en is deur bekende figure soos Jane Austen, Charles Baudelaire, Napoleon en Koning Louis Philippe van Frankryk genuttig. Die doel van die latere aanskaffing van die landgoed deur die Kaapse regering was dat die landgoed as 'n mod",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q615709",
+   "spec_id": "Q615709",
+   "name": "Huguenot Monument",
+   "name_af": "Hugenotemonument",
+   "type": "monument",
+   "loc": {
+    "lng": 19.12346,
+    "lat": -33.9149
+   },
+   "atlas": {
+    "card_text": "The Huguenot Monument in Franschhoek, Western Cape, South Africa, is dedicated to the cultural influences that Huguenots have brought to the Cape Colony after their immigration during the 17th and 18th centuries. These French and Belgian Protestants were fleeing violent religious persecution, especially in Roman Catholic France.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q615709",
+    "url": "https://www.wikidata.org/wiki/Q615709",
+    "labels": {
+     "af": "Hugenotemonument",
+     "en": "Huguenot Monument"
+    },
+    "description": "Monument to the Huguenots in Franschhoek, South Africa",
+    "instance_of": [
+     "memorial",
+     "monument"
+    ],
+    "coordinates": {
+     "lat": -33.9149,
+     "lng": 19.123458
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [
+     "Huguenots"
+    ],
+    "inception": "1945",
+    "opened": "1948-04-17",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Franschhoek"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Huguenot Monument",
+     "url": "https://en.wikipedia.org/wiki/Huguenot_Monument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Huguenot Monument in Franschhoek, Western Cape, South Africa, is dedicated to the cultural influences that Huguenots have brought to the Cape Colony (and ultimately the whole of South Africa) after their immigration during the 17th and 18th centuries. These French and Belgian Protestants were fleeing violent religious persecution, especially in Roman Catholic France.\nThe monument was designed by J.C. Jongens, completed in 1945, and inaugurated by Dr. A.J. van der Merwe on 17 April 1948.\nThe three high arches symbolize the Holy Trinity: the Father, Son and Holy Spirit. On top of the arches is the sun of righteousness and above that, the Huguenot cross of their Christian faith.\nThe central female figure, created by Coert Steynberg, personifies religious freedom, holding a bible in one hand and a broken chain in the other. She is casting off her cloak of oppression. Her position on top of the globe shows her spiritual freedom and parallels some representations of the Virgin Mary in Roman Catholic iconography, which depict her with one foot resting on the globe. The fleur-de-lis on the woman's robe represents noble spirit and character; it also was long the chief symbol of the French monarchy, still in power at the time of the Huguenot exodus.\nThe southern tip of the globe shows symbols relating to the Huguenots: the Bible, for their faith; a harp, for their art and culture; a sheaf of corn and a grape vine, representing agriculture and viticulture; and a silk and cloth weave",
+     "sections": {}
+    },
+    "af": {
+     "title": "Hugenotemonument",
+     "url": "https://af.wikipedia.org/wiki/Hugenotemonument",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Hugenotemonument by Franschhoek, in die Wes-Kaap, gedenk die koms van die Hugenote as vlugtelinge vanuit Frankryk na die Kaap van Goeie Hoop tydens die 17de en 18de eeue.\nDie monument is ontwerp deur J.C. Jongens en bouwerk is in 1945 afgehandel. Die inwyding is op 17 April 1948 deur dr A.J. van der Merwe gelei.\nDie drie hoë lugboë simboliseer die drie-eenheid van God die Vader, die Seun en die Heilige Gees. Bo op die lugboë is die son van geregtigheid en daarbo die kruis van hulle Christelike geloof.\nDie sentrale vroulike figuur, geskep deur Coert Steynberg, verpersoonlik die vryheid van geloof met 'n Bybel in haar een hand en 'n gebreekte ketting in die ander. Sy gooi die mantel van onderdrukking af en haar posisie bo-op die aardbol verwys na haar geestelike vryheid. Die fleur-de-lis op haar mantel verteenwoordig 'n adel karakter en gees.\nAs model vir die vroulike figuur het Steynberg Lena Burger (later getroud met Pieter de Vos) gebruik.\nDie mees suidelike punt van die aardbol toon die simbole van hulle geloof (die Bybel), kuns en kultuur (die harp), die land- en wynbou (die koringgerf en druiwestok) en nywerheid (die spinwiel).\nDie waterpoel met die weerkaatsing van die monument verwys na die onversteurde rus van gemoed en gees nadat die Hugenote soveel konflik en strewe moes deurmaak.\nDie Hugenote-museum herdenk die geskiedenis van die Franse Hugenote wat hul in die Kaap, veral in die Franschhoekvallei, gevestig het.  In die uitstalling is ook voorbeelde van verskeie",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q20981990",
+   "spec_id": "Q20981990",
+   "name": "Statue of Jan Hendrik Hofmeyr",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 18.42139,
+    "lat": -33.92514
+   },
+   "atlas": {
+    "card_text": "The statue of Jan Hendrik Hofmeyr in Church Square, Cape Town, is a sculpture of the South African journalist and politician Jan Hendrik Hofmeyr, affectionately known as \"Onze Jan\". The statue was sculptured by Anton van Wouw.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q20981990",
+    "url": "https://www.wikidata.org/wiki/Q20981990",
+    "labels": {
+     "en": "Statue of Jan Hendrik Hofmeyr"
+    },
+    "description": "sculpture of the South African journalist and politician Jan Hendrik Hofmeyr",
+    "instance_of": [
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -33.92514,
+     "lng": 18.42139
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [
+     "Anton van Wouw"
+    ],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1920",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Hendrik Hofmeyr.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Hendrik_Hofmeyr.JPG/960px-Hendrik_Hofmeyr.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hendrik_Hofmeyr.JPG",
+     "credit": "Ctac",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-07-21",
+     "description": "Statue of Jan Hendrik Hofmeyr"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statue of Jan Hendrik Hofmeyr",
+     "url": "https://en.wikipedia.org/wiki/Statue_of_Jan_Hendrik_Hofmeyr",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The statue of Jan Hendrik Hofmeyr in Church Square, Cape Town, is a sculpture of the South African journalist and politician Jan Hendrik Hofmeyr, affectionately known as \"Onze Jan\" (Our Jan). The statue was sculptured by Anton van Wouw. \nIn April 2015 it was wrongly reported that the statue had been vandalised as part of a wider campaign against statues of colonial-era figures in South Africa. The statue's pedestal was covered with white material bearing the words \"A black woman raised me\". It was later clarified that the statue had been part of an art initiative, supported by the Open City Arts Initiative, by the visual artist Kenan Petersen and illustrator Pola Maneli that happened to have coincided with the student lead protest movement targeting statues elsewhere. \n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6860227",
+   "spec_id": "Q6860227",
+   "name": "Milnerton Lighthouse",
+   "name_af": "Milnerton-vuurtoring",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 18.48848,
+    "lat": -33.88152
+   },
+   "atlas": {
+    "card_text": "The Milnerton Lighthouse, commissioned on 1960-03-10, is located on Table Bay shore in Milnerton, South Africa. Its red sector covers Robben Island.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6860227",
+    "url": "https://www.wikidata.org/wiki/Q6860227",
+    "labels": {
+     "en": "Milnerton Lighthouse",
+     "af": "Milnertonvuurtoring"
+    },
+    "description": "lighthouse in South Africa",
+    "instance_of": [
+     "lighthouse"
+    ],
+    "coordinates": {
+     "lat": -33.88151944,
+     "lng": 18.48847778
+    },
+    "height": [
+     {
+      "amount": "21",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Milnerton"
+    ],
+    "picture_for_reference_only": {
+     "file": "Milnerton Lighthouse.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Milnerton_Lighthouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Milnerton_Lighthouse.jpg",
+     "credit": "Roché Petersen",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-05-26 11:02:42",
+     "description": "Location of the camp site of the survivors of the Nieuwe Haerlem"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Milnerton Lighthouse",
+     "url": "https://en.wikipedia.org/wiki/Milnerton_Lighthouse",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Milnerton Lighthouse, commissioned on 1960-03-10, is located on Table Bay shore in Milnerton, South Africa. Its red sector covers Robben Island.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Milnerton-vuurtoring",
+     "url": "https://af.wikipedia.org/wiki/Milnerton-vuurtoring",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Milnerton-vuurtoring is 'n vuurtoring aan die Atlantiese Oseaan op die noordoostelike punt van Tafelbaai in die Kaapstadse voorstad Milnerton.\nDie 21 meter hoë silindriese betontoring is wit geverf. Dit is op 10 Maart 1960 in gebruik geneem. Die kort stukkie kus tussen Groenpunt en Milnerton het meer skepe geëis as enige ander deel van Suid-Afrika se kuslyn: meer as 150 skepe het hier vergaan.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1994692",
+   "spec_id": "Q1994692",
+   "name": "Nobel Square",
+   "name_af": "Nobelplein",
+   "type": "monument",
+   "loc": {
+    "lng": 18.41972,
+    "lat": -33.90658
+   },
+   "atlas": {
+    "card_text": "Nobel Square is a public square in the Victoria & Alfred Waterfront neighborhood of Cape Town, South Africa. It opened in December 2005 and includes sculptures of the country's four Nobel Peace Prize winners, Albert Lutuli, Desmond Tutu, F. W. de Klerk, and Nelson Mandela. The square was the brainchild of Ebrahim Rasool, Premier of Western Cape from 2004 to 2008, and his predecessor Marthinus van Schalkwyk. Supported by the government of the Western Cape, the project was launched after consultations with Lutuli's family and the still-living Prize winners, who attended the unveiling with Lutuli's daughter and the Norwegian Ambassador to South Africa. The statues, slightly taller than the four people depicted, are arranged in a semicircle with their backs to Table Mountain. Quotes of each figure are inscribed on the ground in front of them. A fifth sculpture, entitled \"Peace and Democracy,",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1994692",
+    "url": "https://www.wikidata.org/wiki/Q1994692",
+    "labels": {
+     "af": "Nobelplein",
+     "en": "Nobel Square"
+    },
+    "description": "public square in Cape Town, South Africa",
+    "instance_of": [
+     "statue",
+     "square"
+    ],
+    "coordinates": {
+     "lat": -33.90658333,
+     "lng": 18.41972222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [
+     "Claudette Schreuders",
+     "Noria Mabasa"
+    ],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nobel Square",
+     "url": "https://en.wikipedia.org/wiki/Nobel_Square",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Nobel Square is a public square in the Victoria & Alfred Waterfront neighborhood of Cape Town, South Africa. It opened in December 2005 and includes sculptures of the country's four Nobel Peace Prize winners, Albert Lutuli, Desmond Tutu, F. W. de Klerk, and Nelson Mandela. The square was the brainchild of Ebrahim Rasool, Premier of Western Cape from 2004 to 2008, and his predecessor Marthinus van Schalkwyk. Supported by the government of the Western Cape, the project was launched after consultations with Lutuli's family and the still-living Prize winners, who attended the unveiling with Lutuli's daughter and the Norwegian Ambassador to South Africa. The statues, slightly taller than the four people depicted, are arranged in a semicircle with their backs to Table Mountain. Quotes of each figure are inscribed on the ground in front of them. A fifth sculpture, entitled \"Peace and Democracy,\" represents the role of women and children in the anti-apartheid movement. All four sculptures are bronze and stand on a 386-m2 granite surface. A competition invited ten artists from around South Africa to submit proposals, with Claudette Schreuders's entry inspiring the four sculptures of Nobel winners and Noria Mabasa's idea selected for \"Peace and Democracy.\"\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Nobelplein",
+     "url": "https://af.wikipedia.org/wiki/Nobelplein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Nobelplein is in die Victoria & Alfred Waterfront in Kaapstad. Op die plein staan die standbeelde van die vier Suid-Afrikaners wat wenners was van Nobelpryse vir die vrede, naamlik Albert Luthuli, Desmond Tutu, F.W. de Klerk en Nelson Mandela.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q60764452",
+   "spec_id": "Q60764452",
+   "name": "Rondebosch Fountain",
+   "name_af": "Rondebosch Fontein",
+   "type": "monument",
+   "loc": {
+    "lng": 18.47008,
+    "lat": -33.96144
+   },
+   "atlas": {
+    "card_text": "Rondebosch Fountain is an ornamental Victorian drinking trough for horses, standing on a traffic island on the intersection between Belmont Road and Main Road in the centre of Rondebosch in Cape Town, South Africa. It was declared a National Monument on 10 April 1964.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q60764452",
+    "url": "https://www.wikidata.org/wiki/Q60764452",
+    "labels": {
+     "en": "Rondebosch Fountain",
+     "af": "Rondebosch Fontein"
+    },
+    "description": "historic site in Cape Town, South Africa",
+    "instance_of": [
+     "fountain"
+    ],
+    "coordinates": {
+     "lat": -33.961444444444446,
+     "lng": 18.47008333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1891",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Rondebosch Fountain, Main Road, Rondebosch, Cape Town 2.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Rondebosch_Fountain%2C_Main_Road%2C_Rondebosch%2C_Cape_Town_2.JPG/960px-Rondebosch_Fountain%2C_Main_Road%2C_Rondebosch%2C_Cape_Town_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rondebosch_Fountain,_Main_Road,_Rondebosch,_Cape_Town_2.JPG",
+     "credit": "Discott",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-06 13:17:05",
+     "description": "On a traffic island where Belmont Road meets the main road in the centre of Rondebosch stands one of the best-known landmarks in that suburb. It is known as “The Fountain”, but it is actually an ornamental trough for watering horses. It consists of a roun Type of site: Fountain . The\" Fountain ' a d"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rondebosch Fountain",
+     "url": "https://en.wikipedia.org/wiki/Rondebosch_Fountain",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rondebosch Fountain is an ornamental Victorian drinking trough for horses, standing on a traffic island on the intersection between Belmont Road and Main Road in the centre of Rondebosch in Cape Town, South Africa. It was declared a National Monument on 10 April 1964.\nOriginally known as the Moodie Fountain, the fountain was made of cast iron in 1891 and consisted of a circular drinking trough supported on horses' legs, with a central post topped with a hexagonal lantern. Four decorated brackets may have originally suspended cups for people to drink from the spouting water, while horses drank from the trough, and dogs from smaller basins at ground level.\nIt was cast by Walter Macfarlane & Co. at the Saracen Foundry in Glasgow, Scotland, and presented to the community by George Pigot Moodie in 1891. The lantern was not South Africa's first electric streetlight. It was first turned on on 25 April 1892, almost 10 years after streetlights in Kimberley were turned on. Initially powered by Moodie's private power plant until a municipal power plant on the Liesbeek River was completed.\nThe original cast iron fountain was destroyed in August 2015 when a speeding car smashed into it, and some of the pieces were stolen. The fountain was rebuilt in aluminium by local company Heritage Castings. The rebuilt fountain was installed on the 24 September 2020.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Rondebosch Fontein",
+     "url": "https://af.wikipedia.org/wiki/Rondebosch_Fontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rondebosch Fontein is 'n sierlike Victoriaanse drinkbak vir perde wat op 'n verkeerseiland op die kruising tussen Belmontweg en Hoofweg in die middel van Rondebosch in Kaapstad, Suid-Afrika staan. Dit is op 10 April 1964 tot 'n Nasionale Monument verklaar.\nOorspronklik bekend as die Moodie-fontein, is die fontein in 1891 van gietyster gemaak en het bestaan ​​uit 'n sirkelvormige drinkbak wat op perde se bene ondersteun is, met 'n sentrale paal met 'n seskantige lantern. Vier versierde hakies het moontlik oorspronklik koppies opgehang vir mense om uit die spuitwater te drink, terwyl perde uit die trog gedrink het, en honde uit kleiner komme op grondvlak.\nDit is gegiet deur Walter Macfarlane & Co. by die Saracen Foundry in Glasgow, Skotland, en in 1891 deur George Pigot Moodie aan die gemeenskap aangebied. Die lantern was Suid-Afrika se eerste elektriese straatlig en is die eerste keer op 25 April 1892 aangeskakel, aanvanklik aangedryf deur Moodie se private kragsentrale totdat 'n munisipale kragsentrale aan die Liesbeek voltooi is.\nDie oorspronklike gietysterfontein is in Augustus 2015 vernietig toe 'n spoedmotor daarin vasgery het, en van die stukke is gesteel. Die fontein is herbou in aluminium deur die plaaslike maatskappy Heritage Castings.  Die herboude fontein is op 24 September 2020 geïnstalleer.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q17006916",
+   "spec_id": "Q17006916",
+   "name": "Statue of Cecil Rhodes, Company's Garden",
+   "name_af": null,
+   "type": "monument",
+   "loc": {
+    "lng": 18.41722,
+    "lat": -33.9325
+   },
+   "atlas": {
+    "card_text": "The Cecil John Rhodes Statue is a monument erected at Company's Garden in Cape Town. The statue was erected in 1908. It features a full body replica of Cecil Rhodes wearing a three-piece suit, standing with his left hand raised and pointing north. It has been compared to the Jan van Riebeeck statue, which faces south and asserts a different sense of occupation. Despite its size, the present location of the monument in the Company's Garden makes it less significant in comparison to that of Jan Smuts at Adderley Street, Cape Town, a location that had been considered for the placement of the Rhodes statue.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q17006916",
+    "url": "https://www.wikidata.org/wiki/Q17006916",
+    "labels": {
+     "en": "statue of Cecil Rhodes"
+    },
+    "description": "monument in Company's Garden, Cape Town, South Africa",
+    "instance_of": [
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -33.9325,
+     "lng": 18.417222222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [
+     "Herbert Baker"
+    ],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1908",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cecil John Rhodes Statue Companys Garden CT.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Cecil_John_Rhodes_Statue_Companys_Garden_CT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Cecil_John_Rhodes_Statue_Companys_Garden_CT.jpg",
+     "credit": "KNewman1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2011-10-26 10:41:14",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/018/0149."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statue of Cecil Rhodes, Company's Garden",
+     "url": "https://en.wikipedia.org/wiki/Statue_of_Cecil_Rhodes%2C_Company%27s_Garden",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cecil John Rhodes Statue is a monument erected at Company's Garden in Cape Town. The statue was erected in 1908. It features a full body replica of Cecil Rhodes wearing a three-piece suit, standing with his left hand raised and pointing north.  It has been compared to the Jan van Riebeeck statue, which faces south and asserts a different sense of occupation.  Despite its size, the present location of the monument in the Company's Garden makes it less significant in comparison to that of Jan Smuts at Adderley Street, Cape Town, a location that had been considered for the placement of the Rhodes statue.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5244833",
+   "spec_id": "Q5244833",
+   "name": "De Waal Park",
+   "name_af": "De Waalpark",
+   "type": "heritage",
+   "loc": {
+    "lng": 18.41248,
+    "lat": -33.93666
+   },
+   "atlas": {
+    "card_text": "De Waal Park is a public park and heritage site in the Oranjezicht suburb of Cape Town. The park,\nwhich contains over 120 species of trees, is popular with dog walkers.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5244833",
+    "url": "https://www.wikidata.org/wiki/Q5244833",
+    "labels": {
+     "en": "De Waal Park",
+     "af": "De Waalpark"
+    },
+    "description": "urban park in Cape Town",
+    "instance_of": [
+     "urban park"
+    ],
+    "coordinates": {
+     "lat": -33.936664,
+     "lng": 18.41248
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q1295040"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1895",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": "1968-03-22"
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "De Waal Park Bench.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/De_Waal_Park_Bench.jpg/960px-De_Waal_Park_Bench.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:De_Waal_Park_Bench.jpg",
+     "credit": "Magemu",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-11-09 07:39:55",
+     "description": "A bench in De Waal Park, Gardens, Cape Town, with trees in the background."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "De Waal Park",
+     "url": "https://en.wikipedia.org/wiki/De_Waal_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "De Waal Park is a public park and heritage site in the Oranjezicht suburb of Cape Town.  The park,\nwhich contains over 120 species of trees, is popular with dog walkers.\nThe park is roughly rectangular.  Molteno Dam borders the park to the south, with the other\nthree sides bordered by roads.\nThere are four tennis courts belonging to the Gardens Tennis Club in the South West corner.\nIn summer, the park hosts free outdoor concerts on Sunday afternoons.",
+     "sections": {
+      "History": "De Waal Park was Cape Town's first and largest public park, after the Company's Gardens, when it was opened in 1895.\n\nIn 1877 the City Council of Cape Town purchased land from the Van Breda family who owned the farm Oranjezigt.  They divided the land into three parts, first building the two smaller reservoirs below Camp Street and then building the Molteno Reservoir below Belvedere Road which also provided the city with electricity. The land in between formed a natural park.\nDavid Christiaan de Waal, who was the city councillor at the time and also a member of the Legislative Council of the Cape Colony, decided to develop the park. At his instigation thousands of trees were planted in Cape Town and especially in the park.  As Mayor of Cape Town, 1889–1890, he developed the park further and it was opened to the public officially in 1895.\nAt one stage it was called Jubilee Park but it soon reverted to the name it bears today.\nTwo gates with brick piers and wrought-iron arches in Art Nouveau style at the lower corners and a wall along Camp Street were built in 1899 and the wall was extended up Upper Orange Street in 1900.  Molteno Road was extended down to meet Camp Street at about this time and it was decided to fence off the park on that side by planting a hedge of Kei apple.\nThe bandstand was built in 1904/5 for the Cape Town Exhibition which was held in Green Point and moved to the park after the exhibition was over.  It was used for public performances for some years.\nThe Victorian fountain in De Waal Park is a natural artesian well and feeds the Lower Reservoir No. 2 in Oranjezicht.\nOn 22 March 1968 the park was proclaimed a National Monument to be maintained in perpetuity as public gardens and it is now listed as a Provincial Heritage Site."
+     }
+    },
+    "af": {
+     "title": "De Waalpark",
+     "url": "https://af.wikipedia.org/wiki/De_Waalpark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die De Waalpark is ‘n openbare terrein naby die middestad van Kaapstad.\nHierdie park in Oranjezicht lê suid van Kampstraat, oos van Moltenostraat, wes van Bo-Oranjestraat en noord van Belvederestraat. In die suide van die park is tennisbane en die Moltenodam. Konserte word hier gehou en dit word ook as kinderspeelterrein benut.\nDit is in 1895 uitgelê en dra die naam van David Christiaan de Waal (* Langverwacht, Kuilsrivier, 25 November 1845 - † Kaapstad, 22 September 1909), ‘n boer, sakeman en politikus in die Kaapkolonie. Hy was van 1889 tot 1890 die burgemeester van Kaapstad.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q24233841",
+   "spec_id": "Q24233841",
+   "name": "Foreshore Freeway Bridge",
+   "name_af": null,
+   "type": "bridge",
+   "loc": {
+    "lng": 18.42181,
+    "lat": -33.91477
+   },
+   "atlas": {
+    "card_text": "The Foreshore Freeway Bridge, also known as Cape Town's Unfinished Bridge, is an incomplete section of what was intended to be the Eastern Boulevard Highway. It is located in Cape Town CBD, the main economic hub of Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233841",
+    "url": "https://www.wikidata.org/wiki/Q24233841",
+    "labels": {
+     "en": "Foreshore Freeway Bridge"
+    },
+    "description": "bridge in South Africa",
+    "instance_of": [
+     "road bridge"
+    ],
+    "coordinates": {
+     "lat": -33.914772,
+     "lng": 18.421806
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Foreshore Freeway Bridge.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Foreshore_Freeway_Bridge.jpg/960px-Foreshore_Freeway_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Foreshore_Freeway_Bridge.jpg",
+     "credit": "Flickr user Paul Mannix",
+     "licence": "CC BY 2.0",
+     "date": "2007-06-15",
+     "description": "The uncompleted Foreshore Freeway Bridge in Cape Town circa 2007"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Foreshore Freeway Bridge",
+     "url": "https://en.wikipedia.org/wiki/Foreshore_Freeway_Bridge",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Foreshore Freeway Bridge, also known as Cape Town's Unfinished Bridge, is an incomplete section of what was intended to be the Eastern Boulevard Highway. It is located in Cape Town CBD, the main economic hub of Cape Town, South Africa. \nConceptualised and designed in the late 1960s, work began in the early 1970s with the freeway aimed at alleviating future traffic congestion in the city expected in the years to come. However, due to budget constraints in city expenditure at the time, the project never came to completion and has stood in its unfinished state since construction officially ended in 1977. The structure has become somewhat of a tourist attraction over the years and is also a popular movie and fashion shoot location.\nIn July 2026, the City of Cape Town announced it had formally decided to complete the bridge, and that progress had already been made in planning for such. The City said it would announce more details in September that same year, including some of its first designs which would be open for public comment.\nThe City's new proposal was released in October 2026. It involves completely redeveloping the site through new bridge links, a tunnel, the demolishment of the old Foreshore Freeway Bridge, extending CBD streets towards the harbor, as well as building a new promenade and parks. A construction date has not been set yet, and the new proposal will involve public consultation before being finalized.",
+     "sections": {
+      "History": "During the 1940s and 1950s the planners and engineers of Cape Town were wrapped up in discussions about proposed road infrastructure on the city's Foreshore and as various alternatives were debated, tensions between National, Provincial, the City government and the Foreshore Board surfaced. Solomon \"Solly\" Simon Morris was the City Engineer at the time who proposed relocating Eastern and Western Boulevards and including a ring highway to \"allow for circulation with as little disturbance as possible and a speedy entrance and exit\". In doing so, Morris was further instilling the popular post-War sentiment of a future associated with faster cars and bigger highways.\nConstruction on the project eventually got off the ground in the early 1970s but was brought to an abrupt halt in 1977 with no clear explanation given at the time. As a result, several urban legends have surfaced over the years. One is that the design team had made a calculation error resulting in the two ends failing to link up.\nAnother was that construction was halted due to a disgruntled shop owner who refused to sell his property that stood where the flyover would pass. However, the official explanation to date is that the city had run out of money with traffic numbers at the time not justifying its continuation and the project had to be abandoned.\nDuring the 2010 World Cup Soccer tournament hosted by South Africa, the world's largest (35 m (114.83 ft)) operational vuvuzela sponsored by Hyundai was mounted on the western side and meant to sound at the start of each game. The city council, however, decided not to use it as the jarring sound and volume level was a cause of concern.\nAt the 2012 launch of the Transport for Cape Town initiative, the Dean of the Faculty of Engineering and the Built Environment at the University of Cape Town, Professor Francis Petersen, announced a partnership between the City of Cape Town and the University to examine the future of the incomplete foreshore freeway.\nDuring a presentation in April 2014 at the Cape Town City Hall, approximately 600 students exhibited their ideas. Some of these included planting trees on the overpass, turning it into a roller coaster or skate park, creating a street arcade below and also possibly some sort of waterway.\nThen-Mayor of Cape Town Patricia de Lille, present at the exhibition said \"it was important to use Cape Town's designation as World Design Capital as an opportunity to think differently\". Once the exhibition closed UCT handed the students' projects over to the Transport for Cape Town committee for evaluation with a decision yet to be announced.\nIn 2015, the City of Cape Town started using the bridge's western top deck as a designated parking area.\nBy 2023, the bridge area was used as an unofficial encampment for the homeless.\nIn July 2026, the Cape Town Mayor Geordin Hill-Lewis announced that the City had formally decided to complete the bridge, and that progress had already been made in planning for such. He sa"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q114773673",
+   "spec_id": "Q114773673",
+   "name": "Statues of Bartolomeu Dias",
+   "name_af": "Bartolomeus Dias-standbeeld",
+   "type": "monument",
+   "loc": {
+    "lng": 18.42799,
+    "lat": -33.91752
+   },
+   "atlas": {
+    "card_text": "There are at least three statues of Bartolomeu Dias, the first European to sail around the southernmost tip of Africa. This exploration, in 1488, led to the discovery of a sea route from Europe to Asia.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q114773673",
+    "url": "https://www.wikidata.org/wiki/Q114773673",
+    "labels": {
+     "en": "Statue of Bartolomeu Dias",
+     "af": "Bartolomeus Dias-standbeeld"
+    },
+    "description": "statue in Cape Town, South Africa",
+    "instance_of": [
+     "statue"
+    ],
+    "coordinates": {
+     "lat": -33.917524,
+     "lng": 18.427993
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "bronze"
+    ],
+    "architectural_style": [],
+    "creator": [
+     "Salvador Barata Feyo"
+    ],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1952",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "At Cape Town (MP) 2018 076.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/At_Cape_Town_%28MP%29_2018_076.jpg/960px-At_Cape_Town_%28MP%29_2018_076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:At_Cape_Town_(MP)_2018_076.jpg",
+     "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-07-17 07:11:12",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Statues of Bartolomeu Dias",
+     "url": "https://en.wikipedia.org/wiki/Statues_of_Bartolomeu_Dias",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "There are at least three statues of Bartolomeu Dias, the first European to sail around the southernmost tip of Africa. This exploration, in 1488, led to the discovery of a sea route from Europe to Asia.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Bartolomeus Dias-standbeeld",
+     "url": "https://af.wikipedia.org/wiki/Bartolomeus_Dias-standbeeld",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Daar bestaan drie standbeelde wat Bartolomeus Dias huldig.\nDie standbeeld van Dias in Kaapstad staan op die kruising van die Heerengracht en Coen Steytler-boulevard. Op 12 Maart 1960 is hierdie beeld onthul op die grasperk voor die kunsgalery in die Kompanjiestuin. Later jare is hierdie brons beeld soos met die Maria van Riebeeck-standbeeld verskuif om naby die hawe-ingang, die Poort van Afrika, te staan.\nOm die 300-jarige vestiging aan die Kaap die Goeie Hoop te herdenk, het die Portugese regering besluit om hierdie beeld deur prof. Barata Feyo aan die volk van Suid-Afrika te skenk. Die voetstuk van graniet is deur die argitek Fernandes de Sá.\nOmdat daar geen afbeeldings van Dias uit sy lewe bestaan nie, is die gelaatstrekke denkbeeldig.  Sy houding straal dapperheid, energie en volharding uit en dit eerder as sy gesig moet tot die toeskouer spreek. Hy dra 'n wye seemansjas en dit lyk of hy van die brug van sy skip teen die stormende suidooster in oor die wye oseaan tuur. Met sy regterhand klem hy sy pet en in sy linkerhand hou hy die astrolabium vas.\nIn 'n nis in die Suid-Afrika Huis, wat die Suid-Afrikaanse Kommissariaat huisves, aan Trafalgar Square in Londen staan 'n standbeeld van Dias wat Coert Steynberg reeds voor die Tweede Wêreldoorlog gemaak het.  Langs die Poskantoorboom by die Dias-museum in Mosselbaai staan eweneens 'n beeld ter ere van die ontdekkingsreisiger.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5088529",
+   "spec_id": "Q5088529",
+   "name": "Chavonnes Battery",
+   "name_af": "Chavonnes-battery",
+   "type": "fort",
+   "loc": {
+    "lng": 18.42139,
+    "lat": -33.90722
+   },
+   "atlas": {
+    "card_text": "The Chavonnes Battery was a fortification protecting Cape Town, South Africa, built in the early 18th century. It is now a museum and function venue.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5088529",
+    "url": "https://www.wikidata.org/wiki/Q5088529",
+    "labels": {
+     "en": "Chavonnes Battery",
+     "af": "Chavonnes-battery"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "fortification",
+     "museum"
+    ],
+    "coordinates": {
+     "lat": -33.90722222,
+     "lng": 18.42138889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Chavonnes Battery, Cape Town 2018 33.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chavonnes_Battery%2C_Cape_Town_2018_33.jpg/960px-Chavonnes_Battery%2C_Cape_Town_2018_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Chavonnes_Battery,_Cape_Town_2018_33.jpg",
+     "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-07-17 07:52:17",
+     "description": "Chavonnes Battery, Cape Town"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Chavonnes Battery",
+     "url": "https://en.wikipedia.org/wiki/Chavonnes_Battery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Chavonnes Battery was a fortification protecting Cape Town, South Africa, built in the early 18th century. It is now a museum and function venue.",
+     "sections": {
+      "History": "The battery was one of the coastal fortifications of the Cape Peninsula linked to the Castle of Good Hope. It was built in 1714–1725 by the Dutch East India Company, and named after its originator, Maurits Pasques de Chavonnes, who was the governor of the Cape Colony.\n\nThe battery was built in a “U” shape with a stone wall built on a rocky outcrop on the Western flank at the waters edge. It had 16 mounted guns with an arc of fire of nearly 180 degrees. The battery also served as a prison and a quarantine and convalescent wing of the old Somerset Hospital.\nIt was used to protect the bay and town until 1861 when construction work started on the Alfred basin and some of the stone and rubble from the site was used to create a breakwater. Further damage occurred when coal bunkers and later a fish factory were built over the site."
+     }
+    },
+    "af": {
+     "title": "Chavonnes-battery",
+     "url": "https://af.wikipedia.org/wiki/Chavonnes-battery",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Chavonnes-battery was deel van die 18de eeuse kusverdedigingstelsel in Tafelbaai.",
+     "sections": {
+      "Geskiedenis": "Na Maurits Pasques de Chavonnes die bevel as goewerneur aan die Kaap oorneem, meld hy aan die Here XVII van die VOC dat die Kasteel die Goeie Hoop  nie genoeg beskerming aan die skepe in die baai en dus die Kaapse Vlek kan bied nie, omdat ‘n groot deel van die ankerplek in die baai buite die rykwydte van die kanonne val. Op 20 Februarie 1715 is die eerste steen van die Mauritius Battery gelê op die plek deur De Chavonnes aangewys. Die vesting is in April 1726 voltooi en in 1744 tot die Chavonnes-battery herdoop. Omdat dit amper op seevlak gebou is, kon sy 16 kanonne vlak oor die water heen skiet. Later is die gebou ook as ‘n gevangenis en ‘n afsonderinghospitaal gebruik. Met die ontwikkeling van die hawe in die 1860’s is hierdie fort platgestoot en het die bouval onder ‘n nywerheidsgebied beland. In die 1990’s is begin met die ontwikkeling van die V & A Waterfront waartydens  argeologiese ondersoek in 1999 op reste van  hierdie fort afgekom is. ‘n Militêre museum wat rondom die bouval ontwikkel is, is vroeg in die 21st eeu helaas gesluit."
+     }
+    }
+   }
+  }
+ ]
+}

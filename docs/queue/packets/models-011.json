@@ -1,0 +1,2808 @@
+{
+ "batch": "models-011",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q85740875",
+   "spec_id": "Q85740875",
+   "name": "All Saints Cathedral, Mbabane",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.089,
+    "lat": -26.196
+   },
+   "atlas": {
+    "card_text": "All Saints Cathedral is a religious building that is affiliated with the Anglican Church of South Africa and is located at Fiddes Street in the city of Mbabane the capital and largest city in Eswatini. It was extended in 1993.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q85740875",
+    "url": "https://www.wikidata.org/wiki/Q85740875",
+    "labels": {
+     "en": "All Saints Cathedral, Mbabane"
+    },
+    "description": "Church in Mbabane, Eswatini",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.196,
+     "lng": 31.089
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "All Saints Cathedral, Mbabane",
+     "url": "https://en.wikipedia.org/wiki/All_Saints_Cathedral%2C_Mbabane",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "All Saints Cathedral is a religious building that is affiliated with the Anglican Church of South Africa and is located at Fiddes Street in the city of Mbabane  the capital and largest city in Eswatini. It was extended in 1993.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q16895491",
+   "spec_id": "Q16895491",
+   "name": "St John's Cathedral, Mthatha",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.7889,
+    "lat": -31.5925
+   },
+   "atlas": {
+    "card_text": "\n\nSt John's Cathedral is the Anglican cathedral in Mthatha, South Africa. It is the seat of the Bishop of the Anglican Diocese of Mthatha.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q16895491",
+    "url": "https://www.wikidata.org/wiki/Q16895491",
+    "labels": {
+     "en": "St John's Cathedral, Mthatha"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "Anglican or Episcopal cathedral"
+    ],
+    "coordinates": {
+     "lat": -31.5925,
+     "lng": 28.7889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mthatha"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St John's Cathedral, Mthatha",
+     "url": "https://en.wikipedia.org/wiki/St_John%27s_Cathedral%2C_Mthatha",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St John's Cathedral (The Cathedral Church of St John the Evangelist) is the Anglican cathedral in Mthatha (King Sabata Dalindyebo Local Municipality), South Africa.  It is the seat of the Bishop of the Anglican Diocese of Mthatha.",
+     "sections": {
+      "History": "In 1897, at the behest of Bishop Bransby Key, a committee was struck, and resolved to find a site for a new cathedral. The diocese, then the Diocese of St John’s, had been the recipient of part of the Marriott Bequest, a large sum of money left to the Church of England by the wealthy Yorkshire mill owner Alfred Marriott for the \"propagation of the Gospel in Foreign Parts\".\nThe committee, which included local clergymen and church officers, and representatives from the several parishes within the diocese, resolved to hire the English ecclesiastic architect George Fellowes Prynne, known for building grand churches, to prepare the plans for a 400-seat church, for which £5,000 was budgeted. The committee also hired a Scotsman named George Home as Clerk of Works. Home arrived in the summer of 1899 but, as Prynne's plans had yet to be received, Home was put to work building the girls' school St Cuthbert's Mission in nearby Tsolo.\nIn 1900, the Bishop traveled to England and met with Prynne. He saw the plans for the church and reported that it was doubtful that they could be carried out. Prynne had designed an impressive cathedral, a cruciform with a 36' x 147' nave, divided into 7 bays, and a 30' x 67' chancel, with the north and south transepts accommodating 189 and 146 people respectively. In 1901, the plans for the eastern portion of the cathedral were received and it was found that they were of such an elaborate nature that construction of the eastern portion alone would cost £30,000. \nThe Marriott bequest was £1000, and it stipulated that construction had to begin before the close of 1901, so the committee resolved to build the western portion of the church, despite the fact that the working drawings for that portion had yet to be received. Home was instructed to proceed at his own discretion. On December 16th, 1901, the foundation was laid by Bishop Joseph W. Williams. \nWork proceeded on the western portion, still without plans. In 1902, Home's health failed, he had to leave the project and work was suspended. Bishop Williams traveled to England and pressured Prynne, who sent the plans for the west end. He also sent his invoice. He had quoted £900 and billed the diocese £1200. After the committee brought legal action, Prynne reduced the claim to his quote.\nIn 1904, the committee hired architect Leonard William Barnard, who redesigned the cathedral's western portion so that the total cost would be £7,000. William Maynard Shaw (1842-1918), an English Cowley Fathers lay brother then living at St. Cuthbert's, was the consulting architect who, with Barnard, supervised construction.\nThe committee worked to raise funds for the cathedral throughout the process. The Scottish Episcopal Church Bishop of Glasgow and Galloway Ean Campbell donated £1,100. This still left the building fund in debt to the amount of £1,200. As a result, only the nave was completed; that is now the cathedral of St John the Evangelist.\n\n\n== Notes =="
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28223209",
+   "spec_id": "Q28223209",
+   "name": "Holy Trinity Catholic Church, Braamfontein",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.0329,
+    "lat": -26.1924
+   },
+   "atlas": {
+    "card_text": "Holy Trinity Catholic Church is a Catholic parish church located in Braamfontein in north-central Johannesburg.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28223209",
+    "url": "https://www.wikidata.org/wiki/Q28223209",
+    "labels": {
+     "en": "Holy Trinity Catholic Church, Braamfontein"
+    },
+    "description": "church in Braamfontein, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.1924,
+     "lng": 28.0329
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1938-09-11",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Holy Trinity Catholic Church, Braamfontein",
+     "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Catholic_Church%2C_Braamfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Holy Trinity Catholic Church is a Catholic parish church located in Braamfontein in north-central Johannesburg.",
+     "sections": {
+      "History": "A mission was established in 1897 by Trappist monks from Mariannhill, Natal Colony, marking the beginning of the parish. The original Holy Trinity Catholic Church was built soon after in 1899, shortly before the outbreak of the Second Boer War. When the war started, the Trappists returned to Mariannhill and the Missionary Oblates of Mary Immaculate took up responsibility for the parish. Later they oversaw the process of replacing the original, hastily built church with a more permanent structure.\nThe current Holy Trinity Catholic Church was designed in Romanesque Revival style by the Irish Catholic architect Brendan Joseph Clinch, an associate of Herbert Baker. Construction started in 1937 and was completed the following year in 1938. Initially it was one of the largest buildings in Braamfontein – and prominently visible throughout the area – but as Johannesburg developed and the neighbouring University of the Witwatersrand (Wits University) grew, the church became dwarfed by its surroundings.\nIn 1966 the Paulist Fathers assumed responsibility for the parish until this reverted temporarily to the archdiocese in 1969. Since 1973 responsibility for Holy Trinity Catholic Church has belonged to the Jesuits. The parish's Jesuits also run the Catholic chaplaincies to Wits University and the University of Johannesburg, and as such they minister to the spiritual needs of Catholic students at these institutions."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q85802990",
+   "spec_id": "Q85802990",
+   "name": "St Dunstan's Cathedral, Benoni",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.32083,
+    "lat": -26.18806
+   },
+   "atlas": {
+    "card_text": "\nSt Dunstan's Cathedral, officially the Cathedral Church of Saint Dunstan is an Anglican cathedral in Benoni (Ekurhuleni), Gauteng, South Africa. It is the seat of the Diocese of the Highveld, encompassing the East Rand and southern Mpumalanga. The current dean is Simon Aiken.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q85802990",
+    "url": "https://www.wikidata.org/wiki/Q85802990",
+    "labels": {
+     "en": "St Dunstan's Cathedral, Benoni"
+    },
+    "description": "anglican cathedral in South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.188055555555557,
+     "lng": 28.320833333333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Dunstan's Cathedral, Benoni",
+     "url": "https://en.wikipedia.org/wiki/St_Dunstan%27s_Cathedral%2C_Benoni",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Dunstan's Cathedral, officially the Cathedral Church of Saint Dunstan is an Anglican cathedral in  Benoni (Ekurhuleni), Gauteng, South Africa. It is the seat of the Diocese of the Highveld, encompassing the East Rand and southern Mpumalanga. The current dean is Simon Aiken.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18392705",
+   "spec_id": "Q18392705",
+   "name": "St Aidan's Anglican Church, Johannesburg",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 28.035,
+    "lat": -26.2031
+   },
+   "atlas": {
+    "card_text": "St Aidan's Anglican Church was established in Yeoville as a daughter church to St Augustine's church in Doornfontein. The foundation stone was laid on 14 December 1912. The nave was extended in 1922 and the building was finally completed in 1937.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18392705",
+    "url": "https://www.wikidata.org/wiki/Q18392705",
+    "labels": {
+     "en": "St Aidan's Anglican Church, Johannesburg"
+    },
+    "description": "church in Johannesburg, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.2031,
+     "lng": 28.035
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1913",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "ST Aidan's Church001 (copy).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/ST_Aidan%27s_Church001_%28copy%29.jpg/960px-ST_Aidan%27s_Church001_%28copy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:ST_Aidan%27s_Church001_(copy).jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-10-28 14:02:33",
+     "description": "The St Aidan's church is found in corner Cavendish and Regents streets in Yeoville, north of Johannesburg. It is a site of historical and heritage significant."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St Aidan's Anglican Church, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/St_Aidan%27s_Anglican_Church%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Aidan's Anglican Church was established in Yeoville as a daughter church to St Augustine's church in Doornfontein. The  foundation stone was laid on 14 December 1912. The nave was extended in 1922 and the building was finally completed in 1937.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7590736",
+   "spec_id": "Q7590736",
+   "name": "St. Michael and All Angels' Anglican Church, Weltevreden Park",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 27.9231,
+    "lat": -26.1273
+   },
+   "atlas": {
+    "card_text": "The Parish of Weltevreden Park is represented solely by St. Michael and All Angels' Anglican Church. It is located at 1123 Cornelius Street.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7590736",
+    "url": "https://www.wikidata.org/wiki/Q7590736",
+    "labels": {
+     "en": "St. Michael and All Angels' Anglican Church, Weltevreden Park"
+    },
+    "description": "church in Weltevreden Park, South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -26.1273,
+     "lng": 27.9231
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Michael and All Angels' Anglican Church, Weltevreden Park",
+     "url": "https://en.wikipedia.org/wiki/St._Michael_and_All_Angels%27_Anglican_Church%2C_Weltevreden_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Parish of Weltevreden Park is represented solely by St. Michael and All Angels' Anglican Church. It is located at 1123 Cornelius Street.\nThe Parish of Weltevreden Park is a parish of the Anglican Diocese of Johannesburg, part of  the Anglican Church of Southern Africa. Weltevreden Park is one of the western suburbs of Johannesburg.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5108819",
+   "spec_id": "Q5108819",
+   "name": "Christ Church, Polokwane",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 29.45556,
+    "lat": -23.90417
+   },
+   "atlas": {
+    "card_text": "\n\nChrist Church is a parish in the Anglican Diocese of St Mark the Evangelist, which falls under the Anglican Church of Southern Africa. It is the only Anglican church in Polokwane. The church has a long and diverse history going back over a hundred years.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5108819",
+    "url": "https://www.wikidata.org/wiki/Q5108819",
+    "labels": {
+     "en": "Christ Church Polokwane"
+    },
+    "description": null,
+    "instance_of": [
+     "Anglican or Episcopal cathedral"
+    ],
+    "coordinates": {
+     "lat": -23.90416667,
+     "lng": 29.45555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Polokwane"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Christ Church, Polokwane",
+     "url": "https://en.wikipedia.org/wiki/Christ_Church%2C_Polokwane",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Christ Church is a parish in the Anglican Diocese of St Mark the Evangelist, which falls under the Anglican Church of Southern Africa. It is the only Anglican church in Polokwane (previously, Pietersburg).  The church has a long and diverse history going back over a hundred years.",
+     "sections": {
+      "History": "Pietersburg was founded in 1886 and by 1895 there were about 800 residents.  Prior to 1894 there had been occasional services for the English Church held by visiting priests in the local Court House.  In 1894, Hugh Bousfield, son of Henry Bousfield, the first Bishop of Pretoria, was prospecting near Pieterburg. A congregant, E.G. Ireland, later Pietersburg's first mayor, impressed upon Bousfield the need for the bishop to visit Pietersburg.\nIn 1895 a message was again sent to the Bishop of Pretoria, telling him there was a strong feeling that he should visit the area and make arrangements to establish the church on a more permanent basis.  The bishop duly arrived and agreed to provide a clergyman for the town and district.  A. Weinstein arrived soon afterwards and in his first service on 12 May 1895 preached on \"God’s love to Men.\" The first entry in the Vestry Book of the \"English Church in Pietersburg\" is a statement of accounts for the period 12 May 1895 to 31 March 1896.\nWork began on building a church in Market Street in 1895 and two years later the work was completed. In 1897 it is recorded that services were also held out at Leydsdorp, Spelonken and Nylstroom (now, Modimolle). Members of the congregation otherwise had to trek many miles to attend services in Pietersburg.\nIn the 1898 register, prayers for smallpox and drought were recorded.  On several occasions no services were held because of heavy rains.  During 1899 church attendance dropped as church members left town because of the threat of war.  The last meeting of the church council, before the Anglo-Boer War (Boer Wars), took place on 2 August 1899.  By that November only twenty British subjects were left in Pietersburg.  Church records are sparse during the war, but it appears that the rector may have even been imprisoned during 1900.  Church services resumed in November 1901.\nAfter the war, accessible records from old Service Registers, Council Minutes and Vestry Minutes settle into a familiar pattern: car and building maintenance, fund-raising, church attendance and the arrival or departure of rectors.\nIn 1931 the site of the present church (erf. 569, corner of Devenish and Biccard Streets) was purchased complete with a house for use as the Rectory.  In 1949 a building fund was started and in 1951 a definite decision was taken to build a new church on the Rectory site. The old building was showing its age, termites had got into the walls and fear was expressed that the roof would eventually become dangerous.\nOn 20 June 1957 the church celebrated its Diamond Jubilee.  The guest preacher was Frank Clarke.\nIn March 1960, the Vicar General, Frederick Amoore, laid the foundation stone of the new hall and vestry. The last service held in the old building that had served this congregation for over sixty years was held on Sunday, 25 September 1960. In July, 1968 Architects were commissioned to plan the new church and on Saturday 30 November, the foundation stone of the new church was l"
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q124047866",
+   "spec_id": "Q124047866",
+   "name": "St. Paul's Anglican Church, Durban",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.02576,
+    "lat": -29.85726
+   },
+   "atlas": {
+    "card_text": "St. Paul's Anglican Church is an Anglican church in Durban, KwaZulu-Natal, South Africa. The original St. Paul's Church was built in 1853. Partially funded by a donation from Benjamin D'Urban, the church burnt to the ground in 1906. A new, larger church was built on the same site in 1910.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q124047866",
+    "url": "https://www.wikidata.org/wiki/Q124047866",
+    "labels": {
+     "en": "St. Paul's Anglican Church, Durban"
+    },
+    "description": "South African church",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -29.85726,
+     "lng": 31.02576
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Paul's Anglican Church, Durban",
+     "url": "https://en.wikipedia.org/wiki/St._Paul%27s_Anglican_Church%2C_Durban",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Paul's Anglican Church is an Anglican church in Durban, KwaZulu-Natal, South Africa. The original St. Paul's Church was built in 1853. Partially funded by a donation from Benjamin D'Urban (for whom the city is named), the church burnt to the ground in 1906. A new, larger church was built on the same site in 1910.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4729654",
+   "spec_id": "Q4729654",
+   "name": "All Souls Church, Umhlali",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.2322,
+    "lat": -29.4821
+   },
+   "atlas": {
+    "card_text": "\nAll Souls Umhlali is a church in the Anglican Diocese of Natal between Umhlali and Salt Rock on the KwaZulu Natal Dolphin Coast of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4729654",
+    "url": "https://www.wikidata.org/wiki/Q4729654",
+    "labels": {
+     "en": "All Souls Umhlali"
+    },
+    "description": "Church building in Ballito",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -29.4821,
+     "lng": 31.2322
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1921-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "All Souls Church, Umhlali",
+     "url": "https://en.wikipedia.org/wiki/All_Souls_Church%2C_Umhlali",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "All Souls Umhlali is a church in the Anglican Diocese of Natal between Umhlali and Salt Rock on the KwaZulu Natal Dolphin Coast of South Africa.",
+     "sections": {
+      "History": "This region was favoured by King Shaka of the Zulus for military barracks, with his capital becoming KwaDukuza (also called Stanger in more recent history) after the death of his mother. One of these Zulu barracks was called Mdumezulu (\"where the heavens thunder\"). A magisterial post was established near the barracks in 1850 with Mr C.H. Williams becoming the first resident magistrate. For a time the settlement was even known as Williamstown. The first Anglican church services were held at his home. (The ruins of these early settler buildings can be seen on the property at \"Foxhill\".)\nHowever, Williamstown faded in usage after the magistrate departed and the more descriptive term, \"Umhlali\", remained in use. Umhlali is the Zulu name for the Monkey Orange tree (Strychnos spinosa), which grew abundantly along the banks of the uMhlali river. It also means \"the place of waiting\" because settlers and locals would have to wait on the banks before crossing the river on a northward journey.\nIn 1857 an earthwork fort, Fort Scott, was built by the 85th Regiment of Foot (Bucks Volunteers) on a knoll west of the present highway near the turnoff to Salt Rock. The first church at Umhlali was a temporary wattle-and-daub building of coarse grass daubed inside with red mud. It was built for about £90 with the intention of servicing the fort. Most settler buildings of this time were wattle and daub, thatched with tambootie grass. Daub was composed of clay or ant-heap, tempered with sand and cow dung. Windows were hung on butt hinges. Unfortunately this first church burnt down shortly after completion.\nA new fort called Fort Williamson was begun in 1861 close to the mouth of the Thukela, which saw the Umhlali fort being in disrepair in just over a decade after first being built. The same fate befell Fort Williamson in the 1870s, and when the British invaded Zululand in 1879 they replaced it with Fort Pearson overlooking the Thukela drift where the present highway crosses over. Fort Williamson was abandoned without ever seeing any action.\nGiven the state of disrepair of the local fort, the jail in Williamstown (Umhlali) was designated as a laager for the local farmers in 1878. By March 1879 it was in a state of defence. Foundations on the farm Seaforth to the east of the old main road (the old Robbins Farm) are all that remains of this laager defence.\nWhile understandably nothing remains of the first wattle-and-daub Anglican church, almost nothing is evident of the next Anglican church to be built in Umhlali, St James."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4729586",
+   "spec_id": "Q4729586",
+   "name": "All Saints Church, Maidstone, KwaZulu-Natal",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.1368,
+    "lat": -29.5441
+   },
+   "atlas": {
+    "card_text": "All Saints Church is a church in the village of Maidstone on the Dolphin Coast in the Anglican Diocese of Natal in KwaZulu Natal, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4729586",
+    "url": "https://www.wikidata.org/wiki/Q4729586",
+    "labels": {
+     "en": "All Saints Maidstone"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "church building",
+     "KwaZulu-Natal"
+    ],
+    "coordinates": {
+     "lat": -29.5441,
+     "lng": 31.1368
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "All Saints Church, Maidstone, KwaZulu-Natal",
+     "url": "https://en.wikipedia.org/wiki/All_Saints_Church%2C_Maidstone%2C_KwaZulu-Natal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "All Saints Church is a church in the village of Maidstone (eThekwini Metropolitan Municipality) on the Dolphin Coast in the Anglican Diocese of Natal in KwaZulu Natal, South Africa.",
+     "sections": {
+      "History": "Maidstone in KwaZulu Natal was named after Maidstone in Kent in the UK.  It was a model village built exclusively for the white community who worked for the Tongaat Sugar Company.  All Saints was likewise named after its English namesake in Kent.\nIn 1930, thirty-eight members of the sugar mill staff signed a petition asking for a central church to be built. They argued that a church would have a good moral and social influence on the community and would be a welcome addition to the district's architecture. The petition was granted by the Tongaat Sugar Company. Land was subsequently bought by Thomas Hamlyn, who farmed at Frasers, from Edward Saunders, owner of the Tongaat Sugar Estate.  In granting the petition one of the company's stipulations was that the building had to have a tiled roof and the walls were to be a least nine inches thick. The directors of the company also reserved the right to intervene should the grounds or buildings not remain in a state of proper repair.\nThe cornerstone was laid in early 1932 but stopped in June of that year when several workmen fell ill with malaria. Work resumed in July and was sufficiently complete by October the following year (1933) for an opening ceremony.  The first priest, the Revd Roderick Davies, furnished the interior through generous donations. All Saints Maidstone was dedicated with the prayer used in 1395 at the dedication of All Saints Maidstone in Kent. All Saints fell under the Parish of Verulam as a chapelry."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5341314",
+   "spec_id": "Q5341314",
+   "name": "Educor",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 30.999,
+    "lat": -29.8379
+   },
+   "atlas": {
+    "card_text": "Educor is a South African holding company that owns multiple private tertiary education institutions, multiple of which have been deregistered by the South African Department of Higher Education and Training for continuously failing to meet their mandates.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5341314",
+    "url": "https://www.wikidata.org/wiki/Q5341314",
+    "labels": {
+     "en": "Educor"
+    },
+    "description": "church in South Africa",
+    "instance_of": [
+     "church building"
+    ],
+    "coordinates": {
+     "lat": -29.8379,
+     "lng": 30.999
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Damelin Randburg Entrance.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Damelin_Randburg_Entrance.jpg/960px-Damelin_Randburg_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Damelin_Randburg_Entrance.jpg",
+     "credit": "Aleksandar Bulovic'",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-04-29 12:41:53",
+     "description": "The entrance of Damelin, Randburg with the main building on the right."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Educor",
+     "url": "https://en.wikipedia.org/wiki/Educor",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Educor (officially Education Holdings Pty Ltd) is a South African holding company that owns multiple private tertiary education institutions, multiple of which have been deregistered by the South African Department of Higher Education and Training for continuously failing to meet their mandates.",
+     "sections": {
+      "History": "Educor was established in 1996, when the Housewares Group bought educational institutions Damelin and Midrand College. In June of the same year, Educor was listed on the JSE Limited, South Africa's largest stock exchange.\nIn January 2008, Educor was purchased from Media 24 by National Pride Trading 452 (Pty) Ltd.\nIn January 2026, as a result of Damelin, City Varsity, and ICESA City Campus continuously being unable to fulfil their mandates, the South African Department of Higher Education and Training issued a Notice of Intent to Cancel the institutions' registrations."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6481291",
+   "spec_id": "Q6481291",
+   "name": "Lambert Road Baptist Church",
+   "name_af": null,
+   "type": "religious",
+   "loc": {
+    "lng": 31.0208,
+    "lat": -29.8296
+   },
+   "atlas": {
+    "card_text": "The Lambert Road Baptist Church is a Baptist church located in the suburb of Morningside, in Durban, South Africa. This church is a member of the Baptist Union of Southern Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6481291",
+    "url": "https://www.wikidata.org/wiki/Q6481291",
+    "labels": {
+     "en": "Lambert Road Baptist Church"
+    },
+    "description": "church in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "Protestant church building"
+    ],
+    "coordinates": {
+     "lat": -29.8296,
+     "lng": 31.0208
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Durban"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lambert Road Baptist Church",
+     "url": "https://en.wikipedia.org/wiki/Lambert_Road_Baptist_Church",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Lambert Road Baptist Church is a Baptist church located in the suburb of Morningside, in Durban, South Africa. This church is a member of the Baptist Union of Southern Africa.",
+     "sections": {
+      "History": "Lambert Road Baptist Church was planted in Durban in 1904 by the Durban Central (West Street) and Bulwer Road Baptist Churches to minister to \"the Stamford Hill area\", what is today the suburb of Morningside. During the 1950s and 1960s the church had an all age Sunday school of 200, and a significant young adult ministry."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q383744",
+   "spec_id": "Q383744",
+   "name": "Afriski",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.72806,
+    "lat": -28.82278
+   },
+   "atlas": {
+    "card_text": "Afriski is the only skiing resort in Lesotho, located 3050 m above sea-level in the Maluti Mountains, operating in Southern Africa near the northern border of Lesotho with South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q383744",
+    "url": "https://www.wikidata.org/wiki/Q383744",
+    "labels": {
+     "en": "Afri-Ski",
+     "af": "Afriski"
+    },
+    "description": "ski resort",
+    "instance_of": [
+     "ski resort"
+    ],
+    "coordinates": {
+     "lat": -28.82277778,
+     "lng": 28.72805556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "3000",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Butha-Buthe District"
+    ],
+    "picture_for_reference_only": {
+     "file": "AfriSki.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/AfriSki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:AfriSki.jpg",
+     "credit": "Jacovt at English Wikipedia",
+     "licence": "CC BY 2.5",
+     "date": "10 November 2006 (original upload date)",
+     "description": "You may select the license of your choice."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Afriski",
+     "url": "https://en.wikipedia.org/wiki/Afriski",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Afriski is the only skiing resort in Lesotho, located 3050 m above sea-level (just below Mahlasela Pass, 3222 m) in the Maluti Mountains, operating in Southern Africa near the northern border of Lesotho with South Africa.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Afriski",
+     "url": "https://af.wikipedia.org/wiki/Afriski",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Afriski is die enigste ski-oord in Lesotho en een van slegs twee ski-oorde in Suider-Afrika (die ander een is die Tiffindell Ski-oord in Suid-Afrika). Afriski is op 'n hoogte van 3050 m bo seevlak (net onder Mahlasela-pas; 3222 m) in die Malutiberge, naby die noordelike grens van Lesotho en Suid-Afrika geleë.\nDie oord kan in 4.5 uur per motor vanaf Johannesburg of Pretoria bereik word. Dit lê op die A1-snelweg oor die steil, maar geteerde Moteng-pas en die Mahlasela-pas.\nDie oord kan huisvesting aan ongeveer 250 besoekers bied. Dit beskik oor 'n ski-helling van 1 km, asook 'n sagte helling vir beginners. Die ski-baan is slegs gedurende die wintermaande (Junie-Augustus) oop.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1550406",
+   "spec_id": "Q1550406",
+   "name": "Waterford Kamhlaba",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.10406,
+    "lat": -26.30294
+   },
+   "atlas": {
+    "card_text": "Waterford Kamhlaba United World College of Southern Africa (WKUWCSA) is a private educational institution for secondary grades near Mbabane, Eswatini. It is one of 18 international schools and colleges in the United World Colleges educational movement. It offers an International Baccalaureate and IGCSE.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1550406",
+    "url": "https://www.wikidata.org/wiki/Q1550406",
+    "labels": {
+     "en": "Waterford Kamhlaba"
+    },
+    "description": "United World College in Eswatini",
+    "instance_of": [
+     "international school",
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.302936,
+     "lng": 31.104056
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Pancho Guedes"
+    ],
+    "commemorates": [],
+    "inception": "1963",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Hhohho Region"
+    ],
+    "picture_for_reference_only": {
+     "file": "Wk emhlabeni.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Wk_emhlabeni.jpg/960px-Wk_emhlabeni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Wk_emhlabeni.jpg",
+     "credit": "Hansbe at English Wikipedia",
+     "licence": "CC BY 3.0",
+     "date": "6 February 2008 (original upload date)",
+     "description": "Dormitory for IB-level students at Waterford Kamhlaba, located five minutes walk from the classroom area."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Waterford Kamhlaba",
+     "url": "https://en.wikipedia.org/wiki/Waterford_Kamhlaba",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Waterford Kamhlaba United World College of Southern Africa (WKUWCSA) is a private educational institution for secondary grades near Mbabane, Eswatini. It is one of 18 international schools and colleges in the United World Colleges educational movement. It offers an International Baccalaureate and IGCSE.\nWaterford was the first school in southern Africa open to children and youth of all races and ethnicities. The school was established by Michael Stern in 1963, in direct opposition to the apartheid regime in neighboring South Africa. The school's mission was similar to the philosophy of the UWC movement, and Waterford became the fourth member school of the UWC movement in 1981. The campus was designed by Portuguese architect Pancho Guedes, who agreed to work with the school's founding team pro-bono. He would later enroll his own children at the school.\nThe children of Nelson Mandela, Desmond Tutu, and many others leaders in the struggle against apartheid were educated at the school. Nelson Mandela was honorary president of the United World Colleges for several years.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q976172",
+   "spec_id": "Q976172",
+   "name": "Carlton Centre",
+   "name_af": "Carlton-sentrum",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04667,
+    "lat": -26.20556
+   },
+   "atlas": {
+    "card_text": "The Carlton Centre is a 50-storey skyscraper and shopping centre located on Commissioner Street in central Johannesburg, South Africa. At 223 metres (732 ft), it was the tallest building in Africa for 46 years from its completion in 1973 until 2019. It is today the continent's fifth tallest building after The Leonardo, the Mohammed VI Tower in Morocco, the Great Mosque of Algiers Tower in Algeria and the Iconic Tower in Egypt. From completion until 1977 it was also the tallest building in the Southern Hemisphere: the only South African building to have held that title. The foundations of the two buildings in the complex are 5 m (16 ft) in diameter and extend 15 m (49 ft) down to the bedrock, 35 m (115 ft) below street level. The building houses both offices and shops, and has over 46 per cent of the floor area below ground level.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q976172",
+    "url": "https://www.wikidata.org/wiki/Q976172",
+    "labels": {
+     "en": "Carlton Centre",
+     "af": "Carlton-sentrum"
+    },
+    "description": "skyscraper in Johannesburg, South Africa",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.205555555556,
+     "lng": 28.046666666667
+    },
+    "height": [
+     {
+      "amount": "222.5",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [
+     "concrete"
+    ],
+    "architectural_style": [
+     "Q245188"
+    ],
+    "creator": [],
+    "architect": [
+     "Q459464"
+    ],
+    "commemorates": [],
+    "inception": "1973-01-01",
+    "opened": "1973",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Carlton Centre 2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Carlton_Centre_2.jpg/960px-Carlton_Centre_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Carlton_Centre_2.jpg",
+     "credit": "Thuvack",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-24 12:47:25",
+     "description": "The Carlton Centre is a skyscraper and shopping centre located in downtown Johannesburg, South Africa. At 223 metres (732 ft), it has been the tallest office building in Africa for 39 years. The Carlton Centre has 50 floors."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Carlton Centre",
+     "url": "https://en.wikipedia.org/wiki/Carlton_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Carlton Centre is a 50-storey skyscraper and shopping centre located on Commissioner Street in central Johannesburg, South Africa. At 223 metres (732 ft), it was the tallest building in Africa for 46 years from its completion in 1973 until 2019. It is today the continent's fifth tallest building after The Leonardo (also in Johannesburg), the Mohammed VI Tower in Morocco, the Great Mosque of Algiers Tower in Algeria and the Iconic Tower in Egypt. From completion until 1977 it was also the tallest building in the Southern Hemisphere: the only South African building to have held that title. The foundations of the two buildings in the complex are 5 m (16 ft) in diameter and extend 15 m (49 ft) down to the bedrock, 35 m (115 ft) below street level. The building houses both offices and shops, and has over 46 per cent of the floor area below ground level.\nThe Carlton Centre is linked to the Carlton Hotel by a below-ground shopping centre with over 180 shops.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Carlton-sentrum",
+     "url": "https://af.wikipedia.org/wiki/Carlton-sentrum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Carlton-sentrum is 'n 50-verdieping hoë wolkekrabber in Johannesburg, Suid-Afrika. Met 'n hoogte van 223 meter is dit een van die hoogste wolkekrabbers in die Suidelike Halfrond en die tweede hoogste in Afrika na die Leonardo. Naas die Hillbrow-toring en die Sentech-toring is dit Suid-Afrika se derde hoogste gebou. Die sentrum, wat deur die Amerikaanse argitekte-ateljee Skidmore, Owings and Merrill in die brutalistiese styl ontwerp is, is in 1973 deur Murray & Roberts voltooi en was destyds die hoogste gebou in die Suidelike Halfrond.\nHierdie kantoorgebou het 23 hysbakke en bied 'n totale oppervlakte van 68 055 vierkante meter. 'n Ondergrondse winkelsentrum met meer as 180 winkels verbind die gebou met die Carlton Hotel, wat op 1 Oktober 1972 amptelik geopen en ná 'n kwarteeu, in 1997, weens veiligheidsredes gesluit is, maar intussen ook nie meer aan die vereistes vir 'n moderne luukse hotel sou voldoen nie. So word sy kamers as te klein beskou.",
+     "sections": {
+      "Geskiedenis": "Die Carlton-sentrum is deur die Amerikaanse argiteksfirma Skidmore, Owings and Merrill LLP (SOM) in Chicago in samewerking met die Johannesburgse praktyk W. Rhodes - Harrison Hoffe & Partners ontwerp. Anglo American Properties het in die laat 1960's met konstruksie begin deur die ou Carlton Hotel te sloop en strate daarheen af te sper. Uitgrawings vir die gebou het in Januarie 1967 begin en is twee jaar later voltooi. Hoewel die sentrum vanaf 1971 beset is, is die konstruksie eers in 1974 voltooi. Die gebou is amptelik in 1973 teen 'n totale koste van meer as R88 miljoen geopen.\nDie gebou dien as die hoofkantoor van Transnet, wat dit in 1999 teen 'n skrale R33 miljoen van Anglo American Properties gekoop het. In Junie 2007 het Transnet se uitvoerende hoof aangekondig dat die maatskappy die eiendom wil verkoop. Met die ekonomiese afswaai wat in 2008 begin het, is aangekondig dat hulle nie 'n koper sal soek voordat die markte herstel het nie.\nAlhoewel Transnet nie die vervangingskoste van die gebou verskaf het nie, word dit op R1,5 miljard geraam."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q6547813",
+   "spec_id": "Q6547813",
+   "name": "Liliesleaf Farm",
+   "name_af": "Liliesleaf (plaas)",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05361,
+    "lat": -26.04389
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6547813",
+    "url": "https://www.wikidata.org/wiki/Q6547813",
+    "labels": {
+     "en": "Liliesleaf Farm",
+     "af": "Liliesleaf"
+    },
+    "description": "The ANC \"Safe House\" that was raided in 1963",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.04388889,
+     "lng": 28.05361111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Rivonia"
+    ],
+    "picture_for_reference_only": {
+     "file": "Liliesleaf outbuildings.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Liliesleaf_outbuildings.jpg/960px-Liliesleaf_outbuildings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Liliesleaf_outbuildings.jpg",
+     "credit": "Martinvl",
+     "licence": "CC BY-SA 4.0",
+     "date": "2016-10-25 09:58:27",
+     "description": "The outbuildings at Liliesleaf, Rivonia, South Africa, a \"safe house\" purchased  on behalf the then-banned anti-apartheid organisation, the African National Congress in 1961. At the time the property was a 11 hectare smallholding, though now it is part of suburbia (The grey building in the backgroun"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Liliesleaf Farm",
+     "url": "https://en.wikipedia.org/wiki/Liliesleaf_Farm",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Liliesleaf Farm, also spelt Lilliesleaf and also known simply as Liliesleaf, is a location in northern Johannesburg, South Africa, which is most noted for its use as a safe house for African National Congress (ANC) activists during the apartheid years in the 1960s. In 1963, the South African police raided the farm, arresting more than a dozen ANC leaders and activists, who were then tried and prosecuted during the Rivonia Trial.\nAfter the end of apartheid, the property was restored and turned into a museum and national heritage site. It was closed to visitors in September 2021, but was scheduled to reopen a year later.",
+     "sections": {
+      "History": "The farmhouse is located on George Avenue in Rivonia, once a remote spot in a country village, now a suburb around 20–26 km (12–16 mi) north of Johannesburg, in the Sandton area. In 1961, the property was purchased by Arthur Goldreich and Harold Wolpe with funds from the underground South African Communist Party, to use as a safe house for political fugitives.  Goldreich lived there with his then wife Hazel and their two sons, Nicholas and Paul. Being white South Africans in an area reserved for white people, they did not attract attention, and provided cover for black anti-apartheid activists. It was acquired at a time when there was a shift in focus and tactics within the liberation movement, from passive resistance to armed struggle, when uMkhonto we Sizwe (MK) was established. Liliesleaf soon became the headquarters of MK.\nAfrican National Congress leader Nelson Mandela needed a safe place from which to operate, and lived there under the assumed identity as a farmworker called David Motsamayi, which was the name of one of his former clients. However he was arrested in Howick in August 1962 on unrelated charges (inciting workers to strike, and departing South Africa without valid travel documents). Others who met in secret at Liliesleaf included Walter Sisulu, Govan Mbeki, Ahmed Kathrada, Denis Goldberg, Raymond Mhlaba, Elias Motsoaledi, Andrew Mlangeni, James Kantor, Ruth First, Joe Slovo, and Lionel Bernstein.\nMK launched Operation O Mayibuye (aka Operation Mayibuye) from Liliesleaf. On 11 July 1963, security police raided the farm and arrested 19 members of the underground, later charging and prosecuting a number of them with sabotage. The police had learned of the location from two sources: George Mellis, who lived nearby in the Rivonia Caravan Park, noticed a number of cars going in and out of the farm area and told his family; and a police informant in MK. The activists had been meeting in the thatched room and were surprised by the raid. They had already decided beforehand to move to another safe house, with 11 July being their last meeting at Liliesleaf. The police found documents during the raid that incriminated Mandela, so he was charged and brought to trial with the others.\nThe trial, which ran from October 1963 to June 1964, ended with Mandela and other prominent leaders, including Sisulu, Govan Mbeki, Kathrada, Goldberg, Mhlaba, Motsoaledi, and Mlangeni being found guilty and sentenced to life imprisonment."
+     }
+    },
+    "af": {
+     "title": "Liliesleaf (plaas)",
+     "url": "https://af.wikipedia.org/wiki/Liliesleaf_%28plaas%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Liliesleaf-plaas, ook gespel as Lilliesleaf en ook eenvoudig bekend as Liliesleaf, is 'n opstal in die noorde van Johannesburg, Suid-Afrika, wat veral bekend is vir die gebruik as 'n veilige tuiste vir African National Congress (ANC)-aktiviste gedurende die apartheidsjare in die 1960's. In 1963 het die Suid-Afrikaanse Polisie die plaas bestorm en meer as 'n dosyn ANC-leiers en -aktiviste in hegtenis geneem, wat toe tydens die Rivonia-verhoor verhoor en vervolg is.\nDie museum het in September 2021 weens finansiële en bestuursprobleme vir die publiek gesluit. Hoewel ’n heropening aanvanklik vir September 2022 beplan is, is daar geen duidelike openbare bevestiging dat die museum daarna weer permanent in bedryf gestel is nie. Liliesleaf se erfenisstatus is nietemin in Julie 2024 verder versterk toe dit as een van die komponente van die reeksgebied Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites op UNESCO se Wêrelderfenislys ingeskryf is. Die reeksgebied bestaan uit verskeie plekke wat met Suid-Afrika se bevrydingstryd en die nalatenskap van Nelson Mandela verbind word.",
+     "sections": {
+      "Geskiedenis": "Die plaashuis is geleë op Georgelaan in Rivonia, eens 'n afgeleë plek in 'n plattelandse dorpie, nou 'n voorstad sowat 20–26 km noord van Johannesburg, in die Sandton-gebied. In 1961 is die eiendom deur Arthur Goldreich en Harold Wolpe met fondse van die ondergrondse Suid-Afrikaanse Kommunistiese Party gekoop om as 'n veilige huis vir politieke voortvlugtiges te gebruik. Goldreich het daar saam met sy destydse vrou, Hazel, en hul twee seuns, Nicholas en Paul, gewoon. Omdat hulle wit Suid-Afrikaners in 'n gebied was wat vir wit mense gereserveer was, het hulle nie aandag getrek nie en het hulle dekking gebied vir swart anti-apartheidsaktiviste. Dit is verkry in 'n tyd toe daar 'n verskuiwing in fokus en taktiek binne die bevrydingsbeweging was, van passiewe weerstand tot gewapende stryd, toe uMkhonto we Sizwe (MK) gestig is. Liliesleaf het gou die hoofkwartier van MK geword.\nDie leier van die African National Congress, Nelson Mandela, het 'n veilige plek nodig gehad vanwaar hy kon opereer, en het daar gewoon onder die veronderstelde identiteit as 'n plaaswerker genaamd David Motsamayi, wat die naam van een van sy voormalige kliënte was. Hy is egter in Augustus 1962 in Howick in hegtenis geneem op onverwante aanklagte (aanhitsing van werkers om te staak, en vertrek uit Suid-Afrika sonder geldige reisdokumente). Ander wat in die geheim by Liliesleaf vergader het, sluit in Walter Sisulu, Govan Mbeki, Ahmed Kathrada, Denis Goldberg, Raymond Mhlaba, Elias Motsoaledi, Andrew Mlangeni, James Kantor, Ruth First, Joe Slovo en Lionel Bernstein.\nMK het Operasie O Mayibuye (ook bekend as Operasie Mayibuye) vanuit Liliesleaf van stapel gestuur. Op 11 Julie 1963 het die veiligheidspolisie 'n klopjag op die plaas uitgevoer en 19 lede van die ondergrondse groep in hegtenis geneem, en later 'n aantal van hulle aangekla en vervolg vir sabotasie. Die polisie het van die ligging uit twee bronne te hore gekom: George Mellis, wat naby in die Rivonia-karavaanpark gewoon het, het 'n aantal motors opgemerk wat in en uit die plaasgebied ry en dit aan sy familie vertel; en 'n polisie-informant in MK. Die aktiviste het in die grasdakkamer vergader en was verbaas oor die klopjag. Hulle het reeds vooraf besluit om na 'n ander veilige huis te trek, met 11 Julie as hul laaste ontmoeting by Liliesleaf. Die polisie het dokumente tydens die klopjag gevind wat Mandela inkrimineer het, daarom is hy aangekla en saam met die ander verhoor.\nDie verhoor, wat van Oktober 1963 tot Junie 1964 geduur het, het geëindig met Mandela en ander prominente leiers, insluitend Sisulu, Govan Mbeki, Kathrada, Goldberg, Mhlaba, Motsoaledi en Mlangeni, wat skuldig bevind en tot lewenslange tronkstraf gevonnis is."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5164101",
+   "spec_id": "Q5164101",
+   "name": "Constitution Hill, Johannesburg",
+   "name_af": "Konstitusieheuwel",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0428,
+    "lat": -26.1886
+   },
+   "atlas": {
+    "card_text": "The Constitution Hill precinct is the seat of the Constitutional Court of South Africa. It is located in Braamfontein, a suburb of Johannesburg, near the western end of the suburb of Hillbrow. The complex consists of the Constitutional Court, the Old Fort Prison and a museum.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5164101",
+    "url": "https://www.wikidata.org/wiki/Q5164101",
+    "labels": {
+     "en": "Constitution Hill, Johannesburg",
+     "af": "Konstitusie-heuwel"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1886,
+     "lng": 28.0428
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Old Fort Entrance (from the inside).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Old_Fort_Entrance_%28from_the_inside%29.jpg/960px-Old_Fort_Entrance_%28from_the_inside%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Fort_Entrance_(from_the_inside).jpg",
+     "credit": "The Heritage Portal",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-24 08:16:48",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/228/0035."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Constitution Hill, Johannesburg",
+     "url": "https://en.wikipedia.org/wiki/Constitution_Hill%2C_Johannesburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Constitution Hill precinct is the seat of the Constitutional Court of South Africa. It is located in Braamfontein, a suburb of Johannesburg, near the western end of the suburb of Hillbrow. The complex consists of the Constitutional Court, the Old Fort Prison and a museum.\nIn 2024 the Constitution Hill became a World Heritage Site, one of 14 component parts spread across South Africa known collectively as the \"Nelson Mandela Legacy Sites\".",
+     "sections": {
+      "History": "The hill was formerly the site of a fort which was later used as a prison. The Old Fort Prison complex is known as Number Four. The original prison was built to house white male prisoners in 1892. The Old Fort was built around this prison by Paul Kruger from 1896 to 1899 to protect the South African Republic from the threat of British invasion. Later, Boer military leaders of the Anglo-Boer War were imprisoned here by the British.\nThe Old Fort prison was later extended to include \"native\" cells, called Section 4 and Section 5, and, in 1907, a women's section was added, the Women's Gaol. An awaiting-trial block was constructed in the 1920s. Both political activists opposed to apartheid and common criminals were held at the prison, and striking white mineworkers in 1907, 1913 and 1922. During the apartheid era the prison complex became a detention centre for political dissidents opposed to apartheid, striking white mineworkers (in 1907, 1913 and 1922), those deemed \"anti-establishment\" and those who simply violated the pass laws of the time. Mahatma Gandhi was imprisoned here in 1906. Nelson Mandela, Joe Slovo, Bram Fischer, Albert Lutuli and Robert Sobukwe are some of its famous prisoners. For this reason it was also called \"The Robben Island of Johannesburg\" due to how infamous it became as a result of holding these political prisoners. The site housed prisoners until 1983, when it was closed.\nActivists were usually held as awaiting trial prisoners and then sent off to Robben Island or Pretoria to serve jail terms. Brewing beer – an illegal activity if you were black – also landed many women in jail, a situation depicted in the Women Gaol. Still others were arrested for having sex across the colour bar or for homosexual sex. Amongst the practices reported during detention, the humiliating \"Tauza\" dance, the beatings in the notorious Number Four prison for black men, the detention for months in dirty, overcrowded conditions in the Awaiting Trial Block, or being stripped of their underclothes and their dignity in the Women's Gaol.\nThe Old Fort was declared a National Monument in 1964 although it continued as a functioning prison until 1987, after which the buildings and the site as a whole suffered from neglect and vandalism. Constitution Hill opened as a museum in 2004, with tours taking the visitors to three prison museums: Number Four, the Women's Gaol and the Old Fort. The site also features the Constitutional Court and the court's collection of 200 South African artworks."
+     }
+    },
+    "af": {
+     "title": "Konstitusieheuwel",
+     "url": "https://af.wikipedia.org/wiki/Konstitusieheuwel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Konstitusieheuwel (Engels: Constitution Hill) is 'n voormalige tronk en militêre fort by Kotzestraat 11 in Braamfontein, Johannesburg, aan die westekant van Hillbrow. Dit is tans die setel van die Konstitusionele Hof van Suid-Afrika.",
+     "sections": {
+      "Geskiedenis van die tronk en fort": "Paul Kruger, die president van die Zuid-Afrikaansche Republiek (ZAR), het in 1892 opdrag gegee vir die bou van die eerste hoësekuriteitsgevangenis op hierdie strategiese heuwel met 'n uitsig oor Sentraal-Johannesburg. Gevangenes is gebruik om die nuwe tronk te bou en dit is in 1893 amptelik geopen. Aanvanklik is net wit oortreders hier aangehou. Die eerste swart gevangenes is in 1894 in die tronk aangehou, nadat die Twiststraat-gevangenis in 'n polisiekantoor omskep is.\nIn 1896 is die gevangenis in 'n militêre fort omskep. Tydens die Jameson-inval het 'n groep Britse uitlanders probeer om die regering omver te werp en Johannesburg oor te neem. Die inval het misluk, maar dit het die ZAR-regering genoop om 'n aantal forte te bou om sy militêre vermoë te versterk. Een daarvan is die Ou Fort-gebou rondom die gevangenis. Dit het drie jaar geduur om die Ou Fort te voltooi en is uiteindelik in Junie 1899 teen 'n koste van £40 000 geopen.\nNá die uitbreek van die Tweede Vryheidsoorlog is die tronk vir krygs- en politieke gevangenes gebruik. Dit was oorbevolk met 569 gevangenes, reeds 213 meer as waarvoor daar plek was. In 1900 is Johannesburg aan Brittanje afgestaan en is Boeresimpatiseerders (soos James Thompson Bain) hier aangehou, en is Cornelis Broeksma, David Garnius Wernick en Burger Vermaak hier tereggestel.\nTeen 1904 het die bevolking verdubbel en is nuwe strukture, insluitende \"Nommer Vier\" vir swart manlike gevangenes, gebou. Die oorspronklike vrouetronk en die tronk vir verhoorafwagtendes is ook in dié tyd opgerig. As gevolg van oorbevolking en die swak uitleg het sanitasie en siektes ernstige probleme veroorsaak en is ekstra bewaarders in diens geneem om dissipline te handhaaf.\nIn 1904 is wit spoorwegwerkers wat oor afleggings gestaak het, en in 1913 talle wit mynwerkers wat gestaak het hier opgesluit. Christiaan de Wet en ander rebelle is in 1904 hier aangehou omdat hulle ontevrede was oor Suid-Afrika se betrokkenheid by die Eerste Wêreldoorlog aan die kant van Groot-Brittanje.\nMahatma Gandhi is in 1908 deur die Britse owerheid hier aangehou weens sy passiewe versetbeweging.\nIn 1910 word met die bou van die nuwe vrouetronk begin. Die Victoriaanse gebou het 'n beraamde £262 871 gekos, ses keer meer as die koste van die Ou Fort sowat 15 jaar tevore.\nTeen 1920 was \"Nommer Vier\" so vervalle dat gevangenes al ondanks die ystermure kon ontsnap. Verbeterings is aangebring en in 1927 is dit met die rioolstelsel verbind.\nVerdere mynstakings in 1922 het gelei tot die afkondiging van krygswet. Ongeveer 1 500 mense is in hegtenis geneem en die leiers is na dié tronk gebring.\nTydens die Tweede Wêreldoorlog is gevangenes algemeen by skole, hospitale en ander inrigtings gebruik, omdat 'n groot deel van die manlike bevolking by die oorlog betrokke was. In 1942 is lede van die Ossewabrandwag vir dade van geweld en sabotasie tydens die Tweede Wêreldoorlog tronk toe gestuur.\nIn 1948 het die Nasionale Party aan die bewind gekom en dit het tot 'n toename in gevan"
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q25212569",
+   "spec_id": "Q25212569",
+   "name": "The Leonardo (Sandton)",
+   "name_af": "Die Leonardo (Sandton)",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05554,
+    "lat": -26.10422
+   },
+   "atlas": {
+    "card_text": "The Leonardo is a 55-floor mixed-use property development in Sandton, Johannesburg, South Africa. The fourth tallest building in Africa and the tallest in South Africa and sub-Saharan Africa, it stands at a height of 234 metres (768 ft). The building stands at 75 Maude Street, approximately 100 metres from the Johannesburg Stock Exchange.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q25212569",
+    "url": "https://www.wikidata.org/wiki/Q25212569",
+    "labels": {
+     "en": "The Leonardo",
+     "af": "Die Leonardo"
+    },
+    "description": "Skyscraper is Sandton, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.10422222,
+     "lng": 28.05554444
+    },
+    "height": [
+     {
+      "amount": "227",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2018",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Sandton"
+    ],
+    "picture_for_reference_only": {
+     "file": "The Leonardo - Under Construction.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/The_Leonardo_-_Under_Construction.jpg/960px-The_Leonardo_-_Under_Construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Leonardo_-_Under_Construction.jpg",
+     "credit": "Joshua Schumacher",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-10-08",
+     "description": "View from the intersection of Maude and West Streets, Sandton, Johannesburg."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "The Leonardo (Sandton)",
+     "url": "https://en.wikipedia.org/wiki/The_Leonardo_%28Sandton%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Leonardo is a 55-floor mixed-use property development in Sandton, Johannesburg, South Africa. The fourth tallest building in Africa and the tallest in South Africa and sub-Saharan Africa, it stands at a height of 234 metres (768 ft). The building stands at 75 Maude Street, approximately 100 metres from the Johannesburg Stock Exchange.\nThe development includes street level shops as well as an above ground podium, where a swimming pool, restaurant and several other facilities are located. The facilities are open to public use, and can be booked through Legacy Hotels and Resorts.\nIt has been announced that the 2100 square metre, 3 floor penthouse apartment will go on the market for R 180 million, which, if sold, will make this the most expensive sectional title property ever sold in South Africa. The entire structure cost R 2 billion and consists of 200 apartments and 11 floors of commercial office.\nThe design has changed significantly since it was announced and was originally scheduled to be designed by AMA architect firm and be completed by 2010.\nOn 17 November 2015, the Leonardo began construction. By late April 2018, the Leonardo was the tallest building in Sandton, exceeding the Sandton City Office tower which stands at 141 metres, and by mid April 2019, the Leonardo was topped out and was officially the tallest building in Africa until surpassed on 29 April 2019 by the Great Mosque of Algiers Tower in Algeria, standing at 264 metres (866 ft). The Leonardo is now the fo",
+     "sections": {}
+    },
+    "af": {
+     "title": "Die Leonardo (Sandton)",
+     "url": "https://af.wikipedia.org/wiki/Die_Leonardo_%28Sandton%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Leonardo is 'n hoë toringgebou vir gemengde gebruik met 55 verdiepings in Sandton, Suid-Afrika. Dit is in April 2019 voltooi en is amptelik die hoogste gebou in Afrika, met 'n hoogte van 234 meter. Die wolkekrabber is by Maudestraat 75 geleë, ongeveer 100 meter van die Johannesburgse Effektebeurs.  \nDie toringgebou is oorspronklik met 'n hoogte van 238 meter beplan, die hoogste gebou in Afrika.\nDie dakwoonstel met drie verdiepings en 'n oppervlakte van 2 100 vierkante meter is vir R180 miljoen op die eiendomsmark aangebied. Indien dit verkoop word, sal dit die duurste deeltiteleiendom ooit in Suid-Afrika word. Die hele struktuur sou na raming R2 miljard kos en uit 200 woonstelle en 11 vloere van kommersiële kantore bestaan.\nDie ontwikkeling sluit winkels op straatvlak in asook 'n bogrondse podium waar 'n swembad, restaurant en 'n paar ander geriewe geleë is. Die toringgedeelte van die gebou het op hierdie podium met vier verdiepings ontstaan. \nDie ontwerp het aansienlik verander sedert dit bekend gemaak is, en was oorspronklik geskeduleer om deur die AMA argitekfirma ontwerp te word, en moes teen 2010 voltooi wees.\nKonstruksie van die Leonardo het op 17 November 2015 begin. Teen die einde van April 2018, was die Leonardo die hoogste gebou in Sandton, hoër as die Sandton City-kantoortoring, wat 141 m hoog is. Die Leonardo is in April 2019 voltooi, en dit is nou amptelik die hoogste gebou in Afrika. Die \"Iconic Tower\" in aanbou in die New Administrative Capital van Egipte h",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3218064",
+   "spec_id": "Q3218064",
+   "name": "Nan Hua Temple",
+   "name_af": "Nan Hua-tempel",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.73306,
+    "lat": -25.82472
+   },
+   "atlas": {
+    "card_text": "Fo Guang Shan Nan Hua Temple is the largest Buddhist temple and seminary in Africa, and is situated in the Cultura Park suburb of Bronkhorstspruit, South Africa. It is the African headquarters of the Fo Guang Shan Order, covering over 600 acres (2.4 km2). Fo Guang Shan was established in 1967 by Venerable Master Hsing Yun, and is a Mahayana Chinese Buddhism monastic order. The Temple, like its mother order in Taiwan, follows the Linji Chan school of Buddhism as well as the Pure Land School.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3218064",
+    "url": "https://www.wikidata.org/wiki/Q3218064",
+    "labels": {
+     "en": "Nan Hua Temple",
+     "af": "Nan Hua-tempel"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "temple"
+    ],
+    "coordinates": {
+     "lat": -25.82472222,
+     "lng": 28.73305556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Bronkhorstspruit"
+    ],
+    "picture_for_reference_only": {
+     "file": "Nan Hua Main Temple.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nan_Hua_Main_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Nan_Hua_Main_Temple.jpg",
+     "credit": "Elf-friend at English Wikipedia",
+     "licence": "Public domain",
+     "date": "30 March 2006 (original upload date)",
+     "description": "Own picture, taken with cellphone."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Nan Hua Temple",
+     "url": "https://en.wikipedia.org/wiki/Nan_Hua_Temple",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Fo Guang Shan Nan Hua Temple (Chinese: 佛光山南華寺; pinyin: Fóguāngshān Nánhuá Sì) is the largest Buddhist temple and seminary in Africa, and is situated in the Cultura Park suburb of Bronkhorstspruit, South Africa. It is the African headquarters of the Fo Guang Shan (Buddha's Light Mountain) Order, covering over 600 acres (2.4 km2). Fo Guang Shan was established in 1967 by Venerable Master Hsing Yun, and is a Mahayana Chinese Buddhism monastic order. The Temple, like its mother order in Taiwan, follows the Linji Chan school of Buddhism as well as the Pure Land School.",
+     "sections": {
+      "History": "The Temple can trace its roots back to 8 March 1992, when the Bronkhorstspruit City Council, under its chief executive and former church minister, Dr Hennie Senekal, who had previously visited Taiwan to promote investment opportunities in his town, donated six hectares of land to the Fo Guang Shan Buddhist Order for a Chinese Buddhist cultural and educational complex.\nThe Fo Guang Shan Religious Affairs Committee subsequently sent Venerable Hui Li to be the founding abbot of the temple, whose main aim is to promote Buddhism on the African continent. Construction began in October 1992; the eventual cost of the temple complex was sixty million South African rand.\nSince then the Temple itself, as well as the Nan Hua Buddhist Temple Guesthouse, African Buddhist Seminary (ABS), Nan Hua Village, Assembly Hall, and a Pureland Ch'an retreat centre have been built. Nan Hua Buddhist Temple has opened branches in other South African cities, in Johannesburg, Bloemfontein, Newcastle, Durban and Cape Town. They are also very active in community, charity, cultural and prison outreach programmes.\nThe main temple was officially opened in 2005 by the seventh and (then) worldwide head abbot, Most Venerable Hsin Pei."
+     }
+    },
+    "af": {
+     "title": "Nan Hua-tempel",
+     "url": "https://af.wikipedia.org/wiki/Nan_Hua-tempel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Nan Hua-tempel (南華寺, Nanhua Si) is die grootste Boeddhistetempel en -kweekskool in Afrika, en is geleë in Bronkhorstspruit in Gauteng, Suid-Afrika. Dit is die Afrika-hoofkwartier van die Fo Guang Shan-orde en is in 1967 gestig. Dit is ’n Mahayana Boeddhistiese kloosterorde.",
+     "sections": {
+      "Geskiedenis": "Die tempel is op 8 Maart 1992 gestig toe die Bronkhorstspruitse stadsraad onder dr. Hennie Senekal, wat Taiwan besoek en beleggingsmoontlikhede op die dorp ondersoek het, ses hektaar grond aan die Fo Guang Shan-orde geskenk het vir ’n Boeddhistiese kultuur- en opvoedingsentrum. Bouwerk het in Oktober 1992 begin; die uiteindelike koste van die tempel was R60 miljoen.\nSedertdien is die tempel, sowel as die Nan Hua-gastehuis, Afrika-Boeddhisteseminaar (ABS), Nan Hua-dorp en ander sentrums gebou. Die tempel het takke in ander Suid-Afrikaanse stede gestig, soos Johannesburg, Bloemfontein, Newcastle, Durban en Kaapstad.\nDie hooftempel is in 2005 geopen deur die sewende en (nou voormalige) wêreldwye hoofab, Hsin Pei."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q512913",
+   "spec_id": "Q512913",
+   "name": "Trust Bank Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04472,
+    "lat": -26.20611
+   },
+   "atlas": {
+    "card_text": "Trust Bank Building is a skyscraper in the Central Business District of Johannesburg, South Africa. It was built in 1970 to a height of 140 metres (460 ft). The building is the former head office of Trust Bank of South Africa, and as such has one of the largest bank vaults in South Africa. The building was sold in February 2003 for Rand 6.4 million (US$640,000).\nLike most skyscrapers in Johannesburg the height is 140 m which is the same height as KwaDukuza eGoli Hotel, Michelangelo Towers, ABSA Tower and Standard Bank Centre, which are all 140 m tall.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q512913",
+    "url": "https://www.wikidata.org/wiki/Q512913",
+    "labels": {
+     "en": "Trust Bank Building",
+     "af": "Trust Bank-gebou"
+    },
+    "description": "architectural structure",
+    "instance_of": [
+     "skyscraper",
+     "bank building"
+    ],
+    "coordinates": {
+     "lat": -26.206111111111,
+     "lng": 28.044722222222
+    },
+    "height": [
+     {
+      "amount": "140",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1970",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Trust Bank Building.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Trust_Bank_Building.jpg/960px-Trust_Bank_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Trust_Bank_Building.jpg",
+     "credit": "Vanbasten 23",
+     "licence": "CC BY-SA 3.0",
+     "date": "2018-07-31",
+     "description": "Trust Bank Building"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Trust Bank Building",
+     "url": "https://en.wikipedia.org/wiki/Trust_Bank_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Trust Bank Building is a skyscraper in the Central Business District of Johannesburg, South Africa. It was built in 1970 to a height of 140 metres (460 ft). The building is the former head office of Trust Bank of South Africa, and as such has one of the largest bank vaults in South Africa. The building was sold in February 2003 for Rand 6.4 million (US$640,000).\nLike most skyscrapers in Johannesburg the height is 140 m which is the same height as KwaDukuza eGoli Hotel, Michelangelo Towers, ABSA Tower and Standard Bank Centre, which are all 140 m tall.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Trust Bank-gebou",
+     "url": "https://af.wikipedia.org/wiki/Trust_Bank-gebou",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Trust Bank-gebou is 'n wolkekrabber in die stadskern van Johannesburg, Suid-Afrika. Dit is in 1970 gebou tot 'n hoogte van 140 m. Die gebou is die voormalige hoofkantoor van die Trust Bank van Afrika, en beskik as sodanig oor een van die grootste bankkluise in Suid-Afrika. Die gebou is in Februarie 2003 vir 6,4 miljoen rand verkoop.\nSoos die meeste wolkekrabbers in Johannesburg is die hoogte 140 m wat dieselfde hoogte is as die KwaDukuza eGoli Hotel, Michelangelo Towers, ABSA Tower en Standard Bank-sentrum, almal 140 m hoog.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q3844400",
+   "spec_id": "Q3844400",
+   "name": "Mandela House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.90877,
+    "lat": -26.23854
+   },
+   "atlas": {
+    "card_text": "The Nelson Mandela National Museum, commonly referred to as Mandela House, is the house on Vilakazi Street, Orlando West, Soweto, South Africa where Nelson Mandela lived from 1946 to 1962. It is located at number 8115, around the corner of Vilakazi and Ngakane Streets and a short distance up the road from Tutu House, the home of Archbishop Emeritus Desmond Tutu. Mandela donated the house to the Soweto Heritage Trust, of which he was the founder, on 1 September 1997 for it to be run as a museum. The house was declared a National Heritage Site in 1999.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3844400",
+    "url": "https://www.wikidata.org/wiki/Q3844400",
+    "labels": {
+     "en": "Mandela House"
+    },
+    "description": "The Nelson Mandela National Museum, commonly referred to as Mandela House, is a house in South Africa.",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.23853611,
+     "lng": 27.90877222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1997-01-01",
+    "opened": "1997",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Orlando"
+    ],
+    "picture_for_reference_only": {
+     "file": "Mandela museum soweto.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Mandela_museum_soweto.jpg/960px-Mandela_museum_soweto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mandela_museum_soweto.jpg",
+     "credit": "No machine-readable author provided. Moongateclimber assumed (based on copyright claims).",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": "Nelson Mandela's former house, now Mandela Family Museum, Soweto, Johannesburg."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mandela House",
+     "url": "https://en.wikipedia.org/wiki/Mandela_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Nelson Mandela National Museum, commonly referred to as Mandela House, is the house on Vilakazi Street, Orlando West, Soweto, South Africa where Nelson Mandela lived from 1946 to 1962. It is located at number 8115, around the corner of Vilakazi and Ngakane Streets and a short distance up the road from Tutu House, the home of Archbishop Emeritus Desmond Tutu. Mandela donated the house to the Soweto Heritage Trust, of which he was the founder, on 1 September 1997 for it to be run as a museum. The house was declared a National Heritage Site in 1999.",
+     "sections": {
+      "History": "Mandela came back  to the house after his release from prison in 1990, despite suggestions from government officials that he find a safer home. At a rally welcoming him home to Soweto his opening words were, \"I have come home at last.\"\nHowever, after 11 days back at the house he moved out again.\nHe later wrote in his autobiography:\n\nThat night I returned with Winnie to No. 8115 in Orlando West. It was only then that I knew in my heart I had left prison. For me No. 8115 was the centre point of my world, the place marked with an X in my mental geography."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q302422",
+   "spec_id": "Q302422",
+   "name": "Ou Raadsaal",
+   "name_af": "Ou Raadsaal, Pretoria",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.18778,
+    "lat": -25.74722
+   },
+   "atlas": {
+    "card_text": "The Ou Raadsaal is a historic building in Pretoria, South Africa, located on the south side of Church Square. The Ou Raadsaal housed the Volksraad, the parliament of the South African Republic, from 1891 to 1902.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q302422",
+    "url": "https://www.wikidata.org/wiki/Q302422",
+    "labels": {
+     "af": "Ou Raadsaal, Pretoria",
+     "en": "Ou Raadsaal"
+    },
+    "description": "building in Pretoria, South Africa",
+    "instance_of": [
+     "parliament building"
+    ],
+    "coordinates": {
+     "lat": -25.74722222,
+     "lng": 28.18777778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q502163"
+    ],
+    "creator": [],
+    "architect": [
+     "Sytze Wierda"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Tshwane Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "RSA Pretoria 2.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RSA_Pretoria_2.jpg/960px-RSA_Pretoria_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:RSA_Pretoria_2.jpg",
+     "credit": "Utilizator:Țetcu Mircea Rareș at ro.wikipedia",
+     "licence": "CC BY-SA 2.5",
+     "date": "2008-02",
+     "description": "Pretoria, Africa de Sud"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ou Raadsaal",
+     "url": "https://en.wikipedia.org/wiki/Ou_Raadsaal",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Ou Raadsaal (English: Old Council Hall) is a historic building in Pretoria, South Africa, located on the south side of Church Square. The Ou Raadsaal housed the Volksraad, the parliament of the South African Republic, from 1891 to 1902.\nThe Ou Raadsaal was commissioned in the late 19th century by the South African Republic as the new seat of government in Pretoria, and was designed by Dutch architect Sytze Wierda in a Renaissance Revival style. The contract for construction was granted to John Johnstone Kirkness, a builder from the Orkney Islands with a prolific building career in the region, at a sum of £82,500. Construction began in February 1889 with the cornerstone laid by President Paul Kruger on 6 May that year, and the work was completed in December 1891. The Transvaal Museum was established in 1892 in the upper floor of Ou Raadsaal, but was soon moved to a separate location when the room was deemed too small for the collection. In 1902, the South African Republic was annexed by the United Kingdom after its defeat in the Second Boer War, abolishing the Volksraad, and the Ou Raadsaal became vacant.\nIn 1999, the Ou Raadsaal was declared a Provincial Heritage Site and is protected in terms of Section 34 of the National Heritage Resources Act (Act 25 of 1999), as it is over 60 years old. The building is also known in English as  the Old Council Chamber or Old Government Building, and in Afrikaans as the Republikeinse Raadsaal.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Ou Raadsaal, Pretoria",
+     "url": "https://af.wikipedia.org/wiki/Ou_Raadsaal%2C_Pretoria",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Ou Raadsaal, 'n historiese gebou aan die suidelike kant van Kerkplein in Pretoria, was die Parlementsgebou van die Transvaalse Republiek aan die einde van die 19de eeu toe Paul Kruger die laaste president van die ou Boererepubliek was.\nDie gebou is ontwerp deur Sytze Wierda en die kontrak vir die bouwerk is aan John Johnstone Kirkness toegestaan teen 'n som van £82 500. Bouwerk is in Februarie 1889 begin, die hoeksteen is op 6 Mei deur President Kruger gelê, en die werk is in Desember 1891 voltooi. Die gebou is in 1989 en weer in 1962 tot sy volle glorie gerestoureer.\nDie styl, soos beskryf deur die argitek, is Italiaanse Renaissance. Die mure is gepleisterde baksteen, wat geverf is om sandsteen na te boots. Daar is 'n lantern wat 'n horlosie huisves op die toring bo die hoofingang. Daar bo-op is die beeld van 'n vrou, sommige mense glo dit is Minerva, die Romeinse godin van oorlog, of 'n standbeeld wat vryheid verteenwoordig.\nDie Ou Raadsaal is verklaar as 'n Provinsiale Erfenisterrein en word beskerm ingevolge Artikel 34 van die Wet op Nasionale Erfenishulpbronne (Wet 25 van 1999), aangesien dit ouer as 60 jaar is.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7598177",
+   "spec_id": "Q7598177",
+   "name": "Standard Bank Centre",
+   "name_af": "Standard Bank-sentrum",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03938,
+    "lat": -26.20659
+   },
+   "atlas": {
+    "card_text": "The Standard Bank Centre is a skyscraper in Johannesburg, South Africa. It is located at the corner of 27 Simmonds Street and 78 Fox Street in the Central Business District of the city. Construction of the building started in 1966 and was completed in 1968. It is 139 m (456 ft) tall. It was also home to Standard Bank, until the company moved to a new site in 1990.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7598177",
+    "url": "https://www.wikidata.org/wiki/Q7598177",
+    "labels": {
+     "en": "Standard Bank Centre",
+     "af": "Standard Bank-sentrum"
+    },
+    "description": "building in Johannesburg",
+    "instance_of": [
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.206594,
+     "lng": 28.039383
+    },
+    "height": [
+     {
+      "amount": "139",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q333353"
+    ],
+    "creator": [],
+    "architect": [
+     "Hubert Petschnigg"
+    ],
+    "commemorates": [],
+    "inception": "1970",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "JHFMARS Standard Bank Centre, cnr Fox, Hollard, Main and Simmonds str Johannesburg St no 1116010 - Copy.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/JHFMARS_Standard_Bank_Centre%2C_cnr_Fox%2C_Hollard%2C_Main_and_Simmonds_str_Johannesburg_St_no_1116010_-_Copy.jpg/960px-JHFMARS_Standard_Bank_Centre%2C_cnr_Fox%2C_Hollard%2C_Main_and_Simmonds_str_Johannesburg_St_no_1116010_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:JHFMARS_Standard_Bank_Centre,_cnr_Fox,_Hollard,_Main_and_Simmonds_str_Johannesburg_St_no_1116010_-_Copy.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-06-28 15:34:47",
+     "description": "This is the Standard bank centre in the city of Johannesburg South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Standard Bank Centre",
+     "url": "https://en.wikipedia.org/wiki/Standard_Bank_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Standard Bank Centre (also known as the Hanging Building or the 78 Fox Street) is a skyscraper in Johannesburg, South Africa. It is located at the corner of 27 Simmonds Street and 78 Fox Street in the Central Business District of the city. Construction of the building started in 1966 and was completed in 1968. It is 139 m (456 ft) tall. It was also home to Standard Bank, until the company moved to a new site in 1990.\nThe building was built from the top-down, meaning that after the central core was built, the floors were suspended from cantilevered arms with the top floors added first, followed by each lower floor.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Standard Bank-sentrum",
+     "url": "https://af.wikipedia.org/wiki/Standard_Bank-sentrum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Standard Bank-sentrum is 'n wolkekrabber in die hart van Johannesburg se finansiële distrik wat tussen 1966 en 1968 as kantoorgebou vir Standard Bank van Suid-Afrika Bpk. opgerig is om 'n ouer Standard Bank-gebou op die perseel te vervang. Vir die verwesenliking van die projek is verskeie nuwe gevorderde boutegnieke ingespan wat in die 1960's as baanbrekend beskou is. So is die wolkekrabber met 'n hoogte van 139 m en 30 000 m² kantoorruimte, wat destyds as die bank se nuwe hoofkwartier beplan is, as ’n “hangende gebou” van bo af ondertoe gebou.\nNá voltooing van die sentrale betonkerntoring met vier skagte, wat volgens die tradisionele boutegniek van glybekisting stapsgewys gegiet is, is drie uitkragende drarakke gebou waaraan die verdiepings \"opgehang\" is. Die boonste verdiepings is eerste voltooi, vervolgens het die laer verdiepings ontstaan. Elkeen van die drarakke dra 'n blok met nege kantoorverdiepings. Bo-aan elkeen van dié drie blokke is 'n drarak met 'n hoogte van 5,4 m gebou om 'n tegniese verdieping te dra wat die lugreëlingsaanlegte, 'n verkoelingsaanleg en skakelaars huisves.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6836671",
+   "spec_id": "Q6836671",
+   "name": "Michelangelo Towers",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05428,
+    "lat": -26.10637
+   },
+   "atlas": {
+    "card_text": "The Michelangelo Towers is a hotel building in Sandton, South Africa. It is a prominent structure in the Sandton skyline and is one of South Africa's elite hotels, having accommodated guests such as former United States President Barack Obama, Oprah Winfrey, Angelina Jolie, Mariah Carey, Paris Hilton, Kanye West, Lady Gaga and Justin Bieber.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6836671",
+    "url": "https://www.wikidata.org/wiki/Q6836671",
+    "labels": {
+     "en": "Michelangelo Towers"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "hotel",
+     "skyscraper"
+    ],
+    "coordinates": {
+     "lat": -26.1064,
+     "lng": 28.054
+    },
+    "height": [
+     {
+      "amount": "140",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2005-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Sandton"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Michelangelo Towers",
+     "url": "https://en.wikipedia.org/wiki/Michelangelo_Towers",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Michelangelo Towers is a hotel building in Sandton, South Africa. It is a prominent structure in the Sandton skyline and is one of South Africa's elite hotels, having accommodated guests such as former United States President Barack Obama, Oprah Winfrey, Angelina Jolie, Mariah Carey, Paris Hilton, Kanye West, Lady Gaga and Justin Bieber.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q123785077",
+   "spec_id": "Q123785077",
+   "name": "Randburg Library",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.0053,
+    "lat": -26.0962
+   },
+   "atlas": {
+    "card_text": "The Randburg Library is a regional library in the City of Johannesburg, South Africa. It is situated inside the Randburg Civic Centre, which houses the Randburg Clinic and Randburg Licensing Department. The Library serves the township of Cosmo City and the surrounding suburbs; it is situated within the Randburg Civic Centre. It falls under the City of Johannesburg's Region B libraries. Randburg Library is leading the cities efforts to digitally transform libraries with initiatives such as mLiteracy. In August 2023, the library was gifted with an inverter to enable patrons to use the library during load shedding. Randburg library is one of 89 libraries in the City of Johannesburg. Libraries are key community centers for learning and knowledge sharing, and educational programs can make a big impact. COJ librarians promote the use of apps such as Overdrive Libby, and African Story Book to c",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q123785077",
+    "url": "https://www.wikidata.org/wiki/Q123785077",
+    "labels": {
+     "en": "Randburg Library"
+    },
+    "description": "Public library in Randburg, Johannesburg, Gauteng, South Africa",
+    "instance_of": [
+     "public library",
+     "library building"
+    ],
+    "coordinates": {
+     "lat": -26.0962,
+     "lng": 28.0053
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Johannesburg Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Randburg library entrance.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Randburg_library_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Randburg_library_entrance.jpg",
+     "credit": "Slippery slope302",
+     "licence": "CC0",
+     "date": "2024-05-05",
+     "description": "The entrance of Randburg library"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Randburg Library",
+     "url": "https://en.wikipedia.org/wiki/Randburg_Library",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Randburg Library is a regional library in the City of Johannesburg, South Africa. It is situated inside the Randburg Civic Centre, which houses the Randburg Clinic and Randburg Licensing Department. The Library serves the township of Cosmo City and the surrounding suburbs; it is situated within the Randburg Civic Centre. It falls under the City of Johannesburg's Region B libraries. Randburg Library is leading the cities efforts to digitally transform libraries with initiatives such as mLiteracy. In August 2023, the library was gifted with an inverter to enable patrons to use the library during load shedding. Randburg library is one of 89 libraries in the City of Johannesburg. Libraries are key community centers for learning and knowledge sharing, and educational programs can make a big impact. COJ librarians promote the use of apps such as Overdrive Libby, and African Story Book (ASb reader) to create a culture of reading. The library had a digital literacy class for homeless people called \"Project: Master Class\" which taught digital skills and online courses to homeless people.",
+     "sections": {
+      "History": "The library was opened in 1962, during a time of rapid growth and development in Randburg. In response to the community's increasing demand for access to information and resources, a small lending library was established in 1957 within the existing municipal buildings. This modest space, staffed by volunteer librarians, was eventually expanded to a larger and more equipped library in 1971."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q2944693",
+   "spec_id": "Q2944693",
+   "name": "Medupi Power Station",
+   "name_af": "Medupi-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.56355,
+    "lat": -23.70441
+   },
+   "atlas": {
+    "card_text": "Medupi Power Station is a dry-cooled coal-fired power station built by Eskom near Lephalale in Limpopo province, South Africa. The station consists of 6 generating units with a nameplate capacity of 794 MW each, bringing the total installed capacity of 4,764 MW.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2944693",
+    "url": "https://www.wikidata.org/wiki/Q2944693",
+    "labels": {
+     "en": "Medupi Power Station",
+     "af": "Medupi Kragsentrale"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -23.7044068,
+     "lng": 27.56355
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Lephalale Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Medupikragstasie, Ellisras, Limpopo, a.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Medupikragstasie%2C_Ellisras%2C_Limpopo%2C_a.jpg/960px-Medupikragstasie%2C_Ellisras%2C_Limpopo%2C_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Medupikragstasie,_Ellisras,_Limpopo,_a.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 3.0",
+     "date": "2015-05-03 12:43",
+     "description": "Medupi power station at Lephalale, Limpopo, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Medupi Power Station",
+     "url": "https://en.wikipedia.org/wiki/Medupi_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Medupi Power Station is a dry-cooled coal-fired power station built by Eskom near Lephalale in Limpopo province, South Africa. The station consists of 6 generating units with a nameplate capacity of 794 MW each, bringing the total installed capacity of 4,764 MW.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Medupi-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Medupi-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Medupi-kragsentrale is 'n nuwe droogverkoelde steenkoolkragsentrale wat vir Eskom gebou is naby Lephalale in die provinsie Limpopo, Suid-Afrika. Nadat dit voltooi is, bestaan die kragsentrale uit ses ketels wat elkeen 800 MW turbines aandryf, en altesaam 4 800 MW elektrisiteit opwek. Dit is die grootse droogverkoelde en vierde grootste steenkoolkragsentrale ter wêreld. Die kontrak om die ketels te voorsien is met Hitachi gesluit, en Alstom het die stoomturbines vir die aanleg voorsien. Teen 'n bedrag van R33,6 miljard is hierdie die grootste kontrak wat Eskom nog aangegaan het. Die ketels is superkrities, wat die algehele doeltreffendheid van die kragsentrale verbeter.\nSteenkool vir Medupi word voorsien vanaf Exxaro se Grootgeluk-steenkoolmyn, noord van die kragstasie. Eskom het 'n kontrak met Exxaro gesluit om vir die volgende 40 jaar 14,6 megaton steenkool per jaar te lewer. Die eerste eenheid sou in September 2011 in bedryf gestel word, met die opvolgende eenhede teen intervalle van 9 maande. Daar is destyds verwag dat die kragsentrale se totale koste R100 miljard sou beloop.\nDie oprig van die kragsentrale het wydverspreide kritiek in Suid-Afrika ontlok. Die regering, wat deur die ANC gelei word, is daarvan beskuldig dat die projek gedryf word omdat die ANC 'n 25%-belang in die onderneming het, en dat die party 'n wins na aan R1 miljard uit die verhandelings sal bekom. Ondersteuners van die projek argumenteer dat die aanleg nodig is vir die lewensbelangrike elektrisite",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2944683",
+   "spec_id": "Q2944683",
+   "name": "Matimba Power Station",
+   "name_af": "Matimba-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.61056,
+    "lat": -23.66833
+   },
+   "atlas": {
+    "card_text": "Matimba Power Station close to Ellisras, Limpopo Province, South Africa, is a dry-cooled coal-fired power plant operated by Eskom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2944683",
+    "url": "https://www.wikidata.org/wiki/Q2944683",
+    "labels": {
+     "en": "Matimba Power Station",
+     "af": "Matimba-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -23.66833333,
+     "lng": 27.61055556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Limpopo"
+    ],
+    "picture_for_reference_only": {
+     "file": "Matimbakragstasie, Ellisras, Limpopo.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Matimbakragstasie%2C_Ellisras%2C_Limpopo.jpg/960px-Matimbakragstasie%2C_Ellisras%2C_Limpopo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Matimbakragstasie,_Ellisras,_Limpopo.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 3.0",
+     "date": "2015-05-03 12:45",
+     "description": "Matimba power station at Lephalale, Limpopo, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Matimba Power Station",
+     "url": "https://en.wikipedia.org/wiki/Matimba_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Matimba Power Station close to Ellisras, Limpopo Province, South Africa, is a dry-cooled coal-fired power plant operated by Eskom.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Matimba-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Matimba-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Matimba-kragstasie is naby Lephalale in die Limpopoprovinsie geleë. Dit is 'n steenkool-aangedrewe kragstasie wat deur Eskom besit en bedryf word. Die woord \"Matimba\" beteken \"krag\" in Tsonga.",
+     "sections": {
+      "Geskiedenis en vermoë": "Die konstruksie van Matimba het in 1981 'n aanvang geneem. Die kragstasie bestaan uit ses 665 MW eenhede met 'n totale vermoë van 3 990 MW, en was die grootste direkte droogverkoelde kragstasie ter wêreld, ten minste totdat die Medupi- en Kusile-kragstasies aanlyn gekom het. Die kragstasie is in diens gestel tussen 1988 en 1993. Steenkool word voorsien deur die Grootegelukmyn op die Waterberg-steenkoolveld. Die myn het 'n geskatte lewensduur van 35 jaar wat tot 50 jaar verleng kan word.\nIn 2012 is die opgradering van die volledige hoofstoomstelsel by Matimba deur Eskom oorweeg. Die werk is suksesvol deur die kragopwekking-afdeling van Babcock International gedoen."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1013435",
+   "spec_id": "Q1013435",
+   "name": "Skukuza",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.5919,
+    "lat": -24.9958
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1013435",
+    "url": "https://www.wikidata.org/wiki/Q1013435",
+    "labels": {
+     "en": "Skukuza",
+     "af": "Skukuza"
+    },
+    "description": "town and rest camp in Kruger National Park",
+    "instance_of": [
+     "town",
+     "tourist cabin",
+     "campground"
+    ],
+    "coordinates": {
+     "lat": -24.9958,
+     "lng": 31.5919
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mbombela Local Municipality",
+     "Ehlanzeni District Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Stevenson-Hamilton-Gedenkbibliotheek, Skukuza.JPG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Stevenson-Hamilton-Gedenkbibliotheek%2C_Skukuza.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Stevenson-Hamilton-Gedenkbibliotheek,_Skukuza.JPG",
+     "credit": "S. Koopman",
+     "licence": "Public domain",
+     "date": "1960",
+     "description": "The Stevenson-Hamilton Memorial Library in Skukuza, Kruger National Park, Mpumalanga, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Skukuza",
+     "url": "https://en.wikipedia.org/wiki/Skukuza",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Skukuza (formerly Reserve, Sabi Bridge and Sikhukhuza), a town in Mpumalanga located 57 km (35 mi) east of Hazyview at the confluence of the N'waswitshaka and Sabie Rivers, is the administrative headquarters of the Kruger National Park.\nIt is also the largest rest camp of the park. It is South Africa's number one game viewing destination and is the most popular game reserve in the country. It is popular with domestic and foreign tourists alike, as the big five game are in relative abundance when compared to other game reserves in the country. The game reserve is situated in a medium rainfall area (770 mm (30 in) of rainfall per year), on the well-wooded banks of the Sabie and N'waswitshaka rivers of Mpumalanga Province.",
+     "sections": {
+      "History": "Before the park was established, the area was home to a few resident tribes and others who were recently employed to build the railway line. The Ngomane clan and assimilated Sambo people lived in the vicinity of present-day Skukuza. The Ngomane clan, formerly subjects of Soshangane, joined forces with the Sambo people and took refuge near the Sabie River after a defeat by Sotho people near Makhulukhulu mountain on the escarpment. Chief Ngomane's people lived near Skukuza until 1905, when the Transvaal Government relocated them to Tenbosch south of the park, where they were displaced again in 1945. Other inhabitants were resettled in villages around Hazyview, such as Hoxani, Cunningmore, Mkhuhlu and the greater Hazyview area. The resident peoples of the area hunted animals with bows and arrows as well as snares, and eventually rifles obtained from the white men. They used the Sabie River for fishing.  Before relocations, Tsonga people occupied the region east of Hazyview, where the majority of private game reserves in Mpumalanga are situated today.\nWhen the government decided to establish a national park during the late 1800s and early 1900s, they sent James Stevenson-Hamilton as the only government official. British troops still occupied the area that today forms the southern part of the park after the Second Boer War. In particular, one of the locations of a British forward position was at the Sabie River in an old block house. After the troops were disbanded, Stevenson-Hamilton decided to make this location his base of operations. The government moved the Tsonga people to villages on the outskirts of Hazyview.\nThe name \"Skukuza\" was given to James Stevenson-Hamilton by his staff, the local Tsonga people, as a nickname. It could be translated as 'to sweep', since Stevenson-Hamilton was perceived to sweep the land clean of poachers and other criminals operating in the area. But according to Dr Henri-Alexandre Junod, an expert in Tsonga history, the name Skukuza reflects the Tsonga people's attitude and resentment towards forced removal from their beautiful and fertile land.\nAfter the Kruger National Park was declared in 1926, the presence of the Selati Railway, which connected Komatipoort to Tzaneen, was considered a potential disruption for the animals. As such, the railway was dismantled. The old bridge across the Sabie River can still be seen from Skukuza.",
+      "Name": "The name \"Lake Panic\" is thought to have been given shortly after the dam was built, as during a cloudburst it was feared the dam would collapse."
+     }
+    },
+    "af": {
+     "title": "Skukuza",
+     "url": "https://af.wikipedia.org/wiki/Skukuza",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Skukuza is die hoofruskamp van die Nasionale Krugerwildtuin. Die naam, aangepas vanaf die Zoeloewoord Sikhukhuza, was 'n troetelnaam vir James Stevenson-Hamilton. Dit beteken 'nuwe besem', omdat Stevenson-Hamilton die gebied 'skoongevee' het van wilddiewe en ander skelms. Die kamp is in 1902 opgerig, en het eers as Sabiebrug (Engels: Sabie Bridge) bekend gestaan tot dit herdoop is na Skukuza in 1936.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2320823",
+   "spec_id": "Q2320823",
+   "name": "Duvha Power Station",
+   "name_af": "Duvha-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.33722,
+    "lat": -25.96389
+   },
+   "atlas": {
+    "card_text": "Duvha Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. The 300 metres (980 ft) tall chimneys at Duvha are the second and third tallest structures in Africa, only a chimney located at the Secunda CTL plant is taller.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2320823",
+    "url": "https://www.wikidata.org/wiki/Q2320823",
+    "labels": {
+     "en": "Duvha Power Station",
+     "af": "Duvha-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -25.96388889,
+     "lng": 29.33722222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1975-11",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Emalahleni Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Duvhakragsentrale buite Witbank, Mpumalanga, a.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Duvhakragsentrale_buite_Witbank%2C_Mpumalanga%2C_a.jpg/960px-Duvhakragsentrale_buite_Witbank%2C_Mpumalanga%2C_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Duvhakragsentrale_buite_Witbank,_Mpumalanga,_a.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 4.0",
+     "date": "2019-06-17",
+     "description": "Duvha Power Station seen from the outskirts of Witbank, Mpumalanga. Bankenveld Golf Estate, with turquoise roofs, is seen in the foreground."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Duvha Power Station",
+     "url": "https://en.wikipedia.org/wiki/Duvha_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Duvha Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. The 300 metres (980 ft) tall chimneys at Duvha are the second and third tallest structures in Africa, only a chimney located at the Secunda CTL plant is taller.",
+     "sections": {
+      "History": "Construction of Duvha Power Station started in November 1975 and the last unit came into operation in 1984.\nIn 1993 Duvha became the first power station in the world to be retrofitted with pulse jet fabric filter plants on three of its six units. These plants contribute largely to the reduction of air pollution by removing 99.99% of the fly ash, which otherwise would be released into the air through the station's chimneys.\nOn 8 January 2003, Unit 2 generator exploded while being returned to service after a malfunction. On 9 February 2011 another unit failed catastrophically while performing over speed testing. The units are over speed rated at 3600 rpm and the last recorded speed before failure was 4250 rpm.\nIt was the first power station in South Africa to have a black power station manager, Ehud Matya."
+     }
+    },
+    "af": {
+     "title": "Duvha-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Duvha-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Duvha-kragstasie in Mpumalanga, Suid-Afrika, is 'n steenkoolkragsentrale wat deur Eskom bedryf word. Die 300 meter-hoë skoorstene by Duvha is die tweede en derde hoogste strukture in Afrika, slegs 'n skoorsteen in die Secunda CTL-aanleg is hoër.",
+     "sections": {
+      "Geskiedenis": "Bouwerk aan die Duvha-kragstasie het in November 1975 begin en die laaste eenheid is in 1984 in werking gestel. \nIn 1993 word Duvha die eerste kragstasie in die wêreld wat toegerus is met polsstraalfilteraanlegte op drie van sy ses eenhede. Hierdie aanlegte dra grootliks by tot die vermindering van lugbesoedeling deur 99,99% van die vliegas te verwyder, wat andersins deur die stasie se skoorstene in die lug vrygestel sou word. \nOp 8 Januarie 2003 het die eenheid 2-kragopwekker ontplof terwyl hy na 'n wanfunksie weer in gebruik gestel is. Op 9 Februarie 2011 het 'n ander eenheid katastrofies gefaal tydens 'n spoedtoetsing. Die eenhede het 'n topsnelheid van 3600 r/min en die laaste waargenome snelheid voor die mislukking was 4250 r/min. \nDit was die eerste kragstasie in Suid-Afrika wat 'n swart kragstasiebestuurder, Ehud Matya, gehad het."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1478192",
+   "spec_id": "Q1478192",
+   "name": "Kendal Power Station",
+   "name_af": "Kendal-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.97139,
+    "lat": -26.09
+   },
+   "atlas": {
+    "card_text": "Kendal Power Station is a coal-fired power station in Mpumalanga, South Africa. It is sited in a coal-mining area; one of its sources is AEMFC's coal mine at Vlakfontein, near Ogies.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1478192",
+    "url": "https://www.wikidata.org/wiki/Q1478192",
+    "labels": {
+     "en": "Kendal Power Station",
+     "af": "Kendal-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.09,
+     "lng": 28.97138889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": {
+     "file": "Kendal Power Station.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kendal_Power_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Kendal_Power_Station.jpg",
+     "credit": "Bruce Paulmac",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-06-24",
+     "description": "Kendal Power Station"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kendal Power Station",
+     "url": "https://en.wikipedia.org/wiki/Kendal_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kendal Power Station is a coal-fired power station in Mpumalanga, South Africa. It is sited in a coal-mining area; one of its sources is AEMFC's coal mine at Vlakfontein, near Ogies.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kendal-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Kendal-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Kendal-kragstasie is 'n steenkool-aangedrewe kragsentrale in Mpumalanga, Suid-Afrika, omtrent 40km suidwes van Witbank af, en word deur Eskom bedryf. Dit is in 'n gebied waar steenkool ontgin word en ontvang onder andere kole vanaf AEMFC se steenkoolmyn by Vlakfontein naby Ogies.\nKendal is tussen 1982 en 1993 gebou. Die eerste eenheid het in 1988 aanlyn gekom. Krag word by hulle ses 686 MW eenhede opgewek, wat 'n totale kapasiteit van 4 116 MW lewer. Die aanleg het 'n turbine Maksimum Deurlopende Waardering van 35,30%.\nDie Kusile-kragstasie is 15 km suid van Kendal geleë.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q11974989",
+   "spec_id": "Q11974989",
+   "name": "Hendrina Power Station",
+   "name_af": "Hendrina-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.6,
+    "lat": -26.03333
+   },
+   "atlas": {
+    "card_text": "Hendrina Power Station in Mpumalanga, South Africa, is one of South Africa's oldest operating power stations.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q11974989",
+    "url": "https://www.wikidata.org/wiki/Q11974989",
+    "labels": {
+     "en": "Hendrina Power Station",
+     "af": "Hendrina-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.03333333,
+     "lng": 29.6
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga",
+     "Steve Tshwete Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Polution in the highveld.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Polution_in_the_highveld.jpg/960px-Polution_in_the_highveld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Polution_in_the_highveld.jpg",
+     "credit": "Hein waschefort",
+     "licence": "CC BY-SA 3.0",
+     "date": "2007-11-03 08:03:07",
+     "description": "Coal mines and power stations polluting Mpumalanga, a highland province of South Africa. Informal settlements and shanty-towns surround these industrial plants."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Hendrina Power Station",
+     "url": "https://en.wikipedia.org/wiki/Hendrina_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hendrina Power Station in Mpumalanga, South Africa, is one of South Africa's oldest operating power stations.",
+     "sections": {
+      "History": "Hendrina Power Station came into operation between June 1970 and December 1976. Between 1995 and 1997 half of Hendrina's 10 units were refurbished and the other half between 1999 and 2001."
+     }
+    },
+    "af": {
+     "title": "Hendrina-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Hendrina-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Hendrina-kragstasie in Mpumalanga is een van Suid-Afrika se oudste werkende kragstasies.",
+     "sections": {
+      "Geskiedenis": "Hendrina-kragstasie is tussen Junie 1970 en Desember 1976 in werking gestel. Tussen 1995 en 1997 is die helfte van Hendrina se tien eenhede opgeknap en die ander helfte tussen 1999 en 2001."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q3434255",
+   "spec_id": "Q3434255",
+   "name": "Arnot Power Station",
+   "name_af": "Arnot-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.78956,
+    "lat": -25.94384
+   },
+   "atlas": {
+    "card_text": "Arnot Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. Coal from the Arnot coal mine directly feeds the station.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3434255",
+    "url": "https://www.wikidata.org/wiki/Q3434255",
+    "labels": {
+     "en": "Arnot Power Station",
+     "af": "Arnot-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -25.94384,
+     "lng": 29.78956
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga"
+    ],
+    "picture_for_reference_only": {
+     "file": "South Africa-Mpumalanga-Middelburg-Arnot Power Station01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/South_Africa-Mpumalanga-Middelburg-Arnot_Power_Station01.jpg/960px-South_Africa-Mpumalanga-Middelburg-Arnot_Power_Station01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_Africa-Mpumalanga-Middelburg-Arnot_Power_Station01.jpg",
+     "credit": "Gerhard Roux &lt;gerhard@sundown.homeip.net&gt;",
+     "licence": "CC BY-SA 4.0",
+     "date": "2007-01-10",
+     "description": "Arnot Power Station, Middelburg, South Africa (coal plant)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Arnot Power Station",
+     "url": "https://en.wikipedia.org/wiki/Arnot_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Arnot Power Station in Mpumalanga, South Africa, is a coal-fired power plant operated by Eskom. Coal from the Arnot coal mine directly feeds the station.",
+     "sections": {
+      "History": "Construction of Arnot started in 1968, this generation unit went on line in 1971 and the station was fully operational by 1975. Between 1992 and 1997 three of its units were mothballed due to Eskom's surplus generating capacity, but they were brought back online in January 1997, November 1997 and December 1998 respectively.\nThe cooling towers were constructed using a unique convex slip-form process by the contractor Concor.\nArnot was bombed in 1981 as part of UMkhonto weSizwe's campaign against Apartheid and the South African government's nuclear weapons program."
+     }
+    },
+    "af": {
+     "title": "Arnot-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Arnot-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Arnot-kragstasie in Mpumalanga, Suid-Afrika, is 'n steenkoolkragstasie wat deur Eskom bedryf word. Steenkool van die Arnot-steenkoolmyn voer die stasie direk.",
+     "sections": {
+      "Geskiedenis": "Die bouwerk aan Arnot het in 1968 begin, hierdie opwekkingseenheid is in 1971 in gebruik geneem en die stasie was teen 1975 volledig in gebruik. Tussen 1992 en 1997 is drie van sy eenhede tydelik gesluit weens Eskom se oorskotproduksievermoë, maar dit is in Januarie 1997, November 1997 en Desember 1998 onderskeidelik weer aanlyn gebring."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1663455",
+   "spec_id": "Q1663455",
+   "name": "Ingula Pumped Storage Scheme",
+   "name_af": "Ingula-pompopgaarskema",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.58799,
+    "lat": -28.28016
+   },
+   "atlas": {
+    "card_text": "The Ingula Pumped Storage Scheme is a pumped-storage power station in the escarpment of the Little Drakensberg range straddling the border of the KwaZulu-Natal and Free State provinces, South Africa. It is about 22 km (14 mi) North-East of Van Reenen.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1663455",
+    "url": "https://www.wikidata.org/wiki/Q1663455",
+    "labels": {
+     "en": "Ingula Pumped Storage Scheme",
+     "af": "Ingula pomp-opgaarskema"
+    },
+    "description": "power station in South Africa",
+    "instance_of": [
+     "pumped-storage power station"
+    ],
+    "coordinates": {
+     "lat": -28.28016388888889,
+     "lng": 29.58798611111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "KwaZulu-Natal",
+     "Free State"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ingula Pumped Storage Scheme",
+     "url": "https://en.wikipedia.org/wiki/Ingula_Pumped_Storage_Scheme",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Ingula Pumped Storage Scheme (previously named Braamhoek) is a pumped-storage power station in the escarpment of the Little Drakensberg range straddling the border of the KwaZulu-Natal and Free State provinces, South Africa. It is about 22 km (14 mi) North-East of Van Reenen.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Ingula-pompopgaarskema",
+     "url": "https://af.wikipedia.org/wiki/Ingula-pompopgaarskema",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Ingula-pompopgaarskema (voorheen bekend as Braamhoek) is tussen 2005 en 2017 deur Eskom en CMC Impregilo Mavundla ('n gesamentlike onderneming) teen die hange van die Klein Drakensberge op die grens tussen die Vrystaat en KwaZulu-Natal, Suid-Afrika opgerig.\nDie skema bestaan ​​uit 'n boonste (Bedforddam) en 'n onderste dam (Bramhoekdam) 4,6 km van mekaar af en verbind deur tonnels. Die ondergrondse kragsentrale huisves 4 x 333 MW omkeerbare pompturbines. Die skema is teen 'n koste van R27 miljard gebou en is in 2017 in werking gestel.\nDie opgaar-elektrisiteitsaanleg word gebruik om gedurende spits-aanvraagtye van die dag bykomende elektrisiteit op kort kennisgewing op te wek. Gedurende die nag word oortollige krag op die netwerk, wat deur konvensionele steenkool- en kernkragstasies opgewek word, gebruik om water na die boonste reservoir te pomp.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q941797",
+   "spec_id": "Q941797",
+   "name": "Koeberg Nuclear Power Station",
+   "name_af": "Koeberg",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.43194,
+    "lat": -33.67667
+   },
+   "atlas": {
+    "card_text": "Koeberg Nuclear Power Station is a nuclear power station in South Africa and is the only one built on the African continent. It is located 30 km north of Cape Town, near Melkbosstrand on the west coast. It is owned and operated by the country's state-owned electricity public utility, Eskom.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q941797",
+    "url": "https://www.wikidata.org/wiki/Q941797",
+    "labels": {
+     "af": "Koeberg Kernkragsentrale",
+     "en": "Koeberg Nuclear Power Station"
+    },
+    "description": "nuclear power station in South Africa",
+    "instance_of": [
+     "nuclear power plant"
+    ],
+    "coordinates": {
+     "lat": -33.67666667,
+     "lng": 18.43194444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1985-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Western Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Koebergnps.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Koebergnps.jpg/960px-Koebergnps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Koebergnps.jpg",
+     "credit": "Pipodesign Philipp P Egli",
+     "licence": "CC BY 3.0",
+     "date": "04/12/06",
+     "description": "Koeberg nuclear power station"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Koeberg Nuclear Power Station",
+     "url": "https://en.wikipedia.org/wiki/Koeberg_Nuclear_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Koeberg Nuclear Power Station is a nuclear power station in South Africa and is the only one built on the African continent. It is located 30 km north of Cape Town, near Melkbosstrand on the west coast. It is owned and operated by the country's state-owned electricity public utility, Eskom.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Koeberg",
+     "url": "https://af.wikipedia.org/wiki/Koeberg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Koeberg in die provinsie Wes-Kaap (Republiek van Suid-Afrika) is die eerste en enigste kernkragsentrale op die vasteland van Afrika, wat op 15 Maart 1984 sy kritiese fase bereik. Op 4 April van dieselfde jaar begin die kernreaktor vir die eerste keer elektrisiteit opwek, gevolg deur die tweede reaktor op 25 Julie 1985.\nKoeberg beskik oor twee turbogenerators van 921 megawatt elk, wat tot die grootstes in die Suidelike Halfrond behoort.",
+     "sections": {
+      "Geskiedenis": "Die Suid-Afrikaanse Elektrisiteitsvoorsieningskommissie (Eskom) het reeds in Mei 1971 die plaas Duynefontein, sowat 28 km noord van Kaapstad, gekoop wat as geskik vir die oprigting van 'n kernkragsentrale geag is. Seewater van die Atlantiese Oseaan kan hier vir verkoeling gebruik word, wat groot hoeveelhede vars water bespaar. Die knellende tekort aan water, wat deur droogtes versterk word, maak binnelandse steenkoolsentrales met hulle groot behoeftes aan verkoelingswater minder aantreklik, alhoewel Suid-Afrika oor groot afsettings van steenkool beskik. Met die oprigting van Koeberg het die Kaap minder afhanklik van die Mpumalangase steenkoolsentrales geword, wat in 1983 in naastenby 90 persent van sy kragbehoeftes voorsien het.\nMaar eers met die begin van die oliekrisis in 1973, wat op die Jom Kippoeroorlog in Oktober van dieselfde jaar gevolg het, het die projek van 'n Suid-Afrikaanse kernkragsentrale lewensvatbaar geword. Suid-Afrika het onder die boikot van Arabiese state gely wat destyds geweier het om ru-olie direk na die land uit te voer. Die RSA is in dié tyd gedwing om olie teen hoër pryse op die vrye mark te koop. Tegelykertyd het Eskom daarvoor gepleit om die steenkoolreserwes van die land eerder vir die bestaande kragsentrales, die SASOL-projek en vir die uitvoer na oorsese lande te gebruik.\nSuid-Afrika het eers beoog om 'n Switsers-Nederlandse aanbod vir die oprigting van 'n kernkragsentrale goed te keur, maar weens politieke drukgroepe in Nederland en hulle optrede teen Suid-Afrika is dié projek uiteindelik gestaak.\n'n Frans-Belgiese konsortium van Framatome, Spie-Batignolles en Alsthom het geblyk om meer betroubaar te wees. Die verdrag oor die Koeberg-projek is in Augustus 1976 in Johannesburg en Parys onderteken, en 'n tweesydige ooreenkoms tussen Frankryk en Suid-Afrika is in Oktober van dié jaar bereik. Die Franse het oor die grootste kapasiteit van kernkragsentrales in Europa beskik en was soos België nie bereid om die handel met Suid-Afrika weens politieke geskille te laat vaar nie. Daarbenewens het Franse banke 82 persent van die kapitaal verskaf wat vir die oprigting van Koeberg noodsaaklik was, terwyl Frankryk ook aangebied het om Koeberg se kernafval te verwerk.\nDie Frans-Belgiese reaktor was gebaseer op 'n Amerikaanse tipe drukwaterreaktor, wat oorspronklik deur die Amerikaanse maatskappy Westinghouse ontwerp is.\nIn Desember 1982 is Koeberg gebombardeer terwyl dit nog in aanbou was. Umkhonto we Sizwe, die gewapende vleuel van die African National Congress (ANC), het verantwoordelikheid vir die aanval aanvaar. Die bomaanval self is deur 'n enkele individu uitgevoer: Rodney Wilkinson, wat voorheen in die Suid-Afrikaanse Weermag gedien en in Angola geveg het. Wilkinson, wat vroeër tydens die konstruksiefase by die Koeberg-terrein gewerk het, het laat in 1980 'n stel planne van die fasiliteit na sy kontakte binne die ANC gesmokkel. Die bomaanval het plaasgevind kort voordat die aanleg na verwagting in bedryf sou gestel word. "
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q15273525",
+   "spec_id": "Q15273525",
+   "name": "Royal Observatory, Cape of Good Hope",
+   "name_af": "Koninklike Sterrewag aan die Kaap die Goeie Hoop",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.47739,
+    "lat": -33.93436
+   },
+   "atlas": {
+    "card_text": "The Royal Observatory, Cape of Good Hope, is a former scientific institution in South Africa. Founded by the British Board of Longitude in 1820, its main building is now the headquarters building of the South African Astronomical Observatory.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15273525",
+    "url": "https://www.wikidata.org/wiki/Q15273525",
+    "labels": {
+     "en": "Royal Observatory, Cape of Good Hope",
+     "af": "Koninklike Sterrewag aan die Kaap die Goeie Hoop"
+    },
+    "description": "former observatory in Cape Town, South Africa, and headquarters of the South African Astronomical Observatory",
+    "instance_of": [
+     "astronomical observatory",
+     "headquarters"
+    ],
+    "coordinates": {
+     "lat": -33.93436111111111,
+     "lng": 18.47738888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "15",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Main building of Royal Observatory, Cape of Good Hope.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Main_building_of_Royal_Observatory%2C_Cape_of_Good_Hope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Main_building_of_Royal_Observatory,_Cape_of_Good_Hope.jpg",
+     "credit": "Janus Brink",
+     "licence": "CC0",
+     "date": "2015-03-21",
+     "description": "Main building of former Royal Observatory, Cape of Good Hope"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Royal Observatory, Cape of Good Hope",
+     "url": "https://en.wikipedia.org/wiki/Royal_Observatory%2C_Cape_of_Good_Hope",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Royal Observatory, Cape of Good Hope, is a former scientific institution in South Africa. Founded by the British Board of Longitude in 1820, its main building is now the headquarters building of the South African Astronomical Observatory.\nThe institution was located on a small hill 5 kilometres (3.1 miles) south-east from the centre of Cape Town. During the succeeding century a suburb of the city formed in the area; the suburb was named Observatory after the pre-existing Royal Observatory. It was declared a National Heritage Site in December 2018 and has also been the subject of an ICOMOS/IAU Case Study as a World Heritage Site.",
+     "sections": {
+      "History": "The proposal for a Southern observatory in all likelihood originated among the same group of people who founded the Royal Astronomical Society in the United Kingdom. The official establishment of the Royal Observatory, Cape of Good Hope occurred on 20 October 1820 through an Order in Council of King George IV of the United Kingdom. It remained a separate entity until 1972 when it was amalgamated with the Republic Observatory Johannesburg to form the present-day South African Astronomical Observatory. Its site is now the headquarters of the South African Astronomical Observatory.\nIn accordance with its mandate, the principal activity of the Observatory was astrometry, and it was over its existence responsible for publishing many catalogues of star positions. In the 20th century it turned in part towards astrophysics, but by the nineteen-fifties the city lights of Cape Town had rendered work on faint objects impossible and a new site in the Karoo semi-desert was sought. An agreement to facilitate this was ratified on 23 September 1970. Nevertheless, several telescopes remained in operation until the 1990s. These are rarely made use of today except for public outreach events. Alan Cousins was the last serious observer to work from the Royal Observatory site.\nThe Royal Observatory was responsible for a number of significant events in the history of astronomy. The second HM Astronomer, Thomas Henderson, aided by his assistant, Lieutenant William Meadows, made the first observations that led to a believable stellar parallax, namely of Alpha Centauri. However, he lost priority as the discoverer of stellar parallax to Friedrich Wilhelm Bessel, who published his own (later) observations of 61 Cygni before Henderson got around to his.\nAround 1840, Thomas Maclear re-measured the controversial meridian of Nicolas-Louis de La Caille, showing that the latter's geodetic measurements had been correct but that nearby mountains had affected his latitude determinations.\nIn 1882, David Gill obtained long-exposure photographs of the great comet of that year showing the presence of stars in the background. This led him to undertake in collaboration with J.C. Kapteyn of Groningen the Cape Photographic Durchmusterung, the first stellar catalogue prepared by photographic means. In 1886, he proposed to Admiral A.E.B. Mouchez of Paris Observatory the holding of an international congress to promote a photographic catalogue of the whole sky. In 1887 this congress took place in Paris and resulted in the Carte du Ciel project. The Cape Observatory was assigned the zone between declinations −40° and −52°. The Carte du Ciel is regarded as the precursor of the International Astronomical Union.\nIn 1897 Frank McClean, a close friend of Gill's and the donor of the McClean telescope, discovered the presence of oxygen in a number of stars using an objective prism attached to the Astrographic Telescope.\nIn 1911, J.K.E. Halm, then the Chief Assistant, put forward a pioneering paper on s"
+     }
+    },
+    "af": {
+     "title": "Koninklike Sterrewag aan die Kaap die Goeie Hoop",
+     "url": "https://af.wikipedia.org/wiki/Koninklike_Sterrewag_aan_die_Kaap_die_Goeie_Hoop",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Koninklike Sterrewag aan die Kaap die Goeie Hoop was 'n sterrewag en wetenskaplike instelling in Kaapstad, Suid-Afrika. Dit is deur die Britse Raad van die Lengtegraad in 1820 gestig en die hoofgebou huisves deesdae die hoofkwartier van die Suid-Afrikaanse Astronomiese Sterrewag.\nDie instelling was op 'n klein heuweltjie 5 km suidoos van die sentrum van Kaapstad geleë. Gedurende die daaropvolgende eeu het 'n voorstad in die gebied van die Observatorium gevorm en is na aanleiding daarvan Observatory genoem. Die sterrewag het weens die stad se ligte mettertyd sy effektiwiteit begin verloor, tog het verskeie teleskope tot in die 1990's in gebruik gebly. Hierdie teleskope word deesdae selde gebruik, behalwe vir publieke skakeling en bewusmaking. Alan Cousins was die laaste ernstige waarnemer wat vanaf die Kaapse Koninklike Sterrewag se terrein gewerk het. Dit is in Desember 2018 tot 'n Nasionale Erfenisterrein verklaar en was deel van 'n gevallestudie deur die Internasionale Raad vir Monumente en Terreine (ICOMOS) vir 'n Wêrelderfenisterrein.",
+     "sections": {
+      "Geskiedenis": "Die geskiedenis van die Koninklike Sterrewag was reeds die onderwerp van verskeie werke. Die voorstel vir die bou van 'n sterrewag in Suid Afrika het heel waarskynlik sy ontstaan by dieselfde groep wat die Royal Astronomical Society in die Verenigde Koninkryk gestig het. Die amptelike stigting van die Koninklike Sterrewag, Kaap die Goeie Hoop, het op 20 Oktober 1820  plaasgevind deur 'n bevel van Koning George IV van die Verenigde Koninkryk. Gedurende die 19de eeu is die Sterrewag beskou as die belangrikste verwysingsbron vir wetenskaplike sake aan die Kaapkolonie. Dit het 'n aparte entiteit gebly tot 1972 toe dit met die Republiek-sterrewag van Johannesburg saamgesmelt het om die huidige Suid-Afrikaanse Astronomiese Sterrewag te vorm. Dit het gedien as die bewaarplek vir standaardgewigte en -mate van die Kolonie en was verantwoordelik vir tydhouding en geodetiese opmeting. Die Sterrewag besit ook 'n lang reeks meteorologiese rekords.  'n Magnetiese observatorium is in 1841 gebou, maar het gedurende die daaropvolgende dekade afgebrand.\nDie Sterrewag het hoofsaaklik op astrometrie gefokus en is verantwoordelik vir die publikasie van verskeie katalogusse van sterposisies en ander navorsing. \nIn die 20ste eeu het dit ook na astrofisika gekyk, maar teen die vyftigerjare het Kaapstad se stadsligte die waarneming van dowwe sterre en hemelliggame só bemoeilik dat 'n nuwe terrein in die veel donkerder, droë Karoo gesoek moes word. 'n Amptelike ooreenkoms met betrekking to die verskuiwing is op 23 September 1970 bekragtig. \nDie Koninklike Sterrewag was verantwoordelik vir 'n hele aantal belangrike gebeurtenisse in die geskiedenis van sterrekunde. Die tweede koninklike Sterrekundige aan die Kaap, Thomas Henderson en sy assistent, Luitenant William Meadows, het die eerste waarnemings gemaak wat tot 'n geloofwaardige sterparallaks gelei het, naamlik van Alpha Centauri. Hy moes egter die erkenning as die ontdekker van sterparallaks aan Friedrich Wilhelm Bessel afstaan, aangesien Bessel sy latere waarnemings van 61 Cygni gepubliseer het voor Henderson sy waarneming gepubliseer het.\nOmstreeks 1840 het Thomas Maclear die metings van die omstrede meridiaan van Nicolas-Louis de La Caille bevestig. Dit het getoon het dat La Caille se geodetiese metings korrek was, hoewel berge sy bepalings van die breedtegraad beïnvloed het.\nIn 1882 het David Gill lang beligte foto's van die groot komeet van 1882 gemaak. Dit het die teenwoordigheid van sterre in die agtergrond getoon en daartoe gelei dat hy, in samewerking met JC Kapteyn van Groningen, die Kaapse Fotografiese Durchmusterung aangepak het, die eerste sterrekatalogus wat met behulp van fotografie gemaak is. Na 'n voorstel van Gill aan Admiraal AEB Mouchez van die Paryse Sterrewag, is 'n internasionale kongres om 'n fotografiese katalogus van die hele hemelruim te maak in 1887 in Parys gehou. Dit het tot die Carte du Ciel -projek gelei, wat beskou word as die voorloper van die Internasionale Astronomiese Unie. Die sone"
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q1783786",
+   "spec_id": "Q1783786",
+   "name": "Two Oceans Aquarium",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41767,
+    "lat": -33.90806
+   },
+   "atlas": {
+    "card_text": "The Two Oceans Aquarium is an aquarium located at the Victoria & Alfred Waterfront in Cape Town, Western Cape, South Africa. The aquarium was opened on the 13 November 1995 and comprises several exhibition galleries with large viewing windows: The aquarium is named for its location, where the Indian and Atlantic Ocean meet.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1783786",
+    "url": "https://www.wikidata.org/wiki/Q1783786",
+    "labels": {
+     "en": "Two Oceans Aquarium"
+    },
+    "description": "aquarium in Cape Town, South Africa",
+    "instance_of": [
+     "public aquarium",
+     "recreational dive site",
+     "inland dive site"
+    ],
+    "coordinates": {
+     "lat": -33.908055555556,
+     "lng": 18.417666666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1995-11-13",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Two Oceans Aquarium entrance.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Two_Oceans_Aquarium_entrance.jpg/960px-Two_Oceans_Aquarium_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Two_Oceans_Aquarium_entrance.jpg",
+     "credit": "HelenOnline",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-04-23 12:09:08",
+     "description": "Entrance to the Two Oceans Aquarium, V&amp;A Waterfront, Cape Town, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Two Oceans Aquarium",
+     "url": "https://en.wikipedia.org/wiki/Two_Oceans_Aquarium",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Two Oceans Aquarium is an aquarium located at the Victoria & Alfred Waterfront in Cape Town, Western Cape, South Africa. The aquarium was opened on the 13 November 1995 and comprises several exhibition galleries with large viewing windows:  The aquarium is named for its location, where the Indian and Atlantic Ocean meet.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6916927",
+   "spec_id": "Q6916927",
+   "name": "Mostert's Mill",
+   "name_af": "Mostert se meul",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46617,
+    "lat": -33.95211
+   },
+   "atlas": {
+    "card_text": "Mostert's Mill is a historic windmill in Mowbray, Cape Town, South Africa. It was built in 1796 and is the oldest surviving complete windmill in South Africa. It was almost completely destroyed by a wildfire on 18 April 2021 but was fully restored by April 2024 and is once more operational and used to grind wheat into whole meal, using the power of the wind. The oldest windmill in South Africa is the De Nieuwe Molen mill in Cape Town, built in 1782.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6916927",
+    "url": "https://www.wikidata.org/wiki/Q6916927",
+    "labels": {
+     "en": "Mostert's Mill",
+     "af": "Mostert se meul"
+    },
+    "description": "former windmill in Africa",
+    "instance_of": [
+     "windmill"
+    ],
+    "coordinates": {
+     "lat": -33.95211111111111,
+     "lng": 18.466166666666666
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1796",
+    "opened": null,
+    "removed_or_demolished": "2021-04-18",
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 111 0064 004-Mosterts Mill-Wynberg-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/9_2_111_0064_004-Mosterts_Mill-Wynberg-s.jpg/960px-9_2_111_0064_004-Mosterts_Mill-Wynberg-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_111_0064_004-Mosterts_Mill-Wynberg-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/111/0064/004."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mostert's Mill",
+     "url": "https://en.wikipedia.org/wiki/Mostert%27s_Mill",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mostert's Mill (Afrikaans: Mostert se Meul) is a historic windmill in Mowbray, Cape Town, South Africa. It was built in 1796 and is the oldest surviving complete windmill in South Africa. It was almost completely destroyed by a wildfire on 18 April 2021 but was fully restored by April 2024 and is once more operational and used to grind wheat into whole meal, using the power of the wind. The oldest windmill in South Africa is the De Nieuwe Molen mill in Cape Town, built in 1782.",
+     "sections": {
+      "History": "The mill was built around 1796 as a private mill on the farm 'Welgelegen', owned by Gysbert van Renen and was named after his son-in-law, Sybrand Mostert, after Van Renen's death. It was the first privately owned mill in Cape Town, Cape Colony. Prior to the British occupation of the Cape in the Battle of Muizenberg in 1795, only mills controlled by the Dutch East India Company were allowed. Mostert's Mill had ceased working by 1873 but was owned by the Mostert family until 1889, when it was sold to a Mr Wilks, who sold it in 1891 to Cecil Rhodes. The mill became derelict but a restoration was undertaken by the Dutch millwright Christiaan Bremer. The restored mill was opened on 1 February 1936 by Dr Lorentz, the Minister Plenipotentiary and Envoy Extraordinary to the Netherlands. The ceremony was attended by the Prime Minister, General Hertzog, and flour was ground for the guests.\nThe mill was worked on occasion but it again became derelict during the Second World War. In 1986, the windshaft broke and the sails crashed to the ground. The Vernacular Architecture Society of South Africa started a campaign to preserve the mill, leading to the formation of the Friends of Mostert's Mill in 1993. A further restoration in 1995 by Dunning-Bremer  (who restored the mill in 1935) returned the mill to working order again at a cost of R245,000.\nOn 18 April 2021, the mill was gutted in a fire that had started on Table Mountain and destroyed several buildings, including one of the libraries of the University of Cape Town. The fire also destroyed four thatched houses behind the mill. At the time of the fire, Mostert's Mill was South Africa's oldest working mill.\nBy March 2023, it was reported that the mill had been almost completely restored following the fire of April 2021.  The restoration had been undertaken by the Friends of Mostert's Mill, a non-profit organisation."
+     }
+    },
+    "af": {
+     "title": "Mostert se meul",
+     "url": "https://af.wikipedia.org/wiki/Mostert_se_meul",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mostert se meul in Mowbray is die enigste oorblywende windmeul in 'n werkende toestand in Suider-Afrika. Omdat die maal van koring een van Suid-Afrika se oudste nywerhede is, is die meul een van die bekendste historiese besienswaardighede in die land. Die meul is ernstig beskadig op 18 April 2021 tydens 'n bosbrand. Na die vernietigende brand is 'n restourasieproses van stapel gestuur om die meul tot sy vorige glorie te herstel.",
+     "sections": {
+      "Geskiedenis": "Die plaas Welgelegen het in 1756 die eiendom geword van Jacob van Reenen.  Aan die einde van die eeu erf sy seun Dirk Gysbert dit en weens die jaartal op een van die balke, word aanvaar dat hy die klein plaaswindmeul laat bou het. Op sy beurt verkoop hy die plaas aan sy skoonseun Sybrand Mostert.  Voor 1873 was die meul reeds nie meer in gebruik nie. Na verskeie ander eienaars koop Cecil John Rhodes die plaas in 1891 en word dit deel van die landgoed Groote Schuur. In sy testament bemaak Rhodes die landgoed (dus ook die meul) aan die volk van Suid-Afrika. In 1935 was die meul so vervalle dat die staat met die steun van die Nederlandse regering en die organisasie De Hollandsche Molen die Groningse meulbouersbedryf  Th. Bremer opdrag gee om dit te herstel. Die wieke was 'n geskenk van die Nederlandse volk. Op 1 Februarie 1936 is die gerestoureerde meul in die aanwesigheid van die eerste minister, J.B.M. Hertzog, heropen. By daardie geleentheid is ook koring gemaal. Deur die jare heen het die meul weer agteruitgegaan, deels ook omdat die meul nie gebruik is nie. Besorgde inwoners van Kaapstad het die organisasie “Vriende van Mostert se meul” gevorm  en in 1995 het dieselfde Nederlandse firma weer restourasiewerk uitgevoer. Kanonkop by Brackenfell het oorspronklik die meulstene vir die Kaapse windmeulens gelewer."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q2617701",
+   "spec_id": "Q2617701",
+   "name": "Mzoli's",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.56972,
+    "lat": -33.97639
+   },
+   "atlas": {
+    "card_text": "Mzoli's was a butchery in Gugulethu, a township on the outskirts of Cape Town, South Africa. Since Mzoli's opened in early 2003, the restaurant had become a popular gathering spot for Cape Town residents and a tourist attraction. It was praised by international visitors including restaurateur Jamie Oliver. Mzoli's was criticized by local residents and the media for its lack of safety, due to the prevalence of gangs. The restaurant closed indefinitely in May 2021 due to several factors. Its founder, Edwin \"Mzoli\" Ngcawuzele, died in June 2026, aged 72.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2617701",
+    "url": "https://www.wikidata.org/wiki/Q2617701",
+    "labels": {
+     "en": "Mzoli's",
+     "af": "Mzoli's"
+    },
+    "description": "butchery and restaurant in Cape Town, South Africa",
+    "instance_of": [
+     "restaurant",
+     "butcher shop",
+     "nightclub"
+    ],
+    "coordinates": {
+     "lat": -33.976388888889,
+     "lng": 18.569722222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2003-01-01",
+    "opened": "2003",
+    "removed_or_demolished": "2021",
+    "heritage": [],
+    "located_in": [
+     "Gugulethu"
+    ],
+    "picture_for_reference_only": {
+     "file": "Outside Mzolis.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Outside_Mzolis.jpg/960px-Outside_Mzolis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Outside_Mzolis.jpg",
+     "credit": "",
+     "licence": "CC BY-SA 3.0",
+     "date": "",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mzoli's",
+     "url": "https://en.wikipedia.org/wiki/Mzoli%27s",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mzoli's  was a butchery in Gugulethu, a township on the outskirts of Cape Town, South Africa. Since Mzoli's opened in early 2003, the restaurant had become a popular gathering spot for Cape Town residents and a tourist attraction. It was praised by international visitors including restaurateur Jamie Oliver. Mzoli's was criticized by local residents and the media for its lack of safety, due to the prevalence of gangs. The restaurant closed indefinitely in May 2021 due to several factors. Its founder, Edwin \"Mzoli\" Ngcawuzele, died in June 2026, aged 72.",
+     "sections": {
+      "History": "Mzoli's opened in early 2003 in Gugulethu, a neighbourhood around 20 kilometres (12 mi) from the centre of Cape Town. Mzoli's was a \"do-it-yourself\" eatery, providing meat to customers, who then enlisted independent vendors operating braai stalls on-site to grill the meat and prepare meals. Mzoli's owner, Mzoli Ngcawuzele, obtained start-up funding from the Development Bank of South Africa. An economic study by the University of Cape Town said that Ngcawuzele had moved \"from selling meat informally from a garage, to owning one of the most popular hangouts in Cape Town\".\nOn November 19, 2006, over 40 people, including tourists and Democratic Alliance councillor Masizole Mnqasela were arrested in a police raid outside Mzoli's for drinking in public. The restaurant did not sell alcoholic drinks, but Ngcawuzele explained that he could not stop people from bringing their own. Three years later, Mnqasela sued the police for his wrongful arrest. He won the lawsuit, and received 100,000 South African rand in compensation.\nIn May 2017, a person from Johannesburg was stabbed outside Mzoli's, leading to concerns about the area's safety. In 2018, Mzoli's was temporarily closed due to a car in front of the butchery being set alight in a protest for better housing. In 2020, amidst rumours that Mzoli Ngcawuzele had died, the Daily Sun reported that he was \"still alive and well\" and was celebrating his 66th birthday.\nIn May 2021, the restaurant was closed indefinitely. Mzoli Ngcawuzele's daughter Sisanda Mangele said it closed due to \"a lot of things, from physical safety to the state of the economy and restrictions of the pandemic\". A restaurant called Teez Lounge has since occupied the site where Mzoli's was."
+     }
+    },
+    "af": {
+     "title": "Mzoli's",
+     "url": "https://af.wikipedia.org/wiki/Mzoli%27s",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mzoli's (ook bekend as Mzoli se Plek, Mzoli se Vleis of Mzoli se Slaghuis) is 'n slaghuis, bekende braairestaurant en informele nagklub in Gugulethu, 'n swart township digby Kaapstad. Sedert Mzoli's in vroeg 2003 oopgemaak het, het die restaurant 'n populêre bymekaarkomplek vir Kaapstad se inwoners en 'n bekende toeristeaantreklikheid geword. Desnieteenstaande het Mzoli's 'n reputasie onder Gugulethu se inwoners, weens kliënte se gereelde openbare dronkenskap en minagting van die plaaslike gemeenskap. Mzoli's is genoem na sy stigter en eienaar, Mzoli Ngcawuzele.\nDie restaurant Mzoli's, wat naby Kaapstad Internasionale Lughawe lê, is in 2003 geopen met ondersteuning van die Development Bank of South Africa; dit het sedertdien gegroei tot 'n uithangplek vir die plaaslike gemeenskap sowel as toeriste.\nBesoekers kan in die slaghuis hul vleis kies oor 'n toonbank. Nadat hul daarvoor betaal het, gaan hulle met die pak rou vleis na die braaiplek toe. Hier kan een van 'n volgende groep entrepreneurs \"gekontrakteer\" word om die vleis na smaak gaar te maak oor die kole. Terwyl daar gebraai word kan daar mieliepap en chakalaka ('n pikante kruiesous met 'n tamatiebasis) bestel word as bykosse by die vleismaaltyd. Daar is geen spesiale borde en eetgerei nie. Na die braai kan die vleis met die hand geëet word op die grasbedekte terras buitekant. Daar verseker die DJ's en dansende menigte vir die atmosfeer op maat van \"Deep House\"- en kwaito-musiek.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q5486794",
+   "spec_id": "Q5486794",
+   "name": "Tuynhuys",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41901,
+    "lat": -33.92825
+   },
+   "atlas": {
+    "card_text": "De Tuynhuys is the office of the president of South Africa, located in Cape Town.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5486794",
+    "url": "https://www.wikidata.org/wiki/Q5486794",
+    "labels": {
+     "en": "Tuynhuys",
+     "af": "Tuynhuys"
+    },
+    "description": "Cape Town office of the Presidency of the Republic of South Africa",
+    "instance_of": [
+     "villa",
+     "building of public administration"
+    ],
+    "coordinates": {
+     "lat": -33.928252,
+     "lng": 18.41901
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q1073342"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2013-12-02"
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Tuynhuys (detail).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tuynhuys_%28detail%29.jpg/960px-Tuynhuys_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tuynhuys_(detail).jpg",
+     "credit": "Raymond Ellis",
+     "licence": "CC0",
+     "date": "2011-12-06",
+     "description": "De Tuynhuys, the Cape Town office of the Presidency of the Republic of South Africa, originated in 1682."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Tuynhuys",
+     "url": "https://en.wikipedia.org/wiki/Tuynhuys",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "De Tuynhuys (lit. 'Garden House') is the office of the president of South Africa, located in Cape Town.",
+     "sections": {
+      "History": "The last state president of the Republic of South Africa, F.W. de Klerk, announced from the building's steps, on 18 March 1992, that South Africa had 'closed the book on apartheid'.\nThe building was constructed in 1700 by the Dutch East India Company as a residence for important visitors to the Cape, lies between the South African National Parliament buildings and the President's Council in Company's Gardens, Cape Town. It has been used as an official residence by almost all the governors of the Cape – Dutch, Batavian and British – and by state presidents after the country became a Republic in 1961.\nHistorians have put together a sketch of Tuynhuys's history and, it seems, it began as little more than a tool shed. This was converted into a guesthouse in the year Simon van der Stel became governor in 1679, and by 1710 the guesthouse had already become a double-storey building with a flat roof.\nHowever, there is evidence that Tuynhuys was not always liveable. Lord Charles Somerset, who was responsible for adding a beautiful ballroom and for much of the re-decoration, had to move out of the building in 1824 as it was uninhabitable. Towards the end of the 19th century a debate as to its very existence occurred as authorities considered demolishing it, and a further restoration of the residence took place in 1967.\nTuynhuys was the venue for the opening of the first Cape Parliament by the British governor in 1854.\nToday, De Tuynhuys is the office of the president of South Africa."
+     }
+    },
+    "af": {
+     "title": "Tuynhuys",
+     "url": "https://af.wikipedia.org/wiki/Tuynhuys",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tuynhuys is die ampswoning van die president van Suid-Afrika in Kaapstad. Die woning grens aan die Kompanjiestuin, 'n park in sentraal Kaapstad wat in 1652 deur die Nederlandse setlaars van die Oos-Indiese Kompanjie uitgelê is om groente te kweek. Die nabyheid van die tuin verklaar die naam tuinhuis. Tuynhuys is al vir meer as 250 jaar die ampswoning van die hoogste gesag in die land en was die woning van die meeste Nederlandse, Bataafse en Britse administrateurs en goewerneurs van die Kaapkolonie. Sedert 1961 woon die Eerste Ministers en (Staats)presidente van Suid-Afrika in Tuynhuys.",
+     "sections": {
+      "Geskiedenis": "Die gebou het 'n skynbaar nederige begin gehad. Die vroegste verwysing daarna is uit 1674, toe die Nederlandse Oos-Indiese Kompanjie 'n \"tuinhuisie\" gebou het om gereedskap vir die Kompanjie se groot tuin te berg. Hierdie tuin is in 1652 deur Jan van Riebeeck aangelê. In ongeveer 1684 is die tuinhuisie in 'n gastehuis vir goewerneur Simon van der Stel se buitelandse besoekers omskep. Daarna is die woning 'n paar keer verbou en uitgebrei. In 1751 word vermeld dat die goewerneur dit as 'n somerhuis gebruik.\nOp 'n tekening van Josephus Jones uit die jaar 1790 kan die kenmerkende rococo-balusters al in die tuin gesien word. Die styl van die gebou is deur die 18de-eeuse Nederlandse en Nederlands-Indiese argitektuur van daardie tyd beïnvloed. Vergelykbare gewels, vensters, deure en boligte kan gesien word in koloniale geboue wat in dieselfde tydperk in plekke soos Amsterdam en Batavia gebou is.\nDie totale ontwerp word aan die Franse argitek Louis Michel Thibault (1750–1815) toegeskryf, maar die artistieke besonderhede van die buitegewels, waaronder die beelde van Mercurius en Poseidon en die VOC-embleem word aan Jacobus Leeuwenberg en Anton Anreith (1754–1822) toegeskryf. Die gebruik van slawe vir die bou van die woning word nie deur historici uitgesluit nie. Nadat die Kaap in 1809 deur die Britte oorgeneem is, het die gebou 'n gedaantewisseling ondergaan. Die Goewermentshuis, soos dit toe genoem is, is oorgepleister en het 'n meer Georgiaanse styl gekry. Goewerneur lord Charles Somerset brei die gebou aan beide kante uit met 'n danssaal en 'n ryk versierde trap word aangebring.\nIn 1968 word die gebou deur die argitek Gabriel Fagan in sy ou 18de-eeuse glorie herstel. Die tekening uit 1790 gespeel 'n belangrike rol hierin.\nDie gebou lê tussen die geboue van die Suid-Afrikaanse Nasionale Parlement en die geboue van die Raad van die President. Bykans al die goewerneurs en presidente gebruik die gebou as woning. In 1854 is die eerste parlementsitting van Suid-Afrika in hierdie gebou gehou."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q557606",
+   "spec_id": "Q557606",
+   "name": "Artscape Theatre Centre",
+   "name_af": "Kunstekaap-teatersentrum",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4305,
+    "lat": -33.92
+   },
+   "atlas": {
+    "card_text": "Artscape Theatre Centre is the main performing arts centre in Cape Town, South Africa. It was opened in 1971 and is located on reclaimed land in the Foreshore area of Cape Town CBD.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q557606",
+    "url": "https://www.wikidata.org/wiki/Q557606",
+    "labels": {
+     "en": "Artscape Theatre Centre",
+     "af": "Kunstekaap-teatersentrum"
+    },
+    "description": "performing arts centre in Cape Town, South Africa",
+    "instance_of": [
+     "opera house",
+     "performing arts center",
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -33.92,
+     "lng": 18.4305
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1971",
+    "opened": "1971",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Artscape Theatre Centre (28522803654).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Artscape_Theatre_Centre_%2828522803654%29.jpg/960px-Artscape_Theatre_Centre_%2828522803654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Artscape_Theatre_Centre_(28522803654).jpg",
+     "credit": "Adamina",
+     "licence": "CC BY 2.0",
+     "date": "2016-03-20 09:23",
+     "description": "Artscape Theatre Centre"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Artscape Theatre Centre",
+     "url": "https://en.wikipedia.org/wiki/Artscape_Theatre_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Artscape Theatre Centre (formerly Nico Malan Theatre Centre) is the main performing arts centre in Cape Town, South Africa. It was opened in 1971 and is located on reclaimed land in the Foreshore area of Cape Town CBD.\nThe inaugural performance was scheduled to be Giuseppe Verdi's Aida but illness struck the title-role singer Emma Renzi and the production was replaced by CAPAB Ballet's Sylvia. Other productions in the opening season were Mozart's Die Zauberflöte in Afrikaans and Giacomo Puccini's Madama Butterfly.\nThe complex includes:\n\nOpera House, seating 1,487 with provision for two wheelchairs.\nTheatre, seating 540 but more or less depending upon whether the pit is used.\nArena Theatre, seating 140.\nThe Artscape Theatre Centre was originally commissioned by the Provincial Administration of the Cape Province and run by CAPAB (Cape Performing Arts Board). It was formerly known as the Nico Malan Theatre Complex, after the former National Party administrator of the Cape Province, Dr. Johannes Nicholas Malan (commonly known as Nico Malan), who initiated the project. The development and design was contracted to Murray and Roberts Construction now called Concor.\nThe centre was privatized and renamed in March 2001, when the Cape Performing Arts Board (CAPAB) was dissolved. As of 2018, the CEO is Marlene le Roux.\nThe Artscape Theatre Centre is also the home of Fine Music Radio and oversees the Maynardville Open-Air Theatre in Wynberg, Cape Town. It also houses the Cape Town Philhar",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kunstekaap-teatersentrum",
+     "url": "https://af.wikipedia.org/wiki/Kunstekaap-teatersentrum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kunstekaap-teatersentrum, algemeen bekend as die Kunstekaap, is ’n kompleks vir die uitvoerende kunste naby die Strandgebied in Kaapstad. Dit is in 1971 geopen as die Nico Malan-teatersentrum met die ballet Sylvia.\nDie kompleks sluit in:\n\nDie Opera, met 1 487 sitplekke\nDie Teater, met 540 plekke\nDie Arena, met 140 plekke.",
+     "sections": {
+      "Geskiedenis": "Die Kaaplandse Raad vir die Uitvoerende Kunste (Kruik) is in die vroeë 1960's gestig om die uitvoerende kunste in die Kaap te bevorder. Die verskillende streekrade in die land het subsidies van die staat ontvang om optredes aan te bied en teatergeriewe te bedryf. Kruik het deur die provinsie getoer met vier geselskappe: orkes, opera, ballet en drama.\nIn 1971 is die Nico Malan-teatersentrum geopen as die basis van Kruik se geselskappe. Die projek is deur die Nasionale Party-administrateur van die Kaapprovinsie, dr. Johannes Nicholas Malan, begin.\nSedert 1994 moes die streekrade se verskillende geselskappe onafhanklik word. Kruik en die Nico Malan het in dié tyd swaar gedra aan hul politieke bagasie. Die sentrum is in Maart 2001 hernoem na die Kunstekaap-teatersentrum, toe Kruik vervang is met die Kunstekaap-geselskap.\nDie geselskap ontwikkel, mentor en bewaar Suid-Afrikaanse inheemse gebruike deur die kunste. Dit bied platforms vir die kunsvorms, kulture en tale vir voorheen benadeelde gemeenskappe. ’n Program om nuwe en gevestigde skrywers te ondersteun, bied jaarliks ’n reeks bedrywighede aan soos werksessies, voorlesings, en volskaalse produksies."
+     }
+    }
+   }
+  }
+ ]
+}

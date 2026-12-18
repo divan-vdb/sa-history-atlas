@@ -1,0 +1,2821 @@
+{
+ "batch": "models-013",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q13035701",
+   "spec_id": "Q13035701",
+   "name": "Oshoek",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.98861,
+    "lat": -26.21278
+   },
+   "atlas": {
+    "card_text": "\nOshoek in Mpumalanga is the main border post between South Africa and Eswatini The N17 national road starts here. The area on the /Eswatini side of the border is known as Ngwenya, and the road leads directly to Mbabane, the Swazi capital city. The border is open between 07:00 and 00:00 local time daily.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13035701",
+    "url": "https://www.wikidata.org/wiki/Q13035701",
+    "labels": {
+     "af": "Oshoek",
+     "en": "Oshoek"
+    },
+    "description": "border crossing between South Africa and Eswatini",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -26.212777777778,
+     "lng": 30.988611111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "South africa stamp exit oshoek.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/South_africa_stamp_exit_oshoek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:South_africa_stamp_exit_oshoek.jpg",
+     "credit": "Alexander.Kaplunovsky",
+     "licence": "CC BY-SA 4.0",
+     "date": "2020-04-20",
+     "description": "South Africa exit stamp, issued in Oshoek"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Oshoek",
+     "url": "https://en.wikipedia.org/wiki/Oshoek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oshoek in Mpumalanga is the main border post between South Africa and Eswatini The N17 national road starts here. The area on the /Eswatini side of the border is known as Ngwenya, and the road (MR3 Road) leads directly to Mbabane, the Swazi capital city. The border is open between 07:00 and 00:00 local time daily.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Oshoek",
+     "url": "https://af.wikipedia.org/wiki/Oshoek",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Oshoek is in Mpumalanga en is die grootste grenspos tussen Suid-Afrika en Eswatini. Die N17 nasionale pad begin hier. Aan die Eswatini-kant van die grens loop die pad na Mbabane, die hoofstad. Die grenspos staan bekend as Ngwenya aan Eswatini se kant. Die grenspos is oop tussen 07:00 en 22:00.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q2383140",
+   "spec_id": "Q2383140",
+   "name": "Tiffindell Ski Resort",
+   "name_af": "Tiffindell Ski-oord",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.92634,
+    "lat": -30.65079
+   },
+   "atlas": {
+    "card_text": "Tiffindell Ski Resort is a year-round alpine resort, the only ski resort in South Africa and one of the two ski resorts in Sub-Saharan Africa.\nIt was established in 1993 in the Southern Drakensberg, Tiffindell is rated number 19 on CNN's \"Top 100 Ski Runs of the World\". Tiffindell Ski Resort closed down during the Covid pandemic and is currently for sale.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q2383140",
+    "url": "https://www.wikidata.org/wiki/Q2383140",
+    "labels": {
+     "en": "Tiffindell Ski Resort",
+     "af": "Tiffindell Ski-oord"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "ski resort"
+    ],
+    "coordinates": {
+     "lat": -30.65079,
+     "lng": 27.92634
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1993-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Tiffindell approach during summer - panoramio.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tiffindell_approach_during_summer_-_panoramio.jpg/960px-Tiffindell_approach_during_summer_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tiffindell_approach_during_summer_-_panoramio.jpg",
+     "credit": "Hendrik van den Berg",
+     "licence": "CC BY 3.0",
+     "date": "28 April 2008 (original upload date)",
+     "description": "Tiffindell approach during summer"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Tiffindell Ski Resort",
+     "url": "https://en.wikipedia.org/wiki/Tiffindell_Ski_Resort",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tiffindell Ski Resort is a year-round alpine resort, the only ski resort in South Africa and one of the two ski resorts in Sub-Saharan Africa.\nIt was established in 1993 in the Southern Drakensberg, Tiffindell is rated number 19 on CNN's \"Top 100 Ski Runs of the World\". Tiffindell Ski Resort closed down during the Covid pandemic and is currently for sale.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Tiffindell Ski-oord",
+     "url": "https://af.wikipedia.org/wiki/Tiffindell_Ski-oord",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Tiffindell Ski-oord is ’n geslote ski- en bergoord in die suidelike Drakensberge van die Oos-Kaap, Suid-Afrika. Dit is in 1993 gestig en was Suid-Afrika se bekendste toegeruste ski-oord. Die oord het gedurende die Covid-19-pandemie gesluit en is sedertdien te koop aangebied.",
+     "sections": {
+      "Geskiedenis en aktiwiteite": "Tiffindell is in 1993 op die plaas Tiffindell gevestig. Die oord is in 2012 deur Lew Campbell en Peter Pilz gekoop en het daarna weer besoekers ontvang.\nGedurende die winter het die oord ski en sneeuplankry aangebied. Sneeumaak- en baanversorgingstoerusting is gebruik om die skihellings gedurende die winterseisoen te onderhou. Daar was ook skihysers, toerustingverhuring en ski-onderrig. In die warmer maande is die bergomgewing vir onder meer stap, bergfietsry, hengel en vierwielaangedrewe uitstappies bemark.\nTiffindell het Suid-Afrikaanse skikompetisies en wedrenne onder die vaandel van die Internasionale Ski- en Sneeuplankfederasie (FIS) aangebied. FIS se uitslae bevestig dat internasionale alpynse ski-wedrenne onder meer gedurende die 2015–2016-seisoen daar plaasgevind het."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q7084792",
+   "spec_id": "Q7084792",
+   "name": "Old Provost",
+   "name_af": "Die Provoos",
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.51984,
+    "lat": -33.31499
+   },
+   "atlas": {
+    "card_text": "The Old Provost is a military prison finished in early 1838 as part of efforts to fortify the small city of Grahamstown, in the Eastern Cape, South Africa. These efforts were part of the Governor of the Cape Colony's, Sir Benjamin d'Urban, 1835 defensive plan which includes the building of Fort Selwyn and the fortification of the Drostdy.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7084792",
+    "url": "https://www.wikidata.org/wiki/Q7084792",
+    "labels": {
+     "en": "Old Provost",
+     "af": "Die Provoos"
+    },
+    "description": "former military prison in current Eastern Cape, South Africa",
+    "instance_of": [
+     "historic building"
+    ],
+    "coordinates": {
+     "lat": -33.314989,
+     "lng": 26.519842
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1838",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": {
+     "file": "Old Provost.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Old_Provost.jpg/960px-Old_Provost.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_Provost.jpg",
+     "credit": "AbbyJane",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-05-02 12:09:22",
+     "description": "The Old Provost, constructed as a military prison"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Old Provost",
+     "url": "https://en.wikipedia.org/wiki/Old_Provost",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Old Provost is a military prison finished in early 1838 as part of efforts to fortify the small city of Grahamstown, in the Eastern Cape, South Africa. These efforts were part of the Governor of the Cape Colony's, Sir Benjamin d'Urban, 1835 defensive plan which includes the building of Fort Selwyn and the fortification of the Drostdy.\nIt is situated on Lucas Avenue between the Old Military Hospital, which is now part of the Rhodes University Botany Department, and the Grahamstown Botanical Gardens.\nBuilt to a design adapted from Jeremy Bentham's Panopticon prison. This design is unique in the British Cape Colony. Designed to allow for constant surveillance of the prisoners. The prison is shaped as a quarter circle with eight cells, roughly 2m by 3m each, running along the curved arc of wall with the exercise area's for each cell radiating out from the double story watch tower, which has portals looking into each exercise area.\nIn 1937 the Old Provost was declared a heritage site. In 1982 and 1983 the Old Provost underwent restoration and was put under control of the Albany Museum. During the restoration the remains of some of the exercise area walls were discovered and restored.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Die Provoos",
+     "url": "https://af.wikipedia.org/wiki/Die_Provoos",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Provoos,  destyds ‘n militêre gevangenis in Grahamstad, het ‘n besondere boustyl en geskiedenis en is daarom ‘n unieke gedenkwaardigheid. Saam met die langsaan geleë  versterkte drosdyterrein, die Drosdyhek en Fort Selwyn was dit deel van sir Benjamin D’Urban se beskermingsplan vir die dorp tydens die Kaapse grensoorloë.",
+     "sections": {
+      "Geskiedenis": "Die gebou is in Januarie 1838 haastig voltooi om die eerste gevangenes te huisves, naamlik ‘n groep van 20 opstandige Khoikhoi-soldate van die Kaapse Korps op Fort Peddie. Daarna is dit vir die grootse deel van die 19de eeu as tronk gebruik."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q7586850",
+   "spec_id": "Q7586850",
+   "name": "St. Andrew's College, Grahamstown",
+   "name_af": "St. Andrew-kollege",
+   "type": "historic-house",
+   "loc": {
+    "lng": 26.5185,
+    "lat": -33.3084
+   },
+   "atlas": {
+    "card_text": "St. Andrew's College is an Anglican high school for boys located in Makhanda (Grahamstown), Eastern Cape province of South Africa. It was founded in 1855 by the Right Reverend John Armstrong, the first Bishop of Grahamstown. It is a majority boarding school, with a number of day boys. St. Andrew's College caters to 480 pupils from around the globe. The school is also a member of the G30 Schools group and closely associated with its brother school, St. Andrew's Preparatory School, and its sister school the Diocesan School for Girls.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7586850",
+    "url": "https://www.wikidata.org/wiki/Q7586850",
+    "labels": {
+     "en": "St. Andrew's College",
+     "af": "St. Andrew’s-kollege"
+    },
+    "description": "school in Makhanda, South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -33.3084,
+     "lng": 26.5185
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1855",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Makhanda"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Andrew's College, Grahamstown",
+     "url": "https://en.wikipedia.org/wiki/St._Andrew%27s_College%2C_Grahamstown",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Andrew's College is an Anglican high school for boys located in Makhanda (Grahamstown), Eastern Cape province of South Africa. It was founded in 1855 by the Right Reverend John Armstrong, the first Bishop of Grahamstown. It is a majority boarding school, with a number of day boys. St. Andrew's College caters to 480 pupils from around the globe. The school is also a member of the G30 Schools group and closely associated with its brother school, St. Andrew's Preparatory School, and its sister school the Diocesan School for Girls.",
+     "sections": {
+      "History": "In a letter dated August, 1855, Bishop Armstrong writes: The last event I have to record was the laying of the foundation stone of our infant college, which I dedicated to St. Andrew, as on St. Andrew's Day I received consecration. It was a bright day in our annals. The clergy in their surplices, with Archdeacon Merriman at their head, moved in procession with a large body of lay people to the site of the chapel, where the Lieutenant-Governor and his Staff were waiting.\nThe laying of the foundation stone took place on 15 August 1855. Prior to this there existed a grammar school, founded by Bishop Robert Gray in 1849 on the site currently occupied by the Good Shepherd School, under the management of Mr. M.C. Bendelack, who was soon succeeded by the Rev. F. Bankes. Bankes was appointed principal of the new college, retaining also the title of Head-Master of St. Andrew's College Grammar School, as his school and all funds belonging to it were merged into the new institution. The Society for Promoting Christian Knowledge gave £1000 towards the building to which they added £500 in 1857, and a like sum in 1860. A supplementary sum was subscribed by friends of the Bishop.\nSt Andrew's College was incorporated by an Act of the Cape Parliament in September 1887, this Act was amended in 1932 and 1985. It has since been controlled by a council composed of communicant members of the Anglican Church, administering the school in terms of a trust deed, leaving its internal economy and discipline in the hands of the principal, who in terms of the 1887 Act was required to be a cleric. The Bishop of Grahamstown is ex officio Visitor to the college."
+     }
+    },
+    "af": {
+     "title": "St. Andrew-kollege",
+     "url": "https://af.wikipedia.org/wiki/St._Andrew-kollege",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St Andrew-kollege is 'n privaatskool vir seuns in Grahamstad, Oos-Kaap, Suid-Afrika. Dit bied klasse aan sowel koshuisinwoners as dagleerders. Dit is 'n prima Anglikaanse losiesskool en het 450 leerders van dwarsoor die wêreld. Die skool is 'n lid van die G20-skolegroep. Die skool staan in noue verhouding tot die St. Andrew's Preparatory School, en sy susterskool, die Diocesan School for Girls (DSG).",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q60687982",
+   "spec_id": "Q60687982",
+   "name": "Mandela Bay Theatre Complex",
+   "name_af": "Mandelabaai-teaterkompleks",
+   "type": "historic-house",
+   "loc": {
+    "lng": 25.62182,
+    "lat": -33.96242
+   },
+   "atlas": {
+    "card_text": "Mandela Bay Theatre Complex, formerly the Port Elizabeth Opera House, is a theatre in Gqeberha, South Africa. It opened in 1892 and is a proclaimed a national monument since 1980. It is one of the preferred venues for performing arts in the Eastern Cape. It is the oldest theater in Africa and one of the oldest in the Southern Hemisphere.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q60687982",
+    "url": "https://www.wikidata.org/wiki/Q60687982",
+    "labels": {
+     "en": "Mandela Bay Theatre Complex",
+     "af": "Mandelabaai-teaterkompleks"
+    },
+    "description": "theatre in Gqeberha, South Africa",
+    "instance_of": [
+     "theatre building"
+    ],
+    "coordinates": {
+     "lat": -33.962422222222,
+     "lng": 25.621822222222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "Gqeberha"
+    ],
+    "picture_for_reference_only": {
+     "file": "Opera House Whites Road - Port Elizabeth-001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Opera_House_Whites_Road_-_Port_Elizabeth-001.jpg/960px-Opera_House_Whites_Road_-_Port_Elizabeth-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Opera_House_Whites_Road_-_Port_Elizabeth-001.jpg",
+     "credit": "Leo za1",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-09-13 06:32:42",
+     "description": "Opera House, Whites Road, Port Elizabeth"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mandela Bay Theatre Complex",
+     "url": "https://en.wikipedia.org/wiki/Mandela_Bay_Theatre_Complex",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mandela Bay Theatre Complex, formerly the Port Elizabeth Opera House, (sometimes referred to as MBTC) is a theatre in Gqeberha, South Africa. It opened in 1892 and is a proclaimed a national monument since 1980. It is one of the preferred venues for performing arts in the Eastern Cape. It is the oldest theater in Africa and one of the oldest in the Southern Hemisphere.\nThe Main Stage was built for ballet, opera and bigger productions, like musicals and has 598 seats on two levels. Besides the main stage, there is a smaller, multi-function space called The Barn Theatre with capacity for 100 to 150 people, depending on the style of production. MBTC supports performing arts education and development programmes.",
+     "sections": {
+      "History": "Built in 1892, it preceded the local railway and was initially lighted with candles and limelight for about 16 years, before gas lighting was adopted. It is the oldest and the last remaining Victorian theatre on the continent of Africa. Apart from various international performers and international ballet companies, South African performers like Athol Fugard, John Kani, Thoko Ntshinga, Winston Ntshona, and Elizabeth Connell have performed here. \n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Mandelabaai-teaterkompleks",
+     "url": "https://af.wikipedia.org/wiki/Mandelabaai-teaterkompleks",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mandelabaai-teaterkompleks (amptelik die Mandela Bay Theatre Complex), voorheen die Port Elizabeth Operahuis, (soms na verwys as MBTC) is 'n teater in Gqeberha, Suid-Afrika. Dit het in 1892 geopen en is sedert 1980 'n nasionale gedenkwaardigheid. Dit is een van die voorkeurlokale vir uitvoerende kunste in die Oos-Kaap. Dit is die oudste teater in Afrika en een van die oudstes in die Suidelike Halfrond.\nDie Hoofverhoog is gebou vir ballet, opera en groter produksies, soos musiekblyspele, met 598 sitplekke op twee vlakke. Benewens die hoofverhoog is daar 'n kleiner, multifunksionele lokaal genaamd The Barn Theatre met kapasiteit vir 100 tot 150 mense, afhangend van die styl van die produksie wat aangebied word. MBTC ondersteun uitvoerende kunste-opvoeding en -ontwikkelingsprogramme.",
+     "sections": {
+      "Geskiedenis": "Dit is in 1892 gebou, voor daar 'n plaaslike spoorlyn gebou is, en is aanvanklik vir sowat 16 jaar lank met kerse en kalkligte verlig, voordat gasbeligting in gebruik geneem is. Dit is die oudste en die laaste oorblywende Victoriaanse teater op die vasteland van Afrika. Benewens verskeie internasionale kunstenaars en internasionale balletgeselskappe, het Suid-Afrikaanse kunstenaars soos Athol Fugard, John Kani, Thoko Ntshinga, Winston Ntshona en Elizabeth Connell hier opgetree.\n\n\n== Verwysings =="
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q3642807",
+   "spec_id": "Q3642807",
+   "name": "Staats Model School",
+   "name_af": "Staatsmodelschool",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.19389,
+    "lat": -25.75
+   },
+   "atlas": {
+    "card_text": "The Staats Model School is situated on the corner of Lilian Ngoyi and Nana Sita Streets in Pretoria, Gauteng Province, Republic of South Africa. It originated from a school established in 1893 to train teachers in the Zuid Afrikaansche Republik, or ZAR. Alfred Fernandez Harington was appointed English master on 1 October 1895.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3642807",
+    "url": "https://www.wikidata.org/wiki/Q3642807",
+    "labels": {
+     "en": "Staatsmodelschool",
+     "af": "Staatsmodelschool"
+    },
+    "description": "historic school building in Pretoria",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -25.75,
+     "lng": 28.193888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Sytze Wierda"
+    ],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "9 2 258 0008-Staats Model School-Pretoria-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/9_2_258_0008-Staats_Model_School-Pretoria-s.jpg/960px-9_2_258_0008-Staats_Model_School-Pretoria-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_258_0008-Staats_Model_School-Pretoria-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/258/0008."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Staats Model School",
+     "url": "https://en.wikipedia.org/wiki/Staats_Model_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Staats Model School is situated on the corner of Lilian Ngoyi (previously Van der Walt) and Nana Sita (previously Skinner) Streets in Pretoria, Gauteng Province, Republic of South Africa. It originated from a school established in 1893 to train teachers in the Zuid Afrikaansche Republik, or ZAR. Alfred Fernandez Harington was appointed English master on 1 October 1895.\nSytze Wierda, chief architect of the ZAR, designed the building in 1895, and its construction was completed by Te Groen in 1896. The structure consists of brick and  Stinkwater sandstone and adheres to the Neo Dutch Renaissance school of architecture.\nOn 11 October 1899 the school closed as a result of the outbreak of the Anglo-Boer War. During the war the building functioned as a hospital for Boer soldiers and as a prison for British officers. The escape of Winston Churchill, war correspondent and later British prime minister, from the building has become legend.\nThe school regained some life from 1901 as Pretoria High School, and from 1902 to 1909 as the Pretoria College for Boys, which later became Pretoria Boys High School. In 1910 the college moved to larger premises and the Staats Model School building housed several other schools after that, including, in 1946, the ‘Hamilton Primary School’ (Robert Hamilton was a well-known businessman and benefactor of the school). The Library Services of the Transvaal Education Department, or TED, moved in during 1951.\nThe building was declared a national monument ",
+     "sections": {}
+    },
+    "af": {
+     "title": "Staatsmodelschool",
+     "url": "https://af.wikipedia.org/wiki/Staatsmodelschool",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Staatsmodelschool is geleë op die hoek van Van der Walt- en Skinnerstraat in Pretoria, Suid-Afrika. Dit het ontstaan as 'n skool wat in 1893 gestig is om onderwysers in die Zuid-Afrikaansche Republiek (ZAR) op te lei.\nSytze Wierda, hoofargitek van die ZAR, het die gebou in 1895 ontwerp en bouwerk is in 1896 deur Te Groen voltooi. Die struktuur bestaan uit stene en sandsteen en is volgens die Neo-Hollandse Renaissance-argitekskool gebou. Mnr. F. Wagner was die eerste hoof van die skool. Mnr. Alfred Fernandez Harington is 1 Oktober 1895 aangestel as onderwyser in die Engelse taal. Die beeldhouer Anton van Wouw het tussen 1895 en Oktober 1896, toe hy van Sammy Marks bevestiging ontvang het dat hy moes voortgaan met werk aan 'n standbeeld van Paul Kruger, by die skool en by die Staatsmeisjesschool klasse gegee.\nOp 11 Oktober 1899 is die skool gesluit as gevolg van die uitbreek van die Anglo-Boere Oorlog. Gedurende die oorlog is Britse offisiere in die gebou aangehou en die ontsnapping van Winston Churchill, wat later eerste minister van die Verenigde Koninkryk geword het, is legendaries. Churchill is op 15 November 1899 by Chieveley in Natal deur boeremagte gevangene geneem en het op 18 November in Pretoria aangekom. Hy het op 12 Desember 1899 ontsnap en te voet en per trein na Lourenço Marques gevlug. Drie ander gevangenes was Haldane van die Gordon Highlanders, luitenant Mesurier van die Dublin Fusiliers en sersant Brockie, 'n koloniale vrywilliger. Britse krygsgevangenes h",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7603565",
+   "spec_id": "Q7603565",
+   "name": "South African State Theatre",
+   "name_af": "Suid-Afrikaanse Staatsteater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.19469,
+    "lat": -25.74671
+   },
+   "atlas": {
+    "card_text": "The State Theatre in Pretoria, South Africa is the largest theatre complex in Africa. It was known until 1999 as the Pretoria State Theatre.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7603565",
+    "url": "https://www.wikidata.org/wiki/Q7603565",
+    "labels": {
+     "en": "South African State Theatre",
+     "af": "Suid-Afrikaanse Staatsteater"
+    },
+    "description": "theatre in Pretoria, South Africa",
+    "instance_of": [
+     "theatre building",
+     "performing arts center"
+    ],
+    "coordinates": {
+     "lat": -25.74671,
+     "lng": 28.19469
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q994776"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1981",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "South African State Theatre12.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/South_African_State_Theatre12.jpg/960px-South_African_State_Theatre12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:South_African_State_Theatre12.jpg",
+     "credit": "None",
+     "licence": "CC0",
+     "date": "2013-03-02 16:56:13",
+     "description": "The South African State Theatre"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African State Theatre",
+     "url": "https://en.wikipedia.org/wiki/South_African_State_Theatre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The State Theatre in Pretoria, South Africa is the largest theatre complex in Africa. It was known until 1999 as the Pretoria State Theatre.",
+     "sections": {
+      "History": "The theatre was built on the old Market Square in Pretoria for use by PACT (Performing Arts Council of Transvaal). It opened in 1981 with performances such as N. P. van Wyk Louw's Germanicus, Jochem van Bruggen's Ampie, and Arthur Miller's After the Fall. The first words on the new stage were spoken by veteran actor Siegfried Mynhardt.\nIn 1999, the National Arts Council of South Africa made a five-year agreement with Spoornet to name the theatre the Spoornet State Theater, through which it not only supported the theatre financially but also promoted the arts and key performers while exposing passengers to their work.\nIn 2000, the province of Gauteng decided to close the State Theatre over financial mismanagement. It reopened on April 4, 2001."
+     }
+    },
+    "af": {
+     "title": "Suid-Afrikaanse Staatsteater",
+     "url": "https://af.wikipedia.org/wiki/Suid-Afrikaanse_Staatsteater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Suid-Afrikaanse Staatsteater is ’n groot kunsteater in Pretoria. Dit was voor 1999 bekend as die Staatsteater Pretoria.",
+     "sections": {
+      "Geskiedenis": "Onder aansporing van die destydse administrateur van Transvaal, mnr. F.H. Odendaal, is daar reeds in die sestigerjare met die beplanning van die teater begin. Aanvanklik is R25 miljoen begroot, en die bedrag sou ook voorsiening maak vir 'n soortgelyke kompleks in Johannesburg. Laasgenoemde is later op die lange baan geskuif. Die uitgrawings vir die Staatsteater is teen die einde van 1969 en die stutmure in 1972 voltooi. \nIn Januarie 1975 is die kontrak vir die voltooiing van die Staatsteater teen ’n tenderprys van ongeveer R25 miljoen aan ’n Pretoriase onderneming toegeken. Die teater is uiteindelik teen ’n koste van sowat R46 miljoen voltooi en is op 23 Mei 1981 in gebruik geneem.\n’n Formele teaterkompleks is gebou op die ou Markplein in Pretoria vir gebruik deur die destydse Transvaalse kunsteraad, Truk. Dit is in 1981 geopen met ’n verskeidenheid vertonings soos N.P. van Wyk Louw se Germanicus, Jochem van Bruggen se Ampie en Arthur Miller se After the Fall. Die eerste woorde op die nuwe verhoog is geuiter deur die veteraanakteur Siegfried Mynhardt.\nIn 1999 het die uitvoerende kunste in Suid-Afrika ’n samewerkingsooreenkoms van vyf jaar met Spoornet gesluit en die Staatsteater Pretoria se naam is verander na die Spoornet-staatsteater. Ingevolge die ooreenkoms sou Spoornet nie net ’n finansiële bydrae tot die teater lewer nie, maar ook die kunste bevorder, verhoudings tussen Spoornet en die kunsterolspelers kweek en sy kliënte aan die kunste blootstel.\nIn 2000 het die staat besluit om die Staatsteater te sluit weens finansiële wanbestuur. Dit is op 4 April 2001 heropen."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q56374108",
+   "spec_id": "Q56374108",
+   "name": "Rooiwal Power Station",
+   "name_af": "Rooiwal-kragstasie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.2378,
+    "lat": -25.5553
+   },
+   "atlas": {
+    "card_text": "Rooiwal Power Station is a 300-megawatt (MW) coal-fired power plant near Pretoria in Gauteng, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q56374108",
+    "url": "https://www.wikidata.org/wiki/Q56374108",
+    "labels": {
+     "en": "Rooiwal Power Station",
+     "af": "Rooiwal-kragstasie"
+    },
+    "description": "power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station",
+     "fire station"
+    ],
+    "coordinates": {
+     "lat": -25.5553,
+     "lng": 28.237799
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Tshwane Metropolitan Municipality",
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "Rooiwalkragstasie, naby Pyramid, Pretoria, a.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rooiwalkragstasie%2C_naby_Pyramid%2C_Pretoria%2C_a.jpg/960px-Rooiwalkragstasie%2C_naby_Pyramid%2C_Pretoria%2C_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rooiwalkragstasie,_naby_Pyramid,_Pretoria,_a.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-12-30 08:27",
+     "description": "Rooiwal Power Station near Pyramid, Pretoria, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rooiwal Power Station",
+     "url": "https://en.wikipedia.org/wiki/Rooiwal_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rooiwal Power Station is a 300-megawatt (MW) coal-fired power plant near Pretoria in Gauteng, South Africa.",
+     "sections": {
+      "History": "Rooiwal Power Station is a five-unit coal-fired power plant with a total capacity of 300 MW. The plant was completed between 1962 and 1970, and is owned by Tshwane Electricity Division.\nIn April 2015 the City of Tshwane said it was seeking proposals to renovate two coal-fired power plants to their original design capacity: Pretoria West Power Station and Rooiwal Power Station. Both are operating considerably below their capacity partly because they have been designed to use anthracite, a grade of coal that is more profitable to export.\nIn 2023, it along with the Pretoria West Power Station were not operational for the past 11 years (despite having a staff of 200 at Rooiwal). R 300 million is spent annually at both power stations for staff and keeping the stations maintained. The City of Tshwane plans to lease out the stations to independent power producers in a 40-year lease.\n\n\n== References =="
+     }
+    },
+    "af": {
+     "title": "Rooiwal-kragstasie",
+     "url": "https://af.wikipedia.org/wiki/Rooiwal-kragstasie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rooiwal-kragstasie is 'n steenkoolkragstasie van 300 megawatt (MW) naby Pretoria in Gauteng, Suid-Afrika.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q24233864",
+   "spec_id": "Q24233864",
+   "name": "Erasmus Castle",
+   "name_af": "Erasmuskasteel",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.26194,
+    "lat": -25.81556
+   },
+   "atlas": {
+    "card_text": "Erasmus Castle, also known as \"Die Spookhuis\" or \"The Haunted House\", is an imposing mansion situated on a hill in the Erasmuskloof suburb of Pretoria, South Africa. Originally owned by George Dean Erasmus, it is a unique landmark in the city and rumours of ghosts and supernatural encounters in and around the residence are plentiful. Though the house and its grounds are privately owned by Armscor, public tours or cultural gatherings at the premises can be arranged. The mansion is said to be haunted, and paranormal activity is claimed to include lit windows in the uninhabited mansion, encounters with Dean Erasmus, and hearing disturbing moans at night.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233864",
+    "url": "https://www.wikidata.org/wiki/Q24233864",
+    "labels": {
+     "en": "Erasmus Castle",
+     "af": "Erasmuskasteel"
+    },
+    "description": "old mansion in Erasmuskloof, Pretoria",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -25.815555555555555,
+     "lng": 28.261944444444445
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1903",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "The Spook House.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Spook_House.jpg/960px-The_Spook_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Spook_House.jpg",
+     "credit": "Jim Speirs",
+     "licence": "CC BY-SA 3.0",
+     "date": "2012-05-10 09:13:49",
+     "description": "Erasmus Castle, an old mansion in Erasmuskloof, Pretoria, currently owned by the Armscor Group"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Erasmus Castle",
+     "url": "https://en.wikipedia.org/wiki/Erasmus_Castle",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Erasmus Castle (Erasmuskasteel in Afrikaans), also known as \"Die Spookhuis\" or \"The Haunted House\", is an imposing mansion situated on a hill in the Erasmuskloof suburb of Pretoria, South Africa. Originally owned by George Dean Erasmus, it is a unique landmark in the city and rumours of ghosts and supernatural encounters in and around the residence are plentiful. Though the house and its grounds are privately owned by Armscor, public tours or cultural gatherings at the premises can be arranged. The mansion is said to be haunted, and paranormal activity is claimed to include lit windows in the uninhabited mansion, encounters with Dean Erasmus, and hearing disturbing moans at night.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Erasmuskasteel",
+     "url": "https://af.wikipedia.org/wiki/Erasmuskasteel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Erasmuskasteel, ook lank bekend as Die Spookhuis, is 'n imposante herehuis wat in die voorstad Erasmuskloof van Pretoria, Suid-Afrika, geleë is. Die huis is oorspronklik deur George Dean Erasmus besit en is 'n unieke landmerk in die stad en gerugte van spoke en bonatuurlike ontmoetings in en om die woning is volop. Alhoewel die huis en sy terrein privaat besit word deur Krygkor, vind openbare toere en kulturele byeenkomste op die perseel plaas. Volgens die gerugte van paranormale aktiwiteite word daar glo verligte vensters in die onbewoonde herehuis waargeneem, ontmoetings met Dean Erasmus, en die hoor van 'n ontstellende gekreun in die nag.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6727585",
+   "spec_id": "Q6727585",
+   "name": "Madhya Kailash Temple, Midrand",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.1325,
+    "lat": -26.01683
+   },
+   "atlas": {
+    "card_text": "The Madhya Kailash Temple  is a Hindu temple in Midrand, South Africa. The temple is dedicated to Lord Shiva who is the formless, timeless and spaceless Supreme God in Shaivism, one of the major branches of Hinduism. The resident priest of the temple is Guru Nadarajah Sarma. It was built recently due to the increasing of the Hindu community in the area.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6727585",
+    "url": "https://www.wikidata.org/wiki/Q6727585",
+    "labels": {
+     "en": "Madhya Kailash Temple"
+    },
+    "description": "Hindu temple in Midrand, South Africa",
+    "instance_of": [
+     "Hindu temple"
+    ],
+    "coordinates": {
+     "lat": -26.01683333,
+     "lng": 28.1325
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Madhya Kailash Temple, Midrand",
+     "url": "https://en.wikipedia.org/wiki/Madhya_Kailash_Temple%2C_Midrand",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Madhya Kailash Temple (Tamil: மத்திய கைலாசம்) is a Hindu temple in Midrand, South Africa. The temple is dedicated to Lord Shiva who is the formless, timeless and spaceless Supreme God in Shaivism, one of the major branches of Hinduism. The resident priest of the temple is Guru Nadarajah Sarma. It was built recently due to the increasing of the Hindu community in the area.\nThe temple serves many devotees in the province of Gauteng and all South Africans. The temple has been a true example of Auvayar's saying 'Thirai Kadal Odiyum, thiravyam thedu' and is serving hundred of thousands of devotees who follow our rituals and our ceremonies. The temple has been a complete powerhouse uniting all devotees under one roof. There are many prayers and cultural events that take place on a regular basis which is open to all public to take part in and get the blessings of the almighty. Guru Nadarajah has been a pioneer and has served South Africa for over 25 years. Coming from the most Orthodox and religious family, Guru Nadarajah provides religious guidance and performs all the prayers as per the Agama Sastras.\nThe temple observes numerous religious functions throughout the year and hosts a number of cultural activities such as Bharatanatyam and percussion classes on a weekly basis.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7242173",
+   "spec_id": "Q7242173",
+   "name": "Pretoria High School for Girls",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.2265,
+    "lat": -25.7508
+   },
+   "atlas": {
+    "card_text": "Pretoria High School for Girls, is a full-government, fee-charging, English-medium high school for girls located in Hatfield, Pretoria, in the Gauteng province of South Africa. It is the sister school to Pretoria Boys High School.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7242173",
+    "url": "https://www.wikidata.org/wiki/Q7242173",
+    "labels": {
+     "en": "Pretoria High School for Girls"
+    },
+    "description": "school in Pretoria, Gauteng, South Africa",
+    "instance_of": [
+     "high school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -25.7508,
+     "lng": 28.2265
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1902",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "Pretoria High School for Girls Park Street Pretoria 001.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Pretoria_High_School_for_Girls_Park_Street_Pretoria_001.jpg/960px-Pretoria_High_School_for_Girls_Park_Street_Pretoria_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Pretoria_High_School_for_Girls_Park_Street_Pretoria_001.jpg",
+     "credit": "PHParsons",
+     "licence": "CC BY-SA 3.0",
+     "date": "2013-09-24 11:35:50",
+     "description": "Pretoria High School for Girls Park Street Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Pretoria High School for Girls",
+     "url": "https://en.wikipedia.org/wiki/Pretoria_High_School_for_Girls",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Pretoria High School for Girls (often called PHSG), is a full-government, fee-charging, English-medium high school for girls located in Hatfield, Pretoria, in the Gauteng province of South Africa. It is the sister school to Pretoria Boys High School.\nThe high school was founded in 1902 by Edith Aitken.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q7586731",
+   "spec_id": "Q7586731",
+   "name": "St. Alban's College",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.2858,
+    "lat": -25.7737
+   },
+   "atlas": {
+    "card_text": "St. Alban's College is a private, boarding, English medium and day high school for boys situated in the suburb of Lynnwood Glen in Pretoria in the Gauteng province of South Africa. It was founded in 1963 by Anton Murray. Its history, influence, wealth, and academic reputation have made it one of the most prestigious schools in South Africa. The sister school is called St. Mary's Diocesan School for Girls, Pretoria.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7586731",
+    "url": "https://www.wikidata.org/wiki/Q7586731",
+    "labels": {
+     "en": "St. Alban's College"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -25.7737,
+     "lng": 28.2858
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1963",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Pretoria"
+    ],
+    "picture_for_reference_only": {
+     "file": "St Alban's College, hoofgeboue, Pretoria.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/St_Alban%27s_College%2C_hoofgeboue%2C_Pretoria.jpg/960px-St_Alban%27s_College%2C_hoofgeboue%2C_Pretoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:St_Alban%27s_College,_hoofgeboue,_Pretoria.jpg",
+     "credit": "JMK",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-11-08 10:15",
+     "description": "Main buildings of St. Alban's College in Lynnwood Glen, Pretoria"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "St. Alban's College",
+     "url": "https://en.wikipedia.org/wiki/St._Alban%27s_College",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "St. Alban's College is a private, boarding, English medium and day high school for boys situated in the suburb of Lynnwood Glen in Pretoria in the Gauteng province of South Africa. It was founded in 1963 by Anton Murray. Its history, influence, wealth, and academic reputation have made it one of the most prestigious schools in South Africa. The sister school is called St. Mary's Diocesan School for Girls, Pretoria.",
+     "sections": {
+      "History": "The school was founded on 1 February 1963 with a student body of 37 boys and 3 masters. It now has 580 boys and 43 teachers plus support staff.\nThe founder-Headmaster, Anton Murray, was a South African cricketer, who worked for twenty one years at the school. Paul Marsh was headmaster during a transitional phase lasting for four years. Ronnie Todd introduced many radical changes during his ten years as headmaster, and following his position as headmaster went on to open St Peter's College. The fourth headmaster was Grant Nupen, who was one of the 37 Foundation Scholars in 1963 and went on to become the first Head Boy, a position he held for three years.\nUnder the direction of the fifth headmaster, Tom Hamilton, the school celebrated its 50th birthday in 2013."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q15264334",
+   "spec_id": "Q15264334",
+   "name": "Orlando Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.925,
+    "lat": -26.25389
+   },
+   "atlas": {
+    "card_text": "Orlando Power Station is a decommissioned coal-fired power station in Soweto, South Africa. The power station was commissioned at the end of the Second World War and served Johannesburg for over 50 years.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q15264334",
+    "url": "https://www.wikidata.org/wiki/Q15264334",
+    "labels": {
+     "en": "Orlando Power Station"
+    },
+    "description": "retired power plant in South Africa",
+    "instance_of": [
+     "coal-fired power station"
+    ],
+    "coordinates": {
+     "lat": -26.25388889,
+     "lng": 27.925
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Soweto Cooling Towers.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Soweto_Cooling_Towers.JPG/960px-Soweto_Cooling_Towers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Soweto_Cooling_Towers.JPG",
+     "credit": "Tim giddings",
+     "licence": "Public domain",
+     "date": "2004-05-02",
+     "description": "Orlando Power Station Cooling Towers, Soweto"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Orlando Power Station",
+     "url": "https://en.wikipedia.org/wiki/Orlando_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Orlando Power Station is a decommissioned coal-fired power station in Soweto, South Africa. The power station was commissioned at the end of the Second World War and served Johannesburg for over 50 years.",
+     "sections": {
+      "History": "Planning for the construction of Orlando started in 1935, as the electricity demand of Johannesburg was rising faster than what could be met with the existing City Generating Station located in downtown Johannesburg. The location for the station was selected due to its proximity to water supply for coolant and railway lines for the delivery of coal. Construction started in 1939 with Merz & McLellan as consulting engineers, but completion was delayed due to the outbreak of the Second World War. The last phase of construction was completed in 1955. Until 1990 two Robert Stephenson & Hawthorns saddle-tank steam engines (Nos. 7805 Elizabeth an 0-6-0ST and 7398 George an 0-4-0ST were used to move incoming coal trains through a wagon tipper at the power plant.\nThe station was decommissioned in 1998 after 56 years of service.\nIn 2006 work was started to transform the site of the power station into an entertainment and business centre.\nOn 25 June 2014, the decommissioned power plant collapsed, killing 1 and trapping 5 others in the rubble."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18127845",
+   "spec_id": "Q18127845",
+   "name": "Markham Building",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.04224,
+    "lat": -26.20452
+   },
+   "atlas": {
+    "card_text": "The Markham Building is a building in Johannesburg, South Africa, which when completed in 1897 was the tallest building in the city. The six-storey building has a clock tower housing a large clock imported from Scotland, with four faces. In the clock tower there was an artist studio. The building was known as \"Markham's Folly\" because it stood out clearly in the centre of Johannesburg. It was saved from demolition in 1978.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18127845",
+    "url": "https://www.wikidata.org/wiki/Q18127845",
+    "labels": {
+     "en": "Markham Building"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.20452,
+     "lng": 28.04224
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1896",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Markhams Building 002.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Markhams_Building_002.jpg/960px-Markhams_Building_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Markhams_Building_002.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-17 23:58:04",
+     "description": "The Markham's building in the city of Johannesburg cnr President &amp; Eloff str. This is part of the collaboration between the Joburgpedia project  and the Johannesburg Heritage Foundation."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Markham Building",
+     "url": "https://en.wikipedia.org/wiki/Markham_Building",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Markham Building is a building in Johannesburg, South Africa,  which when completed in 1897 was the tallest building in the city. The six-storey building has a clock tower housing a large clock imported from Scotland, with four faces. In the clock tower there was an artist studio. The building was known as \"Markham's Folly\" because it stood out clearly in the centre of Johannesburg. It was saved from demolition in 1978.",
+     "sections": {
+      "History": "Built in the late Victorian style of architecture, the building was owned by Henry William Markham, who arrived in Cape Town from England in 1873. He set up a successful outfitter's business and in 1895 decided to open a branch in Johannesburg. After Henry's death, his son-in-law took over the business."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q18126746",
+   "spec_id": "Q18126746",
+   "name": "Kerk Street Mosque",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03795,
+    "lat": -26.20305
+   },
+   "atlas": {
+    "card_text": "The Kerk Street Mosque, also known as the Jumah Mosque, is a mosque in Johannesburg, South Africa. The mosque, situated on stand 788, is one of the oldest mosques and places of worship in Johannesburg.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q18126746",
+    "url": "https://www.wikidata.org/wiki/Q18126746",
+    "labels": {
+     "en": "Kerk Street Mosque"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.203048288797852,
+     "lng": 28.03795469596579
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1990",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Kerk street Mosque in Johannesburg.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kerk_street_Mosque_in_Johannesburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Kerk_street_Mosque_in_Johannesburg.jpg",
+     "credit": "Johannesburg Heritage Foundation",
+     "licence": "CC BY-SA 3.0",
+     "date": "2014-07-13 16:36:26",
+     "description": "The Kerk Street Mosque in Johannesburg, it follows the grid of the city but designed to face 11 degrees to Mecca. works from the Johannesburg Heritage Foundation"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Kerk Street Mosque",
+     "url": "https://en.wikipedia.org/wiki/Kerk_Street_Mosque",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Kerk Street Mosque, also known as the Jumah Mosque, is a mosque in Johannesburg, South Africa. The mosque, situated on stand 788, is one of the oldest mosques and places of worship in Johannesburg.",
+     "sections": {
+      "History": "The first Muslim community to occupy the land set up a tent in the closing years of the nineteenth century, then in 1906 built a wood and corrugated iron structure. In 1918 construction of a brick walled structure was completed. The brick mosque was demolished in 1990 and was replaced with the modern Kerk Street Mosque designed by Driehaus Prize winner Abdel-Wahed El-Wakil."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q3813551",
+   "spec_id": "Q3813551",
+   "name": "Castle Kyalami",
+   "name_af": "Kyalami-kasteel",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.05944,
+    "lat": -25.99806
+   },
+   "atlas": {
+    "card_text": "Castle Kyalami is a mock castle located in Kyalami in the province of Gauteng, north of Johannesburg, South Africa. Formerly a tourist attraction and hotel, the castle was purchased by the Church of Scientology in March 2008.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q3813551",
+    "url": "https://www.wikidata.org/wiki/Q3813551",
+    "labels": {
+     "en": "Castle Kyalami",
+     "af": "Kyalami Kasteel"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "hotel",
+     "Advanced Organization and Saint Hill"
+    ],
+    "coordinates": {
+     "lat": -25.99805556,
+     "lng": 28.05944444
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Castle Kyalami.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Castle_Kyalami.jpg/960px-Castle_Kyalami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Castle_Kyalami.jpg",
+     "credit": "Veni Markovski | Вени Марковски",
+     "licence": "CC BY-SA 4.0",
+     "date": "2006-09-09 16:16:27",
+     "description": "Castle Kyalami in South Aftica"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Castle Kyalami",
+     "url": "https://en.wikipedia.org/wiki/Castle_Kyalami",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Castle Kyalami (also referred to as Kyalami Castle) is a mock castle located in Kyalami in the province of Gauteng, north of Johannesburg, South Africa. Formerly a tourist attraction and hotel, the castle was purchased by the Church of Scientology in March 2008.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kyalami-kasteel",
+     "url": "https://af.wikipedia.org/wiki/Kyalami-kasteel",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kyalami-kasteel is 'n kasteel naby Kyalami, noord van Johannesburg, Gauteng, Suid-Afrika. Vroeër was die kasteel 'n toeriste-aantreklikheid en hotel, maar sedert Maart 2008 behoort die kasteel aan die Kerk van Sciëntologie. Op Nuwejaarsdag 2019 is die gebou plegtig ingewy as die Kerk van Sciëntologie se nuwe hoofkwartier vir Afrika. Volgens die Kerk sal alle aktiwiteite op die vasteland van Afrika van hier bestuur word. 'n Moderne ateljee sal Afrikagemeentes van die Kerk van oudiovisuele materiaal in 'n verskeidenheid tale voorsien.\nDie Griekse miljoenêr en argitek Demos Dinopoulos het die kasteel in 1992 laat bou. Dit is in die noordelike Johannesburgse voorstad Kyalami geleë, op 'n 8,9 ha hoewe. Die 5900 m2 kasteel is in die Arthurstyl gebou, en bevat 'n spa, 24 suites, 'n luukse hotel, 'n restaurant, 'n konferensiesentrum en het sy eie helikopterblad.\nDinopoulos het oorspronklik beplan om met die kasteel voorsiening te maak vir sy uitgebreide gesin, sodat wanneer sy twee dogters en seun eendag trou, hulle met hul gesinne in die kasteel kon woon. Dinopoulos het die kasteel vir nege jaar bewoon, maar daarna is dit op 'n veiling verkoop. Dit is deur Planet Hotels aangeskaf en in 2001 as 'n 4-ster hotel geopen. Teen Julie 2006 was die kasteel die vlagskip van Planet Hotels. \nDie oorspronklike kasteel bestaan uit die hoofhuis, drie selfsorgwoonstelle, motorhuise, 'n seiljagwerkswinkel en perdestalle wat oor 'n paar hektar strek. Die hoofhuis is nou omskep in 11 en-suite kam",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q97331042",
+   "spec_id": "Q97331042",
+   "name": "Helpmekaar Kollege",
+   "name_af": "Helpmekaar-kollege",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.035,
+    "lat": -26.18937
+   },
+   "atlas": {
+    "card_text": "Helpmekaar Kollege is a private Afrikaans medium co-educational high school situated in Braamfontein, in the city of Johannesburg in the Gauteng province of South Africa.\nIt was among the first Afrikaans high schools in Gauteng to be privately owned after it was privatized in 1994, and it remains among the only private Afrikaans high schools in central Gauteng.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q97331042",
+    "url": "https://www.wikidata.org/wiki/Q97331042",
+    "labels": {
+     "en": "Helpmekaar Kollege",
+     "af": "Helpmekaar-kollege"
+    },
+    "description": "secondary school in South Africa",
+    "instance_of": [
+     "secondary school",
+     "boarding school"
+    ],
+    "coordinates": {
+     "lat": -26.18889658,
+     "lng": 28.03416322
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1921",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Gauteng",
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Helpmekaar Kollege",
+     "url": "https://en.wikipedia.org/wiki/Helpmekaar_Kollege",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Helpmekaar Kollege is a private Afrikaans medium co-educational high school situated in Braamfontein, in the city of Johannesburg in the Gauteng province of South Africa.\nIt was among the first Afrikaans high schools in Gauteng to be privately owned after it was privatized in 1994, and it remains among the only private Afrikaans high schools in central Gauteng.",
+     "sections": {
+      "History": "Helpmekaar was the first Afrikaans high school in Johannesburg. The school was started by a group of Afrikaners who wanted their children to have an alternative to English high schools. The school was officially started in 1921 in the Irene Church opposite the Union Ground. Construction of the school started on 19 September 1925 with the foundation stone being laid by General Barry Hertzog. The land was donated by the Johannesburg City Council at Milner Park, Braamfontein. The school badge was designed by a matric pupil of 1925, A.J. Lessing.\nThe slogan of the school \"KOMAAN\" was derived from a poem by Jan F. E. Celliers by the same title. Literally translated, Komaan Helpmekaar means “come on, help each other”."
+     }
+    },
+    "af": {
+     "title": "Helpmekaar-kollege",
+     "url": "https://af.wikipedia.org/wiki/Helpmekaar-kollege",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Helpmekaar Kollege is 'n Afrikaanse privaat hoërskool in die voorstad Braamfontein in Johannesburg. Sowat 1400 leerders gaan tans hier skool. Dit was die eerste Afrikaanse privaat hoërskool in Suid-Afrika.\nHelpmekaar het drie \"Huise\": Empire (genoem na Empireweg), Melle (genoem na Mellestraat) en Smuts (genoem na Jan Smutsweg) - die drie strate wat die skool omring. Helpmekaar was die eerste Afrikaanse hoërskool in Johannesburg.",
+     "sections": {
+      "Geskiedenis": "Helpmekaar het begin as Hoërskool Helpmekaar in 1921.  Die skool is vier jaar lank in nie-permanente geboue gehuisves, totdat die huidige skoolgebou in September 1925 voltooi en in gebruik geneem is.\n\nIn 1941 het die meisieskool, Hoër Meisieskool Helpmekaar, vanaf die Hoër Seunskool Helpmekaar geskei.\nIn 1993 privatiseer die skool en smelt die seuns en meisies weer saam, om Helpmekaar-kollege te vorm - die eerste Afrikaanse privaat hoërskool in die land. In 2025 was die jaarlikse skoolgeld R101 860, betaalbaar in 11 maandelikse paaiemente van R9 260 of eenmalig R R96 700."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5398193",
+   "spec_id": "Q5398193",
+   "name": "Eskom Centre",
+   "name_af": "Eskom Sentrum",
+   "type": "historic-house",
+   "loc": {
+    "lng": 28.03943,
+    "lat": -26.19505
+   },
+   "atlas": {
+    "card_text": "The Eskom Centre is an office tower in the Central Business District of Johannesburg, South Africa. It was built in 1955 to a height of 61 metres. The building was the headquarters of Eskom from 1958 until the company relocated to Sandton in the mid-1980s. The building was the tallest building in Johannesburg when it was finished in 1958. The building was so high compared to other buildings in Johannesburg that it was the only one that could be seen from the patch of veld that is now called Kensington B.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5398193",
+    "url": "https://www.wikidata.org/wiki/Q5398193",
+    "labels": {
+     "en": "Eskom Centre",
+     "af": "Eskom Sentrum"
+    },
+    "description": "business-use in Johannesburg, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -26.1950475,
+     "lng": 28.0394292
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1958",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Johannesburg"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Eskom Centre",
+     "url": "https://en.wikipedia.org/wiki/Eskom_Centre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Eskom Centre is an office tower in the Central Business District of Johannesburg, South Africa. It was built in 1955 to a height of 61 metres. The building was the headquarters of Eskom from 1958 until the company relocated to Sandton in the mid-1980s. The building was the tallest building in Johannesburg when it was finished in 1958. The building was so high compared to other buildings in Johannesburg that it was the only one that could be seen from the patch of veld that is now called Kensington B.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Eskom Sentrum",
+     "url": "https://af.wikipedia.org/wiki/Eskom_Sentrum",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Eskom Sentrum is 'n wolkekrabber in die sentrale sakegebied van Johannesburg, Suid-Afrika. Dit is in 1955 gebou en het 'n hoogte van 61 meter. Die gebou was die hoofkwartier van Eskom vanaf 1958 tot die maatskappy in die middel van die 1980's na Megawattpark, noord van Sandton, verhuis het. \nDie gebou was die hoogste gebou in Johannesburg toe dit in 1955 voltooi is. Dit is so hoog in vergelyking met ander geboue in Johannesburg dat dit die enigste een was wat uit die veld, die area wat nou as Kensington B bekend staan, gesien kon word.\n Hierdie artikel omtrent 'n plek in Johannesburg is slegs ’n saadjie. Jy kan die Afrikaanse Wikipedia help deur dit uit te brei.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q110920869",
+   "spec_id": "Q110920869",
+   "name": "Mall of the North",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.5093,
+    "lat": -23.8737
+   },
+   "atlas": {
+    "card_text": "Mall of the North, is a super regional shopping mall situated in Bendor Park, Polokwane in the Limpopo province of South Africa. It has a mix of shops, restaurants and a (Ster-Kinekor) cinema complex.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q110920869",
+    "url": "https://www.wikidata.org/wiki/Q110920869",
+    "labels": {
+     "en": "Mall of the North"
+    },
+    "description": "Shopping center in Polokwane, South Africa",
+    "instance_of": [
+     "shopping mall"
+    ],
+    "coordinates": {
+     "lat": -23.8737,
+     "lng": 29.5093
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2009",
+    "opened": "2011-04-14",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Polokwane"
+    ],
+    "picture_for_reference_only": {
+     "file": "Mall of the North, Polokwane, Limpopo, South Africa (10186032573).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mall_of_the_North%2C_Polokwane%2C_Limpopo%2C_South_Africa_%2810186032573%29.jpg/960px-Mall_of_the_North%2C_Polokwane%2C_Limpopo%2C_South_Africa_%2810186032573%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mall_of_the_North,_Polokwane,_Limpopo,_South_Africa_(10186032573).jpg",
+     "credit": "South African Tourism from South Africa",
+     "licence": "CC BY 2.0",
+     "date": "2013-08-28 14:10",
+     "description": "Vue du Limpopo en Afrique du Sud."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mall of the North",
+     "url": "https://en.wikipedia.org/wiki/Mall_of_the_North",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mall of the North (often shortened to MOTN), is a super regional shopping mall situated in Bendor Park, Polokwane in the Limpopo province of South Africa. It has a mix of shops, restaurants and a (Ster-Kinekor) cinema complex.\nOn April 14, 2011, Mall of the North was personally officiated by the former Premier of Limpopo, Cassel Mathale alongside the executive mayor of Polokwane, Freddy Greaver.\nPick n Pay and Checkers are the anchor tenants, they occupy more than 5 000m2 of floor space, as well as Edgars, Woolworths and Game.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q28223454",
+   "spec_id": "Q28223454",
+   "name": "Shingwedzi",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.43417,
+    "lat": -23.10778
+   },
+   "atlas": {
+    "card_text": "Shingwedzi is a rest camp and ranger's post situated in the northern section of the Kruger National Park. The camp is located on the southern bank of the Shingwedzi River, for which it is named, in Limpopo province, South Africa. The surrounding country formerly constituted the Singwitsi Reserve, proclaimed in 1903, which encompassed over 5,000 km2 (1,900 sq mi). The region was over-hunted by the end of the 19th century, its big game depleted and its elephant population completely decimated. The name \"Shingwedzi\" is of Tsonga origin, and was perhaps derived from Shing-xa-goli, perhaps a local chieftain, and njwetse, the sound of iron rubbing against iron.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28223454",
+    "url": "https://www.wikidata.org/wiki/Q28223454",
+    "labels": {
+     "en": "Shingwedzi",
+     "af": "Shingwedzi"
+    },
+    "description": "rest camp of Kruger National Park",
+    "instance_of": [
+     "tourist cabin",
+     "campground"
+    ],
+    "coordinates": {
+     "lat": -23.107777777778,
+     "lng": 31.434166666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1933",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mopani District Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Shingwedzi camp hiding in the trees (214134022).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Shingwedzi_camp_hiding_in_the_trees_%28214134022%29.jpg/960px-Shingwedzi_camp_hiding_in_the_trees_%28214134022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Shingwedzi_camp_hiding_in_the_trees_(214134022).jpg",
+     "credit": "Chris Eason from London",
+     "licence": "CC BY 2.0",
+     "date": "2003-01-01 00:00",
+     "description": "Shingwedzi camp hiding in the trees"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Shingwedzi",
+     "url": "https://en.wikipedia.org/wiki/Shingwedzi",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Shingwedzi (also Xingwedzi in modern Tsonga orthography) is a rest camp (i.e. tourist camp) and ranger's post situated in the northern section of the Kruger National Park. The camp is located on the southern bank of the Shingwedzi River, for which it is named, in Limpopo province, South Africa. The surrounding country formerly constituted the Singwitsi Reserve, proclaimed in 1903, which encompassed over 5,000 km2 (1,900 sq mi). The region was over-hunted by the end of the 19th century, its big game depleted and its elephant population completely decimated. The name \"Shingwedzi\" is of Tsonga origin, and was perhaps derived from Shing-xa-goli, perhaps a local chieftain, and njwetse, the sound of iron rubbing against iron.",
+     "sections": {
+      "History": "During the 19th century the area had only a small native population, as the presence of predators and tsetse fly prevented cattle husbandry. To the immediate east Soshangane established himself as overlord of the lower Bileni/Limpopo valley from 1827/28 to 1835, displacing resident Tsonga people in clashes like the Battle of Xihaheni, while moving northwards.\nThe rinderpest epidemic of 1896 however ravaged the region's buffalo population, and with it the tsetse fly, the vector of nagana or sleeping sickness. Some now looked at the region for its economic prospects. By the end of the 19th century this remote northeastern part of South Africa was the abode of poachers, illegal loggers, illegal prospectors and blackbirders who were illegally recruiting labour from across the border.\nIn December 1902, Leonard Ledeboer, a Zoutpansberg resident who had switched sides during the war, suggested the establishment of a reserve to sir Godfrey Lagden of the Department of Native Affairs. The Administrative Proclamation No. 19 of May 1903 which established the Singwitsi Reserve, also brought an end to the lawless exploitation of the region. The reserve boundary went from the Groot and Klein Letaba confluence in a straight line north to Shikumdu Hill, turning northeastwards to the Levuvhu and Crook's Corner. From the Limpopo it ran south along the Portuguese border to the Olifants, and west along the Letaba to the aforementioned confluence. The remote and beautiful reserve could boast with hills topped by baobab trees, the dramatic Lanner and Olifants gorges, lush riparian vegetation, plains with impressive mopane trees, and flood plains adorned with ilala palms and fever trees."
+     }
+    },
+    "af": {
+     "title": "Shingwedzi",
+     "url": "https://af.wikipedia.org/wiki/Shingwedzi",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Shingwedzi (ook Xingwedzi in moderne Tsonga-ortografie) is 'n ruskamp (dit wil sê toeristekamp) en veldwagterspos geleë in die noordelike deel van die Krugerwildtuin, in die Limpopoprovinsie van Suid-Afrika. Dit is geleë op die suidelike oewer van die Shingwedzirivier, waarna die kamp vernoem is.\nDie omliggende land het voorheen die Singwitsi-reservaat gevorm, wat in 1903 geproklameer is, wat meer as 5 000 vk. kilometer beslaan het. Die streek is teen die einde van die 19de eeu oorbejag, sy grootwild was uitgeput en die olifantbevolking heeltemal uitgedun. Die naam \"Shingwedzi\" is van Tsonga-oorsprong, en is afgelei van \"Shing-xa-goli\", waarskynlik 'n plaaslike hoofman, en \"njwetse\", die geluid van yster wat teen yster skuur.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q13034839",
+   "spec_id": "Q13034839",
+   "name": "Groblersbrug",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.94375,
+    "lat": -22.99871
+   },
+   "atlas": {
+    "card_text": "\nGroblersbrug is a border crossing between South Africa and Botswana on the Limpopo River in Limpopo. On the Botswana side, the border post is known as Martin's Drift.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13034839",
+    "url": "https://www.wikidata.org/wiki/Q13034839",
+    "labels": {
+     "af": "Groblersbrug",
+     "en": "Groblersbrug"
+    },
+    "description": "border checkpoint of South Africa",
+    "instance_of": [
+     "border city",
+     "border checkpoint"
+    ],
+    "coordinates": {
+     "lat": -22.998711111111,
+     "lng": 27.94375
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Groblersbrug",
+     "url": "https://en.wikipedia.org/wiki/Groblersbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groblersbrug (known as Grobler's Bridge in English) is a border crossing between South Africa and Botswana on the Limpopo River in Limpopo. On the Botswana side, the border post is known as Martin's Drift.\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": {
+     "title": "Groblersbrug",
+     "url": "https://af.wikipedia.org/wiki/Groblersbrug",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Groblersbrug is 'n grenspos tussen Suid-Afrika en Botswana in die Limpopo provinsie. Die N11 nasionale pad begin hier. Aan die Botswana kant staan die grenspos bekend as Martinsdrif. Die Limpoporivier skei die twee grensposte.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q66226771",
+   "spec_id": "Q66226771",
+   "name": "Mopani Rest Camp",
+   "name_af": "Mopani-ruskamp",
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.3969,
+    "lat": -23.5207
+   },
+   "atlas": {
+    "card_text": "Mopani is a rest camp in Kruger National Park, South Africa. It lies along the northern shore of the Pioneer Dam on the Tsendze River.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q66226771",
+    "url": "https://www.wikidata.org/wiki/Q66226771",
+    "labels": {
+     "en": "Mopani Camp",
+     "af": "Mopani-ruskamp"
+    },
+    "description": "rest camp in Kruger National Park",
+    "instance_of": [
+     "tourist cabin"
+    ],
+    "coordinates": {
+     "lat": -23.521666666667,
+     "lng": 31.399166666667
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1991",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Vhembe District Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Kruger park camp entrance.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kruger_park_camp_entrance.jpg/960px-Kruger_park_camp_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kruger_park_camp_entrance.jpg",
+     "credit": "Marcmiquel",
+     "licence": "CC BY-SA 4.0",
+     "date": "2018-07-11 14:57:27",
+     "description": "kruger park camp entrance with a ranger truck"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Mopani Rest Camp",
+     "url": "https://en.wikipedia.org/wiki/Mopani_Rest_Camp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mopani is a rest camp in Kruger National Park, South Africa. It lies along the northern shore of the Pioneer Dam on the Tsendze River.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Mopani-ruskamp",
+     "url": "https://af.wikipedia.org/wiki/Mopani-ruskamp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Mopani is 'n ruskamp vir oornagbesoekers in die sentrale gedeelte van die Krugerwildtuin, Suid-Afrika. Dit lê langs die noordelike oewer van die Pionierdam aan die Tsendzerivier.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q85776359",
+   "spec_id": "Q85776359",
+   "name": "Letaba Rest Camp",
+   "name_af": "Letaba-ruskamp",
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.57667,
+    "lat": -23.85438
+   },
+   "atlas": {
+    "card_text": "Letaba is a main rest camp along the Letaba River in the north-central region of Kruger National Park in South Africa. It is situated at the junction of the H1-5 and the H9 road westward to Phalaborwa gate. The name comes from the Sesotho word for \"river of sand\", because of the wide, generally shallow river.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q85776359",
+    "url": "https://www.wikidata.org/wiki/Q85776359",
+    "labels": {
+     "en": "Letaba Rest Camp",
+     "af": "Letaba-ruskamp"
+    },
+    "description": "rest camp in Kruger National Park, South Africa",
+    "instance_of": [
+     "tourist cabin"
+    ],
+    "coordinates": {
+     "lat": -23.8543796,
+     "lng": 31.5766711
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mopani District Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Our house at Letaba restcamp (213524098).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Our_house_at_Letaba_restcamp_%28213524098%29.jpg/960px-Our_house_at_Letaba_restcamp_%28213524098%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Our_house_at_Letaba_restcamp_(213524098).jpg",
+     "credit": "Chris Eason from London",
+     "licence": "CC BY 2.0",
+     "date": "2003-01-01 00:00",
+     "description": "Our house at Letaba restcamp"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Letaba Rest Camp",
+     "url": "https://en.wikipedia.org/wiki/Letaba_Rest_Camp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Letaba is a main rest camp along the Letaba River in the north-central region of Kruger National Park in South Africa. It is situated at the junction of the H1-5 (the park's main north road) and the H9 road westward to Phalaborwa gate. The name comes from the Sesotho word for \"river of sand\", because of the wide, generally shallow river.",
+     "sections": {
+      "History": "The area around Letaba had been settled for millennia before the creation of Kruger Park. In the 1800s, the inhabitants of the land were the Ba-Phalaborwa people, a Sotho-speaking tribe who inhabited the area. They were primarily crop and cattle farmers, but had an extensive iron smithing expertise, trading their iron goods with Arab merchants along the east coast of southern Africa, in what is today Mozambique. The people of the area were removed during the creation of Kruger National Park, but most of their descendants live just outside the park's gates."
+     }
+    },
+    "af": {
+     "title": "Letaba-ruskamp",
+     "url": "https://af.wikipedia.org/wiki/Letaba-ruskamp",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Letaba is 'n hoofruskamp langs die Letabarivier in die noord-sentrale streek van die Krugerwildtuin in Suid-Afrika. Dit lê teenaan die aansluiting van die H1 (die noordelike hoofweg van die park) en die pad na die Phalaborwahek. Die naam kom van die Sotho-woord vir \"rivier van sand\", vanweë die wye, oor-die-algemeen vlak rivier.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q6693767",
+   "spec_id": "Q6693767",
+   "name": "Lower Sabie",
+   "name_af": "Onder-Sabie",
+   "type": "historic-house",
+   "loc": {
+    "lng": 31.915,
+    "lat": -25.1197
+   },
+   "atlas": {
+    "card_text": "Lower Sabie is one of Kruger National Park's main rest camps and is situated on the southern bank of the Sabie River, in the southeastern section of the park. It is connected to the main Skukuza camp by the H4-1 tarred road, which is often considered to be the busiest road in the whole park.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6693767",
+    "url": "https://www.wikidata.org/wiki/Q6693767",
+    "labels": {
+     "en": "Lower Sabie",
+     "af": "Onder-Sabie"
+    },
+    "description": "rest camp of Kruger National Park",
+    "instance_of": [
+     "campground",
+     "tourist cabin"
+    ],
+    "coordinates": {
+     "lat": -25.1197,
+     "lng": 31.915
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "179",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1930",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Mpumalanga",
+     "Ehlanzeni District Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Lower Sabie Restaurant view from Sabie Bridge (15913571854).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lower_Sabie_Restaurant_view_from_Sabie_Bridge_%2815913571854%29.jpg/960px-Lower_Sabie_Restaurant_view_from_Sabie_Bridge_%2815913571854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lower_Sabie_Restaurant_view_from_Sabie_Bridge_(15913571854).jpg",
+     "credit": "Bernard DUPONT from FRANCE",
+     "licence": "CC BY-SA 2.0",
+     "date": "2015-01-15 08:36",
+     "description": "H10 Road East of Lower Sabie, Kruger NP, SOUTH AFRICA"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Lower Sabie",
+     "url": "https://en.wikipedia.org/wiki/Lower_Sabie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Lower Sabie is one of Kruger National Park's main rest camps and is situated on the southern bank of the Sabie River, in the southeastern section of the park. It is connected to the main Skukuza camp by the H4-1 tarred road (43 km (27 miles) apart), which is often considered to be the busiest road in the whole park.",
+     "sections": {
+      "History": "When the Sabie Game Reserve was first proclaimed in 1898, the area around where Lower Sabie now lies was undeveloped. The initial road to the area was a two-track gravel road running up from Crocodile Bridge and continuing to Skukuza, built in 1926 and 1927 after the park was re-established as the Kruger National Park. The Gomondwane Road (H4-2) and the Mativuhlungu Loop (S82) roughly follow this route today. In 1930, the quarters of ranger Tom Duke were converted into a five-bedroom wood-and-steel guest house, made available to tourists. Between 1928 and 1931, the Sabie River Road (H4-1) was built between Skukuza and the site of what is now Lower Sabie. This guest house was a financial failure and was demolished in 1932. A set of 3 six-bedroom units was built to replace the guest house and provide accommodation in this region of the park. In 1935 a portion of a £50,000 grant was used to expand Lower Sabie to accommodate 200 visitors, which included retrofitting the old huts to be made mosquito-proof. The first camp supervisor was appointed in 1936."
+     }
+    },
+    "af": {
+     "title": "Onder-Sabie",
+     "url": "https://af.wikipedia.org/wiki/Onder-Sabie",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Onder-Sabie is 'n groot ruskamp in die Krugerwildtuin aan die suidelike oewer van die Sabierivier, omtrent in die middel van die suidelike deel van die park. Dit is verbind aan die hoofkamp Skukuza deur die H4-1 teerpad (43 km), gereken die besigste roete in die wildtuin, veral gedurende naweke en skoolvakansies.\nOnder-Sabie het 'n gedaanteverwisseling ondergaan sedert die vorige restaurant afgebrand het, ten spyte daarvan dat dit een van die oudste kampe in die park is. 'n Moderne restaurant en nuwe winkel is gebou, en die kamp het 'n paar safaritente wat dit die gevoel van 'n Afrikaboskamp gee. Die kamp is op die oewer van die standhoudende Sabierivier uitgelê en besoekers kan in hul gemakstoele op die groot restaurantstoep sit en die groot aantal wild by die rivier besigtig.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q24233925",
+   "spec_id": "Q24233925",
+   "name": "Clairwood Shree Siva Soobramoniar Temple",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 30.98472,
+    "lat": -29.91111
+   },
+   "atlas": {
+    "card_text": "Clairwood Shri Shiva Subrahmanyar Temple, also known as CSSST, is a Hindu temple dedicated to the deity Muruga, located in Clairwood in Durban, South Africa. Muruga is worshipped as Shiva-Subrahmanyar. It was renovated on a number of occasions for various reasons; major refurbishment was undertaken in 2014 by sthapatis from India. It was followed by observing the Maha Kumbha Abhishekam, which marked the 125th year since the temple was established in 1889.The temple has been popular among the South African Indians for the Annual Thaipusam Kavady Festival.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q24233925",
+    "url": "https://www.wikidata.org/wiki/Q24233925",
+    "labels": {
+     "en": "Clairwood Shree Siva Soobramoniar Temple"
+    },
+    "description": "Hindu Temple",
+    "instance_of": [
+     "temple"
+    ],
+    "coordinates": {
+     "lat": -29.91111111,
+     "lng": 30.98472222
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "eThekwini Metropolitan Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Cssst.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cssst.jpg/960px-Cssst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Cssst.jpg",
+     "credit": "Srvittal",
+     "licence": "CC BY-SA 4.0",
+     "date": "2014-08-26 15:36:40",
+     "description": "front view of the temple"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Clairwood Shree Siva Soobramoniar Temple",
+     "url": "https://en.wikipedia.org/wiki/Clairwood_Shree_Siva_Soobramoniar_Temple",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Clairwood Shri Shiva Subrahmanyar Temple, also known as CSSST, is a Hindu temple dedicated to the deity Muruga, located in Clairwood in Durban, South Africa. Muruga is worshipped as Shiva-Subrahmanyar. It was renovated on a number of occasions for various reasons; major refurbishment was undertaken in 2014 by sthapatis from India. It was followed by observing the Maha Kumbha Abhishekam, which marked the 125th year since the temple was established in 1889.The temple has been popular among the South African Indians for the Annual Thaipusam Kavady Festival.",
+     "sections": {
+      "History": "One devoted and spiritual-minded person in the name of Arumuga Soobramoney Paradassi established a Vel indicating the weapon of Muruga in order to start regular services of worship. This was done on a, piece of open ground in a wood place, also known as Bob place, and thus a place of worship had begun. Services were continued under some sort of shelter, though premature it may be there were devout followers of Hinduism. Services and religious festivities were carried on and people co-operated with him. Eventually in 1915 a committee was instituted and office bearers were elected. In order to give impetus and develop the temple ideologies and they continued vigorously to carry out the functions of the temple and accumulated funds which enabled them to acquire a piece of ground in 1919 in Sirdar Road, Clairwood under the name of the Madras Temple. The first trustees were elected and thus a further stage had been reached in the early days of this temple. The functions of the temple continued and the cooperation of the people were so automatic that the activities were of high order and Chariots, Kavadies, Amman Gargams and other incidental practices were embarked upon. In this way the people became enlightened to throw in their forces in support of the temple work. During this period there was no constructional progress although funds were being accumulated and this gave rise to differences of views as to the future developments and others were very enthusiastic and co-operated with a view to make substantial improvement and to plan the erection of a permanent temple on the piece acquired in Sirdar Road. However this did not materialise during the term of office of the present officials. At that stage the Indian population of the area increased tremendously and the congregation grew larger and larger.\nIn the year 1919, the first move of the committee was to transfer the existing temple to its new place in Sirdar Road and to rename the temple as the Shree Siva Soobramoniar Temple. A quick move was made to raise sufficient funds in cash and kind to start building operations in Sirdar road. Donations in cash and kind were pouring in through special efforts of the people and the main temple was completed, other community members gave of their services free of charge. The officials continued with the building programmes and completed the other subsidiary temple, including the Drobathy Ammen temple. Soon after this various prominent people in the district of Clairwood donated idols which are still in the temple up to this day.\nImmediately after the completion of the temple work the committee made a bold move to erect a very large hall to hold social functions and for the benefit of the devotees . The residents willingly contributed towards the erection of this hall. The committees were admired for its efforts in conducting festivals and services associated with the temple.\nEver since the Temple was transferred to Sirdar Road under the designation of Shree "
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q5305650",
+   "spec_id": "Q5305650",
+   "name": "Drakensberg Boys' Choir School",
+   "name_af": "Drakensberg-seunskool",
+   "type": "historic-house",
+   "loc": {
+    "lng": 29.43556,
+    "lat": -29.02222
+   },
+   "atlas": {
+    "card_text": "Drakensberg Boys Choir School is a choir school located near Winterton, KwaZulu-Natal, South Africa, at the foot of the Central Drakensberg mountain range. Performing in a variety of genres such as jazz, pop and African music, the choir is based in South Africa but also tours internationally.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5305650",
+    "url": "https://www.wikidata.org/wiki/Q5305650",
+    "labels": {
+     "en": "Drakensberg Boys' Choir School",
+     "af": "Drakensberg-seunskool"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school",
+     "educational institution",
+     "educational organization",
+     "academic institution",
+     "music school",
+     "boys' school"
+    ],
+    "coordinates": {
+     "lat": -29.02222222,
+     "lng": 29.43555556
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1967",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "South Africa"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Drakensberg Boys' Choir School",
+     "url": "https://en.wikipedia.org/wiki/Drakensberg_Boys%27_Choir_School",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Drakensberg Boys Choir School is a choir school located near Winterton, KwaZulu-Natal, South Africa, at the foot of the Central Drakensberg mountain range. Performing in a variety of genres such as jazz, pop and African music, the choir is based in South Africa but also tours internationally.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Drakensberg-seunskool",
+     "url": "https://af.wikipedia.org/wiki/Drakensberg-seunskool",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Drakensberg-seunskool is 'n dubbelmedium-seunskool naby Winterton in die hartjie van die Drakensberg in KwaZulu-Natal, Suid-Afrika. Die skool bied onderrig aan die lede van die Drakensberg-seunskoor. Dit is in 1967 gestig en is die enigste skool in Afrika wat aan koorsang toegewy is.\nDie skool maak voorsiening vir 100 tot 120 seuns tussen die ouderdom van 9 en 15 jaar (graad 4 tot 9). Hulle beskik oor 'n 600-sitplek ouditorium, gebou in 1995, waar weeklikse konserte gehou word. Koorlede toer gereeld en het al vertonings in die VSA, Europa, Japan, Taiwan, Hongkong, Mauritius en talle Afrika-lande gelewer.",
+     "sections": {
+      "Geskiedenis": "Die skool is op 23 Januarie 1967 deur John Tungay met 21 leerlinge geopen. Tungay het die land deurreis om leerlinge met die hand uit te kies. Hy het sy huis in Durban-Noord, sy melkplaas by Rosetta en sy drukkery verkoop om die skool te befonds.\nDie stigterslede van die Drakensberg-seunskoor was: Leslie Legg (Durban); Begley Goodchild (Kroonstad); Rennie Agnew (Durban); Chris van der Merwe (Sasolburg); Francois en Ben Cronje (Standerton); Robert Baumann (Welkom); Rudolph Lewis (Johannesburg); Sakkie Fourie (Edenvale); Derek Dumayne (Durban); Philip, Andrew en David Mortlock (Swartberg); Bill Holesgrove (Umbogintwini); Rodwell Rehse (Oos-Londen); Willem Breedt (Randbrug); Bruce Knowles (Port Elizabeth); Stephen Wilkinson (Durban); Quentin en Gerald Swart (Roodepoort) en Roger Smith (Glenashley).\nDie skool se konserte was so gewild, dat 15 addisionele seuns hulle voor die einde van die eerste jaar by die skool aangesluit het. Die inskrywings vir die tweede jaar het tot meer as 50 seuns gestyg. Binne vier jaar het die skool gegroei om vir 120 leerlinge (in verskeie kore) voorsiening te maak, en moes 'n waglys aangelê word.\nIn 1983 het die koor, op versoek van die Vatikaan, voor 25 000 mense gesing. In 1992 is hulle as die beste koor tydens die Sesde Internasionale Wêreld-seunskoorfees in Pole aangewys."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q4816007",
+   "spec_id": "Q4816007",
+   "name": "Canal Walk",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.51111,
+    "lat": -33.89306
+   },
+   "atlas": {
+    "card_text": "Canal Walk is a shopping mall located in Cape Town, South Africa. It is part of Century City, a suburb and 250 hectare mixed-use development, built in 1997, that sits alongside the N1 freeway.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4816007",
+    "url": "https://www.wikidata.org/wiki/Q4816007",
+    "labels": {
+     "en": "Canal Walk",
+     "af": "Canal Walk"
+    },
+    "description": "shopping centre in Cape Town, South Africa",
+    "instance_of": [
+     "shopping center"
+    ],
+    "coordinates": {
+     "lat": -33.893055555556,
+     "lng": 18.511111111111
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2000-10-26",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Century City"
+    ],
+    "picture_for_reference_only": {
+     "file": "Canal-Walk-Shopping.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Canal-Walk-Shopping.jpg/960px-Canal-Walk-Shopping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Canal-Walk-Shopping.jpg",
+     "credit": "",
+     "licence": "Public domain",
+     "date": "",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Canal Walk",
+     "url": "https://en.wikipedia.org/wiki/Canal_Walk",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Canal Walk is a shopping mall located in Cape Town, South Africa. It is part of Century City, a suburb and 250 hectare mixed-use development, built in 1997, that sits alongside the N1 freeway.\nThe largest shopping center in Cape Town by a significant margin, Canal Walk is built in what the developers call \"Cape Venetian architecture\". The mall features over 400 stores, over 8,000 parking bays, a wide variety of restaurants, and an arcade.\nAs of 2026, Canal Walk is the fourth-largest shopping center in South Africa by total gross leasable area.",
+     "sections": {
+      "History": "Canal Walk was built in October 2000, at an estimated cost of around R1.3 billion. At the time of completion, the mall spanned around 125,000 square meters, and hosted 9,600 square meters of office space.\nThe mall is owned by investment companies Hyprop (80%) and Ellerine Bros Ltd (20%). In 2023, it was Hyprop's strongest performer, generating R1 billion in the month of December.\nIn 2024, Canal Walk partnered with over 28 local artists and designers, and 200 students, to host an immersive art installation. This included the Blue Butterfly, which was created using over 200,000 beads, by learners from Marconi Bean Primary School, under the guidance of Art Afrique's master beading artist, Thokozani Twala. The installation also featured fynbos artwork, to honor Cape Town's natural beauty."
+     }
+    },
+    "af": {
+     "title": "Canal Walk",
+     "url": "https://af.wikipedia.org/wiki/Canal_Walk",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Canal Walk is 'n winkelsentrum in Kaapstad wat rondom 'n kanaal gebou is. Die inkopiesentrum is in 2000 geopen en het 'n totale kleinhandelarea van 141 000 vierkante meter. Dit vorm die hart van 'n ontwikkeling, bekend as Century City, wat kantoorblokke, woongebiede en die Ratanga Junction-temapark insluit. Dit is een van die grootste winkelsentrums in Afrika.\nDie gebou se styl is deur die ontwikkelaars as \"Kaapse Venesiaanse argitektuur\" beskryf. Dit bevat meer as 400 winkels, 7000 parkeerplekke, talle restaurante, 20 teaters en 'n spelarkade.\nCanal Walk is die 3de grootste winkelsentrum in Afrika. Die Gateway-sentrum in Durban is die grootste. Selfs die Sandton City-kompleks in Johannesburg is groter as die Nelson Mandela-plein daarby ingesluit word.\nOp 1 Junie 2016 is aangekondig dat die temapark nader aan 2018 sal sluit, omdat die park nie so winsgewend is as toe dit in 2000 geopen is nie.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7153315",
+   "spec_id": "Q7153315",
+   "name": "Paul Roos Gymnasium",
+   "name_af": "Paul Roos Gimnasium",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.8614,
+    "lat": -33.94194
+   },
+   "atlas": {
+    "card_text": "Paul Roos Gymnasium is a public dual medium high school for boys in the town of Stellenbosch in the Western Cape province of South Africa, which opened on 1 March 1866 as Stellenbosch Gymnasium. Described as South Africa’s Eton College by novelist Wilbur Smith, it is the 12th oldest school in the country,.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7153315",
+    "url": "https://www.wikidata.org/wiki/Q7153315",
+    "labels": {
+     "en": "Paul Roos Gymnasium",
+     "af": "Paul Roos Gimnasium"
+    },
+    "description": "school in Stellenbosch",
+    "instance_of": [
+     "boarding school",
+     "high school",
+     "secondary school"
+    ],
+    "coordinates": {
+     "lat": -33.94194,
+     "lng": 18.8614
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1866-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Stellenbosch Local Municipality"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Paul Roos Gymnasium",
+     "url": "https://en.wikipedia.org/wiki/Paul_Roos_Gymnasium",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Paul Roos Gymnasium is a public dual medium (Afrikaans & English) high school for boys in the town of Stellenbosch in the Western Cape province of South Africa, which opened on 1 March 1866 as Stellenbosch Gymnasium. Described as South Africa’s Eton College by novelist Wilbur Smith, it is the 12th oldest school in the country,.",
+     "sections": {
+      "History": "In 1910, the school was renamed Stellenbosch Boys' High School. In 1946 the school moved to new buildings in Krigeville and was renamed Paul Roos Gymnasium after Paul Roos, old boy and captain of the first Springbok team. Roos was himself a teacher at the school, and was the school's rector from 1910 to 1940, after which the school was renamed in his honour.\nA notable characteristic of the school is its gees (Afrikaans for spirit) and their fight song \"Old boys of Paul Roos\" which has the melody of \"Flower of Scotland\" in remembrance of the first three Scottish rectors, which they sing with their old boys.\nPaul Roos Gymnasium has produced more Springbok rugby players than any other school (56). It is also the school with the most players in the 2019 Rugby World Cup including five Springboks: Schalk Brits, Willie le Roux, Steven Kitshoff, Herschel Jantjies, Damian Willemse and Braam Steyn who played for Italy.\nPaul Roos was classified as a prestige school, being among the best-performing schools.\nIn 2018 the University of Stellenbosch, which evolved out of this school, celebrated its centenary. In the first 100 years of its existence, 26 old boys received honorary doctorates from this university, more than any other school. Also, since the inception of the Chancellor's Medal in 1961, thirteen old boys were awarded this medal for the best final year student by Stellenbosch University."
+     }
+    },
+    "af": {
+     "title": "Paul Roos Gimnasium",
+     "url": "https://af.wikipedia.org/wiki/Paul_Roos_Gimnasium",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Paul Roos Gimnasium is 'n seunskool in Krigeville, Stellenbosch, Suid-Afrika, wat in 1866 as Stellenbosch Gymnasium gestig is. Dit was later die Hoër Jongenskool, maar nadat Paul Roos in 1940 ná 30 jaar as die rektor afgetree het, is die skool na hom genoem. Dit is een van net vier skole wat Cecil John Rhodes in sy testament uitgesonder het as die ontvanger van een Rhodes-beurs per jaar.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q28449992",
+   "spec_id": "Q28449992",
+   "name": "Atterbury House",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42292,
+    "lat": -33.92023
+   },
+   "atlas": {
+    "card_text": "Atterbury House, formerly known as Shell House, is a 127m, 29-story commercial skyscraper in Cape Town CBD, in the city of Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q28449992",
+    "url": "https://www.wikidata.org/wiki/Q28449992",
+    "labels": {
+     "en": "Atterbury House",
+     "af": "Atterbury House"
+    },
+    "description": "office skyscraper in Cape Town, South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.9202349,
+     "lng": 18.4229172
+    },
+    "height": [
+     {
+      "amount": "119",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q994776"
+    ],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1976-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Atterbury House",
+     "url": "https://en.wikipedia.org/wiki/Atterbury_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Atterbury House, formerly known as Shell House, is a 127m, 29-story commercial skyscraper in Cape Town CBD, in the city of Cape Town, South Africa.\nAtterbury house's prominent exterior signage has featured branding for various companies over the years, including FNB, Samsung, and, currently, Luno.",
+     "sections": {
+      "History": "At the time it was completed in 1976, it was the second-tallest building in Cape Town, after the 129m 1 Thibault Square. As of 2026, Atterbury House is the city's fifth-tallest building.\nOn 12 June 2013, Ascension Properties bought the building for R341 million, equivalent to an acquisition yield of 8.7% at that time."
+     }
+    },
+    "af": {
+     "title": "Atterbury House",
+     "url": "https://af.wikipedia.org/wiki/Atterbury_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Atterbury House is 'n wolkekrabber in Kaapstad, Suid-Afrika. Die 29-verdiepinggebou is in 1976 voltooi. Dit het vroeër as Shell House bekendgestaan.\n\n\n== Verwysings ==",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q55992712",
+   "spec_id": "Q55992712",
+   "name": "Graaff Electric Lighting Works",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.412,
+    "lat": -33.9385
+   },
+   "atlas": {
+    "card_text": "The Graaff Electric Lighting Works power station is a decommissioned Hydro-electric and steam power plant located in Cape Town, South Africa at the site of the Molteno Dam.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q55992712",
+    "url": "https://www.wikidata.org/wiki/Q55992712",
+    "labels": {
+     "en": "Graaff Electric Lighting Works",
+     "af": "Graaff Electric Lighting Works"
+    },
+    "description": "Shutdown power plant in Cape Town, South Africa. Cape Town's first powerplant.",
+    "instance_of": [
+     "hydroelectric power station"
+    ],
+    "coordinates": {
+     "lat": -33.9385,
+     "lng": 18.412
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Oranjezicht"
+    ],
+    "picture_for_reference_only": {
+     "file": "CapeTown Molteno Dam 1881.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/CapeTown_Molteno_Dam_1881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:CapeTown_Molteno_Dam_1881.jpg",
+     "credit": "AnonymousUnknown author",
+     "licence": "Public domain",
+     "date": "1881",
+     "description": "The Molteno Dam on the slopes of Table Mountain. Graaff Electric Works and Lions Head can be seen in the background"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Graaff Electric Lighting Works",
+     "url": "https://en.wikipedia.org/wiki/Graaff_Electric_Lighting_Works",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Graaff Electric Lighting Works power station is a decommissioned Hydro-electric and steam power plant located in Cape Town, South Africa at the site of the Molteno Dam.",
+     "sections": {
+      "History": "The plant was the first hydro-electric plant in South Africa and first power plant in Cape Town. It was the second electric power plant in South Africa.  The city of Kimberly had power to light up its street lights in 1882. The Graaff Electric Lighting Works power plant was commissioned by the Cape Town City Council in April 1895 after the completion of the Molteno Reservoir that was constructed to help supply potable water to the rapidly growing city.\nThe plant was named after David de Villers-Graaff who was mayor of Cape Town from 1891 to 1892 and personally funded the construction of the power plant.  Costing £75,000 in 1895, equivalent to R29,330,000 in 2018. Graaff was a big proponent of the then relatively new technology of electricity, especially for public lighting.  Demand for electricity was driven by the need for street lights to help reduce crime in the city.\nThe plant had two 150 kW generators which could be driven either by steam or water power.  Water to power the generators was supplied from the Woodhead Reservoir on Table Mountain.  For the twelve months before 30 June 1896 the plant ran for 2590 hours on water power and for 691 hours on coal fired steam power. The plant powered 775 public street lights throughout the city of Cape Town.\nThe plant was decommissioned in 1920 and declared a national monument in 1993."
+     }
+    },
+    "af": {
+     "title": "Graaff Electric Lighting Works",
+     "url": "https://af.wikipedia.org/wiki/Graaff_Electric_Lighting_Works",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Graaff Electric Lighting Works-kragstasie is 'n hidro-elektriese en stoomkragsentrale wat in 1920 buite werking gestel is in Kaapstad, Suid-Afrika op die terrein van die Moltenodam.",
+     "sections": {
+      "Geskiedenis": "Die aanleg was die eerste hidro-elektriese aanleg in Suid-Afrika en die eerste kragstasie in Kaapstad. Dit was die tweede elektriese kragstasie in Suid-Afrika, nadat die stad Kimberley reeds in 1882 krag opgewek het om hul strate met elektriese gloeilampe te verlig. Die kragstasie Graaff Electric Lighting Works is in April 1895 deur die Kaapstadse stadsraad in gebruik geneem ná die voltooiing van die Molteno-reservoir wat gebou is om drinkwater aan die vinniggroeiende stad te lewer.  \nDie aanleg is vernoem na David Pieter de Villiers Graaff, wat van 1891-1892 burgemeester van Kaapstad was en die oprigting van die kragstasie persoonlik gefinansier het. Koste van £ 75 000 in 1895, gelyk aan £ 8 209 000 (ongeveer 143 miljoen ZAR) in 2017. Graaff was 'n groot voorstaander van die destydse relatiewe nuwe tegnologie vir elektrisiteit, veral vir openbare beligting. Die vraag vir elektrisiteit word aangedryf deur die behoefte aan straatligte om misdaad in die stad te verminder.  \nDie aanleg het twee 150 kW kragopwekkers gehad wat deur stoom- of waterkrag aangedryf kon word. Die kragopwekkers was van die Woodhead Reservoir op Tafelberg voorsien. Vir die twaalf maande voor 30 Junie 1896 het die aanleg 2590 uur op waterkrag en 691 uur op stoomkrag met steenkool gestook. Die fabriek het 775 openbare straatligte regdeur Kaapstad aangedryf. \nDie aanleg is in 1920 buite werking gestel en in 1993 tot 'n nasionale monument verklaar."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q13034337",
+   "spec_id": "Q13034337",
+   "name": "Bertram House",
+   "name_af": "Bertram Huis",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.41361,
+    "lat": -33.93056
+   },
+   "atlas": {
+    "card_text": null,
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q13034337",
+    "url": "https://www.wikidata.org/wiki/Q13034337",
+    "labels": {
+     "af": "Bertram Huis",
+     "en": "Bertram House"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.930556,
+     "lng": 18.413611
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "provincial heritage site",
+      "from": null
+     }
+    ],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 018 0190-Bertram House-Cape Town-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/9_2_018_0190-Bertram_House-Cape_Town-s.jpg/960px-9_2_018_0190-Bertram_House-Cape_Town-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_018_0190-Bertram_House-Cape_Town-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": "This media shows a South African Protected Site with SAHRA file reference 9/2/018/0190."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Bertram House",
+     "url": "https://en.wikipedia.org/wiki/Bertram_House",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Bertram House (Afrikaans: Bertram Huis), located on Hiddingh Campus, of the University of Cape Town on Government Avenue, in Gardens, is the only surviving unpainted red brick two-story house left from early Georgian architecture in the city. The house has a special place in the history of the South African architecture. In 1962, it was declared a national monument, and today remains a provincial heritage site in accordance with the National Heritage Resources Act (25/1999).\nIn 1839, John Barker, an attorney who had emigrated from Yorkshire to Cape Colony in 1823, purchased the land. He built his family home there from 1839 to 1854 and named it after his wife, Ann Bertram Findlay, who had died in 1838. After the house passed through several families, the University of Cape Town used it for offices from 1903 onward. In 1930, the building became state property, and in 1976, it was placed at the disposal of the South African Cultural History Museum.\nIn 1983 and 1984, the building was thoroughly restored. Ornamental bricks were introduced and slate was imported from Wales to bring the facade to its original glory. At the same time, the interior was repainted in the original dark green and ocher. The lobby is decorated in the Regency style. Since then, it has operated as a museum.\nThe museum is the home of the Anne Lidderdale Collection, which includes Georgian furniture and English and Chinese porcelain donated by some of the leading English families of the early 19th-century",
+     "sections": {}
+    },
+    "af": {
+     "title": "Bertram Huis",
+     "url": "https://af.wikipedia.org/wiki/Bertram_Huis",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Bertram Huis op die Hiddinghkampus van die Universiteit van Kaapstad in die Goewermentslaan in die Tuine is die enigste oorblywende voorbeeld van 'n dubbelverdiepinghuis in ongeverfde rooibakstene in die Georgiaanse argitektuur wat eers algemeen in Kaapstad voorgekom het. Hierdie huis het 'n besondere plek in die geskiedenis van die ontwikkeling van die argitektuur in Suid-Afrika. Dit is in 1962 tot nasionale monument verklaar, en word vandag beskerm as 'n provinsiale erfenisterrein in gevolge van die Wet op Nasionale Erfenishulpbronne (25/1999).\nIn 1839 het John Barker, 'n prokureur wat in 1823 uit Yorkshire na die Kaapkolonie verhuis het, die erf gekoop. Hy laat die gesinswoning tussen 1839 en 1854  bou en noem dit na sy vrou, Ann Bertram Findlay, wat hom reeds in 1838 ontval het. Nadat verskeie gesinne die huis bewoon het, het die Universiteit van Kaapstad dit vanaf 1903 as kantore gebruik. In 1930 word die gebou staatseiendom en in 1976 is dit tot die beskikking gestel van die Suid-Afrikaanse Kultuurhistoriese Museum.\nIn 1983 en 1984 is die gebou grondig gerestoureer. Sierstene is ingevoer en leiklip is uit Wallis verkry om die fasade tot sy oorspronklike glorie te herstel. Terselfdertyd is die interieur herstel tot die oorspronklike donkergroen en oker. Die ontvangskamers is versier in die Regency-styl. Sedertdien is dit as museum in gebruik.\nHierdie museum huisves die Ann Lidderdale-nalatenskap wat bestaan uit Georgiaanse meubels en Engelse en Chinese porselein om a",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q4766031",
+   "spec_id": "Q4766031",
+   "name": "Ankerlig Power Station",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.46028,
+    "lat": -33.59222
+   },
+   "atlas": {
+    "card_text": "Ankerlig Power Station is one of five gas turbine power plants in South Africa and has the capacity to produce 1338 megawatts.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4766031",
+    "url": "https://www.wikidata.org/wiki/Q4766031",
+    "labels": {
+     "en": "Ankerlig Power Station"
+    },
+    "description": "Gas turbine power station in South Africa",
+    "instance_of": [
+     "gas turbine power station",
+     "oil-fired power station"
+    ],
+    "coordinates": {
+     "lat": -33.59222222,
+     "lng": 18.46027778
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Western Cape"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Ankerlig Power Station",
+     "url": "https://en.wikipedia.org/wiki/Ankerlig_Power_Station",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Ankerlig Power Station (previously known as the Atlantis OCGT power station) is one of five gas turbine power plants in South Africa and has the capacity to produce 1338 megawatts.\nThe plant name is derived from the Afrikaans form of the expression \"raise the anchor\" (Afrikaans \"lig die anker\"); it is intended to connote a community that 'raises the anchor and sails away from poverty towards prosperity'.  The Ankerlig plant was built at the same time as the Gourikwa Power Station at a combined cost of R3.5 billion and was opened on 1 October 2007 by Deputy President Mlambo-Ngcuka. The plant is located close to the R27 just north of Atlantis in the Western Cape.",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q4596024",
+   "spec_id": "Q4596024",
+   "name": "1 Thibault Square",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42333,
+    "lat": -33.91889
+   },
+   "atlas": {
+    "card_text": "1 Thibault Square, formerly known as the LG Building, and originally as the BP Centre, is a 126.5-metre (415 ft) modernist skyscraper on the European-style Thibault Square at the end of St George's Mall, Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q4596024",
+    "url": "https://www.wikidata.org/wiki/Q4596024",
+    "labels": {},
+    "description": "building in Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.918888888889,
+     "lng": 18.423333333333
+    },
+    "height": [
+     {
+      "amount": "126",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [
+     "Q245188"
+    ],
+    "creator": [],
+    "architect": [
+     "Revel Fox"
+    ],
+    "commemorates": [],
+    "inception": "1972",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "1 Thibault Square",
+     "url": "https://en.wikipedia.org/wiki/1_Thibault_Square",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "1 Thibault Square, formerly known as the LG Building, and originally as the BP Centre, is a 126.5-metre (415 ft) modernist skyscraper on the European-style Thibault Square at the end of St George's Mall, Cape Town, South Africa.\nWork on the building began in 1969 and was completed in 1972.  As of 2025 it is the second tallest building in Cape Town. The 34-degree diagonal twist, which puts it on a north–south axis, reduces sun loads on the façades, thereby reducing pressure on the air-conditioning system. To further shield the façades, a pre-cast screen is mounted on every floor, allowing good air flow and cutting off direct sun rays. This unique orientation also means that all the offices have views of either the mountain or the harbour, and that none stare straight into the façades of the surrounding buildings.\nAt 11:55pm in October 1989 a bomb exploded outside the building causing no casualties or injuries.\nIn 2006 the building was sold along with two other office buildings in Cape Town for R300 million and was at the time the largest Grade A commercial property in the city.\nFlanked by John Skotness' Mythological Landscape steel-and-bronze sculpture, the piazza below is a popular public space for office workers and visitors to the city. The building provides a focal point for Thibault Square.\nIn 2008 the building was acknowledged in a national survey by the South African Institute of Architects to be one of the country's \"good buildings\".\n\n\n== References ==",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q104759714",
+   "spec_id": "Q104759714",
+   "name": "Cape Town Film Studios",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.7199,
+    "lat": -34.0319
+   },
+   "atlas": {
+    "card_text": "Cape Town Film Studios is a film and television studio in Cape Town, South Africa. It opened in May 2010.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q104759714",
+    "url": "https://www.wikidata.org/wiki/Q104759714",
+    "labels": {
+     "en": "Cape Town Film Studios"
+    },
+    "description": "Film and television studio",
+    "instance_of": [
+     "television studio"
+    ],
+    "coordinates": {
+     "lat": -34.0319,
+     "lng": 18.7199
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cape Town Film Studios",
+     "url": "https://en.wikipedia.org/wiki/Cape_Town_Film_Studios",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Cape Town Film Studios is a film and television studio in Cape Town, South Africa. It opened in May 2010.\nThe 200-hectare studio, located about 30 kilometres from the centre of Cape Town, has been involved in the production of a number of blockbusters, including Chronicle (2012), Dredd (2012), Mad Max: Fury Road (2015), Maze Runner: The Death Cure (2018), Tomb Raider (2018), Bloodshot (2020) and Monster Hunter (2020). It was also involved in the production of several television shows, including Black Sails (2014–2017) and Good Omens (2019).",
+     "sections": {}
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q96912117",
+   "spec_id": "Q96912117",
+   "name": "Foreshore Place",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.42431,
+    "lat": -33.92039
+   },
+   "atlas": {
+    "card_text": "Foreshore Place is a mixed-use skyscraper in Adderley Street, a major roadway in Cape Town CBD, in Cape Town, South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q96912117",
+    "url": "https://www.wikidata.org/wiki/Q96912117",
+    "labels": {
+     "en": "ABSA Centre Cape Town"
+    },
+    "description": "building in Africa",
+    "instance_of": [
+     "building"
+    ],
+    "coordinates": {
+     "lat": -33.92038888888889,
+     "lng": 18.424305555555556
+    },
+    "height": [
+     {
+      "amount": "117",
+      "unit": "Q11573"
+     }
+    ],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1970-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "Absa Centre in Cape Town, South Africa (2017).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Absa_Centre_in_Cape_Town%2C_South_Africa_%282017%29.jpg/960px-Absa_Centre_in_Cape_Town%2C_South_Africa_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Absa_Centre_in_Cape_Town,_South_Africa_(2017).jpg",
+     "credit": "Olga Ernst",
+     "licence": "CC BY-SA 4.0",
+     "date": "2017-01-02 17:24:45",
+     "description": "Absa Centre in Cape Town, South Africa (2017)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Foreshore Place",
+     "url": "https://en.wikipedia.org/wiki/Foreshore_Place",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Foreshore Place (formerly the ABSA Centre) is a mixed-use skyscraper in Adderley Street,  a major roadway in Cape Town CBD, in Cape Town, South Africa.",
+     "sections": {
+      "History": "The mixed-use tower was completed in 1970 as Trust Bank Centre, with half of the building offices and half containing the Heerengracht Hotel. It was later purchased by the predecessor to the ABSA banking group and converted to offices, known as ABSA Centre, while the hotel portion became the Hotel on St Georges. In 2019, the building was redeveloped as premium mixed-use residential and office space and renamed Foreshore Place."
+     }
+    },
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q6797448",
+   "spec_id": "Q6797448",
+   "name": "Maynardville Open-Air Theatre",
+   "name_af": "Maynardville-opelugteater",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.4645,
+    "lat": -34.00676
+   },
+   "atlas": {
+    "card_text": "The Maynardville Open-Air Theater is an outdoor theatre in Maynardville Park, Wynberg, Cape Town, South Africa. It seats 720 people and is known for its annual Shakespeare in the Park plays.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q6797448",
+    "url": "https://www.wikidata.org/wiki/Q6797448",
+    "labels": {
+     "en": "Maynardville Open-Air Theatre",
+     "af": "Maynardville-opelugteater"
+    },
+    "description": "outdoor theatre in Maynardville Park, Wynberg, Cape Town, South Africa",
+    "instance_of": [
+     "sylvan theater"
+    ],
+    "coordinates": {
+     "lat": -34.006762,
+     "lng": 18.464499
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": "1950-12-01",
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Wynberg"
+    ],
+    "picture_for_reference_only": {
+     "file": "Maynardville Open-Air Theatre entrance - Wynberg Park - Cape Town.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Maynardville_Open-Air_Theatre_entrance_-_Wynberg_Park_-_Cape_Town.jpg/960px-Maynardville_Open-Air_Theatre_entrance_-_Wynberg_Park_-_Cape_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Maynardville_Open-Air_Theatre_entrance_-_Wynberg_Park_-_Cape_Town.jpg",
+     "credit": "Abu Shawka",
+     "licence": "CC0",
+     "date": "2014-01-23 18:24:41",
+     "description": "The entrance to Maynardville Park and Open-Air Theatre. Wynberg. Cape Town."
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Maynardville Open-Air Theatre",
+     "url": "https://en.wikipedia.org/wiki/Maynardville_Open-Air_Theatre",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Maynardville Open-Air Theater is an outdoor theatre in Maynardville Park, Wynberg, Cape Town, South Africa. It seats 720 people and is known for its annual Shakespeare in the Park plays.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Maynardville-opelugteater",
+     "url": "https://af.wikipedia.org/wiki/Maynardville-opelugteater",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Maynardville-opelugteater is geleë in Wynberg, Kaapstad. Daar word veral Shakespeare-werke opgevoer. Dit word gewoonlik net Maynardville genoem.",
+     "sections": {
+      "Geskiedenis": "In die middel 1950's het die aktrises Cecilia Sonnenberg en René Ahrenson besef die park sou ’n ideale opelugteater uitmaak. Hulle het die Kaapstadse stadsraad oorreed om ’n verhoog te bou. Vanaf Desember 1950 is balletopvoerings gehou en in 1956 die eerste Shakespeare-stuk, The Taming of the Shrew.\nIn 1975 het Sonnenberg en Ahrenson vir vyf jaar met Kruik begin saamwerk. Hulle het daarna afgetree en Kruik het die teater aan die gang gehou. Toe Kruik in die middel 1990's ontbind is, is die Maynardville Theatre Trust gestig om die teater te laat voortleef.\nVandag bied die trust en Kunstekaap steeds klassieke toneel in die teater aan."
+     }
+    }
+   }
+  },
+  {
+   "key": "poi:Q5202975",
+   "spec_id": "Q5202975",
+   "name": "Leeuwenhof",
+   "name_af": null,
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.406,
+    "lat": -33.938
+   },
+   "atlas": {
+    "card_text": "Leeuwenhof is an estate in the Gardens area of Cape Town, South Africa. It is the official residence of the Premier of the Western Cape. Leeuwenhof was originally a farmhouse dating to the time of the Dutch East India Company's rule of Cape Town. It includes a Slave Quarters which has been renovated and used to house an exhibition about slavery in Cape Town. It was declared a national heritage site on 15 December 1966.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q5202975",
+    "url": "https://www.wikidata.org/wiki/Q5202975",
+    "labels": {
+     "en": "Leeuwenhof",
+     "af": "Leeuwenhof"
+    },
+    "description": "official residence of the Premier of the Western Cape in South Africa",
+    "instance_of": [
+     "official residence"
+    ],
+    "coordinates": {
+     "lat": -33.938,
+     "lng": 18.406
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "9 2 018 0127 001-Leeuwenhof-The Cape-s.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/9_2_018_0127_001-Leeuwenhof-The_Cape-s.jpg/960px-9_2_018_0127_001-Leeuwenhof-The_Cape-s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:9_2_018_0127_001-Leeuwenhof-The_Cape-s.jpg",
+     "credit": "Janek Szymanowski",
+     "licence": "CC BY-SA 3.0",
+     "date": "1988",
+     "description": ""
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Leeuwenhof",
+     "url": "https://en.wikipedia.org/wiki/Leeuwenhof",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Leeuwenhof is an estate in the Gardens area of Cape Town, South Africa. It is the official residence of the Premier of the Western Cape.  Leeuwenhof was originally a farmhouse dating to the time of the Dutch East India Company's rule of Cape Town. It includes a Slave Quarters which has been renovated and used to house an exhibition about slavery in Cape Town. It was declared a national heritage site on 15 December 1966.",
+     "sections": {
+      "History": "When the mansion was built and who built it is not precisely known, but it was owned by 15 proprietors, all prosperous, before it was purchased by the provincial government.\nOn 22 October 1693, Governor Simon van der Stel granted the 12 ha near Table Mountain as a homestead to the businessman Guillaume Heems. After just 2.5 years, the farm was sold to the Company's Garden botanist, surveyor, and gardener Henrik Bernard Oldenland. Upon his death, his widow sold it to the Fiscal Joan Blesius, who probably built the first house on the farm. In 1764, Johan Bräsler, originally from Copenhagen, purchased the farm. He built the current mansion from 1764 to 1788, planting native trees and growing fruits and vegetables there. Capt. Johannes Zorn owned it from 1799 to 1836. He expanded the farm by annexing adjacent land until it reached 79 ha, becoming a successful farmer who owned dozens of slaves and planted large vineyards. In 1809, Zorn was appointed magistrate.\nFrom 1841 to 1847, Sir Christoffel Brand, the first Speaker of the Parliament of the Cape of Good Hope and father of President of the Orange Free State Johannes Brand, owned Leeuwenhof. Next, from 1847 to 1881, Petrus Johannes Kotzé owned the estate. He was twice Mayor of Cape Town and a member of the Cape Parliament himself in 1859. His son John Gilbert Kotzé, later Chief Justice of the South African Republic and Appeals Court Justice of the Union of South Africa, was born here. In the time of the Kotzés, the farm was already being encroached on by urban sprawl. The fountain there was expropriated by the City of Cape Town to supply water. In 1881, the millionaires Sammy Marks and Isaac Lewis purchased the estate. Shortly afterwards, Lewis (a mining magnate) became the sole owner of the property, now down to 2 ha around the mansion, and proceeded to refurbish and renovate the house with antique furniture.\nOn 21 December 1936, the Cape Province Administration (Afrikaans: Kaapse Provinsiale Administrasie (KPA) purchased the house as the official residence of the Administrator of Cape Province. The KPA repurchased the adjoining land from the historic estate."
+     }
+    },
+    "af": {
+     "title": "Leeuwenhof",
+     "url": "https://af.wikipedia.org/wiki/Leeuwenhof",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Leeuwenhof, in Hofstraat in die Tuine-voorstad van Kaapstad, is die ampswoning van die premier van die Wes-Kaap. Dit is op 15 Desember 1966 tot nasionale gedenkwaardigheid verklaar.\nDeur wie en wanneer die herehuis gebou is, kan nie presies agterhaal word nie. Totdat dit staatseiendom geword het, het die landgoed 15 eienaars gehad wat almal van die welvarendes in die samelewing was.\nOp 22 Oktober 1693 het goewerneur Simon van der Stel die plaas van 12ha teen Tafelberg as leningsplaas aan die sakeman Guillaume Heems toegeken. Na slegs 2½ jaar verkoop hy die plaas aan Heinrich Oldenland, plantkundige, landmeter en die tuinier van die Kompanjiestuin. Toe hy sterf, verkoop die weduwee die eiendom aan fiskaal Joan Blesius. Waarskynlik het hy die eerste huis op die plaas gebou. In 1764 koop Johan Bräsler, afkomstig uit Kopenhagen, die plaas. Vermoedelik het hy tussen 1764 en 1788 die bestaande huis herbou tot die herehuis soos dit vandag daar ongeveer uitsien. Bräsler het grond bygekoop, inheemse bome aangeplant en met vrugte en groente geboer. Vanaf 1799 tot 1836 is kapt. Johannes Zorn die eienaar. Deur die aankoop van aanliggende grond groei die plaas tot 79ha. Zorn is ‘n suksesvolle boer, het tientalle slawe besit en groot wingerde aangeplant. In 1809 word Zorn as landdros aangestel. \nVanaf 1841 tot 1847 was sir Christoffel Brand, die eerste Speaker van die Kaapkolonie se parlement en vader van pres. J.H. Brand van die Republiek van die Oranje-Vrystaat, eienaar van Leeuwenhof. D",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7565677",
+   "spec_id": "Q7565677",
+   "name": "South African College Schools",
+   "name_af": "SACS",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.45859,
+    "lat": -33.97105
+   },
+   "atlas": {
+    "card_text": "The South African College Schools, colloquially known as SACS, is a public English medium primary and high education institution situated in Newlands – part of the Southern Suburbs region of Cape Town in the Western Cape province of South Africa. Founded in 1829, it is one of the oldest continuously-run schools in South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7565677",
+    "url": "https://www.wikidata.org/wiki/Q7565677",
+    "labels": {
+     "en": "South African College Schools",
+     "af": "SACS"
+    },
+    "description": "primary and secondary education institution in Newlands, Cape Town, South Africa",
+    "instance_of": [
+     "boarding school",
+     "high school",
+     "secondary school"
+    ],
+    "coordinates": {
+     "lat": -33.971052,
+     "lng": 18.458594
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1874",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": {
+     "file": "The leader and his deputy, jan smuts on the right and jan hofmeyr on the left.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/The_leader_and_his_deputy%2C_jan_smuts_on_the_right_and_jan_hofmeyr_on_the_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:The_leader_and_his_deputy,_jan_smuts_on_the_right_and_jan_hofmeyr_on_the_left.jpg",
+     "credit": "no author credited",
+     "licence": "Public domain",
+     "date": "before 1948date QS:P,+1948-00-00T00:00:0",
+     "description": "Photograph of South African Deputy Prime Minister Jan Hofmeyr on the left and South African Prime Minister Jan Smuts on the right"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "South African College Schools",
+     "url": "https://en.wikipedia.org/wiki/South_African_College_Schools",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The South African College Schools, colloquially known as SACS, is a public English medium primary and high education institution situated in Newlands – part of the Southern Suburbs region of Cape Town in the Western Cape province of South Africa. Founded in 1829, it is one of the oldest continuously-run schools in South Africa.\nSACS is one of four schools expressly endowed by Cecil John Rhodes to offer an annual Rhodes Scholarship to one of their graduating students.",
+     "sections": {
+      "History": "The concept of the South African College was formed in 1791 when the Dutch Commissioner-General, Jacob Abraham Uitenhage de Mist, asked for funding to be set aside to improve schooling in the Cape. After the British took control of the Cape Colony, the second colonial governor – Lord Charles Henry Somerset  - gave permission for the funds reserved by De Mist to be used to establish the South African College in 1814.\nThe founding committee met in the Groote Kerk to discuss funding and accommodation for the school, and – on 1 October 1829 – the inauguration of the South African College was held and classes began. The original location of the school was in the Weeshuis on Long Street. The school moved to what is now known as the Egyptian Building in the Gardens district of Cape Town in 1841.\nIt was decided in 1874 that the younger students should be separated from their older counterparts. The South African College was separated into the College which became the University of Cape Town and the College School.\nIn 1896, the College School moved to its own building on Orange Street, separate from the college. For the next few decades, the school grew and the building became too small for the number of students attending.\nIn 1959, the school moved to its current home on the Montebello Estate in Newlands, former home of the mining magnate Sir Max Michaelis, after negotiations spanning a decade with the Cape Administration.\nIn 2012, the school grounds were used to film Spud 2: The Madness Continues."
+     }
+    },
+    "af": {
+     "title": "SACS",
+     "url": "https://af.wikipedia.org/wiki/SACS",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die South African College Schools (SACS) is ’n laer- en hoërskool in Nuweland, Kaapstad, wat onderrig deur medium van Engels aan 1 588 seuns van gr. R tot gr. 12 bied.\nDie hoërskool roem hom daarop dat hy die oudste sekondêre skool in Suid-Afrika is, hoewel Muir-kollege op Uitenhage daarop aanspraak maak dat hy sewe jaar ouer is. SACS is een van net vier skole wat Cecil John Rhodes in sy testament uitgesonder het as ontvanger van een van die 10 Rhodes-beurse wat jaarliks aan matrikulante in Suider-Afrika toegeken word. Die ander drie is die Diocesan College (Bishops) in die aanliggende Rondebosch, Paul Roos Gimnasium op Stellenbosch en St. Andrew-kollege in Grahamstad. Die twee afsonderlike afdelings wat gesamentlik as SACS bekendstaan, is die South African College Junior School en die South African College High School. Hoewel die hoërskool se skoolgeld van R34 800 p.j. in 2016 en die laerskool s’n van R37 860 amper gelyk aan of selfs meer is as sommige privaatskole s’n, is SACS al sedert Junie 1926 'n staatskool.\nDie vrouetydskrif Fairlady het SACS in 2015 in sy jaarlikse ondersoek na die 100 staatskole met die beste baccalaureus-slaagsyfer aangewys as een van die 25 beste staatshoërskole in die land. Nog vyf Engelsmedium-staatskole in Kaapstad se suidelike voorstede het dié lys gehaal: die Hoërskool Norman Henshilwood, Hoër Meisieskool Wynberg, Hoër Meisieskool Rustenburg, Hoër Seunskool Rondebosch en Hoërskool Westerford. Die enigste Afrikaansmediumskool in die Moederstad ",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7382476",
+   "spec_id": "Q7382476",
+   "name": "Rustenburg School for Girls",
+   "name_af": "Hoër Meisieskool Rustenburg",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.47852,
+    "lat": -33.95676
+   },
+   "atlas": {
+    "card_text": "Rustenburg Girls' High School and Rustenburg Girls' Junior School are two separate public (fee-paying) schools with a shared history, originating in the suburb of Rondebosch in Cape Town, South Africa. Rustenburg was founded in 1894 and divided into separate junior and high schools in 1932.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7382476",
+    "url": "https://www.wikidata.org/wiki/Q7382476",
+    "labels": {
+     "en": "Rustenburg School for Girls",
+     "af": "Hoër Meisieskool Rustenburg"
+    },
+    "description": "building in South Africa",
+    "instance_of": [
+     "boarding school",
+     "high school",
+     "secondary school",
+     "girls' school"
+    ],
+    "coordinates": {
+     "lat": -33.956757,
+     "lng": 18.478521
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1894-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "City of Cape Town"
+    ],
+    "picture_for_reference_only": null
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Rustenburg School for Girls",
+     "url": "https://en.wikipedia.org/wiki/Rustenburg_School_for_Girls",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Rustenburg Girls' High School and Rustenburg Girls' Junior School are two separate public (fee-paying) schools with a shared history, originating in the suburb of Rondebosch in Cape Town, South Africa. Rustenburg was founded in 1894 and divided into separate junior and high schools in 1932.",
+     "sections": {
+      "History": "The school was founded in 1894 in the historic Rustenburg House, which dates from the early years of the Dutch settlement at the Cape  In 1932, the school was divided into two schools, and the high school moved into its new buildings on Erinville Estate and Charlie's Hope in the suburb of Rosebank, while the junior school remained in Rustenburg House on Main Road, Rondebosch. Charlie's Hope was subsequently demolished in 1976, before being rebuilt closer to the school. Erinville is now the name of the High School's boarding house. Rustenburg House was declared a National Monument in 1941.  \nHeadmistresses of the Combined School:\n\nMiss Alicia Bleby, 1894–1911\nMiss Jean Donaldson-Wright, 1912–1916\nMiss Caroline Kemp, 1916–1933\nPrincipals of the High School:\n\nMiss Caroline Kemp, 1933–1936\nMiss Gwen Hazell, 1937–1951\nMiss Margaret Thomson, 1952–1979\nMrs Josephine McIntyre, 1980–1991\nMrs Mary van Blerk, 1991–1999\nDr Elizabeth Fullard, 1999–2006\nMrs Susan Schnetler (Acting),  2006-2007\nMs Laura Bekker, 2007–2015\nMrs Susan Schnetler (Acting), 2016\nMr Michael Gates, 2017–present\nHeadmistresses of the Junior School:\n\nMiss Marion Roper, 1933–1944\nMiss Zoë Orton, 1945–1967\nMrs Ruth Jones, 1968–1977\nMiss Hazel Lentin, 1978–1998\nMrs Joyce Conway, 1998–2007\nMrs Di Berry, 2008–2018\nMrs Belinda Petersen, 2019–present"
+     }
+    },
+    "af": {
+     "title": "Hoër Meisieskool Rustenburg",
+     "url": "https://af.wikipedia.org/wiki/Ho%C3%ABr_Meisieskool_Rustenburg",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Hoër Meisieskool Rustenburg is ’n Engelsmedium-staatshoërskool vir meisies in die Kaapse voorstad Rondebosch. In 2016 het die skool 825 leerders van gr. 6 tot 12 gehad.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q7607248",
+   "spec_id": "Q7607248",
+   "name": "Stellenbosch University",
+   "name_af": "Dagbreek (koshuis)",
+   "type": "historic-house",
+   "loc": {
+    "lng": 18.8689,
+    "lat": -33.9331
+   },
+   "atlas": {
+    "card_text": "Stellenbosch University (SU) is a public research university situated in Stellenbosch, a town in the Western Cape province of South Africa. Stellenbosch University received full university status in 1918 and is known for designing and manufacturing Africa's first microsatellite, SUNSAT, launched in 1999.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q7607248",
+    "url": "https://www.wikidata.org/wiki/Q7607248",
+    "labels": {
+     "en": "Stellenbosch University halls of residence",
+     "af": "Universiteit Stellenbosch koshuise"
+    },
+    "description": "residence",
+    "instance_of": [
+     "fraternal organization",
+     "home"
+    ],
+    "coordinates": {
+     "lat": -33.9331,
+     "lng": 18.8689
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [
+     "Wynand Louw"
+    ],
+    "commemorates": [],
+    "inception": "1921",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Stellenbosch"
+    ],
+    "picture_for_reference_only": {
+     "file": "Dagbreek lug.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dagbreek_lug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Dagbreek_lug.jpg",
+     "credit": "The original uploader was Eiffel11 at English Wikipedia.",
+     "licence": "CC BY-SA 3.0",
+     "date": "5 January 2007 (original upload date)",
+     "description": "Dagbreek"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Stellenbosch University",
+     "url": "https://en.wikipedia.org/wiki/Stellenbosch_University",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Stellenbosch University (SU) (Afrikaans: Universiteit Stellenbosch, Xhosa: iYunivesithi yaseStellenbosch) is a public research university situated in Stellenbosch, a town in the Western Cape province of South Africa. Stellenbosch University received full university status in 1918 and is known for designing and manufacturing Africa's first microsatellite, SUNSAT, launched in 1999.\nStellenbosch is organised in 139 departments across 10 faculties offering bachelor's (NQF 7) to doctoral degrees (NQF 10) in the English and Afrikaans languages. Across five campuses in the Western Cape, the university is home to 32,000 students.\nThe students of Stellenbosch University are nicknamed \"Maties\". \nAlthough the source of the term is unknown, it likely arises from the Afrikaans word \"tamatie\" (meaning tomato, and referring to the maroon sports uniforms and blazer colour). An alternative theory is that the term comes from the Afrikaans colloquialism maat (meaning \"buddy\" or \"mate\"), originally used diminutively (\"maatjie\") by the students of the University of Cape Town's precursor, the South African College.",
+     "sections": {
+      "History": "The origin of the university can be traced back to the Stellenbosch Gymnasium, which was founded in 1864 and opened on 1 March 1866. The first five students matriculated in 1870, but capacity did not initially exist for any tertiary education. However, in the 1870s, the Cape Colony's first locally elected government took office and prioritised education. In 1873, four of the five 1870 matriculates became the institution's first graduates by attaining the \"Second Class Certificate\" through distance learning, and the gymnasium's student numbers rose to over a hundred.\nIn 1874, a series of government acts provided for colleges and universities, with generous subsidies and staff. A personal intervention by the Prime Minister in the same year ensured that Stellenbosch qualified, after initially being allocated to be purely a secondary school. Later in 1874, the institution acquired its first professor and, in the following few years, its capacity and staff grew rapidly. Its first academic senate was constituted at the beginning of 1876, when several new premises were also acquired. The first MA degree (in Stellenbosch and in South Africa) was completed in 1878. That same year, the Gymnasium's first four female students were enrolled.\nThe institution became the Stellenbosch College in 1881 and was located at the current Arts Department. In 1887, this college was renamed Victoria College; when it acquired university status on 2 April 1918 it was renamed once again, becoming Stellenbosch University. Initially, only one university was planned for the Cape, but after the government was visited by a delegation from the Victoria College, it was decided to allow the college to be a university if it could raise £100,000. Jannie Marais, a wealthy Stellenbosch farmer, bequeathed the money required before his death in 1915. There were certain conditions to his gift, including that Dutch/Afrikaans have equal status to English and that the lecturers teach at least half their lectures in Dutch/Afrikaans. By 1930, very little, if any, instruction was delivered in English.\nIn December 2014, specialists at the university performed the first successful penis transplantation on a 21-year-old man.\nStellenbosch University was the first African university to sign the Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities.",
+      "Name": "Although the university was originally named the University of Stellenbosch (Afrikaans: Universiteit van Stellenbosch), it nowadays uses two forms: the English version Stellenbosch University (abbreviated SU) and the Afrikaans version Universiteit Stellenbosch (abbreviated US)."
+     }
+    },
+    "af": {
+     "title": "Dagbreek (koshuis)",
+     "url": "https://af.wikipedia.org/wiki/Dagbreek_%28koshuis%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Dagbreek, ook bekend as die “John Murray Huis” (vernoem na John Murray, stigter van die Teologiese Kweekskool aan die Universiteit Stellenbosch) is die grootste en die tweede oudste manskoshuis op Stellenbosch. Dit is in sentrale Stellenbosch geleë. Dagbreek het 'n tuiste geword vir duisende mansstudente aan die Universiteit van Stellenbosch vandat die huis se deure oopgemaak het in 1921.",
+     "sections": {}
+    }
+   }
+  }
+ ]
+}
