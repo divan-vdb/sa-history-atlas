@@ -190,8 +190,9 @@ def queue():
 
 def new_batch(kind, every=False):
     q = queue()
-    busy = {k for b in q if b.get('status') != 'done' for k in b['items']}
-    busy |= {k for b in q for k in (b.get('skipped') or {})}  # checked and skipped: never queue again
+    same = [b for b in q if b['kind'] == kind]                # a place story and a 3D spec for the same place are different work
+    busy = {k for b in same if b.get('status') != 'done' for k in b['items']}
+    busy |= {k for b in same for k in (b.get('skipped') or {})}  # checked and skipped: never queue again
     n = 1 + sum(1 for b in q if b['kind'] == kind)
     if kind == 'places':
         idx, levels, _ = story_index()

@@ -81,3 +81,4 @@ Detailed models already in the viewer are not counted here.
 | models-018 | models | 40 | 0 | chatgpt | open |
 | models-019 | models | 40 | 0 | claude | open |
 | models-020 | models | 31 | 0 | chatgpt | open |
+| models-021 | models | 6 | 0 | claude | open |
