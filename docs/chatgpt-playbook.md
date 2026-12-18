@@ -8,7 +8,8 @@
 |---|---|---|
 | Engine, map, layout, the 3D viewer, scripts, data repairs, new batches, coverage report | **Claude** | Needs to run code and the checks, and to see the site. |
 | Writing place stories, tie cards and full profiles **from a fact sheet**, one batch at a time | **ChatGPT or Claude** | Writing work. The owner assigns each batch to one of them. |
-| New 3D models | **Claude** (ChatGPT only following `docs/3d-model-standard.md`) | They must match the Paardekraal standard and be checked in the viewer. |
+| 3D model specs: size, material, dates, position and facing of each monument, one batch at a time | **ChatGPT or Claude** | Research and data only (`docs/model-specs.md`); each spec line becomes the monument's map model by itself. |
+| Detailed 3D models from the owner's photographs | **Claude** | They must match the Paardekraal standard and be checked in the viewer and on the map. |
 | Fact-checking a batch the other one wrote | **The other AI** | A second pair of eyes; it changes nothing it hasn't checked. |
 
 ## The three rules that stop repeated work
@@ -103,7 +104,49 @@ Then:
    "Batch people-002: tie cards", and list skipped people and any uncertain facts.
 ```
 
-### 3. Check a batch the other AI did
+### 3. Fill a batch of 3D model specs
+
+Replace `models-002` with the batch. ChatGPT's model batches are the even numbers (002, 004, …) unless you swap them.
+
+```
+You are working on the South African History Atlas, GitHub repository divan-vdb/sa-history-atlas.
+Your batch: models-002. Do only the items in this batch. This is research and data only:
+no code, no 3D files, no pictures.
+
+Read first: AGENTS.md, docs/chatgpt-playbook.md, docs/model-specs.md (the format: read all of it),
+docs/queue/models-002.md (the list: name, kind, province, key), and
+docs/queue/packets/models-002.json (the fact sheet: what the atlas, Wikidata and Wikipedia
+hold about each object, with a reference picture link).
+
+Then:
+1. Create a branch batch/models-002. In docs/queue/batches.json set models-002 to
+   "assigned": "chatgpt", "status": "in-progress".
+2. For each item write ONE line in data/model-specs.json exactly as docs/model-specs.md says.
+   The id is the key without its prefix ("site:site-xyz" -> "site-xyz", "poi:Q123" -> "Q123").
+   Add the lines at the end of the array, one JSON object per line, comma after every line
+   except the last.
+3. Position: the object itself, to 5 decimals, from OpenStreetMap, SAHRIS, the official site or
+   Wikidata; loc_precision "exact" only if you are sure it is the object and not the town.
+   facing_deg only if aerial imagery or a photograph shows which way the front faces.
+4. Dates: built and/or unveiled as YYYY, YYYY-MM or YYYY-MM-DD, confirmed in a second source
+   (a heritage register, the official site, a newspaper report of the unveiling). removed only
+   if it was taken down or demolished. Never guess a day.
+5. Size: height_m from a published figure; if none, estimate it from a photograph against
+   something of known size (a door 2.1 m, a step 0.17 m, a person 1.7 m) and say so in notes and
+   notes_af. width_m and depth_m likewise. Pick the type by what the object looks like.
+6. detail: "awaiting-photos". photo_needs: short phrases saying what the owner should photograph
+   for the detailed model (each face, every plaque and inscription, figures, reliefs, railings,
+   the surroundings).
+7. sources: the https pages that support the size, dates and position, best first.
+   Reference pictures are for measuring only: never copy, upload, trace or link them as content.
+8. If an item cannot be sourced (no date, no position), skip it: list it under "skipped" on the
+   batch line with the reason. Never invent a size, date or position.
+9. Do not edit js/, css/, .html or any other data file. Set models-002 to "status": "done",
+   open a pull request titled "Batch models-002: 3D model specs", and list in the description
+   every estimated size and any item you skipped and why.
+```
+
+### 4. Check a batch the other AI did
 
 ```
 Repository divan-vdb/sa-history-atlas. Check pull request "<title>" (batch <id>) against
@@ -114,13 +157,13 @@ Comment on the pull request with a list: item, problem, the source that shows it
 Change nothing else.
 ```
 
-### 4. When the GitHub check is red
+### 5. When the GitHub check is red
 
 Paste the red lines (they start with ✗) to Claude: "These lines failed on pull request X: …". Don't ask ChatGPT to "make the check pass": it tends to weaken the data or the rules to get there. The house rules forbid weakening validation.
 
 ## What to tell Claude at the start of a session
 
-Something like: "ChatGPT is doing places-003 and people-002. Take places-004, then make new batches." Claude then works only on its own batches, merges ChatGPT's green pull requests if you ask, and updates the coverage report.
+Something like: "ChatGPT is doing places-003, people-002 and models-002. Take places-004 and models-003, then make new batches." To get a detailed 3D model built, send the photographs with the monument's name: "Here are photos of the X monument; build the detailed model." Claude then works only on its own batches, merges ChatGPT's green pull requests if you ask, and updates the coverage report.
 
 ## Costs
 

@@ -41,6 +41,19 @@
 - Register, well-known (B): 850, with a card: 22.
 - The register misses visitors (people who lived, fought, studied or worked here without being born or buried here); batches note them as they turn up.
 
+## 3D models (monuments and heritage sites)
+
+*Two-fold (owner, 18 Dec 2026): a map model from a researched spec, shown from the unveiling or building date; and a detailed model in the viewer, built only from the owner's photographs. How: `docs/model-specs.md`. Photos wanted: `docs/queue/photos-needed.md`.*
+
+| Tier | What | Objects | With a spec (map model) |
+|---|---|---|---|
+| 1 | site records | 109 | 0 |
+| 2 | monuments, forts, heritage, lighthouses, cemeteries, prisons, bridges | 105 | 0 |
+| 3 | worship, museums, archaeology | 203 | 0 |
+| 4 | historic houses | 380 | 0 |
+
+Detailed models already in the viewer are not counted here.
+
 ## Batches
 
 | Batch | Kind | Items | Done | Assigned | Status |
@@ -48,3 +61,23 @@
 | places-001 | places | 40 | 0 | — | open |
 | places-002 | places | 40 | 0 | — | open |
 | people-001 | people | 40 | 40 | claude | done |
+| models-001 | models | 40 | 0 | claude | open |
+| models-002 | models | 40 | 0 | chatgpt | open |
+| models-003 | models | 40 | 0 | claude | open |
+| models-004 | models | 40 | 0 | chatgpt | open |
+| models-005 | models | 40 | 0 | claude | open |
+| models-006 | models | 40 | 0 | chatgpt | open |
+| models-007 | models | 40 | 0 | claude | open |
+| models-008 | models | 40 | 0 | chatgpt | open |
+| models-009 | models | 40 | 0 | claude | open |
+| models-010 | models | 40 | 0 | chatgpt | open |
+| models-011 | models | 40 | 0 | claude | open |
+| models-012 | models | 40 | 0 | chatgpt | open |
+| models-013 | models | 40 | 0 | claude | open |
+| models-014 | models | 40 | 0 | chatgpt | open |
+| models-015 | models | 40 | 0 | claude | open |
+| models-016 | models | 40 | 0 | chatgpt | open |
+| models-017 | models | 40 | 0 | claude | open |
+| models-018 | models | 40 | 0 | chatgpt | open |
+| models-019 | models | 40 | 0 | claude | open |
+| models-020 | models | 31 | 0 | chatgpt | open |

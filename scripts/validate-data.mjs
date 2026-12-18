@@ -47,7 +47,7 @@ function readLines(file) {
 
 const index = JSON.parse(readFileSync(join(DATA, 'index.json'), 'utf8'));
 // auxiliary files that are not record files: images for records, text for the points of interest
-const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json', 'headlines.json', 'place-stories.json', 'lighthouses.json']);
+const AUX = new Set(['media.json', 'poi-text.json', 'stories.json', 'town-text.json', 'facts.json', 'saho-links.json', 'factions.json', 'regions.json', 'british-presence.json', 'headlines.json', 'place-stories.json', 'lighthouses.json', 'model-specs.json']);
 const onDisk = readdirSync(DATA).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== index.sources && !AUX.has(f));
 for (const f of onDisk) if (!index.files.includes(f)) err('data/index.json', `${f} exists but is not listed`);
 for (const f of index.files) if (!existsSync(join(DATA, f))) err('data/index.json', `${f} is listed but missing`);
@@ -386,6 +386,44 @@ if (existsSync(join(DATA, 'lighthouses.json'))) {
     if (l.end != null && !(l.end >= l.first_light)) err(w, 'end is before first light');
     if (l.ref && !/^https:\/\//.test(l.ref)) err(w, 'ref must be an https address');
     if (l.note || l.note_af) checkPair(w, l, 'note', 300);
+  }
+}
+// 3D model specs: one per monument or heritage site; js/replicas.js turns each into a map model (docs/model-specs.md)
+if (existsSync(join(DATA, 'model-specs.json'))) {
+  const typesJs = (readFileSync(join(ROOT, 'js/replicas.js'), 'utf8').match(/export const SPEC_TYPES = \[([^\]]+)\]/) || [])[1] || '';
+  const TYPES = new Set([...typesJs.matchAll(/'([a-z-]+)'/g)].map(m => m[1]));
+  if (!TYPES.size) err('js/replicas.js', 'SPEC_TYPES not found');
+  const STUFF = new Set(['sandstone', 'granite', 'marble', 'bronze', 'brick', 'concrete', 'whitewash', 'stone', 'iron', 'steel', 'wood', 'thatch', 'tile', 'slate', 'paving']);
+  const DATE = /^-?\d{1,4}(-\d{2}(-\d{2})?)?$/, num = (v, lo, hi) => typeof v === 'number' && v > lo && v <= hi;
+  const sitesById = new Map(records.filter(r => r.kind === 'site').map(r => [r.id, r]));
+  const seen = new Set();
+  for (const m of readLines('model-specs.json')) {
+    const w = `model-specs/${m.id}`;
+    if (!m.id || seen.has(m.id)) err(w, 'missing or duplicate id'); seen.add(m.id);
+    if (!/^site-[a-z0-9-]+$/.test(m.id || '') && !/^Q\d+$/.test(m.id || '')) err(w, 'id must be a site record id or a Wikidata id (Q…)');
+    if (/^site-/.test(m.id || '') && !sitesById.has(m.id)) err(w, 'no site record with this id');
+    if (!m.name || !m.name_af) err(w, 'needs name and name_af');
+    for (const k of ['name', 'name_af', 'notes', 'notes_af']) if (m[k] != null && String(m[k]).length > 400) err(w, `${k} is longer than 400 characters`);
+    if (!TYPES.has(m.type)) err(w, `type must be one of ${[...TYPES].join(', ')}`);
+    if (!(m.lat < -21.5 && m.lat > -35.5 && m.lng > 15.5 && m.lng < 33.5)) err(w, 'coordinates outside South Africa, Lesotho and Eswatini');
+    if (!['exact', 'approx'].includes(m.loc_precision)) err(w, 'loc_precision must be exact or approx');
+    if (!m.built && !m.unveiled) err(w, 'needs built or unveiled (the map model appears from that date)');
+    for (const k of ['built', 'unveiled', 'removed']) if (m[k] != null && !DATE.test(String(m[k]))) err(w, `${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
+    if (m.removed && String(m.removed) < String(m.unveiled || m.built)) err(w, 'removed is before it was built');
+    if (!num(m.height_m, 0, 400)) err(w, 'height_m must be a number of metres (0–400)');
+    for (const k of ['width_m', 'depth_m', 'pedestal_m']) if (m[k] != null && !num(m[k], 0, 1000)) err(w, `${k} must be metres`);
+    if (m.pedestal_m != null && !(m.pedestal_m < m.height_m)) err(w, 'pedestal_m must be less than height_m');
+    if (m.facing_deg != null && !(Number.isInteger(m.facing_deg) && m.facing_deg >= 0 && m.facing_deg < 360)) err(w, 'facing_deg must be a whole compass bearing 0–359');
+    for (const k of ['material', 'trim', 'roof', 'figure_material', 'ground']) if (m[k] != null && !STUFF.has(m[k])) err(w, `${k} must be one of ${[...STUFF].join(', ')}`);
+    if (m.figure != null && !['man', 'woman'].includes(m.figure)) err(w, 'figure must be man or woman');
+    if (!['awaiting-photos', 'photos-received', 'built'].includes(m.detail)) err(w, 'detail must be awaiting-photos, photos-received or built');
+    if (m.photo_needs != null && !(Array.isArray(m.photo_needs) && m.photo_needs.every(x => typeof x === 'string' && x.length <= 120))) err(w, 'photo_needs must be a list of short strings');
+    if (!Array.isArray(m.sources) || !m.sources.length || !m.sources.every(u => /^https:\/\//.test(u))) err(w, 'needs sources: a list of https addresses');
+    const r = sitesById.get(m.id);
+    if (r?.loc?.lat != null) {
+      const dy = (m.lat - r.loc.lat) * 110.54, dx = (m.lng - r.loc.lng) * 111.32 * Math.cos(r.loc.lat * Math.PI / 180);
+      if (Math.hypot(dx, dy) > 0.5) warn(w, `${Math.hypot(dx, dy).toFixed(1)} km from its site record; correct one of them`);
+    }
   }
 }
 for (const id of srcById.keys()) if (!usedSources.has(id)) warn(`sources/${id}`, 'not cited by any record');

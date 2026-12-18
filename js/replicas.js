@@ -972,6 +972,21 @@ function reliefChild(add, x, b, h, o = {}) {
   if (o.hat) { const ht = P(); ht.ellipse(x, b - 93 * u, 15 * u, 6 * u, 0, 0, 7); add(ht, 1.5); }
 }
 
+/** Shared drawn surfaces: cream coursed sandstone (0.7 m courses at 5.6 m a tile), flagstones, red paving brick. */
+function ashlarDraw(g, S) {
+  speckle(g, S, '#dcc6a0', ['#d2ba92', '#e6d3b0', '#cbb088', '#eddcbd', '#c4a67c'], 30000, .6, 1.7, 1913);
+  const r = rng(1899); blocks(g, S, 8, 3, 'rgba(112,88,58,.5)', .02, r, v => v < .35 ? `rgba(255,250,236,${.08 + v * .2})` : v < .7 ? `rgba(190,130,72,${.03 + v * .06})` : `rgba(110,85,55,${.02 + v * .04})`);
+}
+function flagsDraw(g, S) {
+  speckle(g, S, '#d3c6ab', ['#c8baa0', '#ddd1b9', '#bfb096', '#e3d8c2'], 20000, .6, 1.5, 61);
+  const r = rng(62); for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { g.fillStyle = `rgba(${r() < .5 ? '255,250,240' : '120,100,70'},${r() * .08})`; g.fillRect(i * S / 4, j * S / 4, S / 4, S / 4); }
+  g.fillStyle = 'rgba(95,82,62,.45)'; for (let k = 0; k < 4; k++) { g.fillRect(0, k * S / 4, S, 2); g.fillRect(k * S / 4, 0, 2, S); }
+}
+function brickDraw(g, S) {
+  g.fillStyle = '#6a4334'; g.fillRect(0, 0, S, S); const r = rng(71), cols = ['#8e5640', '#9b6249', '#83503b', '#a36a50', '#7d4a37', '#94604a'];
+  for (let j = 0; j < 20; j++) for (let i = -1; i < 10; i++) { g.fillStyle = cols[Math.floor(r() * cols.length)]; g.fillRect(i * 51.2 + (j % 2) * 25.6 + 2, j * 25.6 + 2, 47, 21.6); }
+  speckle(g, S, 'rgba(0,0,0,0)', ['rgba(40,20,10,.25)', 'rgba(220,170,140,.18)'], 9000, .6, 1.4, 72);
+}
 function buildVrouemonument({ viewer = false } = {}) {
   const root = new T.Group(), building = new T.Group(), site = new T.Group(), inside = new T.Group(), beam = new T.Group();
   root.add(building, site, inside, beam); root.userData.site = site;
@@ -1001,21 +1016,10 @@ function buildVrouemonument({ viewer = false } = {}) {
   }
   const B = (mat, w, h, d, x, y, z, ry = 0, uv) => put(mat, box(w, h, d), [x, y, z], [0, ry, 0], [1, 1, 1], uv);
   // ---- materials
-  const ashlar = canvasTex('vroue-ashlar', 512, (g, S) => {
-    speckle(g, S, '#dcc6a0', ['#d2ba92', '#e6d3b0', '#cbb088', '#eddcbd', '#c4a67c'], 30000, .6, 1.7, 1913);
-    const r = rng(1899); blocks(g, S, 8, 3, 'rgba(112,88,58,.5)', .02, r, v => v < .35 ? `rgba(255,250,236,${.08 + v * .2})` : v < .7 ? `rgba(190,130,72,${.03 + v * .06})` : `rgba(110,85,55,${.02 + v * .04})`);
-  });
+  const ashlar = canvasTex('vroue-ashlar', 512, ashlarDraw);
   const stone = std({ map: ashlar }), trim = std({ map: ashlar, color: '#fff9ee' }), shade = std({ map: ashlar, color: '#efe4d0' });
-  const flags = std({ map: canvasTex('vroue-flags', 512, (g, S) => {
-    speckle(g, S, '#d3c6ab', ['#c8baa0', '#ddd1b9', '#bfb096', '#e3d8c2'], 20000, .6, 1.5, 61);
-    const r = rng(62); for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { g.fillStyle = `rgba(${r() < .5 ? '255,250,240' : '120,100,70'},${r() * .08})`; g.fillRect(i * S / 4, j * S / 4, S / 4, S / 4); }
-    g.fillStyle = 'rgba(95,82,62,.45)'; for (let k = 0; k < 4; k++) { g.fillRect(0, k * S / 4, S, 2); g.fillRect(k * S / 4, 0, 2, S); }
-  }) });
-  const brick = std({ map: canvasTex('vroue-brick', 512, (g, S) => {
-    g.fillStyle = '#6a4334'; g.fillRect(0, 0, S, S); const r = rng(71), cols = ['#8e5640', '#9b6249', '#83503b', '#a36a50', '#7d4a37', '#94604a'];
-    for (let j = 0; j < 20; j++) for (let i = -1; i < 10; i++) { g.fillStyle = cols[Math.floor(r() * cols.length)]; g.fillRect(i * 51.2 + (j % 2) * 25.6 + 2, j * 25.6 + 2, 47, 21.6); }
-    speckle(g, S, 'rgba(0,0,0,0)', ['rgba(40,20,10,.25)', 'rgba(220,170,140,.18)'], 9000, .6, 1.4, 72);
-  }) });
+  const flags = std({ map: canvasTex('vroue-flags', 512, flagsDraw) });
+  const brick = std({ map: canvasTex('vroue-brick', 512, brickDraw) });
   const lawn = std({ map: canvasTex('vroue-lawn', 256, (g, S) => speckle(g, S, '#7c9346', ['#6b8239', '#8ea456', '#5d7432', '#9ab560'], 11000, .8, 2.2, 81)), roughness: 1 });
   const veld = std({ map: canvasTex('vroue-veld', 256, (g, S) => speckle(g, S, '#a29257', ['#8d8150', '#b9a66b', '#9a8c55', '#7c7a4a', '#6f7a42'], 13000, .8, 2.4, 83)), roughness: 1 });
   const bronzeV = std({ vertexColors: true, metalness: .42, roughness: .52 });
@@ -1798,6 +1802,168 @@ function buildBlockhouse() {
   return g;
 }
 
+// ------------------------------------------------------------------ map models from specs (data/model-specs.json)
+// Owner, 18 Dec 2026: every monument and heritage site gets a mini model on the map, shown from its unveiling or
+// building date at its real position, and a detailed model in the viewer once photographs are supplied. The specs are
+// researched in batches (docs/queue, docs/model-specs.md); this builder turns one into a map model in the atlas style.
+// A hand-built model with the same id always wins.
+export const SPEC_TYPES = ['obelisk', 'column', 'statue', 'bust', 'equestrian', 'cross', 'cairn', 'wall', 'arch', 'tower', 'blockhouse', 'fort',
+  'church', 'house', 'building', 'lighthouse', 'tablet', 'grave', 'gateway', 'bridge', 'sculpture', 'dam', 'ruin', 'shelter'];
+const SPEC_WORDS = {
+  obelisk: ['Obelisk', 'Naald'], column: ['Column', 'Suil'], statue: ['Statue on a pedestal', 'Standbeeld op \'n voetstuk'], bust: ['Bust', 'Borsbeeld'],
+  equestrian: ['Equestrian statue', 'Ruiterstandbeeld'], cross: ['Cross', 'Kruis'], cairn: ['Cairn', 'Klipstapel'], wall: ['Memorial wall', 'Gedenkmuur'],
+  arch: ['Arch', 'Boog'], tower: ['Tower', 'Toring'], blockhouse: ['Blockhouse', 'Blokhuis'], fort: ['Fort', 'Fort'], church: ['Church', 'Kerk'],
+  house: ['House', 'Huis'], building: ['Building', 'Gebou'], lighthouse: ['Lighthouse', 'Vuurtoring'], tablet: ['Memorial stone', 'Gedenksteen'],
+  grave: ['Grave site', 'Grafterrein'], gateway: ['Gateway', 'Poort'], bridge: ['Bridge', 'Brug'], sculpture: ['Sculpture', 'Beeldhouwerk'],
+  dam: ['Dam wall', 'Damwal'], ruin: ['Stone ruins', 'Klipruïnes'], shelter: ['Rock shelter', 'Rotsskuiling'] };
+const STUFF = { sandstone: ['sandstone', 'sandsteen'], granite: ['granite', 'graniet'], marble: ['marble', 'marmer'], bronze: ['bronze', 'brons'],
+  brick: ['brick', 'baksteen'], concrete: ['concrete', 'beton'], whitewash: ['whitewashed walls', 'witgekalkte mure'], stone: ['stone', 'klip'],
+  iron: ['iron', 'yster'], steel: ['steel', 'staal'], wood: ['wood', 'hout'] };
+export function decimalYear(d) {
+  if (!d) return null;
+  const [y, m, day] = String(d).split('-').map(Number);
+  if (!m) return y; if (!day) return y + (m - 1) / 12;
+  return y + (Date.UTC(y, m - 1, day) - Date.UTC(y, 0, 1)) / 864e5 / 365;
+}
+function specFact(s, lang) {
+  const i = lang === 'af' ? 1 : 0, n = (v) => lang === 'af' ? String(v).replace('.', ',') : v;
+  const what = [SPEC_WORDS[s.type][i], s.height_m ? `${n(s.height_m)} m` : null, STUFF[s.material]?.[i]].filter(Boolean).join(', ');
+  return what + (i ? '. \'n Eenvoudige kaartmodel uit die nagevorsde afmetings; die gedetailleerde model volg wanneer foto\'s verskaf word.'
+    : '. A simple map model from the researched dimensions; the detailed model follows when photographs are supplied.');
+}
+let specsLoading = null;
+function loadSpecs() {
+  specsLoading ??= fetch(new URL('../data/model-specs.json', import.meta.url)).then(r => (r.ok ? r.json() : [])).catch(() => []).then(list => {
+    for (const s of list) {
+      if (MODELS.some(m => m.id === s.id) || !SPEC_WORDS[s.type] || !(s.lat < 0)) continue;
+      const big = Math.max(s.height_m || 3, s.width_m || 2, s.depth_m || 2);
+      CORE[s.id] = big;
+      MODELS.push({ id: s.id, lng: s.lng, lat: s.lat, radius: big / 2 + 6, from: decimalYear(s.unveiled || s.built), to: decimalYear(s.removed),
+        build: () => buildSpec(s), title: s.name, title_af: s.name_af || s.name,
+        facts: [[specFact(s, 'en'), specFact(s, 'af'), s.sources?.[0] ?? '']] });
+    }
+    if (map) { ensure(); updateChip(); map.triggerRepaint(); }
+    return list;
+  });
+  return specsLoading;
+}
+const SPEC_MAT = {};
+function specMat(name) {
+  if (SPEC_MAT[name]) return SPEC_MAT[name];
+  const M = materials(), std = (o) => new T.MeshStandardMaterial({ roughness: .9, metalness: 0, side: T.DoubleSide, ...o });
+  const made = {
+    sandstone: () => std({ map: canvasTex('vroue-ashlar', 512, ashlarDraw) }),
+    granite: () => M.granite, marble: () => M.whiteStone, stone: () => M.rubble, iron: () => M.iron, tile: () => M.roof, slate: () => M.slate,
+    bronze: () => std({ color: '#4a5f53', metalness: .42, roughness: .5 }),
+    brick: () => std({ map: canvasTex('vroue-brick', 512, brickDraw) }),
+    concrete: () => std({ map: canvasTex('spec-concrete', 256, (g, S) => speckle(g, S, '#b9b4aa', ['#aaa59b', '#c6c1b7', '#9f9a90'], 9000, .6, 1.6, 97)) }),
+    whitewash: () => std({ map: canvasTex('spec-lime', 256, (g, S) => speckle(g, S, '#efece4', ['#e4e0d6', '#f6f4ee', '#dcd7cb'], 7000, .8, 2, 98)) }),
+    thatch: () => std({ map: canvasTex('spec-thatch', 256, (g, S) => { speckle(g, S, '#8f7a52', ['#7a6643', '#a58e62', '#6c5a3b'], 9000, .5, 1.2, 99); g.fillStyle = 'rgba(60,45,25,.25)'; for (let y = 0; y < S; y += 16) g.fillRect(0, y, S, 2); }) }),
+    steel: () => std({ color: '#7d8287', metalness: .6, roughness: .45 }), wood: () => std({ color: '#6b4f35' }),
+    paving: () => std({ map: canvasTex('vroue-flags', 512, flagsDraw) }),
+  };
+  return (SPEC_MAT[name] = (made[name] ?? made.sandstone)());
+}
+/** A generic bronze or stone figure for a statue (not a likeness): a man in a coat, a woman in a long dress. */
+function specFigure(mat, h, kind = 'man') {
+  const g = new T.Group(), k = h / 1.8, add = (geo, x, y, z) => { const m = new T.Mesh(geo, mat); m.position.set(x * k, y * k, z * k); g.add(m); return m; };
+  const lathe = (pts) => add(new T.LatheGeometry(pts.map(([r, y]) => new T.Vector2(r * k, y * k)), 16), 0, 0, 0);
+  if (kind === 'woman') lathe([[.3, 0], [.27, .4], [.19, .9], [.15, 1.05], [.18, 1.3], [.2, 1.42], [.07, 1.52]]);
+  else { for (const s of [-1, 1]) add(new T.CylinderGeometry(.07 * k, .08 * k, .8 * k, 10), s * .1, .4, 0); lathe([[.23, .6], [.21, .95], [.16, 1.07], [.19, 1.3], [.22, 1.42], [.07, 1.53]]); }
+  add(new T.SphereGeometry(.105 * k, 14, 10), 0, 1.64, 0);
+  for (const s of [-1, 1]) { const a = add(new T.CylinderGeometry(.05 * k, .06 * k, .62 * k, 8), s * .25, 1.15, 0); a.rotation.z = s * .12; }
+  return g;
+}
+/** For tests and previews: a spec's map model with three.js loaded. */
+export async function previewSpec(s) { if (!T) T = await import('../vendor/three/three.min.mjs'); return { T, group: buildSpec(s) }; }
+function buildSpec(s) {
+  const root = new T.Group(), b = new T.Group(), site = new T.Group(); root.add(b, site); root.userData.site = site;
+  const H = s.height_m || 4, W = s.width_m || Math.max(1.2, H * .3), D = s.depth_m || W, rand = rng([...s.id].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7));
+  const main = specMat(s.material), trim = specMat(s.trim || s.material), bronze = specMat('bronze'), metal = specMat(s.figure_material || 'bronze');
+  const B = (m, w, h, d, x, y, z, g = b) => { const o = mesh(box(w, h, d), m, x, y, z, 2); g.add(o); return o; };
+  const F = (m, w0, w1, y0, y1, d0 = w0, d1 = w1) => { const o = mesh(frustum(w0, d0, w1, d1, y0, y1), m, 0, 0, 0, 2); b.add(o); return o; };
+  const C = (m, r0, r1, h, x, y, z, n = 20) => { const o = mesh(new T.CylinderGeometry(r1, r0, h, n), m, x, y, z, 2); b.add(o); return o; };
+  const plinth = (w, d, h) => { B(trim, w * 1.25, h * .18, d * 1.25, 0, h * .09, 0); B(main, w, h * .66, d, 0, h * .18 + h * .33, 0); B(trim, w * 1.12, h * .16, d * 1.12, 0, h * .92, 0); return h; };
+  const plaque = (y, w = Math.min(1.2, W * .6), h = .7) => B(bronze, w, h, .04, 0, y, -D / 2 - .02);
+  switch (s.type) {
+    case 'obelisk': { const p = plinth(W * 1.5, W * 1.5, H * .18); F(main, W, W * .62, p, H * .9); F(main, W * .62, .02, H * .9, H); plaque(p * .55); break; }
+    case 'column': { const p = plinth(W * 1.3, W * 1.3, H * .2); C(main, W * .45, W * .38, H * .62, 0, p + H * .31, 0); B(trim, W * 1.05, H * .05, W * 1.05, 0, p + H * .645, 0);
+      if (s.figure) { const f = specFigure(metal, H * .13, s.figure); f.position.y = p + H * .67; b.add(f); } else C(trim, W * .3, W * .1, H * .12, 0, p + H * .73, 0); break; }
+    case 'statue': case 'bust': {
+      const P = s.pedestal_m || H * (s.type === 'bust' ? .68 : .45); plinth(W, D, P); plaque(P * .5);
+      if (s.type === 'bust') { const sh = new T.Mesh(new T.SphereGeometry(1, 16, 10, 0, Math.PI * 2, 0, Math.PI / 2), metal); sh.scale.set(W * .42, (H - P) * .45, D * .3); sh.position.y = P; b.add(sh);
+        const hd = new T.Mesh(new T.SphereGeometry(1, 16, 12), metal); hd.scale.set((H - P) * .2, (H - P) * .27, (H - P) * .23); hd.position.y = P + (H - P) * .68; b.add(hd); }
+      else { const f = specFigure(metal, H - P, s.figure || 'man'); f.position.y = P; b.add(f); } break; }
+    case 'equestrian': { const P = s.pedestal_m || H * .4; plinth(W * .55, D, P); plaque(P * .5); const h = H - P, g = new T.Group(); g.position.y = P; b.add(g);
+      const body = new T.Mesh(new T.SphereGeometry(1, 16, 10), metal); body.scale.set(h * .16, h * .17, h * .4); body.position.y = h * .48; g.add(body);
+      for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const l = new T.Mesh(new T.CylinderGeometry(h * .03, h * .035, h * .42, 8), metal); l.position.set(x * h * .08, h * .21, z * h * .26); g.add(l); }
+      const neck = new T.Mesh(new T.CylinderGeometry(h * .07, h * .1, h * .34, 10), metal); neck.position.set(0, h * .68, -h * .36); neck.rotation.x = -.6; g.add(neck);
+      const head = new T.Mesh(new T.BoxGeometry(h * .1, h * .12, h * .24), metal); head.position.set(0, h * .82, -h * .5); head.rotation.x = .5; g.add(head);
+      const r = specFigure(metal, h * .62, 'man'); r.position.set(0, h * .3, 0); r.scale.y = .8; g.add(r); break; }
+    case 'cross': { for (let i = 0; i < 3; i++) B(trim, W * (1.6 - i * .35), H * .05, W * (1.6 - i * .35), 0, H * (.025 + i * .05), 0);
+      B(main, W * .22, H * .85, W * .22, 0, H * .15 + H * .425, 0); B(main, W * .75, W * .22, W * .22, 0, H * .78, 0); break; }
+    case 'cairn': { const geo = new T.DodecahedronGeometry(1, 0);
+      for (let i = 0; i < 160; i++) { const t = Math.pow(rand(), 1.3), a = rand() * Math.PI * 2, r = (1 - t) * W / 2 * Math.sqrt(rand()), sz = .12 + rand() * .3 * (1 - t * .5);
+        const o = mesh(geo.clone(), main, Math.cos(a) * r, t * H, Math.sin(a) * r, 2); o.scale.set(sz * 1.3, sz, sz); o.rotation.set(rand() * 3, rand() * 6, 0); b.add(o); } break; }
+    case 'wall': { B(main, W, H, D, 0, H / 2, 0); B(trim, W + .1, .15, D + .12, 0, H + .07, 0); const n = Math.max(1, Math.round(W / 3));
+      for (let i = 0; i < n; i++) { const o = B(bronze, Math.min(1.6, W / n * .7), H * .4, .04, -W / 2 + (i + .5) * W / n, H * .55, -D / 2 - .02); } break; }
+    case 'arch': { const sh = new T.Shape([[-W / 2, 0], [W / 2, 0], [W / 2, H], [-W / 2, H]].map(p => new T.Vector2(...p))), r = W * .28, hole = new T.Path();
+      hole.moveTo(-r, 0); hole.lineTo(-r, H * .55); hole.absarc(0, H * .55, r, Math.PI, 0, true); hole.lineTo(r, 0); hole.lineTo(-r, 0); sh.holes.push(hole);
+      const g = new T.ExtrudeGeometry(sh, { depth: D, bevelEnabled: false }); g.translate(0, 0, -D / 2); b.add(mesh(g, main, 0, 0, 0, 2)); B(trim, W + .3, H * .06, D + .3, 0, H, 0); break; }
+    case 'tower': case 'lighthouse': {
+      if (s.type === 'lighthouse' || s.shape === 'round') { C(main, W / 2, W * .36, H * .84, 0, H * .42, 0, 24); C(trim, W * .48, W * .48, .25, 0, H * .84, 0, 24);
+        if (s.type === 'lighthouse') { C(specMat('steel'), W * .26, W * .26, H * .08, 0, H * .89, 0, 16); const d = mesh(new T.SphereGeometry(W * .27, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), specMat(s.trim || 'iron'), 0, H * .93, 0, 2); b.add(d);
+          if (s.bands) for (let i = 0; i < s.bands; i++) { const y0 = H * .84 * (i * 2 + 1) / (s.bands * 2 + 1); const k = .5 - .14 * y0 / (H * .84); b.add(mesh(new T.CylinderGeometry(W * (k - .002), W * (k + .002), H * .84 / (s.bands * 2 + 1), 24, 1, true), specMat('brick'), 0, y0 + H * .84 / (s.bands * 2 + 1) / 2, 0, 2)); } } }
+      else { F(main, W, W * .9, 0, H * .9, D, D * .9); for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; B(trim, W * .2, H * .06, W * .2, Math.cos(a) * W * .4, H * .93, Math.sin(a) * D * .4); } }
+      break; }
+    case 'blockhouse': { const g = buildBlockhouse(); g.scale.setScalar(H / 9.4); b.add(g); break; }
+    case 'fort': { const t = 1.4; for (const [w, d, x, z] of [[W, t, 0, -D / 2], [W, t, 0, D / 2], [t, D, -W / 2, 0], [t, D, W / 2, 0]]) B(main, w, H, d, x, H / 2, z);
+      for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const o = B(main, W * .14, H * 1.05, W * .14, x * W / 2, H * .525, z * D / 2); o.rotation.y = Math.PI / 4; }
+      B(specMat('wood'), W * .08, H * .6, .1, 0, H * .3, -D / 2 - .72); break; }
+    case 'church': case 'house': case 'building': {
+      // walls, then a gable roof along the depth (church nave), along the front (house) or a hipped roof (building)
+      const ridge = s.type === 'church' ? H * .62 : H, wallH = s.type === 'building' ? H * .75 : s.type === 'church' ? H * .35 : H * .55, nave = s.type === 'church' ? W * .6 : W;
+      B(main, nave, wallH, D, 0, wallH / 2, 0);
+      const roof = specMat(s.roof || (s.type === 'house' ? 'thatch' : 'tile'));
+      if (s.type === 'building') F(roof, nave * 1.04, nave * .5, wallH, H, D * 1.04, D * .7);
+      else if (s.type === 'church') { const sh = new T.Shape([new T.Vector2(-nave / 2 - .2, 0), new T.Vector2(nave / 2 + .2, 0), new T.Vector2(0, ridge - wallH)]);
+        const g = new T.ExtrudeGeometry(sh, { depth: D + .4, bevelEnabled: false }); g.translate(0, wallH, -D / 2 - .2); b.add(mesh(g, roof, 0, 0, 0, 2));
+        const tw = W * .3, tz = -D / 2 - tw / 2; B(main, tw, H * .72, tw, 0, H * .36, tz); const sp = F(roof, tw * 1.05, .04, H * .72, H, tw * 1.05, .04); sp.position.z = tz; }
+      else { const sh = new T.Shape([new T.Vector2(-D / 2 - .3, 0), new T.Vector2(D / 2 + .3, 0), new T.Vector2(0, H - wallH)]);
+        const g = new T.ExtrudeGeometry(sh, { depth: W + .4, bevelEnabled: false }); g.rotateY(Math.PI / 2); g.translate(-W / 2 - .2, wallH, 0); b.add(mesh(g, roof, 0, 0, 0, 2));
+        if (s.style === 'cape-dutch') { const gw = Math.min(W * .32, 4), gh = (H - wallH) * .95, gs = new T.Shape(); gs.moveTo(-gw / 2, 0); gs.lineTo(gw / 2, 0);
+          gs.bezierCurveTo(gw * .62, gh * .45, gw * .2, gh * .55, gw * .22, gh * .8); gs.quadraticCurveTo(gw * .2, gh, 0, gh * 1.05); gs.quadraticCurveTo(-gw * .2, gh, -gw * .22, gh * .8);
+          gs.bezierCurveTo(-gw * .2, gh * .55, -gw * .62, gh * .45, -gw / 2, 0);
+          const gg = new T.ExtrudeGeometry(gs, { depth: .4, bevelEnabled: false }); gg.translate(0, wallH, -D / 2 - .25); b.add(mesh(gg, main, 0, 0, 0, 2)); } }
+      const win = materials().darkGlass, n = Math.max(1, Math.floor((s.type === 'house' ? W : D) / 3));
+      if (s.type === 'house') for (let i = 0; i < n; i++) { const x = -W / 2 + (i + .5) * W / n; if (Math.abs(x) > .9) B(win, .9, wallH * .4, .05, x, wallH * .5, -D / 2 - .02); }
+      else for (let i = 0; i < n; i++) for (const sx of [-1, 1]) B(win, .05, wallH * .4, .9, sx * (nave / 2 + .02), wallH * .5, -D / 2 + (i + .5) * D / n);
+      B(specMat('wood'), Math.min(1.4, nave * .25), Math.min(2.4, wallH * .7), .06, 0, Math.min(2.4, wallH * .7) / 2, -D / 2 - .03); break; }
+    case 'tablet': { B(trim, W * 1.15, H * .15, D * 1.3, 0, H * .075, 0); const o = B(main, W, H * .85, D, 0, H * .15 + H * .425, 0); B(bronze, W * .7, H * .45, .04, 0, H * .58, -D / 2 - .02); break; }
+    case 'grave': { const t = .4, h = Math.min(1, H * .3); for (const [w, d, x, z] of [[W, t, 0, -D / 2], [W, t, 0, D / 2], [t, D, -W / 2, 0], [t, D, W / 2, 0]]) B(trim, w, h, d, x, h / 2, z);
+      const n = Math.max(1, s.graves || Math.round(W * D / 12)); for (let i = 0; i < n; i++) { const x = (rand() - .5) * (W - 2), z = (rand() - .5) * (D - 2);
+        B(main, .7, H * (.6 + rand() * .4), .18, x, H * .4, z); B(trim, .8, .15, 1.9, x, .075, z + 1); } break; }
+    case 'gateway': { for (const sx of [-1, 1]) { B(main, W * .16, H, W * .16, sx * W * .42, H / 2, 0); B(trim, W * .2, H * .06, W * .2, sx * W * .42, H * 1.03, 0); }
+      B(specMat('iron'), W * .68, H * .7, .05, 0, H * .35, 0); break; }
+    case 'bridge': { B(main, W, H * .14, D, 0, H * .93, 0); B(trim, W, H * .12, .3, 0, H * 1.06, -D / 2 + .15); B(trim, W, H * .12, .3, 0, H * 1.06, D / 2 - .15);
+      const n = Math.max(1, s.spans || Math.round(W / 25)); for (let i = 1; i < n; i++) B(main, Math.min(3, W / n * .15), H * .86, D, -W / 2 + i * W / n, H * .43, 0); break; }
+    case 'dam': { const R = W * .62, a = Math.asin(Math.min(1, W / 2 / R)), t = D || H * .35, ring = [];   // a curved wall, convex upstream (−z)
+      for (let i = 0; i <= 32; i++) { const q = -a + 2 * a * i / 32; ring.push([R * Math.sin(q), R * Math.cos(q) - R]); }
+      for (let i = 32; i >= 0; i--) { const q = -a + 2 * a * i / 32; ring.push([(R - t) * Math.sin(q), (R - t) * Math.cos(q) - R]); }
+      b.add(mesh(prism(ring, H, 0), main, 0, 0, 0, 4)); b.add(mesh(prism(ring.map(([x, n]) => [x, n]), .3, H), trim, 0, 0, 0, 4)); break; }
+    case 'ruin': { const n = 26; for (let i = 0; i < n; i++) { if (rand() < .18) continue; const q = i / n * Math.PI * 2, h = H * (.35 + rand() * .65);
+        const o = B(main, W * Math.PI / n * 1.02, h, Math.max(.8, H * .5), Math.sin(q) * W / 2, h / 2, Math.cos(q) * D / 2); o.rotation.y = q; } break; }
+    case 'shelter': { const geo = new T.DodecahedronGeometry(1, 1);
+      for (let i = 0; i < 9; i++) { const o = mesh(geo.clone(), main, (rand() - .5) * W * .8, H * (.3 + rand() * .4), (i < 3 ? .1 : rand() * .5) * D, 4);
+        o.scale.set(W * (.2 + rand() * .2), H * (.25 + rand() * .2), D * (.25 + rand() * .2)); o.rotation.set(rand(), rand() * 6, rand() * .5); b.add(o); }
+      const roof = mesh(geo.clone(), main, 0, H * .82, -D * .12, 4); roof.scale.set(W * .55, H * .16, D * .45); b.add(roof); break; }
+    default: { const p = plinth(W, D, H * .3); F(main, W * .8, W * .2, p, H, D * .8, D * .2); }
+  }
+  if (!['dam', 'ruin', 'shelter', 'bridge', 'cairn'].includes(s.type)) B(specMat(s.ground || 'paving'), Math.max(W, 2) + 3, .06, Math.max(D, 2) + 3, 0, .03, 0, site);
+  root.rotation.y = -(s.facing_deg || 0) * Math.PI / 180;
+  return root;
+}
+
 // ------------------------------------------------------------------ the map layer
 function matrixFor(model) {
   const mc = maplibregl.MercatorCoordinate.fromLngLat([model.lng, model.lat], 0);
@@ -1809,7 +1975,7 @@ function visibleModels() {
   if (!map) return [];
   const b = map.getBounds();
   const pad = 0.02;
-  return MODELS.filter(m => (m.id === vegId || m.id === lighthouseId || map.getZoom() >= MIN_ZOOM) && (m.from == null || getTime() >= m.from) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
+  return MODELS.filter(m => (m.id === vegId || m.id === lighthouseId || map.getZoom() >= MIN_ZOOM) && (m.from == null || getTime() >= m.from) && (m.to == null || getTime() < m.to) && m.lng > b.getWest() - pad && m.lng < b.getEast() + pad && m.lat > b.getSouth() - pad && m.lat < b.getNorth() + pad);
 }
 
 const layer = {
@@ -1930,6 +2096,7 @@ export function initReplicas(m, stage, { t, getLang, getT } = {}) {
   relabel();
   chip.querySelector('.rc-how').addEventListener('click', () => { pop.hidden = !pop.hidden; chip.querySelector('.rc-how').setAttribute('aria-expanded', String(!pop.hidden)); if (!pop.hidden) { renderPop(); pop.scrollTop = 0; pop.querySelector(".atlas-info-close").focus({preventScroll:true}); } });
   const tick = () => { if (getTime() < 1919) riseStart = null; ensure(); updateChip(); };
+  loadSpecs();
   map.on('moveend', tick); map.on('zoomend', tick);
   tick();
   return { relabel: (l) => { lang = l; relabel(); updateChip(); }, refresh: () => { tick(); map.triggerRepaint(); } };

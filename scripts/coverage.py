@@ -3,10 +3,14 @@
     python3 scripts/coverage.py                      # writes docs/coverage.md
     python3 scripts/coverage.py --new-batch places   # adds the next batch of 40 places to docs/queue/batches.json
     python3 scripts/coverage.py --new-batch people   # adds the next batch of 40 people
+    python3 scripts/coverage.py --new-batch models   # adds the next batch of 40 monuments and heritage sites for 3D specs
+    python3 scripts/coverage.py --new-batch models --all   # every remaining one, in batches of 40, Claude and ChatGPT in turn
 
 What counts as covered:
   places  a place story in data/place-stories.json matches it (level by scripts/story-level.mjs: Bronze/Silver/Gold)
   people  a person record exists (data/people.json) for a register person, matched by Wikidata id or name
+  models  a spec line exists in data/model-specs.json (the map model); the detailed model is a VIEWERS entry in
+          js/replica-viewer.js, built only from the owner's photographs (docs/queue/photos-needed.md lists them)
 
 A batch is a fixed list of items that ONE worker (Claude or ChatGPT) fills; docs/queue/README.md explains the rules.
 Items already covered, or already in an open batch, are never put in a new batch, so no work is done twice.
@@ -139,12 +143,52 @@ def people():
     return reg, recs
 
 
+# ------------------------------------------------------------------ monuments and heritage sites (3D models)
+# Tiers, in the order they are queued: 1 the atlas's own dated site records; 2 monuments, forts, heritage sites,
+# lighthouses, cemeteries, prisons and bridges; 3 places of worship, museums and archaeological sites; 4 historic houses.
+MODEL_TIERS = {'monument': 2, 'fort': 2, 'heritage': 2, 'lighthouse': 2, 'cemetery': 2, 'prison': 2, 'bridge': 2,
+               'religious': 3, 'museum': 3, 'archaeology': 3, 'historic-house': 4}
+
+
+def model_state():
+    viewer = (ROOT / 'js/replica-viewer.js').read_text(encoding='utf-8')
+    detailed = set(re.findall(r"^\s*'([^']+)'\s*:\s*\{", viewer, re.M))
+    specs = {x['id']: x for x in lines(ROOT / 'data/model-specs.json')} if (ROOT / 'data/model-specs.json').exists() else {}
+    return detailed, specs
+
+
+def monuments():
+    detailed, specs = model_state()
+    words = lambda s: {w for w in re.findall(r'[a-z]{4,}', (s or '').lower()) if w not in ('monument', 'memorial', 'statue', 'national', 'south', 'africa', 'site', 'house', 'church')}
+    sites = []
+    for r in lines(ROOT / 'data/sites.json'):
+        loc = r.get('loc') or {}
+        if loc.get('lat') is None: continue
+        sites.append({'key': f"site:{r['id']}", 'id': r['id'], 'name': r['title'], 'type': r.get('site_type') or 'site', 'lng': loc['lng'], 'lat': loc['lat'],
+                      'tier': 1, 'fame': (r.get('prominence') or 1) * 100, 'words': words(r['title']) | {w for a in r.get('alt_titles') or [] for w in words(a)}})
+    out = list(sites)
+    pois = [x for x in places() if x['type'] in MODEL_TIERS]
+    for x in pois:
+        near = [r for r in sites if km((x['lng'], x['lat']), (r['lng'], r['lat'])) < .4 and (words(x['name']) & r['words'] or km((x['lng'], x['lat']), (r['lng'], r['lat'])) < .05)]
+        if near: continue                                    # the same object already has a site record
+        out.append({**x, 'id': x['qid'], 'tier': MODEL_TIERS[x['type']]})
+    for x in out:
+        if 'area' not in x: x['area'], x['area_name'] = area_of(x['lng'], x['lat'])
+        x['detailed'] = x['id'] in detailed; x['spec'] = specs.get(x['id'])
+    return [x for x in out if x['area'] and not x['detailed']], specs
+
+
+def km(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (a[1], a[0], b[1], b[0]))
+    return 6371 * 2 * math.asin(math.sqrt(math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2))
+
+
 # ------------------------------------------------------------------ queue
 def queue():
     return lines(QUEUE) if QUEUE.exists() else []
 
 
-def new_batch(kind):
+def new_batch(kind, every=False):
     q = queue()
     busy = {k for b in q if b.get('status') != 'done' for k in b['items']}
     busy |= {k for b in q for k in (b.get('skipped') or {})}  # checked and skipped: never queue again
@@ -161,16 +205,31 @@ def new_batch(kind):
         pick = sorted(pick, key=lambda x: (x['area'], -x['fame']))
         items = [x['key'] for x in pick]
         note = 'Best-known places without a story, grouped by province: ' + ', '.join(sorted({x['area_name'] for x in pick}))
+    elif kind == 'models':
+        todo = [x for x in monuments()[0] if not x['spec'] and x['key'] not in busy]
+        if not todo: print('nothing left to queue'); return False
+        pick = sorted(todo, key=lambda x: (x['tier'], -x['fame']))[:BATCH_SIZE]     # a batch runs on into the next tier
+        tiers = sorted({x['tier'] for x in pick})
+        pick = sorted(pick, key=lambda x: (x['tier'], x['area'], -x['fame']))
+        items = [x['key'] for x in pick]
+        names = {1: 'the atlas\'s own dated monuments and heritage sites', 2: 'monuments, forts, heritage sites, lighthouses, cemeteries, prisons and bridges',
+                 3: 'places of worship, museums and archaeological sites', 4: 'historic houses'}
+        what = '; '.join(names[t] for t in tiers)
+        note = (f"3D model specs, tier {' and '.join(map(str, tiers))}: {what}, grouped by province: " + ', '.join(sorted({x['area_name'] for x in pick})) +
+                '. One spec line each in data/model-specs.json (docs/model-specs.md)')
     else:
         reg, _ = people()
         todo = [r for r in reg if not r['has_card'] and r.get('priority') in ('A', 'B') and r['key'] not in busy]
         todo.sort(key=lambda r: ('AB'.index(r['priority']), -(r.get('sl') or 0)))
         items = [r['key'] for r in todo[:BATCH_SIZE]]
         note = 'Best-known people in the register without a card (check each tie to South Africa first; skip with a note if there is none)'
+    # model batches go to Claude and ChatGPT in turn (owner, 18 Dec 2026: "separate batches … for Claude … as well as ChatGPT")
+    who = (None if kind != 'models' else 'claude' if n % 2 else 'chatgpt')
     b = {'id': f'{kind}-{n:03d}', 'kind': kind, 'created': datetime.date.today().isoformat(), 'items': items,
-         'assigned': None, 'status': 'open', 'note': note}
+         'assigned': who, 'status': 'open', 'note': note}
     write_lines(QUEUE, q + [b])
-    print(f"added {b['id']} with {len(items)} items")
+    print(f"added {b['id']} with {len(items)} items" + (f' for {who}' if who else ''))
+    return True
 
 
 # ------------------------------------------------------------------ report
@@ -181,6 +240,7 @@ def report():
         sid = idx.get(('qid', x['qid'])) or idx.get(('name', (x['name'] or '').lower()))
         x['story'] = sid; x['level'] = levels.get(sid) if sid else None
     reg, recs = people()
+    M, specs = monuments()
     q = queue()
     L = ['started', 'bronze', 'silver', 'gold']
     row = lambda xs: [sum(1 for x in xs if x['level'] == l) for l in L]
@@ -208,36 +268,61 @@ def report():
             f"- Register, best-known (A): {len(A)}, with a card: {sum(r['has_card'] for r in A)}.",
             f"- Register, well-known (B): {len(B)}, with a card: {sum(r['has_card'] for r in B)}.",
             '- The register misses visitors (people who lived, fought, studied or worked here without being born or buried here); batches note them as they turn up.',
+            '', '## 3D models (monuments and heritage sites)', '',
+            '*Two-fold (owner, 18 Dec 2026): a map model from a researched spec, shown from the unveiling or building date; and a detailed '
+            'model in the viewer, built only from the owner\'s photographs. How: `docs/model-specs.md`. Photos wanted: `docs/queue/photos-needed.md`.*', '',
+            '| Tier | What | Objects | With a spec (map model) |', '|---|---|---|---|']
+    for t, what in ((1, 'site records'), (2, 'monuments, forts, heritage, lighthouses, cemeteries, prisons, bridges'), (3, 'worship, museums, archaeology'), (4, 'historic houses')):
+        xs = [x for x in M if x['tier'] == t]
+        out.append(f"| {t} | {what} | {len(xs)} | {sum(1 for x in xs if x['spec'])} |")
+    out += ['', 'Detailed models already in the viewer are not counted here.',
             '', '## Batches', '', '| Batch | Kind | Items | Done | Assigned | Status |', '|---|---|---|---|---|---|']
     done_place = {x['key'] for x in P if x['story']}
     done_person = {r['key'] for r in reg if r['has_card']}
+    done_model = {x['key'] for x in M if x['spec']}
     for b in q:
-        d = sum(1 for k in b['items'] if k in done_place or k in done_person or k in (b.get('skipped') or {}))
+        d = sum(1 for k in b['items'] if k in done_place or k in done_person or k in done_model or k in (b.get('skipped') or {}))
         out.append(f"| {b['id']} | {b['kind']} | {len(b['items'])} | {d} | {b.get('assigned') or '—'} | {b['status']} |")
     if not q: out.append('| — | | | | | |')
     (ROOT / 'docs/coverage.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
     # a readable list per batch (names, kind, province, done or not) for the owner and whoever fills it
-    byk = {x['key']: x for x in P}; byr = {r['key']: r for r in reg}
+    byk = {x['key']: x for x in P}; byr = {r['key']: r for r in reg}; bym = {x['key']: x for x in M}
     for b in q:
         rows = [f"# Batch {b['id']}", '',
                 f"*{b['note']}. Status: **{b['status']}**, assigned to: **{b.get('assigned') or 'nobody yet'}**. "
                 f"Made by `scripts/coverage.py`; the fact sheet is `docs/queue/packets/{b['id']}.json`; the rules are in `docs/queue/README.md`.*", '',
                 '| # | Name | Kind | Province or country | Key | Done or skipped |', '|---|---|---|---|---|---|']
         for n, k in enumerate(b['items'], 1):
-            x = byk.get(k); r = byr.get(k)
-            if x: name, kind, area, done = x['name'], x['type'], x['area_name'], bool(x['story'])
+            x = byk.get(k) if b['kind'] != 'models' else None; r = byr.get(k); mm = bym.get(k) if b['kind'] == 'models' else None
+            if mm: name, kind, area, done = mm['name'], mm['type'], mm['area_name'], bool(mm['spec'])
+            elif x: name, kind, area, done = x['name'], x['type'], x['area_name'], bool(x['story'])
             elif r: name, kind, area, done = r.get('name'), 'person', r.get('born_place') or '', r['has_card']
             else: name, kind, area, done = '?', '?', '', False
             q_id = k.split(':')[-1]
-            key = f"[{k}](https://www.wikidata.org/wiki/{q_id})" if q_id.startswith('Q') else k
+            key = f"[{k}](https://www.wikidata.org/wiki/{q_id})" if re.fullmatch(r'Q\d+', q_id) else k
             skip = (b.get('skipped') or {}).get(k)
             mark = '✅' if done else f'skipped: {skip}' if skip else ''
             rows.append(f"| {n} | {name} | {kind} | {area} | {key} | {mark} |")
         (ROOT / f"docs/queue/{b['id']}.md").write_text('\n'.join(rows) + '\n', encoding='utf-8')
-    print('wrote docs/coverage.md:', len(P), 'places,', sum(1 for x in P if x['story']), 'with a story;', len(recs), 'person cards')
+    # the owner's photo list: every monument with a map model, what to photograph for its detailed model
+    rows = ['# Photographs wanted for detailed 3D models', '',
+            '*Made by `scripts/coverage.py`; do not edit by hand. A detailed model (the "Explore the 3D model" view) is built only from the owner\'s '
+            'own high-resolution photographs: all four sides, the top or an aerial view if possible, every plaque and inscription straight on, '
+            'close-ups of figures and reliefs, and the surroundings. Send them in chat with the name; Claude builds the model and moves it to "built".*', '',
+            '| # | Monument or site | Type | Province | Unveiled or built | What to photograph | Detail |', '|---|---|---|---|---|---|---|']
+    n = 0
+    for x in sorted((x for x in M if x['spec']), key=lambda x: (x['area'], x['name'] or '')):
+        sp = x['spec']; n += 1
+        rows.append(f"| {n} | {x['name']} | {sp.get('type')} | {x['area_name']} | {sp.get('unveiled') or sp.get('built') or ''} | "
+                    f"{'; '.join(sp.get('photo_needs') or []) or 'all sides, plaques, details, surroundings'} | {sp.get('detail', 'awaiting-photos')} |")
+    if not n: rows.append('| — | No specs yet: the map models come first, batch by batch. | | | | | |')
+    (ROOT / 'docs/queue/photos-needed.md').write_text('\n'.join(rows) + '\n', encoding='utf-8')
+    print('wrote docs/coverage.md:', len(P), 'places,', sum(1 for x in P if x['story']), 'with a story;', len(recs), 'person cards;',
+          len(M), 'monuments and sites,', sum(1 for x in M if x['spec']), 'with a spec')
 
 
 if __name__ == '__main__':
     if '--new-batch' in sys.argv:
-        new_batch(sys.argv[sys.argv.index('--new-batch') + 1])
+        kind = sys.argv[sys.argv.index('--new-batch') + 1]
+        while new_batch(kind) and '--all' in sys.argv: pass
     report()

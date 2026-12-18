@@ -245,15 +245,74 @@ def person_packets(items, ctx):
     return out
 
 
+def model_packets(items, ctx):
+    """For a models batch: what the atlas holds (the site record or point of interest) and what Wikidata says about the
+    object itself: height, width, length, material, makers, dates built, opened and removed, heritage status, the
+    coordinates and a link to a Commons picture (reference only: never copied, traced or shown). Keys are site:<id> or poi:<qid>."""
+    recs, poi_text, town_text, facts, saho, places = ctx
+    byid = {r['id']: r for r in recs}
+    srcs = {s['id']: s for s in lines(ROOT / 'data/sources.json')}
+    qids = [k.split(':', 1)[1] for k in items if k.startswith('poi:')]
+    ents = entities(qids)
+    refs = set()
+    for e in ents.values():
+        for pid in ('P31', 'P186', 'P170', 'P84', 'P1435', 'P131', 'P547'):
+            refs.update(x for x in map(val, claims(e, pid)) if isinstance(x, str))
+    names = entities(list(refs), props='labels', langs='en|af')
+    num = lambda e, pid: [{'amount': val(c), 'unit': (c.get('mainsnak', {}).get('datavalue', {}).get('value', {}).get('unit') or '').rsplit('/', 1)[-1]} for c in claims(e, pid)]
+    out = []
+    for k in items:
+        kind, ident = k.split(':', 1)
+        item = {'key': k, 'spec_id': ident}
+        if kind == 'site':
+            r = byid.get(ident)
+            if not r: out.append({**item, 'error': 'no such site record'}); continue
+            item.update(name=r.get('title'), name_af=(r.get('i18n', {}).get('af') or {}).get('title'), type=r.get('site_type'), date=r.get('start'),
+                        loc=r.get('loc'), atlas={'summary': r.get('summary'), 'dimensions': r.get('dimensions'), 'builders': r.get('builders'),
+                        'heritage': r.get('heritage'), 'phases': [{'type': p.get('type'), 'date': p.get('date'), 'note': p.get('note')} for p in r.get('phases') or []],
+                        'status_today': r.get('status_today'), 'sources': [{'id': i, 'title': srcs.get(i, {}).get('title'), 'url': srcs.get(i, {}).get('url')} for i in r.get('sources') or []]})
+            out.append(item); print(' ', k, r.get('title')); continue
+        p = places.get(k)
+        if not p: out.append({**item, 'error': 'not found in the atlas'}); continue
+        e = ents.get(ident, {})
+        wd = None
+        if e:
+            img = next((val(c) for c in claims(e, 'P18')), None)
+            wd = {'qid': ident, 'url': f'https://www.wikidata.org/wiki/{ident}', 'labels': {l: v['value'] for l, v in e.get('labels', {}).items() if l in ('en', 'af')},
+                  'description': e.get('descriptions', {}).get('en', {}).get('value'),
+                  'instance_of': [label(names, x) for x in map(val, claims(e, 'P31'))],
+                  'coordinates': next((val(c) for c in claims(e, 'P625')), None),
+                  'height': num(e, 'P2048'), 'width': num(e, 'P2049'), 'length': num(e, 'P2043'), 'elevation': num(e, 'P2044'),
+                  'material': [label(names, x) for x in map(val, claims(e, 'P186'))],
+                  'architectural_style': [label(names, x) for x in map(val, claims(e, 'P149'))],
+                  'creator': [label(names, x) for x in map(val, claims(e, 'P170'))], 'architect': [label(names, x) for x in map(val, claims(e, 'P84'))],
+                  'commemorates': [label(names, x) for x in map(val, claims(e, 'P547'))],
+                  'inception': next((val(c) for c in claims(e, 'P571')), None), 'opened': next((val(c) for c in claims(e, 'P1619')), None),
+                  'removed_or_demolished': next((val(c) for c in claims(e, 'P576')), None),
+                  'heritage': [{'label': label(names, val(c)), 'from': qual(c, 'P580')} for c in claims(e, 'P1435')],
+                  'located_in': [label(names, x) for x in map(val, claims(e, 'P131'))],
+                  'picture_for_reference_only': commons_image(img) if img else None}
+        sl = e.get('sitelinks', {})
+        en = article('en', sl.get('enwiki', {}).get('title')); af = article('af', sl.get('afwiki', {}).get('title'))
+        for a in (en, af):
+            if a: a.pop('full', None)
+        tx = poi_text.get(ident) or {}
+        item.update(name=p['name'], name_af=p.get('name_af'), type=p['type'], loc={'lng': p['lng'], 'lat': p['lat']},
+                    atlas={'card_text': tx.get('extract'), 'saho': saho.get(ident) or p.get('url')}, wikidata=wd, wikipedia={'en': en, 'af': af})
+        out.append(item); print(' ', k, p['name'], '✓' if wd else '(no Wikidata)')
+    return out
+
+
 def build(batch, ctx):
     items = batch['items']
     print(batch['id'], len(items), 'items')
-    body = place_packets(items, ctx) if batch['kind'] == 'places' else person_packets(items, ctx)
-    if items and not any(x.get('wikidata') for x in body):
+    body = place_packets(items, ctx) if batch['kind'] == 'places' else model_packets(items, ctx) if batch['kind'] == 'models' else person_packets(items, ctx)
+    if items and not any(x.get('wikidata') or (batch['kind'] == 'models' and x.get('atlas')) for x in body):
         sys.exit(f"{batch['id']}: Wikidata returned nothing for any item; not writing an empty fact sheet")
     OUT.mkdir(parents=True, exist_ok=True)
     doc = {'batch': batch['id'], 'kind': batch['kind'], 'made': time.strftime('%Y-%m-%d'),
-           'read_first': 'docs/chatgpt-playbook.md and docs/place-story-format.md. Wikipedia text is research notes (CC BY-SA): write original text; never copy.',
+           'read_first': ('docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.' if batch['kind'] == 'models' else
+                          'docs/chatgpt-playbook.md and docs/place-story-format.md. Wikipedia text is research notes (CC BY-SA): write original text; never copy.'),
            'items': body}
     (OUT / f"{batch['id']}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
