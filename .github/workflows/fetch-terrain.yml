@@ -17,7 +17,7 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Download Terrarium tiles (zoom 8)
         run: Z=8 python3 scripts/fetch-terrain-raw.py
       - name: Commit to the terrain-raw branch

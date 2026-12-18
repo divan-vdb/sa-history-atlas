@@ -32,7 +32,7 @@ jobs:
     env:
       SAHO_MAX_SECONDS: "5400"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 scripts/fetch-saho.py timeline
       - name: Push saho-raw-timeline
         if: always()
@@ -44,7 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: timeout 45m python3 scripts/fetch-saho.py archives
       - name: Push saho-raw-archives
         if: always()
@@ -58,7 +58,7 @@ jobs:
     env:
       SAHO_MAX_SECONDS: "12600"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 scripts/fetch-saho.py places
       - name: Push saho-raw-places
         if: always()
@@ -72,7 +72,7 @@ jobs:
     env:
       SAHO_MAX_SECONDS: "19800"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python3 scripts/fetch-saho.py people
       - name: Push saho-raw-people
         if: always()
