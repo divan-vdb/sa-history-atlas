@@ -7,52 +7,217 @@
   {
    "key": "poi:light-deal-light",
    "spec_id": "light-deal-light",
-   "error": "not found in the atlas"
+   "name": "Deal Light Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 25.61444,
+    "lat": -33.91556
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-deal-light",
+     "title": "Deal Light",
+     "place": "Papenkuils River, Gqeberha",
+     "lat": -33.91556,
+     "lng": 25.61444,
+     "first_light": 1973
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-the-hill-donkin-reserve",
    "spec_id": "light-the-hill-donkin-reserve",
-   "error": "not found in the atlas"
+   "name": "The Hill (Donkin Reserve) Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 25.62049,
+    "lat": -33.96239
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-the-hill-donkin-reserve",
+     "title": "The Hill (Donkin Reserve)",
+     "place": "Donkin Reserve, Port Elizabeth / Gqeberha",
+     "lat": -33.96239,
+     "lng": 25.62049,
+     "first_light": 1861,
+     "end": 1973,
+     "ref": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=8832",
+     "note": "Deal Light took over the following day.",
+     "note_af": "Deal Light het die volgende dag oorgeneem."
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-south-sand-bluff",
    "spec_id": "light-south-sand-bluff",
-   "error": "not found in the atlas"
+   "name": "South Sand Bluff Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 29.9614194,
+    "lat": -31.32725
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-south-sand-bluff",
+     "title": "South Sand Bluff",
+     "place": "Msikaba, Wild Coast",
+     "lat": -31.32725,
+     "lng": 29.9614194,
+     "first_light": 1931
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-groenriviermond",
    "spec_id": "light-groenriviermond",
-   "error": "not found in the atlas"
+   "name": "Groenriviermond Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 17.58028,
+    "lat": -30.86472
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-groenriviermond",
+     "title": "Groenriviermond",
+     "place": "Namaqua National Park",
+     "lat": -30.86472,
+     "lng": 17.58028,
+     "first_light": 1988
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-port-nolloth",
    "spec_id": "light-port-nolloth",
-   "error": "not found in the atlas"
+   "name": "Port Nolloth Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 16.8690222,
+    "lat": -29.2495444
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-port-nolloth",
+     "title": "Port Nolloth",
+     "place": "Port Nolloth",
+     "lat": -29.2495444,
+     "lng": 16.8690222,
+     "first_light": 1909
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-cape-vidal",
    "spec_id": "light-cape-vidal",
-   "error": "not found in the atlas"
+   "name": "Cape Vidal Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 32.5529917,
+    "lat": -28.1477722
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-cape-vidal",
+     "title": "Cape Vidal",
+     "place": "Cape Vidal",
+     "lat": -28.1477722,
+     "lng": 32.5529917,
+     "first_light": 1985
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-cooper-light",
    "spec_id": "light-cooper-light",
-   "error": "not found in the atlas"
+   "name": "Cooper Light Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 31.00417,
+    "lat": -29.93472
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-cooper-light",
+     "title": "Cooper Light",
+     "place": "Brighton Beach, Durban",
+     "lat": -29.93472,
+     "lng": 31.00417,
+     "first_light": 1953
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-jesser-point",
    "spec_id": "light-jesser-point",
-   "error": "not found in the atlas"
+   "name": "Jesser Point Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 32.5613361,
+    "lat": -27.5448194
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-jesser-point",
+     "title": "Jesser Point",
+     "place": "Sodwana Bay",
+     "lat": -27.5448194,
+     "lng": 32.5613361,
+     "first_light": 1986
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-cape-seal",
    "spec_id": "light-cape-seal",
-   "error": "not found in the atlas"
+   "name": "Cape Seal Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 23.4063417,
+    "lat": -34.107667
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-cape-seal",
+     "title": "Cape Seal",
+     "place": "Robberg, Plettenberg Bay",
+     "lat": -34.107667,
+     "lng": 23.4063417,
+     "first_light": 1950
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:light-simon-s-town-dockyard",
    "spec_id": "light-simon-s-town-dockyard",
-   "error": "not found in the atlas"
+   "name": "Simon’s Town Dockyard Lighthouse",
+   "type": "lighthouse",
+   "loc": {
+    "lng": 18.44069,
+    "lat": -34.18727
+   },
+   "atlas": {
+    "lighthouse": {
+     "id": "light-simon-s-town-dockyard",
+     "title": "Simon’s Town Dockyard",
+     "place": "Simon’s Town, False Bay",
+     "lat": -34.18727,
+     "lng": 18.44069,
+     "first_light": 1910,
+     "ref": "https://chanceht.org/lighthouse/simons-town-simonss-bay-dockyard/"
+    },
+    "note": "From data/lighthouses.json: first_light is the year the light was first shown."
+   }
   },
   {
    "key": "poi:Q11145519",
