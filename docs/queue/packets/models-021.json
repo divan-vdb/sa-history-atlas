@@ -1,0 +1,485 @@
+{
+ "batch": "models-021",
+ "kind": "models",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/model-specs.md. Pictures are reference links only: never copy, trace or show them.",
+ "items": [
+  {
+   "key": "poi:Q1130112",
+   "spec_id": "Q1130112",
+   "name": "Cradle of Humankind",
+   "name_af": "Wieg van die Mensdom",
+   "type": "heritage",
+   "loc": {
+    "lng": 27.66244,
+    "lat": -25.96723
+   },
+   "atlas": {
+    "card_text": "The Cradle of Humankind is a paleoanthropological site that is located about 50 km (31 mi) northwest of Johannesburg, South Africa, in the Gauteng province. Declared a World Heritage Site by UNESCO in 1999, the site is home to the largest known concentration of human ancestral remains anywhere in the world. The site currently occupies 47,000 hectares and contains a complex system of limestone caves. The registered name of the site in the list of World Heritage Sites is Fossil Hominid Sites of South Africa.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1130112",
+    "url": "https://www.wikidata.org/wiki/Q1130112",
+    "labels": {
+     "en": "Cradle of Humankind",
+     "af": "Wieg van die Mensdom"
+    },
+    "description": "paleoanthropological site near Johannesburg, South Africa",
+    "instance_of": [
+     "cultural heritage",
+     "group"
+    ],
+    "coordinates": {
+     "lat": -25.967231,
+     "lng": 27.66244
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "World Heritage Site",
+      "from": "1999"
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "SterkfonteinCave.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/SterkfonteinCave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:SterkfonteinCave.jpg",
+     "credit": "english Wikipedia user",
+     "licence": "CC BY-SA 3.0",
+     "date": "Photo taken in 2005 (or earlier)",
+     "description": "A photograph of archaeologists at Sterkfontein cave, where Mrs Ples was found. Gauteng, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cradle of Humankind",
+     "url": "https://en.wikipedia.org/wiki/Cradle_of_Humankind",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cradle of Humankind is a paleoanthropological site that is located about 50 km (31 mi) northwest of Johannesburg, South Africa, in the Gauteng province. Declared a World Heritage Site by UNESCO in 1999, the site is home to the largest known concentration of human ancestral remains anywhere in the world. The site currently occupies 47,000 hectares (120,000 acres) and contains a complex system of limestone caves. The registered name of the site in the list of World Heritage Sites is Fossil Hominid Sites of South Africa.\nAccording to the South African Journal of Science, Bolt's Farm is the place where the earliest primates were discovered. Bolt's Farm was heavily mined for speleothem (calcium carbonate from stalagmites, stalactites, and flowstones) in the terminal nineteenth and early twentieth centuries.\nThe Sterkfontein Caves were the site of the discovery of a 2.3-million-year-old fossil Australopithecus africanus (nicknamed \"Mrs. Ples\"), found in 1947 by Robert Broom and John T. Robinson. The find helped corroborate the 1924 discovery by Raymond Dart of the juvenile Australopithecus africanus skull known as the \"Taung Child\" at Taung in the North West Province of South Africa, where excavations still continue.\nNearby, but not in the site, the Rising Star Cave system contains the Dinaledi Chamber (chamber of stars), in which were discovered fifteen fossil skeletons of an extinct species of hominin, provisionally named Homo naledi.\nSterkfontein alone has produced more than",
+     "sections": {
+      "Etymology": "The name Cradle of Humankind reflects the fact that the site has produced a substantially large number of hominin fossils, some of the oldest yet found, dating as far back as 3.5 million years ago.",
+      "History of discoveries": "In 1935, Robert Broom found the first human fossils at Sterkfontein and began work at this site. In 1938, a young schoolboy, Gert Terrblanche, brought Raymond Dart fragments of a skull from nearby Kromdraai that later were identified as Paranthropus robustus. Also in 1938, a single human tooth was found at the Cooper's Cave site between Kromdraai and Sterkfontein. \nIn 1948, the Camp-Peabody Expedition from the United States worked at Bolts Farm and Gladysvale looking for fossil hominids, but failed to find any. Later in 1948, Robert Broom identified the first hominid remains from Swartkrans cave. \nIn 1954, C. K. Brain began working at sites in the Cradle, including Cooper's Cave. He then initiated his three-decade work at Swartkrans cave, which resulted in the recovery of the second-largest sample of hominid remains from the Cradle. The oldest controlled use of fire by Homo erectus also was discovered at Swartkrans and dated to more than 1 million years ago.\nIn 1966, Phillip Tobias began his excavations of Sterkfontein that are still continuing and are the longest continuously running fossil excavations in the world. \nIn 1991, Lee Berger of the University of the Witwatersrand discovered the first hominid specimens from the Gladysvale site, making it the first new early hominid site to be discovered in South Africa in 48 years. In 1994, Andre Keyser discovered fossil hominids at the site of Drimolen. In 1997, Kevin Kuykendall and Colin Menter of the University of the Witwatersrand found two fossil hominid teeth at the site of Gondolin. Also in 1997, the near-complete Australopithecus skeleton of \"Little Foot\", then dated to approximately 3.3 million years ago (more recent dating suggests it is closer to 2.5 million years ago), was discovered by Ron Clarke. \nIn 2001, Steve Churchill of Duke University and Lee Berger found early modern human remains at Plovers Lake. Also in 2001, the first hominid fossils and stone tools were discovered in-situ at Cooper's Cave. In 2008, Lee Berger discovered the partial remains of two hominids (Australopithecus sediba) who lived between 1.78 and 1.95 million years ago in the Malapa Fossil Site.\nIn October 2013, Berger commissioned geologist Pedro Boshoff to investigate cave systems in the Cradle of Humankind for the express purpose of discovering more fossil hominin sites. Cavers Rick Hunter and Steven Tucker discovered hominid fossils in a previously unexplored area of the Rising Star-Westminster Cave System that is assigned site designation UW-101. In November 2013, Berger led a joint expedition of the University of the Witwatersrand and National Geographic Society to the Rising Star Cave System near Swartkrans. In just three weeks of excavation, the six-woman international team of advance speleological scientists (K. Lindsay Eaves, Marina Elliott, Elen Feuerriegel, Alia Gurtov, Hannah Morris, and Becca Peixotto), chosen for their paleoanthropological and caving skills, as well as their small size, recovered more"
+     }
+    },
+    "af": {
+     "title": "Wieg van die Mensdom",
+     "url": "https://af.wikipedia.org/wiki/Wieg_van_die_Mensdom",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Wieg van die Mensdom is 'n wêrelderfenisgebied aan die Wes-Rand, Gauteng, in Suid-Afrika. Die area is net noordwes van Krugersdorp langs die N14 nasionale pad. Dit bestaan uit die Sterkfonteingrotte, Swartkrans, Kromdraai en die omliggende dele. Dit is een van die plekke waar die heel oudste hominied- of aapmensfossiele ter wêreld gevind is. Ander fossiele van uitgestorwe dier- en plantspesies is ook al hier gevind. Die fossiele is vasgevang in dolomietrotse wat na raming tot 2,5 miljoen jaar oud is. Daar is elders in Afrika ook soortgelyke vondste, maar nêrens is daar so baie fossiele soos by Die Wieg van die Mensdom nie.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1353565",
+   "spec_id": "Q1353565",
+   "name": "Richtersveld",
+   "name_af": null,
+   "type": "heritage",
+   "loc": {
+    "lng": 17.20389,
+    "lat": -28.6
+   },
+   "atlas": {
+    "card_text": "The Richtersveld is a desert landscape characterised by rugged kloofs and high mountains, situated in the north-western corner of South Africa’s Northern Cape province. It is full of changing scenery from flat, sandy, coastal plains, to craggy sharp mountains of volcanic rock and the lushness of the Orange River, which forms the border with neighboring Namibia. The area ranges in altitude from sea level, to 1,377 m (4,518 ft) at Cornellberg. Located in the north-western side of the Northern Cape province in South Africa, the Richtersveld is regarded as the only arid biodiversity hotspot on earth and the majority of the area is inscribed on UNESCO's World Heritage List due to its cultural values.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1353565",
+    "url": "https://www.wikidata.org/wiki/Q1353565",
+    "labels": {
+     "af": "Richtersveld",
+     "en": "Richtersveld"
+    },
+    "description": "desert in South Africa",
+    "instance_of": [
+     "cultural landscape"
+    ],
+    "coordinates": {
+     "lat": -28.6,
+     "lng": 17.203888888889
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "World Heritage Site",
+      "from": "2007-01-01"
+     }
+    ],
+    "located_in": [
+     "Northern Cape"
+    ],
+    "picture_for_reference_only": {
+     "file": "Tylecodon paniculatus-PICT2534.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tylecodon_paniculatus-PICT2534.jpg/960px-Tylecodon_paniculatus-PICT2534.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tylecodon_paniculatus-PICT2534.jpg",
+     "credit": "Winfried Bruenken (Amrum)",
+     "licence": "CC BY-SA 2.5",
+     "date": "2005-09-28",
+     "description": "Butter tree, (Tylecodon paniculatus (L.f.) Tölken); Crassulaceae; Richtersveld National park, Northern Cape, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Richtersveld",
+     "url": "https://en.wikipedia.org/wiki/Richtersveld",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Richtersveld is a desert landscape characterised by rugged kloofs and high mountains, situated in the north-western corner of South Africa’s Northern Cape province. It is full of changing scenery from flat, sandy, coastal plains, to craggy sharp mountains of volcanic rock and the lushness of the Orange River, which forms the border with neighboring Namibia. The area ranges in altitude from sea level, to 1,377 m (4,518 ft) at Cornellberg. Located in the north-western side of the Northern Cape province in South Africa, the  Richtersveld is regarded as the only arid biodiversity hotspot on earth and the majority of the area is inscribed on UNESCO's World Heritage List due to its cultural values.\nThe Nama people of Richtersveld claimed title to their traditional land and set aside this conservancy for future research and tourism.  The northern part of the area was proclaimed in 1991 after 18 years of negotiations between the National Parks Board and the local Nama people who continue to live and graze their livestock in the area. It has an area of 1,624.45 square kilometres (627.20 sq mi). This is a space for Nama people who live what is known as a transhumant lifestyle – where they migrate seasonally with their livestock and make use of a fragile succulent ecosystem. The community conservancy is bordered to the north by the Richtersveld National Park (managed by the Richtersveld community and the South African National Parks) the Nababiep Provincial Nature Reserve and design",
+     "sections": {}
+    },
+    "af": {
+     "title": "Richtersveld",
+     "url": "https://af.wikipedia.org/wiki/Richtersveld",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die noordelikste deel van Namakwaland staan bekend as die Richtersveld. Hierdie afgesonderde gebied het bekend geraak weens sy ryk mineraalbronne. Later jare is dit deur die meer avontuurlustige toeriste ontdek. Op natuurkundige sowel as kulturele gebied is die Richtersveld uniek.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q310719",
+   "spec_id": "Q310719",
+   "name": "ISimangaliso Wetland Park",
+   "name_af": "ISimangaliso-vleilandpark",
+   "type": "heritage",
+   "loc": {
+    "lng": 32.5,
+    "lat": -28
+   },
+   "atlas": {
+    "card_text": "iSimangaliso Wetland Park is situated on the east coast of KwaZulu-Natal, South Africa, about 235 km (146 mi) north of Durban by road. It is South Africa's third-largest protected area, spanning 280 km (170 mi) of coastline, from the Mozambican border in the north to Mapelane south of the Lake St. Lucia estuary, and made up of around 3,280 km2 (1,270 sq mi) of natural ecosystems, managed by the iSimangaliso Authority.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q310719",
+    "url": "https://www.wikidata.org/wiki/Q310719",
+    "labels": {
+     "en": "iSimangaliso Wetland Park",
+     "af": "ISimangaliso-vleilandpark"
+    },
+    "description": "protected wetland area in KwaZulu-Natal, South Africa",
+    "instance_of": [
+     "protected area"
+    ],
+    "coordinates": {
+     "lat": -28,
+     "lng": 32.5
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "18",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "2000-11",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "World Heritage Site",
+      "from": "1999-01-01"
+     }
+    ],
+    "located_in": [
+     "KwaZulu-Natal"
+    ],
+    "picture_for_reference_only": {
+     "file": "Greater St. Lucia.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Greater_St._Lucia.jpg/960px-Greater_St._Lucia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Greater_St._Lucia.jpg",
+     "credit": "Rialfver at Dutch Wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "date": "2008-10-11",
+     "description": "Greater St. Lucia"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "ISimangaliso Wetland Park",
+     "url": "https://en.wikipedia.org/wiki/ISimangaliso_Wetland_Park",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "iSimangaliso Wetland Park is situated on the east coast of KwaZulu-Natal, South Africa, about 235 km (146 mi) north of Durban by road. It is South Africa's third-largest protected area, spanning 280 km (170 mi) of coastline, from the Mozambican border in the north to Mapelane south of the Lake St. Lucia estuary, and made up of around 3,280 km2 (1,270 sq mi) of natural ecosystems, managed by the iSimangaliso Authority.\nThe park was previously known as the Greater St. Lucia Wetland Park, but was renamed on 1 November 2007. The word isimangaliso means \"a miracle\" or \"something wondrous\" in Zulu. The name came as a result of Shaka's subject having been sent to the land of the Tsonga. When he came back he described the beauty that he saw as a miracle.\nThe park includes:\n\nLake St. Lucia\nSt. Lucia Game Reserve\nFalse Bay Park\nKosi Bay\nLake Eteza Nature Reserve\nLake Sibhayi\nSt. Lucia Marine Reserve\nSt. Lucia Marine Sanctuary\nSodwana Bay National Park\nMapelane Nature Reserve\nMaputaland Marine Protected Area\nCape Vidal\nOzabeni\nMfabeni\nTewate Wilderness Area\nMkuze Game Reserve",
+     "sections": {
+      "History": "Until 1895, the bay had been a home of the Tsonga people and their Tsonga fish kraal. This is the original and the natural home of the Tsonga people who lived here for more than 1000 years. Records from early Portuguese sailors correctly point out this area as well as areas further south to be occupied by the Tsonga people. The area was also known as Tembeland or Thongaland but the name fell into disuse around the early 1900s. The area was ruled by a Tsonga branch of the Vahlanganu (Tembe). The Swiss missionary, Reverend Henri-Alexandre Junod (known as HA Junod), conducted a scientific and ethnographic study of the Tsonga people during the early 1890s and produced a detailed map, showing the occupation of the bay by the Tsonga Tembe people. Junod showed in his map that the area was known as Tembeland and that the Tembe capital city was located in the St Lucia bay, and that by 1906, the Tsonga people occupied the land from St Lucia to Valdezia in the Spelenkon district of the Transvaal province, known today as Limpopo Province. St Lucia bay and Maputo Bay are one land and they belong to the Tsonga people, Tsonga villages were built from St Lucia bay until Maputo and they were not separated by any natural division. Around St Lucia, the ruling chief was the Tembe Royal Family, while around Maputo, the ruling class was the Maputo royal family, who are all of the Vahlanganu branch of the Tsonga people. In and around Maputo and St Lucia bay (Tembeland), the language spoken is Ronga, which according to the Swiss Missionary, Rev HA Junod, is not an independent language but a dialect of Xitsonga due to its similarity to it.\n\nSt. Lucia was first named in 1554 Rio dos Medos do Ouro (alternatively Rio dos Médãos do Ouro — River of the Gold Dunes) by the survivors of the Portuguese ship Saint Benedict. At this stage, only the Tugela River mouth was known as St. Lucia. Later, in 1575, the Tugela River was named Tugela. On 13 December 1575, the day of the feast of Saint Lucy, Manuel Peresterello renamed the mouth area to Santa Lucia.\n\nIn 1822, St. Lucia was proclaimed by the British as a township.\nIn 1895, St. Lucia Game Reserve, 30 km (19 mi) north of the town was proclaimed.\nIn 1971, St. Lucia Lake and the turtle beaches and coral reefs of Maputaland have been listed by the Convention on Wetlands of International Importance (Ramsar Convention).\nIn December 1999, the park was declared a UNESCO World Heritage Site at an unveiling ceremony, where Nelson Mandela was the guest of honour. In 2025, the area under the heritage designation was expanded to include the Maputo National Park in neighbouring Mozambique."
+     }
+    },
+    "af": {
+     "title": "ISimangaliso-vleilandpark",
+     "url": "https://af.wikipedia.org/wiki/ISimangaliso-vleilandpark",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die iSimangaliso-vleilandpark is geleë in KwaZulu-Natal aan die ooskus van Suid-Afrika. Die park strek vir 220 km vanaf Maphelane, naby St. Lucia, KwaZulu-Natal, tot by die Mosambiekse grens naby Kosibaai. Die park bestaan ​​uit 13 afsonderlike maar aangrensende bewaringsgebiede met 'n totale oppervlak van 240 000 ha, waarvan 84 000 ha mariene bewaringsgebiede is.\nDie iSimangaliso-vleilandpark was voorheen bekend as die Groter St. Lucia-vleilandpark en is in 1999 deur die Verenigde Nasies se Opvoedkundige, Wetenskaplike en Kulturele Organisasie (Unesco) tot wêrelderfenisgebied verklaar.\nDie aangrensende bewaringsgebiede is:\n\nSt. Luciameer\nSt. Lucia wildreservaat\nValsbaaipark\nKosibaai\nEtrzameer natuurreservaat\nSibayameer\nSt. Lucia marienereservaat\nSt. Lucia mariene-toevlugsoord\nSodwanabaai Nasionale Park\nMapelane natuurreservaat\nMaputaland marienereservaat\nKaap Vidal\nOzabeni\nMfabeni\nTewate wildernisarea\nMkhuze-wildreservaat",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1974274",
+   "spec_id": "Q1974274",
+   "name": "Cape Floristic Region",
+   "name_af": "Kaapse floraryk",
+   "type": "heritage",
+   "loc": {
+    "lng": 18.375,
+    "lat": -34.16667
+   },
+   "atlas": {
+    "card_text": "The Cape Floral Region is a floristic region located near the southern tip of South Africa. It is the only floristic region of the Cape Floristic Kingdom, and includes only one floristic province, known as the Cape Floristic Province.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1974274",
+    "url": "https://www.wikidata.org/wiki/Q1974274",
+    "labels": {
+     "en": "Cape Floristic Region",
+     "af": "Kaapse floraryk"
+    },
+    "description": "one of the Earth's six floristic kingdoms",
+    "instance_of": [
+     "floristic kingdom",
+     "heritage site"
+    ],
+    "coordinates": {
+     "lat": -34.166667,
+     "lng": 18.375
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "World Heritage Site",
+      "from": "2004-01-01"
+     }
+    ],
+    "located_in": [],
+    "picture_for_reference_only": {
+     "file": "Floraregio van de Kaap.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Floraregio_van_de_Kaap.jpg/960px-Floraregio_van_de_Kaap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Floraregio_van_de_Kaap.jpg",
+     "credit": "Rialfver at nl.wikipedia",
+     "licence": "CC BY-SA 3.0",
+     "date": "2009-10-02",
+     "description": "Floraregio van de Kaap"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Cape Floristic Region",
+     "url": "https://en.wikipedia.org/wiki/Cape_Floristic_Region",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "The Cape Floral Region is a floristic region located near the southern tip of South Africa. It is the only floristic region of the Cape Floristic Kingdom, and includes only one floristic province, known as the Cape Floristic Province.\nThe Cape Floristic Region, the smallest of the six recognized floral kingdoms of the world, is an area of high diversity and endemism, and is home to over 9,000 vascular plant species, of which 69 percent are endemic.\nMuch of this diversity is associated with the fynbos biome, a Mediterranean-type, fire-prone shrubland. The economical worth of fynbos biodiversity, based on harvests of fynbos products (e.g. wildflowers) and eco-tourism, is estimated to be in the region of R77 million (~US$5 million) a year.",
+     "sections": {}
+    },
+    "af": {
+     "title": "Kaapse floraryk",
+     "url": "https://af.wikipedia.org/wiki/Kaapse_floraryk",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Die Kaapse floraryk, ook Capensis genoem, is een van die ses Floraryke op aarde. Dit omvat die uiterste, suidwestelikste punt van Afrika (Suid-Afrika) en is deur 'n woestyngordel (uit die Karoo en Namibië) van die res van Afrika geskei. Dit is die kleinste van die floraryke, maar in verhouding met die oppervlakte is dit die mees soortryke floraryk. Dit trek elke jaar ontelbare botanici en plantevriende uit die hele wêreld aan. Die Kaapse floraryk is in 2004 as een van Unesco se wêrelderfenisgebiede gelys en in 2015 is die inskripsie uitgebrei.\nHoofsaaklik is vir die Kaapflora die buitengewoonlike endemierykdom te benadruk, wat heet, dat daar hier baie plante van 'n geslag of familie aanwesig is, wat alleen in die begrenste gebied aangetref word. Verder is daar ooreenkomste met die floraryke van Antarktika en Australië, Antarctis en Australis, vasstelbaar (hierdie gebiede wat vandag ver van mekaar af lê, het aan die einde van die Jura saam die kontinent Gondwanaland gevorm).",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q1476862",
+   "spec_id": "Q1476862",
+   "name": "Sterkfontein",
+   "name_af": null,
+   "type": "archaeology",
+   "loc": {
+    "lng": 27.73456,
+    "lat": -26.01604
+   },
+   "atlas": {
+    "card_text": "Sterkfontein is a set of limestone caves of special interest in paleoanthropology located in Gauteng province, about 40 kilometres (25 mi) northwest of Johannesburg, South Africa, in the Muldersdrift area close to the town of Krugersdorp. The archaeological sites of Swartkrans and Kromdraai are in the same area. Sterkfontein is a South African National Heritage Site and was also declared a World Heritage Site in 2000. The area in which it is situated is known as the Cradle of Humankind. The Sterkfontein Caves are also home to numerous wild African species including Belonogaster petiolata, a wasp species of which there is a large nesting presence.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q1476862",
+    "url": "https://www.wikidata.org/wiki/Q1476862",
+    "labels": {
+     "en": "Sterkfontein",
+     "af": "Sterkfontein"
+    },
+    "description": "archaeological site in South Africa",
+    "instance_of": [
+     "protected area",
+     "archaeological site",
+     "paleontological site",
+     "cave"
+    ],
+    "coordinates": {
+     "lat": -26.01604,
+     "lng": 27.73456
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [
+     {
+      "amount": "1481",
+      "unit": "Q11573"
+     }
+    ],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": null,
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [
+     {
+      "label": "national heritage site of South Africa",
+      "from": "2004"
+     }
+    ],
+    "located_in": [
+     "Gauteng"
+    ],
+    "picture_for_reference_only": {
+     "file": "SterkfonteinCave.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/SterkfonteinCave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:SterkfonteinCave.jpg",
+     "credit": "english Wikipedia user",
+     "licence": "CC BY-SA 3.0",
+     "date": "Photo taken in 2005 (or earlier)",
+     "description": "A photograph of archaeologists at Sterkfontein cave, where Mrs Ples was found. Gauteng, South Africa"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sterkfontein",
+     "url": "https://en.wikipedia.org/wiki/Sterkfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sterkfontein (Afrikaans for Strong Spring) is a set of limestone caves of special interest in paleoanthropology located in Gauteng province, about 40 kilometres (25 mi) northwest of Johannesburg, South Africa, in the Muldersdrift area close to the town of Krugersdorp. The archaeological sites of Swartkrans and Kromdraai are in the same area. Sterkfontein is a South African National Heritage Site and was also declared a World Heritage Site in 2000. The area in which it is situated is known as the Cradle of Humankind. The Sterkfontein Caves are also home to numerous wild African species including Belonogaster petiolata, a wasp species of which there is a large nesting presence.\nNumerous early hominin remains have been found at the site over the last few decades. These have been attributed to Australopithecus, early Homo and Paranthropus.\nIn 2024 the cave was closed to visitors by its owner due to flooding. The caves reopened to the public on 15 April 2025.",
+     "sections": {
+      "History of investigations": "Modern excavation of the caves began in the late 1890s by limestone miners who noticed the fossils and brought them to the attention of scientists.\nIn 1936, students of Professor Raymond Dart and Dr. Robert Broom from the University of the Witwatersrand began concerted excavations. The caves yielded the first adult Australopithecine, substantially strengthening Dart's claim that the skull known as the Taung Child (an Australopithecus africanus) was a human ancestor. There was a pause in excavation during World War II, but after the war Dr. Robert Broom continued excavations. In 1947, he found a nearly complete skull of an adult female (STS 5) A. africanus (or possibly that of an adolescent male). Broom initially named the skull Plesianthropus transvaalensis (near-man from Transvaal), but it became better known by its nickname, Mrs. Ples. Mrs. Ples is now defined as a member of A. africanus.\nIn 1984,  Peter Verhulsel, who was a member of a cave diving expedition researching one of the caves, was lost and ultimately starved to death after three weeks in the cave as rescue groups could not find him.\nIn 1997, a nearly complete skeleton of a second species of Australopithecus (StW 573) was found in the caves by Ronald J. Clarke; extraction of the remains from the surrounding breccia is ongoing. The skeleton was named Little Foot, since the first parts found (in 1995, in storage) were the bones of a foot. Excavations continue to this day, and finds now total some 500 hominids, making Sterkfontein one of the richest sites in the world for early hominids. The Palaeo-Anthropology Scientific Trust (PAST), a non-profit trust fund established in 1993, sponsors over 90% of the research undertaken at Sterkfontein and was instrumental in its nomination as a World Heritage Site."
+     }
+    },
+    "af": {
+     "title": "Sterkfontein",
+     "url": "https://af.wikipedia.org/wiki/Sterkfontein",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sterkfontein is 'n stel kalksteengrotte in die dolomietheuwels naby Krugersdorp, noordwes van Johannesburg, Gauteng (Suid-Afrika) wat veral vir paleontoloë en antropoloë van interessantheid is, aangesien dit die eerste plek is waar bewyse van 'n volwasse Australopithecus africanus gevind is. Die argeologiese plekke Swartkrans en Kromdraai (en die Wondergrot in Kromdraai) is ook in hierdie area geleë. Menslike oorskot is oor die afgelope paar dekades in hierdie streek gevind. In 1999 is Sterkfontein as 'n wêrelderfenisgebied verklaar en die area waarin dit geleë is, is die Wieg van die Mensdom gedoop.",
+     "sections": {}
+    }
+   }
+  },
+  {
+   "key": "poi:Q985798",
+   "spec_id": "Q985798",
+   "name": "Sun City (South Africa)",
+   "name_af": "Sun City, Noordwes",
+   "type": "historic-house",
+   "loc": {
+    "lng": 27.09083,
+    "lat": -25.34028
+   },
+   "atlas": {
+    "card_text": "Sun City is a luxury resort and casino, situated in the North West Province of South Africa. It is located between the Elands River and the Pilanesberg, built on the land of Bakubung Village about 140 km northwest of Johannesburg, near the city of Rustenburg. The complex borders the Pilanesberg National Park. It is made up of a number of themed sub-resorts with hotels on each, including the original Sun City Resort, The Cabanas, The Cascades and the Lost City.",
+    "saho": null
+   },
+   "wikidata": {
+    "qid": "Q985798",
+    "url": "https://www.wikidata.org/wiki/Q985798",
+    "labels": {
+     "en": "Sun City",
+     "af": "Sun City"
+    },
+    "description": "town in the North West Province of South Africa",
+    "instance_of": [
+     "resort"
+    ],
+    "coordinates": {
+     "lat": -25.340277777778,
+     "lng": 27.090833333333
+    },
+    "height": [],
+    "width": [],
+    "length": [],
+    "elevation": [],
+    "material": [],
+    "architectural_style": [],
+    "creator": [],
+    "architect": [],
+    "commemorates": [],
+    "inception": "1979-01-01",
+    "opened": null,
+    "removed_or_demolished": null,
+    "heritage": [],
+    "located_in": [
+     "Moses Kotane Local Municipality"
+    ],
+    "picture_for_reference_only": {
+     "file": "Suncity (Südafrika).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Suncity_%28S%C3%BCdafrika%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Suncity_(S%C3%BCdafrika).jpg",
+     "credit": "Ger1axg",
+     "licence": "CC BY-SA 3.0",
+     "date": "4 July 2004 (original upload date)",
+     "description": "Suncity (Südafrika)"
+    }
+   },
+   "wikipedia": {
+    "en": {
+     "title": "Sun City (South Africa)",
+     "url": "https://en.wikipedia.org/wiki/Sun_City_%28South_Africa%29",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sun City is a luxury resort and casino, situated in the North West Province of South Africa. It is located between the Elands River and the Pilanesberg, built on the land of Bakubung Village (known as Ledig) about 140 km (90 miles) northwest of Johannesburg, near the city of Rustenburg. The complex borders the Pilanesberg National Park. It is made up of a number of themed sub-resorts with hotels on each, including the original Sun City Resort, The Cabanas, The Cascades and the Lost City (The Palace).",
+     "sections": {}
+    },
+    "af": {
+     "title": "Sun City, Noordwes",
+     "url": "https://af.wikipedia.org/wiki/Sun_City%2C_Noordwes",
+     "licence": "CC BY-SA 4.0 (research notes only; do not copy)",
+     "lead": "Sun City is 'n luukse kasino en vermaaklikheidskompleks in die Noordwesprovinsie van Suid-Afrika. Dit is twee ure se ry vanaf Johannesburg en 'n entjie buite die stad Rustenburg geleë. Die kompleks grens aan die Pilanesbergwildreservaat. Verskeie konserte en geleenthede, soos die Huisgenoot-Skouspel, Mejuffrou Suid-Afrika en Nedbank Gholfuitdaagtoernooi, word gereeld hier aangebied.",
+     "sections": {
+      "Geskiedenis": "Sun City is deur die hotelmagnaat Sol Kerzner as deel van sy hotelgroep, Sun International, ontwerp. Die amptelike opening het op 7 Desember 1979 plaasgevind. Sun City is in die destydse bantoestan van Bophuthatswana geleë.\nOmdat Bophuthatswana 'n onafhanklike staat was, kon hulle vermaak en geleenthede wat in Suid-Afrika verbode was aanbied. Dobbelhuise was onder andere in Suid-Afrika verbied, vir skynbaar etiese redes. Dit, gekombineer met die gunstige ligging ten opsigte van Pretoria en Johannesburg, het verseker dat Sun City gou 'n gewilde vakansiebestemming geword het. Baie bekendes het al daar oorgebly, waaronder: Frank Sinatra, Queen, Boney M., Elaine Paige en Black Sabbath.\nVerskeie belangrike bokstoernooie is in die jare 70's en 80's by Sun City aangebied. In 1994, 2000 en 2010 is die Wêreld Sterkman-kompetisie hier gehou."
+     }
+    }
+   }
+  }
+ ]
+}
