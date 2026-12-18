@@ -1,0 +1,107 @@
+# Working on the atlas with ChatGPT: the playbook
+
+*For the owner, 18 Dec 2026. Use it so that ChatGPT and Claude never repeat each other's work, and everything ChatGPT adds passes the atlas's checks.*
+
+## Who does what
+
+| Work | Best done by | Why |
+|---|---|---|
+| Engine, map, layout, the 3D viewer, scripts, data repairs, new batches, coverage report | **Claude** | Needs to run code and the checks, and to see the site. |
+| Writing place stories, tie cards and full profiles **from a fact sheet**, one batch at a time | **ChatGPT or Claude** | Writing work. The owner assigns each batch to one of them. |
+| New 3D models | **Claude** (ChatGPT only following `docs/3d-model-standard.md`) | They must match the Paardekraal standard and be checked in the viewer. |
+| Fact-checking a batch the other one wrote | **The other AI** | A second pair of eyes; it changes nothing it hasn't checked. |
+
+## The three rules that stop repeated work
+
+1. **Everything goes through the queue.** ChatGPT only works on a batch from `docs/queue/batches.json` that the owner gave it, and marks it `in-progress` before starting.
+2. **Everything goes in the data files, never in the code.** Place stories go in `data/place-stories.json`, people in `data/people.json` and `data/appearances.json`, sources in `data/sources.json`. Never put content into `js/` files or a separate HTML page: that's what had to be undone for Durban and Slangkop.
+3. **Everything goes through a pull request.** ChatGPT pushes to a branch `batch/<id>` and opens a pull request; the data check runs there. Merge when it's green. If it's red, paste the red lines to Claude. No more failed-check emails from `main`.
+
+## Prompts to paste
+
+Replace `places-003` with the batch you're giving it. Each prompt is complete on its own; ChatGPT needs access to the GitHub repository `divan-vdb/sa-history-atlas`.
+
+### 1. Fill a batch of place stories
+
+```
+You are working on the South African History Atlas, GitHub repository divan-vdb/sa-history-atlas.
+Your batch: places-003. Do only the items in this batch.
+
+Before writing, read these files in the repository:
+- AGENTS.md (house rules), docs/chatgpt-playbook.md, docs/place-story-format.md
+- docs/queue/batches.json (find places-003) and docs/queue/packets/places-003.json (the fact sheet)
+- data/place-stories.json, lines "ps-durban" and "ps-slangkop" (the examples to match)
+
+Then:
+1. Create a branch named batch/places-003. In docs/queue/batches.json set places-003 to
+   "assigned": "chatgpt", "status": "in-progress".
+2. For each item, write one place story as ONE line in data/place-stories.json, following
+   docs/place-story-format.md exactly: match (use the qid from the item key), title,
+   hook, intro, name (how it got its name, with earlier names and their meanings),
+   at least three dated steps in periods, two or more "did you know" facts, visit, people
+   (only existing person ids) and refs on every piece of text. Aim for Silver or Gold.
+3. English and Afrikaans for every text field; natural Afrikaans; max 400 characters per
+   field per language. Write original text: never copy sentences from Wikipedia or any site.
+4. Use the fact sheet as notes. Confirm every important fact (the name, the founding date,
+   the main events) in a second, better source and cite that page: SA History Online,
+   SAHRA, a university, museum, archive or government page. Never invent a fact, date,
+   source or access date. If you cannot source an item, skip it and add a note to the batch.
+5. Pictures: only free-licence images (public domain or Creative Commons) with page, credit
+   and licence. No photographs of people.
+6. Do not edit any file in js/, css/ or any .html file. Do not change other batches.
+7. Set places-003 to "status": "done", open a pull request titled "Batch places-003: place
+   stories", and list in the description any item you skipped and why, and any fact
+   you are unsure of.
+```
+
+### 2. Fill a batch of people (tie cards)
+
+```
+You are working on the South African History Atlas, GitHub repository divan-vdb/sa-history-atlas.
+Your batch: people-002. Do only the people in this batch.
+
+Read first: AGENTS.md, docs/chatgpt-playbook.md, docs/person-card-format.md,
+docs/queue/packets/people-002.json (the fact sheet), and in data/people.json the line
+"per-francis-rhodes", in data/appearances.json the line "app-baartman-1810-cape-town".
+
+Then:
+1. Branch batch/people-002; in docs/queue/batches.json mark people-002 "assigned": "chatgpt",
+   "status": "in-progress".
+2. For each person: search data/people.json for the name, other spellings and the Wikidata id
+   first. If a card exists (even a placeholder), extend it instead of adding a second one.
+3. Confirm the tie to South Africa (born, grew up, lived, studied, fought, notable visit,
+   died, buried) in two sources, one of them Tier A. If there is no real tie, skip the person
+   and note it in the batch.
+4. Write a tie card exactly as docs/person-card-format.md says: one person line in
+   data/people.json and one appearance line per tie in data/appearances.json, English and
+   Afrikaans, max 400 characters per text field, original wording. Add each new source as one
+   line in data/sources.json, copying the shape of an existing source line.
+5. No photographs of people. portrait_link is a link to a web page, never an image file.
+6. Do not edit js/, css/ or .html files. Mark people-002 "done", open a pull request
+   "Batch people-002: tie cards", and list skipped people and any uncertain facts.
+```
+
+### 3. Check a batch the other AI did
+
+```
+Repository divan-vdb/sa-history-atlas. Check pull request "<title>" (batch <id>) against
+docs/place-story-format.md (or docs/person-card-format.md). For every story or card:
+open each cited page and confirm it supports the text; check dates, places, the Afrikaans,
+the 400-character limit and that nothing is copied from Wikipedia. Do not rewrite style.
+Comment on the pull request with a list: item, problem, the source that shows it, the fix.
+Change nothing else.
+```
+
+### 4. When the GitHub check is red
+
+Paste the red lines (they start with ✗) to Claude: "These lines failed on pull request X: …". Don't ask ChatGPT to "make the check pass": it tends to weaken the data or the rules to get there. The house rules forbid weakening validation.
+
+## What to tell Claude at the start of a session
+
+Something like: "ChatGPT is doing places-003 and people-002. Take places-004, then make new batches." Claude then works only on its own batches, merges ChatGPT's green pull requests if you ask, and updates the coverage report.
+
+## Costs
+
+- The fact sheets are built on GitHub for free. Writing from a sheet takes far fewer AI credits than researching each place.
+- Give each AI one batch per conversation. Long conversations re-read everything and cost more.
+- For writing batches, a cheaper model is fine. Keep the strongest model for checking contested facts and for building features.
