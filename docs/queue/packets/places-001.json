@@ -1,0 +1,3167 @@
+{
+ "batch": "places-001",
+ "kind": "places",
+ "made": "2026-12-18",
+ "read_first": "docs/chatgpt-playbook.md and docs/place-story-format.md. Wikipedia text is research notes (CC BY-SA): write original text; never copy.",
+ "items": [
+  {
+   "key": "town:Q3909",
+   "name": "Maseru",
+   "name_af": "Maseru",
+   "type": "town",
+   "lng": 27.48,
+   "lat": -29.31,
+   "atlas": {
+    "card_text": "Maseru is the capital and largest city of Lesotho. It is also the capital of the Maseru District. Located on the Caledon River, Maseru lies directly on the Lesotho–South Africa border. Maseru had a population of 330,760 in the 2016 census. The city was established as a police camp and assigned as the capital after the country became a British protectorate in 1869. When the country achieved independence in 1966, Maseru retained its status as capital. The name of the city is a Sesotho word meaning \"red sandstones\".",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1998-operation-boleas",
+      "kind": "event",
+      "title": "Operation Boleas",
+      "date": "1998-09",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1982-maseru-raid",
+      "kind": "battle",
+      "title": "SADF raid on Maseru",
+      "date": "1982-12-09",
+      "km": 0.9
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1982-maseru-raid",
+      "kind": "battle",
+      "title": "SADF raid on Maseru",
+      "date": "1982-12-09"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q3904",
+   "name": "Mbabane",
+   "name_af": "Mbabane",
+   "type": "town",
+   "lng": 31.13333,
+   "lat": -26.31667,
+   "atlas": {
+    "card_text": "Mbabane is the most populous city in Eswatini (previously called Swaziland), and is one of the two capitals (along with Lobamba), serving as the executive capital. It has an estimated population of 94,874 (2010). It is located on the Mbabane River and its tributary the Polinjane River in the Mdzimba Mountains. It is located in the Hhohho Region, of which it is also the capital. The average elevation of the city is 1,243 meters. It lies on the MR3 road.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q101418",
+   "name": "Lobamba",
+   "name_af": "Lobamba",
+   "type": "town",
+   "lng": 31.20641,
+   "lat": -26.44648,
+   "atlas": {
+    "card_text": "Lobamba is a town in Eswatini located in between Eswatini's two main cities, Mbabane and Manzini. It is located in the Hhohho region, with Mbabane as the nearest city and Lusushwana river as the nearest river. It is located between Ezulwini and Mahlanya and is opposite Elangeni. This town holds cultural significance in Eswatini as it features places of great significance. It serves as a legislative, traditional, spiritual, seat of government of the Parliament of Eswatini, and Ludzidzini Royal Village, the residence of Queen Ntfombi, the Queen Mother. It is about ten kilometres from King Mswati III 's palace, the Lozitha Palace. It also houses Somhlolo National Stadium.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q125434",
+   "name": "Gqeberha",
+   "name_af": "Gqeberha",
+   "type": "town",
+   "lng": 25.6,
+   "lat": -33.95806,
+   "atlas": {
+    "card_text": "Gqeberha, also known as Port Elizabeth and colloquially P.E., is a major seaport and the most populous city in the Eastern Cape province of South Africa. It is the seat of the Nelson Mandela Bay Metropolitan Municipality, South Africa's second-smallest metropolitan municipality by area. It is the sixth-most populous city in South Africa and is the cultural, economic and financial hub of the Eastern Cape. Gqeberha was founded in 1820 as Port Elizabeth by Sir Rufane Donkin, who was the governor of the Cape at the time. He named it after his wife, Elizabeth, who had died in India. The Donkin Memorial in the central business district of the city bears testament to that.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1820-settlers-arrive",
+      "kind": "event",
+      "title": "The 1820 Settlers land at Algoa Bay",
+      "date": "1820-04",
+      "km": 0.4
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q209537",
+   "name": "East London",
+   "name_af": "Oos-Londen",
+   "type": "town",
+   "lng": 27.90472,
+   "lat": -33.0175,
+   "atlas": {
+    "card_text": "East London, officially KuGompo City since February 2026, is a city in the Buffalo City Metropolitan Municipality of the Eastern Cape Province, on the southeastern coast of South Africa. The city lies on the Indian Ocean coast, largely between the Buffalo River and the Nahoon River, and hosts the country's only river port. , East London had a population of over 267,000 with over 755,000 in the surrounding metropolitan area.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "site-steve-biko-statue-east-london",
+      "kind": "site",
+      "title": "Steve Biko statue, East London",
+      "date": "1997-09-12",
+      "km": 0.3
+     },
+     {
+      "id": "site-desmond-tutu-memorial-east-london",
+      "kind": "site",
+      "title": "Former Desmond Tutu memorial, East London",
+      "date": "2008-06-23",
+      "km": 0.3
+     },
+     {
+      "id": "evt-1938-coelacanth",
+      "kind": "event",
+      "title": "A living coelacanth is found off East London",
+      "date": "1938-12-22",
+      "km": 0.7
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1820-settlers-arrive",
+      "kind": "event",
+      "title": "The 1820 Settlers land at Algoa Bay",
+      "date": "1820-04"
+     },
+     {
+      "id": "evt-1928-huberta-the-hippo",
+      "kind": "event",
+      "title": "Huberta, the wandering hippo",
+      "date": "1928-11"
+     },
+     {
+      "id": "evt-1938-coelacanth",
+      "kind": "event",
+      "title": "A living coelacanth is found off East London",
+      "date": "1938-12-22"
+     },
+     {
+      "id": "site-steve-biko-statue-east-london",
+      "kind": "site",
+      "title": "Steve Biko statue, East London",
+      "date": "1997-09-12"
+     },
+     {
+      "id": "site-desmond-tutu-memorial-east-london",
+      "kind": "site",
+      "title": "Former Desmond Tutu memorial, East London",
+      "date": "2008-06-23"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q181445",
+   "name": "Nelson Mandela Bay Stadium",
+   "name_af": "Nelson Mandelabaaistadion",
+   "type": "stadium",
+   "lng": 25.59889,
+   "lat": -33.93778,
+   "atlas": {
+    "card_text": "The Nelson Mandela Bay Stadium is a soccer and rugby union stadium in Gqeberha in the Eastern Cape province of South Africa. It hosted 2010 FIFA World Cup matches, including the third-place play off. It is the home of Chippa United Football Club and formerly of rugby union team Southern Kings.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1820-settlers-arrive",
+      "kind": "event",
+      "title": "The 1820 Settlers land at Algoa Bay",
+      "date": "1820-04",
+      "km": 2.6
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q37701",
+   "name": "Bloemfontein",
+   "name_af": "Bloemfontein",
+   "type": "town",
+   "lng": 26.21667,
+   "lat": -29.1,
+   "atlas": {
+    "card_text": "Bloemfontein, also known as Bloem, is the capital and largest city of the Free State province in South Africa. It is often, and has been traditionally, referred to as the country's \"judicial capital\", as it hosts the Supreme Court of Appeal, alongside the legislative capital Cape Town and executive capital Pretoria. However, the highest court in South Africa, the Constitutional Court, has been in Johannesburg since 1994. Situated at an elevation of above sea level, the city of 256,185 residents (as of 2011) has Mangaung as its municipality, which has a population of 747,431. The city of Bloemfontein contains the Franklin Game Reserve, Naval Hill, the Maselspoort Resort and the Sand du Plessis Theatre.",
+    "facts": [],
+    "saho": "https://www.sahistory.org.za/place/bloemfontein-capital-city-free-state-province",
+    "records_within_10_km": [
+     {
+      "id": "site-christiaan-de-wet-statue",
+      "kind": "site",
+      "title": "Christiaan de Wet statue, Bloemfontein",
+      "date": "1954-10-07",
+      "km": 1.7
+     },
+     {
+      "id": "site-jh-brand-statue",
+      "kind": "site",
+      "title": "President J.H. Brand statue, Bloemfontein",
+      "date": "1893-07-05",
+      "km": 1.8
+     },
+     {
+      "id": "evt-1915-de-wet-treason-trial",
+      "kind": "event",
+      "title": "The rebel leaders are tried for treason: De Wet convicted",
+      "date": "1915-06-15",
+      "km": 1.9
+     },
+     {
+      "id": "evt-1848-orange-river-sovereignty",
+      "kind": "event",
+      "title": "Smith annexes the Orange River Sovereignty",
+      "date": "1848-02-03",
+      "km": 1.9
+     },
+     {
+      "id": "evt-1848-pretorius-expels-warden",
+      "kind": "event",
+      "title": "Pretorius drives the British out of Winburg and Bloemfontein",
+      "date": "1848-07",
+      "km": 1.9
+     },
+     {
+      "id": "evt-1848-dreyer-executed",
+      "kind": "event",
+      "title": "Thomas Dreyer is shot after Boomplaats",
+      "date": "1848-09-04",
+      "km": 1.9
+     },
+     {
+      "id": "evt-1854-orange-river-convention",
+      "kind": "event",
+      "title": "The Orange River Convention: the Orange Free State is born",
+      "date": "1854-02-23",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1899-second-south-african-war",
+      "kind": "event",
+      "title": "Second South African War",
+      "date": "1899-10-11",
+      "km": 2.3
+     },
+     {
+      "id": "evt-1899-bloemfontein-conference",
+      "kind": "event",
+      "title": "The Bloemfontein Conference fails",
+      "date": "1899-05-31",
+      "km": 2.3
+     },
+     {
+      "id": "evt-1902-bloemfontein-and-dewetsdorp",
+      "kind": "event",
+      "title": "Skirmish at Bloemfontein and Dewetsdorp",
+      "date": "1902-04-28",
+      "km": 2.4
+     },
+     {
+      "id": "evt-1900-roberts-takes-bloemfontein",
+      "kind": "event",
+      "title": "Lord Roberts occupies Bloemfontein",
+      "date": "1900-03-13",
+      "km": 2.4
+     },
+     {
+      "id": "evt-1900-annexation-of-the-orange-free-state",
+      "kind": "event",
+      "title": "Britain proclaims the annexation of the Orange Free State",
+      "date": "1900-05-24",
+      "km": 2.4
+     },
+     {
+      "id": "evt-1912-sannc-founded",
+      "kind": "event",
+      "title": "South African Native National Congress founded",
+      "date": "1912-01-08",
+      "km": 2.4
+     },
+     {
+      "id": "evt-1900-driefontein-abrahamskraal",
+      "kind": "event",
+      "title": "Battle of Driefontein / Abrahamskraal",
+      "date": "1900-03-10",
+      "km": 3.1
+     },
+     {
+      "id": "evt-1900-sanna-s-post-korn-spruit",
+      "kind": "event",
+      "title": "Battle of Sanna's Post / Korn Spruit",
+      "date": "1900-03-31",
+      "km": 3.1
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1848-pretorius-expels-warden",
+      "kind": "event",
+      "title": "Pretorius drives the British out of Winburg and Bloemfontein",
+      "date": "1848-07"
+     },
+     {
+      "id": "evt-1848-boomplaats",
+      "kind": "battle",
+      "title": "Battle of Boomplaats",
+      "date": "1848-08-29"
+     },
+     {
+      "id": "evt-1848-dreyer-executed",
+      "kind": "event",
+      "title": "Thomas Dreyer is shot after Boomplaats",
+      "date": "1848-09-04"
+     },
+     {
+      "id": "evt-1854-orange-river-convention",
+      "kind": "event",
+      "title": "The Orange River Convention: the Orange Free State is born",
+      "date": "1854-02-23"
+     },
+     {
+      "id": "evt-1899-bloemfontein-conference",
+      "kind": "event",
+      "title": "The Bloemfontein Conference fails",
+      "date": "1899-05-31"
+     },
+     {
+      "id": "evt-1899-joubertskop",
+      "kind": "event",
+      "title": "Skirmish at Joubertskop",
+      "date": "1899-12-24"
+     },
+     {
+      "id": "evt-1899-game-tree-fort-platboomfort",
+      "kind": "event",
+      "title": "Skirmish at Game Tree Fort (Platboomfort)",
+      "date": "1899-12-26"
+     },
+     {
+      "id": "evt-1899-labuschagnesnek",
+      "kind": "event",
+      "title": "Engagement at Labuschagnesnek",
+      "date": "1899-12-30"
+     },
+     {
+      "id": "evt-1900-guerrilla-phase-of-the-south-african-war",
+      "kind": "event",
+      "title": "Guerrilla phase of the South African War",
+      "date": "1900"
+     },
+     {
+      "id": "evt-1900-jasfontein-plewmanhalte-grassy-hill-graskop-and",
+      "kind": "event",
+      "title": "Engagement at Jasfontein, Plewmanhalte, Grassy Hill (Graskop) and Skietfontein",
+      "date": "1900-01-01"
+     },
+     {
+      "id": "evt-1900-syfergat-stormberg-and-molteno",
+      "kind": "event",
+      "title": "Engagement at Syfergat (Stormberg and Molteno)",
+      "date": "1900-01-03"
+     },
+     {
+      "id": "evt-1900-agtertang-station",
+      "kind": "event",
+      "title": "Skirmish at Agtertang Station",
+      "date": "1900-01-10"
+     },
+     {
+      "id": "evt-1900-slingerfontein",
+      "kind": "event",
+      "title": "Skirmish at Slingerfontein",
+      "date": "1900-01-10"
+     },
+     {
+      "id": "evt-1900-bastersnek-plessispoort",
+      "kind": "event",
+      "title": "Skirmish at Bastersnek (Plessispoort)",
+      "date": "1900-01-14"
+     },
+     {
+      "id": "evt-1900-swartrand-and-skirmish-near-rensburgstasie",
+      "kind": "event",
+      "title": "Engagement at Swartrand and Skirmish near Rensburgstasie",
+      "date": "1900-01-15"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q330095",
+   "name": "Vredefort impact structure",
+   "name_af": "Vredefortkoepel",
+   "type": "nature",
+   "lng": 27.5,
+   "lat": -27,
+   "atlas": {
+    "card_text": "The Vredefort impact structure is one of the largest impact structures on Earth. The crater, which has since been worn away, has been estimated at 170–300 kilometres (110–190 mi) across when it was formed, the latter estimate suggesting the initial crater was larger than the Chicxulub crater, the largest mostly intact impact crater on Earth.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1901-rheeboksfontein",
+      "kind": "event",
+      "title": "Battle of Rheeboksfontein",
+      "date": "1901-08-17",
+      "km": 9.9
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q181439",
+   "name": "Free State Stadium",
+   "name_af": "Vrystaatstadion",
+   "type": "stadium",
+   "lng": 26.20889,
+   "lat": -29.11722,
+   "atlas": {
+    "card_text": "The Free State Stadium, currently known as the Toyota Stadium for sponsorship reasons and formerly known as Vodacom Park, is a stadium in Bloemfontein in the Free State of South Africa, used mainly for rugby union and also sometimes for association football. It was originally built for the 1995 Rugby World Cup, and was one of the venues for the 2010 FIFA World Cup.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1899-second-south-african-war",
+      "kind": "event",
+      "title": "Second South African War",
+      "date": "1899-10-11",
+      "km": 0.3
+     },
+     {
+      "id": "evt-1902-bloemfontein-and-dewetsdorp",
+      "kind": "event",
+      "title": "Skirmish at Bloemfontein and Dewetsdorp",
+      "date": "1902-04-28",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1900-roberts-takes-bloemfontein",
+      "kind": "event",
+      "title": "Lord Roberts occupies Bloemfontein",
+      "date": "1900-03-13",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1900-annexation-of-the-orange-free-state",
+      "kind": "event",
+      "title": "Britain proclaims the annexation of the Orange Free State",
+      "date": "1900-05-24",
+      "km": 0.7
+     },
+     {
+      "id": "site-jh-brand-statue",
+      "kind": "site",
+      "title": "President J.H. Brand statue, Bloemfontein",
+      "date": "1893-07-05",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1915-de-wet-treason-trial",
+      "kind": "event",
+      "title": "The rebel leaders are tried for treason: De Wet convicted",
+      "date": "1915-06-15",
+      "km": 0.8
+     },
+     {
+      "id": "evt-1848-orange-river-sovereignty",
+      "kind": "event",
+      "title": "Smith annexes the Orange River Sovereignty",
+      "date": "1848-02-03",
+      "km": 0.8
+     },
+     {
+      "id": "evt-1848-pretorius-expels-warden",
+      "kind": "event",
+      "title": "Pretorius drives the British out of Winburg and Bloemfontein",
+      "date": "1848-07",
+      "km": 0.8
+     },
+     {
+      "id": "evt-1848-dreyer-executed",
+      "kind": "event",
+      "title": "Thomas Dreyer is shot after Boomplaats",
+      "date": "1848-09-04",
+      "km": 0.8
+     },
+     {
+      "id": "site-christiaan-de-wet-statue",
+      "kind": "site",
+      "title": "Christiaan de Wet statue, Bloemfontein",
+      "date": "1954-10-07",
+      "km": 0.9
+     },
+     {
+      "id": "evt-1854-orange-river-convention",
+      "kind": "event",
+      "title": "The Orange River Convention: the Orange Free State is born",
+      "date": "1854-02-23",
+      "km": 1.4
+     },
+     {
+      "id": "evt-1899-bloemfontein-conference",
+      "kind": "event",
+      "title": "The Bloemfontein Conference fails",
+      "date": "1899-05-31",
+      "km": 2.0
+     },
+     {
+      "id": "evt-1912-sannc-founded",
+      "kind": "event",
+      "title": "South African Native National Congress founded",
+      "date": "1912-01-08",
+      "km": 2.0
+     },
+     {
+      "id": "site-vrouemonument",
+      "kind": "site",
+      "title": "National Women's Monument",
+      "date": "1913-12-16",
+      "km": 2.7
+     },
+     {
+      "id": "site-mt-steyn-statue",
+      "kind": "site",
+      "title": "President M.T. Steyn statue, Bloemfontein",
+      "date": "1929-09-28",
+      "km": 2.7
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q3926",
+   "name": "Pretoria",
+   "name_af": "Pretoria",
+   "type": "town",
+   "lng": 28.18806,
+   "lat": -25.74639,
+   "atlas": {
+    "card_text": "Pretoria is the executive capital of South Africa, serving as the seat of the executive branch of government, and as the host to all foreign embassies to the country. Pretoria straddles the Apies River and extends westward into the foothills of the Magaliesberg mountains. It has a reputation as an academic city and centre of research, being home to the Tshwane University of Technology (TUT), the University of Pretoria (UP), the University of South Africa (UNISA), the Council for Scientific and Industrial Research (CSIR), and the Human Sciences Research Council. It also hosts the National Research Foundation and the South African Bureau of Standards. Pretoria was one of the host cities of the 2010 FIFA World Cup.",
+    "facts": [
+     {
+      "text": "In the Wonderboom valley on Pretoria's northern edge lies a Stone Age site, found in 1955, with masses of Earlier Stone Age (Acheulean) hand axes and cleavers and younger Middle Stone Age tools above them; it has not yet been dated by radiometric methods.",
+      "text_af": "In die Wonderboomvallei aan Pretoria se noordrand lê 'n Steentydperk-terrein, in 1955 gevind, met massas handbyle en kloofbyle uit die Vroeë Steentydperk (Acheuleaans) en jonger werktuie uit die Middel-Steentydperk daarbo; dit is nog nie met radiometriese metodes gedateer nie.",
+      "src": [
+       "src-sahra-wonderboom-2022",
+       "src-uj-wonderboom-msa"
+      ]
+     }
+    ],
+    "saho": "https://www.sahistory.org.za/place/pretoria-now-known-tshwane",
+    "records_within_10_km": [
+     {
+      "id": "evt-1881-pretoria-convention",
+      "kind": "event",
+      "title": "The Pretoria Convention restores Transvaal self-government",
+      "date": "1881-08-03",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1914-jopie-fourie-executed",
+      "kind": "event",
+      "title": "Jopie Fourie is court-martialled and shot",
+      "date": "1914-12-20",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1961-republic",
+      "kind": "event",
+      "title": "South Africa becomes a republic",
+      "date": "1961-05-31",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1975-breytenbach-sentenced",
+      "kind": "event",
+      "title": "Breyten Breytenbach jailed for nine years",
+      "date": "1975-11-26",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1855-pretoria-founded",
+      "kind": "event",
+      "title": "Pretoria is founded",
+      "date": "1855-11-16",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1877-transvaal-annexed",
+      "kind": "event",
+      "title": "Britain annexes the Transvaal",
+      "date": "1877-04-12",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1896-kruger-telegram",
+      "kind": "event",
+      "title": "The Kaiser's telegram to Kruger",
+      "date": "1896-01-03",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1899-boer-ultimatum",
+      "kind": "event",
+      "title": "The Boer ultimatum, and war",
+      "date": "1899-10-09",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-chamberlain-announces-annexation",
+      "kind": "event",
+      "title": "Chamberlain announces that the republics will be annexed",
+      "date": "1900-05-11",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-british-occupy-pretoria",
+      "kind": "event",
+      "title": "The British occupy Pretoria",
+      "date": "1900-06-05",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-annexation-of-the-transvaal",
+      "kind": "event",
+      "title": "Britain proclaims the annexation of the Transvaal",
+      "date": "1900-09-01",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-kitchener-takes-command",
+      "kind": "event",
+      "title": "Kitchener succeeds Roberts as commander-in-chief",
+      "date": "1900-11-29",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1901-kitcheners-banishment-proclamation",
+      "kind": "event",
+      "title": "Kitchener's proclamation of banishment",
+      "date": "1901-08-07",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1901-national-scouts-formed",
+      "kind": "event",
+      "title": "The National Scouts are formed",
+      "date": "1901-12-07",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1902-buelow-reichstag-speech",
+      "kind": "event",
+      "title": "German Chancellor attacks Britain in the Reichstag",
+      "date": "1902-01-10",
+      "km": 0.0
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1852-sand-river-convention",
+      "kind": "event",
+      "title": "The Sand River Convention: Britain recognises the Transvaal",
+      "date": "1852-01-17"
+     },
+     {
+      "id": "evt-1855-pretoria-founded",
+      "kind": "event",
+      "title": "Pretoria is founded",
+      "date": "1855-11-16"
+     },
+     {
+      "id": "evt-1877-transvaal-annexed",
+      "kind": "event",
+      "title": "Britain annexes the Transvaal",
+      "date": "1877-04-12"
+     },
+     {
+      "id": "evt-1880-potchefstroom-fort-begun",
+      "kind": "event",
+      "title": "British troops begin the Potchefstroom fort",
+      "date": "1880-11-22"
+     },
+     {
+      "id": "evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde",
+      "kind": "event",
+      "title": "Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom",
+      "date": "1880-12"
+     },
+     {
+      "id": "evt-1880-siege-of-pretoria",
+      "kind": "event",
+      "title": "Blockade of Pretoria",
+      "date": "1880-12-19"
+     },
+     {
+      "id": "evt-1880-bronkhorstspruit",
+      "kind": "event",
+      "title": "Battle of Bronkhorstspruit",
+      "date": "1880-12-20"
+     },
+     {
+      "id": "evt-1880-siege-of-marabastad",
+      "kind": "event",
+      "title": "Siege of Marabastad",
+      "date": "1880-12-29"
+     },
+     {
+      "id": "evt-1881-siege-of-lydenburg",
+      "kind": "event",
+      "title": "Siege of Lydenburg",
+      "date": "1881-01-06"
+     },
+     {
+      "id": "evt-1881-rooihuiskraal",
+      "kind": "event",
+      "title": "Battle of Rooihuiskraal",
+      "date": "1881-02-12"
+     },
+     {
+      "id": "evt-1881-oneils-cottage-peace",
+      "kind": "event",
+      "title": "Peace at O'Neil's Cottage ends the First Anglo-Boer War",
+      "date": "1881-03-06"
+     },
+     {
+      "id": "evt-1881-pretoria-convention",
+      "kind": "event",
+      "title": "The Pretoria Convention restores Transvaal self-government",
+      "date": "1881-08-03"
+     },
+     {
+      "id": "evt-1899-boer-ultimatum",
+      "kind": "event",
+      "title": "The Boer ultimatum, and war",
+      "date": "1899-10-09"
+     },
+     {
+      "id": "evt-1899-chieveley-armoured-train",
+      "kind": "event",
+      "title": "The armoured train ambush near Chieveley; Churchill captured",
+      "date": "1899-11-15"
+     },
+     {
+      "id": "evt-1900-guerrilla-phase-of-the-south-african-war",
+      "kind": "event",
+      "title": "Guerrilla phase of the South African War",
+      "date": "1900"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q34647",
+   "name": "Johannesburg",
+   "name_af": "Johannesburg",
+   "type": "town",
+   "lng": 28.04164,
+   "lat": -26.20436,
+   "atlas": {
+    "card_text": "Johannesburg, colloquially known as Jozi, Joburg, or \"the City of Gold\", is the capital city of the province of Gauteng and the largest city in South Africa. In 2022 (the year of the most recent census), the City of Johannesburg Metropolitan Municipality had a population of 4,803,262, and had a wider metropolitan area of 15,099,422, making it one of the 100 largest urban areas in the world. Despite not being the country’s official judicial capital (Bloemfontein), it is the seat of the country's highest court, the Constitutional Court. Situated on the mineral-rich Witwatersrand, the city has long been at the epicentre of the international mineral and gold trade.",
+    "facts": [],
+    "saho": "https://www.sahistory.org.za/place/johannesburg-gauteng-province",
+    "records_within_10_km": [
+     {
+      "id": "evt-1901-naauwpoort",
+      "kind": "event",
+      "title": "Skirmish at Naauwpoort",
+      "date": "1901-01-05",
+      "km": 0.3
+     },
+     {
+      "id": "evt-1900-british-occupy-johannesburg",
+      "kind": "event",
+      "title": "The British occupy Johannesburg",
+      "date": "1900-05-31",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1901-milner-moves-to-johannesburg",
+      "kind": "event",
+      "title": "Milner moves his headquarters to Johannesburg",
+      "date": "1901-02-28",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1901-jse-reopens",
+      "kind": "event",
+      "title": "The Johannesburg Stock Exchange reopens",
+      "date": "1901-12-17",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1993-mandela-hani-address",
+      "kind": "event",
+      "title": "Mandela's televised appeal for calm after Hani's murder",
+      "date": "1993-04-13",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1993-hani-verdict",
+      "kind": "event",
+      "title": "Waluś and Derby-Lewis convicted of Hani's murder",
+      "date": "1993-10-14",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1995-death-penalty-abolished",
+      "kind": "event",
+      "title": "S v Makwanyane: the death penalty is abolished",
+      "date": "1995-06-06",
+      "km": 0.6
+     },
+     {
+      "id": "app-noah-1984-johannesburg",
+      "kind": "appearance",
+      "title": "Trevor Noah is born",
+      "date": "1984-02-20",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1914-death-of-koos-de-la-rey",
+      "kind": "event",
+      "title": "Death of Koos de la Rey",
+      "date": "1914-09-15",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1922-fordsburg-and-brixton-fighting",
+      "kind": "event",
+      "title": "Fordsburg and Brixton fighting",
+      "date": "1922-03",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1976-soweto-uprising",
+      "kind": "event",
+      "title": "Soweto uprising",
+      "date": "1976",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1994-shell-house-incident",
+      "kind": "event",
+      "title": "Shell House incident",
+      "date": "1994-03-28",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1922-rand-rebellion",
+      "kind": "event",
+      "title": "Rand Rebellion",
+      "date": "1922-03",
+      "km": 1.0
+     },
+     {
+      "id": "site-brenda-fassie-statue",
+      "kind": "site",
+      "title": "Brenda Fassie Memorial, Newtown",
+      "date": "2006-03",
+      "km": 1.0
+     },
+     {
+      "id": "site-braamfontein-cemetery",
+      "kind": "site",
+      "title": "Braamfontein Cemetery, Johannesburg's oldest",
+      "date": "1888",
+      "km": 2.2
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1886-witwatersrand-gold",
+      "kind": "economy",
+      "title": "Gold reef found on the Witwatersrand",
+      "date": "1886"
+     },
+     {
+      "id": "evt-1895-jameson-raid",
+      "kind": "event",
+      "title": "The Jameson Raid",
+      "date": "1895-12-29"
+     },
+     {
+      "id": "evt-1900-lobatsi-pitsani-potlugo",
+      "kind": "event",
+      "title": "Skirmish at Lobatsi (Pitsani-Potlugo)",
+      "date": "1900-03-15"
+     },
+     {
+      "id": "evt-1900-fourteen-streams-bridge",
+      "kind": "event",
+      "title": "Engagement at Fourteen Streams Bridge",
+      "date": "1900-03-28"
+     },
+     {
+      "id": "evt-1900-karee-station",
+      "kind": "event",
+      "title": "Engagement at Karee Station",
+      "date": "1900-03-29"
+     },
+     {
+      "id": "evt-1900-ramathlabana-mafeking",
+      "kind": "event",
+      "title": "Engagement at Ramathlabana (Mafeking)",
+      "date": "1900-03-31"
+     },
+     {
+      "id": "evt-1900-swartkoppiesfontein",
+      "kind": "event",
+      "title": "Skirmish at Swartkoppiesfontein",
+      "date": "1900-04-20"
+     },
+     {
+      "id": "evt-1900-wakkerstroom",
+      "kind": "event",
+      "title": "Skirmish at Wakkerstroom",
+      "date": "1900-04-20"
+     },
+     {
+      "id": "evt-1900-leeuwkop-bloemfontein-and-water-works",
+      "kind": "event",
+      "title": "Skirmish at Leeuwkop, Bloemfontein and Water Works",
+      "date": "1900-04-22"
+     },
+     {
+      "id": "evt-1900-ysternek-and-israelspoort",
+      "kind": "event",
+      "title": "Skirmish at Ysternek and Israelspoort",
+      "date": "1900-04-22"
+     },
+     {
+      "id": "evt-1900-swartlapberg",
+      "kind": "event",
+      "title": "Engagement at Swartlapberg",
+      "date": "1900-04-28"
+     },
+     {
+      "id": "evt-1900-tobaberg-houtnek",
+      "kind": "event",
+      "title": "Engagement at Tobaberg (Houtnek)",
+      "date": "1900-04-29"
+     },
+     {
+      "id": "evt-1900-vet-river",
+      "kind": "event",
+      "title": "Engagement at Vet River",
+      "date": "1900-05-05"
+     },
+     {
+      "id": "evt-1900-mafeking",
+      "kind": "event",
+      "title": "Attack on Mafeking",
+      "date": "1900-05-10"
+     },
+     {
+      "id": "evt-1900-sand-river-2",
+      "kind": "event",
+      "title": "Battle of Sand River",
+      "date": "1900-05-10"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q217426",
+   "name": "Soweto",
+   "name_af": "Soweto",
+   "type": "town",
+   "lng": 27.85861,
+   "lat": -26.26778,
+   "atlas": {
+    "card_text": "Soweto is a township of the City of Johannesburg Metropolitan Municipality in Gauteng, South Africa and one of the suburbs of Johannesburg, bordering the city's mining belt in the south. Its name is an English syllabic abbreviation for South Western Townships. Formerly a separate municipality, it was incorporated in the City of Johannesburg Metropolitan Municipality in 2002.",
+    "facts": [
+     {
+      "text": "Vilakazi Street in Orlando West is the only street in the world where two Nobel Peace Prize laureates have lived: Nelson Mandela and Desmond Tutu.",
+      "text_af": "Vilakazistraat in Orlando-Wes is die enigste straat ter wêreld waar twee Nobelprys-vredeswenners gewoon het: Nelson Mandela en Desmond Tutu.",
+      "src": [
+       "src-joburg-vilakazi",
+       "src-satourism-vilakazi"
+      ]
+     }
+    ],
+    "saho": "https://www.sahistory.org.za/place/soweto-johannesburg",
+    "records_within_10_km": [
+     {
+      "id": "site-avalon-cemetery",
+      "kind": "site",
+      "title": "Avalon Cemetery, Soweto",
+      "date": "1972",
+      "km": 3.2
+     },
+     {
+      "id": "site-walter-sisulu-square",
+      "kind": "site",
+      "title": "Walter Sisulu Square of Dedication, Kliptown",
+      "date": "2005-06-26",
+      "km": 3.4
+     },
+     {
+      "id": "evt-1895-jameson-raid",
+      "kind": "event",
+      "title": "The Jameson Raid",
+      "date": "1895-12-29",
+      "km": 8.7
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1976-soweto-uprising",
+      "kind": "event",
+      "title": "Soweto uprising",
+      "date": "1976"
+     },
+     {
+      "id": "evt-1993-hani-funeral",
+      "kind": "ceremony",
+      "title": "Chris Hani's funeral",
+      "date": "1993-04-19"
+     },
+     {
+      "id": "per-trevor-noah",
+      "kind": "person",
+      "title": "Trevor Noah",
+      "date": "1984-02-20"
+     },
+     {
+      "id": "site-avalon-cemetery",
+      "kind": "site",
+      "title": "Avalon Cemetery, Soweto",
+      "date": "1972"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q1580709",
+   "name": "Thembisa",
+   "name_af": "Tembisa",
+   "type": "town",
+   "lng": 28.2102,
+   "lat": -26.0055,
+   "atlas": {
+    "card_text": "Thembisa, formerly Tembisa, is a large township situated to the north of Kempton Park on the East Rand, Gauteng, South Africa. It was established in 1957 when black people were resettled from Alexandra and other areas in Edenvale, Kempton Park, Midrand and Germiston.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1901-modderfontein",
+      "kind": "event",
+      "title": "Skirmish at Modderfontein",
+      "date": "1901-01-26",
+      "km": 9.7
+     },
+     {
+      "id": "evt-1901-modderfontein-2",
+      "kind": "event",
+      "title": "Battle of Modderfontein",
+      "date": "1901-01-29",
+      "km": 9.7
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q2612280",
+   "name": "Katlehong",
+   "name_af": "Katlehong",
+   "type": "town",
+   "lng": 28.15,
+   "lat": -26.33333,
+   "atlas": {
+    "card_text": "Katlehong is a large township in the Gauteng Province of South Africa. It is 28 km south-east of Johannesburg and south of Germiston between two other townships of Thokoza and Vosloorus next to the N3 highway. It forms part of the City of Ekurhuleni Metropolitan Municipality.",
+    "facts": [],
+    "saho": "https://www.sahistory.org.za/place/katlehong",
+    "records_within_10_km": [
+     {
+      "id": "evt-1900-natalspruit",
+      "kind": "event",
+      "title": "Skirmish at Natalspruit",
+      "date": "1900-05-30",
+      "km": 3.3
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q818106",
+   "name": "Benoni",
+   "name_af": "Benoni",
+   "type": "town",
+   "lng": 28.32056,
+   "lat": -26.18833,
+   "atlas": {
+    "card_text": "Benoni is a town on the East Rand, Gauteng, South Africa, some east of Johannesburg, within the City of Ekurhuleni municipality. Benoni was also the setting for the MTV-inspired movie Crazy Monkey: Straight Outta Benoni, released internationally in 2005.",
+    "facts": [],
+    "saho": "https://www.sahistory.org.za/place/benoni-ekurhuleni-municipality",
+    "records_within_10_km": [
+     {
+      "id": "evt-1999-hani-amnesty-refused",
+      "kind": "event",
+      "title": "TRC refuses amnesty to Hani's killers",
+      "date": "1999-04-07",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-new-kleinfontein-mine",
+      "kind": "event",
+      "title": "Engagement at New Kleinfontein Mine",
+      "date": "1900-12-26",
+      "km": 1.4
+     },
+     {
+      "id": "evt-1993-hani-arrests",
+      "kind": "event",
+      "title": "Waluś, then Clive and Gaye Derby-Lewis, are arrested",
+      "date": "1993-04-10",
+      "km": 6.4
+     },
+     {
+      "id": "evt-1993-hani-assassinated",
+      "kind": "event",
+      "title": "Chris Hani is assassinated",
+      "date": "1993-04-10",
+      "km": 6.4
+     },
+     {
+      "id": "site-or-tambo-airport-arrivals-statue",
+      "kind": "site",
+      "title": "O.R. Tambo statue, international arrivals",
+      "date": "2017-10-19",
+      "km": 9.8
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q2166182",
+   "name": "Roodepoort",
+   "name_af": "Roodepoort",
+   "type": "town",
+   "lng": 27.8725,
+   "lat": -26.1625,
+   "atlas": {
+    "card_text": "Roodepoort is a city in the Gauteng province of South Africa. Formerly an independent municipality, Roodepoort became part of the Johannesburg municipality in the late 1990s, along with Randburg and Sandton. Johannesburg's most famous botanical garden, Witwatersrand National Botanical Gardens (now renamed Walter Sisulu National Botanical Garden), is located in Roodepoort.",
+    "facts": [],
+    "saho": "https://www.sahistory.org.za/place/roodepoort-johannesburg",
+    "records_within_10_km": [
+     {
+      "id": "evt-1900-milldraai",
+      "kind": "event",
+      "title": "Engagement at Milldraai",
+      "date": "1900-05-29",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1901-roodepoort",
+      "kind": "event",
+      "title": "Attack on Roodepoort",
+      "date": "1901-07-05",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1901-florida",
+      "kind": "event",
+      "title": "Attack on Florida",
+      "date": "1901-07-05",
+      "km": 5.2
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1900-milldraai",
+      "kind": "event",
+      "title": "Engagement at Milldraai",
+      "date": "1900-05-29"
+     },
+     {
+      "id": "evt-1900-roodepoortpas-warmbad",
+      "kind": "event",
+      "title": "Skirmish at Roodepoortpas (Warmbad)",
+      "date": "1900-08-22"
+     },
+     {
+      "id": "evt-1901-roodepoort",
+      "kind": "event",
+      "title": "Attack on Roodepoort",
+      "date": "1901-07-05"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q1054450",
+   "name": "Centurion",
+   "name_af": "Centurion",
+   "type": "town",
+   "lng": 28.18944,
+   "lat": -25.86028,
+   "atlas": {
+    "card_text": "Centurion (previously known as Verwoerdburg and before that Lyttelton) is an area with 236,580 inhabitants (2011 census) in the Gauteng Province of South Africa, between Pretoria and Midrand. Formerly an independent municipality, with its own town council, it has been part of the City of Tshwane Metropolitan Municipality since 2000. Its heart is at the intersection of the N1 and N14 freeways. The R21 freeway also passes through the eastern part of Centurion. The Waterkloof Air Force Base, as well as the Swartkop Air Force Base (which includes the South African Air Force Museum), are in Centurion.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "plc-centurion",
+      "kind": "place",
+      "title": "Centurion",
+      "date": "1904",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1881-rooihuiskraal",
+      "kind": "event",
+      "title": "Battle of Rooihuiskraal",
+      "date": "1881-02-12",
+      "km": 8.1
+     },
+     {
+      "id": "evt-1900-sesmylspruit",
+      "kind": "event",
+      "title": "Engagement at Sesmylspruit",
+      "date": "1900-06-04",
+      "km": 9.1
+     },
+     {
+      "id": "site-danie-theron-sculpture-schanskop",
+      "kind": "site",
+      "title": "Danie Theron statue, Fort Schanskop",
+      "date": "2002-03-06",
+      "km": 9.2
+     },
+     {
+      "id": "site-voortrekker-monument",
+      "kind": "site",
+      "title": "Voortrekker Monument",
+      "date": "1937-07-13",
+      "km": 9.4
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "plc-centurion",
+      "kind": "place",
+      "title": "Centurion",
+      "date": "1904"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q163521",
+   "name": "FNB Stadium",
+   "name_af": "ENB-stadion",
+   "type": "stadium",
+   "lng": 27.98238,
+   "lat": -26.23481,
+   "atlas": {
+    "card_text": "The First National Bank (FNB) Stadium, also known as Soccer City or the Calabash, is a football and rugby union stadium located in Nasrec, bordering the Soweto area of Johannesburg, South Africa. The site is managed by Stadium Management South Africa (SMSA) and is home of Kaizer Chiefs F.C. in the South African Premiership as well as the venue for key fixtures for the South Africa national football team.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1993-hani-funeral",
+      "kind": "ceremony",
+      "title": "Chris Hani's funeral",
+      "date": "1993-04-19",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1886-witwatersrand-gold",
+      "kind": "economy",
+      "title": "Gold reef found on the Witwatersrand",
+      "date": "1886",
+      "km": 2.8
+     },
+     {
+      "id": "site-brenda-fassie-statue",
+      "kind": "site",
+      "title": "Brenda Fassie Memorial, Newtown",
+      "date": "2006-03",
+      "km": 6.0
+     },
+     {
+      "id": "evt-1976-television-begins",
+      "kind": "event",
+      "title": "South Africa gets television",
+      "date": "1976-01-05",
+      "km": 6.0
+     },
+     {
+      "id": "site-braamfontein-cemetery",
+      "kind": "site",
+      "title": "Braamfontein Cemetery, Johannesburg's oldest",
+      "date": "1888",
+      "km": 6.7
+     },
+     {
+      "id": "evt-1914-death-of-koos-de-la-rey",
+      "kind": "event",
+      "title": "Death of Koos de la Rey",
+      "date": "1914-09-15",
+      "km": 7.0
+     },
+     {
+      "id": "evt-1922-fordsburg-and-brixton-fighting",
+      "kind": "event",
+      "title": "Fordsburg and Brixton fighting",
+      "date": "1922-03",
+      "km": 7.0
+     },
+     {
+      "id": "evt-1976-soweto-uprising",
+      "kind": "event",
+      "title": "Soweto uprising",
+      "date": "1976",
+      "km": 7.0
+     },
+     {
+      "id": "evt-1994-shell-house-incident",
+      "kind": "event",
+      "title": "Shell House incident",
+      "date": "1994-03-28",
+      "km": 7.0
+     },
+     {
+      "id": "evt-1901-naauwpoort",
+      "kind": "event",
+      "title": "Skirmish at Naauwpoort",
+      "date": "1901-01-05",
+      "km": 7.1
+     },
+     {
+      "id": "evt-1900-british-occupy-johannesburg",
+      "kind": "event",
+      "title": "The British occupy Johannesburg",
+      "date": "1900-05-31",
+      "km": 7.3
+     },
+     {
+      "id": "evt-1901-milner-moves-to-johannesburg",
+      "kind": "event",
+      "title": "Milner moves his headquarters to Johannesburg",
+      "date": "1901-02-28",
+      "km": 7.3
+     },
+     {
+      "id": "evt-1901-jse-reopens",
+      "kind": "event",
+      "title": "The Johannesburg Stock Exchange reopens",
+      "date": "1901-12-17",
+      "km": 7.3
+     },
+     {
+      "id": "evt-1993-mandela-hani-address",
+      "kind": "event",
+      "title": "Mandela's televised appeal for calm after Hani's murder",
+      "date": "1993-04-13",
+      "km": 7.3
+     },
+     {
+      "id": "evt-1993-hani-verdict",
+      "kind": "event",
+      "title": "Waluś and Derby-Lewis convicted of Hani's murder",
+      "date": "1993-10-14",
+      "km": 7.3
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q182081",
+   "name": "Ellis Park Stadium",
+   "name_af": "Ellispark-stadion",
+   "type": "stadium",
+   "lng": 28.06083,
+   "lat": -26.1975,
+   "atlas": {
+    "card_text": "Ellis Park Stadium is a rugby union and association football stadium in Johannesburg, Gauteng, South Africa. It hosted the final of the 1995 Rugby World Cup, which was won by the country's national team, the Springboks. The stadium was the country's most modern when it was upgraded in 1982 to accommodate almost 60,000 people.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "site-ponte-city",
+      "kind": "site",
+      "title": "Ponte City",
+      "date": "1975",
+      "km": 0.9
+     },
+     {
+      "id": "evt-1922-rand-rebellion",
+      "kind": "event",
+      "title": "Rand Rebellion",
+      "date": "1922-03",
+      "km": 1.1
+     },
+     {
+      "id": "evt-1900-british-occupy-johannesburg",
+      "kind": "event",
+      "title": "The British occupy Johannesburg",
+      "date": "1900-05-31",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1901-milner-moves-to-johannesburg",
+      "kind": "event",
+      "title": "Milner moves his headquarters to Johannesburg",
+      "date": "1901-02-28",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1901-jse-reopens",
+      "kind": "event",
+      "title": "The Johannesburg Stock Exchange reopens",
+      "date": "1901-12-17",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1993-mandela-hani-address",
+      "kind": "event",
+      "title": "Mandela's televised appeal for calm after Hani's murder",
+      "date": "1993-04-13",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1993-hani-verdict",
+      "kind": "event",
+      "title": "Waluś and Derby-Lewis convicted of Hani's murder",
+      "date": "1993-10-14",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1995-death-penalty-abolished",
+      "kind": "event",
+      "title": "S v Makwanyane: the death penalty is abolished",
+      "date": "1995-06-06",
+      "km": 1.5
+     },
+     {
+      "id": "app-noah-1984-johannesburg",
+      "kind": "appearance",
+      "title": "Trevor Noah is born",
+      "date": "1984-02-20",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1901-naauwpoort",
+      "kind": "event",
+      "title": "Skirmish at Naauwpoort",
+      "date": "1901-01-05",
+      "km": 1.8
+     },
+     {
+      "id": "evt-1914-death-of-koos-de-la-rey",
+      "kind": "event",
+      "title": "Death of Koos de la Rey",
+      "date": "1914-09-15",
+      "km": 2.0
+     },
+     {
+      "id": "evt-1922-fordsburg-and-brixton-fighting",
+      "kind": "event",
+      "title": "Fordsburg and Brixton fighting",
+      "date": "1922-03",
+      "km": 2.0
+     },
+     {
+      "id": "evt-1976-soweto-uprising",
+      "kind": "event",
+      "title": "Soweto uprising",
+      "date": "1976",
+      "km": 2.0
+     },
+     {
+      "id": "evt-1994-shell-house-incident",
+      "kind": "event",
+      "title": "Shell House incident",
+      "date": "1994-03-28",
+      "km": 2.0
+     },
+     {
+      "id": "site-brenda-fassie-statue",
+      "kind": "site",
+      "title": "Brenda Fassie Memorial, Newtown",
+      "date": "2006-03",
+      "km": 3.0
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q181398",
+   "name": "Loftus Versfeld Stadium",
+   "name_af": "Loftus Versfeld",
+   "type": "stadium",
+   "lng": 28.22301,
+   "lat": -25.75319,
+   "atlas": {
+    "card_text": "Loftus Versfeld Stadium is a rugby stadium situated in the suburb of Arcadia, city of Pretoria in the Gauteng province of South Africa, owned by the Blue Bulls Rugby Union. The stadium can accommodate 51,762 spectators.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1913-sap-founded",
+      "kind": "event",
+      "title": "The South African Police is founded",
+      "date": "1913-04-01",
+      "km": 0.9
+     },
+     {
+      "id": "evt-1980-casspir",
+      "kind": "event",
+      "title": "The Casspir mine-protected vehicle",
+      "date": "1980",
+      "km": 0.9
+     },
+     {
+      "id": "evt-1989-last-execution",
+      "kind": "event",
+      "title": "The last execution in South Africa",
+      "date": "1989-11-14",
+      "km": 0.9
+     },
+     {
+      "id": "evt-1914-major-wwi-wwii-overseas-battles",
+      "kind": "event",
+      "title": "Major WWI & WWII Overseas Battles",
+      "date": "1914",
+      "km": 1.4
+     },
+     {
+      "id": "site-louis-botha-equestrian-pretoria",
+      "kind": "site",
+      "title": "Louis Botha equestrian statue, Union Buildings",
+      "date": "1946",
+      "km": 1.6
+     },
+     {
+      "id": "site-hertzog-statue-union-buildings",
+      "kind": "site",
+      "title": "J.B.M. Hertzog statue, Union Buildings",
+      "date": "1977",
+      "km": 1.6
+     },
+     {
+      "id": "site-mandela-statue-union-buildings",
+      "kind": "site",
+      "title": "Nelson Mandela statue, Union Buildings",
+      "date": "2013-12-16",
+      "km": 1.7
+     },
+     {
+      "id": "site-delville-wood-pretoria",
+      "kind": "site",
+      "title": "Delville Wood Memorial, Pretoria",
+      "date": "1925",
+      "km": 1.7
+     },
+     {
+      "id": "site-union-buildings",
+      "kind": "site",
+      "title": "Union Buildings",
+      "date": "1910-11",
+      "km": 1.8
+     },
+     {
+      "id": "site-tf-burgers-statue-pretoria",
+      "kind": "site",
+      "title": "President T.F. Burgers statue, Pretoria",
+      "date": "1953",
+      "km": 3.1
+     },
+     {
+      "id": "evt-1961-rand-introduced",
+      "kind": "economy",
+      "title": "Decimal Day: the rand replaces the pound",
+      "date": "1961-02-14",
+      "km": 3.2
+     },
+     {
+      "id": "evt-1902-vereeniging",
+      "kind": "event",
+      "title": "Peace of Vereeniging",
+      "date": "1902-05-31",
+      "km": 3.3
+     },
+     {
+      "id": "evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde",
+      "kind": "event",
+      "title": "Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom",
+      "date": "1880-12",
+      "km": 3.3
+     },
+     {
+      "id": "site-andries-pretorius-equestrian-pretoria",
+      "kind": "site",
+      "title": "Andries Pretorius equestrian statue, Pretoria",
+      "date": "1955-10-21",
+      "km": 3.5
+     },
+     {
+      "id": "evt-2002-basson-acquitted",
+      "kind": "event",
+      "title": "Wouter Basson acquitted of all charges",
+      "date": "2002-04-11",
+      "km": 3.5
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1130112",
+   "name": "Cradle of Humankind",
+   "name_af": "Wieg van die Mensdom",
+   "type": "heritage",
+   "lng": 27.66244,
+   "lat": -25.96723,
+   "atlas": {
+    "card_text": "The Cradle of Humankind is a paleoanthropological site that is located about 50 km (31 mi) northwest of Johannesburg, South Africa, in the Gauteng province. Declared a World Heritage Site by UNESCO in 1999, the site is home to the largest known concentration of human ancestral remains anywhere in the world. The site currently occupies 47,000 hectares and contains a complex system of limestone caves. The registered name of the site in the list of World Heritage Sites is Fossil Hominid Sites of South Africa.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-2015-homo-naledi",
+      "kind": "event",
+      "title": "Homo naledi announced",
+      "date": "2015-09-10",
+      "km": 7.1
+     },
+     {
+      "id": "evt-1947-mrs-ples",
+      "kind": "event",
+      "title": "Mrs Ples found at Sterkfontein",
+      "date": "1947-04-18",
+      "km": 7.2
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1924-taung-child",
+      "kind": "event",
+      "title": "The Taung Child",
+      "date": "1924"
+     },
+     {
+      "id": "site-cradle-of-humankind",
+      "kind": "site",
+      "title": "Fossil Hominid Sites of South Africa (Cradle of Humankind)",
+      "date": "1999-12-04"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q534643",
+   "name": "University of the Witwatersrand",
+   "name_af": "Universiteit van die Witwatersrand",
+   "type": "university",
+   "lng": 28.03028,
+   "lat": -26.19083,
+   "atlas": {
+    "card_text": "The University of the Witwatersrand, Johannesburg, commonly known as Wits University or Wits, is a leading multi-campus public research university situated in the economic hub of Johannesburg, South Africa. It was ranked the top university in South Africa and 200th globally in July 2026, according to the Center for World University Rankings (CWUR). Wits University has been recognised as the top-ranked university in sub-Saharan Africa for innovation performance in the 2025 Global Innovation Index.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "site-braamfontein-cemetery",
+      "kind": "site",
+      "title": "Braamfontein Cemetery, Johannesburg's oldest",
+      "date": "1888",
+      "km": 0.3
+     },
+     {
+      "id": "site-brenda-fassie-statue",
+      "kind": "site",
+      "title": "Brenda Fassie Memorial, Newtown",
+      "date": "2006-03",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1901-naauwpoort",
+      "kind": "event",
+      "title": "Skirmish at Naauwpoort",
+      "date": "1901-01-05",
+      "km": 1.8
+     },
+     {
+      "id": "evt-1976-television-begins",
+      "kind": "event",
+      "title": "South Africa gets television",
+      "date": "1976-01-05",
+      "km": 2.0
+     },
+     {
+      "id": "evt-1922-rand-rebellion",
+      "kind": "event",
+      "title": "Rand Rebellion",
+      "date": "1922-03",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1900-british-occupy-johannesburg",
+      "kind": "event",
+      "title": "The British occupy Johannesburg",
+      "date": "1900-05-31",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1901-milner-moves-to-johannesburg",
+      "kind": "event",
+      "title": "Milner moves his headquarters to Johannesburg",
+      "date": "1901-02-28",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1901-jse-reopens",
+      "kind": "event",
+      "title": "The Johannesburg Stock Exchange reopens",
+      "date": "1901-12-17",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1993-mandela-hani-address",
+      "kind": "event",
+      "title": "Mandela's televised appeal for calm after Hani's murder",
+      "date": "1993-04-13",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1993-hani-verdict",
+      "kind": "event",
+      "title": "Waluś and Derby-Lewis convicted of Hani's murder",
+      "date": "1993-10-14",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1995-death-penalty-abolished",
+      "kind": "event",
+      "title": "S v Makwanyane: the death penalty is abolished",
+      "date": "1995-06-06",
+      "km": 2.2
+     },
+     {
+      "id": "app-noah-1984-johannesburg",
+      "kind": "appearance",
+      "title": "Trevor Noah is born",
+      "date": "1984-02-20",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1914-death-of-koos-de-la-rey",
+      "kind": "event",
+      "title": "Death of Koos de la Rey",
+      "date": "1914-09-15",
+      "km": 2.6
+     },
+     {
+      "id": "evt-1922-fordsburg-and-brixton-fighting",
+      "kind": "event",
+      "title": "Fordsburg and Brixton fighting",
+      "date": "1922-03",
+      "km": 2.6
+     },
+     {
+      "id": "evt-1976-soweto-uprising",
+      "kind": "event",
+      "title": "Soweto uprising",
+      "date": "1976",
+      "km": 2.6
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1924-taung-child",
+      "kind": "event",
+      "title": "The Taung Child",
+      "date": "1924"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q24451",
+   "name": "Kruger National Park",
+   "name_af": "Krugerwildtuin",
+   "type": "nature",
+   "lng": 31.48528,
+   "lat": -24.01139,
+   "atlas": {
+    "card_text": "Kruger National Park is a national park in South Africa covering an area of 19,623 km2 (7,576 sq mi) in the provinces of Limpopo and Mpumalanga in the country's northeast. It extends 360 km (220 mi) from north to south and 65 km (40 mi) from east to west. The administrative headquarters are in Skukuza. Areas of the park were first protected by the government of the South African Republic in 1898, and it became South Africa's first national park in 1926. It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve. It is within the South Africa Standard Time Zone (GMT+2).",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": [
+     {
+      "id": "site-kruger-national-park",
+      "kind": "site",
+      "title": "Kruger National Park",
+      "date": "1926-05-31"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q187042",
+   "name": "Peter Mokaba Stadium",
+   "name_af": "Peter Mokaba-stadion",
+   "type": "stadium",
+   "lng": 29.46877,
+   "lat": -23.92469,
+   "atlas": {
+    "card_text": "The Peter Mokaba Stadium is a football and rugby union stadium in Polokwane, South Africa, that was used for the 2010 FIFA World Cup. It has a capacity to host 45,500 spectators but for the purposes of the 2010 FIFA World Cup the seating capacity was reduced to 41,733. It is named after Peter Mokaba, a former leader of the ANC Youth League. It is located just east of the older Peter Mokaba Stadium and 3 kilometers from the CBD.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1902-concentration-camp-and-blockhouse-line",
+      "kind": "event",
+      "title": "Attack on concentration camp and blockhouse line",
+      "date": "1902-01-19",
+      "km": 2.2
+     },
+     {
+      "id": "evt-1880-siege-of-marabastad",
+      "kind": "event",
+      "title": "Siege of Marabastad",
+      "date": "1880-12-29",
+      "km": 7.9
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q170313",
+   "name": "Mbombela",
+   "name_af": "Mbombela",
+   "type": "town",
+   "lng": 30.98528,
+   "lat": -25.46583,
+   "atlas": {
+    "card_text": "Mbombela, formerly Nelspruit, is a city in northeastern South Africa. It is the capital of the Mpumalanga province. Located on the Crocodile River, the city lies about by road west of the Mozambique border, east of Johannesburg and north of the Eswatini border. Mbombela was one of the host cities of the 2010 FIFA World Cup.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1900-kruger-leaves-the-transvaal",
+      "kind": "event",
+      "title": "President Kruger leaves the Transvaal",
+      "date": "1900-09-11",
+      "km": 1.9
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q187087",
+   "name": "Mbombela Stadium",
+   "name_af": "Mbombela-stadion",
+   "type": "stadium",
+   "lng": 30.92978,
+   "lat": -25.46189,
+   "atlas": {
+    "card_text": "The Mbombela Stadium is a football and Rugby union all-seater stadium in Mbombela in the Mpumalanga province of South Africa. It was one of 10 venues for the 2010 FIFA World Cup and one of 5 newly constructed stadiums for the tournament. It is the home ground to the soccer team TS Galaxy, who play in the Premiership, and the Pumas rugby team. It is an all-seater stadium, with 43,500 seats, almost all under roof.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1900-kruger-leaves-the-transvaal",
+      "kind": "event",
+      "title": "President Kruger leaves the Transvaal",
+      "date": "1900-09-11",
+      "km": 4.2
+     },
+     {
+      "id": "evt-1900-alkmaar-station",
+      "kind": "event",
+      "title": "Skirmish at Alkmaar Station",
+      "date": "1900-10-10",
+      "km": 9.8
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q125905",
+   "name": "Kimberley",
+   "name_af": "Kimberley",
+   "type": "town",
+   "lng": 24.76389,
+   "lat": -28.73833,
+   "atlas": {
+    "card_text": "Kimberley is the capital and largest city of the Northern Cape province of South Africa. It is located about east of the confluence of the Vaal and Orange Rivers. The city has considerable historical significance because of its diamond-mining past and the siege during the Second Boer War. British businessmen Cecil Rhodes and Barney Barnato made their fortunes in Kimberley, and Rhodes also established the De Beers diamond company in the early days of the mining town. On 2 September 1882, Kimberley became the first city in the Southern Hemisphere and the second in the world after Philadelphia, in the United States, to install electric street lighting. The first stock exchange in Africa was built in Kimberley as early as 1881.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1899-kimberley",
+      "kind": "event",
+      "title": "Siege of Kimberley",
+      "date": "1899-10-14",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1899-alexanderfontein",
+      "kind": "event",
+      "title": "Battle of Alexanderfontein",
+      "date": "1899-11",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1882-kimberley-street-lights",
+      "kind": "event",
+      "title": "Kimberley switches on electric street lights",
+      "date": "1882-09-02",
+      "km": 0.1
+     },
+     {
+      "id": "evt-1873-kimberley-named",
+      "kind": "event",
+      "title": "New Rush becomes Kimberley",
+      "date": "1873-07-05",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1899-kimberley-mine-explosion",
+      "kind": "event",
+      "title": "Dynamite explodes in the Kimberley Mine",
+      "date": "1899-06-09",
+      "km": 0.6
+     },
+     {
+      "id": "site-big-hole-kimberley",
+      "kind": "site",
+      "title": "The Big Hole, Kimberley",
+      "date": "1871-07",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1900-alexanderfontein",
+      "kind": "event",
+      "title": "Skirmish at Alexanderfontein",
+      "date": "1900-02-14",
+      "km": 0.7
+     },
+     {
+      "id": "evt-1902-wasberg",
+      "kind": "event",
+      "title": "Engagement at Wasberg",
+      "date": "1902-02-17",
+      "km": 0.7
+     },
+     {
+      "id": "site-kimberley-diggers-fountain",
+      "kind": "site",
+      "title": "Diggers Memorial Fountain, Kimberley",
+      "date": "1960",
+      "km": 0.8
+     },
+     {
+      "id": "evt-1899-kamfersdam",
+      "kind": "event",
+      "title": "Skirmish at Kamfersdam",
+      "date": "1899-12-09",
+      "km": 5.2
+     },
+     {
+      "id": "evt-1899-carter-s-ridge-lazaretskop",
+      "kind": "event",
+      "title": "Engagement at Carter's Ridge (Lazaretskop)",
+      "date": "1899-11-25",
+      "km": 6.2
+     },
+     {
+      "id": "evt-1899-carter-s-ridge-lazarets-hill",
+      "kind": "event",
+      "title": "Engagement at Carter's Ridge (Lazarets Hill)",
+      "date": "1899-11-28",
+      "km": 6.2
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1869-star-of-south-africa",
+      "kind": "economy",
+      "title": "The Star of South Africa is found",
+      "date": "1869"
+     },
+     {
+      "id": "evt-1873-kimberley-named",
+      "kind": "event",
+      "title": "New Rush becomes Kimberley",
+      "date": "1873-07-05"
+     },
+     {
+      "id": "evt-1881-potchefstroom-reoccupied",
+      "kind": "event",
+      "title": "British troops reoccupy the Potchefstroom fort for three days",
+      "date": "1881-06-15"
+     },
+     {
+      "id": "evt-1882-kimberley-street-lights",
+      "kind": "event",
+      "title": "Kimberley switches on electric street lights",
+      "date": "1882-09-02"
+     },
+     {
+      "id": "evt-1899-kimberley-mine-explosion",
+      "kind": "event",
+      "title": "Dynamite explodes in the Kimberley Mine",
+      "date": "1899-06-09"
+     },
+     {
+      "id": "evt-1899-boers-invade-natal-and-the-cape",
+      "kind": "event",
+      "title": "Boer commandos invade Natal and the Cape Colony",
+      "date": "1899-10-12"
+     },
+     {
+      "id": "evt-1899-kimberley",
+      "kind": "event",
+      "title": "Siege of Kimberley",
+      "date": "1899-10-14"
+     },
+     {
+      "id": "evt-1899-alexanderfontein",
+      "kind": "event",
+      "title": "Battle of Alexanderfontein",
+      "date": "1899-11"
+     },
+     {
+      "id": "evt-1899-belmont",
+      "kind": "event",
+      "title": "Battle of Belmont",
+      "date": "1899-11-23"
+     },
+     {
+      "id": "evt-1899-carter-s-ridge-lazaretskop",
+      "kind": "event",
+      "title": "Engagement at Carter's Ridge (Lazaretskop)",
+      "date": "1899-11-25"
+     },
+     {
+      "id": "evt-1899-graspan-enslin",
+      "kind": "event",
+      "title": "Battle of Graspan / Enslin",
+      "date": "1899-11-25"
+     },
+     {
+      "id": "evt-1899-carter-s-ridge-lazarets-hill",
+      "kind": "event",
+      "title": "Engagement at Carter's Ridge (Lazarets Hill)",
+      "date": "1899-11-28"
+     },
+     {
+      "id": "evt-1899-lombardskop",
+      "kind": "event",
+      "title": "Engagement at Lombardskop",
+      "date": "1899-12-08"
+     },
+     {
+      "id": "evt-1899-rensburgstasie",
+      "kind": "event",
+      "title": "Skirmish at Rensburgstasie",
+      "date": "1899-12-08"
+     },
+     {
+      "id": "evt-1899-kamfersdam",
+      "kind": "event",
+      "title": "Skirmish at Kamfersdam",
+      "date": "1899-12-09"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1353565",
+   "name": "Richtersveld",
+   "name_af": null,
+   "type": "heritage",
+   "lng": 17.20389,
+   "lat": -28.6,
+   "atlas": {
+    "card_text": "The Richtersveld is a desert landscape characterised by rugged kloofs and high mountains, situated in the north-western corner of South Africa’s Northern Cape province. It is full of changing scenery from flat, sandy, coastal plains, to craggy sharp mountains of volcanic rock and the lushness of the Orange River, which forms the border with neighboring Namibia. The area ranges in altitude from sea level, to 1,377 m (4,518 ft) at Cornellberg. Located in the north-western side of the Northern Cape province in South Africa, the Richtersveld is regarded as the only arid biodiversity hotspot on earth and the majority of the area is inscribed on UNESCO's World Heritage List due to its cultural values.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q1005268",
+   "name": "Mpumalanga",
+   "name_af": "Mpumalanga",
+   "type": "town",
+   "lng": 30.63639,
+   "lat": -29.81278,
+   "atlas": {
+    "card_text": "Mpumalanga, also widely known as Hammarsdale, is a township located in the eThekwini Metropolitan Municipality in the KwaZulu-Natal province of South Africa. It is situated some 10 km south-south-east of Cato Ridge and some 50 km west of Durban. Derived from Zulu, the name means 'sunrise', 'the sun comes out'. The township boasts of a local library known as Mpumalanga Library and a shopping center which has become the heart of the township known as the Hammarsdale Junction. There is a local stadium and an Elangeni College campus located in the heart of Mpumalanga. Among amenities such as clinics, police stations, a SASSA and a home affairs office, the township has a variety of schools, some of which are mentioned below.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": [
+     {
+      "id": "site-middelburg-centenary",
+      "kind": "site",
+      "title": "Middelburg Voortrekker Centenary Monument",
+      "date": "1939"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q183295",
+   "name": "Drakensberg",
+   "name_af": "Drakensberge",
+   "type": "mountain",
+   "lng": 29.53333,
+   "lat": -29.36667,
+   "atlas": {
+    "card_text": "The Drakensberg is the eastern portion of the Great Escarpment, which encloses the central Southern African plateau. The Great Escarpment reaches its greatest elevation – 2,000 to 3,482 metres within the border region of South Africa and Lesotho.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": [
+     {
+      "id": "evt-1838-tregardt-delagoa-bay",
+      "kind": "event",
+      "title": "Tregardt's trek reaches Delagoa Bay",
+      "date": "1838-04"
+     },
+     {
+      "id": "evt-1842-congella",
+      "kind": "event",
+      "title": "Congella and Dick King's ride",
+      "date": "1842-05-23"
+     },
+     {
+      "id": "evt-1843-natal-annexed",
+      "kind": "event",
+      "title": "Britain annexes Natal",
+      "date": "1843-05-12"
+     },
+     {
+      "id": "evt-1825-adam-koks-land",
+      "kind": "event",
+      "title": "Adam Kok's Land · Philippolis Captaincy",
+      "date": "1825"
+     },
+     {
+      "id": "evt-1899-boers-invade-natal-and-the-cape",
+      "kind": "event",
+      "title": "Boer commandos invade Natal and the Cape Colony",
+      "date": "1899-10-12"
+     },
+     {
+      "id": "per-piet-retief",
+      "kind": "person",
+      "title": "Piet Retief",
+      "date": "1780-11-12"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q175289",
+   "name": "Moses Mabhida Stadium",
+   "name_af": "Moses Mabhidastadion",
+   "type": "stadium",
+   "lng": 31.0303,
+   "lat": -29.829,
+   "atlas": {
+    "card_text": "The Moses Mabhida Stadium is a soccer stadium in Durban in the KwaZulu-Natal province of South Africa, named after Moses Mabhida, a former general secretary of the South African Communist Party. A multi-use stadium, it became a venue for several events, like bungee jumping, concerts, cricket, soccer, golf practice, motorsports and rugby union.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "site-dick-king-statue-durban",
+      "kind": "site",
+      "title": "Dick King Memorial, Durban",
+      "date": "1915",
+      "km": 3.7
+     },
+     {
+      "id": "evt-1842-congella",
+      "kind": "event",
+      "title": "Congella and Dick King's ride",
+      "date": "1842-05-23",
+      "km": 5.9
+     },
+     {
+      "id": "evt-1949-durban-riots",
+      "kind": "event",
+      "title": "Durban riots",
+      "date": "1949-01",
+      "km": 7.2
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q223649",
+   "name": "Tugela Falls",
+   "name_af": "Tugelawaterval",
+   "type": "nature",
+   "lng": 28.8941,
+   "lat": -28.7522,
+   "atlas": {
+    "card_text": "Tugela Falls is a complex of seasonal waterfalls located in the Drakensberg of Royal Natal National Park in KwaZulu-Natal Province, Republic of South Africa. According to some measurements, it is the world's tallest waterfall. A revisited validation of waterfall measurements is not available and there is still uncertainty whether Tugela or Venezuela's Angel Falls is the tallest.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q310719",
+   "name": "ISimangaliso Wetland Park",
+   "name_af": "ISimangaliso-vleilandpark",
+   "type": "heritage",
+   "lng": 32.5,
+   "lat": -28,
+   "atlas": {
+    "card_text": "iSimangaliso Wetland Park is situated on the east coast of KwaZulu-Natal, South Africa, about 235 km (146 mi) north of Durban by road. It is South Africa's third-largest protected area, spanning 280 km (170 mi) of coastline, from the Mozambican border in the north to Mapelane south of the Lake St. Lucia estuary, and made up of around 3,280 km2 (1,270 sq mi) of natural ecosystems, managed by the iSimangaliso Authority.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q211055",
+   "name": "Mahikeng",
+   "name_af": "Mahikeng",
+   "type": "town",
+   "lng": 25.64417,
+   "lat": -25.86528,
+   "atlas": {
+    "card_text": "Mafikeng (Tswana for \"Place of Rocks\"), officially known as Mahikeng and alternatively known as Mafeking, is the capital city of the North West province of South Africa. It was also the capital of the Bechuanaland Protectorate (modern Botswana) until 1965, despite being located outside the protectorate. Close to South Africa's border with Botswana, Mafikeng is northeast of Cape Town and west of Johannesburg. In 2001 it had a population of 49,300. In 2007 Mafikeng was reported to have a population of 250,000, of which the CBD constituted between 69,000 and 75,000. It is built on the open veld at an elevation of , by the banks of the Upper Molopo River. The Madibi goldfields are some south of the town.",
+    "facts": [
+     {
+      "text": "During the 1899–1900 siege, boys of the Mafeking Cadet Corps carried messages and kept watch; they helped inspire Baden-Powell's Scout movement.",
+      "text_af": "Tydens die beleg van 1899–1900 het seuns van die Mafeking-kadetkorps boodskappe gedra en wag gestaan; hulle het Baden-Powell se Padvindersbeweging help inspireer.",
+      "src": [
+       "src-wiki-mafeking-cadets",
+       "src-nationaltrust-brownsea"
+      ]
+     }
+    ],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1900-ramathlabana-mafeking",
+      "kind": "event",
+      "title": "Engagement at Ramathlabana (Mafeking)",
+      "date": "1900-03-31",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-mafeking",
+      "kind": "event",
+      "title": "Attack on Mafeking",
+      "date": "1900-05-10",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1899-mafeking-cadet-corps",
+      "kind": "event",
+      "title": "The Mafeking Cadet Corps, an inspiration for Scouting",
+      "date": "1899-10",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1899-game-tree-fort-platboomfort",
+      "kind": "event",
+      "title": "Skirmish at Game Tree Fort (Platboomfort)",
+      "date": "1899-12-26",
+      "km": 0.6
+     },
+     {
+      "id": "evt-1899-mafeking",
+      "kind": "event",
+      "title": "Siege of Mafeking",
+      "date": "1899-10-13",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1899-fort-near-mafeking",
+      "kind": "event",
+      "title": "Attack on fort near Mafeking",
+      "date": "1899-12-10",
+      "km": 1.7
+     },
+     {
+      "id": "evt-1994-bophuthatswana-crisis",
+      "kind": "event",
+      "title": "Bophuthatswana crisis",
+      "date": "1994-03",
+      "km": 5.2
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q189337",
+   "name": "Royal Bafokeng Stadium",
+   "name_af": "Royal Bafokeng-stadion",
+   "type": "stadium",
+   "lng": 27.16083,
+   "lat": -25.57861,
+   "atlas": {
+    "card_text": "The Royal Bafokeng Sports Palace is a soccer, rugby and athletics stadium in Phokeng near Rustenburg, South Africa. It was built and is managed by the Royal Bafokeng Nation. It was used as the home stadium for Premiership club Platinum Stars, and is used, from 2026, by Marumo Gallants, who relocated there from Bloemfontein. The Leopards rugby team host large attendance matches during the Currie Cup at the stadium, instead of their usual home ground, Olën Park.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "site-gandhi-rustenburg",
+      "kind": "site",
+      "title": "Gandhi Memorial, Rustenburg district",
+      "date": "2015",
+      "km": 4.8
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q5465",
+   "name": "Cape Town",
+   "name_af": "Kaapstad",
+   "type": "town",
+   "lng": 18.42389,
+   "lat": -33.92528,
+   "atlas": {
+    "card_text": "Cape Town is the legislative capital of South Africa. It is the country's oldest city and the seat of the Parliament of South Africa. Cape Town is the capital and largest city of the Western Cape, and the country's second-most populous city, after Johannesburg. The city is part of the City of Cape Town metropolitan municipality. The city is known for its harbour, its natural setting in the Cape Floristic Region, and landmarks such as Table Mountain and Cape Point. Located on the shore of Table Bay, the City Bowl is the oldest urban area in the Western Cape, containing significant cultural heritage and the central business district. The metropolitan area has a long coastline on the Atlantic Ocean, stretching from Gordon's Bay to Atlantis.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1686-cape-night-watch",
+      "kind": "event",
+      "title": "Cape Town's first police: the fiscal's men and the night watch",
+      "date": "1686",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1825-sterling-at-the-cape",
+      "kind": "economy",
+      "title": "Pounds, shillings and pence replace the rixdollar",
+      "date": "1825",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1828-ordinance-50",
+      "kind": "event",
+      "title": "Ordinance 50: the Khoikhoi freed from the pass laws",
+      "date": "1828-07-17",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1899-buller-lands-at-cape-town",
+      "kind": "event",
+      "title": "General Buller lands at Cape Town",
+      "date": "1899-10-31",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1899-buller-leaves-for-natal",
+      "kind": "event",
+      "title": "Buller leaves Cape Town for Natal",
+      "date": "1899-11-22",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-roberts-arrives-at-cape-town",
+      "kind": "event",
+      "title": "Lord Roberts arrives in Cape Town",
+      "date": "1900-01-10",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-milner-administrator-of-the-new-colonies",
+      "kind": "event",
+      "title": "Milner appointed administrator of the new colonies",
+      "date": "1900-10-08",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-buller-returns-to-england",
+      "kind": "event",
+      "title": "Buller leaves South Africa",
+      "date": "1900-10-24",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-roberts-leaves-south-africa",
+      "kind": "event",
+      "title": "Lord Roberts leaves South Africa",
+      "date": "1900-12-11",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1900-martial-law-in-the-northern-cape",
+      "kind": "event",
+      "title": "Martial law proclaimed in the northern Cape districts",
+      "date": "1900-12-20",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1901-cape-colonial-defence-force",
+      "kind": "event",
+      "title": "The Cape calls out its Colonial Defence Force",
+      "date": "1901-01-01",
+      "km": 0.0
+     },
+     {
+      "id": "evt-1901-martial-law-extended",
+      "kind": "event",
+      "title": "Martial law extended over the whole Cape Colony",
+      "date": "1901-10-09",
+      "km": 0.0
+     },
+     {
+      "id": "law-1809-caledon-code",
+      "kind": "law",
+      "title": "The Caledon Code (Hottentot Proclamation)",
+      "date": "1809-11-01",
+      "km": 0.0
+     },
+     {
+      "id": "law-1760-cape-slave-passes",
+      "kind": "law",
+      "title": "First pass rules: enslaved people at the Cape",
+      "date": "1760",
+      "km": 0.3
+     },
+     {
+      "id": "law-1834-cape-emancipation",
+      "kind": "law",
+      "title": "Slavery abolished at the Cape",
+      "date": "1834-12-01",
+      "km": 0.3
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "evt-1652-van-riebeeck-arrives",
+      "kind": "event",
+      "title": "Jan van Riebeeck arrives at the Cape",
+      "date": "1652-04-06"
+     },
+     {
+      "id": "evt-1679-stellenbosch-founded",
+      "kind": "event",
+      "title": "Simon van der Stel founds Stellenbosch",
+      "date": "1679-11"
+     },
+     {
+      "id": "evt-1686-cape-night-watch",
+      "kind": "event",
+      "title": "Cape Town's first police: the fiscal's men and the night watch",
+      "date": "1686"
+     },
+     {
+      "id": "evt-1694-sheikh-yusuf-arrives",
+      "kind": "event",
+      "title": "Sheikh Yusuf of Makassar arrives in exile at the Cape",
+      "date": "1694-04-02"
+     },
+     {
+      "id": "evt-1795-muizenberg",
+      "kind": "event",
+      "title": "The Battle of Muizenberg and the end of VOC rule",
+      "date": "1795-08-07"
+     },
+     {
+      "id": "evt-1806-blaauwberg",
+      "kind": "battle",
+      "title": "Battle of Blaauwberg",
+      "date": "1806-01-08"
+     },
+     {
+      "id": "evt-1834-cape-emancipation",
+      "kind": "event",
+      "title": "Emancipation: slavery ends at the Cape",
+      "date": "1834-12-01"
+     },
+     {
+      "id": "evt-1899-buller-lands-at-cape-town",
+      "kind": "event",
+      "title": "General Buller lands at Cape Town",
+      "date": "1899-10-31"
+     },
+     {
+      "id": "evt-1899-buller-leaves-for-natal",
+      "kind": "event",
+      "title": "Buller leaves Cape Town for Natal",
+      "date": "1899-11-22"
+     },
+     {
+      "id": "evt-1900-roberts-arrives-at-cape-town",
+      "kind": "event",
+      "title": "Lord Roberts arrives in Cape Town",
+      "date": "1900-01-10"
+     },
+     {
+      "id": "evt-1900-buller-returns-to-england",
+      "kind": "event",
+      "title": "Buller leaves South Africa",
+      "date": "1900-10-24"
+     },
+     {
+      "id": "evt-1900-roberts-leaves-south-africa",
+      "kind": "event",
+      "title": "Lord Roberts leaves South Africa",
+      "date": "1900-12-11"
+     },
+     {
+      "id": "evt-1901-milner-moves-to-johannesburg",
+      "kind": "event",
+      "title": "Milner moves his headquarters to Johannesburg",
+      "date": "1901-02-28"
+     },
+     {
+      "id": "evt-1910-union",
+      "kind": "event",
+      "title": "Union of South Africa formed",
+      "date": "1910-05-31"
+     },
+     {
+      "id": "evt-1914-imperial-garrison-leaves",
+      "kind": "event",
+      "title": "The British imperial garrison leaves South Africa",
+      "date": "1914-09"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "town:Q370456",
+   "name": "George",
+   "name_af": "George",
+   "type": "town",
+   "lng": 22.45,
+   "lat": -33.9667,
+   "atlas": {
+    "card_text": "George is a city in the Western Cape province of South Africa. The city is a popular holiday and conference centre, as well as the administrative and commercial hub and the seat of the Garden Route District Municipality. It is named after the British King George III. The city is situated roughly halfway between Cape Town and Gqeberha (Port Elizabeth) on the Garden Route. It is situated on a 10-kilometre plateau between the Outeniqua Mountains to the north and the Indian Ocean to the south. The former township of Pacaltsdorp, now a fully incorporated suburb, lies to the south. George is well known for being the burial place of former South African Prime Minister and President P. W. Botha.",
+    "facts": [],
+    "saho": "https://www.sahistory.org.za/place/george-division",
+    "records_within_10_km": [],
+    "records_naming_it": [
+     {
+      "id": "evt-1795-muizenberg",
+      "kind": "event",
+      "title": "The Battle of Muizenberg and the end of VOC rule",
+      "date": "1795-08-07"
+     },
+     {
+      "id": "evt-1850-boomah-pass",
+      "kind": "event",
+      "title": "Battle of Boomah Pass",
+      "date": "1850-12-24"
+     },
+     {
+      "id": "evt-1843-kok-treaty",
+      "kind": "event",
+      "title": "Napier treaty with Adam Kok III",
+      "date": "1843"
+     },
+     {
+      "id": "evt-1854-orange-river-convention",
+      "kind": "event",
+      "title": "The Orange River Convention: the Orange Free State is born",
+      "date": "1854-02-23"
+     },
+     {
+      "id": "evt-1881-majuba",
+      "kind": "battle",
+      "title": "Battle of Majuba",
+      "date": "1881-02-27"
+     },
+     {
+      "id": "evt-1886-witwatersrand-gold",
+      "kind": "economy",
+      "title": "Gold reef found on the Witwatersrand",
+      "date": "1886"
+     },
+     {
+      "id": "evt-1869-kokstad-mission",
+      "kind": "event",
+      "title": "Kokstad · The invitation to William Dower",
+      "date": "1869"
+     },
+     {
+      "id": "evt-1899-rietfontein",
+      "kind": "event",
+      "title": "Battle of Rietfontein",
+      "date": "1899-10-24"
+     },
+     {
+      "id": "evt-1901-bakenlaagte",
+      "kind": "event",
+      "title": "Battle of Bakenlaagte",
+      "date": "1901-10-30"
+     },
+     {
+      "id": "evt-1960-pratley-putty",
+      "kind": "event",
+      "title": "Pratley Putty, the epoxy said to have gone to the Moon",
+      "date": "1960"
+     },
+     {
+      "id": "per-george-white",
+      "kind": "person",
+      "title": "George White",
+      "date": "1835-07-06"
+     },
+     {
+      "id": "per-george-pomeroy-colley",
+      "kind": "person",
+      "title": "George Pomeroy Colley",
+      "date": "1835-11-01"
+     },
+     {
+      "id": "per-george-henri-anne-marie-victor-de-villebois-mareuil",
+      "kind": "person",
+      "title": "George Henri Anne-Marie Victor de Villebois-Mareuil",
+      "date": "1847-03-22"
+     },
+     {
+      "id": "per-george-farrar",
+      "kind": "person",
+      "title": "George Farrar",
+      "date": "1859-06-17"
+     },
+     {
+      "id": "per-george-benson",
+      "kind": "person",
+      "title": "George Benson",
+      "date": "1861"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q213360",
+   "name": "Table Mountain",
+   "name_af": "Tafelberg",
+   "type": "mountain",
+   "lng": 18.41352,
+   "lat": -33.96216,
+   "atlas": {
+    "card_text": "Table Mountain is a flat-topped mountain forming a prominent landmark overlooking the city of Cape Town in South Africa.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1503-saldanhakhoikhoi-clash",
+      "kind": "event",
+      "title": "Saldanha–Khoikhoi clash",
+      "date": "1503",
+      "km": 3.7
+     },
+     {
+      "id": "evt-1510-salt-river",
+      "kind": "event",
+      "title": "Battle of Salt River",
+      "date": "1510-03-01",
+      "km": 3.7
+     },
+     {
+      "id": "evt-1795-capitulation-of-the-cape",
+      "kind": "event",
+      "title": "Capitulation of the Cape",
+      "date": "1795-09-16",
+      "km": 3.7
+     },
+     {
+      "id": "evt-1772-lodge-de-goede-hoop",
+      "kind": "event",
+      "title": "The first masonic lodge in South Africa: De Goede Hoop",
+      "date": "1772-05",
+      "km": 3.8
+     },
+     {
+      "id": "site-jan-smuts-company-garden",
+      "kind": "site",
+      "title": "Jan Smuts statue, Company's Garden",
+      "date": "1964-05-29",
+      "km": 3.8
+     },
+     {
+      "id": "site-cape-town-heavy-artillery-memorial",
+      "kind": "site",
+      "title": "Heavy Artillery Memorial, Cape Town",
+      "date": "1970-04-26",
+      "km": 3.8
+     },
+     {
+      "id": "site-louis-botha-memorial-cape-town",
+      "kind": "site",
+      "title": "Louis Botha Memorial, Cape Town",
+      "date": "1930",
+      "km": 3.9
+     },
+     {
+      "id": "evt-1659-first-cape-wine",
+      "kind": "event",
+      "title": "First wine pressed from Cape grapes",
+      "date": "1659-02-02",
+      "km": 3.9
+     },
+     {
+      "id": "law-1952-passes-act",
+      "kind": "law",
+      "title": "Abolition of Passes Act introduces the reference book (dompas)",
+      "date": "1952",
+      "km": 4.1
+     },
+     {
+      "id": "law-1986-pass-laws-end",
+      "kind": "law",
+      "title": "The pass laws are scrapped",
+      "date": "1986-04-18",
+      "km": 4.1
+     },
+     {
+      "id": "evt-1993-nuclear-weapons-disclosed",
+      "kind": "event",
+      "title": "De Klerk reveals that South Africa built and dismantled nuclear weapons",
+      "date": "1993-03-24",
+      "km": 4.1
+     },
+     {
+      "id": "law-2006-civil-union-act",
+      "kind": "law",
+      "title": "Civil Union Act: same-sex marriage becomes legal",
+      "date": "2006-11-30",
+      "km": 4.1
+     },
+     {
+      "id": "site-queen-victoria-statue-cape-town",
+      "kind": "site",
+      "title": "Queen Victoria statue, Parliament, Cape Town",
+      "date": "1890-01-21",
+      "km": 4.1
+     },
+     {
+      "id": "law-1760-cape-slave-passes",
+      "kind": "law",
+      "title": "First pass rules: enslaved people at the Cape",
+      "date": "1760",
+      "km": 4.1
+     },
+     {
+      "id": "law-1834-cape-emancipation",
+      "kind": "law",
+      "title": "Slavery abolished at the Cape",
+      "date": "1834-12-01",
+      "km": 4.1
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q951305",
+   "name": "University of Cape Town",
+   "name_af": "Universiteit van Kaapstad",
+   "type": "university",
+   "lng": 18.46056,
+   "lat": -33.9575,
+   "atlas": {
+    "card_text": "The University of Cape Town (UCT) is a public research university in Cape Town, South Africa.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "site-rhodes-statue-uct",
+      "kind": "site",
+      "title": "Former Cecil Rhodes statue, UCT",
+      "date": "1934",
+      "km": 0.2
+     },
+     {
+      "id": "evt-1659-first-khoikhoi-dutch-war",
+      "kind": "event",
+      "title": "The First Khoikhoi–Dutch War",
+      "date": "1659-05-19",
+      "km": 0.9
+     },
+     {
+      "id": "evt-1657-free-burghers",
+      "kind": "event",
+      "title": "The first free burghers farm along the Liesbeek",
+      "date": "1657-02-21",
+      "km": 1.5
+     },
+     {
+      "id": "evt-1967-first-heart-transplant",
+      "kind": "event",
+      "title": "World's first human heart transplant",
+      "date": "1967-12-03",
+      "km": 1.9
+     },
+     {
+      "id": "evt-1803-cape-returned",
+      "kind": "event",
+      "title": "Britain hands the Cape back to the Dutch",
+      "date": "1803-02-20",
+      "km": 4.6
+     },
+     {
+      "id": "evt-1814-cape-ceded",
+      "kind": "event",
+      "title": "The Cape is ceded to Britain",
+      "date": "1814-08-13",
+      "km": 4.6
+     },
+     {
+      "id": "evt-1914-imperial-garrison-leaves",
+      "kind": "event",
+      "title": "The British imperial garrison leaves South Africa",
+      "date": "1914-09",
+      "km": 4.6
+     },
+     {
+      "id": "site-castle-of-good-hope",
+      "kind": "site",
+      "title": "Castle of Good Hope",
+      "date": "1666-01-02",
+      "km": 4.6
+     },
+     {
+      "id": "evt-1686-cape-night-watch",
+      "kind": "event",
+      "title": "Cape Town's first police: the fiscal's men and the night watch",
+      "date": "1686",
+      "km": 4.9
+     },
+     {
+      "id": "evt-1825-sterling-at-the-cape",
+      "kind": "economy",
+      "title": "Pounds, shillings and pence replace the rixdollar",
+      "date": "1825",
+      "km": 4.9
+     },
+     {
+      "id": "evt-1828-ordinance-50",
+      "kind": "event",
+      "title": "Ordinance 50: the Khoikhoi freed from the pass laws",
+      "date": "1828-07-17",
+      "km": 4.9
+     },
+     {
+      "id": "evt-1899-buller-lands-at-cape-town",
+      "kind": "event",
+      "title": "General Buller lands at Cape Town",
+      "date": "1899-10-31",
+      "km": 4.9
+     },
+     {
+      "id": "evt-1899-buller-leaves-for-natal",
+      "kind": "event",
+      "title": "Buller leaves Cape Town for Natal",
+      "date": "1899-11-22",
+      "km": 4.9
+     },
+     {
+      "id": "evt-1900-roberts-arrives-at-cape-town",
+      "kind": "event",
+      "title": "Lord Roberts arrives in Cape Town",
+      "date": "1900-01-10",
+      "km": 4.9
+     },
+     {
+      "id": "evt-1900-milner-administrator-of-the-new-colonies",
+      "kind": "event",
+      "title": "Milner appointed administrator of the new colonies",
+      "date": "1900-10-08",
+      "km": 4.9
+     }
+    ],
+    "records_naming_it": [
+     {
+      "id": "per-allan-cormack",
+      "kind": "person",
+      "title": "Allan MacLeod Cormack",
+      "date": "1924-02-23"
+     },
+     {
+      "id": "per-hamilton-naki",
+      "kind": "person",
+      "title": "Hamilton Naki",
+      "date": "1926-06-26"
+     }
+    ]
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  },
+  {
+   "key": "poi:Q1974274",
+   "name": "Cape Floristic Region",
+   "name_af": "Kaapse floraryk",
+   "type": "heritage",
+   "lng": 18.375,
+   "lat": -34.16667,
+   "atlas": {
+    "card_text": "The Cape Floral Region is a floristic region located near the southern tip of South Africa. It is the only floristic region of the Cape Floristic Kingdom, and includes only one floristic province, known as the Cape Floristic Province.",
+    "facts": [],
+    "saho": null,
+    "records_within_10_km": [
+     {
+      "id": "evt-1795-capture-of-simon-s-town",
+      "kind": "event",
+      "title": "Capture of Simon's Town",
+      "date": "1795-07-14",
+      "km": 5.2
+     },
+     {
+      "id": "evt-1957-simonstown-handover",
+      "kind": "event",
+      "title": "Britain hands Simon's Town to the South African Navy",
+      "date": "1957-04-02",
+      "km": 5.6
+     },
+     {
+      "id": "site-just-nuisance-statue",
+      "kind": "site",
+      "title": "Just Nuisance bronze statue, Simon's Town",
+      "date": "1985",
+      "km": 5.7
+     },
+     {
+      "id": "evt-1939-just-nuisance",
+      "kind": "event",
+      "title": "Just Nuisance, the Great Dane enlisted in the Royal Navy",
+      "date": "1939-08-25",
+      "km": 6.1
+     }
+    ],
+    "records_naming_it": []
+   },
+   "wikidata": null,
+   "wikipedia": {
+    "en": null,
+    "af": null
+   }
+  }
+ ]
+}
