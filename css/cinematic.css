@@ -673,3 +673,56 @@ body.region-open .cat-widget, body.region-open .ppl-widget { visibility: hidden;
 .ocean-mark.compact .om-line, .ocean-mark.compact .om-k, .ocean-mark.compact .om-rows li:nth-child(n+3) { display: none; }
 .ocean-mark.compact .om-title { font-size: 16px; }
 @media (max-width: 760px) { .ocean-mark.compact .om-rows li:nth-child(n+2), .ocean-mark.compact .om-rows span { display: none; } .ocean-mark .om-go { padding: 5px 8px; font-size: 10px; } }
+
+/* ------------------------------------------------------------ 18 Dec: nothing on the map overlaps; smaller on phones (owner) */
+/* the heading's card opens its journey or event; its smallest form is the title and date alone */
+.ocean-mark .om-card[data-story], .ocean-mark .om-card[data-rec] { cursor: pointer; }
+.ocean-mark.mini .om-k, .ocean-mark.mini .om-line, .ocean-mark.mini .om-acts, .ocean-mark.mini .om-rows { display: none; }
+.ocean-mark.mini .om-card { padding: 4px 10px 5px; gap: 1px; border-top-width: 2px; }
+.ocean-mark.mini .om-title { font-size: 14px; }
+.ocean-mark.mini .om-date { font-size: 11px; }
+/* the open calendar never runs under the map buttons: it scrolls inside the room it has (js/minical.js sets the height) */
+.mini-cal:not(.folded) { display: flex; flex-direction: column; }
+.mini-cal .mc-head { flex: none; }
+.mini-cal .mc-body { min-height: 0; overflow: auto; }
+@media (max-width: 760px) {
+  /* headings: smaller type, one row under the newest, the card itself is the button */
+  .ocean-mark { width: min(240px, 64vw); }
+  .ocean-mark.compact { max-width: min(220px, 58vw); }
+  .ocean-mark .om-card { padding: 5px 9px 6px; gap: 1px; border-top-width: 2px; }
+  .ocean-mark .om-k { font-size: 8.5px; letter-spacing: 0.18em; }
+  .ocean-mark .om-title, .ocean-mark.compact .om-title { font-size: 13.5px; letter-spacing: 0.04em; }
+  .ocean-mark .om-date { font-size: 10.5px; letter-spacing: 0.06em; }
+  .ocean-mark .om-line { font-size: 11px; }
+  .ocean-mark.compact .om-acts { display: none; }
+  .ocean-mark .om-rows { margin-top: 3px; gap: 2px; }
+  .ocean-mark .om-rows button { padding: 3px 7px; }
+  .ocean-mark .om-rows b { font-size: 10.5px; }
+  .ocean-mark.mini .om-title { font-size: 12px; }
+  .ocean-mark.mini .om-date { font-size: 10px; }
+  .ocean-mark.boom::before { width: 90px; height: 90px; margin: -45px 0 0 -45px; }
+  /* calendar: bottom left over the Atlantic, the folded bar a small pill, the open month compact */
+  .mini-cal { left: 8px; right: auto; bottom: 8px; width: 210px; }
+  .mini-cal.folded { width: auto; max-width: calc(100% - 60px); }
+  .mini-cal .mc-k { display: none; }
+  .mini-cal .mc-head { padding: 2px; gap: 0; }
+  .mini-cal .mc-title { padding: 3px 4px; }
+  .mini-cal .mc-title b { font-size: 13px; }
+  .mini-cal .mc-nav, .mini-cal .mc-fold { width: 24px; font-size: 15px; }
+  .mini-cal .mc-fold { font-size: 11px; }
+  .mini-cal .mc-body { padding: 4px 6px 6px; }
+  .mini-cal .mc-wd { font-size: 8.5px; padding-bottom: 2px; }
+  .mini-cal .mc-day { height: 23px; font-size: 10.5px; }
+  .mini-cal .mc-day .n { top: 3px; }
+  .mini-cal .mc-day .dots { bottom: 2px; }
+  .mini-cal .mc-day .dots i { width: 4px; height: 4px; }
+  .mini-cal .mc-list { max-height: 90px; }
+  .mini-cal .mc-list li button { font-size: 11.5px; }
+  .mini-cal .mc-go { margin-top: 6px; }
+  .mini-cal .mc-go input { font-size: 11.5px; padding: 4px 9px; }
+  /* the map's own buttons and the two widgets a size smaller */
+  .maplibregl-ctrl-group button { width: 30px; height: 30px; }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl { margin: 0 0 6px; }
+  .cw-btn, .pw-btn { padding: 5px 10px; font-size: 10px; gap: 6px; }
+  .ppl-widget { top: 42px; }
+}

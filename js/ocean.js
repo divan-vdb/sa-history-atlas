@@ -112,7 +112,7 @@ function render(boom) {
   const [first, ...rest] = shown;
   const w = words(first);
   const act = (x) => x.story ? `data-story="${esc(x.story)}"` : (x.record ? `data-rec="${esc(x.record)}"` : '');
-  el.innerHTML = `<div class="om-card${boom ? ' boom' : ''}" style="--sc:${COLORS[first.series]}">
+  el.innerHTML = `<div class="om-card${boom ? ' boom' : ''}" ${act(first)} style="--sc:${COLORS[first.series]}">
       <span class="om-k">${esc(t(`ocean.series.${first.series}`))}</span>
       <b class="om-title">${esc(w.title)}</b>
       <span class="om-date">${esc(w.date)}</span>
@@ -167,17 +167,37 @@ function shortName(x) {
   return (L(x, 'title') ?? '').replace(/^(The|Die)\s+/i, '').replace(/\s+(se trek|trek|rides to Natal|ry Natal toe)$/i, '').replace(/['’]s$/, '');
 }
 
-/** Keep the headings over the sea just above (or beside) the "Indian Ocean" label, clear of the calendar, the map
- *  buttons and the panels, and over as little land as possible; when there is no room for everything they shrink to
- *  the newest heading's title and date and a short list. The choice is made when the map stops moving; while it
- *  moves the headings simply follow the label. */
-let chosen = null;   // { spot index, compact }
+/** Keep the headings over the sea near the "Indian Ocean" label, over as little land as possible, and never on top
+ *  of the calendar, the map buttons, the widgets or the panels (owner, 18 Dec 2026). They step down in size until
+ *  they fit: the full card, then the short form (title, date, one row), then title and date alone; with no free
+ *  room at all they wait out of sight. Phones start at the short form. The choice is made when the map stops moving;
+ *  while it moves the headings follow the label and hide for a moment if they would cross a widget. */
+const PAD = 6;                                              // clear space kept around every widget
+const LEVELS_WIDE = ['full', 'compact', 'mini'], LEVELS_NARROW = ['compact', 'mini'];
+const OBSTACLES = ['.mini-cal', '.maplibregl-ctrl-top-right > *', '.maplibregl-ctrl-bottom-right > *', '.maplibregl-ctrl-bottom-left > *',
+  '.hud-era', '.cat-widget > *', '.ppl-widget > *', '.insight', '.replica-chip', '.region-pill', '.callout'];
+let chosen = null;   // { i: spot index, level }
+let obstacles = [];  // widget boxes (padded), measured when the map stops
+const setLevel = (lv) => { el.classList.toggle('compact', lv !== 'full'); el.classList.toggle('mini', lv === 'mini'); };
+const hitArea = (r) => obstacles.reduce((a, o) => a + Math.max(0, Math.min(r.r, o.r) - Math.max(r.l, o.l)) * Math.max(0, Math.min(r.b, o.b) - Math.max(r.t, o.t)), 0);
+let watched = new WeakSet(), resizeWatch = null;
+function measureObstacles(box) {
+  resizeWatch ??= new ResizeObserver(() => place(true));
+  return OBSTACLES.flatMap(sel => [...document.querySelectorAll(sel)])
+    .filter(o => o !== el && !el.contains(o) && o.offsetParent && !o.hidden && getComputedStyle(o).visibility !== 'hidden')
+    .map(o => {
+      if (!watched.has(o)) { watched.add(o); resizeWatch.observe(o); }   // the calendar folding or a widget opening moves the headings
+      const r = o.getBoundingClientRect();
+      return { l: r.left - box.left - PAD, r: r.right - box.left + PAD, t: r.top - box.top - PAD, b: r.bottom - box.top + PAD };
+    })
+    .filter(o => o.r - o.l > 2 * PAD + 1 && o.b - o.t > 2 * PAD + 1);
+}
 function place(full = true) {
   if (!el || el.hidden || !map) return;
   const box = map.getContainer().getBoundingClientRect();
   const narrow = matchMedia('(max-width: 760px)').matches;
-  let left = 8, right = box.width - 8;
-  const top = 64, bottom = box.height - 8;
+  let left = 6, right = box.width - 6;
+  const top = 6, bottom = box.height - 6;
   const panel = document.getElementById('panel'), rp = document.querySelector('.region-panel:not([hidden])');
   if (!narrow) {
     if (panel && !panel.hidden && document.body.classList.contains('panel-open')) right = Math.min(right, panel.getBoundingClientRect().left - box.left - 10);
@@ -185,20 +205,24 @@ function place(full = true) {
   }
   const lab = map.project(LABEL);
   // only over the ocean: when the "Indian Ocean" heading itself is out of sight, so are these
-  const seen = lab.x > left - 60 && lab.x < right + 60 && lab.y > top && lab.y < box.height + 30;
+  const seen = lab.x > left - 60 && lab.x < right + 60 && lab.y > 0 && lab.y < box.height + 30;
   el.style.visibility = seen ? '' : 'hidden';
   if (!seen) return;
-  const obstacles = ['.mini-cal', '.maplibregl-ctrl-top-right', '.maplibregl-ctrl-bottom-right', '.hud-era', '.ppl-widget', '.cat-widget']
-    .flatMap(sel => [...document.querySelectorAll(sel)]).filter(o => o.offsetParent && !o.hidden)
-    .map(o => { const r = o.getBoundingClientRect(); return { l: r.left - box.left, r: r.right - box.left, t: r.top - box.top, b: r.bottom - box.top }; })
-    .filter(o => o.r > o.l && o.b > o.t);
-  const cal = obstacles.find(o => { const mc = document.querySelector('.mini-cal'); if (!mc?.offsetParent) return false; const r = mc.getBoundingClientRect(); return Math.abs(r.left - box.left - o.l) < 1 && Math.abs(r.top - box.top - o.t) < 1; });
-  const half = 125;   // about half the width of the "INDIAN OCEAN" heading at this size
-  const spots = (w, hgt) => [[lab.x, lab.y - 16], [lab.x, lab.y + 24 + hgt], [lab.x - w / 2 - half, lab.y + 22], [lab.x + w / 2 + half, lab.y + 22],
-    ...(cal ? [[cal.l - w / 2 - 12, lab.y + 22], [cal.l - w / 2 - 12, lab.y - 16], [cal.l - w / 2 - 12, bottom]] : [])];
+  const half = narrow ? 70 : 125;   // about half the width of the "INDIAN OCEAN" heading at this size
+  // where the headings may stand: near the label first, then tucked against each widget, then in the map's corners
+  const spots = (w, hgt) => {
+    const s = [[lab.x, lab.y - 16], [lab.x, lab.y + 24 + hgt], [lab.x - w / 2 - half, lab.y + 22], [lab.x + w / 2 + half, lab.y + 22]];
+    for (const dx of [-1, -0.5, 0.5, 1]) for (const dy of [-1.5, -0.5, 0.5, 1.5]) s.push([lab.x + dx * w, lab.y + dy * hgt]);
+    for (const o of obstacles) s.push([o.l + w / 2, o.t], [o.r - w / 2, o.t], [o.l - w / 2, o.b], [o.r + w / 2, o.b],
+      [o.l + w / 2, o.b + hgt], [o.r - w / 2, o.b + hgt], [o.l - w / 2, o.t + hgt], [o.r + w / 2, o.t + hgt]);
+    s.push([left + w / 2, bottom], [right - w / 2, bottom], [(left + right) / 2, bottom], [left + w / 2, top + hgt], [right - w / 2, top + hgt], [(left + right) / 2, top + hgt]);
+    return s;
+  };
   const clampAt = (cx, by, w, hgt) => ({
     x: Math.min(Math.max(cx, left + w / 2), Math.max(left + w / 2, right - w / 2)),
     y: Math.min(Math.max(by, top + hgt), bottom) });
+  const rectAt = (p, w, hgt) => ({ l: p.x - w / 2, r: p.x + w / 2, t: p.y - hgt, b: p.y });
+  const fits = (p, w, hgt) => w <= right - left + 0.5 && hgt <= bottom - top + 0.5 && hitArea(rectAt(p, w, hgt)) === 0;
   const landShare = (x, y, w, hgt) => {   // how much of the box lies over land, sampled on a grid
     if (!map.getLayer('land')) return 0;
     let n = 0, on = 0;
@@ -208,28 +232,38 @@ function place(full = true) {
     }
     return on / n;
   };
-  const score = (x, y, w, hgt) => {
-    const rect = { l: x - w / 2, r: x + w / 2, t: y - hgt, b: y };
-    const hit = obstacles.reduce((a, o) => a + Math.max(0, Math.min(rect.r, o.r) - Math.max(rect.l, o.l)) * Math.max(0, Math.min(rect.b, o.b) - Math.max(rect.t, o.t)), 0);
-    return hit / (w * hgt) * 4 + landShare(x, y, w, hgt);
-  };
-  if (full || !chosen) {
-    let best = null;
-    for (const compact of narrow ? [true] : [false, true]) {   // on a phone always the short form
-      el.classList.toggle('compact', compact);
-      const w = el.offsetWidth, hgt = el.offsetHeight;
-      spots(w, hgt).forEach(([cx, cy], i) => {
-        const { x, y } = clampAt(cx, cy, w, hgt);
-        const sc = score(x, y, w, hgt) + (compact ? 0.12 : 0) + i * 0.01;   // prefer the full card and the first spots
-        if (!best || sc < best.sc) best = { sc, i, compact };
-      });
-      if (best && best.sc < 0.15) break;   // good enough without shrinking
-    }
-    chosen = best;
+  const levels = narrow ? LEVELS_NARROW : LEVELS_WIDE;
+  if (!full && chosen && levels.includes(chosen.level)) {   // the map is moving: follow the label, never cross a widget
+    setLevel(chosen.level);
+    const w = el.offsetWidth, hgt = el.offsetHeight;
+    const sp = spots(w, hgt)[chosen.i] ?? spots(w, hgt)[0];
+    const p = clampAt(sp[0], sp[1], w, hgt);
+    el.style.left = `${Math.round(p.x)}px`; el.style.top = `${Math.round(p.y)}px`;
+    if (!fits(p, w, hgt)) el.style.visibility = 'hidden';
+    return;
   }
-  el.classList.toggle('compact', chosen.compact);
+  obstacles = measureObstacles(box);
+  let pick = null;
+  for (const [li, lv] of levels.entries()) {
+    setLevel(lv);
+    const w = el.offsetWidth, hgt = el.offsetHeight;
+    // the free spots, nearest the label first; only the nearest few are tested for land (that test is the costly one)
+    const free = spots(w, hgt).map(([cx, cy], i) => ({ i, p: clampAt(cx, cy, w, hgt) }))
+      .filter(c => fits(c.p, w, hgt))
+      .map(c => ({ ...c, d: Math.hypot(c.p.x - lab.x, c.p.y - hgt / 2 - lab.y) / Math.max(box.width, box.height) }))
+      .sort((a, b) => a.d - b.d).slice(0, 10);
+    for (const c of free) {
+      const land = landShare(c.p.x, c.p.y, w, hgt);
+      const sc = land + c.d * 0.6 + li * 0.25;   // over the sea, near the label, as large as possible
+      if (!pick || sc < pick.sc) pick = { sc, i: c.i, level: lv, land };
+    }
+    if (pick && pick.level === lv && pick.land <= 0.3) break;   // a good spot at this size: no need to shrink
+  }
+  if (!pick) { chosen = null; setLevel(levels[levels.length - 1]); el.style.visibility = 'hidden'; return; }   // no free room at all
+  chosen = pick;
+  setLevel(chosen.level);
   const w = el.offsetWidth, hgt = el.offsetHeight;
-  const sp = spots(w, hgt)[chosen.i] ?? spots(w, hgt)[0];
-  const { x, y } = clampAt(sp[0], sp[1], w, hgt);
-  el.style.left = `${Math.round(x)}px`; el.style.top = `${Math.round(y)}px`;
+  const sp = spots(w, hgt)[chosen.i];
+  const p = clampAt(sp[0], sp[1], w, hgt);
+  el.style.left = `${Math.round(p.x)}px`; el.style.top = `${Math.round(p.y)}px`;
 }

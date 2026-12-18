@@ -30,6 +30,23 @@ export function initMiniCal(stage, context) {
   root.addEventListener('submit', onSubmit);
   stage.append(root);
   render(true);
+  addEventListener('resize', fit);
+}
+
+/** The open calendar never runs under the map buttons or the widgets above it (owner, 18 Dec 2026): it is given the
+ *  height between its foot and the lowest button over it, and its month scrolls inside when that is short. */
+function fit() {
+  if (!root) return;
+  if (root.classList.contains('folded') || !root.offsetParent) { root.style.maxHeight = ''; return; }
+  root.style.maxHeight = '';
+  const stage = root.parentElement, cr = root.getBoundingClientRect();
+  let ceiling = stage.getBoundingClientRect().top + 8;
+  for (const n of stage.querySelectorAll('.maplibregl-ctrl-top-right > *, .cat-widget > button, .ppl-widget > button, .hud-era')) {
+    if (!n.offsetParent || getComputedStyle(n).visibility === 'hidden') continue;
+    const r = n.getBoundingClientRect();
+    if (r.right > cr.left - 6 && r.left < cr.right + 6) ceiling = Math.max(ceiling, r.bottom + 8);
+  }
+  if (cr.top < ceiling) root.style.maxHeight = `${Math.max(96, Math.floor(cr.bottom - ceiling))}px`;
 }
 
 function onClick(e) {
@@ -103,7 +120,7 @@ export function render(force = false) {
       <button type="button" class="mc-nav" data-mc="next" aria-label="${esc(t(deep ? 'minical.next_year' : 'minical.next'))}">›</button>
       <button type="button" class="mc-fold" data-mc="fold" aria-expanded="${!folded}" aria-label="${esc(t(folded ? 'minical.unfold' : 'minical.fold'))}" title="${esc(t(folded ? 'minical.unfold' : 'minical.fold'))}">${folded ? '▴' : '▾'}</button>
     </header>`;
-  if (folded) { root.innerHTML = head; return; }
+  if (folded) { root.innerHTML = head; fit(); return; }
   let grid = '', dayList = '';
   if (deep) {
     grid = `<p class="mc-deep">${esc(t('minical.deep'))}</p>`;
@@ -138,6 +155,7 @@ export function render(force = false) {
       ${msg ? `<p class="mc-msg${msgErr ? ' err' : ''}" role="status">${esc(msg)}</p>` : ''}
     </div>`;
   if (!deep) markIndex(y, m);
+  fit();
 }
 
 /** Days that have dated entries in the wider calendar index (SAHO, Wikidata) get a faint underline. */
