@@ -418,6 +418,12 @@ if (existsSync(join(DATA, 'model-specs.json'))) {
     if (m.facing_deg != null && !(Number.isInteger(m.facing_deg) && m.facing_deg >= 0 && m.facing_deg < 360)) err(w, 'facing_deg must be a whole compass bearing 0–359');
     for (const k of ['material', 'trim', 'roof', 'figure_material', 'ground']) if (m[k] != null && !STUFF.has(m[k])) err(w, `${k} must be one of ${[...STUFF].join(', ')}`);
     if (m.figure != null && !['man', 'woman'].includes(m.figure)) err(w, 'figure must be man or woman');
+    for (const k of ['bands', 'spans', 'graves', 'wagons']) if (m[k] != null && !(Number.isInteger(m[k]) && m[k] > 0 && m[k] <= 500)) err(w, `${k} must be a whole number`);
+    if (m.depth_below_m != null && !num(m.depth_below_m, 0, 1000)) err(w, 'depth_below_m must be metres');
+    if (m.centre != null && m.centre !== 'cairn') err(w, 'centre can only be "cairn"');
+    if (m.tower != null && typeof m.tower !== 'boolean') err(w, 'tower must be true or false');
+    if (m.shape != null && m.shape !== 'round') err(w, 'shape can only be "round"');
+    if (m.style != null && m.style !== 'cape-dutch') err(w, 'style can only be "cape-dutch"');
     if (!['awaiting-photos', 'photos-received', 'built'].includes(m.detail)) err(w, 'detail must be awaiting-photos, photos-received or built');
     if (m.photo_needs != null && !(Array.isArray(m.photo_needs) && m.photo_needs.every(x => typeof x === 'string' && x.length <= 120))) err(w, 'photo_needs must be a list of short strings');
     if (!Array.isArray(m.sources) || !m.sources.length || !m.sources.every(u => /^https:\/\//.test(u))) err(w, 'needs sources: a list of https addresses');

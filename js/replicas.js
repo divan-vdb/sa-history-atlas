@@ -1808,14 +1808,15 @@ function buildBlockhouse() {
 // researched in batches (docs/queue, docs/model-specs.md); this builder turns one into a map model in the atlas style.
 // A hand-built model with the same id always wins.
 export const SPEC_TYPES = ['obelisk', 'column', 'statue', 'bust', 'equestrian', 'cross', 'cairn', 'wall', 'arch', 'tower', 'blockhouse', 'fort',
-  'church', 'house', 'building', 'lighthouse', 'tablet', 'grave', 'gateway', 'bridge', 'sculpture', 'dam', 'ruin', 'shelter'];
+  'church', 'house', 'building', 'lighthouse', 'tablet', 'grave', 'gateway', 'bridge', 'sculpture', 'dam', 'ruin', 'shelter', 'laager', 'tree', 'pit'];
 const SPEC_WORDS = {
   obelisk: ['Obelisk', 'Naald'], column: ['Column', 'Suil'], statue: ['Statue on a pedestal', 'Standbeeld op \'n voetstuk'], bust: ['Bust', 'Borsbeeld'],
   equestrian: ['Equestrian statue', 'Ruiterstandbeeld'], cross: ['Cross', 'Kruis'], cairn: ['Cairn', 'Klipstapel'], wall: ['Memorial wall', 'Gedenkmuur'],
   arch: ['Arch', 'Boog'], tower: ['Tower', 'Toring'], blockhouse: ['Blockhouse', 'Blokhuis'], fort: ['Fort', 'Fort'], church: ['Church', 'Kerk'],
   house: ['House', 'Huis'], building: ['Building', 'Gebou'], lighthouse: ['Lighthouse', 'Vuurtoring'], tablet: ['Memorial stone', 'Gedenksteen'],
   grave: ['Grave site', 'Grafterrein'], gateway: ['Gateway', 'Poort'], bridge: ['Bridge', 'Brug'], sculpture: ['Sculpture', 'Beeldhouwerk'],
-  dam: ['Dam wall', 'Damwal'], ruin: ['Stone ruins', 'Klipruïnes'], shelter: ['Rock shelter', 'Rotsskuiling'] };
+  dam: ['Dam wall', 'Damwal'], ruin: ['Stone ruins', 'Klipruïnes'], shelter: ['Rock shelter', 'Rotsskuiling'],
+  laager: ['Laager of wagons', 'Waenlaer'], tree: ['Heritage tree', 'Erfenisboom'], pit: ['Open pit', 'Oop put'] };
 const STUFF = { sandstone: ['sandstone', 'sandsteen'], granite: ['granite', 'graniet'], marble: ['marble', 'marmer'], bronze: ['bronze', 'brons'],
   brick: ['brick', 'baksteen'], concrete: ['concrete', 'beton'], whitewash: ['whitewashed walls', 'witgekalkte mure'], stone: ['stone', 'klip'],
   iron: ['iron', 'yster'], steel: ['steel', 'staal'], wood: ['wood', 'hout'] };
@@ -1859,7 +1860,7 @@ function specMat(name) {
     concrete: () => std({ map: canvasTex('spec-concrete', 256, (g, S) => speckle(g, S, '#b9b4aa', ['#aaa59b', '#c6c1b7', '#9f9a90'], 9000, .6, 1.6, 97)) }),
     whitewash: () => std({ map: canvasTex('spec-lime', 256, (g, S) => speckle(g, S, '#efece4', ['#e4e0d6', '#f6f4ee', '#dcd7cb'], 7000, .8, 2, 98)) }),
     thatch: () => std({ map: canvasTex('spec-thatch', 256, (g, S) => { speckle(g, S, '#8f7a52', ['#7a6643', '#a58e62', '#6c5a3b'], 9000, .5, 1.2, 99); g.fillStyle = 'rgba(60,45,25,.25)'; for (let y = 0; y < S; y += 16) g.fillRect(0, y, S, 2); }) }),
-    steel: () => std({ color: '#7d8287', metalness: .6, roughness: .45 }), wood: () => std({ color: '#6b4f35' }),
+    steel: () => std({ color: '#7d8287', metalness: .6, roughness: .45 }), wood: () => std({ color: '#6b4f35' }), leaf: () => std({ color: '#55703a' }),
     paving: () => std({ map: canvasTex('vroue-flags', 512, flagsDraw) }),
   };
   return (SPEC_MAT[name] = (made[name] ?? made.sandstone)());
@@ -1922,13 +1923,13 @@ function buildSpec(s) {
       B(specMat('wood'), W * .08, H * .6, .1, 0, H * .3, -D / 2 - .72); break; }
     case 'church': case 'house': case 'building': {
       // walls, then a gable roof along the depth (church nave), along the front (house) or a hipped roof (building)
-      const ridge = s.type === 'church' ? H * .62 : H, wallH = s.type === 'building' ? H * .75 : s.type === 'church' ? H * .35 : H * .55, nave = s.type === 'church' ? W * .6 : W;
+      const tall = s.type === 'church' && s.tower !== false, ridge = tall ? H * .62 : H, wallH = s.type === 'building' ? H * .75 : tall ? H * .35 : H * .55, nave = tall ? W * .6 : W;
       B(main, nave, wallH, D, 0, wallH / 2, 0);
       const roof = specMat(s.roof || (s.type === 'house' ? 'thatch' : 'tile'));
       if (s.type === 'building') F(roof, nave * 1.04, nave * .5, wallH, H, D * 1.04, D * .7);
       else if (s.type === 'church') { const sh = new T.Shape([new T.Vector2(-nave / 2 - .2, 0), new T.Vector2(nave / 2 + .2, 0), new T.Vector2(0, ridge - wallH)]);
         const g = new T.ExtrudeGeometry(sh, { depth: D + .4, bevelEnabled: false }); g.translate(0, wallH, -D / 2 - .2); b.add(mesh(g, roof, 0, 0, 0, 2));
-        const tw = W * .3, tz = -D / 2 - tw / 2; B(main, tw, H * .72, tw, 0, H * .36, tz); const sp = F(roof, tw * 1.05, .04, H * .72, H, tw * 1.05, .04); sp.position.z = tz; }
+        if (s.tower !== false) { const tw = W * .3, tz = -D / 2 - tw / 2; B(main, tw, H * .72, tw, 0, H * .36, tz); const sp = F(roof, tw * 1.05, .04, H * .72, H, tw * 1.05, .04); sp.position.z = tz; } }
       else { const sh = new T.Shape([new T.Vector2(-D / 2 - .3, 0), new T.Vector2(D / 2 + .3, 0), new T.Vector2(0, H - wallH)]);
         const g = new T.ExtrudeGeometry(sh, { depth: W + .4, bevelEnabled: false }); g.rotateY(Math.PI / 2); g.translate(-W / 2 - .2, wallH, 0); b.add(mesh(g, roof, 0, 0, 0, 2));
         if (s.style === 'cape-dutch') { const gw = Math.min(W * .32, 4), gh = (H - wallH) * .95, gs = new T.Shape(); gs.moveTo(-gw / 2, 0); gs.lineTo(gw / 2, 0);
@@ -1941,7 +1942,7 @@ function buildSpec(s) {
       B(specMat('wood'), Math.min(1.4, nave * .25), Math.min(2.4, wallH * .7), .06, 0, Math.min(2.4, wallH * .7) / 2, -D / 2 - .03); break; }
     case 'tablet': { B(trim, W * 1.15, H * .15, D * 1.3, 0, H * .075, 0); const o = B(main, W, H * .85, D, 0, H * .15 + H * .425, 0); B(bronze, W * .7, H * .45, .04, 0, H * .58, -D / 2 - .02); break; }
     case 'grave': { const t = .4, h = Math.min(1, H * .3); for (const [w, d, x, z] of [[W, t, 0, -D / 2], [W, t, 0, D / 2], [t, D, -W / 2, 0], [t, D, W / 2, 0]]) B(trim, w, h, d, x, h / 2, z);
-      const n = Math.max(1, s.graves || Math.round(W * D / 12)); for (let i = 0; i < n; i++) { const x = (rand() - .5) * (W - 2), z = (rand() - .5) * (D - 2);
+      const n = Math.min(80, Math.max(1, s.graves || Math.round(W * D / 12))); for (let i = 0; i < n; i++) { const x = (rand() - .5) * (W - 2), z = (rand() - .5) * (D - 2);
         B(main, .7, H * (.6 + rand() * .4), .18, x, H * .4, z); B(trim, .8, .15, 1.9, x, .075, z + 1); } break; }
     case 'gateway': { for (const sx of [-1, 1]) { B(main, W * .16, H, W * .16, sx * W * .42, H / 2, 0); B(trim, W * .2, H * .06, W * .2, sx * W * .42, H * 1.03, 0); }
       B(specMat('iron'), W * .68, H * .7, .05, 0, H * .35, 0); break; }
@@ -1957,9 +1958,22 @@ function buildSpec(s) {
       for (let i = 0; i < 9; i++) { const o = mesh(geo.clone(), main, (rand() - .5) * W * .8, H * (.3 + rand() * .4), (i < 3 ? .1 : rand() * .5) * D, 4);
         o.scale.set(W * (.2 + rand() * .2), H * (.25 + rand() * .2), D * (.25 + rand() * .2)); o.rotation.set(rand(), rand() * 6, rand() * .5); b.add(o); }
       const roof = mesh(geo.clone(), main, 0, H * .82, -D * .12, 4); roof.scale.set(W * .55, H * .16, D * .45); b.add(roof); break; }
+    case 'laager': { const R = W / 2, n = s.wagons || 64, gate = .11, wheel = new T.CylinderGeometry(.75, .75, .2, 12).rotateZ(Math.PI / 2);   // wagons in a ring, the gate to the north
+      for (let i = 0; i < n; i++) { const a = -Math.PI / 2 + gate / 2 + (i + .5) * (Math.PI * 2 - gate) / n, len = Math.min(5, (Math.PI * 2 - gate) * R / n * .96);
+        const g = new T.Group(); g.position.set(Math.cos(a) * R, 0, Math.sin(a) * R); g.rotation.y = -a - Math.PI / 2; b.add(g);
+        g.add(mesh(box(len, 1.2, 1.3), main, 0, 1.15, 0, 2)); const hood = mesh(new T.CylinderGeometry(.7, .7, len * .8, 10, 1, false, 0, Math.PI).rotateZ(Math.PI / 2), main, 0, 1.75, 0, 2); g.add(hood);
+        for (const sx of [-1, 1]) for (const fz of [-1, 1]) { const w = mesh(wheel.clone(), main, sx * len * .3, .75, fz * .7, 2); w.rotation.y = Math.PI / 2; g.add(w); } }
+      if (s.centre === 'cairn') { const geo = new T.DodecahedronGeometry(1, 0); for (let i = 0; i < 40; i++) { const t = rand(), a = rand() * 6.3, r = (1 - t) * 1.6;
+        const o = mesh(geo.clone(), specMat('stone'), Math.cos(a) * r, t * 2.2, Math.sin(a) * r, 2); o.scale.setScalar(.25 + rand() * .25); b.add(o); } }
+      break; }
+    case 'tree': { C(specMat('wood'), W * .08, W * .05, H * .45, 0, H * .225, 0, 10); const geo = new T.IcosahedronGeometry(1, 1), leaf = specMat('leaf');
+      for (let i = 0; i < 6; i++) { const o = mesh(geo.clone(), leaf, (rand() - .5) * W * .5, H * (.55 + rand() * .3), (rand() - .5) * D * .5, 3); o.scale.set(W * (.22 + rand() * .1), H * (.18 + rand() * .08), D * (.22 + rand() * .1)); b.add(o); }
+      break; }
+    case 'pit': { const depth = s.depth_below_m || H; b.add(mesh(new T.CylinderGeometry(W / 2, W / 2 * .35, depth, 48, 1, true), main, 0, -depth / 2, 0, 6));
+      b.add(mesh(new T.RingGeometry(W / 2, W / 2 + 3, 48).rotateX(-Math.PI / 2), trim, 0, .05, 0, 4)); break; }
     default: { const p = plinth(W, D, H * .3); F(main, W * .8, W * .2, p, H, D * .8, D * .2); }
   }
-  if (!['dam', 'ruin', 'shelter', 'bridge', 'cairn'].includes(s.type)) B(specMat(s.ground || 'paving'), Math.max(W, 2) + 3, .06, Math.max(D, 2) + 3, 0, .03, 0, site);
+  if (!['dam', 'ruin', 'shelter', 'bridge', 'cairn', 'tree', 'pit', 'laager', 'grave'].includes(s.type)) B(specMat(s.ground || 'paving'), Math.max(W, 2) + 3, .06, Math.max(D, 2) + 3, 0, .03, 0, site);
   root.rotation.y = -(s.facing_deg || 0) * Math.PI / 180;
   return root;
 }
