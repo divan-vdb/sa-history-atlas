@@ -30,6 +30,7 @@ One JSON object per line in `data/model-specs.json`, in the order the batches ar
 | `loc_precision` | yes | `exact` (the object itself) or `approx` (only the area is known). |
 | `facing_deg` | no | The compass bearing the front faces: 0 north, 90 east, 180 south, 270 west, from aerial imagery or a photograph with a known view. Leave it out if you can't tell. |
 | `built`, `unveiled` | one of them | `YYYY`, `YYYY-MM` or `YYYY-MM-DD`. The map model appears from `unveiled`, or from `built` when there was no unveiling. Never guess a day. |
+| `known_by` | only instead of `built` and `unveiled` | When no building or unveiling date can be found but a source documents the object (a photograph, a survey, an inventory), its date. The map shows it from then and says the building date is not yet known. |
 | `removed` | no | When it was taken down or demolished; the map model disappears from that date. If it was moved, use the current place and explain in `notes`. |
 | `height_m` | yes | Overall height in metres, including the pedestal. Use a published figure; if none, estimate from a photograph against something of known size (a door 2.1 m, a step 0.17 m, a person 1.7 m) and say so in `notes`. |
 | `width_m`, `depth_m` | no | Footprint in metres (width across the front). |
@@ -48,7 +49,7 @@ One JSON object per line in `data/model-specs.json`, in the order the batches ar
 1. Start from the fact sheet `docs/queue/packets/<batch>.json`: the atlas record or point of interest, Wikidata's height, material, makers and dates, and a link to a reference picture.
 2. Confirm the dates and the position in a second source: SAHRIS (`sahris.org.za`), the Artefacts register (`artefacts.co.za`), the official site, a municipal heritage list, a newspaper report of the unveiling, a SAHO page (links and facts only).
 3. Measure: a published height first; otherwise estimate from a photograph and say so. Reference pictures are for measuring only: never copy, trace, upload or show them.
-4. If nothing can be sourced, skip the item with the reason on the batch line (`skipped`). Never invent a size, date or position.
+4. A memorial whose shape is not described anywhere you can read is drawn as a `tablet` (a plain memorial stone) with a note saying the form is not yet known; the owner's photographs correct it. If nothing can be sourced, skip the item with the reason on the batch line (`skipped`). Never invent a size, date or position.
 5. Skip, with the reason, anything that is not a built structure or a site with one: an ecoregion, a nature reserve without a monument or building, a whole town. The batch lists come from broad Wikidata classes and a few of these slip in.
 
 ## Checks

@@ -1829,8 +1829,9 @@ export function decimalYear(d) {
 function specFact(s, lang) {
   const i = lang === 'af' ? 1 : 0, n = (v) => lang === 'af' ? String(v).replace('.', ',') : v;
   const what = [SPEC_WORDS[s.type][i], s.height_m ? `${n(s.height_m)} m` : null, STUFF[s.material]?.[i]].filter(Boolean).join(', ');
+  const when = !s.built && !s.unveiled && s.known_by ? (i ? ` Gewys vanaf ${s.known_by}, toe dit eerste aangeteken is; wanneer dit gebou is, is nog nie bekend nie.` : ` Shown from ${s.known_by}, when it was first recorded; when it was built is not yet known.`) : '';
   return what + (i ? '. \'n Eenvoudige kaartmodel uit die nagevorsde afmetings; die gedetailleerde model volg wanneer foto\'s verskaf word.'
-    : '. A simple map model from the researched dimensions; the detailed model follows when photographs are supplied.');
+    : '. A simple map model from the researched dimensions; the detailed model follows when photographs are supplied.') + when;
 }
 let specsLoading = null;
 function loadSpecs() {
@@ -1839,7 +1840,7 @@ function loadSpecs() {
       if (MODELS.some(m => m.id === s.id) || !SPEC_WORDS[s.type] || !(s.lat < 0)) continue;
       const big = Math.max(s.height_m || 3, s.width_m || 2, s.depth_m || 2);
       CORE[s.id] = big;
-      MODELS.push({ id: s.id, lng: s.lng, lat: s.lat, radius: big / 2 + 6, from: decimalYear(s.unveiled || s.built), to: decimalYear(s.removed),
+      MODELS.push({ id: s.id, lng: s.lng, lat: s.lat, radius: big / 2 + 6, from: decimalYear(s.unveiled || s.built || s.known_by), to: decimalYear(s.removed),
         build: () => buildSpec(s), title: s.name, title_af: s.name_af || s.name,
         facts: [[specFact(s, 'en'), specFact(s, 'af'), s.sources?.[0] ?? '']] });
     }
@@ -1946,8 +1947,9 @@ function buildSpec(s) {
         B(main, .7, H * (.6 + rand() * .4), .18, x, H * .4, z); B(trim, .8, .15, 1.9, x, .075, z + 1); } break; }
     case 'gateway': { for (const sx of [-1, 1]) { B(main, W * .16, H, W * .16, sx * W * .42, H / 2, 0); B(trim, W * .2, H * .06, W * .2, sx * W * .42, H * 1.03, 0); }
       B(specMat('iron'), W * .68, H * .7, .05, 0, H * .35, 0); break; }
-    case 'bridge': { B(main, W, H * .14, D, 0, H * .93, 0); B(trim, W, H * .12, .3, 0, H * 1.06, -D / 2 + .15); B(trim, W, H * .12, .3, 0, H * 1.06, D / 2 - .15);
-      const n = Math.max(1, s.spans || Math.round(W / 25)); for (let i = 1; i < n; i++) B(main, Math.min(3, W / n * .15), H * .86, D, -W / 2 + i * W / n, H * .43, 0); break; }
+    case 'bridge': { const t = Math.min(H * .14, 4), p = Math.min(H * .12, 1.2);   // deck and parapets keep real sizes on very high bridges
+      B(main, W, t, D, 0, H - t / 2, 0); B(trim, W, p, .3, 0, H + p / 2, -D / 2 + .15); B(trim, W, p, .3, 0, H + p / 2, D / 2 - .15);
+      const n = Math.max(1, s.spans || Math.round(W / 25)); for (let i = 1; i < n; i++) B(main, Math.min(H > 40 ? 8 : 3, W / n * .15), H - t, D * (H > 40 ? .7 : 1), -W / 2 + i * W / n, (H - t) / 2, 0); break; }
     case 'dam': { const R = W * .62, a = Math.asin(Math.min(1, W / 2 / R)), t = D || H * .35, ring = [];   // a curved wall, convex upstream (−z)
       for (let i = 0; i <= 32; i++) { const q = -a + 2 * a * i / 32; ring.push([R * Math.sin(q), R * Math.cos(q) - R]); }
       for (let i = 32; i >= 0; i--) { const q = -a + 2 * a * i / 32; ring.push([(R - t) * Math.sin(q), (R - t) * Math.cos(q) - R]); }

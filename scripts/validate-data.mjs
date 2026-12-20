@@ -409,9 +409,10 @@ if (existsSync(join(DATA, 'model-specs.json'))) {
     if (!TYPES.has(m.type)) err(w, `type must be one of ${[...TYPES].join(', ')}`);
     if (!(m.lat < -21.5 && m.lat > -35.5 && m.lng > 15.5 && m.lng < 33.5)) err(w, 'coordinates outside South Africa, Lesotho and Eswatini');
     if (!['exact', 'approx'].includes(m.loc_precision)) err(w, 'loc_precision must be exact or approx');
-    if (!m.built && !m.unveiled) err(w, 'needs built or unveiled (the map model appears from that date)');
-    for (const k of ['built', 'unveiled', 'removed']) if (m[k] != null && !DATE.test(String(m[k]))) err(w, `${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
-    if (m.removed && String(m.removed) < String(m.unveiled || m.built)) err(w, 'removed is before it was built');
+    if (!m.built && !m.unveiled && !m.known_by) err(w, 'needs built, unveiled or known_by (the map model appears from that date)');
+    if (m.known_by && (m.built || m.unveiled)) err(w, 'known_by is only for objects whose building date is not known');
+    for (const k of ['built', 'unveiled', 'removed', 'known_by']) if (m[k] != null && !DATE.test(String(m[k]))) err(w, `${k} must be YYYY, YYYY-MM or YYYY-MM-DD`);
+    if (m.removed && String(m.removed) < String(m.unveiled || m.built || m.known_by)) err(w, 'removed is before it was built');
     if (!num(m.height_m, 0, 400)) err(w, 'height_m must be a number of metres (0–400)');
     for (const k of ['width_m', 'depth_m', 'pedestal_m']) if (m[k] != null && !num(m[k], 0, 1000)) err(w, `${k} must be metres`);
     if (m.pedestal_m != null && !(m.pedestal_m < m.height_m)) err(w, 'pedestal_m must be less than height_m');
