@@ -417,7 +417,7 @@ if (existsSync(join(DATA, 'model-specs.json'))) {
     for (const k of ['width_m', 'depth_m', 'pedestal_m']) if (m[k] != null && !num(m[k], 0, 1000)) err(w, `${k} must be metres`);
     if (m.pedestal_m != null && !(m.pedestal_m < m.height_m)) err(w, 'pedestal_m must be less than height_m');
     if (m.facing_deg != null && !(Number.isInteger(m.facing_deg) && m.facing_deg >= 0 && m.facing_deg < 360)) err(w, 'facing_deg must be a whole compass bearing 0–359');
-    for (const k of ['material', 'trim', 'roof', 'figure_material', 'ground']) if (m[k] != null && !STUFF.has(m[k])) err(w, `${k} must be one of ${[...STUFF].join(', ')}`);
+    for (const k of ['material', 'trim', 'roof', 'figure_material', 'ground', 'band_material']) if (m[k] != null && !STUFF.has(m[k])) err(w, `${k} must be one of ${[...STUFF].join(', ')}`);
     if (m.figure != null && !['man', 'woman'].includes(m.figure)) err(w, 'figure must be man or woman');
     for (const k of ['bands', 'spans', 'graves', 'wagons']) if (m[k] != null && !(Number.isInteger(m[k]) && m[k] > 0 && m[k] <= 500)) err(w, `${k} must be a whole number`);
     if (m.depth_below_m != null && !num(m.depth_below_m, 0, 1000)) err(w, 'depth_below_m must be metres');
@@ -425,6 +425,9 @@ if (existsSync(join(DATA, 'model-specs.json'))) {
     if (m.tower != null && typeof m.tower !== 'boolean') err(w, 'tower must be true or false');
     if (m.shape != null && m.shape !== 'round') err(w, 'shape can only be "round"');
     if (m.style != null && m.style !== 'cape-dutch') err(w, 'style can only be "cape-dutch"');
+    if (m.arch != null && !['above', 'below'].includes(m.arch)) err(w, 'arch must be "above" or "below" (the deck)');
+    for (const k of ['arch_rise_m', 'pylon_m']) if (m[k] != null && !num(m[k], 0, 400)) err(w, `${k} must be metres`);
+    if ((m.arch || m.arch_rise_m || m.pylon_m) && m.type !== 'bridge') err(w, 'arch, arch_rise_m and pylon_m are for bridges');
     if (!['awaiting-photos', 'photos-received', 'built'].includes(m.detail)) err(w, 'detail must be awaiting-photos, photos-received or built');
     if (m.photo_needs != null && !(Array.isArray(m.photo_needs) && m.photo_needs.every(x => typeof x === 'string' && x.length <= 120))) err(w, 'photo_needs must be a list of short strings');
     if (!Array.isArray(m.sources) || !m.sources.length || !m.sources.every(u => /^https:\/\//.test(u))) err(w, 'needs sources: a list of https addresses');

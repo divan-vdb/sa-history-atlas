@@ -1808,7 +1808,7 @@ function buildBlockhouse() {
 // researched in batches (docs/queue, docs/model-specs.md); this builder turns one into a map model in the atlas style.
 // A hand-built model with the same id always wins.
 export const SPEC_TYPES = ['obelisk', 'column', 'statue', 'bust', 'equestrian', 'cross', 'cairn', 'wall', 'arch', 'tower', 'blockhouse', 'fort',
-  'church', 'house', 'building', 'lighthouse', 'tablet', 'grave', 'gateway', 'bridge', 'sculpture', 'dam', 'ruin', 'shelter', 'laager', 'tree', 'pit'];
+  'church', 'house', 'building', 'lighthouse', 'tablet', 'grave', 'gateway', 'bridge', 'sculpture', 'dam', 'ruin', 'shelter', 'laager', 'tree', 'pit', 'pyramid'];
 const SPEC_WORDS = {
   obelisk: ['Obelisk', 'Naald'], column: ['Column', 'Suil'], statue: ['Statue on a pedestal', 'Standbeeld op \'n voetstuk'], bust: ['Bust', 'Borsbeeld'],
   equestrian: ['Equestrian statue', 'Ruiterstandbeeld'], cross: ['Cross', 'Kruis'], cairn: ['Cairn', 'Klipstapel'], wall: ['Memorial wall', 'Gedenkmuur'],
@@ -1816,7 +1816,7 @@ const SPEC_WORDS = {
   house: ['House', 'Huis'], building: ['Building', 'Gebou'], lighthouse: ['Lighthouse', 'Vuurtoring'], tablet: ['Memorial stone', 'Gedenksteen'],
   grave: ['Grave site', 'Grafterrein'], gateway: ['Gateway', 'Poort'], bridge: ['Bridge', 'Brug'], sculpture: ['Sculpture', 'Beeldhouwerk'],
   dam: ['Dam wall', 'Damwal'], ruin: ['Stone ruins', 'Klipruïnes'], shelter: ['Rock shelter', 'Rotsskuiling'],
-  laager: ['Laager of wagons', 'Waenlaer'], tree: ['Heritage tree', 'Erfenisboom'], pit: ['Open pit', 'Oop put'] };
+  laager: ['Laager of wagons', 'Waenlaer'], tree: ['Heritage tree', 'Erfenisboom'], pit: ['Open pit', 'Oop put'], pyramid: ['Pyramid', 'Piramide'] };
 const STUFF = { sandstone: ['sandstone', 'sandsteen'], granite: ['granite', 'graniet'], marble: ['marble', 'marmer'], bronze: ['bronze', 'brons'],
   brick: ['brick', 'baksteen'], concrete: ['concrete', 'beton'], whitewash: ['whitewashed walls', 'witgekalkte mure'], stone: ['stone', 'klip'],
   iron: ['iron', 'yster'], steel: ['steel', 'staal'], wood: ['wood', 'hout'] };
@@ -1887,6 +1887,8 @@ function buildSpec(s) {
   const C = (m, r0, r1, h, x, y, z, n = 20) => { const o = mesh(new T.CylinderGeometry(r1, r0, h, n), m, x, y, z, 2); b.add(o); return o; };
   const plinth = (w, d, h) => { B(trim, w * 1.25, h * .18, d * 1.25, 0, h * .09, 0); B(main, w, h * .66, d, 0, h * .18 + h * .33, 0); B(trim, w * 1.12, h * .16, d * 1.12, 0, h * .92, 0); return h; };
   const plaque = (y, w = Math.min(1.2, W * .6), h = .7) => B(bronze, w, h, .04, 0, y, -D / 2 - .02);
+  const rod = (m, a, c, th) => { const v = new T.Vector3(c[0] - a[0], c[1] - a[1], c[2] - a[2]), o = mesh(box(v.length(), th, th), m, (a[0] + c[0]) / 2, (a[1] + c[1]) / 2, (a[2] + c[2]) / 2, 2);
+    o.quaternion.setFromUnitVectors(new T.Vector3(1, 0, 0), v.normalize()); b.add(o); return o; };
   switch (s.type) {
     case 'obelisk': { const p = plinth(W * 1.5, W * 1.5, H * .18); F(main, W, W * .62, p, H * .9); F(main, W * .62, .02, H * .9, H); plaque(p * .55); break; }
     case 'column': { const p = plinth(W * 1.3, W * 1.3, H * .2); C(main, W * .45, W * .38, H * .62, 0, p + H * .31, 0); B(trim, W * 1.05, H * .05, W * 1.05, 0, p + H * .645, 0);
@@ -1915,7 +1917,7 @@ function buildSpec(s) {
     case 'tower': case 'lighthouse': {
       if (s.type === 'lighthouse' || s.shape === 'round') { C(main, W / 2, W * .36, H * .84, 0, H * .42, 0, 24); C(trim, W * .48, W * .48, .25, 0, H * .84, 0, 24);
         if (s.type === 'lighthouse') { C(specMat('steel'), W * .26, W * .26, H * .08, 0, H * .89, 0, 16); const d = mesh(new T.SphereGeometry(W * .27, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), specMat(s.trim || 'iron'), 0, H * .93, 0, 2); b.add(d);
-          if (s.bands) for (let i = 0; i < s.bands; i++) { const y0 = H * .84 * (i * 2 + 1) / (s.bands * 2 + 1); const k = .5 - .14 * y0 / (H * .84); b.add(mesh(new T.CylinderGeometry(W * (k - .002), W * (k + .002), H * .84 / (s.bands * 2 + 1), 24, 1, true), specMat('brick'), 0, y0 + H * .84 / (s.bands * 2 + 1) / 2, 0, 2)); } } }
+          if (s.bands) for (let i = 0; i < s.bands; i++) { const y0 = H * .84 * (i * 2 + 1) / (s.bands * 2 + 1); const k = .5 - .14 * y0 / (H * .84); b.add(mesh(new T.CylinderGeometry(W * (k - .002), W * (k + .002), H * .84 / (s.bands * 2 + 1), 24, 1, true), specMat(s.band_material || 'brick'), 0, y0 + H * .84 / (s.bands * 2 + 1) / 2, 0, 2)); } } }
       else { F(main, W, W * .9, 0, H * .9, D, D * .9); for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; B(trim, W * .2, H * .06, W * .2, Math.cos(a) * W * .4, H * .93, Math.sin(a) * D * .4); } }
       break; }
     case 'blockhouse': { const g = buildBlockhouse(); g.scale.setScalar(H / 9.4); b.add(g); break; }
@@ -1949,7 +1951,22 @@ function buildSpec(s) {
       B(specMat('iron'), W * .68, H * .7, .05, 0, H * .35, 0); break; }
     case 'bridge': { const t = Math.min(H * .14, 4), p = Math.min(H * .12, 1.2);   // deck and parapets keep real sizes on very high bridges
       B(main, W, t, D, 0, H - t / 2, 0); B(trim, W, p, .3, 0, H + p / 2, -D / 2 + .15); B(trim, W, p, .3, 0, H + p / 2, D / 2 - .15);
-      const n = Math.max(1, s.spans || Math.round(W / 25)); for (let i = 1; i < n; i++) B(main, Math.min(H > 40 ? 8 : 3, W / n * .15), H - t, D * (H > 40 ? .7 : 1), -W / 2 + i * W / n, (H - t) / 2, 0); break; }
+      const L = W * .6, archY = (x) => (H - t) * (1 - (2 * x / L) ** 2), steel = specMat('steel');   // arch below: springs from the ground, crown under the deck
+      const n = Math.max(1, s.spans || Math.round(W / 25)), pw = Math.min(H > 40 ? 8 : 3, W / n * .15);
+      for (let i = 1; i < n; i++) { const x = -W / 2 + i * W / n, y0 = s.arch === 'below' && Math.abs(x) < L / 2 ? archY(x) : 0; if (H - t - y0 > .5) B(main, pw, H - t - y0, D * (H > 40 ? .7 : 1), x, y0 + (H - t - y0) / 2, 0); }
+      if (s.arch === 'below') { const th = Math.max(2, H * .035);
+        for (const z of [-D * .3, D * .3]) for (let i = 0; i < 24; i++) { const x0 = -L / 2 + L * i / 24, x1 = x0 + L / 24; rod(main, [x0, archY(x0), z], [x1, archY(x1), z], th); }
+        for (let i = 1; i < 12; i++) { const x = -L / 2 + L * i / 12, y = archY(x); if (H - t - y > 1) B(main, th * .6, H - t - y, D * .66, x, y + (H - t - y) / 2, 0); } }
+      if (s.arch === 'above') { const r = s.arch_rise_m || W * .17, A = W * .48, ay = (x) => H + r * (1 - (x / A) ** 2), th = Math.max(.8, r * .04);
+        for (const z of [-D / 2, D / 2]) { for (let i = 0; i < 24; i++) { const x0 = -A + 2 * A * i / 24, x1 = x0 + 2 * A / 24; rod(trim, [x0, ay(x0), z], [x1, ay(x1), z], th); }
+          for (let i = 1; i < 16; i++) { const x = -A + 2 * A * i / 16; rod(steel, [x, H, z], [x, ay(x), z], .12); } }
+        for (let i = 1; i < 8; i++) { const x = -A * .6 + A * 1.2 * i / 8; rod(trim, [x, ay(x), -D / 2], [x, ay(x), D / 2], th * .6); } }
+      if (s.pylon_m) { const px = -W * .22, top = [px + s.pylon_m * .26, H + s.pylon_m, 0];   // a single inclined pylon with a fan of stays
+        rod(main, [px, H - t, 0], top, Math.max(1.2, s.pylon_m * .03));
+        for (let i = 0; i < 9; i++) { const x = px + 8 + (W / 2 - px - 10) * i / 8; rod(steel, top, [x, H, 0], .1); }
+        for (let i = 0; i < 4; i++) { const x = -W / 2 + 6 + (px - 14 + W / 2) * i / 4; rod(steel, top, [x, H, 0], .1); } }
+      break; }
+    case 'pyramid': { B(trim, W * 1.1, .4, D * 1.1, 0, .2, 0); F(main, W, .02, .4, H, D, .02); plaque(1.2); break; }
     case 'dam': { const R = W * .62, a = Math.asin(Math.min(1, W / 2 / R)), t = D || H * .35, ring = [];   // a curved wall, convex upstream (−z)
       for (let i = 0; i <= 32; i++) { const q = -a + 2 * a * i / 32; ring.push([R * Math.sin(q), R * Math.cos(q) - R]); }
       for (let i = 32; i >= 0; i--) { const q = -a + 2 * a * i / 32; ring.push([(R - t) * Math.sin(q), (R - t) * Math.cos(q) - R]); }

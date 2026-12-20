@@ -4,7 +4,7 @@ import { infoClose } from './info-close.js';
 // grounds on or off, a cut-away section of the interior, the sunbeam of 16 December, and numbered features with
 // their sources. Nothing moves by itself (D19): the camera only moves when the viewer drags, scrolls or presses.
 
-import { buildViewerModel } from './replicas.js?v=vm4';
+import { buildViewerModel } from './replicas.js?v=vm5';
 
 const VIEWERS = {
  'site-vegkop-monument':{title:'Vegkop Monument · 1984',title_af:'Vegkop-monument · 1984',exteriorOnly:true,cleanModel:true,

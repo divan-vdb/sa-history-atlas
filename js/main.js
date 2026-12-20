@@ -13,7 +13,7 @@ import * as insight from './insight.js';
 import * as regionPanel from './regionpanel.js?v=philippolis1861';
 import * as ocean from './ocean.js?v=nooverlap1';
 import { initWhereabouts } from './whereabouts.js';
-import * as replicas from './replicas.js?v=vm4';
+import * as replicas from './replicas.js?v=vm5';
 import { CATEGORIES, DEFAULT_T, REPO_URL, DONATE_URL } from './config.js';
 import * as mapView from './map.js?v=vegkop1984';
 import { initTimeline } from './timeline.js';
@@ -24,7 +24,7 @@ import { initMiniCal, render as renderMiniCal } from './minical.js?v=nooverlap1'
 import * as story from './story.js';
 import * as battle from './battle.js';
 import * as sound from './sound.js';
-import { hasViewer, openViewer } from './replica-viewer.js?v=vm4';
+import { hasViewer, openViewer } from './replica-viewer.js?v=vm5';
 import { buildLinkIndex } from './autolink.js';
 import { lifeStory } from './lifestory.js';
 import { initFilters, toggle as toggleFilters, render as renderFilters, setCount } from './filters.js';

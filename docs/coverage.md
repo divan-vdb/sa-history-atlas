@@ -48,7 +48,7 @@
 | Tier | What | Objects | With a spec (map model) |
 |---|---|---|---|
 | 1 | site records | 109 | 65 |
-| 2 | monuments, forts, heritage, lighthouses, cemeteries, prisons, bridges | 105 | 6 |
+| 2 | monuments, forts, heritage, lighthouses, cemeteries, prisons, bridges | 105 | 40 |
 | 3 | worship, museums, archaeology | 203 | 0 |
 | 4 | historic houses | 380 | 0 |
 
@@ -65,7 +65,7 @@ Detailed models already in the viewer are not counted here.
 | models-002 | models | 40 | 0 | chatgpt | open |
 | models-003 | models | 40 | 40 | claude | done |
 | models-004 | models | 40 | 2 | chatgpt | open |
-| models-005 | models | 40 | 1 | claude | open |
+| models-005 | models | 40 | 40 | claude | done |
 | models-006 | models | 40 | 0 | chatgpt | open |
 | models-007 | models | 40 | 0 | claude | open |
 | models-008 | models | 40 | 0 | chatgpt | open |
