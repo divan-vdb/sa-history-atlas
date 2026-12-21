@@ -213,6 +213,8 @@
     "opened": "Geopen",
     "damaged": "Beskadig",
     "restored": "Gerestoureer",
+    "extended": "Uitgebrei",
+    "event": "Gebeurtenis",
     "renamed": "Herdoop",
     "removed": "Verwyder",
     "destroyed": "Vernietig"

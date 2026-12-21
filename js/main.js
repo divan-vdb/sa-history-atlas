@@ -174,7 +174,8 @@ function syntheticAppearances() {
   };
   for (const r of db.records) {
     if (r.kind === 'appearance' || r.kind === 'person') continue;
-    for (const p of r.people ?? []) make(r, p, r.start, r.end, r.loc);
+    // a site's own people are linked to it, not dated (a monument outlives the people it honours); its phases place them
+    if (r.kind !== 'site') for (const p of r.people ?? []) make(r, p, r.start, r.end, r.loc);
     for (const ph of r.phases ?? []) for (const p of ph.people ?? []) make(r, p, ph.date, ph.date_to, r.loc);
   }
   return out;

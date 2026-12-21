@@ -138,14 +138,22 @@ function ruler({ from, to, fromLabel, toLabel, marks = [], unitLabel, title, col
   else if (yearsN <= 3) { const c = new Date(Date.UTC(a.getUTCFullYear(), a.getUTCMonth() + 1, 1)); for (; c < b; c.setUTCMonth(c.getUTCMonth() + 1)) ticks.push(new Date(c)); }
   else { const step = yearsN <= 14 ? 1 : yearsN <= 40 ? 5 : 10; for (let y = Math.ceil(a.getUTCFullYear() / step) * step; y <= b.getUTCFullYear(); y += step) { const d = new Date(Date.UTC(y, 0, 1)); if (d > a && d < b) ticks.push(d); } }
   const tk = ticks.map(d => `<line x1="${X(d).toFixed(1)}" x2="${X(d).toFixed(1)}" y1="30" y2="${ticks.length > 20 ? 34 : 37}" stroke="rgba(255,240,215,0.55)" stroke-width="1"/>`).join('');
-  const mk = marks.map((m, i) => { const d = toDate(m.date); if (!d || d < a || d > b) return ''; const x = X(d);
+  // marks come most telling first; keep up to four that do not crowd each other, then draw them in date order
+  const kept = [];
+  for (const m of marks) {
+    const d = toDate(m.date); if (!d || d < a || d > b) continue;
+    const x = X(d);
+    if (kept.length < 4 && kept.every(k => Math.abs(k.x - x) >= 52) && x - x0 >= 6 && x1 - x >= 6) kept.push({ ...m, x });
+  }
+  kept.sort((p, q) => p.x - q.x);
+  const mk = kept.map((m, i) => { const x = m.x;
     return `<g><circle cx="${x.toFixed(1)}" cy="26" r="4.2" fill="${color}" stroke="#1b0706" stroke-width="1.2"/><text x="${x.toFixed(1)}" y="${i % 2 ? 58 : 12}" text-anchor="${x < W * 0.35 ? 'start' : x > W * 0.65 ? 'end' : 'middle'}" class="rl-mk">${esc(m.label)}</text></g>`; }).join('');
   return `<figure class="time-ruler" role="img" aria-label="${esc(title)}: ${esc(unitLabel)}">
     <figcaption class="vis-h">${esc(title)}</figcaption>
     <div class="rl-big">${esc(unitLabel)}</div>
     <svg viewBox="0 0 ${W} 66" width="100%" aria-hidden="true">
       <rect x="${x0}" y="22" width="${x1 - x0}" height="8" rx="4" fill="${color}" opacity="0.9"/>${tk}${mk}
-      <text x="${x0}" y="${marks.length ? 47 : 48}" class="rl-end">${esc(fromLabel)}</text><text x="${x1}" y="${marks.length ? 47 : 48}" text-anchor="end" class="rl-end">${esc(toLabel)}</text>
+      <text x="${x0}" y="${kept.length ? 47 : 48}" class="rl-end">${esc(fromLabel)}</text><text x="${x1}" y="${kept.length ? 47 : 48}" text-anchor="end" class="rl-end">${esc(toLabel)}</text>
     </svg></figure>`;
 }
 function spanWords(a, b) {
@@ -157,6 +165,9 @@ function spanWords(a, b) {
   if (b.getUTCMonth() < a.getUTCMonth() || (b.getUTCMonth() === a.getUTCMonth() && b.getUTCDate() < a.getUTCDate())) years--;
   return t('insight.n_years', { n: years });
 }
+// the phases worth a mark on a site's ruler, most telling first (events at the site are in its life story, not here)
+const SITE_MARK = ['completed', 'opened', 'unveiled', 'destroyed', 'removed', 'damaged', 'restored', 'renamed', 'extended', 'construction', 'documented'];
+
 function timeRuler(rec) {
   const p = (s) => s ? (s.length > 7 ? 'day' : s.length > 4 ? 'month' : 'year') : 'year';
   if (rec.kind === 'person') {
@@ -173,7 +184,9 @@ function timeRuler(rec) {
     const a = toDate(ph[0].date), b = toDate(ph[ph.length - 1].date);
     if (!a || !b || b <= a) return '';
     return ruler({ from: ph[0].date, to: ph[ph.length - 1].date, fromLabel: String(a.getUTCFullYear()), toLabel: String(b.getUTCFullYear()),
-      title: t('insight.site_title'), unitLabel: spanWords(a, b), marks: ph.slice(1, -1).slice(0, 4).map(x => ({ date: x.date, label: t(`phases.${x.type}`) })) });
+      title: t('insight.site_title'), unitLabel: spanWords(a, b),
+      marks: ph.slice(1, -1).filter(x => SITE_MARK.includes(x.type)).sort((x, y) => SITE_MARK.indexOf(x.type) - SITE_MARK.indexOf(y.type))
+        .map(x => ({ date: x.date, label: `${t(`phases.${x.type}`)} ${x.date.slice(0, 4)}` })) });
   }
   // a siege, war or campaign that lasted at least two days
   if (!rec.end || rec.end === rec.start || rec.start.length < 7 || rec.end.length < 7) return '';

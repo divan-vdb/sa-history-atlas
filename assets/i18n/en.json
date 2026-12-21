@@ -213,6 +213,8 @@
     "opened": "Opened",
     "damaged": "Damaged",
     "restored": "Restored",
+    "extended": "Added to",
+    "event": "Event",
     "renamed": "Renamed",
     "removed": "Removed",
     "destroyed": "Destroyed"

@@ -1823,6 +1823,8 @@
             "opened",
             "damaged",
             "restored",
+            "extended",
+            "event",
             "renamed",
             "removed",
             "destroyed"
