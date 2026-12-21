@@ -1,6 +1,6 @@
 # Coverage report
 
-*Made by `python3 scripts/coverage.py` on 2026-12-20. Do not edit by hand. What the levels mean: `docs/place-story-format.md`. How batches work: `docs/queue/README.md`.*
+*Made by `python3 scripts/coverage.py` on 2026-12-21. Do not edit by hand. What the levels mean: `docs/place-story-format.md`. How batches work: `docs/queue/README.md`.*
 
 ## Places (South Africa, Lesotho, Eswatini)
 
@@ -49,7 +49,7 @@
 |---|---|---|---|
 | 1 | site records | 109 | 65 |
 | 2 | monuments, forts, heritage, lighthouses, cemeteries, prisons, bridges | 105 | 40 |
-| 3 | worship, museums, archaeology | 203 | 31 |
+| 3 | worship, museums, archaeology | 203 | 61 |
 | 4 | historic houses | 380 | 0 |
 
 Detailed models already in the viewer are not counted here.
@@ -69,7 +69,7 @@ Detailed models already in the viewer are not counted here.
 | models-006 | models | 40 | 0 | chatgpt | open |
 | models-007 | models | 40 | 40 | claude | done |
 | models-008 | models | 40 | 0 | chatgpt | open |
-| models-009 | models | 40 | 0 | claude | open |
+| models-009 | models | 40 | 40 | claude | done |
 | models-010 | models | 40 | 0 | chatgpt | open |
 | models-011 | models | 40 | 0 | claude | open |
 | models-012 | models | 40 | 0 | chatgpt | open |
