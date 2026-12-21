@@ -40,6 +40,7 @@
 
 | Person | Status | Notes |
 |---|---|---|
+| Boer women who fought or went to the front (owner's notes, 21 Dec, 09:34) | ✅ | Four cards, EN+AF, each claim checked: Mrs Otto Krantz, Helena Herbst Wagner, Sarah Raal, Hendrina Joubert, with 15 dated appearances and facts on the Pietershoogte and Paardeberg cards. Left out as not confirmed: Krantz's maiden name, wedding date, Christmas dinner with Botha and exile to Ceylon; the 'baboons in red jackets' retort; 'Mrs De Jaager' at Majuba; Joubert in the Kappie Kommando; Raal's escape date and named skirmishes; Merriman's diary. 📋 others not yet carded: Johanna Brandt and Hansie van Warmelo (Kappie Kommando), the unnamed women of Colesberg and Pieter's Hill stay as facts |
 | Famous writers | 🔎 | Nadine Gordimer and J. M. Coetzee have tie cards (people-001), full profiles 📋; Fernando Pessoa (Durban 1896–1905) and Tolkien (born in Bloemfontein) also carded. 📋 Olive Schreiner, Alan Paton, Athol Fugard, Eugène Marais, C.J. Langenhoven, Es'kia Mphahlele, Zakes Mda … (Breytenbach ✅) |
 | Francois Pienaar | 📋 | With the 1995 Rugby World Cup (sport) |
 | Dr Yusuf Dadoo | 📋 | SAIC, Communist Party, Congress Alliance; overlooked figures (in the people register, priority A) |
@@ -93,3 +94,4 @@
 61. 21 Dec, 08:06 · Continue with models-009. (Done: 30 churches, cathedrals, museums and the Dzata ruins on the map; eight more caves and open sites held back with the same question.)
 62. 21 Dec, 08:28 · Fourteen pictures of the Castle of Good Hope: identify it on the atlas and rebuild the existing model to the detail of the Paardekraal Monument, as a new model on the map and a detailed replica in an isolated view; also look at the Zamani Project page and a YouTube video. (Done: see the Features table.)
 63. 21 Dec, 09:02 · "Great, now on the information and text side of the Castles POI please use the information pasted here" (the owner's notes on the Castle: building, purpose, bastions, residents and prisoners, Krotoa, the yellow walls, the Kat balcony, museums, the changes of hands, the Key Ceremony and the six flags). (Done: see the Features table.)
+64. 21 Dec, 09:34 · "Please add all the significant BOER Ladies, as I have already researches them. Create person prfofiles for each" (the owner's notes on Martha Krantz, Helena Herbst Wagner, Sarah Raal, Hendrina Joubert, Mrs De Jaager and unnamed women at Pieter's Hill and Colesberg). (Done: see People named by the owner.)
