@@ -36,7 +36,7 @@
 
 ## People
 
-- Person cards: 456 (of which 89 placeholders: named in a record, story not yet written).
+- Person cards: 462 (of which 89 placeholders: named in a record, story not yet written).
 - Register, best-known (A): 118, with a card: 53.
 - Register, well-known (B): 850, with a card: 22.
 - The register misses visitors (people who lived, fought, studied or worked here without being born or buried here); batches note them as they turn up.
@@ -47,7 +47,7 @@
 
 | Tier | What | Objects | With a spec (map model) |
 |---|---|---|---|
-| 1 | site records | 108 | 64 |
+| 1 | site records | 111 | 64 |
 | 2 | monuments, forts, heritage, lighthouses, cemeteries, prisons, bridges | 105 | 40 |
 | 3 | worship, museums, archaeology | 203 | 61 |
 | 4 | historic houses | 380 | 0 |

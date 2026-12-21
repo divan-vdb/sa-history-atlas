@@ -26,7 +26,7 @@
     "korana.json"
   ],
   "rev": {
-    "appearances.json": "3d1c563291",
+    "appearances.json": "4ddd38ec5e",
     "british-presence.json": "07c49168ab",
     "calendar/1480.json": "352d723b6d",
     "calendar/1490.json": "6881b02fce",
@@ -83,7 +83,7 @@
     "claims.json": "855ca7e4e0",
     "events-00-deep-past.json": "3af1740c77",
     "events-01-first-contacts.json": "bb397f010a",
-    "events-02-voc-cape.json": "967b403b4b",
+    "events-02-voc-cape.json": "3aa7c4d0e2",
     "events-03-british-cape.json": "95e3454eee",
     "events-04-mfecane-trek.json": "53b8fffa1f",
     "events-05-republics-minerals.json": "97f7807c34",
@@ -101,7 +101,7 @@
     "media.json": "ba731446d3",
     "model-specs.json": "c73607a536",
     "offices.json": "855ca7e4e0",
-    "people.json": "fdcfa31c9b",
+    "people.json": "f9c32437e9",
     "place-stories.json": "a3edf8ebd8",
     "places.json": "393fe95c21",
     "poi-text.json": "9230ee1c30",
@@ -112,8 +112,8 @@
     "registers/topics.json": "d95ef27e91",
     "routes.json": "ebab6ad736",
     "saho-links.json": "ec8aad8008",
-    "sites.json": "7cd9c99669",
-    "sources.json": "096c157fd0",
+    "sites.json": "3991f3bb07",
+    "sources.json": "74782eb0a4",
     "stories.json": "02186648b6",
     "symbols.json": "855ca7e4e0",
     "town-text.json": "feb8295fe7"
