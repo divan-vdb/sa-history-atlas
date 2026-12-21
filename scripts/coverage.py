@@ -150,6 +150,9 @@ MODEL_TIERS = {'monument': 2, 'fort': 2, 'heritage': 2, 'lighthouse': 2, 'cemete
                'religious': 3, 'museum': 3, 'archaeology': 3, 'historic-house': 4}
 
 
+DETAILED_MODELS = {}
+
+
 def model_state():
     viewer = (ROOT / 'js/replica-viewer.js').read_text(encoding='utf-8')
     detailed = set(re.findall(r"^\s*'([^']+)'\s*:\s*\{", viewer, re.M))
@@ -175,7 +178,9 @@ def monuments():
     for x in out:
         if 'area' not in x: x['area'], x['area_name'] = area_of(x['lng'], x['lat'])
         x['detailed'] = x['id'] in detailed; x['spec'] = specs.get(x['id'])
-    return [x for x in out if x['area'] and not x['detailed']], specs
+    keep = [x for x in out if x['area']]
+    DETAILED_MODELS.update({x['key']: x for x in keep if x['detailed']})   # done: listed in batch lists, not counted
+    return [x for x in keep if not x['detailed']], specs
 
 
 def km(a, b):
@@ -294,8 +299,8 @@ def report():
                 f"Made by `scripts/coverage.py`; the fact sheet is `docs/queue/packets/{b['id']}.json`; the rules are in `docs/queue/README.md`.*", '',
                 '| # | Name | Kind | Province or country | Key | Done or skipped |', '|---|---|---|---|---|---|']
         for n, k in enumerate(b['items'], 1):
-            x = byk.get(k) if b['kind'] != 'models' else None; r = byr.get(k); mm = bym.get(k) if b['kind'] == 'models' else None
-            if mm: name, kind, area, done = mm['name'], mm['type'], mm['area_name'], bool(mm['spec'])
+            x = byk.get(k) if b['kind'] != 'models' else None; r = byr.get(k); mm = (bym.get(k) or DETAILED_MODELS.get(k)) if b['kind'] == 'models' else None
+            if mm: name, kind, area, done = mm['name'], mm['type'], mm['area_name'], bool(mm['spec']) or mm['detailed']
             elif x: name, kind, area, done = x['name'], x['type'], x['area_name'], bool(x['story'])
             elif r: name, kind, area, done = r.get('name'), 'person', r.get('born_place') or '', r['has_card']
             else: name, kind, area, done = '?', '?', '', False

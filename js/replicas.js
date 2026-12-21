@@ -18,7 +18,7 @@ const MIN_ZOOM = 9.4;
 // MIN_PX pixels across, up to MAX_SCALE times its real size, and returns to true scale close up. CORE is the size
 // of the building itself in metres (without its grounds).
 const MIN_PX = 48, MAX_SCALE = 60;
-const CORE = { 'site-slagtersnek-monument': 4.9, 'site-fort-amiel': 9.1, 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 180,
+const CORE = { 'site-slagtersnek-monument': 4.9, 'site-fort-amiel': 9.1, 'site-big-hole-kimberley': 460, 'site-voortrekker-monument': 40, 'site-union-buildings': 285, 'site-castle-of-good-hope': 230,
   'site-vrouemonument': 40, 'site-paardekraal-monument': 16, 'site-fort-harlech': 10, 'site-danie-theron-gedenksuil': 24.84 };
 const CAP = { 'site-big-hole-kimberley': 1.5 };
 function enlarge(model) {
@@ -95,15 +95,15 @@ export const MODELS = [
         'Ontwerp deur Herbert Baker in ligte sandsteen; Atlas-beelde staan op die torings, en \'n 9 m-bronsbeeld van Nelson Mandela (2013) in die tuine.',
         'https://en.wikipedia.org/wiki/Union_Buildings'],
     ] },
-  { id: 'site-castle-of-good-hope', lng: 18.427584, lat: -33.925809, radius: 170, build: buildCastle,
+  { id: 'site-castle-of-good-hope', lng: 18.427584, lat: -33.925809, radius: 200, from: 1679 + 115 / 365, build: buildCastle,
     title: 'Castle of Good Hope', title_af: 'Kasteel die Goeie Hoop',
     facts: [
-      ['A pentagon with five bastions, about 180 m apart, and curtain walls about 10 m high; a cross wall, the Kat, 116 m long and 12 m high, divides the courtyard.',
-        '\'n Vyfhoek met vyf bastions, sowat 180 m uitmekaar, en kortinamure sowat 10 m hoog; \'n dwarsmuur, die Kat, 116 m lank en 12 m hoog, verdeel die binneplein.',
+      ['A five-bastioned stone fort, built 1666–1679, drawn as it stands today on its OpenStreetMap outline: about 145 m from bastion point to bastion point (planned as 150 m), curtain walls about 10 m high with Leerdam and Oranje built higher, and a moat 25 m wide, with water where the photographs show it. Open "Explore the 3D model" on the card for the detailed model.',
+        '\'n Klipfort met vyf bastions, gebou 1666–1679, geteken soos dit vandag staan op sy OpenStreetMap-buitelyn: sowat 145 m van bastionpunt tot bastionpunt (as 150 m beplan), kortinamure sowat 10 m hoog met Leerdam en Oranje hoër gebou, en \'n grag 25 m breed, met water waar die foto\'s dit wys. Kies "Verken die 3D-model" op die kaart vir die gedetailleerde model.',
+        'https://sahris.sahra.org.za/sites/920180056'],
+      ['The gateway and bell tower of 1682–1684 in klompjes brick with a stone portal; the Kat, a cross wall 12 m high from Katzenellenbogen to the middle of the Leerdam–Oranje curtain, with the Kat balcony of 1786–1790; the Dolphin Pool court behind it. Heights inside are read off the Zamani Project\'s elevation (2011); other sizes are estimated from the owner\'s photographs.',
+        'Die poort en kloktoring van 1682–1684 in klompiesteen met \'n klipportaal; die Kat, \'n dwarsmuur 12 m hoog van Katzenellenbogen tot die middel van die Leerdam–Oranje-kortina, met die Katbalkon van 1786–1790; die Dolfynpoel-binnehof daaragter. Hoogtes binne is van die Zamani-projek se aansig (2011) afgelees; ander afmetings is uit die eienaar se foto\'s beraam.',
         'https://www.gatewayguides.co.za/Downloads/TheCastle.pdf'],
-      ['Bastions, west then clockwise: Leerdam, Buuren, Katzenellenbogen, Nassau, Oranje (named 26 April 1679). Outline from OpenStreetMap.',
-        'Bastions, wes en dan kloksgewys: Leerdam, Buuren, Katzenellenbogen, Nassau, Oranje (benoem 26 April 1679). Buitelyn van OpenStreetMap.',
-        'https://www.castleofgoodhope.co.za/'],
     ] },
   { id: 'site-vrouemonument', lng: 26.208357, lat: -29.141603, radius: 60, from: 1913 + 349/365, build: buildVrouemonument,
     title: 'National Women\'s Monument', title_af: 'Nasionale Vrouemonument',
@@ -733,6 +733,7 @@ export async function buildViewerModel(id) {
   if (id === 'site-slagtersnek-monument' && m) return {T,...buildSlagtersnek({viewer:true})};
   if (id === 'site-paardekraal-monument' && m) return { T, ...buildPaardekraal({viewer:true}) };
   if (id === 'site-vrouemonument' && m) return { T, ...buildVrouemonument({ viewer: true }) };
+  if (id === 'site-castle-of-good-hope' && m) return { T, ...buildCastle({ viewer: true }) };
   if (id === lighthouseId) return { T, ...buildSlangkop({ viewer: true }) };
   if (id === 'site-fort-amiel' && m) return { T, ...buildFortAmiel({ viewer: true }) };
   if (id === 'site-danie-theron-gedenksuil' && m) return { T, ...buildTheronMemorial({ viewer: true }) };
@@ -821,58 +822,562 @@ function buildUnionBuildings(model) {
 }
 
 // ------------------------------------------------------------------ Castle of Good Hope
-function buildCastle(model) {
-  const M = materials();
-  const g = new T.Group();
-  let outline = rings(model, 'fort').sort((a, b) => Math.abs(ringArea(b.ring)) - Math.abs(ringArea(a.ring)))[0]?.ring;
-  const tipsDir = [];
-  if (!outline) {   // a regular bastioned pentagon: bastions about 180 m apart, Leerdam to the west
-    outline = [];
-    const Rb = 180 / (2 * Math.sin(Math.PI / 5)), Rc = Rb * 0.62;
-    for (let k = 0; k < 5; k++) {
-      const a = Math.PI - k * (2 * Math.PI / 5);    // west, then clockwise
-      const p = (r, da) => [Math.cos(a + da) * r, Math.sin(a + da) * r];
-      outline.push(p(Rc * 1.02, 0.3), p(Rb * 0.78, 0.24), p(Rb, 0), p(Rb * 0.78, -0.24), p(Rc * 1.02, -0.3));
+// Owner, 21 Dec 2026: rebuild in the Paardekraal standard, on the map and in the viewer, from 14 supplied pictures
+// (photographs of the gate, bell tower and walls, two aerial views, a museum model, and Zamani Project renders and an
+// elevation of 2011). Published: built 1666–1679; curtain walls about 10 m high, Leerdam and Oranje higher than the
+// seaward bastions; the gateway and bell tower of 1682–1684 in klompjes brick with a stone portal bearing the arms of
+// the United Netherlands; the Kat cross-wall 116 m × 12 m × 3.5 m from Katzenellenbogen to the middle of the
+// Leerdam–Oranje curtain; the Kat balcony of 1695, rebuilt 1786–1790 (Thibault, Anreith); a moat 25 m wide; the
+// Dolphin Pool (uncovered 1981, restored in the 1980s). The plan is OpenStreetMap's outline (relation 57263) and its
+// block around the Dolphin Pool court (© OpenStreetMap contributors, ODbL), in metres from the model's origin, x east,
+// y north. Heights inside (eaves about 7.3 m above the courtyard, the inner gate gable about 10.3 m, the bell tower's
+// dome about 14 m) are read off Zamani's elevation of the entrance block; everything else is estimated from the
+// photographs. Not traced from any plan. Local axes: x east, y up, z south; one merged mesh per material.
+const COGH = {
+  // outer foot of the walls, OpenStreetMap (the small projection at the gate smoothed out); clockwise from Oranje's point
+  out: [[-34.6, -120.8], [-36.0, -114.2], [-43.1, -80.3], [-31.2, -73.2], [-65.8, -17.7], [-77.0, -24.6], [-110.9, 1.2], [-74.8, 22.6], [-64.4, 13.7],
+    [-21.1, 62.6], [-31.6, 72.0], [-18.5, 107.8], [-17.1, 111.6], [13.2, 83.1], [7.9, 70.3], [68.7, 45.2], [74.5, 59.6], [116.8, 57.5], [115.0, 53.5],
+    [99.6, 18.6], [85.9, 19.6], [81.1, -46.0], [94.8, -46.7], [105.5, -87.1], [74.0, -83.7], [63.9, -82.6], [60.8, -69.8], [-3.3, -84.8], [-0.1, -98.0]],
+  // the curtain walls between the bastions' flanks
+  curtains: { LB: [[-64.4, 13.7], [-21.1, 62.6]], BC: [[7.9, 70.3], [68.7, 45.2]], CN: [[85.9, 19.6], [81.1, -46.0]], NO: [[60.8, -69.8], [-3.3, -84.8]], OL: [[-31.2, -73.2], [-65.8, -17.7]] },
+  // bastions: point, left shoulder, right shoulder (looking out), and the outline's indices from flank to flank
+  bastions: {
+    L: { name: 'Leerdam', tip: [-110.9, 1.2], sh: [[-77.0, -24.6], [-74.8, 22.6]], idx: [4, 8], raised: true },
+    B: { name: 'Buuren', tip: [-17.1, 111.6], sh: [[-31.6, 72.0], [13.2, 83.1]], idx: [9, 14] },
+    C: { name: 'Katzenellenbogen', tip: [116.8, 57.5], sh: [[74.5, 59.6], [99.6, 18.6]], idx: [15, 20] },
+    N: { name: 'Nassau', tip: [105.5, -87.1], sh: [[94.8, -46.7], [63.9, -82.6]], idx: [21, 26] },
+    O: { name: 'Oranje', tip: [-34.6, -120.8], sh: [[-0.1, -98.0], [-43.1, -80.3]], idx: [27, 3], raised: true },
+  },
+  // U-shaped block round the Dolphin Pool court, open to the north-west (OpenStreetMap)
+  dolphin: [[-21.5, -49.7], [-16.2, -46.7], [-14.4, -49.8], [-15.7, -50.5], [-8.1, -63.5], [10.9, -52.5], [3.3, -39.6], [2.2, -40.3], [0.4, -37.2], [4.3, -34.9],
+    [14.6, -28.5], [29.4, -60.1], [17.3, -62.8], [15.6, -59.0], [4.2, -65.6], [3.2, -63.9], [-9.1, -71.0], [-12.1, -65.8], [-13.7, -63.0], [-15.1, -63.8], [-16.9, -60.9], [-15.5, -60.0]],
+  court: [[-15.7, -50.5], [-8.1, -63.5], [10.9, -52.5], [3.3, -39.6]],
+  posts: [[-100.3, 52.1], [-102.6, 58.0]],          // the outer entrance's lion posts (OpenStreetMap)
+  sentries: [[-52.6, 40.3], [-49.0, 44.3]],         // sentry boxes before the gate (OpenStreetMap)
+  gateT: 0.47,                                       // the gate's place along the Leerdam–Buuren curtain (OpenStreetMap)
+  G: 1.5, wall: 10, cav: 12.5, par: 1.15, batter: 1 / 6, moat: 25, depth: 10, eave: 8.3, wallTop: 4,
+};
+const cgV = {
+  sub: (a, b) => [a[0] - b[0], a[1] - b[1]], add: (a, b) => [a[0] + b[0], a[1] + b[1]], mul: (a, k) => [a[0] * k, a[1] * k],
+  len: (a) => Math.hypot(a[0], a[1]), norm: (a) => { const l = Math.hypot(a[0], a[1]) || 1; return [a[0] / l, a[1] / l]; },
+  lerp: (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t],
+  cross: (a, b) => a[0] * b[1] - a[1] * b[0], dot: (a, b) => a[0] * b[0] + a[1] * b[1],
+};
+function cgMeet(a, b, c, d) {
+  const r = cgV.sub(b, a), s = cgV.sub(d, c), den = cgV.cross(r, s);
+  if (Math.abs(den) < 1e-9) return cgV.lerp(b, c, .5);
+  return cgV.add(a, cgV.mul(r, cgV.cross(cgV.sub(c, a), s) / den));
+}
+/** Move every edge of a counter-clockwise ring (x, north) d metres inwards and join the new lines. */
+function cgInset(ring, d) {
+  const n = ring.length, lines = [];
+  for (let i = 0; i < n; i++) {
+    const a = ring[i], b = ring[(i + 1) % n], t = cgV.norm(cgV.sub(b, a)), l = [-t[1], t[0]];
+    lines.push([cgV.add(a, cgV.mul(l, d)), cgV.add(b, cgV.mul(l, d))]);
+  }
+  return ring.map((_, i) => cgMeet(...lines[(i + n - 1) % n], ...lines[i]));
+}
+
+function buildCastle({ viewer = false } = {}) {
+  const C = COGH, V = cgV, rand = rng(1666), V3 = (...p) => new T.Vector3(...p);
+  const root = new T.Group(), building = new T.Group(), site = new T.Group(), inside = new T.Group(), beam = new T.Group();
+  root.add(building, site, inside, beam); root.userData.site = site; inside.visible = beam.visible = false;
+  const std = (o) => new T.MeshStandardMaterial({ roughness: .9, metalness: 0, side: T.DoubleSide, ...o });
+  // ---- merged geometry: one mesh per material and group
+  const bins = new Map();
+  function put(mat, geo, p = [0, 0, 0], r = [0, 0, 0], s = [1, 1, 1], uv = 4, to = building) {
+    geo.applyMatrix4(new T.Matrix4().compose(V3(...p), new T.Quaternion().setFromEuler(new T.Euler(...r, 'YXZ')), V3(...s)));
+    const g = uv ? metric(geo, uv) : (geo.index ? geo.toNonIndexed() : geo);
+    if (!g.attributes.normal) g.computeVertexNormals();
+    const key = (to === site ? 's' : 'b') + mat.uuid;
+    if (!bins.has(key)) bins.set(key, { mat, to, list: [] });
+    bins.get(key).list.push(g);
+  }
+  function flush() {
+    for (const { mat, to, list } of bins.values()) {
+      const out = new T.BufferGeometry();
+      for (const name of ['position', 'normal', 'uv']) {
+        if (!list.every(g => g.attributes[name])) continue;
+        const arr = new Float32Array(list.reduce((n, g) => n + g.attributes[name].count * g.attributes[name].itemSize, 0));
+        let o = 0; for (const g of list) { const a = g.attributes[name]; arr.set(a.array.subarray(0, a.count * a.itemSize), o); o += a.count * a.itemSize; }
+        out.setAttribute(name, new T.BufferAttribute(arr, list[0].attributes[name].itemSize));
+      }
+      out.computeBoundingSphere(); to.add(new T.Mesh(out, mat));
+    }
+    bins.clear();
+  }
+  const P3 = ([x, n], y) => [x, y, -n];
+  /** A quad through four 3D points with explicit texture coordinates. */
+  function quad(a, b, c, d, uv = [[0, 0], [1, 0], [1, 1], [0, 1]]) {
+    const g = new T.BufferGeometry();
+    g.setAttribute('position', new T.BufferAttribute(new Float32Array([...a, ...b, ...c, ...a, ...c, ...d]), 3));
+    g.setAttribute('uv', new T.BufferAttribute(new Float32Array([...uv[0], ...uv[1], ...uv[2], ...uv[0], ...uv[2], ...uv[3]]), 2));
+    g.computeVertexNormals(); return g;
+  }
+  /** A vertical wall face from plan point a to b, y0..y1, textured u = metres along / su, v = height / sv. */
+  function face(mat, a, b, y0, y1, su, sv, u0 = 0, to = building, vy0 = y0) {
+    const L = V.len(V.sub(b, a)), u1 = u0 + L / su;
+    put(mat, quad(P3(a, y0), P3(b, y0), P3(b, y1), P3(a, y1), [[u0, (y0 - vy0) / sv], [u1, (y0 - vy0) / sv], [u1, (y1 - vy0) / sv], [u0, (y1 - vy0) / sv]]), undefined, undefined, undefined, 0, to);
+  }
+  function cap(ring, holes, y, mat, s = 4, to = building) {
+    const sh = new T.Shape(ring.map(([x, n]) => new T.Vector2(x, n)));
+    for (const h of holes) sh.holes.push(new T.Path(h.map(([x, n]) => new T.Vector2(x, n))));
+    const g = new T.ShapeGeometry(sh); g.rotateX(-Math.PI / 2); g.translate(0, y, 0);
+    put(mat, g, undefined, undefined, undefined, s, to);
+  }
+  /** A frame at plan point o with unit direction a (x, north); w points to a's right. Boxes built in it turn by ry. */
+  const frame = (o, a) => ({ o, a, w: [a[1], -a[0]], ry: Math.atan2(a[1], a[0]) });
+  const at = (f, u, w) => V.add(f.o, V.add(V.mul(f.a, u), V.mul(f.w, w)));
+  const putF = (mat, geo, f, u, y, w, uv = 4, to = building, rx = 0) => { const [x, n] = at(f, u, w); put(mat, geo, [x, y, -n], [rx, f.ry, 0], [1, 1, 1], uv, to); };
+
+  // ---- textures, drawn in code (every one tiles in metres)
+  const tex = (key, w, h, draw, opt = {}) => {
+    if (texCache[key]) return texCache[key];
+    const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+    const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8;
+    t.wrapS = opt.clampU ? T.ClampToEdgeWrapping : T.RepeatWrapping; t.wrapT = opt.clampV ? T.ClampToEdgeWrapping : T.RepeatWrapping;
+    return (texCache[key] = t);
+  };
+  // random rubble of blue Robben Island slate and brown Signal Hill stone in shell-lime mortar (6 m square)
+  const rubble = tex('cogh-rubble', 512, 512, (g, W, H) => {
+    const r = rng(1679); g.fillStyle = '#a49c89'; g.fillRect(0, 0, W, H);
+    for (let i = 0; i < 9000; i++) { g.fillStyle = r() < .5 ? 'rgba(90,84,70,.25)' : 'rgba(230,222,200,.2)'; g.fillRect(r() * W, r() * H, 1.5, 1.5); }
+    const tones = ['#5d5c62', '#6b6a70', '#4f4e55', '#7b6a58', '#8d7556', '#a28a63', '#77736d', '#93806a', '#62605f', '#ad9670'];
+    let y = 0;
+    while (y < H) {
+      const rh = 18 + r() * 26; let x = -r() * 40;
+      while (x < W) {
+        const w = 26 + r() * 62, cx = x + w / 2, cy = y + rh / 2;
+        const np = 6 + Math.floor(r() * 3), pts = Array.from({ length: np }, (_, k) => { const q = k / np * Math.PI * 2 + r() * .4; return [cx + Math.cos(q) * w * (.4 + r() * .1), cy + Math.sin(q) * rh * (.42 + r() * .1)]; });
+        for (const [ox, oy] of [[0, 0], [W, 0], [-W, 0], [0, H], [0, -H]]) {
+          g.beginPath(); pts.forEach(([px, py], k) => k ? g.lineTo(px + ox, py + oy) : g.moveTo(px + ox, py + oy)); g.closePath();
+          const t = tones[Math.floor(r() * tones.length)]; g.fillStyle = t; g.fill();
+          g.strokeStyle = 'rgba(40,36,30,.35)'; g.lineWidth = 1.2; g.stroke();
+        }
+        x += w + 2 + r() * 4;
+      }
+      y += rh + 2;
+    }
+    for (let i = 0; i < 14000; i++) { g.fillStyle = r() < .5 ? 'rgba(20,18,15,.14)' : 'rgba(255,250,235,.1)'; g.fillRect(r() * W, r() * H, 1, 1); }
+    for (let i = 0; i < 40; i++) { const x = r() * W, gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, 'rgba(40,40,35,.0)'); gr.addColorStop(1, 'rgba(40,40,35,.12)'); g.fillStyle = gr; g.fillRect(x, 0, 3 + r() * 8, H); }
+  });
+  const bricks = (key, tones, mortar, seed) => tex(key, 256, 256, (g, W, H) => {
+    const r = rng(seed); g.fillStyle = mortar; g.fillRect(0, 0, W, H);
+    for (let j = 0; j < 28; j++) for (let i = -1; i < 10; i++) { g.fillStyle = tones[Math.floor(r() * tones.length)]; g.fillRect(i * 28 + (j % 2) * 14 + 1, j * 9.14 + 1, 26, 7.4); }
+    for (let i = 0; i < 6000; i++) { g.fillStyle = r() < .5 ? 'rgba(0,0,0,.12)' : 'rgba(255,240,220,.08)'; g.fillRect(r() * W, r() * H, 1, 1); }
+  });
+  const brickT = bricks('cogh-brick', ['#7b4231', '#6a3627', '#874b36', '#5f3024', '#71402f'], '#8b7e6e', 31);      // the dark parapets (2 m)
+  const klompT = bricks('cogh-klompjes', ['#caa35a', '#b98f4b', '#d6b46c', '#a98140', '#c49a52'], '#d2c6a8', 37); // klompjes of the bell tower (2 m)
+  const plasterT = tex('cogh-plaster', 256, 256, (g, W, H) => { speckle(g, W, '#e3be55', ['#d9b24c', '#eac865', '#d0a845', '#efd27a'], 9000, .8, 2, 43); });
+  const blueT = tex('cogh-blue', 256, 256, (g, W, H) => { speckle(g, W, '#8d969a', ['#7f888d', '#9ba3a7', '#737c81', '#a8b0b3'], 12000, .6, 1.6, 47); const r = rng(48); blocks(g, W, 4, 2, 'rgba(40,44,48,.35)', .02, r); });
+  const roofT = tex('cogh-roof', 256, 256, (g, W, H) => {   // square terracotta tiles on the flat roofs (2 m)
+    const r = rng(53); g.fillStyle = '#8f6a5a'; g.fillRect(0, 0, W, H);
+    for (let j = 0; j < 7; j++) for (let i = 0; i < 7; i++) { const v = r(); g.fillStyle = v < .3 ? '#b8644c' : v < .6 ? '#a95a46' : v < .85 ? '#c27257' : '#9a5040'; g.fillRect(i * 36.6 + 1.5, j * 36.6 + 1.5, 33.6, 33.6); }
+    for (let i = 0; i < 5000; i++) { g.fillStyle = r() < .5 ? 'rgba(0,0,0,.1)' : 'rgba(255,230,210,.1)'; g.fillRect(r() * W, r() * H, 1.5, 1.5); }
+  });
+  const lawnT = tex('cogh-lawn', 256, 256, (g, W) => speckle(g, W, '#7a9346', ['#6b8439', '#8ca553', '#5f7733', '#9ab45f'], 11000, .8, 2.2, 59));
+  const cobT = tex('cogh-cobbles', 256, 256, (g, W, H) => {
+    const r = rng(61); g.fillStyle = '#857b6d'; g.fillRect(0, 0, W, H);
+    for (let j = 0; j < 16; j++) for (let i = -1; i < 17; i++) { const v = 110 + r() * 60; g.fillStyle = `rgb(${v + 12},${v + 4},${v - 10})`; g.beginPath(); g.ellipse(i * 16 + (j % 2) * 8 + 8, j * 16 + 8, 6.5 + r() * 1.2, 6 + r(), r() * 3, 0, Math.PI * 2); g.fill(); }
+  });
+  // facades: one bay (4 m) of yellow plaster with white sash windows of small panes and green shutters
+  const sash = (g, x, y, w, h, shutters) => {
+    if (shutters) { g.fillStyle = '#2f5a3c'; g.fillRect(x - w * .46, y, w * .44, h); g.fillRect(x + w * 1.02, y, w * .44, h); g.fillStyle = 'rgba(0,0,0,.25)'; for (let k = 1; k < 6; k++) { g.fillRect(x - w * .46, y + h * k / 6, w * .44, 1.5); g.fillRect(x + w * 1.02, y + h * k / 6, w * .44, 1.5); } }
+    g.fillStyle = '#f4f1e8'; g.fillRect(x - 5, y - 5, w + 10, h + 10);
+    g.fillStyle = '#2c3438'; g.fillRect(x, y, w, h);
+    g.fillStyle = '#4b5a60'; g.fillRect(x + 2, y + 2, w * .45, h * .4);
+    g.fillStyle = '#f4f1e8'; for (let k = 1; k < 3; k++) g.fillRect(x + w * k / 3 - 1.5, y, 3, h); for (let k = 1; k < 4; k++) g.fillRect(x, y + h * k / 4 - 1.5, w, 3);
+    g.fillRect(x, y + h / 2 - 3, w, 6);
+    g.fillStyle = '#d8d2c2'; g.fillRect(x - 8, y + h + 4, w + 16, 7);
+  };
+  const wallBase = (g, W, H, seed) => {
+    const r = rng(seed); g.fillStyle = '#e1bc52'; g.fillRect(0, 0, W, H);
+    for (let i = 0; i < W * H / 9; i++) { const v = r(); g.fillStyle = v < .35 ? 'rgba(170,120,30,.10)' : v < .7 ? 'rgba(255,240,180,.12)' : 'rgba(120,90,40,.07)'; g.fillRect(r() * W, r() * H, 1 + r() * 2, 1 + r() * 2); }
+    for (let i = 0; i < 8; i++) { const x = r() * W, gr = g.createLinearGradient(0, H * .2, 0, H); gr.addColorStop(0, 'rgba(120,90,40,0)'); gr.addColorStop(1, 'rgba(120,90,40,.12)'); g.fillStyle = gr; g.fillRect(x, H * .2, 4 + r() * 16, H); }
+    g.fillStyle = 'rgba(120,96,60,.35)'; g.fillRect(0, H - 22, W, 22);       // the dark plinth
+  };
+  const PX = 64;   // pixels per metre on the facades
+  const facade = (key, Hm, rows, seed) => tex(key, 4 * PX, Math.round(Hm * PX), (g, W, H) => {
+    wallBase(g, W, H, seed);
+    g.fillStyle = '#f1e6c4'; g.fillRect(0, 0, W, 10); g.fillStyle = 'rgba(90,70,40,.3)'; g.fillRect(0, 10, W, 3);   // coping at the top
+    for (const [kind, sill, h, w] of rows) {
+      const y = H - (sill + h) * PX, x = W / 2 - w * PX / 2;
+      if (kind === 'door') {
+        g.fillStyle = '#f4f1e8'; g.fillRect(x - 6, y - 6, w * PX + 12, h * PX + 6);
+        g.fillStyle = '#28432f'; g.fillRect(x, y + h * PX * .22, w * PX, h * PX * .78);
+        g.fillStyle = 'rgba(0,0,0,.25)'; g.fillRect(x + w * PX / 2 - 1, y + h * PX * .22, 2, h * PX * .78);
+        g.fillStyle = '#2c3438'; g.fillRect(x, y, w * PX, h * PX * .2);
+        g.fillStyle = '#f4f1e8'; for (let k = 1; k < 4; k++) g.fillRect(x + w * PX * k / 4 - 1, y, 2, h * PX * .2);
+      } else if (kind === 'arch') {
+        g.fillStyle = '#f1e6c4'; g.beginPath(); g.moveTo(x - 10, H - sill * PX); g.lineTo(x - 10, y + w * PX / 2); g.arc(W / 2, y + w * PX / 2, w * PX / 2 + 10, Math.PI, 0); g.lineTo(x + w * PX + 10, H - sill * PX); g.fill();
+        g.fillStyle = '#3a3a35'; g.beginPath(); g.moveTo(x, H - sill * PX); g.lineTo(x, y + w * PX / 2); g.arc(W / 2, y + w * PX / 2, w * PX / 2, Math.PI, 0); g.lineTo(x + w * PX, H - sill * PX); g.fill();
+      } else sash(g, x, y, w * PX, h * PX, kind === 'shut');
+    }
+  }, { clampV: true });
+  const range = [['sash', .9, 2.1, 1.25], ['shut', 5.0, 1.75, 1.1]];
+  const facT = facade('cogh-facade', C.eave, range, 71);
+  const facDoorT = facade('cogh-facade-door', C.eave, [['door', 0, 2.7, 1.5], ['shut', 5.0, 1.75, 1.1]], 73);
+  const arcadeT = facade('cogh-arcade', C.eave, [['arch', 0, 3.3, 2.6], ['shut', 5.0, 1.75, 1.1]], 79);
+  const katH = 11.4;
+  const katT = facade('cogh-kat', katH, [['sash', 1.2, 2.9, 1.35], ['sash', 6.2, 2.6, 1.25]], 83);
+  const katDoorT = facade('cogh-kat-door', katH, [['door', 0, 3.2, 1.6], ['sash', 6.2, 2.6, 1.25]], 89);
+  const M = {
+    rubble: std({ map: rubble }), brick: std({ map: brickT }), klomp: std({ map: klompT }), plaster: std({ map: plasterT }),
+    blue: std({ map: blueT }), blueLight: std({ map: blueT, color: '#d9dde0' }), roof: std({ map: roofT, roughness: .85 }), lawn: std({ map: lawnT, roughness: 1 }),
+    cob: std({ map: cobT }), coping: std({ color: '#eee2c2' }), white: std({ color: '#f2efe6' }), yellow: std({ map: plasterT, color: '#fff4cf' }),
+    fac: std({ map: facT }), facDoor: std({ map: facDoorT }), arcade: std({ map: arcadeT }), kat: std({ map: katT }), katDoor: std({ map: katDoorT }),
+    void: std({ color: '#1d1b18', roughness: 1 }), iron: std({ color: '#22201d', metalness: .55, roughness: .5 }), brass: std({ color: '#a58740', metalness: .7, roughness: .35 }),
+    bronze: std({ color: '#7a5a2c', metalness: .6, roughness: .4 }), wood: std({ color: '#5b4330' }), woodLight: std({ color: '#8a6a48' }), green: std({ color: '#2f5a3c' }),
+    water: std({ color: '#4f7377', roughness: .18, metalness: .2 }), mud: std({ color: '#6d6a4c', roughness: 1 }), dome: std({ color: '#aaa69c', roughness: .8 }),
+    stone: std({ color: '#d9d2c2' }), trunk: std({ color: '#6c5a45' }), palm: std({ color: '#55753a' }), leaf: std({ color: '#5f7d3c' }), leaf2: std({ color: '#718f47' }),
+  };
+
+  // ---- the plan
+  const G = C.G, WALL = C.wall, CAV = C.cav, PAR = C.par;
+  const out = C.out.slice().reverse();                     // counter-clockwise: the inside is on the left of every edge
+  const N = out.length, ix = (i) => N - 1 - i;              // index in `out` of the original index i
+  const top = cgInset(out, WALL * C.batter);                // the top of the battered faces
+  const cl = (k) => C.curtains[k];
+  // the pentagon of the curtain lines, and the courtyard face 4 m inside it
+  const pk = { L: cgMeet(...cl('OL'), ...cl('LB')), B: cgMeet(...cl('LB'), ...cl('BC')), C: cgMeet(...cl('BC'), ...cl('CN')), N: cgMeet(...cl('CN'), ...cl('NO')), O: cgMeet(...cl('NO'), ...cl('OL')) };
+  const pent = ['O', 'N', 'C', 'B', 'L'].map(k => pk[k]);  // counter-clockwise
+  const Q = cgInset(pent, C.wallTop), Qk = { O: Q[0], N: Q[1], C: Q[2], B: Q[3], L: Q[4] };
+  const Qi = cgInset(Q, C.depth), Qik = { O: Qi[0], N: Qi[1], C: Qi[2], B: Qi[3], L: Qi[4] };   // the courtyard faces of the ranges
+  const centre = Q.reduce((s, p) => V.add(s, V.mul(p, .2)), [0, 0]);
+  const raisedEdge = new Set();
+  for (const b of Object.values(C.bastions)) if (b.raised) { let i = b.idx[0]; while (i !== b.idx[1]) { raisedEdge.add(i); i = (i + 1) % N; } }
+  const edgeH = (i) => raisedEdge.has(i) ? CAV : WALL;      // edge i (original order) runs from point i to i + 1
+
+  // ---- the walls: battered faces of rubble from the moat floor, a grassed terreplein, the brick parapet
+  let u0 = 0;
+  for (let i = 0; i < N; i++) {
+    const j = (i + 1) % N, a = C.out[i], b = C.out[j], h = edgeH(i);
+    const ta = top[ix(i)], tb = top[ix(j)], L = V.len(V.sub(b, a)), k = h / WALL;
+    const tA = V.lerp(a, ta, k), tB = V.lerp(b, tb, k);
+    put(M.rubble, quad(P3(a, 0), P3(b, 0), P3(tB, h), P3(tA, h), [[u0 / 6, 0], [(u0 + L) / 6, 0], [(u0 + L) / 6, h / 6], [u0 / 6, h / 6]]), undefined, undefined, undefined, 0);
+    // the parapet, its outer face flush with the wall
+    const d = V.norm(V.sub(tB, tA)), inw = [d[1], -d[0]], Lt = V.len(V.sub(tB, tA)), m = V.add(V.lerp(tA, tB, .5), V.mul(inw, .33));
+    put(M.brick, box(Lt + .5, PAR, .66), [m[0], h + PAR / 2, -m[1]], [0, Math.atan2(d[1], d[0]), 0], undefined, 2);
+    put(M.coping, box(Lt + .5, .1, .76), [m[0], h + PAR + .05, -m[1]], [0, Math.atan2(d[1], d[0]), 0], undefined, 2);
+    u0 += L;
+  }
+  cap(top, [Q], WALL, M.lawn, 4);
+  for (const [key, b] of Object.entries(C.bastions)) {
+    if (!b.raised) continue;
+    const ring = []; let i = b.idx[0];
+    while (true) { ring.push(V.lerp(C.out[i], top[ix(i)], CAV / WALL)); if (i === b.idx[1]) break; i = (i + 1) % N; }
+    const q = Qk[key];
+    cap([...ring, q].reverse(), [], CAV, M.lawn, 4);
+    face(M.rubble, ring.at(-1), q, WALL, CAV, 6, 6); face(M.rubble, q, ring[0], WALL, CAV, 6, 6);
+  }
+  // the inner faces of the walls above the ranges' roofs
+  for (let i = 0; i < 5; i++) face(M.plaster, Q[i], Q[(i + 1) % 5], G + C.eave - .2, WALL, 4, 4);
+
+  // ---- the courtyard and the ranges along the curtains (two storeys, flat roofs of red tiles)
+  cap(Qi, [], G, M.lawn, 4);
+  const eave = G + C.eave;
+  cap(Q, [Qi], eave, M.roof, 2);
+  const gateO = V.lerp(...cl('LB'), C.gateT), gDir = V.norm(V.sub(cl('LB')[1], cl('LB')[0])), gIn = [-gDir[1], gDir[0]];
+  const gateIn = cgMeet(gateO, V.add(gateO, gIn), Qik.L, Qik.B);   // where the passage comes out in the courtyard
+  for (let i = 0; i < 5; i++) {
+    const a = Qi[i], b = Qi[(i + 1) % 5], d = V.norm(V.sub(b, a)), L = V.len(V.sub(b, a)), bays = Math.max(1, Math.round(L / 4)), bw = L / bays;
+    for (let k = 0; k < bays; k++) {
+      const p = V.add(a, V.mul(d, k * bw)), q = V.add(a, V.mul(d, (k + 1) * bw));
+      const mat = (k % 5 === 2) ? M.facDoor : (i === 1 && k % 3 === 1) ? M.arcade : M.fac;
+      face(mat, p, q, G, eave, bw, C.eave);
+    }
+    // the courtyard parapet and its coping
+    const m = V.add(V.lerp(a, b, .5), V.mul([-d[1], d[0]], -.15)), ry = Math.atan2(d[1], d[0]);
+    put(M.yellow, box(L, .55, .3), [m[0], eave + .27, -m[1]], [0, ry, 0], undefined, 2);
+    put(M.coping, box(L + .1, .08, .4), [m[0], eave + .58, -m[1]], [0, ry, 0], undefined, 2);
+    // chimneys against the wall side: brick stacks and the yellow ones with curved caps
+    const qa = Q[i], qb = Q[(i + 1) % 5], qd = V.norm(V.sub(qb, qa)), qL = V.len(V.sub(qb, qa)), inw = [-qd[1], qd[0]];
+    for (let s = 9; s < qL - 9; s += 11 + rand() * 5) {
+      const c = V.add(V.add(qa, V.mul(qd, s)), V.mul(inw, 2.2)), ry2 = Math.atan2(qd[1], qd[0]);
+      if (rand() < .55) { put(M.brick, box(1.0, 2.4, .7), [c[0], eave + 1.2, -c[1]], [0, ry2, 0], undefined, 2); put(M.coping, box(1.15, .12, .85), [c[0], eave + 2.42, -c[1]], [0, ry2, 0], undefined, 2); }
+      else { put(M.yellow, box(.95, 2.1, .75), [c[0], eave + 1.05, -c[1]], [0, ry2, 0], undefined, 2); put(M.yellow, new T.SphereGeometry(.55, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), [c[0], eave + 2.1, -c[1]], [0, ry2, 0], [1, 1.2, .8], 2); }
     }
   }
-  outline = ccw(outline);
-  const [cx, cy] = centroid(outline);
-  const dist = outline.map(([x, y]) => Math.hypot(x - cx, y - cy));
-  // bastion tips: the five points farthest out, at least 40° apart
-  const order = dist.map((d, i) => i).sort((a, b) => dist[b] - dist[a]);
-  for (const i of order) {
-    const a = Math.atan2(outline[i][1] - cy, outline[i][0] - cx);
-    if (tipsDir.every(t => Math.abs(Math.atan2(Math.sin(a - t), Math.cos(a - t))) > 0.7)) tipsDir.push(a);
-    if (tipsDir.length === 5) break;
+
+  // ---- the main gate (1682–1684): stone portal with the arms of the United Netherlands, klompjes arch, bell tower over it
+  const fG = frame(gateO, [-gDir[0], -gDir[1]]);           // u along the wall, w outwards (the frame's right)
+  // the portal, standing slightly proud of the battered wall
+  const pw = 6.4, pd = 2.6, pf = .6;                        // width, depth into the wall, projection in front of the wall's foot
+  putF(M.klomp, box(pw - .4, 7.2, pd), fG, 0, G + 3.6 - 1.2, pf - pd / 2);
+  for (const s of [-1, 1]) for (const off of [2.9, 2.2]) {
+    putF(M.blue, box(.62, 5.0, .5), fG, s * off, G + 2.5, pf + .15);                         // pilasters
+    putF(M.blueLight, box(.8, .3, .62), fG, s * off, G + .15, pf + .15);                     // their bases
+    putF(M.blueLight, box(.82, .32, .64), fG, s * off, G + 5.15, pf + .15);                  // capitals
   }
-  const segDist = (px, py, [ax, ay], [bx, by]) => { const dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy || 1, t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / L)); return Math.hypot(px - ax - t * dx, py - ay - t * dy); };
-  const dmin = Math.min(...outline.map((p, i) => segDist(cx, cy, p, outline[(i + 1) % outline.length])));
-  const apothem = Math.max(20, dmin - 14), vr = apothem / Math.cos(Math.PI / 5);
-  const sorted = tipsDir.slice().sort((a, b) => a - b);
-  const court = sorted.map(a => [cx + Math.cos(a) * vr, cy + Math.sin(a) * vr]);
-  // ramparts: stone faces, grassed tops, curtain walls about 10 m high
-  const ramp = new T.Mesh(metric(prism(outline, 10, 0, [court.slice().reverse()]), 4), [MAT.grass, MAT.rubble]);
-  g.add(ramp);
-  // name the bastions: Leerdam is the one nearest west, then clockwise (decreasing angle)
-  const west = sorted.reduce((b, a) => Math.abs(Math.atan2(Math.sin(a - Math.PI), Math.cos(a - Math.PI))) < Math.abs(Math.atan2(Math.sin(b - Math.PI), Math.cos(b - Math.PI))) ? a : b);
-  const cw = sorted.slice().sort((a, b) => ((west - a + 4 * Math.PI) % (2 * Math.PI)) - ((west - b + 4 * Math.PI) % (2 * Math.PI)));
-  const tip = (k) => [cx + Math.cos(cw[k]) * vr, cy + Math.sin(cw[k]) * vr];
-  // yellow-painted buildings inside along the curtain walls, and the courtyard paving
-  g.add(mesh(prism(court, 0.2, 0), MAT.paving));
-  for (let k = 0; k < 5; k++) {
-    const [ax, ay] = court[k], [bx, by] = court[(k + 1) % 5];
-    const mx = (ax + bx) / 2, my = (ay + by) / 2, len = Math.hypot(bx - ax, by - ay) * 0.62, ang = Math.atan2(by - ay, bx - ax);
-    const nx = cx - mx, ny = cy - my, nl = Math.hypot(nx, ny);
-    const bxp = mx + nx / nl * 6, byp = my + ny / nl * 6;
-    const b = mesh(box(len, 8, 10), MAT.plaster, bxp, 4, -byp); b.rotation.y = ang; g.add(b);
-    const r = mesh(frustum(len, 10, len - 4, 2, 8, 11), MAT.slate, bxp, 0, -byp, 2); r.rotation.y = ang; g.add(r);
+  putF(M.blue, box(pw, .55, .75), fG, 0, G + 5.6, pf + .2);                                  // architrave with the six chambers' arms
+  putF(M.blueLight, box(pw + .3, .5, .85), fG, 0, G + 6.12, pf + .22);                       // cornice
+  const shield = tex('cogh-arms', 256, 256, (g, W, H) => {   // a crowned lion holding arrows on a shield: a relief impression, not a copy
+    g.fillStyle = '#6f777b'; g.fillRect(0, 0, W, H);
+    g.fillStyle = '#5b6266'; g.beginPath(); g.moveTo(W * .2, H * .25); g.lineTo(W * .8, H * .25); g.lineTo(W * .8, H * .6); g.quadraticCurveTo(W * .5, H * .95, W * .2, H * .6); g.closePath(); g.fill();
+    g.fillStyle = '#8b9397'; g.beginPath(); g.ellipse(W * .5, H * .55, W * .12, H * .17, 0, 0, Math.PI * 2); g.fill(); g.beginPath(); g.arc(W * .5, H * .36, W * .07, 0, Math.PI * 2); g.fill();
+    g.strokeStyle = '#8b9397'; g.lineWidth = 4; for (let k = -3; k <= 3; k++) { g.beginPath(); g.moveTo(W * .5, H * .5); g.lineTo(W * (.5 + k * .045), H * .3); g.stroke(); }
+    g.fillStyle = '#8b9397'; g.fillRect(W * .38, H * .1, W * .24, H * .08); for (let k = 0; k < 4; k++) g.fillRect(W * (.39 + k * .065), H * .05, W * .035, H * .07);
+    for (let k = 0; k < 2; k++) { g.beginPath(); g.ellipse(W * (.16 + k * .68), H * .7, W * .09, H * .07, 0, 0, Math.PI * 2); g.fill(); }
+  }, { clampU: true, clampV: true });
+  const pedG = new T.Shape([new T.Vector2(-pw / 2 - .1, 0), new T.Vector2(pw / 2 + .1, 0), new T.Vector2(0, 2.1)]);
+  const ped = new T.ExtrudeGeometry(pedG, { depth: .7, bevelEnabled: false }); ped.translate(0, 0, -.35);
+  putF(M.blue, ped, fG, 0, G + 6.37, pf + .2);
+  putF(std({ map: shield }), new T.PlaneGeometry(1.6, 1.4), fG, 0, G + 7.05, pf + .56, 0);
+  for (let k = 0; k < 6; k++) putF(M.blueLight, new T.CylinderGeometry(.2, .2, .1, 12).rotateX(Math.PI / 2), fG, -2.5 + k, G + 5.6, pf + .6, 0);
+  putF(M.blueLight, new T.SphereGeometry(.35, 10, 8), fG, 0, G + 8.75, pf + .2, 0);            // the crown's orb
+  // the arch: a dark passage behind klompjes voussoirs
+  const archSh = new T.Shape(); archSh.moveTo(-1.5, 0); archSh.lineTo(-1.5, 2.7); archSh.absarc(0, 2.7, 1.5, Math.PI, 0, true); archSh.lineTo(1.5, 0); archSh.lineTo(-1.5, 0);
+  putF(M.void, new T.ShapeGeometry(archSh), fG, 0, G, pf + .02, 0);
+  const vous = new T.Shape(); vous.moveTo(-1.85, 2.7); vous.absarc(0, 2.7, 1.85, Math.PI, 0, true); vous.lineTo(1.5, 2.7); vous.absarc(0, 2.7, 1.5, 0, Math.PI, false); vous.lineTo(-1.85, 2.7);
+  putF(M.klomp, new T.ShapeGeometry(vous), fG, 0, G, pf + .03, 1);
+  // the bell tower (1684): a square stage and an octagon of klompjes with eight arched openings, a stone dome and a vane
+  const bt = at(fG, 0, -5.5), btY0 = G + C.eave, sq = 4.4;
+  put(M.klomp, box(sq, 2.4, sq), [bt[0], btY0 + 1.2, -bt[1]], [0, fG.ry, 0], undefined, 2);
+  put(M.blueLight, box(sq + .3, .28, sq + .3), [bt[0], btY0 + 2.4, -bt[1]], [0, fG.ry, 0], undefined, 2);
+  const oR = 1.95, oY0 = btY0 + 2.54, oH = 2.3;
+  for (let k = 0; k < 8; k++) {
+    const q = (k + .5) / 8 * Math.PI * 2 + fG.ry, side = 2 * oR * Math.tan(Math.PI / 8) * Math.cos(Math.PI / 8), rr = oR * Math.cos(Math.PI / 8);
+    const pane = new T.Shape(); pane.moveTo(-side / 2, 0); pane.lineTo(side / 2, 0); pane.lineTo(side / 2, oH); pane.lineTo(-side / 2, oH); pane.lineTo(-side / 2, 0);
+    const hole = new T.Path(); hole.moveTo(-.42, .25); hole.lineTo(.42, .25); hole.lineTo(.42, 1.4); hole.absarc(0, 1.4, .42, 0, Math.PI, false); hole.lineTo(-.42, .25); pane.holes.push(hole);
+    const pg = new T.ExtrudeGeometry(pane, { depth: .42, bevelEnabled: false }); pg.translate(0, 0, -.21);
+    put(M.klomp, pg, [bt[0] + Math.sin(q) * rr, oY0, -bt[1] + Math.cos(q) * rr], [0, q, 0], undefined, 2);
   }
-  // the Kat: the cross wall from Katzenellenbogen towards the middle of the Leerdam–Oranje side, 116 m × 12 m × 3.5 m
-  const [kx, ky] = tip(2); const [lx, ly] = tip(0), [ox, oy] = tip(4);
-  const tx = (lx + ox) / 2 - kx, ty = (ly + oy) / 2 - ky, tl = Math.hypot(tx, ty), L = Math.min(116, tl * 0.92);
-  const kat = mesh(box(L, 12, 3.5), MAT.plaster, kx + tx / tl * L / 2, 6, -(ky + ty / tl * L / 2)); kat.rotation.y = Math.atan2(ty, tx); g.add(kat);
-  const katRoof = mesh(frustum(L, 7, L - 3, 1, 12, 14), MAT.slate, kx + tx / tl * L / 2, 0, -(ky + ty / tl * L / 2), 2); katRoof.rotation.y = Math.atan2(ty, tx); g.add(katRoof);
-  return g;
+  put(M.blueLight, new T.CylinderGeometry(oR + .25, oR + .1, .3, 8, 1, false, fG.ry), [bt[0], oY0 + oH + .15, -bt[1]], undefined, undefined, 0);
+  put(M.dome, new T.SphereGeometry(oR + .05, 24, 10, 0, Math.PI * 2, 0, Math.PI / 2), [bt[0], oY0 + oH + .3, -bt[1]], undefined, [1, .55, 1], 0);
+  put(M.dome, new T.SphereGeometry(.28, 12, 8), [bt[0], oY0 + oH + .3 + oR * .55 + .2, -bt[1]], undefined, undefined, 0);
+  put(M.iron, new T.CylinderGeometry(.04, .04, 1.6, 6), [bt[0], oY0 + oH + .3 + oR * .55 + 1.1, -bt[1]], undefined, undefined, 0);
+  put(M.iron, box(.9, .45, .03), [bt[0] + .4, oY0 + oH + .3 + oR * .55 + 1.55, -bt[1]], [0, .6, 0], undefined, 0);
+  put(M.iron, box(.06, .7, .06), [bt[0], oY0 + oH + .3 + oR * .55 + 1.25, -bt[1]], undefined, undefined, 0);
+  put(M.iron, box(.5, .06, .06), [bt[0], oY0 + oH + .3 + oR * .55 + 1.4, -bt[1]], undefined, undefined, 0);
+  // the bell of 1697 on its timber beam
+  put(M.wood, box(3.2, .3, .3), [bt[0], oY0 + 2.0, -bt[1]], [0, fG.ry, 0], undefined, 0);
+  const bellP = [[0, 0], [.42, 0], [.44, .06], [.36, .22], [.3, .55], [.25, .72], [.16, .8], [0, .82]].map(([x, y]) => new T.Vector2(x, y));
+  put(M.bronze, new T.LatheGeometry(bellP, 20), [bt[0], oY0 + 1.05, -bt[1]], undefined, [1.15, 1.15, 1.15], 0);
+  // the inner face of the gate: an arch with iron gates and a frontispiece whose gable carries two reclining figures
+  const fI = frame(gateIn, [gDir[0], gDir[1]]);            // w points into the courtyard
+  const gy = G + 7.5;
+  putF(M.yellow, box(7.4, 7.5, .7), fI, 0, G + 3.75, .35);
+  putF(M.void, new T.ShapeGeometry(archSh), fI, 0, G, .72, 0);
+  putF(M.white, new T.ShapeGeometry(vous), fI, 0, G, .73, 0);
+  for (const s of [-1, 1]) putF(M.white, box(.6, 6.4, .3), fI, s * 3.0, G + 3.2, .85);
+  putF(M.white, box(7.6, .5, .45), fI, 0, G + 6.6, .82);
+  const gable = new T.Shape(); gable.moveTo(-3.2, 0); gable.lineTo(3.2, 0); gable.quadraticCurveTo(2.6, 1.6, .9, 2.0); gable.quadraticCurveTo(0, 2.8, -.9, 2.0); gable.quadraticCurveTo(-2.6, 1.6, -3.2, 0);
+  const gg = new T.ExtrudeGeometry(gable, { depth: .5, bevelEnabled: false }); gg.translate(0, 0, -.25);
+  putF(M.white, gg, fI, 0, gy, .55);
+  for (const s of [-1, 1]) {   // Neptune and Mercury reclining on the gable: simple forms, not portraits
+    const body = new T.CapsuleGeometry(.32, 1.5, 4, 10); body.rotateZ(Math.PI / 2 - s * .25);
+    putF(M.stone, body, fI, s * 1.7, gy + .95, .65, 0);
+    putF(M.stone, new T.SphereGeometry(.26, 10, 8), fI, s * 1.0, gy + 1.45, .65, 0);
+  }
+  for (let k = -5; k <= 5; k++) putF(M.iron, box(.05, 3.6, .05), fI, k * .27, G + 1.8, .8, 0);
+  putF(M.cob, box(4.2, .05, 30), fI, 0, G + .025, 15.7, 4);
+
+  // ---- the Kat: the cross wall from Katzenellenbogen to the middle of the Leerdam–Oranje curtain, with the
+  // Governor's house and the Kat balcony facing the front courtyard
+  const kB = V.lerp(Qk.O, Qk.L, .5), kd = V.norm(V.sub(kB, Qk.C)), kA = V.add(Qk.C, V.mul(kd, 14)), kL = V.len(V.sub(kB, kA)), kn = [-kd[1], kd[0]];   // kn: to the south-east
+  const katTop = G + katH;
+  const kRing = [V.add(kA, V.mul(kn, -1.75)), V.add(kB, V.mul(kn, -1.75)), V.add(kB, V.mul(kn, 15)), V.add(kA, V.mul(kn, 15))];
+  // walls, roof and parapets
+  cap(kRing, [], katTop, M.roof, 2);
+  const kBays = Math.round(kL / 4), kbw = kL / kBays, balU = V.dot(V.sub(gateIn, kRing[0]), kd), archU = balU + 15;
+  face(M.plaster, kRing[3], kRing[0], G, katTop, 4, 4); face(M.plaster, kRing[1], kRing[2], G, katTop, 4, 4);
+  // plain plaster 5 cm behind both long faces, so no gap shows between the window bays and the balcony and archway
+  face(M.plaster, V.add(kRing[1], V.mul(kn, .05)), V.add(kRing[0], V.mul(kn, .05)), G, katTop, 4, 4); face(M.plaster, V.add(kRing[3], V.mul(kn, -.05)), V.add(kRing[2], V.mul(kn, -.05)), G, katTop, 4, 4);
+  for (let k = 0; k < kBays; k++) {
+    const u = (k + .5) * kbw, p = V.add(kRing[0], V.mul(kd, k * kbw)), q = V.add(kRing[0], V.mul(kd, (k + 1) * kbw));
+    if (Math.abs(u - balU) < 6 || Math.abs(u - archU) < 2.5) continue;
+    face(k % 6 === 3 ? M.katDoor : M.kat, q, p, G, katTop, kbw, katH, 0, building, G);
+    const p2 = V.add(kRing[3], V.mul(kd, k * kbw)), q2 = V.add(kRing[3], V.mul(kd, (k + 1) * kbw));
+    face(k % 7 === 2 ? M.katDoor : M.kat, p2, q2, G, katTop, kbw, katH, 0, building, G);
+  }
+  // the bays behind the balcony and the archway: plain wall, then the features in front
+  for (const [u0b, u1b] of [[balU - 6, balU + 6], [archU - 2.5, archU + 2.5]]) {
+    const p = V.add(kRing[0], V.mul(kd, u0b)), q = V.add(kRing[0], V.mul(kd, u1b));
+    face(M.plaster, q, p, G, katTop, 4, 4);
+  }
+  for (const [a, b] of [[kRing[0], kRing[1]], [kRing[3], kRing[2]]]) {
+    const d = V.norm(V.sub(b, a)), m = V.lerp(a, b, .5), ry = Math.atan2(d[1], d[0]), L = V.len(V.sub(b, a));
+    const side = a === kRing[0] ? .15 : -.15, mm = V.add(m, V.mul(kn, side));
+    put(M.yellow, box(L, .6, .3), [mm[0], katTop + .3, -mm[1]], [0, ry, 0], undefined, 2);
+    put(M.coping, box(L, .08, .4), [mm[0], katTop + .64, -mm[1]], [0, ry, 0], undefined, 2);
+  }
+  // the inner archway through the Kat to the back courtyard
+  const fA = frame(V.add(kRing[0], V.mul(kd, archU)), kd);   // w: towards the front courtyard
+  putF(M.void, new T.ShapeGeometry(archSh), fA, 0, G, .02, 0);
+  putF(M.white, new T.ShapeGeometry(vous), fA, 0, G, .03, 0);
+  for (const s of [-1, 1]) putF(M.white, box(.55, 5.6, .25), fA, s * 2.45, G + 2.8, .12);
+  putF(M.white, box(5.6, .45, .35), fA, 0, G + 5.8, .15);
+  // the Kat balcony: a raised stoep, four fluted columns, an entablature with a balustrade, urns and Anreith's
+  // sculpture, and curved stairs with wrought-iron railings on both sides (proportions from the Zamani render)
+  const fB = frame(V.add(kRing[0], V.mul(kd, balU)), kd);
+  const sto = G + 1.75, bw2 = 5.4, bdp = 3.4, colTop = G + 7.4;
+  putF(M.white, box(bw2 * 2, sto - G, bdp), fB, 0, (sto + G) / 2, bdp / 2);
+  putF(M.blueLight, box(bw2 * 2 + .2, .12, bdp + .2), fB, 0, sto + .06, bdp / 2);
+  const fl = new T.CylinderGeometry(.27, .3, colTop - sto - .9, 24, 1);
+  { const p = fl.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), q = Math.atan2(z, x), f = 1 - .05 * Math.max(0, Math.cos(q * 12)); p.setX(i, x * f); p.setZ(i, z * f); } fl.computeVertexNormals(); }
+  for (const u of [-4.7, -1.7, 1.7, 4.7]) {
+    putF(M.white, fl.clone(), fB, u, sto + .45 + (colTop - sto - .9) / 2, bdp - .45, 0);
+    putF(M.white, box(.75, .45, .75), fB, u, sto + .22 + .12, bdp - .45);
+    putF(M.white, box(.82, .45, .82), fB, u, colTop - .22, bdp - .45);
+    putF(M.yellow, box(.6, colTop - sto, .25), fB, u, (colTop + sto) / 2, .15);                // pilasters on the wall
+  }
+  putF(M.white, box(bw2 * 2 + .3, .55, bdp + .1), fB, 0, colTop + .27, bdp / 2);               // architrave and frieze
+  putF(M.white, box(bw2 * 2 + .7, .22, bdp + .5), fB, 0, colTop + .66, bdp / 2);               // cornice
+  // balustrade with turned balusters, corner pedestals with urns, and the sculpture in the middle
+  const balP = [[0, 0], [.09, 0], [.09, .05], [.05, .1], [.11, .32], [.05, .55], [.08, .62], [.08, .68], [0, .68]].map(([x, y]) => new T.Vector2(x, y));
+  const baluster = new T.LatheGeometry(balP, 8), byB = colTop + .77;
+  for (let u = -5.3; u <= 5.3; u += .3) if (Math.abs(u) > 1.6 && Math.abs(Math.abs(u) - 4.7) > .35) putF(M.white, baluster.clone(), fB, u, byB, bdp - .1, 0);
+  for (let u = -5.3; u <= 5.3; u += .3) if (Math.abs(Math.abs(u) - 4.7) > .35) putF(M.white, baluster.clone(), fB, u, byB, .4, 0);
+  for (const s of [-1, 1]) for (let w = .7; w < bdp - .3; w += .3) putF(M.white, baluster.clone(), fB, s * 5.45, byB, w, 0);
+  putF(M.white, box(bw2 * 2 + .3, .1, .3), fB, 0, byB + .74, bdp - .1);
+  for (const s of [-1, 1]) {
+    putF(M.white, box(.32, .1, bdp), fB, s * 5.45, byB + .74, bdp / 2);
+    for (const u of [4.7, 1.6]) putF(M.white, box(.6, .85, .6), fB, s * u, byB + .42, bdp - .1);
+  }
+  const urnP = [[0, 0], [.18, 0], [.12, .08], [.12, .14], [.28, .3], [.3, .45], [.2, .62], [.1, .66], [.14, .72], [.05, .8], [0, .86]].map(([x, y]) => new T.Vector2(x, y));
+  for (const u of [-4.7, -1.6, 1.6, 4.7]) putF(M.white, new T.LatheGeometry(urnP, 14), fB, u, byB + .85, bdp - .1, 0);
+  // Anreith's group over the middle: a cartouche with the arms and two reclining figures (an impression)
+  putF(M.white, box(2.9, .5, .9), fB, 0, byB + .25, bdp - .4);
+  const cart = new T.Shape(); cart.moveTo(-.85, 0); cart.lineTo(.85, 0); cart.quadraticCurveTo(1.05, .9, .6, 1.6); cart.quadraticCurveTo(0, 2.05, -.6, 1.6); cart.quadraticCurveTo(-1.05, .9, -.85, 0);
+  const cg2 = new T.ExtrudeGeometry(cart, { depth: .35, bevelEnabled: true, bevelSize: .06, bevelThickness: .06, bevelSegments: 2 }); cg2.translate(0, 0, -.17);
+  putF(M.white, cg2, fB, 0, byB + .5, bdp - .4, 0);
+  for (const s of [-1, 1]) {
+    const body = new T.CapsuleGeometry(.24, 1.1, 4, 10); body.rotateZ(Math.PI / 2 - s * .32);
+    putF(M.white, body, fB, s * 1.05, byB + .95, bdp - .35, 0);
+    putF(M.white, new T.SphereGeometry(.2, 10, 8), fB, s * .55, byB + 1.35, bdp - .35, 0);
+  }
+  // the door with its carved fanlight, and the windows of the upper floor behind
+  putF(M.green, box(1.7, 3.1, .12), fB, 0, sto + 1.55, .06);
+  const fan = new T.Shape(); fan.absarc(0, 0, .85, 0, Math.PI, false); fan.lineTo(.85, 0);
+  putF(M.white, new T.ShapeGeometry(fan), fB, 0, sto + 3.15, .07, 0);
+  for (const u of [-3.2, 3.2]) { putF(M.void, box(1.2, 2.6, .06), fB, u, sto + 1.6, .05); putF(M.white, box(1.36, .1, .1), fB, u, sto + 2.95, .08); }
+  for (const u of [-4.2, -1.4, 1.4, 4.2]) putF(M.void, box(1.1, 2.0, .06), fB, u, colTop + 2.1, .05);
+  // the curved stairs, nine steps each, down from the ends of the stoep, with iron railings and brass knobs
+  for (const s of [-1, 1]) {
+    const uc = s * bw2, wc = bdp, R0 = 2.0, n = 9, cw = 1.25, rise = (sto - G) / (n + 1), rail = [];
+    for (let k = 0; k < n; k++) {
+      const q = (k + .5) / n * Math.PI / 2, u = uc + s * R0 * Math.sin(q), w = wc - R0 * Math.cos(q), h = (n - k) * rise, ang = Math.atan2(-Math.sin(q), s * Math.cos(q));
+      const st = new T.BoxGeometry(.62, h, cw); st.rotateY(ang);
+      putF(M.white, st, fB, u, G + h / 2, w, 2);
+      const tr = new T.BoxGeometry(.66, .05, cw + .06); tr.rotateY(ang);
+      putF(M.blueLight, tr, fB, u, G + h + .025, w, 2);
+      const ro = R0 + cw / 2 - .05, [px, pn] = at(fB, uc + s * ro * Math.sin(q), wc - ro * Math.cos(q));
+      rail.push(V3(px, G + h + .95, -pn));
+    }
+    put(M.iron, new T.TubeGeometry(new T.CatmullRomCurve3(rail), 24, .035, 5, false), undefined, undefined, undefined, 0);
+    for (const p of rail) put(M.iron, new T.CylinderGeometry(.018, .018, .95, 4), [p.x, p.y - .48, p.z], undefined, undefined, 0);
+    put(M.brass, new T.SphereGeometry(.07, 8, 6), [rail.at(-1).x, rail.at(-1).y + .05, rail.at(-1).z], undefined, undefined, 0);
+  }
+  // the wrought-iron railing along the front of the stoep
+  putF(M.iron, box(bw2 * 2, .05, .05), fB, 0, sto + 1.0, bdp - .05, 0);
+  for (let u = -bw2 + .1; u <= bw2 - .1; u += .16) if (Math.abs(Math.abs(u) - 1.7) > .35 && Math.abs(Math.abs(u) - 4.7) > .35) putF(M.iron, box(.025, 1.0, .025), fB, u, sto + .5, bdp - .05, 0);
+  putF(M.cob, box(5, .05, 40), fB, 0, G + .025, 22, 4);    // the paved walk from the stoep across the front courtyard
+
+  // ---- the Dolphin Pool court behind the Kat: the U-shaped block, the colonnade, the pool and its fountain
+  const dRing = ccw(C.dolphin);
+  const arcM = V.lerp(C.court[1], C.court[2], .5);
+  for (let i = 0; i < dRing.length; i++) { const a = dRing[i], b = dRing[(i + 1) % dRing.length], L = V.len(V.sub(b, a)); if (L > 3 && V.len(V.sub(V.lerp(a, b, .5), arcM)) > 1) face(M.fac, a, b, G, eave, L / Math.max(1, Math.round(L / 4)), C.eave); }
+  cap(dRing, [], eave, M.roof, 2);
+  const ct = C.court;           // court corners: SW, SE, NE and NW of the pool
+  face(M.arcade, ct[1], ct[2], G, eave, V.len(V.sub(ct[2], ct[1])) / 5, C.eave);
+  const colA = ct[3], colB = ct[0], cdir = V.norm(V.sub(colB, colA)), cL = V.len(V.sub(colB, colA));
+  for (let k = 0; k <= 6; k++) { const p = V.add(colA, V.mul(cdir, k * cL / 6)); put(M.yellow, box(.6, 3.8, .6), [p[0], G + 1.9, -p[1]], [0, Math.atan2(cdir[1], cdir[0]), 0], undefined, 2); }
+  { const m = V.lerp(colA, colB, .5); put(M.yellow, box(cL + .6, .7, 1.2), [m[0], G + 4.15, -m[1]], [0, Math.atan2(cdir[1], cdir[0]), 0], undefined, 2); put(M.roof, box(cL + .6, .1, 4.4), [m[0] + 1.6 * cdir[1], G + 4.5, -(m[1] - 1.6 * cdir[0])], [0, Math.atan2(cdir[1], cdir[0]), 0], undefined, 2); }
+  const cc = ct.reduce((s, p) => V.add(s, V.mul(p, .25)), [0, 0]), cdA = V.norm(V.sub(ct[2], ct[1]));
+  const fP = frame(cc, cdA);
+  putF(M.cob, box(21, .06, 14), fP, 0, G + .03, 0, 4);
+  putF(M.blueLight, box(17.4, .5, 10.4), fP, 0, G + .2, 0);
+  putF(M.water, box(16, .1, 9), fP, 0, G + .42, 0);
+  putF(M.blueLight, new T.CylinderGeometry(1.4, 1.5, .6, 24), fP, 0, G + .55, 0, 0);
+  putF(M.water, new T.CylinderGeometry(1.25, 1.25, .1, 24), fP, 0, G + .82, 0, 0);
+  const dol = new T.TubeGeometry(new T.CatmullRomCurve3([V3(0, 0, 0), V3(.25, .6, 0), V3(.1, 1.2, 0), V3(-.35, 1.45, 0), V3(-.55, 1.2, 0)]), 16, .16, 8, false);
+  putF(M.bronze, dol, fP, 0, G + .85, 0, 0);
+
+  // ---- the Captain's Tower between Leerdam and Oranje: the only lookout left (its form is interpretive)
+  const ctp = V.add(V.lerp(Qk.O, Qk.L, .5 + 9 / V.len(V.sub(Qk.L, Qk.O))), V.mul(V.norm([Qk.L[1] - Qk.O[1], -(Qk.L[0] - Qk.O[0])]), 5));
+  const ctRy = Math.atan2(Qk.L[1] - Qk.O[1], Qk.L[0] - Qk.O[0]);
+  put(M.plaster, box(5, 5.2, 5), [ctp[0], eave + 2.6, -ctp[1]], [0, ctRy, 0], undefined, 2);
+  put(M.coping, box(5.4, .25, 5.4), [ctp[0], eave + 5.3, -ctp[1]], [0, ctRy, 0], undefined, 2);
+  put(M.yellow, box(5.2, .7, 5.2), [ctp[0], eave + 5.75, -ctp[1]], [0, ctRy, 0], undefined, 2);
+  for (let k = 0; k < 4; k++) { const q = ctRy + k * Math.PI / 2; put(M.void, box(.9, 1.4, .05), [ctp[0] + Math.sin(q) * 2.52, eave + 3.3, -ctp[1] + Math.cos(q) * 2.52], [0, q, 0], undefined, 0); }
+
+  // ---- the Waterpoort (1678), the first main entrance on the sea-facing curtain, now the Military Museum's door
+  { const [a, b] = cl('BC'), d = V.norm(V.sub(b, a)), fW = frame(V.lerp(a, b, .5), [-d[0], -d[1]]);
+    putF(M.blue, box(4.6, 5.4, 1.4), fW, 0, G + 2.7 - .4, .1);
+    putF(M.blueLight, box(5.0, .35, 1.6), fW, 0, G + 4.75, .15);
+    const pp = new T.Shape([new T.Vector2(-2.5, 0), new T.Vector2(2.5, 0), new T.Vector2(0, 1.3)]), pg = new T.ExtrudeGeometry(pp, { depth: .5, bevelEnabled: false }); pg.translate(0, 0, -.25);
+    putF(M.blue, pg, fW, 0, G + 4.92, .3);
+    putF(M.void, new T.ShapeGeometry(archSh).scale(.85, .95, 1), fW, 0, G - .4, .81, 0); }
+
+  // ---- guns on the bastions (illustrative: iron barrels on timber carriages)
+  for (const [key, b] of Object.entries(C.bastions)) {
+    const h = b.raised ? CAV : WALL;
+    for (const s of [0, 1]) {
+      const sh = b.sh[s], dir = V.norm(V.sub(b.tip, sh)), p = V.lerp(sh, b.tip, .45), inw = V.norm(V.sub(centre, p)), side = [-dir[1], dir[0]];
+      const nrm = V.dot(side, inw) > 0 ? side : V.mul(side, -1), gp = V.add(p, V.mul(nrm, 3.2)), ry = Math.atan2(-nrm[1], -nrm[0]);
+      const f = frame(gp, [-nrm[1], nrm[0]]);
+      put(M.wood, box(1.6, .5, 1.0), [gp[0], h + .45, -gp[1]], [0, ry, 0], undefined, 2);
+      put(M.iron, new T.CylinderGeometry(.13, .2, 2.6, 12).rotateZ(Math.PI / 2), [gp[0] - nrm[0] * .6, h + .9, -(gp[1] - nrm[1] * .6)], [0, ry, 0], undefined, 0);
+      for (const w of [-.55, .55]) { const wp = at(f, w, 0); put(M.wood, new T.CylinderGeometry(.34, .34, .12, 14).rotateX(Math.PI / 2), [wp[0], h + .34, -wp[1]], [0, ry, 0], undefined, 0); }
+    }
+  }
+
+  // ---- the grounds: the front terrace with the sentry boxes, the moat (water on the restored north-west and
+  // north-east sides), the counterscarp, the bridge to the outer entrance with its lion posts, palms
+  const bast = C.bastions, offFace = (a, b) => { const d = V.norm(V.sub(b, a)); let nn = [-d[1], d[0]]; if (V.dot(nn, V.sub(V.lerp(a, b, .5), centre)) < 0) nn = V.mul(nn, -1); return [V.add(a, V.mul(nn, C.moat)), V.add(b, V.mul(nn, C.moat))]; };
+  const faceL = {}; for (const [k, b] of Object.entries(bast)) faceL[k] = [offFace(b.tip, b.sh[0]), offFace(b.tip, b.sh[1])];
+  const tipC = (k) => cgMeet(...faceL[k][0], ...faceL[k][1]), reC = (k1, k2) => cgMeet(...faceL[k1][1], ...faceL[k2][0]);
+  const scarp = [tipC('L'), reC('L', 'B'), tipC('B'), reC('B', 'C'), tipC('C'), reC('C', 'N'), tipC('N'), reC('N', 'O'), tipC('O'), reC('O', 'L')];
+  const scarpCcw = ccw(scarp);
+  // the ground outside, with the moat cut out of it
+  // in the viewer the ground runs to the horizon; on the map only a 12 m apron round the counterscarp
+  const disc = viewer ? Array.from({ length: 96 }, (_, i) => { const q = i / 96 * Math.PI * 2; return [centre[0] + Math.cos(q) * 1150, centre[1] + Math.sin(q) * 1150]; }) : cgInset(scarpCcw, -12);
+  cap(ccw(disc), [scarpCcw], G, M.lawn, 4, site);
+  if (!viewer) for (let i = 0; i < disc.length; i++) face(M.rubble, disc[i], disc[(i + 1) % disc.length], 0, G, 6, 6, 0, site);
+  // the ditch: water from Leerdam round by Buuren to Katzenellenbogen, grass elsewhere
+  cap(ccw([centre, scarp[0], scarp[1], scarp[2], scarp[3], scarp[4]]), [], .55, M.water, 4, site);
+  cap(ccw([centre, scarp[4], scarp[5], scarp[6], scarp[7], scarp[8], scarp[9], scarp[0]]), [], .5, M.lawn, 4, site);
+  for (let i = 0; i < scarp.length; i++) face(M.rubble, scarp[(i + 1) % scarp.length], scarp[i], 0, G, 6, 6, 0, site);
+  // the terrace in front of the gate, between the flanks of Leerdam and Buuren, faced with stone
+  const tA = bast.L.sh[1], tB = bast.B.sh[0], apex = at(fG, 0, 24);
+  const terr = [cl('LB')[0], tA, apex, tB, cl('LB')[1]];
+  cap(ccw(terr), [], G, M.lawn, 4, site);
+  face(M.rubble, tA, apex, 0, G + .3, 6, 6, 0, site); face(M.rubble, apex, tB, 0, G + .3, 6, 6, 0, site);
+  for (const [a, b] of [[tA, apex], [apex, tB]]) { const d = V.norm(V.sub(b, a)), m = V.lerp(a, b, .5); put(M.coping, box(V.len(V.sub(b, a)), .12, .5), [m[0], G + .3, -m[1]], [0, Math.atan2(d[1], d[0]), 0], undefined, 2, site); }
+  putF(M.cob, box(4.2, .06, 24.6), fG, 0, G + .03, 12.3 + pf, 4, site);           // the cobbled walk to the gate
+  for (const p of C.sentries) {   // yellow sentry boxes with curved roofs
+    put(M.yellow, box(1.3, 2.2, 1.3), [p[0], G + 1.1, -p[1]], [0, fG.ry, 0], undefined, 2, site);
+    put(M.yellow, new T.CylinderGeometry(.72, .72, 1.4, 12, 1, false, 0, Math.PI).rotateZ(Math.PI / 2), [p[0], G + 2.2, -p[1]], [0, fG.ry, 0], [1, .6, 1], 0, site);
+    put(M.void, box(.8, 1.7, .05), [p[0] + fG.w[0] * .66, G + .95, -(p[1] + fG.w[1] * .66)], [0, fG.ry, 0], undefined, 0, site);
+  }
+  // the bridge from the terrace across the moat, and the walk to the outer entrance
+  const bridgeA = at(fG, 0, 24), bridgeB = scarp[1], bd = V.norm(V.sub(bridgeB, bridgeA)), bL = V.len(V.sub(bridgeB, bridgeA)) + 2, bm = V.lerp(bridgeA, bridgeB, .5);
+  const fBr = frame(bm, bd);
+  putF(M.woodLight, box(bL, .25, 3.4), fBr, 0, G - .1, 0, 2, site);
+  for (const s of [-1, 1]) { putF(M.wood, box(bL, .1, .1), fBr, 0, G + 1.0, s * 1.65, 2, site); for (let u = -bL / 2; u <= bL / 2; u += 1.5) putF(M.wood, box(.12, 1.0, .12), fBr, u, G + .5, s * 1.65, 2, site); }
+  for (let u = -bL / 2 + 1; u < bL / 2; u += 3) for (const s of [-1, 1]) putF(M.wood, box(.3, G, .3), fBr, u, G / 2, s * 1.4, 2, site);
+  const postsM = V.lerp(...C.posts, .5), wd = V.norm(V.sub(postsM, bridgeB)), wL = V.len(V.sub(postsM, bridgeB));
+  putF(M.cob, box(wL + 2, .06, 4.2), frame(V.lerp(bridgeB, postsM, .5), wd), 0, G + .03, 0, 4, site);
+  for (const p of C.posts) {   // the lion posts (the lions after Anreith, as simple forms)
+    put(M.white, box(2.0, 2.6, 2.0), [p[0], G + 1.3, -p[1]], [0, Math.atan2(wd[1], wd[0]), 0], undefined, 2, site);
+    put(M.coping, box(2.3, .2, 2.3), [p[0], G + 2.7, -p[1]], [0, Math.atan2(wd[1], wd[0]), 0], undefined, 2, site);
+    const ry = Math.atan2(-wd[1], -wd[0]);
+    const lb = new T.CapsuleGeometry(.38, 1.0, 4, 10); lb.rotateZ(Math.PI / 2);
+    put(M.stone, lb, [p[0], G + 3.2, -p[1]], [0, ry, 0], undefined, 0, site);
+    put(M.stone, new T.SphereGeometry(.42, 12, 10), [p[0] + wd[0] * -.75, G + 3.55, -(p[1] + wd[1] * -.75)], [0, ry, 0], undefined, 0, site);
+    put(M.stone, new T.SphereGeometry(.3, 10, 8), [p[0] + wd[0] * -1.05, G + 3.5, -(p[1] + wd[1] * -1.05)], [0, ry, 0], undefined, 0, site);
+  }
+  // palms and trees on the lawns by the moat and in the courtyards (illustrative)
+  const palm = (p, h) => {
+    put(M.trunk, new T.CylinderGeometry(.22, .32, h, 8), [p[0], G + h / 2, -p[1]], undefined, undefined, 0, site);
+    for (let k = 0; k < 9; k++) { const q = k / 9 * Math.PI * 2, fr = new T.ConeGeometry(.5, 3.6, 4); fr.rotateZ(-Math.PI / 2 - .5); fr.translate(1.6, 0, 0); fr.scale(1, .25, 1); put(M.palm, fr, [p[0], G + h, -p[1]], [0, q, 0], undefined, 0, site); }
+  };
+  const tree = (p, r) => { put(M.trunk, new T.CylinderGeometry(.18, .25, 2.4, 6), [p[0], G + 1.2, -p[1]], undefined, undefined, 0, site); put(rand() < .5 ? M.leaf : M.leaf2, new T.IcosahedronGeometry(r, 1), [p[0], G + 2.2 + r * .8, -p[1]], undefined, [1, .85, 1], 0, site); };
+  for (const t of [.15, .3, .7, .85]) palm(V.add(V.lerp(scarp[1], scarp[2], t), V.mul(V.norm(V.sub(V.lerp(scarp[1], scarp[2], t), centre)), 6)), 9 + rand() * 3);
+  for (const t of [.2, .5, .8]) palm(V.add(V.lerp(scarp[0], scarp[1], t), V.mul(V.norm(V.sub(V.lerp(scarp[0], scarp[1], t), centre)), 6)), 8 + rand() * 3);
+  for (const s of [-1, 1]) for (const w of [10, 22, 34]) tree(at(fB, s * 6, w), 2.2);
+  flush();
+  return viewer ? { group: root, parts: { building, inside, site, beam } } : root;
 }
 
 // ------------------------------------------------------------------ National Women's Monument, Bloemfontein

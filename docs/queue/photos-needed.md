@@ -128,45 +128,44 @@
 | 122 | CP Nel Museum | building | Western Cape | 1906 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
 | 123 | Cape Columbine Lighthouse | lighthouse | Western Cape | 1936-10-01 | the tower from two sides; the lantern; the keepers’ houses | awaiting-photos |
 | 124 | Cape Town Cenotaph | column | Western Cape | 1924-08-03 | the Victory column from all sides; both soldier figures; the inscriptions in both languages; the base | awaiting-photos |
-| 125 | Castle of Good Hope | fort | Western Cape | 1679-04-26 | the main gate and bell tower; each bastion; the Kat balcony; the moat; an aerial view | awaiting-photos |
-| 126 | District Six Museum | church | Western Cape | 1889 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 127 | Dutch Reformed Church, Barrydale | church | Western Cape | 1908 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 128 | Dutch Reformed Church, Bredasdorp | church | Western Cape | 1911 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 129 | Dutch Reformed Church, Franschhoek | church | Western Cape | 1847 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 130 | Dutch Reformed Church, Piketberg | church | Western Cape | 1882 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 131 | Dutch Reformed Church, Riebeek Kasteel | church | Western Cape | 1915 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 132 | Dutch Reformed Church, Wellington | church | Western Cape | 1840 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 133 | Goodwood Centre of Excellence | building | Western Cape | 1997 | the gate; the buildings; an aerial view | awaiting-photos |
-| 134 | Gouritz River Bridge | bridge | Western Cape | 1978 | the bridge from the side; the inclined legs; the old bridges beside it | awaiting-photos |
-| 135 | Greek Orthodox Cathedral of St George | church | Western Cape | 1904 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 136 | Gugulethu Seven Memorial | sculpture | Western Cape | 2005-03-21 | each of the seven parts; the whole memorial; the plaques and names | awaiting-photos |
-| 137 | Huguenot Memorial Museum | building | Western Cape | 1967-03-11 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 138 | Irma Stern Museum | house | Western Cape |  | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 139 | Jan van Riebeeck statue, Cape Town | statue | Western Cape | 1899-05-18 | the statue from all sides; the pedestal inscriptions; the setting on Heerengracht | awaiting-photos |
-| 140 | Japanese Lantern Monument | column | Western Cape | 1932 | the lantern from all sides; the inscription; its setting in the Garden | awaiting-photos |
-| 141 | Just Nuisance bronze statue, Simon's Town | sculpture | Western Cape | 1985 | the dog from all sides; the plinth and plaque; the square | awaiting-photos |
-| 142 | Knysna War Memorial | tablet | Western Cape | 1922-12-17 | the memorial from all sides; every inscription and plaque straight on; its setting | awaiting-photos |
-| 143 | Koopmans-de Wet House | building | Western Cape | 1701 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 144 | Lichtenstein Castle (South Africa) | fort | Western Cape | 1998 | the castle from the bay; the tower; the courtyard | awaiting-photos |
-| 145 | Louis Botha Memorial, Cape Town | equestrian | Western Cape | 1930 | the statue from both sides and the front; the pedestal inscriptions; Stalplein around it | awaiting-photos |
-| 146 | Lutheran Church in Strand Street | church | Western Cape | 1792 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 147 | Maria van Riebeeck statue, Cape Town | statue | Western Cape | 1954-10-02 | the statue from all sides; the pedestal inscription; the setting | awaiting-photos |
-| 148 | Moederkerk, George | church | Western Cape | 1842-10-09 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 149 | Moederkerk, Stellenbosch | church | Western Cape | 1863-10-31 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 150 | Moederkerk, Swellendam | church | Western Cape | 1911 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 151 | Montebello Design Centre | house | Western Cape |  | the buildings from the courtyard; the stables; the old greenhouse | awaiting-photos |
-| 152 | National Library of South Africa | building | Western Cape | 1860-09-18 | the front portico; each side; the reading room; the gardens front | awaiting-photos |
-| 153 | Nelson Mandela statue, Drakenstein prison | statue | Western Cape | 2008-08-21 | the statue from all sides; the face; the plaque; the prison gate behind it | awaiting-photos |
-| 154 | Oom Samie se Winkel | house | Western Cape |  | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 155 | Pollsmoor Prison | building | Western Cape | 1964 | the gate; the outer walls; an aerial view | awaiting-photos |
-| 156 | Post Office Tree, Mossel Bay | tree | Western Cape | 1500 | the tree from several sides; the boot-shaped postbox; the plaques | awaiting-photos |
-| 157 | Redoubt Duijnhoop | fort | Western Cape | 1654-02 | the 1654 ground plan (archive) | awaiting-photos |
-| 158 | Rhodes Memorial | building | Western Cape | 1912 | the temple from the steps; each side; the lions; Physical Energy; the view from the top | awaiting-photos |
-| 159 | Rust en Vreugd | building | Western Cape | 1782 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 160 | South African Jewish Museum | building | Western Cape | 2000 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 161 | South African Naval Museum | building | Western Cape | 1815 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
-| 162 | St. James Church, Cape Town | church | Western Cape | 1900 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 163 | Strooidakkerk | church | Western Cape | 1805 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 164 | Tana Baru, the Bo-Kaap's Muslim cemetery | grave | Western Cape | 1805-10-02 | the kramats; the graves and walls; the view over the city; the layout | awaiting-photos |
-| 165 | Toringkerk | church | Western Cape | 1907-03-06 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
-| 166 | Woutersen Wessels Vault | building | Western Cape | 1829 | the vault from all sides; its doorway and plaques; its setting | awaiting-photos |
+| 125 | District Six Museum | church | Western Cape | 1889 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 126 | Dutch Reformed Church, Barrydale | church | Western Cape | 1908 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 127 | Dutch Reformed Church, Bredasdorp | church | Western Cape | 1911 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 128 | Dutch Reformed Church, Franschhoek | church | Western Cape | 1847 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 129 | Dutch Reformed Church, Piketberg | church | Western Cape | 1882 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 130 | Dutch Reformed Church, Riebeek Kasteel | church | Western Cape | 1915 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 131 | Dutch Reformed Church, Wellington | church | Western Cape | 1840 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 132 | Goodwood Centre of Excellence | building | Western Cape | 1997 | the gate; the buildings; an aerial view | awaiting-photos |
+| 133 | Gouritz River Bridge | bridge | Western Cape | 1978 | the bridge from the side; the inclined legs; the old bridges beside it | awaiting-photos |
+| 134 | Greek Orthodox Cathedral of St George | church | Western Cape | 1904 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 135 | Gugulethu Seven Memorial | sculpture | Western Cape | 2005-03-21 | each of the seven parts; the whole memorial; the plaques and names | awaiting-photos |
+| 136 | Huguenot Memorial Museum | building | Western Cape | 1967-03-11 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 137 | Irma Stern Museum | house | Western Cape |  | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 138 | Jan van Riebeeck statue, Cape Town | statue | Western Cape | 1899-05-18 | the statue from all sides; the pedestal inscriptions; the setting on Heerengracht | awaiting-photos |
+| 139 | Japanese Lantern Monument | column | Western Cape | 1932 | the lantern from all sides; the inscription; its setting in the Garden | awaiting-photos |
+| 140 | Just Nuisance bronze statue, Simon's Town | sculpture | Western Cape | 1985 | the dog from all sides; the plinth and plaque; the square | awaiting-photos |
+| 141 | Knysna War Memorial | tablet | Western Cape | 1922-12-17 | the memorial from all sides; every inscription and plaque straight on; its setting | awaiting-photos |
+| 142 | Koopmans-de Wet House | building | Western Cape | 1701 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 143 | Lichtenstein Castle (South Africa) | fort | Western Cape | 1998 | the castle from the bay; the tower; the courtyard | awaiting-photos |
+| 144 | Louis Botha Memorial, Cape Town | equestrian | Western Cape | 1930 | the statue from both sides and the front; the pedestal inscriptions; Stalplein around it | awaiting-photos |
+| 145 | Lutheran Church in Strand Street | church | Western Cape | 1792 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 146 | Maria van Riebeeck statue, Cape Town | statue | Western Cape | 1954-10-02 | the statue from all sides; the pedestal inscription; the setting | awaiting-photos |
+| 147 | Moederkerk, George | church | Western Cape | 1842-10-09 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 148 | Moederkerk, Stellenbosch | church | Western Cape | 1863-10-31 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 149 | Moederkerk, Swellendam | church | Western Cape | 1911 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 150 | Montebello Design Centre | house | Western Cape |  | the buildings from the courtyard; the stables; the old greenhouse | awaiting-photos |
+| 151 | National Library of South Africa | building | Western Cape | 1860-09-18 | the front portico; each side; the reading room; the gardens front | awaiting-photos |
+| 152 | Nelson Mandela statue, Drakenstein prison | statue | Western Cape | 2008-08-21 | the statue from all sides; the face; the plaque; the prison gate behind it | awaiting-photos |
+| 153 | Oom Samie se Winkel | house | Western Cape |  | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 154 | Pollsmoor Prison | building | Western Cape | 1964 | the gate; the outer walls; an aerial view | awaiting-photos |
+| 155 | Post Office Tree, Mossel Bay | tree | Western Cape | 1500 | the tree from several sides; the boot-shaped postbox; the plaques | awaiting-photos |
+| 156 | Redoubt Duijnhoop | fort | Western Cape | 1654-02 | the 1654 ground plan (archive) | awaiting-photos |
+| 157 | Rhodes Memorial | building | Western Cape | 1912 | the temple from the steps; each side; the lions; Physical Energy; the view from the top | awaiting-photos |
+| 158 | Rust en Vreugd | building | Western Cape | 1782 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 159 | South African Jewish Museum | building | Western Cape | 2000 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 160 | South African Naval Museum | building | Western Cape | 1815 | the building from all sides; the entrance and any plaques; the setting | awaiting-photos |
+| 161 | St. James Church, Cape Town | church | Western Cape | 1900 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 162 | Strooidakkerk | church | Western Cape | 1805 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 163 | Tana Baru, the Bo-Kaap's Muslim cemetery | grave | Western Cape | 1805-10-02 | the kramats; the graves and walls; the view over the city; the layout | awaiting-photos |
+| 164 | Toringkerk | church | Western Cape | 1907-03-06 | the church from all sides; the tower and front gable; the interior; the cornerstone and plaques | awaiting-photos |
+| 165 | Woutersen Wessels Vault | building | Western Cape | 1829 | the vault from all sides; its doorway and plaques; its setting | awaiting-photos |

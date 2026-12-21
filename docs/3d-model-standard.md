@@ -2,7 +2,7 @@
 
 *Owner, 18 Dec 2026: "standardise the 3D models … do not change or shy away from the look and feel of the Paardekraal monument, all monuments, statues and 3D builds must harness that level of detail and code."*
 
-Every 3D model in the atlas is built the way `buildPaardekraal()` is built in `js/replicas.js`, and opens in the one atlas viewer (`js/replica-viewer.js`). Models that follow it: Paardekraal, Slangkop Lighthouse (rebuilt to this standard on 18 Dec), the National Women's Monument (18 Dec, from 15 owner photographs), Vegkop, Slagtersnek, Fort Amiel, the Danie Theron Gedenksuil, the Voortrekker Monument and the laagers.
+Every 3D model in the atlas is built the way `buildPaardekraal()` is built in `js/replicas.js`, and opens in the one atlas viewer (`js/replica-viewer.js`). Models that follow it: Paardekraal, Slangkop Lighthouse (rebuilt to this standard on 18 Dec), the National Women's Monument (18 Dec, from 15 owner photographs), the Castle of Good Hope (21 Dec, from 14 owner pictures and OpenStreetMap's outline), Vegkop, Slagtersnek, Fort Amiel, the Danie Theron Gedenksuil, the Voortrekker Monument and the laagers.
 
 **Two kinds of model** (owner, 18 Dec 2026). Every monument and heritage site gets a **map model** from a researched spec line in `data/model-specs.json` (`docs/model-specs.md`; built automatically by `buildSpec()`), shown from its unveiling or building date. A **detailed model**, the kind this page describes, is built only from the owner's own high-resolution photographs; `docs/queue/photos-needed.md` lists what to photograph. A detailed model replaces the map model with the same id.
 
