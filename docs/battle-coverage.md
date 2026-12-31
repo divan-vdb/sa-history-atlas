@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 10 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 11 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -10,6 +10,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Colenso (`evt-1899-colenso`) | 1899-12-15 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Modder River / Tweeriviere (`evt-1899-modder-river-tweeriviere`) | 1899-11-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Magersfontein (`evt-1899-magersfontein`) | 1899-12-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
@@ -88,7 +89,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Belmont (`evt-1899-belmont`) | 1899-11-23 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Willow Grange (`evt-1899-willow-grange`) | 1899-11-23 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Graspan / Enslin (`evt-1899-graspan-enslin`) | 1899-11-25 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Modder River / Tweeriviere (`evt-1899-modder-river-tweeriviere`) | 1899-11-28 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Sunnyside (`evt-1900-sunnyside`) | 1900-01-01 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Platrand / Wagon Hill & Caesar's Camp (`evt-1900-platrand-wagon-hill-caesar-s-camp`) | 1900-01-06 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Vaal Krantz (`evt-1900-vaal-krantz`) | 1900-02-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
