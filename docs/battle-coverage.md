@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 9 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 10 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -14,9 +14,11 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Siege of Potchefstroom (`evt-1880-siege-of-potchefstroom`) | 1880-12-16 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
+| Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
+| Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Rhenosterkop (`evt-1900-renosterkop`) | 1900-11-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 9 |
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | 8 |
 | Battle of Blaauwberg (`evt-1806-blaauwberg`) | 1806-01-08 | 4 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | 7 |
@@ -78,8 +80,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Kraaipan (`evt-1899-kraaipan`) | 1899-10-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Mafeking (`evt-1899-mafeking`) | 1899-10-13 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Kimberley (`evt-1899-kimberley`) | 1899-10-14 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Talana Hill / Glencoe (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Rietfontein (`evt-1899-rietfontein`) | 1899-10-24 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Ladysmith (`evt-1899-ladysmith`) | 1899-10-30 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Ladysmith / Nicholsonsnek & Modderspruit (`evt-1899-ladysmith-nicholsonsnek-modderspruit`) | 1899-10-30 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
