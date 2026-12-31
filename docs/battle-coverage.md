@@ -18,6 +18,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Siege of Potchefstroom (`evt-1880-siege-of-potchefstroom`) | 1880-12-16 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
+| Makhanda's attack on Grahamstown (`evt-1819-battle-of-grahamstown`) | 1819-04-22 | 4 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 11 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
@@ -36,7 +37,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Makhanda's attack on Grahamstown (`evt-1819-battle-of-grahamstown`) | 1819-04-22 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Mosega and Kapain: the Ndebele leave the Highveld (`evt-1837-mosega`) | 1837-01-17 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | The Bloukrans (Weenen) massacre (`evt-1838-weenen-massacre`) | 1838-02-17 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Zwartkoppies (`evt-1845-zwartkoppies`) | 1845-04-30 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
