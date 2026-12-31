@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 7 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 9 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -8,6 +8,8 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Battle of Blood River / Ncome (`evt-1838-ncome`) | 1838-12-16 | 5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Colenso (`evt-1899-colenso`) | 1899-12-15 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Magersfontein (`evt-1899-magersfontein`) | 1899-12-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
@@ -58,8 +60,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Centane / Kentani (`evt-1878-centane-kentani`) | 1878-02-07 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Eshowe (`evt-1879-eshowe`) | 1879-01-22 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Inyezane (`evt-1879-inyezane`) | 1879-01-22 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Intombe (`evt-1879-intombe`) | 1879-03-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Hlobane (`evt-1879-hlobane`) | 1879-03-28 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Kambula (`evt-1879-kambula`) | 1879-03-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
