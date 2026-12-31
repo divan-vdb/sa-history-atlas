@@ -1,12 +1,13 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 15 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 16 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
 | Card | Date | Prom. | When | Place | Ground | Beacons | Facts | Controversy | Why | Who | Plan | Sides | Links | Story | Numbers | Score |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Battle of Blood River / Ncome (`evt-1838-ncome`) | 1838-12-16 | 5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Blaauwberg (`evt-1806-blaauwberg`) | 1806-01-08 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Makhanda's attack on Grahamstown (`evt-1819-battle-of-grahamstown`) | 1819-04-22 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Majuba (`evt-1881-majuba`) | 1881-02-27 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Colenso (`evt-1899-colenso`) | 1899-12-15 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -26,7 +27,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Rhenosterkop (`evt-1900-renosterkop`) | 1900-11-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 9 |
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | 8 |
-| Battle of Blaauwberg (`evt-1806-blaauwberg`) | 1806-01-08 | 4 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ |  | 7 |
 | Jopie Fourie's commando fights near Pretoria (`evt-1914-fourie-commando`) | 1914-10-24 | 2 |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  | 3 |
 | Congella and Dick King's ride (`evt-1842-congella`) | 1842-05-23 | 4 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | The Jameson Raid (`evt-1895-jameson-raid`) | 1895-12-29 | 4 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
