@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 16 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 17 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -9,6 +9,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Blood River / Ncome (`evt-1838-ncome`) | 1838-12-16 | 5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Blaauwberg (`evt-1806-blaauwberg`) | 1806-01-08 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Makhanda's attack on Grahamstown (`evt-1819-battle-of-grahamstown`) | 1819-04-22 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Mosega and Kapain: the Ndebele leave the Highveld (`evt-1837-mosega`) | 1837-01-17 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Majuba (`evt-1881-majuba`) | 1881-02-27 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Colenso (`evt-1899-colenso`) | 1899-12-15 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Spioenkop (`evt-1900-spioenkop`) | 1900-01-23 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -37,7 +38,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Mosega and Kapain: the Ndebele leave the Highveld (`evt-1837-mosega`) | 1837-01-17 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | The Bloukrans (Weenen) massacre (`evt-1838-weenen-massacre`) | 1838-02-17 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Zwartkoppies (`evt-1845-zwartkoppies`) | 1845-04-30 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Saldanha–Khoikhoi clash (`evt-1503-saldanhakhoikhoi-clash`) | 1503 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |

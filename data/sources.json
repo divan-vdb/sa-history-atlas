@@ -2705,5 +2705,8 @@
 {"id":"src-samhs-blaauwberg-artillery","title":"The Batavian artillery at Blaauwberg (Military History Journal 17:2)","publisher":"South African Military History Society","url":"https://www.samilitaryhistory.org/vol172io.html","type":"academic","tier":"A","accessed":"2026-12-31"},
 {"id":"src-heritageportal-blaauwberg-walk","title":"Walk: the Battle of Blaauwberg 1806","publisher":"The Heritage Portal","url":"https://www.theheritageportal.co.za/node/4316","type":"secondary","tier":"C","accessed":"2026-12-31","date":"2021-02-02"},
 {"id":"src-savenues-treaty-tree","title":"Woodstock Treaty Tree","publisher":"SA-Venues","url":"https://www.sa-venues.com/attractionswc/woodstock-treaty-tree.php","type":"secondary","tier":"C","accessed":"2026-12-31"},
-{"id":"src-ancestors-blaauwberg","title":"The Battle of Blaauwberg","publisher":"Ancestors South Africa","url":"https://ancestors.co.za/?p=9122","type":"secondary","tier":"C","accessed":"2026-12-31"}
+{"id":"src-ancestors-blaauwberg","title":"The Battle of Blaauwberg","publisher":"Ancestors South Africa","url":"https://ancestors.co.za/?p=9122","type":"secondary","tier":"C","accessed":"2026-12-31"},
+{"id":"src-mmegi-ndebele-expulsion","title":"The expulsion of the AmaNdebele","publisher":"Mmegi","url":"https://www.mmegi.bw/ampArticle/201454","type":"news","tier":"B","accessed":"2026-12-31","author":"Jeff Ramsay","date":"2016-11-21"},
+{"id":"src-sahris-mosega-monument","title":"Mosega Veldslag, Jacobsdal, Mahikeng (monument record)","publisher":"South African Heritage Resources Agency (SAHRIS)","url":"https://sahris.org.za/node/107259","type":"official","tier":"A","accessed":"2026-12-31"},
+{"id":"src-sahris-mrs-wilson-grave","title":"Grave of Mrs Wilson at Mosega (memorial recording)","publisher":"South African Heritage Resources Agency (SAHRIS)","url":"https://sahris.org.za/node/107703","type":"official","tier":"A","accessed":"2026-12-31"}
 ]
