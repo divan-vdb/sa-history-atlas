@@ -617,9 +617,25 @@ def bethlehem():
 BATTLES = {"evt-1900-bethlehem": bethlehem, "evt-1900-dwarsvlei": dwarsvlei, "evt-1848-boomplaats": boomplaats, "evt-1880-siege-of-potchefstroom": potchefstroom, "evt-1836-vegkop": vegkop,"evt-1881-majuba": majuba, "evt-1900-spioenkop": spioenkop, "evt-1838-ncome": ncome, "evt-1806-blaauwberg": blaauwberg, "evt-1900-renosterkop": rhenosterkop, "evt-1900-helvetia": helvetia}
 
 
+# Plans kept as data: scripts/battle-plans/<record id>.json holds {"origin": [lng, lat], "source_note": "...",
+# "features": [[kind, points, props], ...]} with points in metres east and north of the origin, drawn with the same
+# roles as above (canvas, grid, hill, ridge, water, donga, ford, force, move, fire, gun, label). River lines in these
+# plans are taken from the atlas's own OpenStreetMap river cells (geo/hydro/cells); positions follow written accounts.
+SPECS = ROOT / "scripts/battle-plans"
+
+
+def from_spec(path):
+    spec = json.loads(path.read_text())
+    origin = tuple(spec["origin"])
+    return [feat(origin, kind, [tuple(p) for p in pts] if kind != "Point" else tuple(pts), **props) for kind, pts, props in spec["features"]]
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for rid, fn in BATTLES.items():
+    plans = {rid: fn for rid, fn in BATTLES.items()}
+    for path in sorted(SPECS.glob("*.json")) if SPECS.exists() else []:
+        plans[path.stem] = (lambda p=path: from_spec(p))
+    for rid, fn in plans.items():
         fc = {"type": "FeatureCollection", "features": fn()}
         (OUT / f"{rid}.geojson").write_text(json.dumps(fc, ensure_ascii=False, separators=(",", ":")) + "\n")
         print(rid, len(fc["features"]), "features")
