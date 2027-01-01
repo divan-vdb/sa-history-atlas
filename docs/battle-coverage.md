@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 458 engagement cards; 42 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 458 engagement cards; 49 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -26,6 +26,11 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of the Tugela (`evt-1838-tugela`) | 1838-04-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of White Umfolozi (`evt-1838-white-umfolozi`) | 1838-12-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Maqongqo: Mpande overthrows Dingane (`evt-1840-maqongqo`) | 1840-01-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Burnshill (Burns' Hill) (`evt-1846-burnshill`) | 1846-04-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of the Gwanga (Gwangqa) (`evt-1846-gwanga`) | 1846-06-08 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Ambush in the Boomah (Boma) Pass (`evt-1850-boomah-pass`) | 1850-12-24 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Siege of Fort Cox (`evt-1850-fort-cox`) | 1850-12-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Attack on Fort Beaufort (`evt-1851-attack-on-fort-beaufort`) | 1851-01-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Blockade of Pretoria (`evt-1880-siege-of-pretoria`) | 1880-12-19 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -41,6 +46,8 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Gqokli Hill (`evt-1818-gqokli-hill`) | 1818 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Mhlatuze River (`evt-1819-mhlatuze-river`) | 1819 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | 12 |
+| Siege of Makapansgat (Historic Cave) (`evt-1854-makapansgat`) | 1854-10-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
+| Battle of Ndondakusuka (the Battle of the Princes) (`evt-1856-ndondakusuka`) | 1856-12-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Wakkerstroom (`evt-1880-siege-of-wakkerstroom`) | 1880-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Siege of Rustenburg (`evt-1880-siege-of-rustenburg`) | 1880-12-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
@@ -59,13 +66,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Battle of Burnshill (`evt-1846-burnshill`) | 1846-04-17 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Gwanga (`evt-1846-gwanga`) | 1846-06-08 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Siege of Fort Cox (`evt-1850-fort-cox`) | 1850 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Boomah Pass (`evt-1850-boomah-pass`) | 1850-12-24 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Attack on Fort Beaufort (`evt-1851-attack-on-fort-beaufort`) | 1851-01-07 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Siege of Makapansgat (`evt-1854-makapansgat`) | 1854-10 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Ndondakusuka (`evt-1856-ndondakusuka`) | 1856-12-02 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Ibeka (`evt-1877-ibeka`) | 1877-09-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Centane / Kentani (`evt-1878-centane-kentani`) | 1878-02-07 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Eshowe (`evt-1879-eshowe`) | 1879-01-22 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
