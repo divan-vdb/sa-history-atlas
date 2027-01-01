@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 83 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 84 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -68,6 +68,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Sanna's Post (Korn Spruit) (`evt-1900-sanna-s-post-korn-spruit`) | 1900-03-31 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Reddersburg (Mostertshoek) (`evt-1900-reddersburg`) | 1900-04-03 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Brandfort: the advance and occupation (3 May 1900) (`evt-1900-brandfort-advance-and-occupation`) | 1900-05-03 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Fourteen Streams (Veertien Strome) and Rooidam (`evt-1900-veertien-strome-fourteen-streams`) | 1900-05-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
@@ -101,7 +102,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Veertien Strome / Fourteen Streams (`evt-1900-veertien-strome-fourteen-streams`) | 1900-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Sand River (`evt-1900-sand-river`) | 1900-05-10 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Lindley / Yeomanry Hill (`evt-1900-lindley-yeomanry-hill`) | 1900-05-27 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Biddulphsberg (`evt-1900-biddulphsberg`) | 1900-05-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
