@@ -6,6 +6,8 @@
 // "Transvaal burghers" or "British garrison" get theirs from their words; mentions in a card's text are tinted.
 
 export const SIDE_COLOR = { boer: '#2f8cff', british: '#e10000', african: '#ff8a1f' };
+// a deeper shade of each, for the second side when both sides of a battle are of one side (two African kingdoms)
+export const SIDE_COLOR_DEEP = { boer: '#1a4f99', british: '#8a0000', african: '#a64b00' };
 
 let personSide = {};
 /** Load the people's sides once (quietly empty if the file is missing). */
@@ -38,6 +40,17 @@ export function sideOfText(s, heading = true) {
     if (m && m.index < at) { at = m.index; best = side; }
   }
   return best;
+}
+
+/**
+ * The colours of a battle's sides. Each side takes its side colour; when both sides are of the same side (two
+ * African peoples, say), the second takes a deeper shade of it, so the plan can tell them apart.
+ */
+export function battleSideColours(sides, dflt = ['#6b5a40', '#b5462f']) {
+  const sds = (sides ?? []).map(s => (s ? sideOfText(s.name) : null));
+  const cols = (sides ?? []).map((s, i) => (sds[i] ? SIDE_COLOR[sds[i]] : (s?.colour ?? dflt[i] ?? dflt[0])));
+  if (cols.length === 2 && cols[0].toLowerCase() === cols[1].toLowerCase()) cols[1] = sds[1] ? SIDE_COLOR_DEEP[sds[1]] : '#a64b00';
+  return cols;
 }
 
 /**

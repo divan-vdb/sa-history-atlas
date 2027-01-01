@@ -8,7 +8,7 @@ import { CAT_COLOR, REPO_URL } from './config.js';
 import { CAT_ICON, KIND_ICON, svg } from './icons.js';
 import { escapeHtml as esc } from './map.js';
 import { linkify, linkScope } from './autolink.js';
-import { sideOfPerson, sideOfText, tintMentions, SIDE_COLOR } from './sides.js';
+import { sideOfPerson, sideOfText, tintMentions, SIDE_COLOR, battleSideColours } from './sides.js';
 import { whereabouts } from './whereabouts.js';
 import { visuals } from './insight.js';
 
@@ -324,8 +324,9 @@ function forcesChart(b) {
     const vals = b.sides.map(s => firstNumber(trx(s, k)));
     if (!vals.some(Boolean)) return '';
     const max = Math.max(...vals.filter(Boolean).map(v => v.hi), 1);
+    const cols = battleSideColours(b.sides);
     return `<div class="fc-row"><div class="fc-label">${esc(label)}</div>${b.sides.map((s, i) => {
-      const v = vals[i], sd = sideOfText(s.name), col = sd ? SIDE_COLOR[sd] : s.colour;
+      const v = vals[i], col = cols[i];
       if (!v) return `<div class="fc-bar none" style="--c:${col}"><span class="fc-name">${esc(trx(s, 'name'))}</span><span class="fc-num">${esc(t('battle.not_recorded'))}</span></div>`;
       const lo = Math.max(2, (v.lo / max) * 100), hi = Math.max(lo, (v.hi / max) * 100);
       return `<div class="fc-bar" style="--c:${col}"><span class="fc-name">${esc(trx(s, 'name'))}</span>
@@ -516,7 +517,8 @@ function conflictBody(rec, cite, media) {
 
   // 10. A versus B
   if (b) {
-    const sides = b.sides.map(s => { const sd = sideOfText(s.name); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${sd ? SIDE_COLOR[sd] : s.colour}">
+    const cols = battleSideColours(b.sides);
+    const sides = b.sides.map((s, i) => { const sd = sideOfText(s.name); return `<div class="force${sd ? ` side-${sd}` : ''}" style="--fc:${cols[i]}">
       <h4>${esc(trx(s, 'name'))}</h4><dl>
         <dt>${esc(t('battle.commanders'))}</dt><dd>${esc(trx(s, 'commanders'))}</dd>
         <dt>${esc(t('battle.strength'))}</dt><dd class="big">${esc(trx(s, 'strength'))}</dd>

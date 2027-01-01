@@ -3,7 +3,7 @@
 // Geometry: geo/battles/<id>.geojson (scripts/build-battles.py). Everything here starts only when
 // the viewer opens a battle or presses a button (D19).
 import { t, trx, getLang } from './i18n.js';
-import { sideOfText, SIDE_COLOR } from './sides.js';
+import { battleSideColours } from './sides.js';
 
 let map, ctxCb, rec = null, phase = 0, geo = null, dashRaf = 0, hud;
 // simulation (owner, 4 Dec 2026): plays the phases in order only after the viewer presses Play (D19)
@@ -188,8 +188,9 @@ function addArrowheads(fc) {
 
 function addLayers(r) {
   // each side in its side colour: Boers blue, British #e10000, African peoples orange (owner, 9 Dec 2026)
-  const colourOf = (s, dflt) => { const sd = s && sideOfText(s.name); return sd ? SIDE_COLOR[sd] : (s?.colour ?? dflt); };
-  const sideColour = ['match', ['get', 'side'], 'a', colourOf(r.battle.sides[0], '#6b5a40'), 'b', colourOf(r.battle.sides[1], '#b5462f'), '#6b5a40'];
+  // two sides of the same people-group (two African kingdoms) are told apart by the second side's own colour
+  const [colA, colB] = battleSideColours(r.battle.sides);
+  const sideColour = ['match', ['get', 'side'], 'a', colA ?? '#6b5a40', 'b', colB ?? '#b5462f', '#6b5a40'];
   const role = (...roles) => ['in', ['get', 'role'], ['literal', roles]];
   const before = map.getLayer('rec-pulse') ? 'rec-pulse' : undefined;
   const add = (l) => map.addLayer({ source: 'battle', ...l }, before);
