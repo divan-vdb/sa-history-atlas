@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 22 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 23 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -20,6 +20,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Italeni: the 'Vlugkommando' (`evt-1838-italeni`) | 1838-04-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Bronkhorstspruit (`evt-1880-bronkhorstspruit`) | 1880-12-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Modder River / Tweeriviere (`evt-1899-modder-river-tweeriviere`) | 1899-11-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Magersfontein (`evt-1899-magersfontein`) | 1899-12-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -35,7 +36,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | 8 |
 | Jopie Fourie's commando fights near Pretoria (`evt-1914-fourie-commando`) | 1914-10-24 | 2 |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  | 3 |
 | Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom (`evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde`) | 1880-12 | 3 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Bronkhorstspruit (`evt-1880-bronkhorstspruit`) | 1880-12-20 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
