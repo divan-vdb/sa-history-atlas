@@ -202,7 +202,8 @@ function addLayers(r) {
   add({ id: 'battle-hill', type: 'fill', filter: role('hill'), paint: { 'fill-color': '#b39466', 'fill-opacity': 0.5 } });
   add({ id: 'battle-hill-edge', type: 'line', filter: role('hill'), paint: { 'line-color': '#7a5c32', 'line-width': 1.5, 'line-dasharray': [2, 1.5] } });
   add({ id: 'battle-water', type: 'line', filter: role('water'), layout: { 'line-cap': 'round', 'line-join': 'round' },
-    paint: { 'line-color': '#3a7db0', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 11, 2, 14, 7, 16, 22] } });
+    // campaign-scale plans (zoom 8-10) keep their rivers readable on the relief
+    paint: { 'line-color': '#3a7db0', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 8, 3.5, 11, 2.2, 14, 7, 16, 22] } });
   add({ id: 'battle-donga-casing', type: 'line', filter: role('donga'), layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { 'line-color': '#4a2f16', 'line-width': ['interpolate', ['exponential', 2], ['zoom'], 11, 2, 14, 7, 16, 20] } });
   add({ id: 'battle-donga', type: 'line', filter: role('donga'), layout: { 'line-cap': 'round', 'line-join': 'round' },
