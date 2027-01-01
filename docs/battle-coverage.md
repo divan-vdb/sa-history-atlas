@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 24 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 25 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -22,6 +22,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bronkhorstspruit (`evt-1880-bronkhorstspruit`) | 1880-12-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Laing's Nek (`evt-1881-laing-s-nek`) | 1881-01-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Schuinshoogte / Ingogo (`evt-1881-schuinshoogte-ingogo`) | 1881-02-08 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Modder River / Tweeriviere (`evt-1899-modder-river-tweeriviere`) | 1899-11-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Magersfontein (`evt-1899-magersfontein`) | 1899-12-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -74,7 +75,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Siege of Rustenburg (`evt-1880-siege-of-rustenburg`) | 1880-12-27 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Standerton (`evt-1880-siege-of-standerton`) | 1880-12-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Lydenburg (`evt-1881-siege-of-lydenburg`) | 1881-01-06 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Schuinshoogte / Ingogo (`evt-1881-schuinshoogte-ingogo`) | 1881-02-08 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Rooihuiskraal (`evt-1881-rooihuiskraal`) | 1881-02-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of oNdini (`evt-1883-ondini`) | 1883-07-21 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Tshaneni (`evt-1884-tshaneni`) | 1884-06-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
