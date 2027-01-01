@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 60 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 61 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -64,6 +64,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Standerton (`evt-1880-siege-of-standerton`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Rooihuiskraal (`evt-1881-rooihuiskraal`) | 1881-02-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
+| Battle of Tshaneni (eTshaneni, Ghost Mountain) (`evt-1884-tshaneni`) | 1884-06-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
@@ -77,7 +78,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Battle of Tshaneni (`evt-1884-tshaneni`) | 1884-06-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Kraaipan (`evt-1899-kraaipan`) | 1899-10-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Mafeking (`evt-1899-mafeking`) | 1899-10-13 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Kimberley (`evt-1899-kimberley`) | 1899-10-14 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
