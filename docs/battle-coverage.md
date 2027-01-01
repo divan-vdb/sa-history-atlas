@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 39 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 458 engagement cards; 42 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -23,6 +23,9 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Dithakong (`evt-1823-dithakong`) | 1823-06-26 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Ndololwane (`evt-1826-ndololwane`) | 1826 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Italeni: the 'Vlugkommando' (`evt-1838-italeni`) | 1838-04-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of the Tugela (`evt-1838-tugela`) | 1838-04-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of White Umfolozi (`evt-1838-white-umfolozi`) | 1838-12-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Maqongqo: Mpande overthrows Dingane (`evt-1840-maqongqo`) | 1840-01-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Blockade of Pretoria (`evt-1880-siege-of-pretoria`) | 1880-12-19 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -56,10 +59,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Battle of the Tugela (`evt-1838-tugela`) | 1838-04-17 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of White Umfolozi (`evt-1838-white-umfolozi`) | 1838-12-27 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Maqongqe (`evt-1840-maqongqe`) | 1840-01 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Maqongqo: Mpande overthrows Dingane (`evt-1840-maqongqo`) | 1840-01-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Burnshill (`evt-1846-burnshill`) | 1846-04-17 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Gwanga (`evt-1846-gwanga`) | 1846-06-08 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Siege of Fort Cox (`evt-1850-fort-cox`) | 1850 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
