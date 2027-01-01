@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 96 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 97 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -76,6 +76,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | First Battle of Silkaatsnek (Nitral's Nek) (`evt-1900-silkaatsnek`) | 1900-07-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Brandwater Basin: Prinsloo's surrender at Surrender Hill (`evt-1900-surrender-at-brandwater-basin`) | 1900-07-23 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Elands River Post (Brakfontein Drift) (`evt-1900-elands-river`) | 1900-08-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Bothaville (Doornkraal) (`evt-1900-bothaville-doornkraal`) | 1900-11-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
@@ -114,7 +115,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Bothaville / Doornkraal (`evt-1900-bothaville-doornkraal`) | 1900-11-06 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Dewetsdorp (`evt-1900-dewetsdorp`) | 1900-11-19 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Nooitgedacht (`evt-1900-nooitgedacht`) | 1900-12-13 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Night attack on Belfast and the Delagoa Bay railway posts (`evt-1901-belfast-attack`) | 1901-01-07 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
