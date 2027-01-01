@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 55 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 56 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -54,6 +54,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Mhlatuze River (`evt-1819-mhlatuze-river`) | 1819 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | 12 |
 | Siege of Makapansgat (Historic Cave) (`evt-1854-makapansgat`) | 1854-10-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Ndondakusuka (the Battle of the Princes) (`evt-1856-ndondakusuka`) | 1856-12-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
+| Battle of Intombe (Ntombe Drift) (`evt-1879-intombe`) | 1879-03-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Wakkerstroom (`evt-1880-siege-of-wakkerstroom`) | 1880-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Siege of Rustenburg (`evt-1880-siege-of-rustenburg`) | 1880-12-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
@@ -72,7 +73,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Battle of Intombe (`evt-1879-intombe`) | 1879-03-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Hlobane (`evt-1879-hlobane`) | 1879-03-28 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Kambula (`evt-1879-kambula`) | 1879-03-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Ulundi (`evt-1879-ulundi`) | 1879-07-04 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
