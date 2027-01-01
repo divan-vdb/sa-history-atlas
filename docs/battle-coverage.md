@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 54 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 55 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -38,6 +38,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Inyezane (Nyezane, Wombane) (`evt-1879-inyezane`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Gingindlovu (`evt-1879-gingindlovu`) | 1879-04-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Blockade of Pretoria (`evt-1880-siege-of-pretoria`) | 1880-12-19 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bronkhorstspruit (`evt-1880-bronkhorstspruit`) | 1880-12-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Lydenburg (`evt-1881-siege-of-lydenburg`) | 1881-01-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -74,7 +75,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Intombe (`evt-1879-intombe`) | 1879-03-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Hlobane (`evt-1879-hlobane`) | 1879-03-28 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Kambula (`evt-1879-kambula`) | 1879-03-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Gingindlovu (`evt-1879-gingindlovu`) | 1879-04-02 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Ulundi (`evt-1879-ulundi`) | 1879-07-04 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of oNdini (`evt-1883-ondini`) | 1883-07-21 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Tshaneni (`evt-1884-tshaneni`) | 1884-06-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
