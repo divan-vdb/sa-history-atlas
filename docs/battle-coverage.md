@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 87 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 88 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -71,6 +71,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Fourteen Streams (Veertien Strome) and Rooidam (`evt-1900-veertien-strome-fourteen-streams`) | 1900-05-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Sand River (Zand River) (`evt-1900-sand-river`) | 1900-05-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Lindley affair: surrender of the 13th Imperial Yeomanry (Yeomanry Hill) (`evt-1900-lindley-yeomanry-hill`) | 1900-05-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| De Wet's raid on Roodewal station and the Rhenoster bridge (Rooiwal) (`evt-1900-roodewalstasie`) | 1900-06-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
@@ -105,7 +106,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Roodewalstasie (`evt-1900-roodewalstasie`) | 1900-06-07 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Alleman's Nek (`evt-1900-alleman-s-nek`) | 1900-06-11 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Diamond Hill / Donkerhoek (`evt-1900-diamond-hill-donkerhoek`) | 1900-06-11 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Onderstepoort (`evt-1900-onderstepoort`) | 1900-07-11 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
