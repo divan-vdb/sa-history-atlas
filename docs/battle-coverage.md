@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 34 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 35 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -19,6 +19,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Colenso (`evt-1899-colenso`) | 1899-12-15 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Spioenkop (`evt-1900-spioenkop`) | 1900-01-23 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Capture of Simon's Town (`evt-1795-capture-of-simon-s-town`) | 1795-07-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Amalinde (`evt-1818-amalinde`) | 1818-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Italeni: the 'Vlugkommando' (`evt-1838-italeni`) | 1838-04-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -51,7 +52,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
-| Battle of Amalinde (`evt-1818-amalinde`) | 1818 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Gqokli Hill (`evt-1818-gqokli-hill`) | 1818 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Mhlatuze River (`evt-1819-mhlatuze-river`) | 1819 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Dithakong (`evt-1823-dithakong`) | 1823-06-26 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |

@@ -2812,5 +2812,10 @@
 {"id":"src-kbha-bulletin-20-saldanha","title":"Kalk Bay Historical Association Bulletin 20, p. 14: the Portuguese at the Cape","publisher":"Kalk Bay Historical Association","url":"https://www.kbha.co.za/BULLETINS/20/files/basic-html/page14.html","type":"secondary","tier":"B","accessed":"2027-01-01"},
 {"id":"src-wiki-antonio-de-saldanha","title":"António de Saldanha","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Ant%C3%B3nio_de_Saldanha","type":"reference","tier":"B","accessed":"2027-01-01"},
 {"id":"src-saho-timeline-1503-saldanha","title":"Timeline of Cape Town: 1503, Antonio de Saldanha enters Table Bay","publisher":"South African History Online","url":"https://sahistory.org.za/node/16770","type":"secondary","tier":"B","accessed":"2027-01-01"},
-{"id":"src-wiki-16th-century-sa","title":"16th century in South Africa","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/16th_century_in_South_Africa","type":"reference","tier":"B","accessed":"2027-01-01"}
+{"id":"src-wiki-16th-century-sa","title":"16th century in South Africa","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/16th_century_in_South_Africa","type":"reference","tier":"B","accessed":"2027-01-01"},
+{"id":"src-samhs-herbst-kopke-amalinde","title":"The site of the Battle of Amalinde (Military History Journal 13:5)","publisher":"South African Military History Society","url":"https://www.samilitaryhistory.org/vol135hk.html","type":"academic","tier":"A","accessed":"2027-01-01","author":"F. Herbst and D. Kopke","date":"2006-06"},
+{"id":"src-wiki-amalinde","title":"Battle of Amalinde","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Battle_of_Amalinde","type":"reference","tier":"B","accessed":"2027-01-01"},
+{"id":"src-wiki-debe-nek","title":"Debe Nek","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Debe_Nek","type":"reference","tier":"B","accessed":"2027-01-01"},
+{"id":"src-citypress-maqoma-amalinde","title":"Our Story No 5: Maqoma walks into a trap","publisher":"City Press","url":"https://www.news24.com/citypress/voices/our-story-no-5-maqoma-walks-into-a-trap-20160826","type":"news","tier":"B","accessed":"2027-01-01","date":"2016-08-26"},
+{"id":"src-wiki-mdushane","title":"Mdushane","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Mdushane","type":"reference","tier":"B","accessed":"2027-01-01"}
 ]
