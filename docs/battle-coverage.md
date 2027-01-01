@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 68 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 69 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -73,6 +73,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Rooihuiskraal (`evt-1881-rooihuiskraal`) | 1881-02-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Tshaneni (eTshaneni, Ghost Mountain) (`evt-1884-tshaneni`) | 1884-06-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
+| The armoured train ambush near Frere and Chieveley (Churchill captured) (`evt-1899-chieveley-armoured-train`) | 1899-11-15 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
@@ -86,7 +87,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| The armoured train ambush near Chieveley; Churchill captured (`evt-1899-chieveley-armoured-train`) | 1899-11-15 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Belmont (`evt-1899-belmont`) | 1899-11-23 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Willow Grange (`evt-1899-willow-grange`) | 1899-11-23 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Graspan / Enslin (`evt-1899-graspan-enslin`) | 1899-11-25 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
