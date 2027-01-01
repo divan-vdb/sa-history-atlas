@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 21 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 22 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -17,6 +17,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Jameson Raid (`evt-1895-jameson-raid`) | 1895-12-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Colenso (`evt-1899-colenso`) | 1899-12-15 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Spioenkop (`evt-1900-spioenkop`) | 1900-01-23 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Italeni: the 'Vlugkommando' (`evt-1838-italeni`) | 1838-04-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Modder River / Tweeriviere (`evt-1899-modder-river-tweeriviere`) | 1899-11-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -33,7 +34,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Rhenosterkop (`evt-1900-renosterkop`) | 1900-11-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 9 |
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | 8 |
 | Jopie Fourie's commando fights near Pretoria (`evt-1914-fourie-commando`) | 1914-10-24 | 2 |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  | 3 |
-| Battle of Italeni: the 'Vlugkommando' (`evt-1838-italeni`) | 1838-04-09 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom (`evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde`) | 1880-12 | 3 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
 | Battle of Bronkhorstspruit (`evt-1880-bronkhorstspruit`) | 1880-12-20 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
