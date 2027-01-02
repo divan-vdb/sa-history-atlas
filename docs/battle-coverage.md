@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 102 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 103 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -108,6 +108,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Siege and capture of Dewetsdorp (`evt-1900-dewetsdorp`) | 1900-11-18 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Lake Chrissie (Chrissiesmeer, Bothwell) (`evt-1901-lake-chrissie-chrissiesmeer`) | 1901-02-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Vlakfontein (Derby), 29 May 1901 (`evt-1901-vlakfontein`) | 1901-05-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
+| Capture of Lötter's commando at Groenkloof (Bouwershoek), near Petersburg (`evt-1901-groenkloof`) | 1901-09-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
@@ -121,7 +122,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Groenkloof (`evt-1901-groenkloof`) | 1901-09-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Blood River Poort / Scheeper's Nek (`evt-1901-blood-river-poort-scheeper-s-nek`) | 1901-09-17 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Elands River / Modderfontein (`evt-1901-elands-river-modderfontein`) | 1901-09-17 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Fort Itala & Fort Prospect (`evt-1901-fort-itala-fort-prospect`) | 1901-09-26 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
