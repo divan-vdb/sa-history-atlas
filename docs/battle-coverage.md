@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 458 engagement cards; 128 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 458 engagement cards; 129 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -85,6 +85,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Nooitgedacht (Magaliesberg) (`evt-1900-nooitgedacht`) | 1900-12-13 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Night attack on Belfast, Monument Hill and the Delagoa Bay railway posts (`evt-1901-belfast-attack`) | 1901-01-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Fight at Welgevonden near Tabaksberg (Bergh's Scouts) (`evt-1901-welgevonden`) | 1901-05-26 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Elands River Poort (Modderfontein) (`evt-1901-elands-river-modderfontein`) | 1901-09-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Attacks on Itala and Fort Prospect (`evt-1901-fort-itala-fort-prospect`) | 1901-09-26 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bakenlaagte (Gun Hill) (`evt-1901-bakenlaagte`) | 1901-10-30 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -134,7 +135,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Vlakfontein (Derby), 29 May 1901 (`evt-1901-vlakfontein`) | 1901-05-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Capture of Lötter's commando at Groenkloof (Bouwershoek), near Petersburg (`evt-1901-groenkloof`) | 1901-09-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Blood River Poort (Scheepersnek) (`evt-1901-blood-river-poort-scheeper-s-nek`) | 1901-09-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Fight at Welgevonden near Tabaksberg (Bergh's Scouts) (`evt-1901-welgevonden`) | 1901-05-26 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 11 |
 | Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom (`evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde`) | 1880-12 | 3 |  |  |  |  | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | 4 |
 | Jopie Fourie's commando fights near Pretoria (`evt-1914-fourie-commando`) | 1914-10-24 | 2 |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  | 3 |
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
