@@ -7,6 +7,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Card | Date | Prom. | When | Place | Ground | Beacons | Facts | Controversy | Why | Who | Plan | Sides | Links | Story | Numbers | Score |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Battle of Blood River / Ncome (`evt-1838-ncome`) | 1838-12-16 | 5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Blaauwberg (`evt-1806-blaauwberg`) | 1806-01-08 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Makhanda's attack on Grahamstown (`evt-1819-battle-of-grahamstown`) | 1819-04-22 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -22,7 +23,9 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Spioenkop (`evt-1900-spioenkop`) | 1900-01-23 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Saldanha–Khoikhoi clash at Table Bay (`evt-1503-saldanhakhoikhoi-clash`) | 1503 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Capture of Simon's Town (`evt-1795-capture-of-simon-s-town`) | 1795-07-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Gqokli Hill (`evt-1818-gqokli-hill`) | 1818 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Amalinde (`evt-1818-amalinde`) | 1818-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Dithakong (`evt-1823-dithakong`) | 1823-06-26 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Ndololwane (`evt-1826-ndololwane`) | 1826 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -35,22 +38,29 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Ambush in the Boomah (Boma) Pass (`evt-1850-boomah-pass`) | 1850-12-24 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Fort Cox (`evt-1850-fort-cox`) | 1850-12-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Attack on Fort Beaufort (`evt-1851-attack-on-fort-beaufort`) | 1851-01-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Siege of Makapansgat (Historic Cave) (`evt-1854-makapansgat`) | 1854-10-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Ndondakusuka (the Battle of the Princes) (`evt-1856-ndondakusuka`) | 1856-12-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Ibeka (`evt-1877-ibeka`) | 1877-09-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Centane (Kentani, Quintana) (`evt-1878-centane-kentani`) | 1878-02-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Eshowe (Fort Ekowe, KwaMondi) (`evt-1879-eshowe`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Inyezane (Nyezane, Wombane) (`evt-1879-inyezane`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Isandlwana (`evt-1879-isandlwana`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rorke's Drift (`evt-1879-rorke-s-drift`) | 1879-01-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Intombe (Ntombe Drift) (`evt-1879-intombe`) | 1879-03-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Hlobane (Devil's Pass) (`evt-1879-hlobane`) | 1879-03-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Kambula (Khambula) (`evt-1879-kambula`) | 1879-03-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Gingindlovu (`evt-1879-gingindlovu`) | 1879-04-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Ulundi (oNdini) (`evt-1879-ulundi`) | 1879-07-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Blockade of Pretoria (`evt-1880-siege-of-pretoria`) | 1880-12-19 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bronkhorstspruit (`evt-1880-bronkhorstspruit`) | 1880-12-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Siege of Rustenburg (`evt-1880-siege-of-rustenburg`) | 1880-12-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Lydenburg (`evt-1881-siege-of-lydenburg`) | 1881-01-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Laing's Nek (`evt-1881-laing-s-nek`) | 1881-01-28 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Schuinshoogte / Ingogo (`evt-1881-schuinshoogte-ingogo`) | 1881-02-08 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Rooihuiskraal (`evt-1881-rooihuiskraal`) | 1881-02-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of oNdini (1883) (`evt-1883-ondini`) | 1883-07-21 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Tshaneni (eTshaneni, Ghost Mountain) (`evt-1884-tshaneni`) | 1884-06-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Kraaipan (`evt-1899-kraaipan`) | 1899-10-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Mafeking (Mahikeng) (`evt-1899-mafeking`) | 1899-10-13 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Kimberley (`evt-1899-kimberley`) | 1899-10-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -59,6 +69,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Ladysmith: Lombard's Kop and Nicholson's Nek ('Mournful Monday') (`evt-1899-ladysmith-nicholsonsnek-modderspruit`) | 1899-10-30 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Sortie towards Alexandersfontein (Kimberley, November 1899) (`evt-1899-alexanderfontein`) | 1899-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Ladysmith (`evt-1899-ladysmith`) | 1899-11-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| The armoured train ambush near Frere and Chieveley (Churchill captured) (`evt-1899-chieveley-armoured-train`) | 1899-11-15 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Belmont (`evt-1899-belmont`) | 1899-11-23 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Willow Grange (Brynbella Hill) (`evt-1899-willow-grange`) | 1899-11-23 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Graspan / Enslin (Rooilaagte) (`evt-1899-graspan-enslin`) | 1899-11-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -69,23 +80,36 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Vaalkrans (Vaal Krantz) (`evt-1900-vaal-krantz`) | 1900-02-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of the Tugela Heights (Pieters Hill) (`evt-1900-tugela-heights-pietershoogte`) | 1900-02-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Paardeberg (Perdeberg) (`evt-1900-paardeberg-perdeberg`) | 1900-02-18 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Poplar Grove (Modderrivierpoort) (`evt-1900-poplar-grove`) | 1900-03-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Driefontein (Abrahamskraal) (`evt-1900-driefontein-abrahamskraal`) | 1900-03-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Sanna's Post (Korn Spruit) (`evt-1900-sanna-s-post-korn-spruit`) | 1900-03-31 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Reddersburg (Mostertshoek) (`evt-1900-reddersburg`) | 1900-04-03 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Siege of Wepener (Jammerbergdrif) (`evt-1900-wepener-jammerbergdrif`) | 1900-04-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Brandfort: the advance and occupation (3 May 1900) (`evt-1900-brandfort-advance-and-occupation`) | 1900-05-03 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Fourteen Streams (Veertien Strome) and Rooidam (`evt-1900-veertien-strome-fourteen-streams`) | 1900-05-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Sand River (Zand River) (`evt-1900-sand-river`) | 1900-05-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Lindley affair: surrender of the 13th Imperial Yeomanry (Yeomanry Hill) (`evt-1900-lindley-yeomanry-hill`) | 1900-05-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Biddulphsberg (near Senekal) (`evt-1900-biddulphsberg`) | 1900-05-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | De Wet's raid on Roodewal station and the Rhenoster bridge (Rooiwal) (`evt-1900-roodewalstasie`) | 1900-06-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Alleman's Nek (Almond's Nek) (`evt-1900-alleman-s-nek`) | 1900-06-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Diamond Hill (Donkerhoek) (`evt-1900-diamond-hill-donkerhoek`) | 1900-06-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bethlehem (`evt-1900-bethlehem`) | 1900-07-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Onderstepoort (north of Pretoria) (`evt-1900-onderstepoort`) | 1900-07-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | First Battle of Silkaatsnek (Nitral's Nek) (`evt-1900-silkaatsnek`) | 1900-07-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Brandwater Basin: Prinsloo's surrender at Surrender Hill (`evt-1900-surrender-at-brandwater-basin`) | 1900-07-23 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Second Battle of Silkaatsnek (2 August 1900) (`evt-1900-second-battle-of-silkaatsnek`) | 1900-08-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Elands River Post (Brakfontein Drift) (`evt-1900-elands-river`) | 1900-08-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Bergendal (Belfast, Dalmanutha) (`evt-1900-bergendal-belfast`) | 1900-08-21 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bothaville (Doornkraal) (`evt-1900-bothaville-doornkraal`) | 1900-11-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rhenosterkop (`evt-1900-renosterkop`) | 1900-11-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Nooitgedacht (Magaliesberg) (`evt-1900-nooitgedacht`) | 1900-12-13 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Night attack on Belfast, Monument Hill and the Delagoa Bay railway posts (`evt-1901-belfast-attack`) | 1901-01-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Lake Chrissie (Chrissiesmeer, Bothwell) (`evt-1901-lake-chrissie-chrissiesmeer`) | 1901-02-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Fight at Welgevonden near Tabaksberg (Bergh's Scouts) (`evt-1901-welgevonden`) | 1901-05-26 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Vlakfontein (Derby), 29 May 1901 (`evt-1901-vlakfontein`) | 1901-05-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Capture of Lötter's commando at Groenkloof (Bouwershoek), near Petersburg (`evt-1901-groenkloof`) | 1901-09-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Blood River Poort (Scheepersnek) (`evt-1901-blood-river-poort-scheeper-s-nek`) | 1901-09-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Elands River Poort (Modderfontein) (`evt-1901-elands-river-modderfontein`) | 1901-09-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Attacks on Itala and Fort Prospect (`evt-1901-fort-itala-fort-prospect`) | 1901-09-26 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bakenlaagte (Gun Hill) (`evt-1901-bakenlaagte`) | 1901-10-30 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -104,37 +128,13 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Maseru raid (`evt-1982-maseru-raid`) | 1982-12-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Gaborone raid (Operation Plecksy) (`evt-1985-gaborone-raid`) | 1985-06-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bangui (`evt-2013-bangui`) | 2013-03-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
-| The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Gqokli Hill (`evt-1818-gqokli-hill`) | 1818 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Mhlatuze River (`evt-1819-mhlatuze-river`) | 1819 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | 12 |
-| Siege of Makapansgat (Historic Cave) (`evt-1854-makapansgat`) | 1854-10-25 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Ndondakusuka (the Battle of the Princes) (`evt-1856-ndondakusuka`) | 1856-12-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Intombe (Ntombe Drift) (`evt-1879-intombe`) | 1879-03-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Wakkerstroom (`evt-1880-siege-of-wakkerstroom`) | 1880-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| Siege of Rustenburg (`evt-1880-siege-of-rustenburg`) | 1880-12-27 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Siege of Marabastad (`evt-1880-siege-of-marabastad`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege of Standerton (`evt-1880-siege-of-standerton`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| Battle of Rooihuiskraal (`evt-1881-rooihuiskraal`) | 1881-02-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Tshaneni (eTshaneni, Ghost Mountain) (`evt-1884-tshaneni`) | 1884-06-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| The armoured train ambush near Frere and Chieveley (Churchill captured) (`evt-1899-chieveley-armoured-train`) | 1899-11-15 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| Battle of Poplar Grove (Modderrivierpoort) (`evt-1900-poplar-grove`) | 1900-03-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Driefontein (Abrahamskraal) (`evt-1900-driefontein-abrahamskraal`) | 1900-03-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Siege of Wepener (Jammerbergdrif) (`evt-1900-wepener-jammerbergdrif`) | 1900-04-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Biddulphsberg (near Senekal) (`evt-1900-biddulphsberg`) | 1900-05-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Alleman's Nek (Almond's Nek) (`evt-1900-alleman-s-nek`) | 1900-06-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Diamond Hill (Donkerhoek) (`evt-1900-diamond-hill-donkerhoek`) | 1900-06-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Onderstepoort (north of Pretoria) (`evt-1900-onderstepoort`) | 1900-07-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Second Battle of Silkaatsnek (2 August 1900) (`evt-1900-second-battle-of-silkaatsnek`) | 1900-08-02 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Bergendal (Belfast, Dalmanutha) (`evt-1900-bergendal-belfast`) | 1900-08-21 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Siege and capture of Dewetsdorp (`evt-1900-dewetsdorp`) | 1900-11-18 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| Battle of Lake Chrissie (Chrissiesmeer, Bothwell) (`evt-1901-lake-chrissie-chrissiesmeer`) | 1901-02-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Vlakfontein (Derby), 29 May 1901 (`evt-1901-vlakfontein`) | 1901-05-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Capture of Lötter's commando at Groenkloof (Bouwershoek), near Petersburg (`evt-1901-groenkloof`) | 1901-09-05 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
-| Battle of Blood River Poort (Scheepersnek) (`evt-1901-blood-river-poort-scheeper-s-nek`) | 1901-09-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom (`evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde`) | 1880-12 | 3 |  |  |  |  | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | 4 |
 | Jopie Fourie's commando fights near Pretoria (`evt-1914-fourie-commando`) | 1914-10-24 | 2 |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  | 3 |
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
