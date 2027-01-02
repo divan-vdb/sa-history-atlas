@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 115 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 116 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -90,6 +90,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Rooiwal (Roodewal) (`evt-1902-rooiwal`) | 1902-04-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Holkrans (Holkrantz, Mthashana) (`evt-1902-holkrans`) | 1902-05-06 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Mome Gorge (`evt-1906-mome-gorge-engagement`) | 1906-06-10 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Mushroom Valley (`evt-1914-mushroom-valley-engagement`) | 1914-11-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
@@ -135,7 +136,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
 | Major WWI & WWII Overseas Battles (`evt-1914-major-wwi-wwii-overseas-battles`) | 1914 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Mushroom Valley engagement (`evt-1914-mushroom-valley-engagement`) | 1914-11-12 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Upington engagement (`evt-1915-upington-engagement`) | 1915-01-24 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Kakamas (`evt-1915-kakamas`) | 1915-02-04 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | SADF raid on ANC houses at Matola (`evt-1981-matola-raid`) | 1981-01-30 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
