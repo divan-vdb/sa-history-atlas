@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 122 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 458 engagement cards; 122 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -141,7 +141,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Major WWI & WWII Overseas Battles (`evt-1914-major-wwi-wwii-overseas-battles`) | 1914 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Tabanyama (`evt-1900-tabanyama`) | 1900-01-20 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Paadeberg, culminating in surrender of Cronje with 4 and 000 Boers (`evt-1900-paadeberg-culminating-in-surrender-of-cronje-wit`) | 1900-02-18 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Hart's Hill (Terrace Hill) (`evt-1900-hart-s-hill-terrace-hill`) | 1900-02-23 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
@@ -465,3 +464,9 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Skirmish at Bloemfontein and Dewetsdorp (`evt-1902-bloemfontein-and-dewetsdorp`) | 1902-04-28 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Engagement at The Willows (`evt-1902-the-willows`) | 1902-05-03 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Engagement at Marais Station (`evt-1902-marais-station`) | 1902-05-20 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
+
+## Campaign overviews (not scored)
+
+Cards that cover many battles at once; they carry facts, numbers, a debate and connections but no single battle plan.
+
+- South Africans in the overseas battles of the two world wars (overview) (`evt-1914-major-wwi-wwii-overseas-battles`), 1914–1945
