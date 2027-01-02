@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 458 engagement cards; 122 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 458 engagement cards; 123 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -51,6 +51,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Kraaipan (`evt-1899-kraaipan`) | 1899-10-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Mafeking (Mahikeng) (`evt-1899-mafeking`) | 1899-10-13 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Kimberley (`evt-1899-kimberley`) | 1899-10-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rietfontein (Modderspruit) (`evt-1899-rietfontein`) | 1899-10-24 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Ladysmith: Lombard's Kop and Nicholson's Nek ('Mournful Monday') (`evt-1899-ladysmith-nicholsonsnek-modderspruit`) | 1899-10-30 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Sortie towards Alexandersfontein (Kimberley, November 1899) (`evt-1899-alexanderfontein`) | 1899-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -130,7 +131,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Blood River Poort (Scheepersnek) (`evt-1901-blood-river-poort-scheeper-s-nek`) | 1901-09-17 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
-| Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Fight at Welgevonden near Tabaksberg (Bergh's Scouts) (`evt-1901-welgevonden`) | 1901-05-26 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 11 |
 | Saldanha–Khoikhoi clash at Table Bay (`evt-1503-saldanhakhoikhoi-clash`) | 1503 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | 10 |
 | Battle of Rhenosterkop (`evt-1900-renosterkop`) | 1900-11-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 9 |
