@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 112 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 113 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -87,6 +87,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Tweebosch (De Klipdrift) (`evt-1902-tweebosch-de-klipdrift`) | 1902-03-07 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Boschbult (Hart's River) (`evt-1902-hart-s-river-bosbult`) | 1902-03-31 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of O'okiep (`evt-1902-o-kiep`) | 1902-04-04 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Rooiwal (Roodewal) (`evt-1902-rooiwal`) | 1902-04-11 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
@@ -131,7 +132,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Rooiwal (`evt-1902-rooiwal`) | 1902-04-11 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Holkrans (`evt-1902-holkrans`) | 1902-05-06 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Mome Gorge engagement (`evt-1906-mome-gorge-engagement`) | 1906-06-10 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Major WWI & WWII Overseas Battles (`evt-1914-major-wwi-wwii-overseas-battles`) | 1914 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
