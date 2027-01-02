@@ -15,6 +15,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Bloukrans (Weenen) massacre (`evt-1838-weenen-massacre`) | 1838-02-17 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Congella and Dick King's ride (`evt-1842-congella`) | 1842-05-23 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Zwartkoppies (Swartkoppies) (`evt-1845-zwartkoppies`) | 1845-04-30 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Gwadana (`evt-1877-gwadana`) | 1877-09-26 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Potchefstroom (`evt-1880-siege-of-potchefstroom`) | 1880-12-16 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Majuba (`evt-1881-majuba`) | 1881-02-27 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -64,6 +65,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Kraaipan (`evt-1899-kraaipan`) | 1899-10-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Mafeking (Mahikeng) (`evt-1899-mafeking`) | 1899-10-13 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Siege of Kimberley (`evt-1899-kimberley`) | 1899-10-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Rietfontein (Modderspruit) (`evt-1899-rietfontein`) | 1899-10-24 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Ladysmith: Lombard's Kop and Nicholson's Nek ('Mournful Monday') (`evt-1899-ladysmith-nicholsonsnek-modderspruit`) | 1899-10-30 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
@@ -128,11 +130,9 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Maseru raid (`evt-1982-maseru-raid`) | 1982-12-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Gaborone raid (Operation Plecksy) (`evt-1985-gaborone-raid`) | 1985-06-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | Battle of Bangui (`evt-2013-bangui`) | 2013-03-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
-| Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Mhlatuze River (`evt-1819-mhlatuze-river`) | 1819 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | 12 |
 | Siege of Wakkerstroom (`evt-1880-siege-of-wakkerstroom`) | 1880-12 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Siege of Standerton (`evt-1880-siege-of-standerton`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
-| Battle of Talana Hill (Dundee) (`evt-1899-talana-hill-glencoe`) | 1899-10-20 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Siege and capture of Dewetsdorp (`evt-1900-dewetsdorp`) | 1900-11-18 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom (`evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde`) | 1880-12 | 3 |  |  |  |  | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | 4 |
