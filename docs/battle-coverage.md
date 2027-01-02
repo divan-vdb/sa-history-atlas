@@ -110,6 +110,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Battle of Vegkop (`evt-1836-vegkop`) | 1836-10-16 | 4 | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Dwarsvlei (`evt-1900-dwarsvlei`) | 1900-07-11 | 4 | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
 | Battle of Elandslaagte (`evt-1899-elandslaagte`) | 1899-10-21 | 3 | ✅ | ✅ | ✅ |  | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 11 |
+| Fight at Welgevonden near Tabaksberg (Bergh's Scouts) (`evt-1901-welgevonden`) | 1901-05-26 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 11 |
 | Saldanha–Khoikhoi clash at Table Bay (`evt-1503-saldanhakhoikhoi-clash`) | 1503 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  | ✅ |  | 10 |
 | Battle of Rhenosterkop (`evt-1900-renosterkop`) | 1900-11-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | 9 |
 | Battle of Helvetia (`evt-1900-helvetia`) | 1900-12-29 | 3 | ✅ |  | ✅ |  |  | ✅ | ✅ |  | ✅ | ✅ |  | ✅ | ✅ | 8 |
@@ -119,7 +120,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Free State Boers threaten Mkupe Pass; Fort Eagle's Nest built (`evt-1881-mkupe-boer-threat`) | 1881-03 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
-| Battle of Welgevonden (`evt-1901-welgevonden`) | 1901-05-26 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Vlakfontein (`evt-1901-vlakfontein`) | 1901-05-29 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Groenkloof (`evt-1901-groenkloof`) | 1901-09-05 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Blood River Poort / Scheeper's Nek (`evt-1901-blood-river-poort-scheeper-s-nek`) | 1901-09-17 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
