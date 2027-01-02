@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 459 engagement cards; 121 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 459 engagement cards; 122 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -96,6 +96,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | The Matola raid (Operation Beanbag) (`evt-1981-matola-raid`) | 1981-01-30 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Maseru raid (`evt-1982-maseru-raid`) | 1982-12-09 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Gaborone raid (Operation Plecksy) (`evt-1985-gaborone-raid`) | 1985-06-14 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
+| Battle of Bangui (`evt-2013-bangui`) | 2013-03-22 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 13 |
 | The Battle of Muizenberg and the end of VOC rule (`evt-1795-muizenberg`) | 1795-08-07 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
 | Battle of Boomplaats (`evt-1848-boomplaats`) | 1848-08-29 | 4 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Salt River (`evt-1510-salt-river`) | 1510-03-01 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | 12 |
@@ -141,7 +142,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | De Wet attacks Rimington's convoy near Spytfontein (`evt-1901-de-wet-attacks-a-convoy-near-speyfontein`) | 1901-11-29 | 2 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
 | Skirmish at Alexanderfontein (`evt-1900-alexanderfontein`) | 1900-02-14 | 1 |  |  |  |  |  |  |  |  |  |  | ✅ |  |  | 1 |
 | Major WWI & WWII Overseas Battles (`evt-1914-major-wwi-wwii-overseas-battles`) | 1914 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Bangui (`evt-2013-bangui`) | 2013-03-22 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Tabanyama (`evt-1900-tabanyama`) | 1900-01-20 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Paadeberg, culminating in surrender of Cronje with 4 and 000 Boers (`evt-1900-paadeberg-culminating-in-surrender-of-cronje-wit`) | 1900-02-18 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Hart's Hill (Terrace Hill) (`evt-1900-hart-s-hill-terrace-hill`) | 1900-02-23 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
