@@ -1,6 +1,6 @@
 # Battle and skirmish coverage
 
-*Made by `scripts/battle-coverage.py`. 458 engagement cards; 129 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
+*Made by `scripts/battle-coverage.py`. 458 engagement cards; 130 filled to the template (12 or more of the 13 headings with their own data). Newest work first is not tracked here; see the progress log.*
 
 Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · Who · Plan · Sides · Links · Story · Numbers.
 
@@ -135,6 +135,7 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Siege of Standerton (`evt-1880-siege-of-standerton`) | 1880-12-29 | 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Battle of Stormberg (`evt-1899-stormberg`) | 1899-12-10 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Siege and capture of Dewetsdorp (`evt-1900-dewetsdorp`) | 1900-11-18 | 3 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
+| Battle of Wilmansrust (the surprise of the 5th Victorian Mounted Rifles) (`evt-1901-wilmansrust`) | 1901-06-12 | 2 | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 12 |
 | Sieges of Pretoria, Potchefstroom, Rustenburg, Lydenburg, Marabastad, Standerton & Wakkerstroom (`evt-1880-sieges-of-pretoria-potchefstroom-rustenburg-lyde`) | 1880-12 | 3 |  |  |  |  | ✅ |  |  |  |  |  | ✅ | ✅ | ✅ | 4 |
 | Jopie Fourie's commando fights near Pretoria (`evt-1914-fourie-commando`) | 1914-10-24 | 2 |  |  |  |  |  | ✅ |  |  |  |  | ✅ | ✅ |  | 3 |
 | The Rooivalk attack helicopter flies (`evt-1990-rooivalk-first-flight`) | 1990-02-11 | 3 |  |  |  |  |  | ✅ |  |  |  |  |  |  |  | 1 |
@@ -158,7 +159,6 @@ Headings: When · Place · Ground · Beacons · Facts · Controversy · Why · W
 | Battle of Buffelspoort (Vanwykspruit) (`evt-1900-buffelspoort-vanwykspruit`) | 1900-12-03 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Lancasterheuwel (`evt-1900-lancasterheuwel`) | 1900-12-11 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Modderfontein (`evt-1901-modderfontein-2`) | 1901-01-29 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
-| Battle of Wilmansrust (`evt-1901-wilmansrust`) | 1901-06-12 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Moedwil and Selons River (`evt-1901-moedwil-and-selons-river`) | 1901-09-30 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | Battle of Tontelboskolk (`evt-1901-tontelboskolk`) | 1901-11-25 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
 | German Chancellor attacks Britain in the Reichstag (`evt-1902-buelow-reichstag-speech`) | 1902-01-10 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0 |
